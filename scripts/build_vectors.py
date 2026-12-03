@@ -276,9 +276,11 @@ def main():
     # Which languages: every one whose translation is finished, unless told otherwise.
     # A half-translated text would answer a search with whichever books happen to
     # be done, which reads as though the rest had nothing to say.
-    whole = len(list((ROOT / "output" / "en" / "json").glob("*.json")))
-    langs = [c.strip() for c in a.langs.split(",") if c.strip()] or [
-        c for c in TARGETS if len(list((ROOT / "output" / c / "json").glob("*.json"))) >= whole]
+    # Finished as scripts/finished.py counts it, verses against the source: a
+    # count of chapter files took in a language with a hollow chapter, and gave
+    # the phone search for a language it does not carry.
+    import finished
+    langs = [c.strip() for c in a.langs.split(",") if c.strip()] or finished.codes()
     print(f"languages: {', '.join(langs) or 'none complete'}")
     if not langs:
         raise SystemExit("no translation is complete — name one with --langs to build it anyway")

@@ -21,6 +21,15 @@ and 78 MB installed. It freezes those layers as they stand: the jobs still
 running (themes, the lexicon, the lexemes) will be partial in an APK built
 today.
 
+Both carry, too, the voices that read Taiwanese and Hakka aloud, for a
+language the APK carries: no phone has a voice for either. They are the
+students taught from the recordings the PC plays (scripts/taiwanese_student.py,
+scripts/hakka_student.py), as scripts/build_voices.py makes them for the
+website - a 16 MB model and 6 MB of verse numbers each, which adds about 18 MB
+to the APK a language - and the app runs them with the ONNX Runtime it already
+has for search (OwnVoice.java). The Hakka voice was taught from recordings under
+CC BY-NC 4.0, so an APK that carries it may be given away and not sold.
+
 Both are built with --complete-only, so they carry a language only once the
 whole Bible has been translated into it. Nobody reading on a phone can tell
 which books are missing, and a translation still being written should not be
@@ -287,6 +296,18 @@ def stage_page(full: bool, langs_wanted: list[str]):
     stage = STAGE[full]
     state(step="building the " + ("full" if full else "reader") + " page")
     shutil.rmtree(stage, ignore_errors=True)
+    # The voices that read Taiwanese and Hakka aloud go in before the page is
+    # built, because build_site.py offers a voice only where it finds one beside
+    # the page. Each is the student's model and its verses' numbers, as
+    # scripts/build_voices.py makes them for the website; the website's ONNX
+    # Runtime (voice/ort/) stays behind, as the app runs them with its own.
+    voice = ROOT / "site" / "voice"
+    voices = json.loads((voice / "voices.json").read_text(encoding="utf-8")) if (voice / "voices.json").exists() else {}
+    voices = {c: v for c, v in voices.items() if (voice / c / "student.onnx").exists()}
+    for c in voices:
+        shutil.copytree(voice / c, stage / "voice" / c)
+    if voices:
+        (stage / "voice" / "voices.json").write_text(json.dumps(voices, ensure_ascii=False, indent=1), encoding="utf-8")
     # --complete-only: an APK is something someone reads on a bus, with no way
     # to know which books are missing, so it carries only the languages the
     # whole Bible has been translated into.
@@ -318,6 +339,17 @@ def stage_page(full: bool, langs_wanted: list[str]):
         fail(f"the page carries {', '.join(langs) or 'no language'}, but the finished languages are "
              f"{', '.join(done) or 'none'} (python scripts/finished.py says why) - "
              "build_site.py and finished.py no longer count alike")
+    # A voice for a language the page does not carry is sixteen megabytes
+    # nothing can open.
+    for c in [c for c in voices if c not in langs]:
+        shutil.rmtree(stage / "voice" / c)
+        del voices[c]
+    if voices:
+        (stage / "voice" / "voices.json").write_text(json.dumps(voices, ensure_ascii=False, indent=1), encoding="utf-8")
+        mb = sum(f.stat().st_size for f in (stage / "voice").rglob("*") if f.is_file()) >> 20
+        say(f"read aloud by the app's own voices for {', '.join(voices)} ({mb} MB)")
+    else:
+        shutil.rmtree(stage / "voice", ignore_errors=True)
     morph = ROOT / "site" / "morph"
     # Search by meaning comes in two kinds. Where scripts/build_encoder.py has
     # been run, the app carries the model and the verses it measures against

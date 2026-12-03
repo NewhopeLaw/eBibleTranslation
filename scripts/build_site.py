@@ -561,7 +561,7 @@ p.ov { margin:0 0 .6em; }
    do nothing at all in Chinese, Thai or Korean. */
 [lang="zh"], [lang="ja"] { font-family:Georgia, "Noto Serif CJK SC", "Noto Serif CJK JP", "Source Han Serif", "Yu Mincho", "MS Mincho", "SimSun", "Songti SC", serif; line-height:calc(var(--lh) * 1.134); }
 [lang="th"] { font-family:"Noto Serif Thai", "Leelawadee UI", "Tahoma", sans-serif; line-height:calc(var(--lh) * 1.163); }
-[lang="ksw"] { font-family:"Noto Serif Myanmar", "Noto Sans Myanmar", "Padauk", "Myanmar Text", "Pyidaungsu", sans-serif; line-height:calc(var(--lh) * 1.25); }
+[lang="my"], [lang="ksw"], [lang="shn"] { font-family:"Noto Serif Myanmar", "Noto Sans Myanmar", "Padauk", "Myanmar Text", "Pyidaungsu", sans-serif; line-height:calc(var(--lh) * 1.25); }
 [lang="yue"], [lang="nan"], [lang="hak"] { font-family:Georgia, "Noto Serif CJK TC", "Source Han Serif TC", "PMingLiU", "Microsoft JhengHei", "Songti TC", serif; line-height:calc(var(--lh) * 1.134); }
 [lang="ja-easy"] { font-family:Georgia, "Noto Serif CJK JP", "Source Han Serif", "Yu Mincho", "MS Mincho", serif; line-height:calc(var(--lh) * 1.337); }
 ruby rt { font-size:.55em; color:var(--muted); letter-spacing:0; }
@@ -872,8 +872,12 @@ function firstRunLang(list){
 let tl = localStorage.getItem("tl");
 if (!haveTargets.includes(tl)) tl = firstRunLang(haveTargets) || haveTargets[0] || "en";
 /* English is always offered: it is the language the page is written in, and
-   every string that has no translation falls back to it. */
-const haveDisplay = ["en", ...Object.keys(UI).filter(l => l !== "en").sort()];
+   every string that has no translation falls back to it. The rest come in the
+   order the reading languages do, so the two lists in the tray read alike.
+   A language with its books' names and no interface (Burmese) is not one: its
+   names still answer Go to, but its interface would be English throughout. */
+const hasUi = l => l !== "en" && UI[l] && UI[l].ui && Object.keys(UI[l].ui).length > 0;
+const haveDisplay = ["en", ...allTargets.filter(hasUi), ...Object.keys(UI).filter(l => hasUi(l) && !allTargets.includes(l)).sort()];
 let dl = localStorage.getItem("dl");
 if (!haveDisplay.includes(dl)) dl = firstRunLang(haveDisplay) || "en";
 /* The English string is its own key, so a string nobody has translated yet
@@ -2002,6 +2006,10 @@ async function diagnostics(){
                 ["Search by meaning, model", window.AndroidApp && AndroidApp.meaningState
                     ? `${modelLangs().join(", ") || "no languages"} · ${AndroidApp.meaningState()}${MODELWHY ? " · last error: " + MODELWHY : ""}`
                     : "not in this copy (the app carries it; a browser uses the table)"],
+                ["Voices made for this Bible", Object.keys(PHONEVOICE).length
+                    ? Object.keys(PHONEVOICE).join(", ") + " · " + (PHONEGEN ? "run by the app: " + PHONE.voiceState()
+                        : GENOK ? "run by the page" : "cannot run here (opened from a file)")
+                    : "none in this copy"],
                 ["Study layers", READER_ONLY ? "not in this build (the reader alone)"
                     : `${Object.keys(typeof MORPH === "undefined" ? {} : MORPH).length} books of word tags loaded`],
                 ["Settings storage", store], ["Browser", navigator.userAgent]];
@@ -2887,8 +2895,12 @@ const recCount = lang => Object.keys(RECORDED[lang] || {}).length;
    second or so a verse on one thread. A verse made this way is handed to the
    player as a recording would be (recUrl), so a reading goes on from verse to
    verse in the same way, the next made while this one plays. Not from a file:
-   a browser will not fetch the model or the runtime there. */
-const GENOK = /^https?:$/.test(location.protocol) && typeof WebAssembly === "object";
+   a browser will not fetch the model or the runtime there. The APK is a file,
+   so there the app runs the model instead (OwnVoice.java), with the ONNX Runtime
+   it carries for search: the page reads a verse's numbers as here and hands
+   them over, and gets back the WAV it would have made (phoneWav). */
+const PHONEGEN = !!(PHONE && PHONE.voiceVerse);
+const GENOK = PHONEGEN || (/^https?:$/.test(location.protocol) && typeof WebAssembly === "object");
 const GENSESS = {};
 window.VOICEIDS = window.VOICEIDS || {};
 function genFor(lang, r){
@@ -2915,6 +2927,7 @@ async function genWav(src){                               // "gen:nan:Genesis:1:
   if (!VOICEIDS[key]) await loadJs(`voice/${lang}/${book}.js`);
   const row = ((VOICEIDS[key] || {})[ch] || []).find(x => x[0] === +v);
   if (!row) throw new Error("this verse has no spoken form");
+  if (PHONEGEN) return phoneWav(lang, row[1], pv);
   const s = await genSession(lang), parts = [];
   for (const [b64, pause] of row[1]) {
     // the ids come a byte each, without the blank the model reads between every two
@@ -2928,6 +2941,30 @@ async function genWav(src){                               // "gen:nan:Genesis:1:
   }
   return URL.createObjectURL(wavBlob(parts, pv.sr));
 }
+/* The app's half (MainActivity.voiceVerse): each piece's numbers as plain
+   digits, the pieces split by ';', and the pauses after them; the answer comes
+   back by number to voiceMade, as search's does to meaningDone. */
+const PHONEWAITS = {};
+let PHONEWAVSEQ = 0;
+function phoneWav(lang, pieces, pv){
+  const ids = pieces.map(([b64]) => Array.from(atob(b64), c => c.charCodeAt(0)).join(",")).join(";");
+  const pauses = pieces.map(([, pause]) => pause).join(",");
+  return new Promise((ok, no) => {
+    const n = ++PHONEWAVSEQ;
+    PHONEWAITS[n] = {ok, no};
+    try { PHONE.voiceVerse(n, lang, ids, pauses, pv.blank, pv.scales.join(","), pv.sr); }
+    catch (e) { delete PHONEWAITS[n]; no(e); }
+  });
+}
+window.voiceMade = function(n, b64, why){
+  const w = PHONEWAITS[n];
+  if (!w) return;
+  delete PHONEWAITS[n];
+  if (!b64) { w.no(new Error(why || "the app could not read it")); return; }
+  const raw = atob(b64), bytes = new Uint8Array(raw.length);
+  for (let i = 0; i < raw.length; i++) bytes[i] = raw.charCodeAt(i);
+  w.ok(URL.createObjectURL(new Blob([bytes], {type: "audio/wav"})));
+};
 function wavBlob(parts, sr){                              // 16-bit mono, brought up to 0.9 of full scale as the PC's are
   const n = parts.reduce((k, p) => k + p.length, 0);
   let peak = 1e-9;
@@ -3849,7 +3886,11 @@ function drawSettings(){
       <button type="button" data-pair="0" aria-pressed="${view !== "pair"}">${esc(TARGETS[tl].native)}</button>
       <button type="button" data-pair="1" aria-pressed="${view === "pair"}">${esc(TARGETS[tl].native)} · English</button></div>
     <p class="hint">${esc(t('For two readers of one page: every verse with the English beside it, and the search answered in either language. A verse found through the English opens this way.'))}</p>`;
-  h += `<div class="shead">${esc(t("Read aloud"))}</div><p class="hint">${PHONE
+  h += `<div class="shead">${esc(t("Read aloud"))}</div><p class="hint">${PHONEGEN && PHONEVOICE[tl]
+      ? esc(`${langName(tl)} is read by a voice made for this Bible, as no phone has one: taught from recordings made for it, `
+            + `and carried in this app. Tap a verse and choose Listen; the first takes a few seconds while the voice loads. `
+            + `${PHONEVOICE[tl].credit}.`)
+      : PHONE
       ? esc(t("Tap a verse and choose Listen. The voices are the phone's own, so whichever languages it has installed are the ones it can read; Hebrew and Greek are read with modern voices."))
       : PREVIEW && previewVoice(tl, {book: "John", ch: 1, v: 1})
       ? esc(`Phone preview: ${langName(tl)} is read by the phone's own voice, taught from the recordings and run here as a phone runs it (exported ${new Date(PREVIEWINFO.voice[tl].made * 1000).toLocaleString([], {month: "short", day: "numeric", hour: "2-digit", minute: "2-digit"})}). Tap a verse and choose Listen.`)
@@ -4367,7 +4408,8 @@ def main():
             recorded[code] = {k: v for k, v in got.items()
                               if (audio / code / f"{k.split('|')[0]}_{int(k.split('|')[1]):02d}.ogg").exists()}
     # The phone voices are counted the same way, where the page is served from:
-    # the APK's staging folder has none, and the APK reads aloud with its own.
+    # site/voice/ for the website, and the APK's staging folder, where
+    # build_apk.py puts the same files for the app to run itself.
     voices = audio.parent / "voice" / "voices.json"
     phonevoice = {c: v for c, v in json.loads(voices.read_text(encoding="utf-8")).items() if c in targets} \
         if voices.exists() else {}
