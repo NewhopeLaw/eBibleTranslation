@@ -40,7 +40,8 @@ one congregation need not carry every language the project has - and naming
 one that is not finished stops the build rather than leave it out unseen.
 --no-meaning leaves out search by meaning - the model, its verses, the table
 and ONNX Runtime - for a phone with little room or a plan that counts every
-megabyte; word search still works. An
+megabyte; word search still works. A copy that carries the Taiwanese or Hakka
+voice keeps the runtime, which reads them aloud. An
 APK of chosen languages is named after them, so it does not overwrite the
 one that carries them all.
 
@@ -438,7 +439,11 @@ def build(tc: dict, chapters: str, full: bool, langs_wanted: list[str], meaning:
            "GRADLE_USER_HOME": str(gradle_home)}
     cmd = [tc["gradle"], "-p", str(ANDROID), task, "--no-daemon", "--console=plain",
            f"-PappAssets={STAGE[full].as_posix()}", f"-PversionCode={vcode}", f"-PversionName={vname}"]
-    if not meaning:
+    # Without search by meaning the runtime has nothing to run - unless the APK
+    # reads Taiwanese or Hakka aloud, whose voices it runs too. A copy picked
+    # without search by meaning should not lose its reading aloud as well, so
+    # the runtime stays wherever a voice went in.
+    if not meaning and not (STAGE[full] / "voice").exists():
         cmd.append("-PnoMeaning=true")
     # A debug build packages incrementally: it rewrites the last APK in place,
     # and an asset taken out since leaves its space behind in the file. One
