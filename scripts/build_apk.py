@@ -307,6 +307,17 @@ def stage_page(full: bool, langs_wanted: list[str]):
     m = re.search(r"translated chapters: ([^;]+);", r.stdout)
     chapters = m.group(1) if m else ""
     langs = [p.split("=")[0].strip() for p in chapters.split(",") if "=" in p]
+    # What the page carries is checked against the list everything else reads
+    # (scripts/finished.py): the dashboard's language menu and its mobile
+    # preview offer exactly those, and an APK that differed from them would be
+    # the one place a reader could find it out. With no language named the two
+    # must be the same list; with some named, each must be on it.
+    import finished
+    done = finished.codes()
+    if (not langs_wanted and langs != done) or [c for c in langs if c not in done]:
+        fail(f"the page carries {', '.join(langs) or 'no language'}, but the finished languages are "
+             f"{', '.join(done) or 'none'} (python scripts/finished.py says why) - "
+             "build_site.py and finished.py no longer count alike")
     morph = ROOT / "site" / "morph"
     # Search by meaning comes in two kinds. Where scripts/build_encoder.py has
     # been run, the app carries the model and the verses it measures against
@@ -337,6 +348,11 @@ def stage_page(full: bool, langs_wanted: list[str]):
                 return code in ("hbo", "grc") or code in langs
         return True
     files = [f for f in files if wanted(f)]
+    # A language on the phone with no index is one the reader can open and
+    # cannot search: the box is there and answers nothing.
+    unindexed = [c for c in langs if not (morph / f"idx_{c}.js").exists()]
+    if unindexed:
+        fail(f"no search index for {', '.join(unindexed)} - run scripts/build_index.py, then build again")
     if modelled:
         (stage / "model").mkdir()
         # The passages: the English descriptions, and each carried language's

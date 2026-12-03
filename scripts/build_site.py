@@ -22,6 +22,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 from books import BOOKS, LANGS, MIXED, TARGETS, chapter_lang, slug, verse_lang
+from finished import whole as whole_chapter
 import readaloud as RA
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -838,7 +839,15 @@ const allBooks = Object.keys(ORDER).sort((a,b) => ORDER[a]-ORDER[b]);
 const srcBooks = allBooks.filter(b => DATA[b]);                          // navigable
 const chapterList = book => Object.keys(DATA[book]).map(Number).sort((a,b)=>a-b);
 const trOf = (b, c) => (DATA[b] && DATA[b][c] && DATA[b][c].tr) || {};
-const haveTargets = Object.keys(TARGETS).filter(t => srcBooks.some(b => Object.values(DATA[b]).some(c => c.tr && c.tr[t])));
+const allTargets = Object.keys(TARGETS).filter(t => srcBooks.some(b => Object.values(DATA[b]).some(c => c.tr && c.tr[t])));
+/* The languages on offer. On the PC that is every one with a chapter to its
+   name, finished or not: the chapter list shows what is done. The dashboard's
+   mobile preview narrows it to the ones an APK carries (phonePreview, below),
+   which are the finished ones and no others - the preview used to offer a
+   Vietnamese that stops at Psalms on a "phone" that would never be given it. */
+let PREVIEWLANGS = null, PREVIEWTL = null;
+const carried = t => !PREVIEWLANGS || PREVIEWLANGS.has(t);
+let haveTargets = allTargets;
 const booksWith = t => srcBooks.filter(b => Object.values(DATA[b]).some(c => c.tr && c.tr[t]));
 
 /* ---------- the two languages, and the view (persisted) ----------
@@ -903,12 +912,15 @@ function setDl(d){
 function goto(h){ if (location.hash === h) route(); else location.hash = h; }
 /* Choosing a translation while reading the original is asking to read it, so
    the view follows - and is remembered, or the next open was back in Hebrew. */
-function setTl(t){ tl = t; localStorage.setItem("tl", t); $("#tlSel").value = t; if (view === "orig") { view = "tr"; localStorage.setItem("view", view); } route(); rehear(); }
+function setTl(t){ PREVIEWTL = null; tl = t; localStorage.setItem("tl", t); $("#tlSel").value = t; if (view === "orig") { view = "tr"; localStorage.setItem("view", view); } route(); rehear(); }
 const tlSel = $("#tlSel");
-tlSel.innerHTML = haveTargets.map(t => `<option value="${t}">${TARGETS[t].native}</option>`).join("");
-tlSel.value = tl;
+function fillTlSel(){
+  tlSel.innerHTML = haveTargets.map(t => `<option value="${t}">${TARGETS[t].native}</option>`).join("");
+  tlSel.value = tl;
+  tlSel.style.display = haveTargets.length < 2 ? "none" : "";
+}
+fillTlSel();
 tlSel.addEventListener("change", e => setTl(e.target.value));
-if (haveTargets.length < 2) tlSel.style.display = "none";
 
 /* ---------- skins: a set of colour tokens on <html>, remembered, no reload ----------
    The swatch beside each name is drawn from that skin's own paper and accent,
@@ -1680,7 +1692,7 @@ function renderChapter(book, ch, highlightVerse) {
   navRender(book);
   if (!chData) { main.innerHTML = `<p class="empty">${disp(book)} ${ch} is not in the source texts.</p>`; return; }
   const trs = chData.tr || {};
-  const avail = Object.keys(TARGETS).filter(t => trs[t]);
+  const avail = Object.keys(TARGETS).filter(t => trs[t] && carried(t));
   const shown = trs[tl] ? tl : avail[0];              // fall back to any translation this chapter has
   const tr = !!shown;
   const chs = chapterList(book);
@@ -2787,7 +2799,7 @@ function verseContent(r){                                // what is actually on 
   // the chosen language has not reached is shown in whatever language it has
   // (renderChapter), and what is copied or read out must be that, in that
   // language, not the Hebrew behind it.
-  const trs = d.tr || {}, lang = trs[tl] ? tl : Object.keys(TARGETS).find(t => trs[t]);
+  const trs = d.tr || {}, lang = trs[tl] ? tl : Object.keys(TARGETS).find(t => trs[t] && carried(t));
   const tr = lang && trs[lang];
   // Whatever is on the screen is what is copied and read aloud: in the views
   // that show only the originals, the translation is not there to be quoted.
@@ -2940,7 +2952,12 @@ function wavBlob(parts, sr){                              // 16-bit mono, brough
    the APK carries, through a stand-in for the app's bridge, so the page's side
    of it can be tried and its errors seen here; and the PC's question to the big
    model is not offered. The device's own voices still read the other languages,
-   as a phone's do. Only the dashboard, serving the page at /reader, calls this. */
+   as a phone's do. And the languages are the APK's: the finished ones, by the
+   same count the APK is built on (scripts/finished.py, through /phone), so a
+   language still being translated is on the PC's list and not on this one. A
+   reader who was in such a language is moved to one the phone has, and put
+   back on leaving unless they chose another meanwhile. Only the dashboard,
+   serving the page at /reader, calls this. */
 function previewVoice(lang, r){
   const here = genFor(lang, r);                           // as the website does it, when the voices are beside the page
   if (here) return here;
@@ -2965,10 +2982,16 @@ if (ASKHERE) window.phonePreview = async on => {
     catch (e) { PREVIEWINFO = {}; }
   }
   PREVIEW = on;
+  PREVIEWLANGS = on && Array.isArray(PREVIEWINFO.langs) ? new Set(PREVIEWINFO.langs) : null;
+  haveTargets = allTargets.filter(carried);
+  if (on && haveTargets.length && !haveTargets.includes(tl)) { PREVIEWTL = tl; tl = firstRunLang(haveTargets) || haveTargets[0]; }
+  else if (!on && PREVIEWTL) { tl = PREVIEWTL; PREVIEWTL = null; }
+  fillTlSel();
   if (!PHONE) window.AndroidApp = on ? PREVIEWBRIDGE : undefined;   // read by modelLangs and askModel as they go
   MODELREADY = false; MODELWHY = "";
   document.documentElement.classList.toggle("phonepreview", on);
   if (!vbar.hidden) drawVbar();
+  route();                                                          // the chapter again, in a language this copy has
   redrawSheet();                                                    // the display tray says what can be heard
   if (SR) search(SR.q);                                             // a search on the page is asked again, as the phone asks it
 };
@@ -3378,7 +3401,7 @@ const row = (attrs, name, note, on) => `<button type="button" ${attrs} class="${
 function dlRows(){
   /* Every language is offered under its own name, because a reader looking for
      it does not know what it is called in the language on the screen. */
-  return haveDisplay.map(d => row(`data-dl="${d}"`, esc((TARGETS[d] || {}).native || d),
+  return haveDisplay.filter(d => d === "en" || d === dl || carried(d)).map(d => row(`data-dl="${d}"`, esc((TARGETS[d] || {}).native || d),
                                   esc((TARGETS[d] || {}).name || d), d === dl)).join("");
 }
 function langRows(){
@@ -3475,7 +3498,7 @@ function drawTools(){
   const cur = location.hash.slice(1).split("/"), book = cur[0], ch = cur[1];
   const d = DATA[book] && DATA[book][ch];
   const src = d && d.src, lxx = src && src._lxx, trs = (d && d.tr) || {};
-  const avail = Object.keys(TARGETS).filter(t => trs[t]);
+  const avail = Object.keys(TARGETS).filter(t => trs[t] && carried(t));
   const L = src ? LANGS[d.lang || "hbo"] : null;
   const B = (act, label, note, on, off) =>
     `<button type="button" data-act="${act}" aria-pressed="${!!on}"${off ? " disabled" : ""}>${esc(label)}<small>${esc(note)}</small></button>`;
@@ -4281,8 +4304,10 @@ def main():
             # echoed the prompt back - still leaves a file behind, and counting
             # files once let a Chinese Bible with no Psalm 119 in it call
             # itself complete. The source is the authority on what is missing.
+            # The rule itself is in finished.py, which the dashboard asks too,
+            # so its APK menu and mobile preview offer what this carries.
             want = {v for v in (entry["src"] or {}) if not v.startswith("_")}
-            if want and want - set(d["verses"]):
+            if not whole_chapter(want, d["verses"]):
                 short.setdefault(code, []).append(f"{d['book']} {ch}")
             else:
                 counts[code] = counts.get(code, 0) + 1

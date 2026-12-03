@@ -373,6 +373,9 @@ def chapter_payload(code, ch, lang):
 LAYERS = [
     ("translations", "translations by a taught model", [
         ("karen", "Sgaw Karen, from our English, by the model taught on the Karen Bible", "job:translate-ksw"),
+        ("burmese", "Burmese, from our English, by NLLB-200", "job:translate-my"),
+        ("shan", "Shan (Tai Yai), from our English, by NLLB-200; Genesis to 2 Samuel 13 were written by Claude "
+                 "agents from the Hebrew", "job:translate-shn"),
     ]),
     # Not a study layer: the voices, and the Hakka text the Hakka voice reads.
     # Each is a long job of its own, started and stopped here (work.py keeps
@@ -506,6 +509,12 @@ def foreign_jobs():
                 break
         if "build_theology.py" in cmd:
             job = "trajectories" if "--trajectories" in cmd else "book-arguments"
+        elif "mt_translate.py" in cmd:
+            # One script writes Karen, Burmese and Shan, and which it is writing
+            # is in --lang: a Burmese run used to show as Karen's, under a stop
+            # button that said Karen.
+            m = re.search(r"--lang[\s=]+(\S+)", cmd)
+            job = f"translate-{m.group(1)}" if m else None
         elif "translate_lexicon.py" in cmd:
             m = re.search(r"--lang\s+(\S+)", cmd)
             job = f"lexicon-{m.group(1)}" if m else None
@@ -1076,17 +1085,16 @@ def apk_running_elsewhere():
 def apk_languages():
     """Every target with how many chapters it has, against the whole: the
     choices the APK's language picker offers. Only a finished one can be
-    ticked; build_site.py counts verses and has the last word, this counts
-    files, which is enough to know what to offer."""
+    ticked, and finished is what build_site.py --complete-only will call
+    finished - the same count, from scripts/finished.py. This used to count
+    files, and offered Japanese as finished on the strength of 1189 of them
+    while the APK left it out for one chapter with verses missing: the menu
+    said "all 11 languages" over an APK of ten."""
     if time.time() - APK.get("langs_at", 0.0) > 60:
-        whole = 0
-        for f in (ROOT / "sources" / "normalized").glob("*.json"):
-            try:
-                whole += len(json.loads(f.read_text(encoding="utf-8"))["chapters"])
-            except (ValueError, KeyError):
-                pass
-        APK["langs"] = [{"code": c, "name": t["name"], "native": t["native"], "whole": whole,
-                         "have": len(list((ROOT / "output" / c / "json").glob("*.json")))}
+        import finished
+        got = finished.count()
+        APK["langs"] = [{"code": c, "name": t["name"], "native": t["native"], "whole": got[c]["whole"],
+                         "have": got[c]["have"], "hollow": got[c]["hollow"][:6], "hollows": len(got[c]["hollow"])}
                         for c, t in TARGETS.items()]
         APK["langs_at"] = time.time()
     return APK["langs"]
@@ -1966,6 +1974,9 @@ body.mobile #text.plain { max-width:none; } body.mobile #text { padding:.9rem 1r
 #apkLangs label { display:flex; align-items:center; gap:.5rem; padding:.3rem .35rem; border-radius:6px; font-size:13px; cursor:pointer; }
 #apkLangs label:hover { background:var(--soft); }
 #apkLangs label input { padding:0; margin:0; width:1rem; height:1rem; }
+#apkLangs label.later { cursor:default; color:var(--muted); }
+#apkLangs label.later:hover { background:none; }
+#apkLangs label.later .n { margin-left:auto; font-size:11px; font-variant-numeric:tabular-nums; }
 #apkLangs .hint { font-size:11px; color:var(--muted); margin:.35rem .35rem 0; max-width:15rem; }
 /* eBible on this PC: the Desktop and Start menu icons, as a small menu beside
    the APK, since both are ways of taking the project out of this window. A
@@ -2863,16 +2874,24 @@ function apkLangsDraw(langs, busy){
   $('apkLangsSum').title = 'Languages this APK will carry: ' + (picked.join(', ') || 'none');
   const list = $('apkLangList');
   if (list.contains(document.activeElement)) return;      // do not redraw under the reader's finger
-  // Only a finished language can be ticked, so only those are rows; the
-  // ones still being translated are one line underneath, with how far
-  // each has got, so the list stays short as the project adds languages.
-  list.innerHTML = done.map(l => `<label><input type="checkbox" value="${l.code}"${apkOut.includes(l.code) ? '' : ' checked'}>`
-      + `<span>${apkEsc(l.native)}${l.native !== l.name ? ' <span style="color:var(--muted)">' + apkEsc(l.name) + '</span>' : ''}</span></label>`).join('')
-    || '<p class="hint">No language is finished yet: the APK carries the original text alone.</p>';
-  const later = apkLangsSeen.filter(l => !apkDone(l));
-  $('apkLangsLater').textContent = later.length
-    ? 'Still being translated: ' + later.map(l => `${l.native} ${l.have}/${l.whole}`).join(' · ') : '';
+  // Every language is a row, finished or not. The unfinished ones used to
+  // be one grey line underneath, and a language just added (Shan, at 293
+  // chapters) looked as if the menu had never heard of it. Only a finished
+  // one can be ticked, as before: the others are shown with how far they
+  // have got, and cannot go into an APK until every chapter is there.
+  const row = l => apkDone(l)
+    ? `<label><input type="checkbox" value="${l.code}"${apkOut.includes(l.code) ? '' : ' checked'}>`
+      + `<span>${apkEsc(l.native)}${l.native !== l.name ? ' <span style="color:var(--muted)">' + apkEsc(l.name) + '</span>' : ''}</span></label>`
+    : `<label class="later" title="${apkEsc(l.name)} is not finished, so it cannot go into the APK yet${apkEsc(apkWhy(l))}"><input type="checkbox" value="${l.code}" disabled>`
+      + `<span>${apkEsc(l.native)}${l.native !== l.name ? ' <span>' + apkEsc(l.name) + '</span>' : ''}</span><span class="n">${l.have}/${l.whole}</span></label>`;
+  list.innerHTML = [...done, ...apkLangsSeen.filter(l => !apkDone(l))].map(row).join('');
+  $('apkLangsLater').textContent = apkLangsSeen.length && !done.length
+    ? 'No language is finished yet: the APK carries the original text alone.' : '';
 }
+// A language can have every file and still not be finished: a chapter whose
+// verses are missing does not count, and the row says which, since "1188/1189"
+// alone sends nobody to 1 Samuel 13.
+const apkWhy = l => l.hollows ? ` - verses are missing in ${l.hollow.join(', ')}${l.hollows > l.hollow.length ? ' and ' + (l.hollows - l.hollow.length) + ' more' : ''} (scripts/verify.py --lang ${l.code})` : '';
 const apkEsc = x => String(x).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'})[c]);
 $('apkLangList').onchange = e => {
   const c = e.target.value;
@@ -2900,6 +2919,16 @@ async function apkBar(){
     const name = s.apk.split(/[\\/]/).pop(), mins = Math.round((Date.now() / 1000 - (s.finished || 0)) / 60);
     m.textContent = `ready: ${name} · ${(s.size / 1048576).toFixed(1)} MB · ${mins < 1 ? 'just now' : mins < 90 ? mins + ' min ago' : new Date(s.finished * 1000).toLocaleString()}`;
     m.className = 'ok'; m.title = s.apk + (s.chapters ? '\ntranslated chapters: ' + s.chapters : '');
+    // The APK in dist/ is the languages of the day it was made. One finished
+    // or ticked since is in the menu and not in the file, and "ready" said
+    // nothing of it: say which, so the copy handed on is not short of them.
+    const built = (s.chapters || '').split(',').map(x => x.split('=')[0].trim()).filter(Boolean);
+    const lacks = apkPicked().filter(c => !built.includes(c));
+    if (built.length && lacks.length) {
+      const names = lacks.map(c => (apkLangsSeen.find(l => l.code === c) || {}).name || c).join(', ');
+      m.textContent = `out of date, make it again: ${name} has no ${names}`;   // the long part last, where the ellipsis falls
+      m.className = 'err'; m.title = s.apk + '\nhas: ' + built.join(', ') + '\nlacks: ' + lacks.join(', ');
+    }
   } else if (s.state === 'failed') {
     m.textContent = 'failed: ' + (s.error || 'see logs/apk_build.log'); m.className = 'err';
     m.title = (s.error || '') + '\n\nThe whole story is in logs/apk_build.log';

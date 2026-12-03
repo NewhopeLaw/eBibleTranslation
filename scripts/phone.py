@@ -210,8 +210,10 @@ def meaning(lang, q, k=12):
 
 
 def state():
-    """What the preview has: the phone voices, and the languages the model can search."""
-    return {"voice": voice_state(), "meaning": meaning_langs(),
+    """What the preview has: the languages an APK carries, the phone voices,
+    and the languages the model can search."""
+    import finished
+    return {"langs": finished.codes(), "voice": voice_state(), "meaning": meaning_langs(),
             "loaded": "meaning" in _cache}
 
 
