@@ -140,6 +140,8 @@ html.chrome-off header { transform:translateY(-115%); }
 html.chrome-off #tabbar { transform:translateY(115%); }
 header .brand { font-size:calc(15px * var(--ui)); font-style:italic; color:var(--muted);
   margin-right:auto; white-space:nowrap; }
+header .brand a[href] { color:inherit; text-decoration:underline; text-underline-offset:.15em; }
+header .brand a[href]:hover { color:var(--fg); }
 input, select, button.fs { font:calc(14px * var(--ui)) system-ui, sans-serif; padding:.45rem .6rem;
   min-height:44px; border:1px solid var(--edge); border-radius:10px;
   background:var(--card); color:var(--fg); }
@@ -754,7 +756,7 @@ try {
   <button class="ib" id="back" aria-label="Back to what you were looking at" data-ta="Back to what you were looking at" title="Back to what you were looking at (Backspace)" data-tt="Back to what you were looking at (Backspace)" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
   <button id="title" aria-haspopup="dialog" aria-expanded="false" aria-controls="navSheet">
     <span class="main" id="titleMain">eBible</span><span class="sub" id="titleSub"></span></button>
-  <span class="brand">eBible — from the Hebrew, Aramaic &amp; Greek</span>
+  <span class="brand"><a id="home">eBible</a> — from the Hebrew, Aramaic &amp; Greek</span>
   <select id="bookSel" aria-label="Book"></select>
   <select id="tlSel" title="Reading language" data-tt="Reading language" aria-label="Reading language" data-ta="Reading language"></select>
   <span id="hdrSlot"><label class="goto" id="gotoWrap" title="Type a reference — the page follows as you type" data-tt="Type a reference — the page follows as you type"><span data-t="Go to">Go to</span><input id="ref" placeholder="Genesis 2:7"></label><span id="qWrap"><input id="q" placeholder="Search the text…" data-tph="Search the text…" aria-label="Search the text" data-ta="Search the text" type="search"></span></span>
@@ -1030,6 +1032,17 @@ const DOWNLOADS = __DOWNLOADS__;
    opened in the phone's browser with the app's version number on it; the
    page there says whether a newer one exists and offers it. */
 const SITE = __SITE__;
+/* The name in the header is the way to the website, from wherever this copy
+   is being read: a saved file, the PC's dashboard, a tablet in landscape (the
+   app sends a web link out to the browser). On the website itself it goes
+   home to the first page, in the same tab. A copy built without an address
+   keeps the name as plain text. */
+if (SITE) {
+  const a = document.getElementById("home"), here = location.href.startsWith(SITE);
+  a.href = SITE;
+  a.title = here ? "eBible: the first page" : "eBible on the web — opens in the browser";
+  if (!here) { a.target = "_blank"; a.rel = "noopener"; }
+}
 let mode = localStorage.getItem("mode");
 if (mode !== "basic" && mode !== "advanced")
   mode = (localStorage.getItem("view") || localStorage.getItem("tl")) ? "advanced" : "basic";
