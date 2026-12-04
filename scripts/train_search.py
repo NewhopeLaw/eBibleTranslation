@@ -64,7 +64,6 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 import build_encoder as E                                        # noqa: E402
-from books import TARGETS                                        # noqa: E402
 from build_vectors import verses                                 # noqa: E402
 from search_test import TESTS, ranges                            # noqa: E402
 
@@ -162,9 +161,11 @@ def main():
     import torch
     from transformers import AutoModel, AutoTokenizer
 
-    whole = len(list((ROOT / "output" / "en" / "json").glob("*.json")))
-    langs = [c.strip() for c in a.langs.split(",") if c.strip()] or [
-        c for c in TARGETS if len(list((ROOT / "output" / c / "json").glob("*.json"))) >= whole]
+    # Finished as scripts/finished.py counts it, verses against the source,
+    # not by counting chapter files, which takes in a language with a hollow
+    # chapter.
+    import finished
+    langs = [c.strip() for c in a.langs.split(",") if c.strip()] or finished.codes()
     rng = random.Random(11)
     print(f"languages: {', '.join(langs)}")
     data = pairs(langs, rng, 400 if a.tiny else a.cross)

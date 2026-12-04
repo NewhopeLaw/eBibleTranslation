@@ -24,6 +24,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 from books import BOOKS, LANGS, MIXED, TARGETS, chapter_lang, slug, verse_lang
+from finished import whole as whole_chapter
 import readaloud as RA
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -139,6 +140,8 @@ html.chrome-off header { transform:translateY(-115%); }
 html.chrome-off #tabbar { transform:translateY(115%); }
 header .brand { font-size:calc(15px * var(--ui)); font-style:italic; color:var(--muted);
   margin-right:auto; white-space:nowrap; }
+header .brand a[href] { color:inherit; text-decoration:underline; text-underline-offset:.15em; }
+header .brand a[href]:hover { color:var(--fg); }
 input, select, button.fs { font:calc(14px * var(--ui)) system-ui, sans-serif; padding:.45rem .6rem;
   min-height:44px; border:1px solid var(--edge); border-radius:10px;
   background:var(--card); color:var(--fg); }
@@ -608,7 +611,7 @@ p.ov { margin:0 0 .6em; }
    do nothing at all in Chinese, Thai or Korean. */
 [lang="zh"], [lang="ja"] { font-family:Georgia, "Noto Serif CJK SC", "Noto Serif CJK JP", "Source Han Serif", "Yu Mincho", "MS Mincho", "SimSun", "Songti SC", serif; line-height:calc(var(--lh) * 1.134); }
 [lang="th"] { font-family:"Noto Serif Thai", "Leelawadee UI", "Tahoma", sans-serif; line-height:calc(var(--lh) * 1.163); }
-[lang="ksw"] { font-family:"Noto Serif Myanmar", "Noto Sans Myanmar", "Padauk", "Myanmar Text", "Pyidaungsu", sans-serif; line-height:calc(var(--lh) * 1.25); }
+[lang="my"], [lang="ksw"], [lang="shn"] { font-family:"Noto Serif Myanmar", "Noto Sans Myanmar", "Padauk", "Myanmar Text", "Pyidaungsu", sans-serif; line-height:calc(var(--lh) * 1.25); }
 [lang="yue"], [lang="nan"], [lang="hak"] { font-family:Georgia, "Noto Serif CJK TC", "Source Han Serif TC", "PMingLiU", "Microsoft JhengHei", "Songti TC", serif; line-height:calc(var(--lh) * 1.134); }
 [lang="ja-easy"] { font-family:Georgia, "Noto Serif CJK JP", "Source Han Serif", "Yu Mincho", "MS Mincho", serif; line-height:calc(var(--lh) * 1.337); }
 ruby rt { font-size:.55em; color:var(--muted); letter-spacing:0; }
@@ -753,7 +756,7 @@ try {
   <button class="ib" id="back" aria-label="Back to what you were looking at" data-ta="Back to what you were looking at" title="Back to what you were looking at (Backspace)" data-tt="Back to what you were looking at (Backspace)" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
   <button id="title" aria-haspopup="dialog" aria-expanded="false" aria-controls="navSheet">
     <span class="main" id="titleMain">eBible</span><span class="sub" id="titleSub"></span></button>
-  <span class="brand">eBible — from the Hebrew, Aramaic &amp; Greek</span>
+  <span class="brand"><a id="home">eBible</a> — from the Hebrew, Aramaic &amp; Greek</span>
   <select id="bookSel" aria-label="Book"></select>
   <select id="tlSel" title="Reading language" data-tt="Reading language" aria-label="Reading language" data-ta="Reading language"></select>
   <span id="hdrSlot"><label class="goto" id="gotoWrap" title="Type a reference — the page follows as you type" data-tt="Type a reference — the page follows as you type"><span data-t="Go to">Go to</span><input id="ref" placeholder="Genesis 2:7"></label><span id="qWrap"><input id="q" placeholder="Search the text…" data-tph="Search the text…" aria-label="Search the text" data-ta="Search the text" type="search"></span></span>
@@ -895,7 +898,15 @@ const allBooks = Object.keys(ORDER).sort((a,b) => ORDER[a]-ORDER[b]);
 const srcBooks = allBooks.filter(b => DATA[b]);                          // navigable
 const chapterList = book => Object.keys(DATA[book]).map(Number).sort((a,b)=>a-b);
 const trOf = (b, c) => (DATA[b] && DATA[b][c] && DATA[b][c].tr) || {};
-const haveTargets = Object.keys(TARGETS).filter(t => srcBooks.some(b => Object.values(DATA[b]).some(c => c.tr && c.tr[t])));
+const allTargets = Object.keys(TARGETS).filter(t => srcBooks.some(b => Object.values(DATA[b]).some(c => c.tr && c.tr[t])));
+/* The languages on offer. On the PC that is every one with a chapter to its
+   name, finished or not: the chapter list shows what is done. The dashboard's
+   mobile preview narrows it to the ones an APK carries (phonePreview, below),
+   which are the finished ones and no others - the preview used to offer a
+   Vietnamese that stops at Psalms on a "phone" that would never be given it. */
+let PREVIEWLANGS = null, PREVIEWTL = null;
+const carried = t => !PREVIEWLANGS || PREVIEWLANGS.has(t);
+let haveTargets = allTargets;
 const booksWith = t => srcBooks.filter(b => Object.values(DATA[b]).some(c => c.tr && c.tr[t]));
 
 /* ---------- the two languages, and the view (persisted) ----------
@@ -920,8 +931,12 @@ function firstRunLang(list){
 let tl = localStorage.getItem("tl");
 if (!haveTargets.includes(tl)) tl = firstRunLang(haveTargets) || haveTargets[0] || "en";
 /* English is always offered: it is the language the page is written in, and
-   every string that has no translation falls back to it. */
-const haveDisplay = ["en", ...Object.keys(UI).filter(l => l !== "en").sort()];
+   every string that has no translation falls back to it. The rest come in the
+   order the reading languages do, so the two lists in the tray read alike.
+   A language with its books' names and no interface (Burmese) is not one: its
+   names still answer Go to, but its interface would be English throughout. */
+const hasUi = l => l !== "en" && UI[l] && UI[l].ui && Object.keys(UI[l].ui).length > 0;
+const haveDisplay = ["en", ...allTargets.filter(hasUi), ...Object.keys(UI).filter(l => hasUi(l) && !allTargets.includes(l)).sort()];
 let dl = localStorage.getItem("dl");
 if (!haveDisplay.includes(dl)) dl = firstRunLang(haveDisplay) || "en";
 /* The English string is its own key, so a string nobody has translated yet
@@ -960,12 +975,15 @@ function setDl(d){
 function goto(h){ if (location.hash === h) route(); else location.hash = h; }
 /* Choosing a translation while reading the original is asking to read it, so
    the view follows - and is remembered, or the next open was back in Hebrew. */
-function setTl(t){ tl = t; localStorage.setItem("tl", t); $("#tlSel").value = t; if (view === "orig") { view = "tr"; localStorage.setItem("view", view); } route(); rehear(); }
+function setTl(t){ PREVIEWTL = null; tl = t; localStorage.setItem("tl", t); $("#tlSel").value = t; if (view === "orig") { view = "tr"; localStorage.setItem("view", view); } route(); rehear(); }
 const tlSel = $("#tlSel");
-tlSel.innerHTML = haveTargets.map(t => `<option value="${t}">${TARGETS[t].native}</option>`).join("");
-tlSel.value = tl;
+function fillTlSel(){
+  tlSel.innerHTML = haveTargets.map(t => `<option value="${t}">${TARGETS[t].native}</option>`).join("");
+  tlSel.value = tl;
+  tlSel.style.display = haveTargets.length < 2 ? "none" : "";
+}
+fillTlSel();
 tlSel.addEventListener("change", e => setTl(e.target.value));
-if (haveTargets.length < 2) tlSel.style.display = "none";
 
 /* ---------- skins: a set of colour tokens on <html>, remembered, no reload ----------
    The swatch beside each name is drawn from that skin's own paper and accent,
@@ -1014,6 +1032,17 @@ const DOWNLOADS = __DOWNLOADS__;
    opened in the phone's browser with the app's version number on it; the
    page there says whether a newer one exists and offers it. */
 const SITE = __SITE__;
+/* The name in the header is the way to the website, from wherever this copy
+   is being read: a saved file, the PC's dashboard, a tablet in landscape (the
+   app sends a web link out to the browser). On the website itself it goes
+   home to the first page, in the same tab. A copy built without an address
+   keeps the name as plain text. */
+if (SITE) {
+  const a = document.getElementById("home"), here = location.href.startsWith(SITE);
+  a.href = SITE;
+  a.title = here ? "eBible: the first page" : "eBible on the web — opens in the browser";
+  if (!here) { a.target = "_blank"; a.rel = "noopener"; }
+}
 let mode = localStorage.getItem("mode");
 if (mode !== "basic" && mode !== "advanced")
   mode = (localStorage.getItem("view") || localStorage.getItem("tl")) ? "advanced" : "basic";
@@ -1744,7 +1773,7 @@ function renderChapter(book, ch, highlightVerse) {
   navRender(book);
   if (!chData) { main.innerHTML = `<p class="empty">${disp(book)} ${ch} is not in the source texts.</p>`; return; }
   const trs = chData.tr || {};
-  const avail = Object.keys(TARGETS).filter(t => trs[t]);
+  const avail = Object.keys(TARGETS).filter(t => trs[t] && carried(t));
   const shown = trs[tl] ? tl : avail[0];              // fall back to any translation this chapter has
   const tr = !!shown;
   const chs = chapterList(book);
@@ -2054,6 +2083,10 @@ async function diagnostics(){
                 ["Search by meaning, model", window.AndroidApp && AndroidApp.meaningState
                     ? `${modelLangs().join(", ") || "no languages"} · ${AndroidApp.meaningState()}${MODELWHY ? " · last error: " + MODELWHY : ""}`
                     : "not in this copy (the app carries it; a browser uses the table)"],
+                ["Voices made for this Bible", Object.keys(PHONEVOICE).length
+                    ? Object.keys(PHONEVOICE).join(", ") + " · " + (PHONEGEN ? "run by the app: " + PHONE.voiceState()
+                        : GENOK ? "run by the page" : "cannot run here (opened from a file)")
+                    : "none in this copy"],
                 ["Study layers", READER_ONLY ? "not in this build (the reader alone)"
                     : `${Object.keys(typeof MORPH === "undefined" ? {} : MORPH).length} books of word tags loaded`],
                 ["Settings storage", store], ["Browser", navigator.userAgent]];
@@ -2851,7 +2884,7 @@ function verseContent(r){                                // what is actually on 
   // the chosen language has not reached is shown in whatever language it has
   // (renderChapter), and what is copied or read out must be that, in that
   // language, not the Hebrew behind it.
-  const trs = d.tr || {}, lang = trs[tl] ? tl : Object.keys(TARGETS).find(t => trs[t]);
+  const trs = d.tr || {}, lang = trs[tl] ? tl : Object.keys(TARGETS).find(t => trs[t] && carried(t));
   const tr = lang && trs[lang];
   // Whatever is on the screen is what is copied and read aloud: in the views
   // that show only the originals, the translation is not there to be quoted.
@@ -2939,8 +2972,12 @@ const recCount = lang => Object.keys(RECORDED[lang] || {}).length;
    second or so a verse on one thread. A verse made this way is handed to the
    player as a recording would be (recUrl), so a reading goes on from verse to
    verse in the same way, the next made while this one plays. Not from a file:
-   a browser will not fetch the model or the runtime there. */
-const GENOK = /^https?:$/.test(location.protocol) && typeof WebAssembly === "object";
+   a browser will not fetch the model or the runtime there. The APK is a file,
+   so there the app runs the model instead (OwnVoice.java), with the ONNX Runtime
+   it carries for search: the page reads a verse's numbers as here and hands
+   them over, and gets back the WAV it would have made (phoneWav). */
+const PHONEGEN = !!(PHONE && PHONE.voiceVerse);
+const GENOK = PHONEGEN || (/^https?:$/.test(location.protocol) && typeof WebAssembly === "object");
 const GENSESS = {};
 window.VOICEIDS = window.VOICEIDS || {};
 function genFor(lang, r){
@@ -2967,6 +3004,7 @@ async function genWav(src){                               // "gen:nan:Genesis:1:
   if (!VOICEIDS[key]) await loadJs(`voice/${lang}/${book}.js`);
   const row = ((VOICEIDS[key] || {})[ch] || []).find(x => x[0] === +v);
   if (!row) throw new Error("this verse has no spoken form");
+  if (PHONEGEN) return phoneWav(lang, row[1], pv);
   const s = await genSession(lang), parts = [];
   for (const [b64, pause] of row[1]) {
     // the ids come a byte each, without the blank the model reads between every two
@@ -2980,6 +3018,30 @@ async function genWav(src){                               // "gen:nan:Genesis:1:
   }
   return URL.createObjectURL(wavBlob(parts, pv.sr));
 }
+/* The app's half (MainActivity.voiceVerse): each piece's numbers as plain
+   digits, the pieces split by ';', and the pauses after them; the answer comes
+   back by number to voiceMade, as search's does to meaningDone. */
+const PHONEWAITS = {};
+let PHONEWAVSEQ = 0;
+function phoneWav(lang, pieces, pv){
+  const ids = pieces.map(([b64]) => Array.from(atob(b64), c => c.charCodeAt(0)).join(",")).join(";");
+  const pauses = pieces.map(([, pause]) => pause).join(",");
+  return new Promise((ok, no) => {
+    const n = ++PHONEWAVSEQ;
+    PHONEWAITS[n] = {ok, no};
+    try { PHONE.voiceVerse(n, lang, ids, pauses, pv.blank, pv.scales.join(","), pv.sr); }
+    catch (e) { delete PHONEWAITS[n]; no(e); }
+  });
+}
+window.voiceMade = function(n, b64, why){
+  const w = PHONEWAITS[n];
+  if (!w) return;
+  delete PHONEWAITS[n];
+  if (!b64) { w.no(new Error(why || "the app could not read it")); return; }
+  const raw = atob(b64), bytes = new Uint8Array(raw.length);
+  for (let i = 0; i < raw.length; i++) bytes[i] = raw.charCodeAt(i);
+  w.ok(URL.createObjectURL(new Blob([bytes], {type: "audio/wav"})));
+};
 function wavBlob(parts, sr){                              // 16-bit mono, brought up to 0.9 of full scale as the PC's are
   const n = parts.reduce((k, p) => k + p.length, 0);
   let peak = 1e-9;
@@ -3004,7 +3066,12 @@ function wavBlob(parts, sr){                              // 16-bit mono, brough
    the APK carries, through a stand-in for the app's bridge, so the page's side
    of it can be tried and its errors seen here; and the PC's question to the big
    model is not offered. The device's own voices still read the other languages,
-   as a phone's do. Only the dashboard, serving the page at /reader, calls this. */
+   as a phone's do. And the languages are the APK's: the finished ones, by the
+   same count the APK is built on (scripts/finished.py, through /phone), so a
+   language still being translated is on the PC's list and not on this one. A
+   reader who was in such a language is moved to one the phone has, and put
+   back on leaving unless they chose another meanwhile. Only the dashboard,
+   serving the page at /reader, calls this. */
 function previewVoice(lang, r){
   const here = genFor(lang, r);                           // as the website does it, when the voices are beside the page
   if (here) return here;
@@ -3029,10 +3096,16 @@ if (ASKHERE) window.phonePreview = async on => {
     catch (e) { PREVIEWINFO = {}; }
   }
   PREVIEW = on;
+  PREVIEWLANGS = on && Array.isArray(PREVIEWINFO.langs) ? new Set(PREVIEWINFO.langs) : null;
+  haveTargets = allTargets.filter(carried);
+  if (on && haveTargets.length && !haveTargets.includes(tl)) { PREVIEWTL = tl; tl = firstRunLang(haveTargets) || haveTargets[0]; }
+  else if (!on && PREVIEWTL) { tl = PREVIEWTL; PREVIEWTL = null; }
+  fillTlSel();
   if (!PHONE) window.AndroidApp = on ? PREVIEWBRIDGE : undefined;   // read by modelLangs and askModel as they go
   MODELREADY = false; MODELWHY = "";
   document.documentElement.classList.toggle("phonepreview", on);
   if (!vbar.hidden) drawVbar();
+  route();                                                          // the chapter again, in a language this copy has
   redrawSheet();                                                    // the display tray says what can be heard
   if (SR) search(SR.q);                                             // a search on the page is asked again, as the phone asks it
 };
@@ -3442,7 +3515,7 @@ const row = (attrs, name, note, on) => `<button type="button" ${attrs} class="${
 function dlRows(){
   /* Every language is offered under its own name, because a reader looking for
      it does not know what it is called in the language on the screen. */
-  return haveDisplay.map(d => row(`data-dl="${d}"`, esc((TARGETS[d] || {}).native || d),
+  return haveDisplay.filter(d => d === "en" || d === dl || carried(d)).map(d => row(`data-dl="${d}"`, esc((TARGETS[d] || {}).native || d),
                                   esc((TARGETS[d] || {}).name || d), d === dl)).join("");
 }
 function langRows(){
@@ -3539,7 +3612,7 @@ function drawTools(){
   const cur = location.hash.slice(1).split("/"), book = cur[0], ch = cur[1];
   const d = DATA[book] && DATA[book][ch];
   const src = d && d.src, lxx = src && src._lxx, trs = (d && d.tr) || {};
-  const avail = Object.keys(TARGETS).filter(t => trs[t]);
+  const avail = Object.keys(TARGETS).filter(t => trs[t] && carried(t));
   const L = src ? LANGS[d.lang || "hbo"] : null;
   const B = (act, label, note, on, off) =>
     `<button type="button" data-act="${act}" aria-pressed="${!!on}"${off ? " disabled" : ""}>${esc(label)}<small>${esc(note)}</small></button>`;
@@ -3890,7 +3963,11 @@ function drawSettings(){
       <button type="button" data-pair="0" aria-pressed="${view !== "pair"}">${esc(TARGETS[tl].native)}</button>
       <button type="button" data-pair="1" aria-pressed="${view === "pair"}">${esc(TARGETS[tl].native)} · English</button></div>
     <p class="hint">${esc(t('For two readers of one page: every verse with the English beside it, and the search answered in either language. A verse found through the English opens this way.'))}</p>`;
-  h += `<div class="shead">${esc(t("Read aloud"))}</div><p class="hint">${PHONE
+  h += `<div class="shead">${esc(t("Read aloud"))}</div><p class="hint">${PHONEGEN && PHONEVOICE[tl]
+      ? esc(`${langName(tl)} is read by a voice made for this Bible, as no phone has one: taught from recordings made for it, `
+            + `and carried in this app. Tap a verse and choose Listen; the first takes a few seconds while the voice loads. `
+            + `${PHONEVOICE[tl].credit}.`)
+      : PHONE
       ? esc(t("Tap a verse and choose Listen. The voices are the phone's own, so whichever languages it has installed are the ones it can read; Hebrew and Greek are read with modern voices."))
       : PREVIEW && previewVoice(tl, {book: "John", ch: 1, v: 1})
       ? esc(`Phone preview: ${langName(tl)} is read by the phone's own voice, taught from the recordings and run here as a phone runs it (exported ${new Date(PREVIEWINFO.voice[tl].made * 1000).toLocaleString([], {month: "short", day: "numeric", hour: "2-digit", minute: "2-digit"})}). Tap a verse and choose Listen.`)
@@ -4821,8 +4898,10 @@ def main():
             # echoed the prompt back - still leaves a file behind, and counting
             # files once let a Chinese Bible with no Psalm 119 in it call
             # itself complete. The source is the authority on what is missing.
+            # The rule itself is in finished.py, which the dashboard asks too,
+            # so its APK menu and mobile preview offer what this carries.
             want = {v for v in (entry["src"] or {}) if not v.startswith("_")}
-            if want and want - set(d["verses"]):
+            if not whole_chapter(want, d["verses"]):
                 short.setdefault(code, []).append(f"{d['book']} {ch}")
             else:
                 counts[code] = counts.get(code, 0) + 1
@@ -4882,7 +4961,8 @@ def main():
             recorded[code] = {k: v for k, v in got.items()
                               if (audio / code / f"{k.split('|')[0]}_{int(k.split('|')[1]):02d}.ogg").exists()}
     # The phone voices are counted the same way, where the page is served from:
-    # the APK's staging folder has none, and the APK reads aloud with its own.
+    # site/voice/ for the website, and the APK's staging folder, where
+    # build_apk.py puts the same files for the app to run itself.
     voices = audio.parent / "voice" / "voices.json"
     phonevoice = {c: v for c, v in json.loads(voices.read_text(encoding="utf-8")).items() if c in targets} \
         if voices.exists() else {}

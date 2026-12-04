@@ -22,6 +22,15 @@ and 78 MB installed. It freezes those layers as they stand: the jobs still
 running (themes, the lexicon, the lexemes) will be partial in an APK built
 today.
 
+Both carry, too, the voices that read Taiwanese and Hakka aloud, for a
+language the APK carries: no phone has a voice for either. They are the
+students taught from the recordings the PC plays (scripts/taiwanese_student.py,
+scripts/hakka_student.py), as scripts/build_voices.py makes them for the
+website - a 16 MB model and 6 MB of verse numbers each, which adds about 18 MB
+to the APK a language - and the app runs them with the ONNX Runtime it already
+has for search (OwnVoice.java). The Hakka voice was taught from recordings under
+CC BY-NC 4.0, so an APK that carries it may be given away and not sold.
+
 Both are built with --complete-only, so they carry a language only once the
 whole Bible has been translated into it. Nobody reading on a phone can tell
 which books are missing, and a translation still being written should not be
@@ -31,7 +40,8 @@ one congregation need not carry every language the project has - and naming
 one that is not finished stops the build rather than leave it out unseen.
 --no-meaning leaves out search by meaning - the model, its verses, the table
 and ONNX Runtime - for a phone with little room or a plan that counts every
-megabyte; word search still works. An
+megabyte; word search still works. A copy that carries the Taiwanese or Hakka
+voice keeps the runtime, which reads them aloud. An
 APK of chosen languages is named after them, so it does not overwrite the
 one that carries them all.
 
@@ -291,6 +301,18 @@ def stage_page(full: bool, langs_wanted: list[str], meaning: bool = True):
     stage = STAGE[full]
     state(step="building the " + ("full" if full else "reader") + " page")
     shutil.rmtree(stage, ignore_errors=True)
+    # The voices that read Taiwanese and Hakka aloud go in before the page is
+    # built, because build_site.py offers a voice only where it finds one beside
+    # the page. Each is the student's model and its verses' numbers, as
+    # scripts/build_voices.py makes them for the website; the website's ONNX
+    # Runtime (voice/ort/) stays behind, as the app runs them with its own.
+    voice = ROOT / "site" / "voice"
+    voices = json.loads((voice / "voices.json").read_text(encoding="utf-8")) if (voice / "voices.json").exists() else {}
+    voices = {c: v for c, v in voices.items() if (voice / c / "student.onnx").exists()}
+    for c in voices:
+        shutil.copytree(voice / c, stage / "voice" / c)
+    if voices:
+        (stage / "voice" / "voices.json").write_text(json.dumps(voices, ensure_ascii=False, indent=1), encoding="utf-8")
     # --complete-only: an APK is something someone reads on a bus, with no way
     # to know which books are missing, so it carries only the languages the
     # whole Bible has been translated into.
@@ -311,6 +333,28 @@ def stage_page(full: bool, langs_wanted: list[str], meaning: bool = True):
     m = re.search(r"translated chapters: ([^;]+);", r.stdout)
     chapters = m.group(1) if m else ""
     langs = [p.split("=")[0].strip() for p in chapters.split(",") if "=" in p]
+    # What the page carries is checked against the list everything else reads
+    # (scripts/finished.py): the dashboard's language menu and its mobile
+    # preview offer exactly those, and an APK that differed from them would be
+    # the one place a reader could find it out. With no language named the two
+    # must be the same list; with some named, each must be on it.
+    import finished
+    done = finished.codes()
+    if (not langs_wanted and langs != done) or [c for c in langs if c not in done]:
+        fail(f"the page carries {', '.join(langs) or 'no language'}, but the finished languages are "
+             f"{', '.join(done) or 'none'} (python scripts/finished.py says why) - "
+             "build_site.py and finished.py no longer count alike")
+    # A voice for a language the page does not carry is sixteen megabytes
+    # nothing can open.
+    for c in [c for c in voices if c not in langs]:
+        shutil.rmtree(stage / "voice" / c)
+        del voices[c]
+    if voices:
+        (stage / "voice" / "voices.json").write_text(json.dumps(voices, ensure_ascii=False, indent=1), encoding="utf-8")
+        mb = sum(f.stat().st_size for f in (stage / "voice").rglob("*") if f.is_file()) >> 20
+        say(f"read aloud by the app's own voices for {', '.join(voices)} ({mb} MB)")
+    else:
+        shutil.rmtree(stage / "voice", ignore_errors=True)
     morph = ROOT / "site" / "morph"
     # Search by meaning comes in two kinds. Where scripts/build_encoder.py has
     # been run, the app carries the model and the verses it measures against
@@ -343,6 +387,11 @@ def stage_page(full: bool, langs_wanted: list[str], meaning: bool = True):
                 return code in ("hbo", "grc") or code in langs
         return True
     files = [f for f in files if wanted(f)]
+    # A language on the phone with no index is one the reader can open and
+    # cannot search: the box is there and answers nothing.
+    unindexed = [c for c in langs if not (morph / f"idx_{c}.js").exists()]
+    if unindexed:
+        fail(f"no search index for {', '.join(unindexed)} - run scripts/build_index.py, then build again")
     if modelled:
         (stage / "model").mkdir()
         # The passages: the English descriptions, and each carried language's
@@ -390,7 +439,11 @@ def build(tc: dict, chapters: str, full: bool, langs_wanted: list[str], meaning:
            "GRADLE_USER_HOME": str(gradle_home)}
     cmd = [tc["gradle"], "-p", str(ANDROID), task, "--no-daemon", "--console=plain",
            f"-PappAssets={STAGE[full].as_posix()}", f"-PversionCode={vcode}", f"-PversionName={vname}"]
-    if not meaning:
+    # Without search by meaning the runtime has nothing to run - unless the APK
+    # reads Taiwanese or Hakka aloud, whose voices it runs too. A copy picked
+    # without search by meaning should not lose its reading aloud as well, so
+    # the runtime stays wherever a voice went in.
+    if not meaning and not (STAGE[full] / "voice").exists():
         cmd.append("-PnoMeaning=true")
     # A debug build packages incrementally: it rewrites the last APK in place,
     # and an asset taken out since leaves its space behind in the file. One

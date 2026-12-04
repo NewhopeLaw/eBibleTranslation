@@ -8,7 +8,8 @@ all: the whole Bible in Opus comes to about 1.5 GB, far too much for the APK.
 The decision is to keep the full recordings for the PC and give the phone a
 voice model. This is the question of whether the recorded voice can be taught
 to a model small enough for a mid-range Android phone, and a trial of it.
-Nothing here is in the APK yet.
+Since 2026-12-02 the APK carries the student (`build_apk.py` stages
+`site/voice/nan/`, and the app runs it itself: `OwnVoice.java`).
 
 ## Where it stands
 
@@ -39,12 +40,11 @@ BY-SA 4.0 with the credit. That puts no condition on the app. ShareAlike
 reaches only the voice file, which may sit in an APK beside code under any
 licence, the way the reader already carries CC BY-SA study layers.
 
-**What it needs.** The APK carries no recordings today (`build_apk.py`
-stages the page without `audio/`, so the phone says it has no Taiwanese
-voice), and the recordings stay on the PC. The student would be the first
-thing from SuíSiann to leave this machine. Nothing in `LEGAL.md`, the reader
-or the app credits SuíSiann yet, so the APK that carries the student needs a
-line such as:
+**The credit.** The APK carries no recordings (`build_apk.py` stages the
+page without `audio/`), and the recordings stay on the PC; the student is the
+first thing from SuíSiann to leave this machine. `LEGAL.md` credits it
+(sections 5 and 7), and the reader shows its short form where it offers the
+voice:
 
 > Taiwanese voice: trained on the SuíSiann Dataset (台灣媠聲), read by
 > 王秀容, © 意傳科技, CC BY-SA 4.0 (suisiann-dataset.ithuan.tw); via

@@ -63,6 +63,11 @@ a file behind, and counting files let a Chinese Bible with no Psalm 119 in it
 call itself complete and ship in an APK. `build_site.py --complete-only` now
 counts verses against the source, and says which chapters are hollow.
 
+That count is `scripts/finished.py`, and everything that shows a phone's
+languages asks it: the APK build, the dashboard's language menu beside Make
+Android APK, and its mobile preview. Do not work out "finished" anywhere else;
+`build_apk.py` stops if the page it staged and that list differ.
+
 ## House style
 
 Comments and commit messages explain *why*, in plain prose, the way the existing
