@@ -226,7 +226,15 @@ def worker(book, chapters, all_books, force, lang):
     the run."""
     T.on_token, T.on_event = on_token, on_event
     langs = list(TARGETS) if lang == "all" else [lang]
+    if lang == "all":
+        # As translate.py's own --lang all does: a target with an "mt" code is
+        # written by mt_translate.py from the English and has no chat-model
+        # prompt (Sgaw Karen has none at all, and asking for its prompt killed
+        # the whole run before a chapter was written), and a language still on
+        # trial has no model chosen for it yet.
+        langs = [lg for lg in langs if not TARGETS[lg].get("mt") and not TARGETS[lg].get("trial")]
     systems = {}
+    final = "error"                              # what the dashboard shows if setup dies outright
     try:
         for lg in langs:
             systems[lg] = T.build_system_prompt(lg)
@@ -257,8 +265,8 @@ def worker(book, chapters, all_books, force, lang):
         final = "finished"
     except StopRun:
         final = "stopped"
-    except Exception as e:                       # noqa: BLE001 — only setup failures land here
-        final = "error"
+    except (Exception, SystemExit) as e:         # noqa: BLE001 — only setup failures land here;
+        final = "error"                          # build_system_prompt reports missing files by SystemExit
         with LOCK:
             STATE["error"] = f"{type(e).__name__}: {e}"
         print(f"run error: {e!r}", file=sys.stderr)

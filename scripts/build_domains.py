@@ -87,18 +87,58 @@ def call(system, user):
     return json.loads(resp.get("message", {}).get("content", "{}"))
 
 
+def load_ours():
+    """Our own lexicon (build_lexicon.py), by tag."""
+    ours = {}
+    f = DIR / "entries.jsonl"
+    if f.exists():
+        for line in f.read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                e = json.loads(line)
+                ours[e["tag"]] = e
+    return ours
+
+
+def describe(tag, brief, ours):
+    """(headword, transliteration, gloss) for the prompt and the packed list,
+    or None when nothing says what the word is. lex.js comes first; a lexeme it
+    has no entry for (a few dozen of the concordance's sub-sense tags) is
+    described from our own lexicon instead. Selecting only lex.js tags while
+    counting every concordance tag left the fields stuck at 99.8% with
+    nothing to do."""
+    if tag in brief:
+        e = brief[tag]
+        return e[0], e[1], e[3]
+    o = ours.get(tag)
+    if o and o.get("gloss"):
+        return o.get("headword") or "", "", o["gloss"]
+    return None
+
+
+def sortable(min_count=1):
+    """Every concordance tag the model can be told about, most frequent first.
+    The job's progress counts these: a tag nothing describes (and the empty
+    tag of untagged words) cannot be sorted and is not owed."""
+    brief = load_js(MORPH / "lex.js", "LEX")
+    conc = load_js(MORPH / "conc.js", "CONC")
+    ours = load_ours()
+    return [t for t, refs in sorted(conc.items(), key=lambda kv: -len(kv[1]))
+            if t and len(refs) >= min_count and describe(t, brief, ours)], brief, ours
+
+
 def pack():
     by_dom, by_tag = defaultdict(list), {}
     brief = load_js(MORPH / "lex.js", "LEX")
+    ours = load_ours()
     if OUT.exists():
         for line in OUT.read_text(encoding="utf-8").splitlines():
             if not line.strip():
                 continue
             r = json.loads(line)
             by_tag[r["tag"]] = r["domains"]
-            e = brief.get(r["tag"]) or ["", "", "", ""]
+            e = describe(r["tag"], brief, ours) or ("", "", "")
             for d in r["domains"]:
-                by_dom[d].append([r["tag"], e[0], e[3]])
+                by_dom[d].append([r["tag"], e[0], e[2]])
     for d in by_dom:
         by_dom[d].sort(key=lambda x: x[1])
     body = ("DOMAINS=" + json.dumps(by_dom, ensure_ascii=False, separators=(",", ":")) + ";\n"
@@ -120,22 +160,13 @@ def main():
     if a.pack:
         pack()
         return
-    brief = load_js(MORPH / "lex.js", "LEX")
-    conc = load_js(MORPH / "conc.js", "CONC")
-    ours = {}
-    f = DIR / "entries.jsonl"
-    if f.exists():
-        for line in f.read_text(encoding="utf-8").splitlines():
-            if line.strip():
-                e = json.loads(line)
-                ours[e["tag"]] = e
+    tags, brief, ours = sortable(a.min_count)
     done = set()
     if OUT.exists():
         for line in OUT.read_text(encoding="utf-8").splitlines():
             if line.strip():
                 done.add(json.loads(line)["tag"])
-    todo = [t for t, refs in sorted(conc.items(), key=lambda kv: -len(kv[1]))
-            if len(refs) >= a.min_count and t not in done and t in brief]
+    todo = [t for t in tags if t not in done]
     if a.limit:
         todo = todo[:a.limit]
     system = SYSTEM.replace("{TAXONOMY}", "\n".join("- " + d for d in TAXONOMY))
@@ -147,10 +178,10 @@ def main():
             chunk = todo[start:start + a.batch]
             lines = []
             for i, tag in enumerate(chunk, 1):
-                e = brief[tag]
+                word, translit, gloss = describe(tag, brief, ours)
                 senses = ours.get(tag, {}).get("senses") or []
                 extra = ("; senses: " + ", ".join(s.get("sense", "") for s in senses[:4])) if senses else ""
-                lines.append(f"{i}. {e[0]} ({e[1]}) — {e[3]}{extra}")
+                lines.append(f"{i}. {word}" + (f" ({translit})" if translit else "") + f" — {gloss}{extra}")
             try:
                 got = call(system, "\n".join(lines) + "\n\nAssign each.")
                 assign = got.get("assign") or {}
