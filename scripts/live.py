@@ -822,7 +822,9 @@ def supervise():
     while not STOP.is_set():
         try:
             table = None
-            keep_awake(bool(WANTED))
+            # A translation run counts too: an all-languages run is days long,
+            # and sleep would stop it as surely as it stopped the voice.
+            keep_awake(bool(WANTED) or STATE["running"])
             for job in sorted(WANTED):
                 m = MON.setdefault(job, {"restarts": [], "next": None})
                 if worker_running(job):
