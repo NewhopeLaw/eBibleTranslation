@@ -539,7 +539,7 @@ public class MainActivity extends ComponentActivity {
                 boolean model = false;
                 for (String f : files) {
                     if (f.equals("encoder.onnx")) model = true;
-                    else if (f.startsWith("vecm_") && f.endsWith(".bin"))
+                    else if (f.startsWith("vecm_") && f.endsWith(".bin") && !f.startsWith("vecm_stories"))   // the stories' own vectors are not a language
                         out.append(out.length() > 0 ? "," : "").append(f, 5, f.length() - 4);
                 }
                 return model ? out.toString() : "";
@@ -832,7 +832,17 @@ public class MainActivity extends ComponentActivity {
         }
 
         void say(String text, String lang, float rate, float pitch, String wanted, int id) {
-            if (text == null || text.isEmpty()) return;
+            if (text == null || text.trim().isEmpty()) {
+                // Nothing to say is still an answer the page is waiting for: left
+                // without one, its button went on offering to stop a reading
+                // that had never begun.
+                final int none = id;
+                runOnUiThread(() -> {
+                    if (web != null)
+                        web.evaluateJavascript("if(typeof window.speechDone==='function')speechDone(" + none + ",false)", null);
+                });
+                return;
+            }
             if (!ready) { pendingText = text; pendingLang = lang; pendingRate = rate; pendingPitch = pitch;
                           pendingVoice = wanted; pendingId = id; return; }
             Voice v = pick(lang, wanted);
@@ -892,7 +902,11 @@ public class MainActivity extends ComponentActivity {
                 // over before speak() has returned.
                 String name = "ebible" + run + "-" + spoken;
                 if (end >= text.length()) lastPiece = name;
-                tts.speak(piece, spoken == 0 ? TextToSpeech.QUEUE_FLUSH : TextToSpeech.QUEUE_ADD, null, name);
+                int took = tts.speak(piece, spoken == 0 ? TextToSpeech.QUEUE_FLUSH : TextToSpeech.QUEUE_ADD, null, name);
+                // An engine that has lost its service refuses the piece and calls
+                // nothing back; the page would wait on a reading that is not
+                // happening. It is told at once.
+                if (took != TextToSpeech.SUCCESS) { report(name, false); return; }
                 spoken++;
             }
             if (spoken == 0) tts.stop();       // nothing but spaces: at least stop what was already going
@@ -900,7 +914,15 @@ public class MainActivity extends ComponentActivity {
 
         void stop() {
             root.removeCallbacks(finish);
-            if (ready) tts.stop();             // the listener's onStop tells the page
+            // The engine's onStop tells the page - unless the last piece had
+            // already ended and only the quiet after it was being waited out.
+            // Then nothing is speaking, no onStop comes, and the check that
+            // would have reported has just been cancelled above: the app put
+            // in the background at that moment left the page showing Stop.
+            boolean ended = doneSeen && !reported;
+            String last = lastPiece;
+            if (ready) tts.stop();
+            if (ended && last != null) report(last, false);
         }
 
         void shutdown() {

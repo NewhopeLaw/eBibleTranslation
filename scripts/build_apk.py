@@ -346,6 +346,20 @@ def stage_page(full: bool, langs_wanted: list[str], meaning: bool = True):
                 return code in ("hbo", "grc", "topics") or code in langs
         return True
     files = [f for f in files if wanted(f)]
+    # A language carried without its search index still opens and reads, and
+    # its search then looks through two hundred verses and stops: a fault
+    # nobody sees until a reader cannot find John 3:16. The build stops instead.
+    # The indexes are not kept in git, so a fresh checkout has none: they are
+    # made here, once, rather than the build failing for want of a command.
+    def lacking():
+        return [f"idx_{c}.js" for c in [*langs, "topics"] if not (morph / f"idx_{c}.js").is_file()]
+    if lacking():
+        say("no search index for " + ", ".join(lacking()) + " - building the indexes first")
+        subprocess.run([sys.executable, str(ROOT / "scripts" / "build_index.py")], cwd=ROOT)
+        if lacking():
+            fail("the search index is missing for what this APK carries: " + ", ".join(lacking())
+                 + " - python scripts/build_index.py did not make it")
+        files = sorted(set(files) | {morph / f"idx_{c}.js" for c in [*langs, "topics"]})
     if modelled:
         (stage / "model").mkdir()
         # The passages: the English descriptions, and each carried language's
