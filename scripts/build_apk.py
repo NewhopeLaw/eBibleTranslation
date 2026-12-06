@@ -340,7 +340,10 @@ def stage_page(full: bool, langs_wanted: list[str], meaning: bool = True):
                 code = f.name[len(prefix):-3]
                 if prefix == "vec_" and code in modelled:
                     return False
-                return code in ("hbo", "grc") or code in langs
+                # "topics" is no language: it is what each verse is about, which
+                # the search reads for every language. Left out, the app's
+                # search never showed its "Verses about this".
+                return code in ("hbo", "grc", "topics") or code in langs
         return True
     files = [f for f in files if wanted(f)]
     if modelled:
@@ -372,12 +375,22 @@ def stage_page(full: bool, langs_wanted: list[str], meaning: bool = True):
 def build(tc: dict, chapters: str, full: bool, langs_wanted: list[str], meaning: bool = True):
     signed = tc["signed"]
     task = "assembleRelease" if signed else "assembleDebug"
-    now = dt.datetime.now()
+    # UTC, not the clock on the wall: the page reads the number back as UTC,
+    # and a PC eight hours behind it made APKs that would not install over one
+    # the website had built the same afternoon.
+    now = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None)
     # Minutes since the start of 2026: always rising, so every APK installs over
     # the one before it, and far below Android's two-billion ceiling.
     # A phone refuses to install an APK whose number is lower than the one it
     # has, so a clock set before 2026 must not produce a negative or tiny one.
     vcode = max(1, int((now - dt.datetime(2026, 1, 1)).total_seconds() // 60))
+    # A set of APKs published together shares one number (release_apks.py
+    # passes it). Each used to take its own as it was built, minutes apart:
+    # whoever installed any but the last was told at once that a newer one was
+    # out, and moving to a copy built earlier in the same run was a downgrade
+    # the phone refused.
+    if os.environ.get("EBIBLE_VERSION_CODE", "").isdigit():
+        vcode = max(1, int(os.environ["EBIBLE_VERSION_CODE"]))
     vname = f"1.0.{now:%Y%m%d}"
     (ANDROID / "local.properties").write_text(f"sdk.dir={tc['sdk'].replace(chr(92), '/')}\n", encoding="utf-8")
     # Gradle keeps the libraries it downloads in a home of its own, which is

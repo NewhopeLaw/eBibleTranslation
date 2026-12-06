@@ -1,10 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
 
     <!-- No permissions at all, and INTERNET least of any: the whole Bible and
          its apparatus are in the APK, nothing is fetched and nothing is
          reported back. The absence of this line is the app's privacy policy in
          the only form a phone can check. -->
+
+    <!-- A library can ask for permissions on the app's behalf, and ONNX
+         Runtime, which runs the search model, does: its manifest asks for the
+         network and registers a provider that starts its telemetry when the
+         app starts. Merged in, they made the paragraph above untrue of the APK
+         a reader installs. They are struck out here, by name, so the app asks
+         for nothing whatever a library brings. -->
+    <uses-permission android:name="android.permission.INTERNET" tools:node="remove" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" tools:node="remove" />
+
+    <!-- An app built for Android 11 or later sees only the other apps it
+         names, and the phone's voice is another app: without this, Listen
+         can find no engine on some phones and is quietly not offered. -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.TTS_SERVICE" />
+        </intent>
+    </queries>
 
     <application
         android:label="@string/app_name"
@@ -15,6 +34,11 @@
         android:hardwareAccelerated="true"
         android:supportsRtl="true"
         android:theme="@style/Theme.EBible.Splash">
+
+        <provider
+            android:name="ai.onnxruntime.TelemetryInitializer"
+            android:authorities="${applicationId}.onnxruntime_telemetry_initializer"
+            tools:node="remove" />
 
         <activity
             android:name=".MainActivity"

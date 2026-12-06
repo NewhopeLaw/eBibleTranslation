@@ -114,9 +114,15 @@ public class MainActivity extends ComponentActivity {
     private boolean painted;           // the splash waits on this
     @Nullable private Integer barColour;                          // what the bars were last given
     @Nullable private volatile Speech speech;                     // the phone's voice, started when first asked for
-    @Nullable private Meaning meaning;                            // search by meaning, built the first time it is asked
-    @Nullable private String meaningFailed;                       // why it could not be, once that is known
-    @Nullable private ExecutorService meaningWork;                // one question at a time, off every thread the page waits on
+    /* Search by meaning belongs to the process, not to one screen of it. The
+       loaded model is forty megabytes of native memory that nothing frees by
+       itself, and the activity is made again whenever the reader backs out and
+       returns: held by the activity, each return loaded another and left the
+       last behind. */
+    @Nullable private static Meaning meaning;                     // built the first time it is asked
+    @Nullable private static volatile String meaningFailed;       // why it could not be, once that is known
+    @Nullable private static ExecutorService meaningWork;         // one question at a time, off every thread the page waits on
+    private static volatile int meaningLatest;                    // the newest question's number; older ones are not worth answering
     private long leaveAskedAt;                                    // when back was last pressed with nowhere to go
     private final Runnable recheckBars = this::matchBarsToPage;
 
@@ -555,9 +561,14 @@ public class MainActivity extends ComponentActivity {
          */
         @JavascriptInterface
         public void meaning(int seq, String lang, String question) {
+            meaningLatest = seq;
             meaningWorker().execute(() -> {
                 String hits = "null", why = "";
                 try {
+                    // A reader still typing asks at every pause. The questions
+                    // wait in line, and the answer that matters is the last:
+                    // one already overtaken is told so without running the model.
+                    if (seq != meaningLatest) throw new IllegalStateException("overtaken by a later question");
                     double[][] near = meaningModel().nearest(lang, question, 60);
                     StringBuilder b = new StringBuilder("[");
                     for (double[] h : near)
@@ -582,7 +593,7 @@ public class MainActivity extends ComponentActivity {
         }
     }
 
-    private synchronized ExecutorService meaningWorker() {
+    private static synchronized ExecutorService meaningWorker() {
         if (meaningWork == null) meaningWork = Executors.newSingleThreadExecutor();
         return meaningWork;
     }
@@ -592,9 +603,15 @@ public class MainActivity extends ComponentActivity {
      * time, because ONNX Runtime opens a file and an asset has no path. The
      * copy is named for this install, so an update brings its own model and the
      * last one's copy is cleared rather than left taking forty megabytes.
+     *
+     * It goes where Android's backup does not look. Backup gives an app
+     * twenty-five megabytes and skips the app altogether when it holds more,
+     * so a forty-megabyte model among the files cost the reader the backup of
+     * their place, their settings and their notes.
      */
     private Meaning meaningModel() {
         if (meaning != null) return meaning;
+        final android.content.Context app = getApplicationContext();
         long stamp;
         try {
             stamp = getPackageManager().getPackageInfo(getPackageName(), 0).lastUpdateTime;
@@ -602,10 +619,13 @@ public class MainActivity extends ComponentActivity {
             stamp = 0;
         }
         String keep = "encoder-" + stamp + ".onnx";
-        File[] old = getFilesDir().listFiles((d, n) -> n.startsWith("encoder-") && !n.equals(keep));
-        if (old != null) for (File f : old) //noinspection ResultOfMethodCallIgnored
-            f.delete();
-        meaning = new Meaning(name -> getAssets().open(name), new File(getFilesDir(), keep));
+        File home = app.getNoBackupFilesDir();
+        for (File dir : new File[]{home, app.getFilesDir()}) {     // getFilesDir: where earlier versions kept it
+            File[] old = dir.listFiles((d, n) -> n.startsWith("encoder-") && !(d.equals(home) && n.equals(keep)));
+            if (old != null) for (File f : old) //noinspection ResultOfMethodCallIgnored
+                f.delete();
+        }
+        meaning = new Meaning(name -> app.getAssets().open(name), new File(home, keep));
         return meaning;
     }
 
@@ -1034,7 +1054,6 @@ public class MainActivity extends ComponentActivity {
     protected void onDestroy() {
         if (root != null) root.removeCallbacks(recheckBars);
         if (speech != null) { speech.shutdown(); speech = null; }
-        if (meaningWork != null) { meaningWork.shutdownNow(); meaningWork = null; }
         if (web != null) {
             holder.removeView(web);
             web.destroy();
