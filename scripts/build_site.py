@@ -731,6 +731,28 @@ __READALOUD_CSS__
 #ctx .it { min-height:48px; display:flex; flex-direction:column; justify-content:center; }
 </style>
 <script>
+/* Some browsers will not keep anything for a page: the in-app browsers that a
+   link opens in, a private window, a phone whose storage is full. There,
+   reading localStorage or writing to it throws, and since the settings are
+   read as the script starts, one refusal used to leave the reader a blank
+   page. So everything goes through a stand-in that never throws: it keeps to
+   the browser's storage where that works and to memory where it does not, so
+   the reader works for the visit and only forgets when it is closed. state
+   says which, for ?diag and for anything that must not pretend to have saved. */
+(function(){
+  var real = null, why = "";
+  try { real = window.localStorage; if (!real) why = "blocked (none)"; else { real.setItem("_t", "1"); real.removeItem("_t"); } }
+  catch (e) { why = "blocked (" + e.name + ")"; if (e.name !== "QuotaExceededError") real = null; }
+  var mem = {};
+  var safe = {
+    getItem: function(k){ if (k in mem) return mem[k]; try { return real ? real.getItem(k) : null; } catch (e) { return null; } },
+    setItem: function(k, v){ v = String(v);
+      try { if (real) { real.setItem(k, v); delete mem[k]; return; } } catch (e) { safe.state = "blocked (" + e.name + ")"; }
+      mem[k] = v; },
+    removeItem: function(k){ delete mem[k]; try { if (real) real.removeItem(k); } catch (e) {} },
+    state: why || "working" };
+  try { Object.defineProperty(window, "localStorage", {value: safe, configurable: true}); } catch (e) {}
+})();
 /* The skin, the mode and the type size are put on the page before anything is
    painted: a reader who chose the night skin should not be shown a white page
    first while the rest of the script parses. */
@@ -2046,7 +2068,8 @@ async function diagnostics(){
   const chapters = srcBooks.reduce((n, b) => n + Object.keys(DATA[b]).length, 0);
   const translated = srcBooks.reduce((n, b) => n + Object.values(DATA[b]).filter(c => c.tr && c.tr[tl]).length, 0);
   let store = "working";
-  try { localStorage.setItem("_t", "1"); localStorage.removeItem("_t"); } catch (e) { store = `blocked (${e.name})`; }
+  try { localStorage.setItem("_t", "1"); localStorage.removeItem("_t"); if (localStorage.state) store = localStorage.state; } catch (e) { store = `blocked (${e.name})`; }
+  if (store !== "working") store += " - settings last only until the reader is closed";
   const rows = [["Built", BUILD], ["Address", location.href], ["Reading language", tl],
                 ["Languages in this copy", Object.keys(TARGETS).join(", ") || "none"],
                 ["Books / chapters", `${srcBooks.length} / ${chapters}`],
