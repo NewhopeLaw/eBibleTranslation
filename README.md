@@ -458,7 +458,7 @@ described once in `TARGETS` in `scripts/books.py`:
 | `id` | Indonesian | `prompts/targets/id.txt` | `targets/id/` | `output/id/` |
 | `ms` | Malay | `prompts/targets/ms.txt` | `targets/ms/` | `output/ms/` |
 | `ja-easy` | やさしい日本語 (Easy Japanese: short sentences, furigana on all but the most basic kanji) | `prompts/targets/ja-easy.txt` | `targets/ja-easy/` | `output/ja-easy/` |
-| `ksw` | Sgaw Karen — machine-translated from our English by MADLAD-400, see below | — | `targets/ksw/` (names only) | `output/ksw/` |
+| `ksw` | Sgaw Karen — Francis Mason's Karen Bible of 1853, not a translation of ours, see below | — | `targets/ksw/` (names only) | `output/ksw/` |
 | `my` | Burmese — machine-translated from our English by NLLB-200, see below | — | `targets/my/` | `output/my/` |
 
 Easy Japanese writes furigana as `{漢字|かんじ}`; the reader and dashboard
@@ -492,8 +492,28 @@ on held-out chapters, 34.9 after a pass over the mined name table,
 target marked with an `mt` code (a language put through a translation model
 from our *English*, never from the originals; `translate.py` leaves those
 alone), then wrote all 1,189 chapters with it - fluent Karen in Mason's
-register with the meaning right roughly two times in three, a draft for a
-Karen reader to correct, and every chapter and the reader's footer say so.
+register, taken at the time for a draft a Karen reader could correct.
+
+It was not. Checked on 2026-12-06, the name of Jesus was in none of its 31,152
+verses (Jacob stood for him in half the verses that name him), Paul was Peter
+in 157 verses of 167, "mother" did not occur, 687 verses ran in loops, and
+John 11:35 read "And Jacob said, O God, let him die". That is not a text to
+mend a verse at a time, least of all by people who cannot read it, so it was
+taken out and the reader is given the teacher instead: Mason's Bible itself.
+`scripts/karen_from_mason.py` sets his verses against our numbering - the
+Old Testament by openscriptures' Hebrew-to-KJV verse map, the Psalm titles
+from the module's headings, a dozen New Testament places by hand - changing
+none of his words; `TARGETS` marks Karen `given`, which keeps
+`mt_translate.py` from writing over it, and the reader's footer says whose
+text it is. Five verses of ours are left empty where his sentence could not
+honestly be cut, and a chapter's note says so; verses our Greek does not have
+(Acts 8:37, the close of Romans 16) are left out and named the same way.
+`scripts/karen_proof.py` checks what a machine can (every verse present, the
+Karen in step with ours by the names in it, no markup or stray letters) and
+writes `logs/proof_ksw.md`. What it cannot check is the Karen: the text is
+in the spelling of 1853, and what the digitisation got wrong only a Karen
+reader can say. The trained model stays in the repo's history as a record of
+what was tried.
 No phone or computer ships a Sgaw Karen voice, so the reader's Listen is not
 offered for it; the voice work is in `NGAW KAREN TTS/`.
 
@@ -503,8 +523,9 @@ report in `trials/my/report.md`) they now and then said the opposite of the
 text, and the verifier cannot tell. NLLB-200 scored well ahead of both against
 two published Burmese Bibles, so `my` is an `mt` target too, written from our
 English by `mt_translate.py`, which keeps it out of Zawgyi and closes up
-syllable spacing. It is part-way through (see Status) and, like the Karen, has
-not been read by a speaker.
+syllable spacing. It is part-way through (see Status) and has not been read
+by a speaker - and after what the Karen turned out to be, it should be
+checked the way the Karen was before anyone is handed it.
 
 Shan (Tai Yai, `shn`) is on trial; the trial was run on 2026-11-22 and nothing
 has been written to `output/`. NLLB-200 and

@@ -168,14 +168,19 @@ TARGETS = {
     # lexicon jobs off a language not yet decided on.
     "my": {"name": "Burmese", "native": "မြန်မာ", "latin": False, "ratio": 0.6, "mt": "mya_Mymr",
            "note": "machine translation from the English (NLLB-200), not yet read by a Burmese speaker"},
-    # Written by a translation model from our English (scripts/
-    # mt_translate.py), not by the chat model from the originals: Qwen answers
-    # in Burmese, NLLB-200 has no Karen, and MADLAD-400's "ksw" is Shan (see
-    # README), so MADLAD was taught Karen from Mason's Karen Bible
-    # (scripts/train_karen.py) and that model wrote output/ksw. "mt" marks it
-    # as that kind of target; translate.py leaves it alone.
+    # Not written here at all. No model on hand writes Karen: Qwen answers in
+    # Burmese, NLLB-200 has no Karen, MADLAD-400's "ksw" is Shan, and MADLAD
+    # taught from Mason's Karen Bible (scripts/train_karen.py) wrote a Bible
+    # with Jacob where Jesus should be (README). So the reader is given the
+    # teacher instead: Mason's translation of 1853, set against our numbering
+    # by scripts/karen_from_mason.py. "given" says the text is someone else's
+    # finished translation, and keeps mt_translate.py from writing over it;
+    # "mt" stays, because it is what tells translate.py and the lexicon jobs
+    # that the chat model does not write this language.
     "ksw": {"name": "Sgaw Karen", "native": "ကညီကျိာ်", "latin": False, "ratio": 0.6, "mt": "ksw",
-            "note": "machine translation from the English, not yet read by a Karen speaker"},
+            "given": "Francis Mason's translation of 1853, in the public domain, as digitised by the Myanmar Bible Society",
+            "note": "Francis Mason's Karen Bible of 1853, in the spelling of its day; placed against this "
+                    "reader's verse numbers by machine and not yet checked by a Karen reader"},
     # Shan (Tai Yai), on trial: scripts/trial_lang.py has each candidate write
     # four chapters before any of them is given the Bible. No "mt" code yet,
     # because which model writes it is what the trial is for; once one is

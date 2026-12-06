@@ -280,7 +280,7 @@ def jobs():
     # and its progress is the chapters on disk, as for any translation.
     english = len(list((ROOT / "output" / "en" / "json").glob("*.json")))
     for code, t in TARGETS.items():
-        model = default_model(code) if t.get("mt") else None
+        model = default_model(code) if t.get("mt") and not t.get("given") else None
         # Karen's fallback, MADLAD as it comes, writes Shan: only a taught model is queued.
         if not model or (code == "ksw" and not Path(model).exists()):
             continue

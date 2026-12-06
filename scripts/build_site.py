@@ -4641,10 +4641,15 @@ def made_text(targets, made):
     the day a second engine wrote one of them from the English instead of the
     originals. Now it is written from the chapter files at build time.
     """
-    groups = {}
+    groups, given = {}, []
     for code, t in targets.items():
         engine = main_engine(made.get(code))
         if not engine:
+            continue
+        if t.get("given"):
+            # Somebody's finished translation, not this project's work, and said so.
+            given.append(f"{t['name']} is {t['given']}; its verses are set against this reader's numbering, "
+                         f"and that placing has not yet been checked by a speaker of the language.")
             continue
         groups.setdefault((engine, bool(t.get("mt"))), []).append(t["name"])
     parts = []
@@ -4658,7 +4663,7 @@ def made_text(targets, made):
         else:
             parts.append(f"{who} {verb} produced from the Hebrew, Aramaic and Greek above by {engine}, "
                          f"a language model run on the project's own machine, checked and corrected by the project.")
-    return html.escape(" ".join(parts)) if parts else "none are carried in this copy."
+    return html.escape(" ".join(parts + given)) if parts or given else "none are carried in this copy."
 
 
 def ui_table(targets):
