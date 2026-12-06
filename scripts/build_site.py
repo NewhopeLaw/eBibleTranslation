@@ -491,6 +491,23 @@ sup.v:focus-visible { outline:2px solid var(--accent); outline-offset:1px; }
 sup.v[aria-pressed="true"], sup.v[aria-pressed="true"]:hover {
   background:var(--accent); color:var(--on-accent); border-color:var(--accent);
   box-shadow:inset 0 1.5px 2.5px rgba(0,0,0,.45); }
+/* A verse the reader has written a note on says so beside its number, with a
+   mark as well as the colour, so it is not told by colour alone. */
+sup.v.noted { color:var(--accent); font-weight:700; }
+sup.v.noted::after { content:"\270E"; margin-left:.12em; font-weight:400; }
+sup.v.noted[aria-pressed="true"] { color:var(--on-accent); }
+/* The note tray: the verse the note is on, and room to write. Sixteen pixels
+   at the least in the box, or a phone zooms the page in when it is tapped. */
+.noteverse { margin:.2rem 0 .6rem; padding:.5rem .7rem; border-left:3px solid var(--border); color:var(--muted);
+  font-size:calc(14px * var(--ui)); line-height:1.5; max-height:6.5em; overflow:auto; }
+#noteBox { display:block; width:100%; box-sizing:border-box; min-height:9rem; padding:.7rem .8rem; resize:vertical;
+  border:1px solid var(--edge); border-radius:12px; background:var(--card); color:var(--fg);
+  font:calc(16px * var(--ui))/1.5 system-ui,sans-serif; }
+#noteBox:focus { outline:2px solid var(--accent); outline-offset:1px; }
+.notelist button { align-items:flex-start; flex-direction:column; gap:.15rem; }
+.notelist .nm { font-weight:700; }
+.notelist .nt { color:var(--muted); font-size:calc(13.5px * var(--ui)); line-height:1.4; white-space:pre-wrap; overflow-wrap:anywhere;
+  display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; }
 #vpop { position:fixed; z-index:40; width:min(30rem,92vw); max-height:70vh; overflow:auto; background:var(--card); color:var(--fg);
   border:1px solid var(--border); border-radius:10px; box-shadow:0 10px 30px rgba(0,0,0,.25); padding:.7rem .9rem;
   font:calc(13px * var(--ui))/1.5 system-ui,sans-serif; white-space:normal; direction:ltr; text-align:left; }
@@ -793,6 +810,12 @@ try {
   <div class="sh"><span class="st" id="milesSheetT" data-t="Milestones">Milestones</span>
     <button class="ib" data-close aria-label="Close" data-ta="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
   <div class="bd" id="milesBody"><div id="milesDyn"></div></div>
+</dialog>
+<dialog class="sheet" id="notesSheet" aria-labelledby="notesSheetT">
+  <div class="grab"><i></i></div>
+  <div class="sh"><span class="st" id="notesSheetT" data-t="My notes">My notes</span>
+    <button class="ib" data-close aria-label="Close" data-ta="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div class="bd" id="notesBody"><div id="notesDyn"></div></div>
 </dialog>
 <dialog id="badgeDlg" aria-labelledby="badgeT"></dialog>
 <dialog class="sheet" id="toolsSheet" aria-labelledby="toolsSheetT">
@@ -3251,6 +3274,7 @@ function drawVbar(){
     + `<button type="button" data-a="copy">${esc(t('Copy'))}</button>`
     + `<button type="button" data-a="share">${esc(t('Share'))}</button>`
     + (voice === "no" ? "" : `<button type="button" data-a="listen">${esc(t('Listen'))}</button>`)
+    + (!many ? `<button type="button" data-a="note" title="${attr(t('Write a note of your own on this verse'))}">${esc(t('My note'))}</button>` : "")
     + (!many && adv() ? `<button type="button" data-a="refs" title="${attr(t('Cross-references, parallels and text notes'))}">${esc(t('Notes'))}</button>` : "")
     + `<button type="button" class="x" data-a="close" aria-label="${attr(many ? t('Let go of these verses') : t('Let go of this verse'))}">&#215;</button>`;
   const quoted = selQuote(sel);
@@ -3263,6 +3287,8 @@ function drawVbar(){
     if (h.state === "no") { toast(noVoiceHelp(h.lang)); return; }
     hearSel(sel);
   };
+  const note = vbar.querySelector('[data-a="note"]');
+  if (note) note.onclick = () => openNote(vkey(sel[0].r));
   const refs = vbar.querySelector('[data-a="refs"]');
   if (refs) refs.onclick = e => showRefs(sel[0].r.book, sel[0].r.ch, sel[0].r.v, e);
   vbar.querySelector('[data-a="close"]').onclick = dropVerse;
@@ -3349,8 +3375,8 @@ window.androidBack = function(){
    where the scrim, the focus trap and Escape come from — none of that is worth
    writing by hand. Each tray's contents are drawn fresh every time it opens,
    so nothing in them can fall out of step with the page behind. */
-const SHEETS = {nav: $("#navSheet"), search: $("#searchSheet"), tools: $("#toolsSheet"), set: $("#setSheet"), miles: $("#milesSheet"), get: $("#getSheet")};
-const OPENERS = {nav: ["#tbBooks", "#title"], search: ["#tbSearch"], tools: ["#tbTools", "#toolsBtn"], set: ["#tbDisp", "#gear"], miles: [], get: ["#getBtn"]};
+const SHEETS = {nav: $("#navSheet"), search: $("#searchSheet"), tools: $("#toolsSheet"), set: $("#setSheet"), miles: $("#milesSheet"), get: $("#getSheet"), notes: $("#notesSheet")};
+const OPENERS = {nav: ["#tbBooks", "#title"], search: ["#tbSearch"], tools: ["#tbTools", "#toolsBtn"], set: ["#tbDisp", "#gear"], miles: [], get: ["#getBtn"], notes: []};
 const mqNarrow = matchMedia("(max-width:760px)");
 let openName = null, navBook = null, navPane = "chapters";
 function openSheet(name){
@@ -3387,7 +3413,7 @@ function markOpeners(){
   for (const n in OPENERS) for (const s of OPENERS[n]) {
     const el = $(s); if (el) el.setAttribute("aria-expanded", openName === n ? "true" : "false"); }
 }
-function drawSheet(n){ ({nav: drawNav, search: drawSearch, tools: drawTools, set: drawSettings, miles: drawMiles, get: drawGet})[n](); }
+function drawSheet(n){ ({nav: drawNav, search: drawSearch, tools: drawTools, set: drawSettings, miles: drawMiles, get: drawGet, notes: drawNotes})[n](); }
 function redrawSheet(){ if (openName) drawSheet(openName); }
 /* A tray is dragged down by its handle or its heading only. Starting a drag
    anywhere in the contents would fight the list the reader is scrolling. */
@@ -3518,9 +3544,11 @@ function drawSearch(){
   $("#whoMiles").onclick = () => openSheet("miles");
   $("#searchDyn").innerHTML =
     `<button type="button" class="primary" id="qGo">${esc(t('Show the results'))}</button>
-     ${READER_ONLY ? "" : `<div class="rowlist"><button type="button" id="qLex"><span class="nm">${esc(t('Our lexicon'))}</span><span class="ct">${esc(t('entries written from the text'))}</span></button></div>`}
+     <div class="rowlist"><button type="button" id="qNotes"><span class="nm">${esc(t('My notes'))}</span><span class="ct">${noteKeys().length || esc(t('none yet'))}</span></button>
+     ${READER_ONLY ? "" : `<button type="button" id="qLex"><span class="nm">${esc(t('Our lexicon'))}</span><span class="ct">${esc(t('entries written from the text'))}</span></button>`}</div>
      <p class="hint">${esc((TARGETS[tl] || {}).native || tl)}: ${esc(t('two letters is enough. The results are drawn behind this tray as you type.'))}</p>
      <p class="hint">${esc(t('To jump straight to a reference instead, close this and tap the chapter name at the top:'))} &ldquo;${esc(bookName("Genesis"))} 2:7&rdquo;, &ldquo;${esc(bookName("Psalms"))} 23&rdquo;.</p>`;
+  $("#qNotes").onclick = () => openNote(null);
   const lex = $("#qLex");
   if (lex) lex.onclick = () => { closeSheet(); browseLexicon(); };
   /* The tray goes away first. It used to close after the search had been set
@@ -3531,6 +3559,110 @@ function drawSearch(){
     const box = $("#q"), v = box ? box.value.trim() : "";
     closeSheet();
     if (v) search(v);
+  };
+}
+
+/* ---------- the reader's own notes ----------
+   A reader wants to write down what a verse said to them, and find it again.
+   A note belongs to a verse, not to a translation of it, so it is kept under
+   the verse's own key and is there whichever language the page is read in.
+   It lives on the device, in the same storage as the settings: this reader is
+   passed from phone to phone with no account and no network, so there is
+   nowhere else for it to live - and for the same reason the list can share
+   every note out as plain text, which is the only copy that survives the app
+   being removed. A note is saved as it is typed. There is no Save to forget,
+   and a tray dragged shut or a phone that rings loses nothing. */
+let NOTES = {};
+try { const kept = JSON.parse(localStorage.getItem("notes")); if (kept && typeof kept === "object") NOTES = kept; } catch (e) {}
+let noteKey = null, noteWarned = false;               // the verse whose note is open; null is the list
+const noteKeys = () => Object.keys(NOTES).sort((a, b) => { const x = unkey(a), y = unkey(b);
+  return (ORDER[x.book] || 0) - (ORDER[y.book] || 0) || x.ch - y.ch || x.v - y.v; });
+const noteRef = k => { const r = unkey(k); return `${disp(r.book)} ${r.ch}:${r.v}`; };
+function saveNotes(){
+  /* Where the browser will not keep anything, storage may be a stand-in that
+     holds things only until the page is closed (it says so in its state). A
+     setting lost that way is nothing; a note is, so it counts as not saved. */
+  try {
+    localStorage.setItem("notes", JSON.stringify(NOTES));
+    if (localStorage.state && localStorage.state !== "working") throw new Error(localStorage.state);
+    return true;
+  } catch (e) {
+    // Said once, not at every letter typed after it.
+    if (!noteWarned) { noteWarned = true; toast("This device would not keep the note: its storage is full or switched off. Copy what you wrote before closing."); }
+    return false;
+  }
+}
+function setNote(k, text){
+  if (text.trim()) NOTES[k] = {t: text, at: Date.now()}; else delete NOTES[k];
+  const ok = saveNotes();
+  syncNoteMarks();
+  return ok;
+}
+function syncNoteMarks(){
+  document.querySelectorAll("main sup.v[data-v]").forEach(n => {
+    const has = !!NOTES[n.dataset.v], num = n.dataset.v.split("|")[2];
+    if (n.classList.contains("noted") === has) return;
+    n.classList.toggle("noted", has);
+    n.setAttribute("aria-label", has ? `Verse ${num}, with your note` : `Verse ${num}`);
+  });
+}
+function openNote(k){
+  noteKey = k;
+  if (openName === "notes") drawNotes(); else openSheet("notes");
+  if (k) { const box = $("#noteBox"); if (box && !mqNarrow.matches) box.focus(); }
+}
+function notesText(){
+  return noteKeys().map(k => `${noteRef(k)}\n${NOTES[k].t.trim()}`).join("\n\n");
+}
+function drawNotes(){
+  const dyn = $("#notesDyn");
+  if (noteKey) {
+    const r = unkey(noteKey), [txt, lang, dir] = verseText(r.book, String(r.ch), String(r.v));
+    const had = NOTES[noteKey];
+    dyn.innerHTML = `<div class="shead">${esc(noteRef(noteKey))}</div>`
+      + (txt ? `<p class="noteverse" lang="${lang}" dir="${dir}">${esc(txt)}</p>` : "")
+      + `<textarea id="noteBox" dir="auto" aria-label="${attr(t('Your note on this verse'))}" placeholder="${attr(t('Write your note here'))}"></textarea>
+         <p class="hint" id="noteState" role="status">${esc(t('Kept on this device as you type. Nobody else can see it.'))}</p>
+         <button type="button" class="primary" id="noteDone">${esc(t('Done'))}</button>
+         <button type="button" class="secondary" id="noteAll">${esc(t('All my notes'))}</button>`
+      + (had ? `<button type="button" class="forget" id="noteDel">${esc(t('Delete this note'))}</button>` : "");
+    const box = $("#noteBox");
+    box.value = had ? had.t : "";                       // set as a value, never as markup: a note is whatever was typed
+    box.oninput = () => {
+      const ok = setNote(noteKey, box.value);
+      $("#noteState").textContent = !ok ? "Not saved: this device would not keep it."
+        : box.value.trim() ? t('Saved.') : t('Kept on this device as you type. Nobody else can see it.');
+    };
+    $("#noteDone").onclick = closeSheet;
+    $("#noteAll").onclick = () => openNote(null);
+    /* Asked twice, in the button itself, as Forget my progress is: the app's
+       WebView has no dialog of its own to ask in. */
+    const del = $("#noteDel");
+    if (del) del.onclick = () => {
+      if (del.dataset.sure) { const k = noteKey; setNote(k, ""); closeSheet(); toast(`The note on ${noteRef(k)} is deleted.`); return; }
+      del.dataset.sure = "1"; del.textContent = "Tap again to delete this note for good";
+      setTimeout(() => { if (del.isConnected) { delete del.dataset.sure; del.textContent = "Delete this note"; } }, 6000);
+    };
+    return;
+  }
+  const keys = noteKeys();
+  if (!keys.length) {
+    dyn.innerHTML = `<p class="hint">${esc(t('No notes yet. To write one, tap a verse while reading, then tap My note.'))}</p>`;
+    return;
+  }
+  let h = `<div class="rowlist notelist">`;
+  for (const k of keys) h += `<button type="button" data-k="${attr(k)}"><span class="nm">${esc(noteRef(k))}</span><span class="nt" dir="auto">${esc(NOTES[k].t.trim())}</span></button>`;
+  h += `</div><button type="button" class="primary" id="notesShare">${esc(t('Share all my notes'))}</button>
+    <button type="button" class="secondary" id="notesCopy">${esc(t('Copy all my notes'))}</button>
+    <p class="hint">${esc(t('Notes are kept on this device only. Removing the app removes them, so share or copy them now and then to keep a copy somewhere else.'))}</p>`;
+  dyn.innerHTML = h;
+  dyn.querySelectorAll("[data-k]").forEach(el => el.onclick = () => openNote(el.dataset.k));
+  $("#notesShare").onclick = () => shareText(notesText(), t('My notes'));
+  $("#notesCopy").onclick = () => {
+    const txt = notesText();
+    if (PHONE && PHONE.copy) { PHONE.copy(txt, "Copied all your notes."); return; }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(() => toast("Copied all your notes."), () => toast("This browser would not let the page copy. Use Share instead."));
+    else toast("This browser would not let the page copy. Use Share instead.");
   };
 }
 
@@ -4484,6 +4616,7 @@ new MutationObserver(() => {
   const m = $("#main");
   reachable(m);
   syncVerseMarks();                      // a redrawn chapter comes back with its held verses still held
+  syncNoteMarks();
   rovingVerses();
   refreshVbar();
   const h = m.querySelector("h2");

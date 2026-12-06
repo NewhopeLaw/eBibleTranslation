@@ -277,6 +277,16 @@ python scripts/build_encoder.py                     # the phone's files, from th
 python scripts/search_test.py                       # better than before? if not, delete models/e5-bible/
 ```
 
+### The reader's own notes
+
+Tap a verse, then **My note**, and write. A note belongs to the verse, not to a
+translation of it, so it is there in every language; the verse number carries a
+pencil mark once it has one. Notes are saved as they are typed and kept on the
+device only (local storage, beside the settings) - there is no account and no
+network for them to go to. **My notes**, in the search tray, lists them in
+Bible order and shares or copies them all as plain text, which is the only
+copy that outlives the app being removed.
+
 ### Search with the model behind it (the PC)
 
 The index is what a phone can carry. On this machine the reader is served by the
