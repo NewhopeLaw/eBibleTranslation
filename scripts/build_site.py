@@ -455,6 +455,10 @@ mark { background:var(--hl); color:inherit; border-radius:3px; padding:0 .1em; }
 main.inter .orig .w { display:inline-block; text-align:center; margin:0 .2em .45em 0; vertical-align:top; line-height:1.4; }
 main.inter .orig .w::after { content:attr(data-g); display:block; font:calc(11px * var(--ui))/1.25 system-ui,sans-serif; color:var(--muted); direction:ltr; max-width:9em; white-space:normal; margin-top:.1em; }
 main.inter .orig .w[data-m]::before { content:attr(data-m); display:block; font:calc(9.5px * var(--ui))/1.2 ui-monospace,Consolas,monospace; color:var(--accent); direction:ltr; }
+/* A long entry made the popup taller than a phone: it is fixed to the screen,
+   so its foot - "all occurrences", "close" - hung below the glass where no
+   scrolling could bring it. It is held to the screen and scrolls inside. */
+#wpop { max-height:calc(100vh - 16px); overflow-y:auto; overscroll-behavior:contain; }
 #wpop { position:fixed; z-index:40; max-width:26rem; background:var(--card); color:var(--fg); border:1px solid var(--border); border-radius:10px;
   box-shadow:0 10px 30px rgba(0,0,0,.25); padding:.7rem .9rem; font:calc(13px * var(--ui))/1.45 system-ui,sans-serif; white-space:normal; direction:ltr; text-align:left; }
 #wpop .hw { font-size:1.35em; } #wpop .hw .orig { font-size:1em; } #wpop .tl { color:var(--muted); margin-left:.4em; } #wpop .pos { color:var(--muted); font-size:calc(11px * var(--ui)); margin-left:.4em; }
@@ -1102,7 +1106,7 @@ function neighbours(book, ch) {
   return {prev, next};
 }
 
-function esc(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;"); }
+function esc(s){ return (s == null ? "" : String(s)).replace(/&/g,"&amp;").replace(/</g,"&lt;"); }
 
 /* ---------- themes: what the chapters are about, gathered across the canon ---------- */
 const themesLoad = () => typeof THEMES !== "undefined" ? Promise.resolve() : loadJs("morph/themes.js");
@@ -1323,7 +1327,7 @@ function renderMapInto(book, ch, focus, head){
   html += drawMap(names, focus);
   html += `<div class="plist">` + names.sort().map(n => {
     const vs = found.get(n), p = PLACES[n];
-    return `<a onclick="showPlace('${attr(n)}','${book}',${ch})">${esc(n)} <small>${vs.slice(0, 4).join(", ")}${vs.length > 4 ? "…" : ""}${p[3] ? " · " + esc(p[3]) : ""}</small></a>`;
+    return `<a onclick="showPlace('${jsq(n)}','${book}',${ch})">${esc(n)} <small>${vs.slice(0, 4).join(", ")}${vs.length > 4 ? "…" : ""}${p[3] ? " · " + esc(p[3]) : ""}</small></a>`;
   }).join("") + `</div>`;
   const f = focus && PLACES[focus];
   if (f) html += `<p class="empty">${esc(focus)} — ${f[0].toFixed(3)}°N, ${f[1].toFixed(3)}°E${f[2] ? " · located from " + esc(f[2]) : ""}${f[3] ? " · " + esc(f[3]) : ""}</p>`;
@@ -1360,7 +1364,7 @@ async function showRefs(book, ch, v, ev){
   const pr = typeof PAR !== "undefined" ? (((PAR[dataKey(book)] || {})[ch] || {})[v] || []) : [];
   let html = `<span class="cls" onclick="hideRefs()">✕</span><h4>${disp(book)} ${ch}:${v}</h4>`;
   const pls = (typeof PLACES !== "undefined" ? placesOf(book, ch, v).filter(n => PLACES[n]) : []);
-  if (pls.length) html += `<div class="pl">Places: ${pls.map(n => `<a onclick="hideRefs();setView('map');setTimeout(()=>showPlace('${attr(n)}','${book}',${ch}),300)">${esc(n)}</a>`).join("")}</div>`;
+  if (pls.length) html += `<div class="pl">Places: ${pls.map(n => `<a onclick="hideRefs();setView('map');setTimeout(()=>showPlace('${jsq(n)}','${book}',${ch}),300)">${esc(n)}</a>`).join("")}</div>`;
   if (pr.length) html += `<h4>Parallel passages</h4>` + pr.map(r => refRow(r[0].replace(/ /g, "_"), r[1], r[2], 0, Math.round(r[3] * 100) + "% shared wording")).join("");
   if (xr.length) html += `<h4>Cross-references <span style="font-weight:400;text-transform:none">(Treasury of Scripture Knowledge via OpenBible.info)</span></h4>`
     + xr.slice(0, 25).map(r => refRow(r[0].replace(/ /g, "_"), r[1], r[2], r[3], "")).join("");
@@ -1594,6 +1598,10 @@ function oursHtml(tag){                                  // our own entry, writt
 }
 const WRE = /[\p{L}\p{M}\p{N}]+(?:['\u2019][\p{L}\p{M}\p{N}]+)*/gu;   // same tokenizer as build_morph.py
 const attr = t => esc(t).replace(/"/g, "&quot;");
+/* For a name written into onclick="f('...')": the browser undoes the HTML
+   first and reads the script second, so a quote in King's Pool has to be
+   escaped for the script, and that escaped for the attribute. */
+const jsq = t => attr(String(t).replace(/\\/g, "\\\\").replace(/'/g, "\\'"));
 function wrapSrc(text, book, ch, v){                     // words as spans; gloss + code attached when the book's tags are loaded
   const m = MORPH[dataKey(book)], vw = m && m[ch] && m[ch][v]; let i = 0, out = "", last = 0;
   for (const x of text.matchAll(WRE)) {
@@ -1619,6 +1627,7 @@ function hidePop(){ wpop.hidden = true; if (wsel) { wsel.classList.remove("sel")
 async function showPop(el){
   const [book, ch, v, i] = el.dataset.k.split("/");
   await morphLoad(book); await lexLoad(); await Promise.all([lexxLoad().catch(() => {}), lexxtLoad(tl).catch(() => {}), synLoad(book).catch(() => {}), domLoad().catch(() => {}), lexemeLoad().catch(() => {}), themesLoad().catch(() => {})]);
+  if (!el.isConnected) return;                           // the page it was on was left while its data loaded
   const m = MORPH[dataKey(book)], d = m && m[ch] && m[ch][v] && m[ch][v][i];
   if (wsel) wsel.classList.remove("sel"); wsel = el; el.classList.add("sel");
   let html = `<div class="hw"><span class="orig">${esc(el.textContent)}</span>`;
@@ -1644,9 +1653,10 @@ async function showPop(el){
   reachable(wpop);
   const r = el.getBoundingClientRect(), W = wpop.offsetWidth, H = wpop.offsetHeight;
   let x = Math.min(r.left, window.innerWidth - W - 10), y = r.bottom + 6; if (y + H > window.innerHeight - 8) y = Math.max(8, r.top - H - 6);
+  y = Math.max(8, Math.min(y, window.innerHeight - H - 8));          // on the screen, whatever the word's place on it
   wpop.style.left = Math.max(8, x) + "px"; wpop.style.top = y + "px";
 }
-document.addEventListener("click", e => { const w = e.target.closest("main .w"); if (w && adv()) { showPop(w); return; } if (!e.target.closest("#wpop")) hidePop(); });
+document.addEventListener("click", e => { const w = e.target.closest("main .w[data-k]"); if (w && adv()) { showPop(w); return; } if (!e.target.closest("#wpop")) hidePop(); });
 document.addEventListener("keydown", e => { if (e.key === "Escape" && !wpop.hidden) { hidePop(); e.stopImmediatePropagation(); } });
 window.addEventListener("hashchange", hidePop);
 const byNum = {}; for (const b in ORDER) byNum[ORDER[b]] = b;
@@ -1710,7 +1720,12 @@ function gsOpen(tag, code){
 }
 function gsFieldsFromCode(code){                         // prefill the form from a word's code: "HVqp3ms" / "V-AAI-3S" / "N-NSF"
   const out = [];
-  if (/^[HA]/.test(code)) { const c = code.split("/").pop().replace(/^[HA]/, ""), fn = c[0]; out.push(["fn", fn]);
+  if (/^[HA]/.test(code)) {
+    /* The code names every part of the word - "HC/Vqw3ms" is "and" with a
+       verb, "HNcmsc/Sp3ms" a noun with a suffix - and the part to search by
+       is the word itself, not whatever stands last. */
+    const ps = code.slice(1).split("/");
+    const c = ps.find(x => x[0] === "V") || ps.find(x => x[0] === "N") || ps.find(x => x[0] === "A") || ps.find(x => !"CRTS".includes(x[0])) || ps[0], fn = c[0]; out.push(["fn", fn]);
     if (fn === "V") { out.push(["stem", c[1]], ["form", c[2]]); const t = c.slice(3); const p = t.match(/[123]/); if (p) out.push(["person", p[0]]); const g = t.match(/[mfcb]/); if (g) out.push(["gender", g[0]]); const n = t.match(/[spd]/); if (n) out.push(["number", n[0]]); }
     else if (fn === "N" || fn === "A") { const t = c.slice(2); if (t[0]) out.push(["gender", t[0]]); if (t[1]) out.push(["number", t[1]]); if (t[2]) out.push(["state", t[2]]); } }
   else { const parts = code.split("-"); out.push(["fn", parts[0]]);
@@ -1721,13 +1736,19 @@ function gsFieldsFromCode(code){                         // prefill the form fro
 function gsMatch(code, q){                               // does a word's code satisfy the form
   if (!code) return false;
   if (q.lang !== "G") {
-    const c = code.split("/").pop(); if (c[0] !== q.lang && !(code[0] === q.lang && code.split("/").length === 1)) { if (code[0] !== q.lang) return false; }
-    const body = c.replace(/^[HA]/, "");
-    if (q.fn && body[0] !== q.fn) return false;
-    if (body[0] === "V") { if (q.stem && body[1] !== q.stem) return false; if (q.form && body[2] !== q.form) return false;
-      const t = body.slice(3); if (q.person && !t.includes(q.person)) return false; if (q.gender && !t.includes(q.gender)) return false; if (q.number && !t.includes(q.number)) return false; }
-    else { const t = body.slice(1); if (q.stem || q.form) return false; if (q.person && !t.includes(q.person)) return false; if (q.gender && !t.includes(q.gender)) return false; if (q.number && !t.includes(q.number)) return false; if (q.state && !t.endsWith(q.state)) return false; }
-    return true;
+    /* The language is the code's first letter, once, and the word may be
+       several parts ("ANcbsd/Ta", a noun and its article). Only the last
+       part used to be read, so a noun with a suffix or an article was not a
+       noun: Aramaic nouns in the determined state came to one in the whole
+       Bible. The word matches if any one part of it is what was asked for. */
+    if (code[0] !== q.lang) return false;
+    return code.slice(1).split("/").some(body => {
+      if (q.fn && body[0] !== q.fn) return false;
+      if (body[0] === "V") { if (q.stem && body[1] !== q.stem) return false; if (q.form && body[2] !== q.form) return false;
+        const t = body.slice(3); if (q.person && !t.includes(q.person)) return false; if (q.gender && !t.includes(q.gender)) return false; if (q.number && !t.includes(q.number)) return false; }
+      else { const t = body.slice(1); if (q.stem || q.form) return false; if (q.person && !t.includes(q.person)) return false; if (q.gender && !t.includes(q.gender)) return false; if (q.number && !t.includes(q.number)) return false; if (q.state && !t.endsWith(q.state)) return false; }
+      return true;
+    });
   }
   const parts = code.split("-");
   if (q.fn && parts[0] !== q.fn) return false;
@@ -1746,12 +1767,12 @@ async function gsRun(){
   let loadedN = 0;
   for (const b of books) { try { await morphLoad(b); } catch (e) {} loadedN++; if (loadedN % 8 === 0) res.innerHTML = `<p class="empty">Loading the tagged text… ${loadedN}/${books.length}</p>`; }
   const hits = [];
-  for (const b of books) { const m = MORPH[dataKey(b)]; if (!m) continue;
+  all: for (const b of books) { const m = MORPH[dataKey(b)]; if (!m) continue;
     for (const ch in m) for (const v in m[ch]) { const ws = m[ch][v];
       for (let i = 0; i < ws.length; i++) { const w = ws[i]; if (!w) continue;
         if (q.tag && rootTag(w[0]) !== q.tag && !(w[0].match(TAGRE) || []).includes(q.tag)) continue;
         if (!gsMatch(w[1], q)) continue;
-        hits.push([ORDER[b], +ch, +v, i]); if (hits.length >= 5000) break; } } }
+        hits.push([ORDER[b], +ch, +v, i]); if (hits.length >= 5000) break all; } } }
   hits.sort((a, b) => a[0] - b[0] || a[1] - b[1] || a[2] - b[2] || a[3] - b[3]);
   res.innerHTML = `<p class="empty">${hits.length}${hits.length >= 5000 ? "+" : ""} word${hits.length === 1 ? "" : "s"} found.</p>` + hitsHtml(hits, 600);
 }
@@ -1777,6 +1798,11 @@ function renderChapter(book, ch, highlightVerse) {
   /* The analysis views read the original text, not the translation, so an
      untranslated chapter is no reason to refuse them — the Gospels are exactly
      where a reader wants the parallels, and they were unreachable there. */
+  /* A link to a verse is a request to read it. With Places or Chronology as
+     the standing view, the link changed the address and drew the same map
+     again, with no verse on it, and looked dead. For that visit the text is
+     shown; the view the reader chose is still theirs for the next chapter. */
+  if (highlightVerse && (v === "themes" || v === "harm" || v === "map" || v === "chron")) v = tr ? "tr" : "orig";
   const analysis = v === "themes" || v === "harm" || v === "map" || v === "chron";
   if (!src) v = "tr";
   else if (!tr && !analysis) v = ((v === "lxx" || v === "hl") && lxx) ? v : "orig";
@@ -1961,7 +1987,12 @@ function goRef(input) {
 /* ---------- search (in the selected translation) ---------- */
 const BUILD = "__BUILT__";               // when this page was built, so a phone can say which copy it is running
 const IDX = {};
-const idxLoad = name => IDX[name] ? Promise.resolve() : loadJs(`morph/idx_${name}.js`);
+/* An index is words to verses, and "constructor" and "valueOf" are words: on
+   an ordinary object they are found whether indexed or not, as the functions
+   every object inherits, and searching for one threw. An index is given no
+   such inheritance as it is loaded. */
+const idxLoad = name => IDX[name] ? Promise.resolve()
+  : loadJs(`morph/idx_${name}.js`).then(() => { if (IDX[name]) Object.setPrototypeOf(IDX[name], null); });
 const foldTerm = t => t.normalize("NFD").replace(/[\u0300-\u036f\u0591-\u05c7]/g, "").normalize("NFC").toLowerCase();
 function idxVerses(name, term){                          // -> verse ids for one term, or null when it is not indexed
   const enc = IDX[name] && IDX[name][term]; if (!enc) return null;
@@ -2110,8 +2141,8 @@ function stemOf(w){
 const STEMS = new WeakMap();                             // index -> {stem: [its terms]}, built the first time it is asked
 function formsOf(index, w){
   let g = STEMS.get(index);
-  if (!g) { g = {}; for (const t in index) (g[stemOf(t)] || (g[stemOf(t)] = [])).push(t); STEMS.set(index, g); }
-  return g[stemOf(w)] || (index[w] ? [w] : []);
+  if (!g) { g = Object.create(null); for (const t in index) (g[stemOf(t)] || (g[stemOf(t)] = [])).push(t); STEMS.set(index, g); }
+  return g[stemOf(w)] || (Object.prototype.hasOwnProperty.call(index, w) ? [w] : []);
 }
 function foldFind(index, q, relax){                      // numbers answering every word of the query, in any of its forms
   if (!index) return [];
@@ -2183,7 +2214,7 @@ const ENTOPEN = {
   lexeme: e => e[1][0] === "e" ? `showLexeme('${attr(e[1])}')` : `showConc('${attr(e[1])}')`,
   field: e => `showDomain('${attr(e[1])}')`,
   theme: e => `showTheme('${attr(e[1])}')`,
-  place: e => `showPlace('${attr(e[1])}')`,
+  place: e => `showPlace('${jsq(e[1])}')`,
   idiom: e => `showConc('${attr(e[1].split("#")[0])}')`,   // the word it was recorded under
 };
 const ENTKIND = {lexeme: "word", field: "field", theme: "theme", place: "place", idiom: "phrase"};
@@ -2880,6 +2911,10 @@ function verseContent(r){                                // what is actually on 
   // that show only the originals, the translation is not there to be quoted.
   if (view !== "orig" && view !== "lxx" && view !== "hl" && tr && tr.verses[r.v])
     return {txt: tr.verses[r.v].trim().replace(/\n+/g, " "), lang};
+  // In the Septuagint views the verse that is held is the Greek one: it was
+  // the Hebrew behind it that got copied and read out.
+  if ((view === "lxx" || view === "hl") && d.src && d.src._lxx && d.src._lxx[r.v])
+    return {txt: d.src._lxx[r.v], lang: "grc"};
   if (d.src && d.src[r.v])
     return {txt: d.src[r.v], lang: (d.src._lang && d.src._lang[r.v]) || d.lang || "hbo"};
   return tr && tr.verses[r.v] ? {txt: tr.verses[r.v].trim().replace(/\n+/g, " "), lang} : null;
@@ -3314,7 +3349,7 @@ document.addEventListener("click", e => {
   if (e.target.closest("#vbar")) return;
   const num = e.target.closest("sup.v");
   if (num) { if (num.dataset.v) toggleVerse(num.dataset.v); return; }
-  if (adv() && e.target.closest("main .w")) { dropVerse(); return; }
+  if (adv() && e.target.closest("main .w[data-k]")) { dropVerse(); return; }
   if (e.target.closest("#wpop, #vpop, #ctx, dialog, header, #tabbar")) return;
   const el = verseOf(e.target), r = el && verseRef(el);
   if (!r) { dropVerse(); return; }
