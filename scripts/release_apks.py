@@ -33,7 +33,9 @@ the rest.
 from __future__ import annotations
 
 import argparse
+import datetime as dt
 import json
+import os
 import shutil
 import subprocess
 import sys
@@ -89,6 +91,9 @@ def main():
         print(f"{name}: {made[-1]['bytes'] / 1048576:.1f} MB", flush=True)
 
     kinds = [True] if a.no_lite else [True, False]
+    # One version number for everything published together (build_apk.py says why).
+    now = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None)
+    os.environ["EBIBLE_VERSION_CODE"] = str(max(1, int((now - dt.datetime(2026, 1, 1)).total_seconds() // 60)))
     whole = build([], True)
     # Which languages are finished is what the every-language build carried;
     # build_site.py --complete-only decided it, and it is not decided twice.

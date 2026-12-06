@@ -114,9 +114,15 @@ public class MainActivity extends ComponentActivity {
     private boolean painted;           // the splash waits on this
     @Nullable private Integer barColour;                          // what the bars were last given
     @Nullable private volatile Speech speech;                     // the phone's voice, started when first asked for
-    @Nullable private Meaning meaning;                            // search by meaning, built the first time it is asked
-    @Nullable private String meaningFailed;                       // why it could not be, once that is known
-    @Nullable private ExecutorService meaningWork;                // one question at a time, off every thread the page waits on
+    /* Search by meaning belongs to the process, not to one screen of it. The
+       loaded model is forty megabytes of native memory that nothing frees by
+       itself, and the activity is made again whenever the reader backs out and
+       returns: held by the activity, each return loaded another and left the
+       last behind. */
+    @Nullable private static Meaning meaning;                     // built the first time it is asked
+    @Nullable private static volatile String meaningFailed;       // why it could not be, once that is known
+    @Nullable private static ExecutorService meaningWork;         // one question at a time, off every thread the page waits on
+    private static volatile int meaningLatest;                    // the newest question's number; older ones are not worth answering
     private long leaveAskedAt;                                    // when back was last pressed with nowhere to go
     private final Runnable recheckBars = this::matchBarsToPage;
 
@@ -533,7 +539,7 @@ public class MainActivity extends ComponentActivity {
                 boolean model = false;
                 for (String f : files) {
                     if (f.equals("encoder.onnx")) model = true;
-                    else if (f.startsWith("vecm_") && f.endsWith(".bin"))
+                    else if (f.startsWith("vecm_") && f.endsWith(".bin") && !f.startsWith("vecm_stories"))   // the stories' own vectors are not a language
                         out.append(out.length() > 0 ? "," : "").append(f, 5, f.length() - 4);
                 }
                 return model ? out.toString() : "";
@@ -555,9 +561,14 @@ public class MainActivity extends ComponentActivity {
          */
         @JavascriptInterface
         public void meaning(int seq, String lang, String question) {
+            meaningLatest = seq;
             meaningWorker().execute(() -> {
                 String hits = "null", why = "";
                 try {
+                    // A reader still typing asks at every pause. The questions
+                    // wait in line, and the answer that matters is the last:
+                    // one already overtaken is told so without running the model.
+                    if (seq != meaningLatest) throw new IllegalStateException("overtaken by a later question");
                     double[][] near = meaningModel().nearest(lang, question, 60);
                     StringBuilder b = new StringBuilder("[");
                     for (double[] h : near)
@@ -582,7 +593,7 @@ public class MainActivity extends ComponentActivity {
         }
     }
 
-    private synchronized ExecutorService meaningWorker() {
+    private static synchronized ExecutorService meaningWorker() {
         if (meaningWork == null) meaningWork = Executors.newSingleThreadExecutor();
         return meaningWork;
     }
@@ -592,9 +603,15 @@ public class MainActivity extends ComponentActivity {
      * time, because ONNX Runtime opens a file and an asset has no path. The
      * copy is named for this install, so an update brings its own model and the
      * last one's copy is cleared rather than left taking forty megabytes.
+     *
+     * It goes where Android's backup does not look. Backup gives an app
+     * twenty-five megabytes and skips the app altogether when it holds more,
+     * so a forty-megabyte model among the files cost the reader the backup of
+     * their place, their settings and their notes.
      */
     private Meaning meaningModel() {
         if (meaning != null) return meaning;
+        final android.content.Context app = getApplicationContext();
         long stamp;
         try {
             stamp = getPackageManager().getPackageInfo(getPackageName(), 0).lastUpdateTime;
@@ -602,10 +619,13 @@ public class MainActivity extends ComponentActivity {
             stamp = 0;
         }
         String keep = "encoder-" + stamp + ".onnx";
-        File[] old = getFilesDir().listFiles((d, n) -> n.startsWith("encoder-") && !n.equals(keep));
-        if (old != null) for (File f : old) //noinspection ResultOfMethodCallIgnored
-            f.delete();
-        meaning = new Meaning(name -> getAssets().open(name), new File(getFilesDir(), keep));
+        File home = app.getNoBackupFilesDir();
+        for (File dir : new File[]{home, app.getFilesDir()}) {     // getFilesDir: where earlier versions kept it
+            File[] old = dir.listFiles((d, n) -> n.startsWith("encoder-") && !(d.equals(home) && n.equals(keep)));
+            if (old != null) for (File f : old) //noinspection ResultOfMethodCallIgnored
+                f.delete();
+        }
+        meaning = new Meaning(name -> app.getAssets().open(name), new File(home, keep));
         return meaning;
     }
 
@@ -812,7 +832,17 @@ public class MainActivity extends ComponentActivity {
         }
 
         void say(String text, String lang, float rate, float pitch, String wanted, int id) {
-            if (text == null || text.isEmpty()) return;
+            if (text == null || text.trim().isEmpty()) {
+                // Nothing to say is still an answer the page is waiting for: left
+                // without one, its button went on offering to stop a reading
+                // that had never begun.
+                final int none = id;
+                runOnUiThread(() -> {
+                    if (web != null)
+                        web.evaluateJavascript("if(typeof window.speechDone==='function')speechDone(" + none + ",false)", null);
+                });
+                return;
+            }
             if (!ready) { pendingText = text; pendingLang = lang; pendingRate = rate; pendingPitch = pitch;
                           pendingVoice = wanted; pendingId = id; return; }
             Voice v = pick(lang, wanted);
@@ -872,7 +902,11 @@ public class MainActivity extends ComponentActivity {
                 // over before speak() has returned.
                 String name = "ebible" + run + "-" + spoken;
                 if (end >= text.length()) lastPiece = name;
-                tts.speak(piece, spoken == 0 ? TextToSpeech.QUEUE_FLUSH : TextToSpeech.QUEUE_ADD, null, name);
+                int took = tts.speak(piece, spoken == 0 ? TextToSpeech.QUEUE_FLUSH : TextToSpeech.QUEUE_ADD, null, name);
+                // An engine that has lost its service refuses the piece and calls
+                // nothing back; the page would wait on a reading that is not
+                // happening. It is told at once.
+                if (took != TextToSpeech.SUCCESS) { report(name, false); return; }
                 spoken++;
             }
             if (spoken == 0) tts.stop();       // nothing but spaces: at least stop what was already going
@@ -880,7 +914,15 @@ public class MainActivity extends ComponentActivity {
 
         void stop() {
             root.removeCallbacks(finish);
-            if (ready) tts.stop();             // the listener's onStop tells the page
+            // The engine's onStop tells the page - unless the last piece had
+            // already ended and only the quiet after it was being waited out.
+            // Then nothing is speaking, no onStop comes, and the check that
+            // would have reported has just been cancelled above: the app put
+            // in the background at that moment left the page showing Stop.
+            boolean ended = doneSeen && !reported;
+            String last = lastPiece;
+            if (ready) tts.stop();
+            if (ended && last != null) report(last, false);
         }
 
         void shutdown() {
@@ -1034,7 +1076,6 @@ public class MainActivity extends ComponentActivity {
     protected void onDestroy() {
         if (root != null) root.removeCallbacks(recheckBars);
         if (speech != null) { speech.shutdown(); speech = null; }
-        if (meaningWork != null) { meaningWork.shutdownNow(); meaningWork = null; }
         if (web != null) {
             holder.removeView(web);
             web.destroy();

@@ -49,6 +49,7 @@ from verify import OTHERS, SCRIPTS                       # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "scripts" / "build_site.py"
 OUT = ROOT / "targets" / "ui" / "ui.json"
+GIVEN = ROOT / "targets" / "ui" / "books.given.json"
 BATCH = 25                     # strings per call: small enough that one bad reply costs little
 TRIES = 3
 
@@ -71,6 +72,36 @@ def marked():
 
 def book_names():
     return [m["name"] for m in sorted(BOOKS.values(), key=lambda m: m["num"])]
+
+
+def given_names():
+    """{lang: {English name: the name that language's Bibles print}} - the names nobody is to be asked for.
+
+    The model was asked for the books' names one at a time and invented a good
+    many: Revelation came back in Japanese as "John's black book", Exodus in
+    Indonesian as Deuteronomy, 3 John in Thai as "Third Peter", and two books
+    often shared one name, so a reader typing it went to the wrong one. Names
+    are not a thing to translate. targets/ui/books.given.json holds them as the
+    standard Bible of each language prints them, and what is there is used
+    as it stands, over anything already in ui.json and over --redo.
+    """
+    if not GIVEN.exists():
+        return {}
+    return {k: v for k, v in json.loads(GIVEN.read_text(encoding="utf-8")).items() if not k.startswith("_")}
+
+
+def apply_given(table):
+    """Put the given names into the table; -> how many entries that changed."""
+    changed = 0
+    for lang, names in given_names().items():
+        if lang not in table:
+            continue                      # a language with no interface yet gets its names when it gets one
+        books = table[lang].setdefault("books", {})
+        for en, name in names.items():
+            if books.get(en) != name:
+                books[en] = name
+                changed += 1
+    return changed
 
 
 def load():
@@ -213,11 +244,16 @@ def ask(lang, kind, items):
 
 def run(langs, redo=False):
     table = load()
+    if apply_given(table):
+        save(table)
     ui_items, book_items = marked(), book_names()
+    given = given_names()
     for lang in langs:
         have = table.setdefault(lang, {})
         for kind, items in (("ui", ui_items), ("books", book_items)):
             done = {} if redo else dict(have.get(kind) or {})
+            if kind == "books":
+                done.update(given.get(lang, {}))          # given names are never asked for, --redo or not
             todo = [s for s in items if s not in done]
             # A string the reader no longer shows is dropped, so the file says
             # what the page says and nothing else.
@@ -266,7 +302,15 @@ def main():
     ap.add_argument("--lang", default="", help="comma list; default is every complete target but English")
     ap.add_argument("--redo", action="store_true", help="ask again for strings already translated")
     ap.add_argument("--list", action="store_true", help="say what is marked and what is translated")
+    ap.add_argument("--names", action="store_true",
+                    help="only put the given book names (targets/ui/books.given.json) into ui.json; asks the model nothing")
     a = ap.parse_args()
+    if a.names:
+        table = load()
+        n = apply_given(table)
+        save(table)
+        print(f"{n} book names set from {GIVEN.name}")
+        return
     ui_items, book_items = marked(), book_names()
     if a.list:
         table = load()

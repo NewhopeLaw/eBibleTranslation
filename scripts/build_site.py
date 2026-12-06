@@ -412,7 +412,7 @@ nav#books a.on .ct { color:var(--on-accent); opacity:.85; }
   border-radius:9px; text-decoration:none; color:var(--fg); }
 .chnav a.on { background:var(--accent); color:var(--on-accent); border-color:var(--accent); font-weight:700; }
 .chnav a.untr { color:var(--muted); border-style:dashed; }
-h2 { font-size:1.65em; font-weight:normal; margin:.3rem 0 .4rem; }
+h2 { font-size:1.65em; font-weight:normal; margin:.3rem 0 .4rem; overflow-wrap:anywhere; }
 h2 .lang { font:calc(13px * var(--ui)) system-ui,sans-serif; color:var(--muted); margin-left:.6rem; vertical-align:middle; }
 sup.v { color:var(--accent); font:600 .58em system-ui,sans-serif;
   margin:0 .18em 0 .05em; user-select:none; vertical-align:.55em; }
@@ -455,6 +455,10 @@ mark { background:var(--hl); color:inherit; border-radius:3px; padding:0 .1em; }
 main.inter .orig .w { display:inline-block; text-align:center; margin:0 .2em .45em 0; vertical-align:top; line-height:1.4; }
 main.inter .orig .w::after { content:attr(data-g); display:block; font:calc(11px * var(--ui))/1.25 system-ui,sans-serif; color:var(--muted); direction:ltr; max-width:9em; white-space:normal; margin-top:.1em; }
 main.inter .orig .w[data-m]::before { content:attr(data-m); display:block; font:calc(9.5px * var(--ui))/1.2 ui-monospace,Consolas,monospace; color:var(--accent); direction:ltr; }
+/* A long entry made the popup taller than a phone: it is fixed to the screen,
+   so its foot - "all occurrences", "close" - hung below the glass where no
+   scrolling could bring it. It is held to the screen and scrolls inside. */
+#wpop { max-height:calc(100vh - 16px); overflow-y:auto; overscroll-behavior:contain; }
 #wpop { position:fixed; z-index:40; max-width:26rem; background:var(--card); color:var(--fg); border:1px solid var(--border); border-radius:10px;
   box-shadow:0 10px 30px rgba(0,0,0,.25); padding:.7rem .9rem; font:calc(13px * var(--ui))/1.45 system-ui,sans-serif; white-space:normal; direction:ltr; text-align:left; }
 #wpop .hw { font-size:1.35em; } #wpop .hw .orig { font-size:1em; } #wpop .tl { color:var(--muted); margin-left:.4em; } #wpop .pos { color:var(--muted); font-size:calc(11px * var(--ui)); margin-left:.4em; }
@@ -617,7 +621,8 @@ ruby rt { font-size:.55em; color:var(--muted); letter-spacing:0; }
 [dir="rtl"] { text-align:right; }
 /* ---------- what a phone shows, and what it does not ---------- */
 @media (max-width:760px){
-  .par { grid-template-columns:1fr; }
+  .par { grid-template-columns:minmax(0,1fr); }          /* 1fr alone will not go narrower than its longest word */
+  .par .o, .par .e { overflow-wrap:anywhere; }
   .par .o, .par .a { border-bottom:0; padding-bottom:.1rem; }
   nav#books { display:none }
   header .brand, header .goto, header .sources, header #bookSel, header #tlSel, header .who,
@@ -697,7 +702,7 @@ ruby rt { font-size:.55em; color:var(--muted); letter-spacing:0; }
    visibility rather than opacity, so it cannot be tabbed to while invisible. */
 html.chrome-off #quick { visibility:visible; opacity:1; transform:none; }
 @media (min-width:761px){ #quick { display:none; } }
-.try { font:inherit; color:var(--accent); background:none; border:0; padding:0 .1rem; min-height:0;
+.try { font:inherit; color:var(--accent); background:none; border:0; padding:.55rem .3rem; min-height:44px;
   text-decoration:underline; cursor:pointer; }
 /* A verse taken hold of, and the bar of what can be done with it. The hold is
    marked with the same wash as a search hit, plus a ring, so it reads as held
@@ -725,13 +730,35 @@ html.chrome-off #quick { visibility:visible; opacity:1; transform:none; }
 #vbar button { font:calc(13px * var(--ui)) system-ui,sans-serif; min-height:44px; padding:.4rem .7rem;
   border:0; border-radius:10px; background:transparent; color:var(--fg); cursor:pointer; white-space:nowrap; }
 #vbar button:hover { background:var(--soft); }
-#vbar button.x { color:var(--muted); padding:.4rem .6rem; }
+#vbar button.x { color:var(--muted); padding:.4rem .6rem; min-width:44px; }
 __READALOUD_CSS__
 /* readaloud.py is shared with the dashboard, where the menu is used with a
    mouse; here a finger opens it by pressing and holding, and needs the room. */
 #ctx .it { min-height:48px; display:flex; flex-direction:column; justify-content:center; }
 </style>
 <script>
+/* Some browsers will not keep anything for a page: the in-app browsers that a
+   link opens in, a private window, a phone whose storage is full. There,
+   reading localStorage or writing to it throws, and since the settings are
+   read as the script starts, one refusal used to leave the reader a blank
+   page. So everything goes through a stand-in that never throws: it keeps to
+   the browser's storage where that works and to memory where it does not, so
+   the reader works for the visit and only forgets when it is closed. state
+   says which, for ?diag and for anything that must not pretend to have saved. */
+(function(){
+  var real = null, why = "";
+  try { real = window.localStorage; if (!real) why = "blocked (none)"; else { real.setItem("_t", "1"); real.removeItem("_t"); } }
+  catch (e) { why = "blocked (" + e.name + ")"; if (e.name !== "QuotaExceededError") real = null; }
+  var mem = {};
+  var safe = {
+    getItem: function(k){ if (k in mem) return mem[k]; try { return real ? real.getItem(k) : null; } catch (e) { return null; } },
+    setItem: function(k, v){ v = String(v);
+      try { if (real) { real.setItem(k, v); delete mem[k]; return; } } catch (e) { safe.state = "blocked (" + e.name + ")"; }
+      mem[k] = v; },
+    removeItem: function(k){ delete mem[k]; try { if (real) real.removeItem(k); } catch (e) {} },
+    state: why || "working" };
+  try { Object.defineProperty(window, "localStorage", {value: safe, configurable: true}); } catch (e) {}
+})();
 /* The skin, the mode and the type size are put on the page before anything is
    painted: a reader who chose the night skin should not be shown a white page
    first while the rest of the script parses. */
@@ -1081,7 +1108,7 @@ function neighbours(book, ch) {
   return {prev, next};
 }
 
-function esc(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;"); }
+function esc(s){ return (s == null ? "" : String(s)).replace(/&/g,"&amp;").replace(/</g,"&lt;"); }
 
 /* ---------- themes: what the chapters are about, gathered across the canon ---------- */
 const themesLoad = () => typeof THEMES !== "undefined" ? Promise.resolve() : loadJs("morph/themes.js");
@@ -1113,11 +1140,17 @@ function trajHtml(id){
 const themeName = t => (t && t[4] && t[4][0]) ? t[4][0] : "";
 const themeGloss = t => (t && t[4] && t[4][2]) ? t[4][2] : (t ? t[0] : "");
 const BARR = `A theme is not a word. One theme runs on many unrelated words, and one word serves many themes — the caution James Barr pressed on word studies. The vocabulary below is what these passages happen to use, ranked by how much more often each word stands here than elsewhere. It is evidence about the passages, not a definition of the theme.`;
+/* Every page drawn takes the next number. A view that has to fetch its data
+   first asks, when the data comes, whether its page is still the one on the
+   screen: a reader who had moved on used to have the old chapter's themes or
+   map drawn over the new page when the file arrived. */
+let PAGE = 0;
 async function renderThemes(book, ch, head){
-  const main = $("#main");
+  const main = $("#main"), page = PAGE;
   main.innerHTML = head + `<p class="empty">${esc(t('Loading themes…'))}</p>`;
-  try { await themesLoad(); } catch (e) { main.innerHTML = head + `<p class="empty">${esc(t('Themes are not built yet — run scripts/build_themes.py.'))}</p>`; return; }
+  try { await themesLoad(); } catch (e) { if (page === PAGE) main.innerHTML = head + `<p class="empty">${esc(t('Themes are not built yet — run scripts/build_themes.py.'))}</p>`; return; }
   try { await theolLoad(); } catch (e) {}
+  if (page !== PAGE) return;
   const here = (typeof CHTHEME !== "undefined" && CHTHEME[`${disp(book)}|${ch}`]) || [];
   let html = head + `<div class="thm">`;
   html += `<p class="empty" style="margin:0 0 .6rem">${esc(t('What the model found this chapter to be about, read chapter by chapter and then gathered across the whole Bible. This is a reading, not a tagged fact: every theme names the verses it came from, so it can be checked.'))}</p>`;
@@ -1168,9 +1201,10 @@ const chronLoad = () => typeof CHRON !== "undefined" ? Promise.resolve() : loadJ
 const KIND = {"age-father": "age at fathering", "age-at": "age at the time", "lifespan": "length of life",
               "reigned": "length of reign", "synchronism": "dated by another reign", "since": "years since an event", "span": "a span of years"};
 async function renderChron(book, ch, head){
-  const main = $("#main");
+  const main = $("#main"), page = PAGE;
   main.innerHTML = head + `<p class="empty">${esc(t('Loading chronology…'))}</p>`;
-  try { await chronLoad(); } catch (e) { main.innerHTML = head + `<p class="empty">${esc(t('Chronology is not built — run scripts/build_chronology.py.'))}</p>`; return; }
+  try { await chronLoad(); } catch (e) { if (page === PAGE) main.innerHTML = head + `<p class="empty">${esc(t('Chronology is not built — run scripts/build_chronology.py.'))}</p>`; return; }
+  if (page !== PAGE) return;
   const here = CHRON.data.filter(r => r[0] === dataKey(book) && r[1] == ch);
   const inBook = CHRON.data.filter(r => r[0] === dataKey(book));
   let html = head + `<div class="chron">`;
@@ -1263,6 +1297,7 @@ function drawMap(names, focus){
 }
 function mapControls(){
   const svg = $("#map"); if (!svg) return;
+  const [book0, ch0] = location.hash.slice(1).split("/");
   const apply = () => { svg.setAttribute("viewBox", `${mapView.x.toFixed(1)} ${mapView.y.toFixed(1)} ${mapView.w.toFixed(1)} ${mapView.h.toFixed(1)}`); };
   svg.onwheel = e => { e.preventDefault(); const r = svg.getBoundingClientRect();
     const mx = mapView.x + (e.clientX - r.left) / r.width * mapView.w, my = mapView.y + (e.clientY - r.top) / r.height * mapView.h;
@@ -1273,18 +1308,36 @@ function mapControls(){
   svg.onpointermove = e => { if (!drag) return; const r = svg.getBoundingClientRect();
     mapView.x = drag.vx - (e.clientX - drag.x) / r.width * mapView.w; mapView.y = drag.vy - (e.clientY - drag.y) / r.height * mapView.h; apply(); };
   svg.onpointerup = svg.onpointercancel = () => { drag = null; svg.classList.remove("drag"); };
-  svg.addEventListener("click", e => { const c = e.target.closest(".pin"); if (c) showPlace(c.dataset.p); });
+  /* The map takes hold of the pointer to be dragged, and a click made with a
+     mouse is then reported as a click on the map, not on the pin under it.
+     The pin is looked for where the click was. */
+  svg.addEventListener("click", e => {
+    const at = document.elementFromPoint(e.clientX, e.clientY), c = (at || e.target).closest(".pin");
+    if (c) showPlace(c.dataset.p, book0, ch0); });
 }
 function showPlace(name, book, ch){
+  /* A place found by searching is asked for before the map's data has ever
+     been wanted, and used to throw; it is fetched first. */
+  if (typeof PLACES === "undefined") {
+    placesLoad().then(() => { if (typeof PLACES !== "undefined") showPlace(name, book, ch); },
+                      () => toast("Place data is not in this copy."));
+    return;
+  }
   const p = PLACES[name]; if (!p) return;
   const cur = location.hash.slice(1).split("/");
   mapView = {x: mapXY(name)[0] - 90, y: mapXY(name)[1] - 56, w: 180, h: 112};
-  renderMapInto(book || cur[0], ch || cur[1], name);
+  // With no chapter given it is a place on its own, under its own heading, not a note on whatever chapter is open.
+  const alone = !book;
+  if (alone) ++PAGE;                       // a page of its own: a chapter still loading behind it must not draw over it
+  renderMapInto(book || cur[0], ch || cur[1], name, alone ? `<h2>${esc(name)}<small class="lang">${esc(t('on the map'))}</small></h2>` : undefined);
+  // A long chapter lists its places far below the map; the tap is answered where it can be seen.
+  const map = $("#map"); if (map) map.scrollIntoView({block: "nearest"});
 }
 async function renderMap(book, ch, head){
-  const main = $("#main");
+  const main = $("#main"), page = PAGE;
   main.innerHTML = head + `<p class="empty">${esc(t('Loading places…'))}</p>`;
-  try { await placesLoad(); } catch (e) { main.innerHTML = head + `<p class="empty">${esc(t('Place data is not built — run scripts/build_places.py.'))}</p>`; return; }
+  try { await placesLoad(); } catch (e) { if (page === PAGE) main.innerHTML = head + `<p class="empty">${esc(t('Place data is not built — run scripts/build_places.py.'))}</p>`; return; }
+  if (page !== PAGE) return;
   mapView = null;
   renderMapInto(book, ch, null, head);
 }
@@ -1292,6 +1345,7 @@ function renderMapInto(book, ch, focus, head){
   const main = $("#main");
   const found = chapterPlaces(book, ch);
   const names = [...found.keys()];
+  if (focus && !names.includes(focus) && PLACES[focus]) { names.push(focus); found.set(focus, []); }   // the place asked for is drawn, in this chapter or not
   head = head || main.dataset.head || "";
   main.dataset.head = head;
   if (!names.length) { main.innerHTML = head + `<p class="empty">No identified places in ${disp(book)} ${ch}. Place names come from the OpenBible.info geocoding data; many chapters mention none.</p>`; return; }
@@ -1302,7 +1356,7 @@ function renderMapInto(book, ch, focus, head){
   html += drawMap(names, focus);
   html += `<div class="plist">` + names.sort().map(n => {
     const vs = found.get(n), p = PLACES[n];
-    return `<a onclick="showPlace('${attr(n)}','${book}',${ch})">${esc(n)} <small>${vs.slice(0, 4).join(", ")}${vs.length > 4 ? "…" : ""}${p[3] ? " · " + esc(p[3]) : ""}</small></a>`;
+    return `<a onclick="showPlace('${jsq(n)}','${book}',${ch})">${esc(n)} <small>${vs.slice(0, 4).join(", ")}${vs.length > 4 ? "…" : ""}${p[3] ? " · " + esc(p[3]) : ""}</small></a>`;
   }).join("") + `</div>`;
   const f = focus && PLACES[focus];
   if (f) html += `<p class="empty">${esc(focus)} — ${f[0].toFixed(3)}°N, ${f[1].toFixed(3)}°E${f[2] ? " · located from " + esc(f[2]) : ""}${f[3] ? " · " + esc(f[3]) : ""}</p>`;
@@ -1339,7 +1393,7 @@ async function showRefs(book, ch, v, ev){
   const pr = typeof PAR !== "undefined" ? (((PAR[dataKey(book)] || {})[ch] || {})[v] || []) : [];
   let html = `<span class="cls" onclick="hideRefs()">✕</span><h4>${disp(book)} ${ch}:${v}</h4>`;
   const pls = (typeof PLACES !== "undefined" ? placesOf(book, ch, v).filter(n => PLACES[n]) : []);
-  if (pls.length) html += `<div class="pl">Places: ${pls.map(n => `<a onclick="hideRefs();setView('map');setTimeout(()=>showPlace('${attr(n)}','${book}',${ch}),300)">${esc(n)}</a>`).join("")}</div>`;
+  if (pls.length) html += `<div class="pl">Places: ${pls.map(n => `<a onclick="hideRefs();setView('map');setTimeout(()=>showPlace('${jsq(n)}','${book}',${ch}),300)">${esc(n)}</a>`).join("")}</div>`;
   if (pr.length) html += `<h4>Parallel passages</h4>` + pr.map(r => refRow(r[0].replace(/ /g, "_"), r[1], r[2], 0, Math.round(r[3] * 100) + "% shared wording")).join("");
   if (xr.length) html += `<h4>Cross-references <span style="font-weight:400;text-transform:none">(Treasury of Scripture Knowledge via OpenBible.info)</span></h4>`
     + xr.slice(0, 25).map(r => refRow(r[0].replace(/ /g, "_"), r[1], r[2], r[3], "")).join("");
@@ -1360,9 +1414,10 @@ document.addEventListener("click", e => { if (!e.target.closest("#vpop") && !e.t
 document.addEventListener("keydown", e => { if (e.key === "Escape" && !vpop.hidden) { hideRefs(); e.stopImmediatePropagation(); } });
 window.addEventListener("hashchange", hideRefs);
 async function renderHarmony(book, ch, head, shown){    // the chapter beside its parallels, verse by verse
-  const main = $("#main");
+  const main = $("#main"), page = PAGE;
   main.innerHTML = head + `<p class="empty">${esc(t('Loading parallels…'))}</p>`;
   await parLoad().catch(() => {});
+  if (page !== PAGE) return;
   const P = typeof PAR !== "undefined" ? (PAR[dataKey(book)] || {})[ch] || {} : {};
   const src = (DATA[book][ch] || {}).src || {};
   const nums = Object.keys(src).filter(k => !k.startsWith("_")).map(Number).sort((a, b) => a - b);
@@ -1573,6 +1628,10 @@ function oursHtml(tag){                                  // our own entry, writt
 }
 const WRE = /[\p{L}\p{M}\p{N}]+(?:['\u2019][\p{L}\p{M}\p{N}]+)*/gu;   // same tokenizer as build_morph.py
 const attr = t => esc(t).replace(/"/g, "&quot;");
+/* For a name written into onclick="f('...')": the browser undoes the HTML
+   first and reads the script second, so a quote in King's Pool has to be
+   escaped for the script, and that escaped for the attribute. */
+const jsq = t => attr(String(t).replace(/\\/g, "\\\\").replace(/'/g, "\\'"));
 function wrapSrc(text, book, ch, v){                     // words as spans; gloss + code attached when the book's tags are loaded
   const m = MORPH[dataKey(book)], vw = m && m[ch] && m[ch][v]; let i = 0, out = "", last = 0;
   for (const x of text.matchAll(WRE)) {
@@ -1598,6 +1657,7 @@ function hidePop(){ wpop.hidden = true; if (wsel) { wsel.classList.remove("sel")
 async function showPop(el){
   const [book, ch, v, i] = el.dataset.k.split("/");
   await morphLoad(book); await lexLoad(); await Promise.all([lexxLoad().catch(() => {}), lexxtLoad(tl).catch(() => {}), synLoad(book).catch(() => {}), domLoad().catch(() => {}), lexemeLoad().catch(() => {}), themesLoad().catch(() => {})]);
+  if (!el.isConnected) return;                           // the page it was on was left while its data loaded
   const m = MORPH[dataKey(book)], d = m && m[ch] && m[ch][v] && m[ch][v][i];
   if (wsel) wsel.classList.remove("sel"); wsel = el; el.classList.add("sel");
   let html = `<div class="hw"><span class="orig">${esc(el.textContent)}</span>`;
@@ -1623,9 +1683,10 @@ async function showPop(el){
   reachable(wpop);
   const r = el.getBoundingClientRect(), W = wpop.offsetWidth, H = wpop.offsetHeight;
   let x = Math.min(r.left, window.innerWidth - W - 10), y = r.bottom + 6; if (y + H > window.innerHeight - 8) y = Math.max(8, r.top - H - 6);
+  y = Math.max(8, Math.min(y, window.innerHeight - H - 8));          // on the screen, whatever the word's place on it
   wpop.style.left = Math.max(8, x) + "px"; wpop.style.top = y + "px";
 }
-document.addEventListener("click", e => { const w = e.target.closest("main .w"); if (w && adv()) { showPop(w); return; } if (!e.target.closest("#wpop")) hidePop(); });
+document.addEventListener("click", e => { const w = e.target.closest("main .w[data-k]"); if (w && adv()) { showPop(w); return; } if (!e.target.closest("#wpop")) hidePop(); });
 document.addEventListener("keydown", e => { if (e.key === "Escape" && !wpop.hidden) { hidePop(); e.stopImmediatePropagation(); } });
 window.addEventListener("hashchange", hidePop);
 const byNum = {}; for (const b in ORDER) byNum[ORDER[b]] = b;
@@ -1689,7 +1750,12 @@ function gsOpen(tag, code){
 }
 function gsFieldsFromCode(code){                         // prefill the form from a word's code: "HVqp3ms" / "V-AAI-3S" / "N-NSF"
   const out = [];
-  if (/^[HA]/.test(code)) { const c = code.split("/").pop().replace(/^[HA]/, ""), fn = c[0]; out.push(["fn", fn]);
+  if (/^[HA]/.test(code)) {
+    /* The code names every part of the word - "HC/Vqw3ms" is "and" with a
+       verb, "HNcmsc/Sp3ms" a noun with a suffix - and the part to search by
+       is the word itself, not whatever stands last. */
+    const ps = code.slice(1).split("/");
+    const c = ps.find(x => x[0] === "V") || ps.find(x => x[0] === "N") || ps.find(x => x[0] === "A") || ps.find(x => !"CRTS".includes(x[0])) || ps[0], fn = c[0]; out.push(["fn", fn]);
     if (fn === "V") { out.push(["stem", c[1]], ["form", c[2]]); const t = c.slice(3); const p = t.match(/[123]/); if (p) out.push(["person", p[0]]); const g = t.match(/[mfcb]/); if (g) out.push(["gender", g[0]]); const n = t.match(/[spd]/); if (n) out.push(["number", n[0]]); }
     else if (fn === "N" || fn === "A") { const t = c.slice(2); if (t[0]) out.push(["gender", t[0]]); if (t[1]) out.push(["number", t[1]]); if (t[2]) out.push(["state", t[2]]); } }
   else { const parts = code.split("-"); out.push(["fn", parts[0]]);
@@ -1700,13 +1766,19 @@ function gsFieldsFromCode(code){                         // prefill the form fro
 function gsMatch(code, q){                               // does a word's code satisfy the form
   if (!code) return false;
   if (q.lang !== "G") {
-    const c = code.split("/").pop(); if (c[0] !== q.lang && !(code[0] === q.lang && code.split("/").length === 1)) { if (code[0] !== q.lang) return false; }
-    const body = c.replace(/^[HA]/, "");
-    if (q.fn && body[0] !== q.fn) return false;
-    if (body[0] === "V") { if (q.stem && body[1] !== q.stem) return false; if (q.form && body[2] !== q.form) return false;
-      const t = body.slice(3); if (q.person && !t.includes(q.person)) return false; if (q.gender && !t.includes(q.gender)) return false; if (q.number && !t.includes(q.number)) return false; }
-    else { const t = body.slice(1); if (q.stem || q.form) return false; if (q.person && !t.includes(q.person)) return false; if (q.gender && !t.includes(q.gender)) return false; if (q.number && !t.includes(q.number)) return false; if (q.state && !t.endsWith(q.state)) return false; }
-    return true;
+    /* The language is the code's first letter, once, and the word may be
+       several parts ("ANcbsd/Ta", a noun and its article). Only the last
+       part used to be read, so a noun with a suffix or an article was not a
+       noun: Aramaic nouns in the determined state came to one in the whole
+       Bible. The word matches if any one part of it is what was asked for. */
+    if (code[0] !== q.lang) return false;
+    return code.slice(1).split("/").some(body => {
+      if (q.fn && body[0] !== q.fn) return false;
+      if (body[0] === "V") { if (q.stem && body[1] !== q.stem) return false; if (q.form && body[2] !== q.form) return false;
+        const t = body.slice(3); if (q.person && !t.includes(q.person)) return false; if (q.gender && !t.includes(q.gender)) return false; if (q.number && !t.includes(q.number)) return false; }
+      else { const t = body.slice(1); if (q.stem || q.form) return false; if (q.person && !t.includes(q.person)) return false; if (q.gender && !t.includes(q.gender)) return false; if (q.number && !t.includes(q.number)) return false; if (q.state && !t.endsWith(q.state)) return false; }
+      return true;
+    });
   }
   const parts = code.split("-");
   if (q.fn && parts[0] !== q.fn) return false;
@@ -1720,17 +1792,27 @@ async function gsRun(){
   const val = id => ($("#gs_" + id) || {}).value || "";
   const q = {lang: val("lang"), fn: val("fn"), stem: val("stem"), form: val("form"), person: val("person"), gender: val("gender"), number: val("number"), state: val("state"),
              tense: val("tense"), voice: val("voice"), mood: val("mood"), kase: val("kase"), tag: val("tag").trim(), book: val("book")};
+  /* The search is a place of its own on the way back: Back from one of its
+     hits used to land on the form with every field empty and no results. */
+  trailPush("gsrun|" + JSON.stringify(q), () => {
+    gsOpen();
+    const L = $("#gs_lang"); if (L) { L.value = q.lang; L.onchange(); }
+    for (const k in q) { const el = $("#gs_" + k); if (el) el.value = q[k]; }
+    gsRun();
+  });
   const res = $("#results"); res.innerHTML = `<p class="empty">${esc(t('Loading the tagged text…'))}</p>`;
-  const books = q.book ? [q.book] : srcBooks.filter(b => (q.lang === "G") === (ORDER[b] > 39));
+  /* A book chosen in the other language's testament has no such words; it used to answer with the wrong language's. */
+  const rightSide = b => (q.lang === "G") === (ORDER[b] > 39);
+  const books = q.book ? [q.book].filter(rightSide) : srcBooks.filter(rightSide);
   let loadedN = 0;
   for (const b of books) { try { await morphLoad(b); } catch (e) {} loadedN++; if (loadedN % 8 === 0) res.innerHTML = `<p class="empty">Loading the tagged text… ${loadedN}/${books.length}</p>`; }
   const hits = [];
-  for (const b of books) { const m = MORPH[dataKey(b)]; if (!m) continue;
+  all: for (const b of books) { const m = MORPH[dataKey(b)]; if (!m) continue;
     for (const ch in m) for (const v in m[ch]) { const ws = m[ch][v];
       for (let i = 0; i < ws.length; i++) { const w = ws[i]; if (!w) continue;
         if (q.tag && rootTag(w[0]) !== q.tag && !(w[0].match(TAGRE) || []).includes(q.tag)) continue;
         if (!gsMatch(w[1], q)) continue;
-        hits.push([ORDER[b], +ch, +v, i]); if (hits.length >= 5000) break; } } }
+        hits.push([ORDER[b], +ch, +v, i]); if (hits.length >= 5000) break all; } } }
   hits.sort((a, b) => a[0] - b[0] || a[1] - b[1] || a[2] - b[2] || a[3] - b[3]);
   res.innerHTML = `<p class="empty">${hits.length}${hits.length >= 5000 ? "+" : ""} word${hits.length === 1 ? "" : "s"} found.</p>` + hitsHtml(hits, 600);
 }
@@ -1740,10 +1822,19 @@ const flat = t => ruby(esc(t)).replace(/\n\n/g,"\n").trim();
 const tdir = t => (TARGETS[t] && TARGETS[t].dir) || "ltr";
 
 function renderChapter(book, ch, highlightVerse) {
-  const chData = DATA[book] && DATA[book][ch];
+  const page = ++PAGE;
+  const known = Object.prototype.hasOwnProperty.call(DATA, book);
+  const chData = known && Object.prototype.hasOwnProperty.call(DATA[book], ch) && DATA[book][ch];
   const main = $("#main");
-  navRender(book);
-  if (!chData) { main.innerHTML = `<p class="empty">${disp(book)} ${ch} is not in the source texts.</p>`; return; }
+  if (known) navRender(book);
+  if (!chData) {
+    /* Not a dead end: the way on is offered, to the book's first chapter if
+       the book is ours, and otherwise to wherever reading began. */
+    const to = known ? `${book}/1` : (lastPlace() || `${srcBooks[0]}/1`);
+    main.innerHTML = `<p class="empty">${esc(known ? disp(book) : String(book))} ${esc(String(ch))} is not in the source texts.</p>`
+      + `<p class="empty"><a href="#${to}">${esc(disp(to.split("/")[0]))} ${esc(to.split("/")[1])}</a></p>`;
+    return;
+  }
   const trs = chData.tr || {};
   const avail = Object.keys(TARGETS).filter(t => trs[t]);
   const shown = trs[tl] ? tl : avail[0];              // fall back to any translation this chapter has
@@ -1756,6 +1847,11 @@ function renderChapter(book, ch, highlightVerse) {
   /* The analysis views read the original text, not the translation, so an
      untranslated chapter is no reason to refuse them — the Gospels are exactly
      where a reader wants the parallels, and they were unreachable there. */
+  /* A link to a verse is a request to read it. With Places or Chronology as
+     the standing view, the link changed the address and drew the same map
+     again, with no verse on it, and looked dead. For that visit the text is
+     shown; the view the reader chose is still theirs for the next chapter. */
+  if (highlightVerse && (v === "themes" || v === "harm" || v === "map" || v === "chron")) v = tr ? "tr" : "orig";
   const analysis = v === "themes" || v === "harm" || v === "map" || v === "chron";
   if (!src) v = "tr";
   else if (!tr && !analysis) v = ((v === "lxx" || v === "hl") && lxx) ? v : "orig";
@@ -1815,7 +1911,7 @@ function renderChapter(book, ch, highlightVerse) {
   if (src && adv() && !MORPH[dataKey(book)]) {
     if (inter && adv()) html += `<p class="empty" role="status">Loading the word tags for ${disp(book)}…</p>`;
     morphLoad(book)
-      .then(() => { if (location.hash.slice(1).split("/").slice(0, 2).join("/") === `${book}/${ch}`) route(); })
+      .then(() => { if (page === PAGE && location.hash.slice(1).split("/").slice(0, 2).join("/") === `${book}/${ch}`) route(); })
       .catch(() => toast(`The word tags for ${disp(book)} could not be loaded, so there are no glosses or parsing here. The text itself is unaffected.`));
   }
   main.setAttribute("lang", (v === "orig" || v === "lxx" || v === "hl") ? "" : (shown || "en"));
@@ -1905,7 +2001,7 @@ function renderChapter(book, ch, highlightVerse) {
   if (highlightVerse) {
     const el = document.getElementById(`v-${book}-${ch}-${highlightVerse}`);
     if (el) { el.scrollIntoView({block:"center"}); el.classList.add("flash"); }
-  } else window.scrollTo(0,0);
+  } else window.scrollTo({top: 0, behavior: "instant"});
 }
 
 /* ---------- reference finder ---------- */
@@ -1918,6 +2014,14 @@ function bookFromName(s){
   const k = nameKey(s);
   if (!k) return null;
   if (ABBREV[k]) return ABBREV[k];
+  /* The whole name first, in any language: "John" in Thai is also how
+     "1 John" begins, and the first book to start with what was typed won. */
+  const exact = allBooks.find(b => nameKey(b) === k);
+  if (exact) return exact;
+  for (const l of [dl, ...Object.keys(UI).filter(x => x !== dl)]) {
+    const names = UI[l] && UI[l].books; if (!names) continue;
+    for (const name in names) if (nameKey(names[name]) === k) return name.replace(/ /g, "_");
+  }
   const en = allBooks.find(b => nameKey(b).startsWith(k));
   if (en) return en;
   for (const l of [dl, ...Object.keys(UI).filter(x => x !== dl)]) {
@@ -1929,10 +2033,15 @@ function bookFromName(s){
 function goRef(input) {
   /* Any script for the name: a Thai reader types ปฐมกาล 2:7, and used to be
      answered by nothing, because only a-z was allowed. */
-  const m = input.trim().match(/^(\d?\s*[\p{L}\p{M}][\p{L}\p{M}\s.]*?)\s*(\d+)?(?:[:：]\s*(\d+))?$/u);
+  /* As people write them: "John 3:16", "John 3 16", "john3.16", and a range,
+     "John 3:16-18", which goes to its first verse. */
+  const m = input.trim().match(/^(\d?\s*[\p{L}\p{M}][\p{L}\p{M}\s.]*?)\s*(\d+)?(?:\s*[:：.\s]\s*(\d+))?(?:\s*[-\u2013]\s*\d+)?$/u);
   if (!m) return false;
   const book = bookFromName(m[1]);
   if (!book) return false;
+  /* This text numbers chapters as the Hebrew does, and Malachi has three: an
+     English Bible's Malachi 4:1-6 is 3:19-24 here, and used to be a dead end. */
+  if (book === "Malachi" && m[2] === "4") { m[2] = "3"; m[3] = String(18 + (+m[3] || 1)); }
   goto(`#${book}/${m[2]||1}${m[3] ? "/"+m[3] : ""}`);
   return true;
 }
@@ -1940,7 +2049,12 @@ function goRef(input) {
 /* ---------- search (in the selected translation) ---------- */
 const BUILD = "__BUILT__";               // when this page was built, so a phone can say which copy it is running
 const IDX = {};
-const idxLoad = name => IDX[name] ? Promise.resolve() : loadJs(`morph/idx_${name}.js`);
+/* An index is words to verses, and "constructor" and "valueOf" are words: on
+   an ordinary object they are found whether indexed or not, as the functions
+   every object inherits, and searching for one threw. An index is given no
+   such inheritance as it is loaded. */
+const idxLoad = name => IDX[name] ? Promise.resolve()
+  : loadJs(`morph/idx_${name}.js`).then(() => { if (IDX[name]) Object.setPrototypeOf(IDX[name], null); });
 const foldTerm = t => t.normalize("NFD").replace(/[\u0300-\u036f\u0591-\u05c7]/g, "").normalize("NFC").toLowerCase();
 function idxVerses(name, term){                          // -> verse ids for one term, or null when it is not indexed
   const enc = IDX[name] && IDX[name][term]; if (!enc) return null;
@@ -1957,7 +2071,7 @@ const byNumBook = {}; for (const b in ORDER) byNumBook[ORDER[b]] = b;
    indexed by its pieces of up to three characters, so a longer one is every one
    of its threes, where it used to be only the first. `forms` lets the caller say
    that a word may be answered by others - loved and loving for love. */
-const NOSPACE = /[㐀-鿿豈-﫿぀-ヿ฀-๿]/;
+const NOSPACE = /[㐀-鿿豈-﫿぀-ヿ฀-๿က-႟ꩠ-ꩿꧠ-꧿]/;
 const TERMS = {};                                        // index name -> its terms, listed once
 function idxCandidates(name, q, forms){                  // verses holding every word of the query, or null with no index
   const index = IDX[name]; if (!index) return null;
@@ -2047,7 +2161,8 @@ async function diagnostics(){
   const chapters = srcBooks.reduce((n, b) => n + Object.keys(DATA[b]).length, 0);
   const translated = srcBooks.reduce((n, b) => n + Object.values(DATA[b]).filter(c => c.tr && c.tr[tl]).length, 0);
   let store = "working";
-  try { localStorage.setItem("_t", "1"); localStorage.removeItem("_t"); } catch (e) { store = `blocked (${e.name})`; }
+  try { localStorage.setItem("_t", "1"); localStorage.removeItem("_t"); if (localStorage.state) store = localStorage.state; } catch (e) { store = `blocked (${e.name})`; }
+  if (store !== "working") store += " - settings last only until the reader is closed";
   const rows = [["Built", BUILD], ["Address", location.href], ["Reading language", tl],
                 ["Languages in this copy", Object.keys(TARGETS).join(", ") || "none"],
                 ["Books / chapters", `${srcBooks.length} / ${chapters}`],
@@ -2088,8 +2203,8 @@ function stemOf(w){
 const STEMS = new WeakMap();                             // index -> {stem: [its terms]}, built the first time it is asked
 function formsOf(index, w){
   let g = STEMS.get(index);
-  if (!g) { g = {}; for (const t in index) (g[stemOf(t)] || (g[stemOf(t)] = [])).push(t); STEMS.set(index, g); }
-  return g[stemOf(w)] || (index[w] ? [w] : []);
+  if (!g) { g = Object.create(null); for (const t in index) (g[stemOf(t)] || (g[stemOf(t)] = [])).push(t); STEMS.set(index, g); }
+  return g[stemOf(w)] || (Object.prototype.hasOwnProperty.call(index, w) ? [w] : []);
 }
 function foldFind(index, q, relax){                      // numbers answering every word of the query, in any of its forms
   if (!index) return [];
@@ -2161,7 +2276,7 @@ const ENTOPEN = {
   lexeme: e => e[1][0] === "e" ? `showLexeme('${attr(e[1])}')` : `showConc('${attr(e[1])}')`,
   field: e => `showDomain('${attr(e[1])}')`,
   theme: e => `showTheme('${attr(e[1])}')`,
-  place: e => `showPlace('${attr(e[1])}')`,
+  place: e => `showPlace('${jsq(e[1])}')`,
   idiom: e => `showConc('${attr(e[1].split("#")[0])}')`,   // the word it was recorded under
 };
 const ENTKIND = {lexeme: "word", field: "field", theme: "theme", place: "place", idiom: "phrase"};
@@ -2287,6 +2402,7 @@ let SR = null;                                            // the search on the p
 let SEARCHSEQ = 0;
 const FIRST = 100;                                        // verses drawn at once; the rest wait to be asked for
 async function search(q) {
+  if (hearing) stopSpeaking();           // the results cover the verses, and with them the only Stop
   navRender(null);
   q = q.trim();
   const main = $("#main");
@@ -2537,7 +2653,15 @@ function meaningDone(n, hits, why){
   const done = ASKING.get(n); if (!done) return;
   ASKING.delete(n); done(Array.isArray(hits) ? hits : {why: why || "no answer"});
 }
-const askModel = (lang, q) => new Promise(done => { const n = ++ASKN; ASKING.set(n, done); AndroidApp.meaning(n, lang, q); });
+/* The app may fail to take the question, or take it and never answer. Either
+   used to leave "Looking for verses like this..." on the page for good, the
+   first with an error over it; both now count as no answer, and the table is
+   tried instead. */
+const askModel = (lang, q) => new Promise(done => {
+  const n = ++ASKN; ASKING.set(n, done);
+  setTimeout(() => meaningDone(n, null, "no answer in 20 seconds"), 20000);
+  try { AndroidApp.meaning(n, lang, q); } catch (e) { meaningDone(n, null, String(e && e.message || e)); }
+});
 async function likeDraw(mine, verse){
   const slot = $("#likeslot"); if (!slot) return;
   const note = `<p class="sectnote">${esc(t('Looking for verses like this…'))}</p>`;
@@ -2858,6 +2982,10 @@ function verseContent(r){                                // what is actually on 
   // that show only the originals, the translation is not there to be quoted.
   if (view !== "orig" && view !== "lxx" && view !== "hl" && tr && tr.verses[r.v])
     return {txt: tr.verses[r.v].trim().replace(/\n+/g, " "), lang};
+  // In the Septuagint views the verse that is held is the Greek one: it was
+  // the Hebrew behind it that got copied and read out.
+  if ((view === "lxx" || view === "hl") && d.src && d.src._lxx && d.src._lxx[r.v])
+    return {txt: d.src._lxx[r.v], lang: "grc"};
   if (d.src && d.src[r.v])
     return {txt: d.src[r.v], lang: (d.src._lang && d.src._lang[r.v]) || d.lang || "hbo"};
   return tr && tr.verses[r.v] ? {txt: tr.verses[r.v].trim().replace(/\n+/g, " "), lang} : null;
@@ -3099,7 +3227,8 @@ function speakVerse(txt, lang, id){
     catch (e) { PHONE.speak(txt, lang, VOICE.rate, VOICE.pitch, name); }   // a shell from before readings were numbered
     return id;
   }
-  if (typeof ttsSpeak === "function") ttsSpeak(txt, lang, null, ok => speechDone(id, ok));
+  if (typeof ttsSpeak === "function" && ttsSpeak(txt, lang, null, ok => speechDone(id, ok)) === false)
+    toast(noVoiceHelp(lang));              // no voice came for it: say so, rather than a button that flips back in silence
   return id;
 }
 /* A recording is a chapter, and a verse is played out of it from where it
@@ -3270,7 +3399,7 @@ function drawVbar(){
   // Four things and a reference do not fit across a phone; the reference then
   // takes the line above rather than the close button being left on one of
   // its own underneath.
-  vbar.classList.toggle("wide", many || vbar.querySelectorAll("button").length > 4);
+  vbar.classList.toggle("wide", many || vbar.querySelectorAll("button").length > 4 || window.innerWidth < 360);
   vbar.hidden = false;
   speakUi();
   reachable(vbar);
@@ -3289,10 +3418,15 @@ function showFirstRefs(){
    is what a reader who is not collecting verses expects. A word in advanced
    mode belongs to the word popup, so it is left alone. */
 document.addEventListener("click", e => {
+  /* A tray's control often redraws the tray, and by the time the click gets
+     here the thing that was tapped is no longer in the page - or in any
+     dialog. It was taken for a tap on nothing, which lets go of the held
+     verses and stops the reading: changing the text size did both. */
+  if (!e.target.isConnected) return;
   if (e.target.closest("#vbar")) return;
   const num = e.target.closest("sup.v");
   if (num) { if (num.dataset.v) toggleVerse(num.dataset.v); return; }
-  if (adv() && e.target.closest("main .w")) { dropVerse(); return; }
+  if (adv() && e.target.closest("main .w[data-k]")) { dropVerse(); return; }
   if (e.target.closest("#wpop, #vpop, #ctx, dialog, header, #tabbar")) return;
   const el = verseOf(e.target), r = el && verseRef(el);
   if (!r) { dropVerse(); return; }
@@ -3353,7 +3487,7 @@ window.androidBack = function(){
 const SHEETS = {nav: $("#navSheet"), search: $("#searchSheet"), tools: $("#toolsSheet"), set: $("#setSheet"), miles: $("#milesSheet"), get: $("#getSheet")};
 const OPENERS = {nav: ["#tbBooks", "#title"], search: ["#tbSearch"], tools: ["#tbTools", "#toolsBtn"], set: ["#tbDisp", "#gear"], miles: [], get: ["#getBtn"]};
 const mqNarrow = matchMedia("(max-width:760px)");
-let openName = null, navBook = null, navPane = "chapters";
+let openName = null, navBook = null, navPane = "chapters", scrimAt = 0;
 function openSheet(name){
   const d = SHEETS[name]; if (!d) return;
   if (openName === name) { closeSheet(); return; }
@@ -3362,8 +3496,9 @@ function openSheet(name){
   openName = name;
   voiceListOpen = false;                   // the voice list starts folded every time the tray is opened
   drawSheet(name);
-  const bd = d.querySelector(".bd"); if (bd) bd.scrollTop = 0;    // a tray opens at its top, wherever it was left
   if (d.showModal) d.showModal(); else d.setAttribute("open", "");
+  // After it is shown: a tray that is not on the screen has nothing to scroll, and the line did nothing.
+  const bd = d.querySelector(".bd"); if (bd) bd.scrollTop = 0;    // a tray opens at its top, wherever it was left
   d.style.transform = "";
   showChrome(); markOpeners();
   /* The search tray used to put the keyboard up as it opened. It now leads
@@ -3407,15 +3542,23 @@ function dragToClose(d){
 }
 for (const n in SHEETS) {
   const d = SHEETS[n];
-  d.addEventListener("close", () => { if (openName === n) { openName = null; markOpeners(); } });
+  d.addEventListener("close", () => { if (openName === n && !d.open) { openName = null; markOpeners(); } });
   /* Outside the sheet is the scrim. It listens for the touch as well as the
      click: with the keyboard up, the first tap outside is spent dismissing it
      and the click never arrives, so the tray would need tapping twice. */
   d.addEventListener("click", e => { if (e.target === d) closeSheet(); });
-  d.addEventListener("pointerdown", e => { if (e.target === d && e.pointerType === "touch") closeSheet(); });
+  d.addEventListener("pointerdown", e => { if (e.target === d && e.pointerType === "touch") { scrimAt = Date.now(); closeSheet(); } });
   d.querySelector("[data-close]").onclick = closeSheet;
   dragToClose(d);
 }
+/* Closing on the touch means the tray is gone before the click that belongs
+   to the same tap arrives, and the click then lands on whatever the tray was
+   covering: a tap beside the tray, over the chapter name, closed it and opened
+   Books; over the arrow, it also went back a page. That one click is caught
+   before anything hears it. */
+document.addEventListener("click", e => {
+  if (Date.now() - scrimAt < 450) { scrimAt = 0; e.preventDefault(); e.stopPropagation(); }
+}, true);
 for (const n in OPENERS) for (const s of OPENERS[n]) { const el = $(s); if (el) el.onclick = () => openSheet(n); }
 window.addEventListener("hashchange", closeSheet);
 /* A modal <dialog> closes itself on Escape; the fallback for a browser without
@@ -3891,7 +4034,9 @@ function drawSettings(){
       <button type="button" data-pair="0" aria-pressed="${view !== "pair"}">${esc(TARGETS[tl].native)}</button>
       <button type="button" data-pair="1" aria-pressed="${view === "pair"}">${esc(TARGETS[tl].native)} · English</button></div>
     <p class="hint">${esc(t('For two readers of one page: every verse with the English beside it, and the search answered in either language. A verse found through the English opens this way.'))}</p>`;
-  h += `<div class="shead">${esc(t("Read aloud"))}</div><p class="hint">${PHONE
+  h += `<div class="shead">${esc(t("Read aloud"))}</div><p class="hint">${PHONE && speechFor(tl) === "no" && !recCount(tl)
+      ? esc(noVoiceHelp(tl))               // the app offered Listen in words for languages it then had no Listen for
+      : PHONE
       ? esc(t("Tap a verse and choose Listen. The voices are the phone's own, so whichever languages it has installed are the ones it can read; Hebrew and Greek are read with modern voices."))
       : PREVIEW && previewVoice(tl, {book: "John", ch: 1, v: 1})
       ? esc(`Phone preview: ${langName(tl)} is read by the phone's own voice, taught from the recordings and run here as a phone runs it (exported ${new Date(PREVIEWINFO.voice[tl].made * 1000).toLocaleString([], {month: "short", day: "numeric", hour: "2-digit", minute: "2-digit"})}). Tap a verse and choose Listen.`)
@@ -4508,14 +4653,20 @@ document.addEventListener("keydown", e => {
    have (a book left out of a smaller build) is passed over. */
 function lastPlace(){
   const [b, c] = (localStorage.getItem("place") || "").split("/");
-  return DATA[b] && DATA[b][c] ? `${b}/${c}` : null;
+  return own(DATA, b) && own(DATA[b], c) ? `${b}/${c}` : null;
 }
+const own = (o, k) => Object.prototype.hasOwnProperty.call(o, k);
 function route() {
-  const h = decodeURIComponent(location.hash.slice(1));
+  /* The address is whatever someone typed or was sent. A stray "%" used to
+     stop the page with nothing drawn; "#John" read "John undefined"; and a
+     book name was written into the page as markup, so a link could carry a
+     script. It is decoded with care, a missing chapter is the first, and a
+     name that is no book of ours is only ever shown as text. */
+  let h; try { h = decodeURIComponent(location.hash.slice(1)); } catch (e) { h = ""; }
   if (!h) { const last = lastPlace(), b = booksWith(tl)[0] || srcBooks[0];
             if (last || b) location.hash = last ? `#${last}` : `#${b}/1`; return; }
-  const [book, ch, v] = h.split("/");
-  if (DATA[book] && DATA[book][ch]) localStorage.setItem("place", `${book}/${ch}`);
+  const [book, ch0, v] = h.split("/"), ch = ch0 || "1";
+  if (own(DATA, book) && own(DATA[book], ch)) localStorage.setItem("place", `${book}/${ch}`);
   $("#q").value = "";
   const p = readPlace();
   trailPush(p.key, p.run);
@@ -4565,17 +4716,27 @@ for (const name of ["browseThemes", "showTheme", "browseArguments", "showArgumen
                     "gsOpen", "search"]) {
   const fn = window[name];
   if (typeof fn !== "function") continue;
-  window[name] = function(...a){ trailPush(name + "|" + a.join("|"), () => fn(...a)); return fn(...a); };
+  window[name] = function(...a){ ++PAGE; trailPush(name + "|" + a.join("|"), () => fn(...a)); return fn(...a); };
 }
 $("#back").onclick = goBack;
 let refDeb;                                   // the page follows the reference as it is typed; Enter is optional
 $("#ref").addEventListener("input", e => {
   clearTimeout(refDeb);
   const val = e.target.value;
+  /* On a wide screen the page follows the reference as it is typed. On a phone
+     the box is in a tray over the page, and following "J" to Joshua closed the
+     tray and emptied the box before the second letter: there it waits for Enter. */
+  if (mqNarrow.matches) return;
   refDeb = setTimeout(() => { if (val.trim()) goRef(val); }, 350);
 });
 $("#ref").addEventListener("keydown", e => {
-  if (e.key === "Enter") { clearTimeout(refDeb); if (goRef(e.target.value)) e.target.value = ""; }
+  if (e.key === "Enter") { clearTimeout(refDeb);
+    /* The key is spent here. Closing the tray hands the focus back to the
+       button that opened it, and an Enter still in flight would press that
+       button and open the tray again. */
+    e.preventDefault();
+    if (goRef(e.target.value)) { e.target.value = ""; closeSheet(); }   // the tray too: asking for the chapter already open changes no address to close it
+    else if (e.target.value.trim()) toast("No book or chapter like that. Try a book's name and a chapter, like John 3."); }
 });
 $("#ref").addEventListener("blur", e => { e.target.value = ""; });
 let deb;
@@ -4588,6 +4749,7 @@ $("#q").addEventListener("input", e => {
    letting the reader see the hits it has been drawing behind it. */
 $("#q").addEventListener("keydown", e => {
   if (e.key !== "Enter") return;
+  e.preventDefault();                               // or it presses the tray's button once the focus is back on it
   clearTimeout(deb);
   const val = e.target.value.trim();
   if (openName === "search") closeSheet();          // away first, for the reason in drawSearch

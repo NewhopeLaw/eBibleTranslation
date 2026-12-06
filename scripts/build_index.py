@@ -35,14 +35,17 @@ ROOT = Path(__file__).resolve().parent.parent
 TOPICS = ROOT / "targets" / "search" / "topics.jsonl"
 NORM = ROOT / "sources" / "normalized"
 OUT = ROOT / "site" / "morph"
-NOSPACE = re.compile(r"[㐀-鿿豈-﫿぀-ヿ฀-๿]")
+# Myanmar script too: Karen and Burmese run their words together, and every
+# vowel and tone is a mark \w does not know. Without it the Karen index held
+# seven hundred bare consonants and a search for any Karen word found nothing.
+NOSPACE = re.compile(r"[㐀-鿿豈-﫿぀-ヿ฀-๿က-႟ꩠ-ꩿꧠ-꧿]")
 # The scripts are named one by one because Python's \w drops combining marks,
 # and a mark is half a letter here: Hebrew points, Greek breathings and Thai
 # vowels and tones all are. Thai was missing from the list, so every tone mark
 # cut a word in two - ตะกร้า went in as อตะกร and าผลไม - while the reader kept
 # its query whole, and a Thai reader searching for a word with a mark in it,
 # which is most of them, was told there was nothing.
-WORD = re.compile(r"[\w֐-׿Ͱ-Ͽἀ-῿฀-๿]+", re.UNICODE)
+WORD = re.compile(r"[\w֐-׿Ͱ-Ͽἀ-῿฀-๿က-႟ꩠ-ꩿꧠ-꧿]+", re.UNICODE)
 
 
 def fold(term, script):
