@@ -1782,10 +1782,18 @@ const flat = t => ruby(esc(t)).replace(/\n\n/g,"\n").trim();
 const tdir = t => (TARGETS[t] && TARGETS[t].dir) || "ltr";
 
 function renderChapter(book, ch, highlightVerse) {
-  const chData = DATA[book] && DATA[book][ch];
+  const known = Object.prototype.hasOwnProperty.call(DATA, book);
+  const chData = known && Object.prototype.hasOwnProperty.call(DATA[book], ch) && DATA[book][ch];
   const main = $("#main");
-  navRender(book);
-  if (!chData) { main.innerHTML = `<p class="empty">${disp(book)} ${ch} is not in the source texts.</p>`; return; }
+  if (known) navRender(book);
+  if (!chData) {
+    /* Not a dead end: the way on is offered, to the book's first chapter if
+       the book is ours, and otherwise to wherever reading began. */
+    const to = known ? `${book}/1` : (lastPlace() || `${srcBooks[0]}/1`);
+    main.innerHTML = `<p class="empty">${esc(known ? disp(book) : String(book))} ${esc(String(ch))} is not in the source texts.</p>`
+      + `<p class="empty"><a href="#${to}">${esc(disp(to.split("/")[0]))} ${esc(to.split("/")[1])}</a></p>`;
+    return;
+  }
   const trs = chData.tr || {};
   const avail = Object.keys(TARGETS).filter(t => trs[t]);
   const shown = trs[tl] ? tl : avail[0];              // fall back to any translation this chapter has
@@ -1952,7 +1960,7 @@ function renderChapter(book, ch, highlightVerse) {
   if (highlightVerse) {
     const el = document.getElementById(`v-${book}-${ch}-${highlightVerse}`);
     if (el) { el.scrollIntoView({block:"center"}); el.classList.add("flash"); }
-  } else window.scrollTo(0,0);
+  } else window.scrollTo({top: 0, behavior: "instant"});
 }
 
 /* ---------- reference finder ---------- */
@@ -1965,6 +1973,14 @@ function bookFromName(s){
   const k = nameKey(s);
   if (!k) return null;
   if (ABBREV[k]) return ABBREV[k];
+  /* The whole name first, in any language: "John" in Thai is also how
+     "1 John" begins, and the first book to start with what was typed won. */
+  const exact = allBooks.find(b => nameKey(b) === k);
+  if (exact) return exact;
+  for (const l of [dl, ...Object.keys(UI).filter(x => x !== dl)]) {
+    const names = UI[l] && UI[l].books; if (!names) continue;
+    for (const name in names) if (nameKey(names[name]) === k) return name.replace(/ /g, "_");
+  }
   const en = allBooks.find(b => nameKey(b).startsWith(k));
   if (en) return en;
   for (const l of [dl, ...Object.keys(UI).filter(x => x !== dl)]) {
@@ -2009,7 +2025,7 @@ const byNumBook = {}; for (const b in ORDER) byNumBook[ORDER[b]] = b;
    indexed by its pieces of up to three characters, so a longer one is every one
    of its threes, where it used to be only the first. `forms` lets the caller say
    that a word may be answered by others - loved and loving for love. */
-const NOSPACE = /[㐀-鿿豈-﫿぀-ヿ฀-๿]/;
+const NOSPACE = /[㐀-鿿豈-﫿぀-ヿ฀-๿က-႟ꩠ-ꩿꧠ-꧿]/;
 const TERMS = {};                                        // index name -> its terms, listed once
 function idxCandidates(name, q, forms){                  // verses holding every word of the query, or null with no index
   const index = IDX[name]; if (!index) return null;
@@ -2340,6 +2356,7 @@ let SR = null;                                            // the search on the p
 let SEARCHSEQ = 0;
 const FIRST = 100;                                        // verses drawn at once; the rest wait to be asked for
 async function search(q) {
+  if (hearing) stopSpeaking();           // the results cover the verses, and with them the only Stop
   navRender(null);
   q = q.trim();
   const main = $("#main");
@@ -2590,7 +2607,15 @@ function meaningDone(n, hits, why){
   const done = ASKING.get(n); if (!done) return;
   ASKING.delete(n); done(Array.isArray(hits) ? hits : {why: why || "no answer"});
 }
-const askModel = (lang, q) => new Promise(done => { const n = ++ASKN; ASKING.set(n, done); AndroidApp.meaning(n, lang, q); });
+/* The app may fail to take the question, or take it and never answer. Either
+   used to leave "Looking for verses like this..." on the page for good, the
+   first with an error over it; both now count as no answer, and the table is
+   tried instead. */
+const askModel = (lang, q) => new Promise(done => {
+  const n = ++ASKN; ASKING.set(n, done);
+  setTimeout(() => meaningDone(n, null, "no answer in 20 seconds"), 20000);
+  try { AndroidApp.meaning(n, lang, q); } catch (e) { meaningDone(n, null, String(e && e.message || e)); }
+});
 async function likeDraw(mine, verse){
   const slot = $("#likeslot"); if (!slot) return;
   const note = `<p class="sectnote">${esc(t('Looking for verses like this…'))}</p>`;
@@ -3156,7 +3181,8 @@ function speakVerse(txt, lang, id){
     catch (e) { PHONE.speak(txt, lang, VOICE.rate, VOICE.pitch, name); }   // a shell from before readings were numbered
     return id;
   }
-  if (typeof ttsSpeak === "function") ttsSpeak(txt, lang, null, ok => speechDone(id, ok));
+  if (typeof ttsSpeak === "function" && ttsSpeak(txt, lang, null, ok => speechDone(id, ok)) === false)
+    toast(noVoiceHelp(lang));              // no voice came for it: say so, rather than a button that flips back in silence
   return id;
 }
 /* A recording is a chapter, and a verse is played out of it from where it
@@ -3346,6 +3372,11 @@ function showFirstRefs(){
    is what a reader who is not collecting verses expects. A word in advanced
    mode belongs to the word popup, so it is left alone. */
 document.addEventListener("click", e => {
+  /* A tray's control often redraws the tray, and by the time the click gets
+     here the thing that was tapped is no longer in the page - or in any
+     dialog. It was taken for a tap on nothing, which lets go of the held
+     verses and stops the reading: changing the text size did both. */
+  if (!e.target.isConnected) return;
   if (e.target.closest("#vbar")) return;
   const num = e.target.closest("sup.v");
   if (num) { if (num.dataset.v) toggleVerse(num.dataset.v); return; }
@@ -3410,7 +3441,7 @@ window.androidBack = function(){
 const SHEETS = {nav: $("#navSheet"), search: $("#searchSheet"), tools: $("#toolsSheet"), set: $("#setSheet"), miles: $("#milesSheet"), get: $("#getSheet")};
 const OPENERS = {nav: ["#tbBooks", "#title"], search: ["#tbSearch"], tools: ["#tbTools", "#toolsBtn"], set: ["#tbDisp", "#gear"], miles: [], get: ["#getBtn"]};
 const mqNarrow = matchMedia("(max-width:760px)");
-let openName = null, navBook = null, navPane = "chapters";
+let openName = null, navBook = null, navPane = "chapters", scrimAt = 0;
 function openSheet(name){
   const d = SHEETS[name]; if (!d) return;
   if (openName === name) { closeSheet(); return; }
@@ -3419,8 +3450,9 @@ function openSheet(name){
   openName = name;
   voiceListOpen = false;                   // the voice list starts folded every time the tray is opened
   drawSheet(name);
-  const bd = d.querySelector(".bd"); if (bd) bd.scrollTop = 0;    // a tray opens at its top, wherever it was left
   if (d.showModal) d.showModal(); else d.setAttribute("open", "");
+  // After it is shown: a tray that is not on the screen has nothing to scroll, and the line did nothing.
+  const bd = d.querySelector(".bd"); if (bd) bd.scrollTop = 0;    // a tray opens at its top, wherever it was left
   d.style.transform = "";
   showChrome(); markOpeners();
   /* The search tray used to put the keyboard up as it opened. It now leads
@@ -3464,15 +3496,23 @@ function dragToClose(d){
 }
 for (const n in SHEETS) {
   const d = SHEETS[n];
-  d.addEventListener("close", () => { if (openName === n) { openName = null; markOpeners(); } });
+  d.addEventListener("close", () => { if (openName === n && !d.open) { openName = null; markOpeners(); } });
   /* Outside the sheet is the scrim. It listens for the touch as well as the
      click: with the keyboard up, the first tap outside is spent dismissing it
      and the click never arrives, so the tray would need tapping twice. */
   d.addEventListener("click", e => { if (e.target === d) closeSheet(); });
-  d.addEventListener("pointerdown", e => { if (e.target === d && e.pointerType === "touch") closeSheet(); });
+  d.addEventListener("pointerdown", e => { if (e.target === d && e.pointerType === "touch") { scrimAt = Date.now(); closeSheet(); } });
   d.querySelector("[data-close]").onclick = closeSheet;
   dragToClose(d);
 }
+/* Closing on the touch means the tray is gone before the click that belongs
+   to the same tap arrives, and the click then lands on whatever the tray was
+   covering: a tap beside the tray, over the chapter name, closed it and opened
+   Books; over the arrow, it also went back a page. That one click is caught
+   before anything hears it. */
+document.addEventListener("click", e => {
+  if (Date.now() - scrimAt < 450) { scrimAt = 0; e.preventDefault(); e.stopPropagation(); }
+}, true);
 for (const n in OPENERS) for (const s of OPENERS[n]) { const el = $(s); if (el) el.onclick = () => openSheet(n); }
 window.addEventListener("hashchange", closeSheet);
 /* A modal <dialog> closes itself on Escape; the fallback for a browser without
@@ -4565,14 +4605,20 @@ document.addEventListener("keydown", e => {
    have (a book left out of a smaller build) is passed over. */
 function lastPlace(){
   const [b, c] = (localStorage.getItem("place") || "").split("/");
-  return DATA[b] && DATA[b][c] ? `${b}/${c}` : null;
+  return own(DATA, b) && own(DATA[b], c) ? `${b}/${c}` : null;
 }
+const own = (o, k) => Object.prototype.hasOwnProperty.call(o, k);
 function route() {
-  const h = decodeURIComponent(location.hash.slice(1));
+  /* The address is whatever someone typed or was sent. A stray "%" used to
+     stop the page with nothing drawn; "#John" read "John undefined"; and a
+     book name was written into the page as markup, so a link could carry a
+     script. It is decoded with care, a missing chapter is the first, and a
+     name that is no book of ours is only ever shown as text. */
+  let h; try { h = decodeURIComponent(location.hash.slice(1)); } catch (e) { h = ""; }
   if (!h) { const last = lastPlace(), b = booksWith(tl)[0] || srcBooks[0];
             if (last || b) location.hash = last ? `#${last}` : `#${b}/1`; return; }
-  const [book, ch, v] = h.split("/");
-  if (DATA[book] && DATA[book][ch]) localStorage.setItem("place", `${book}/${ch}`);
+  const [book, ch0, v] = h.split("/"), ch = ch0 || "1";
+  if (own(DATA, book) && own(DATA[book], ch)) localStorage.setItem("place", `${book}/${ch}`);
   $("#q").value = "";
   const p = readPlace();
   trailPush(p.key, p.run);
@@ -4629,10 +4675,20 @@ let refDeb;                                   // the page follows the reference 
 $("#ref").addEventListener("input", e => {
   clearTimeout(refDeb);
   const val = e.target.value;
+  /* On a wide screen the page follows the reference as it is typed. On a phone
+     the box is in a tray over the page, and following "J" to Joshua closed the
+     tray and emptied the box before the second letter: there it waits for Enter. */
+  if (mqNarrow.matches) return;
   refDeb = setTimeout(() => { if (val.trim()) goRef(val); }, 350);
 });
 $("#ref").addEventListener("keydown", e => {
-  if (e.key === "Enter") { clearTimeout(refDeb); if (goRef(e.target.value)) e.target.value = ""; }
+  if (e.key === "Enter") { clearTimeout(refDeb);
+    /* The key is spent here. Closing the tray hands the focus back to the
+       button that opened it, and an Enter still in flight would press that
+       button and open the tray again. */
+    e.preventDefault();
+    if (goRef(e.target.value)) { e.target.value = ""; closeSheet(); }   // the tray too: asking for the chapter already open changes no address to close it
+    else if (e.target.value.trim()) toast("No book or chapter like that. Try a book's name and a chapter, like John 3."); }
 });
 $("#ref").addEventListener("blur", e => { e.target.value = ""; });
 let deb;
@@ -4645,6 +4701,7 @@ $("#q").addEventListener("input", e => {
    letting the reader see the hits it has been drawing behind it. */
 $("#q").addEventListener("keydown", e => {
   if (e.key !== "Enter") return;
+  e.preventDefault();                               // or it presses the tray's button once the focus is back on it
   clearTimeout(deb);
   const val = e.target.value.trim();
   if (openName === "search") closeSheet();          // away first, for the reason in drawSearch
