@@ -368,6 +368,11 @@ def main():
         raise SystemExit(f"{args.lang!r} is not a machine-translation target; TARGETS in scripts/books.py "
                          f"marks those with an \"mt\" code (known: "
                          f"{', '.join(c for c, t in TARGETS.items() if t.get('mt')) or 'none'})")
+    if target.get("given"):
+        # Karen's text is Mason's Bible now. The model this script would run
+        # wrote the Karen that had to be taken out; --force here would put it back.
+        raise SystemExit(f"{args.lang!r} is not translated here: its text is {target['given']} "
+                         f"(scripts/karen_from_mason.py). Remove \"given\" from TARGETS to try a model on it again.")
     if args.book and args.book not in BOOKS:
         raise SystemExit(f"unknown book {args.book!r}")
     args.model = args.model or default_model(args.lang)

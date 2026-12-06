@@ -1,0 +1,160 @@
+# Proof of output/ksw
+
+## Whole
+
+- verses of ours with no Karen: 0 []
+- verses left empty: 5 ['Numbers 25:19', 'Psalms 51:2', 'Psalms 52:2', 'Psalms 54:2', 'Psalms 60:2']
+- Karen verses with no verse of ours: 0 []
+
+## In step
+
+- names of ours found in the Karen beside them: 21743/24542 (89%)
+- chapters that agree better with the Karen moved a verse: 1
+  - Daniel 6: names agree 16/31 as placed, 25/29 with the Karen moved +1
+- verses much longer or shorter than ours, against their chapter's habit: 54
+  - Ezekiel 32:25: 11.52x
+  - Daniel 3:24: 6.91x
+  - Leviticus 21:1: 4.85x
+  - Daniel 5:23: 4.74x
+  - Jeremiah 8:18: 4.58x
+  - Luke 11:3: 4.39x
+  - Daniel 6:21: 3.54x
+  - Psalms 52:1: 3.50x
+  - Jeremiah 26:14: 3.40x
+  - Numbers 4:13: 3.35x
+  - Acts 23:25: 3.24x
+  - Ezekiel 32:23: 3.20x
+  - Luke 9:56: 3.20x
+  - Jeremiah 25:34: 3.02x
+  - Proverbs 7:7: 2.99x
+  - Daniel 6:11: 2.96x
+  - Exodus 8:25: 2.95x
+  - Daniel 5:21: 2.91x
+  - Nehemiah 8:5: 2.87x
+  - Luke 2:5: 2.84x
+  - Matthew 6:17: 2.84x
+  - Psalms 60:1: 2.79x
+  - Matthew 21:15: 2.77x
+  - 1 Kings 4:4: 2.74x
+  - Jeremiah 9:9: 2.74x
+  - Matthew 20:16: 2.72x
+  - 1 Kings 18:33: 2.70x
+  - 2 Kings 19:36: 2.70x
+  - Joshua 21:37: 2.68x
+  - Exodus 13:1: 2.66x
+  - Numbers 1:46: 2.62x
+  - 2 Samuel 4:7: 2.61x
+  - Romans 15:32: 2.61x
+  - John 8:55: 2.60x
+  - 2 Corinthians 3:16: 2.60x
+  - Judges 20:28: 0.16x
+  - Acts 20:38: 0.18x
+  - Acts 1:2: 0.18x
+  - Joshua 2:24: 0.21x
+  - Daniel 5:22: 0.22x
+  - Zephaniah 3:1: 0.22x
+  - Psalms 14:3: 0.24x
+  - Exodus 8:26: 0.25x
+  - Genesis 5:1: 0.26x
+  - 1 Kings 22:21: 0.26x
+  - Numbers 4:14: 0.28x
+  - 2 Kings 6:23: 0.28x
+  - Deuteronomy 5:4: 0.28x
+  - Daniel 6:10: 0.29x
+  - Daniel 6:20: 0.30x
+  - Daniel 6:12: 0.30x
+  - Matthew 6:18: 0.30x
+  - 2 Corinthians 3:14: 0.32x
+  - Hebrews 7:20: 0.33x
+
+## Clean
+
+- markup: 0
+- latin or digits: 0
+- rare letters: 0
+- spacing: 0
+- no full stop: 27
+  - Numbers 26:3: …ံၤ, သဃီၤဒီးယရံၤဃိ, ဒီးစံးဝဲဒၣ်
+  - Numbers 26:15: …ၢစီၤရှူနံၤန့ၣ်ပှၤရှူနံၤဖိတဒူၣ်
+  - Joshua 18:23: …ဒီးဧၤဝံၣ်, ဒီးပါရၤ, ဒီးဧိၤဖြၤ
+  - Joshua 19:2: …ဲလၢဘ့ၣ်ၡဘၤ, ဒီးရှ့ဘၤ, ဒီးမိလဒၤ
+  - Ruth 4:19: …ၣ်, ဒီးစီၤရၣ်ထီၣ်ဖိစီၤဧးမံၤနဒး
+  - Nehemiah 10:16: …စီၤဘူနံၤ, စီၤဧၤစကး, စီၤဘ့ဘဲၤ
+  - Nehemiah 11:32: …လၢဧၤနသိး, လၢနိၤဘး, လၢဧနၤနယၤ
+  - Esther 1:2: …်န့ၣ်လၢအအိၣ်ဝဲလၢနူၢ်ရှူၡၣ်အပူၤ
+  - Job 9:30: …ဒီးသ့ကွံာ်ယစုလၢဆးပၠၣ်ဘၣ်ဆၣ်ဒီး
+  - Job 24:3: …ၣ်ယီၤ, ဟံးကီၤပှၤမုၣ်ကမဲအဂီၤဖံး
+  - Job 31:7: …်ဘၣ်အၢမ့ၢ်စဲဘူးလၢယစုတမံၤမံၤဒီး
+  - Job 31:13: …းယၤဒီး, ယမ့ၢ်မၤတရီတပါအကွီၢ်ဒီး
+  - Psalms 5:1: …်အခိၣ်အဂီၢ်ဒ်တၢ်န့ၢ်သါအသိးန့ၣ်
+  - Psalms 6:1: …်အဂီၢ်လၢနီၢ်ဒ့တၢ်အဂီၢ်လၢတၢ်ဃိး
+  - Psalms 31:1: …စီၤဒၤဝံးအထါလၢတၢ်အခိၣ်အဂီၢ်
+  - Psalms 81:9: …ီး, ယကအုၣ်ယသးလၢနၤ, အံၣ်စရ့လးဧၢ
+  - Psalms 89:32: …းမ့ၢ်တတိၢ်န့ၢ်ယတၢ်မၤလိာ်ဘၣ်ဒီး
+  - Psalms 108:11: …်. မ့ၢ်မတၤကဆှၢယၤဆူအဒိၣ်တဂၤလဲၣ်
+  - Matthew 1:7: …ဘံယၤ, ဒီးစီၤအဘံယၤထီၣ်ဖိစီၤအၤစါ
+  - John 2:5: …ှၤ, ဖဲဒၣ်အစံးဘၣ်သုဒီး, မၤတက့ၢ်
+  - John 5:31: …်ယသးလၢယဂ့ၢ်ယကျိၤဒၣ်ယဲဒီး, ယတၢ်
+  - Acts 1:21: …စၢ်ယ့ၣ်ရှူးနုာ်ဘၣ်ဟးထီၣ်လၢပကျါ
+  - Acts 2:3: …ီၤလၢပှၤတဖၣ်န့ၣ်အလိၤစုာ်စုာ်လီၤ
+  - 2 Thessalonians 2:3: …ၢ်ဒဲးဘးပိာ်ခွါ, တၢ်ဟးဂီၤအဖိခွါ
+  - Philemon 1:4: …်ရှူးဒီးပှၤစီဆှံခဲလၢာ်အဂ့ၢ်ဒီး
+  - Hebrews 3:17: …ဲလၢပှၢ်မုၢ်ကနၢန့ၣ်, တမ့ၢ်ဘၣ်ဧါ
+  - Revelation 18:17: …်လဲၣ်ပူၤတဖၣ်န့ၣ်, ဆၢထၢၣ်လၢအယံၤ
+- said twice: 0
+
+## Letters
+
+Every character in the text and how often, rarest first:
+
+- '[' U+005B LEFT SQUARE BRACKET: 15
+- ']' U+005D RIGHT SQUARE BRACKET: 15
+- 'င' U+1004 MYANMAR LETTER NGA: 24
+- 'ၠ' U+1060 MYANMAR CONSONANT SIGN MON MEDIAL LA: 80
+- '(' U+0028 LEFT PARENTHESIS: 294
+- ')' U+0029 RIGHT PARENTHESIS: 296
+- 'ြ' U+103C MYANMAR CONSONANT SIGN MEDIAL RA: 2327
+- 'ၡ' U+1061 MYANMAR LETTER SGAW KAREN SHA: 4167
+- 'ဧ' U+1027 MYANMAR LETTER E: 9328
+- 'ည' U+100A MYANMAR LETTER NNYA: 9497
+- 'ရ' U+101B MYANMAR LETTER RA: 13897
+- 'ဃ' U+1003 MYANMAR LETTER GHA: 14266
+- 'ျ' U+103B MYANMAR CONSONANT SIGN MEDIAL YA: 16405
+- 'ဟ' U+101F MYANMAR LETTER HA: 20303
+- 'ဆ' U+1006 MYANMAR LETTER CHA: 22771
+- 'ါ' U+102B MYANMAR VOWEL SIGN TALL AA: 25810
+- 'ွ' U+103D MYANMAR CONSONANT SIGN MEDIAL WA: 28360
+- 'ခ' U+1001 MYANMAR LETTER KHA: 29338
+- 'ဝ' U+101D MYANMAR LETTER WA: 29698
+- 'ထ' U+1011 MYANMAR LETTER THA: 29852
+- 'ဂ' U+1002 MYANMAR LETTER GA: 31609
+- 'ာ' U+102C MYANMAR VOWEL SIGN AA: 38418
+- 'ဖ' U+1016 MYANMAR LETTER PHA: 43253
+- '.' U+002E FULL STOP: 43511
+- 'ှ' U+103E MYANMAR CONSONANT SIGN MEDIAL HA: 43519
+- 'ူ' U+1030 MYANMAR VOWEL SIGN UU: 45531
+- 'ယ' U+101A MYANMAR LETTER YA: 46485
+- 'ဘ' U+1018 MYANMAR LETTER BHA: 47373
+- 'ု' U+102F MYANMAR VOWEL SIGN U: 53801
+- 'စ' U+1005 MYANMAR LETTER CA: 55194
+- 'သ' U+101E MYANMAR LETTER SA: 64176
+- 'န' U+1014 MYANMAR LETTER NA: 71635
+- 'မ' U+1019 MYANMAR LETTER MA: 72382
+- 'ဲ' U+1032 MYANMAR VOWEL SIGN AI: 72848
+- 'ပ' U+1015 MYANMAR LETTER PA: 73912
+- ',' U+002C COMMA: 80767
+- 'ံ' U+1036 MYANMAR SIGN ANUSVARA: 85816
+- ' ' U+0020 SPACE: 93286
+- 'က' U+1000 MYANMAR LETTER KA: 98015
+- 'ိ' U+102D MYANMAR VOWEL SIGN I: 101732
+- '့' U+1037 MYANMAR SIGN DOT BELOW: 109792
+- 'တ' U+1010 MYANMAR LETTER TA: 124890
+- 'ဒ' U+1012 MYANMAR LETTER DA: 126030
+- 'လ' U+101C MYANMAR LETTER LA: 159131
+- 'း' U+1038 MYANMAR SIGN VISARGA: 168851
+- 'အ' U+1021 MYANMAR LETTER A: 173207
+- 'ၣ' U+1063 MYANMAR TONE MARK SGAW KAREN HATHI: 201440
+- 'ီ' U+102E MYANMAR VOWEL SIGN II: 225593
+- 'ၢ' U+1062 MYANMAR VOWEL SIGN SGAW KAREN EU: 249616
+- 'ၤ' U+1064 MYANMAR TONE MARK SGAW KAREN KE PHO: 253571
+- '်' U+103A MYANMAR SIGN ASAT: 411738
