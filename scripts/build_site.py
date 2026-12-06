@@ -3579,8 +3579,14 @@ const noteKeys = () => Object.keys(NOTES).sort((a, b) => { const x = unkey(a), y
   return (ORDER[x.book] || 0) - (ORDER[y.book] || 0) || x.ch - y.ch || x.v - y.v; });
 const noteRef = k => { const r = unkey(k); return `${disp(r.book)} ${r.ch}:${r.v}`; };
 function saveNotes(){
-  try { localStorage.setItem("notes", JSON.stringify(NOTES)); return true; }
-  catch (e) {
+  /* Where the browser will not keep anything, storage may be a stand-in that
+     holds things only until the page is closed (it says so in its state). A
+     setting lost that way is nothing; a note is, so it counts as not saved. */
+  try {
+    localStorage.setItem("notes", JSON.stringify(NOTES));
+    if (localStorage.state && localStorage.state !== "working") throw new Error(localStorage.state);
+    return true;
+  } catch (e) {
     // Said once, not at every letter typed after it.
     if (!noteWarned) { noteWarned = true; toast("This device would not keep the note: its storage is full or switched off. Copy what you wrote before closing."); }
     return false;
