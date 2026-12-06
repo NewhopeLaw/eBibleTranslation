@@ -73,8 +73,12 @@ let ttsMark = null;
    error, Firefox as an ordinary end - so every reading is numbered, a stop is
    noted before it is asked for, and the last piece answers for the whole. */
 let ttsRun = 0, ttsHalt = false;
+/* Not every browser has a voice to stop: the in-app browsers that links open
+   in on some phones have no speechSynthesis at all, and asking it to be quiet
+   there threw an error over the page each time a verse was tapped. */
+const ttsQuiet = () => { if ('speechSynthesis' in window) speechSynthesis.cancel(); };
 function ttsStop(){
-  ttsHalt = true; speechSynthesis.cancel();
+  ttsHalt = true; ttsQuiet();
   if (ttsMark) { ttsMark.classList.remove('speaking'); ttsMark = null; }
 }
 /* With no voice for the language nothing is said, and the reading is
@@ -82,7 +86,7 @@ function ttsStop(){
    reads it with its default voice instead - Burmese in English, Taiwanese in
    Mandarin - which is worse than silence, because it sounds like an answer. */
 function ttsSpeak(text, code, node, done){
-  ttsHalt = true; speechSynthesis.cancel();
+  ttsHalt = true; ttsQuiet();
   const run = ++ttsRun; ttsHalt = false;
   const v = ttsVoiceFor(code);
   if (!v) { if (ttsMark) { ttsMark.classList.remove('speaking'); ttsMark = null; } if (done) setTimeout(() => done(false)); return false; }
