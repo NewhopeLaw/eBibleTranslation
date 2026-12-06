@@ -56,6 +56,7 @@ STATE = {
     "last": None,           # the most recently finished chapter (same shape as current)
     "session": {"chapters": 0, "tokens": 0, "seconds": 0.0},   # since this server started
     "error": None,
+    "watch": None,          # a job's chapter being written (watch_jobs), shaped as current is
 }
 NAME2META = {m["name"]: m for m in BOOKS.values()}
 _norm_cache = {}
@@ -153,6 +154,7 @@ def snapshot(lang=DEFAULT_TARGET):
     with LOCK:
         s = dict(STATE)
         s["current"] = dict(STATE["current"]) if STATE["current"] else None
+        s["watch"] = dict(STATE["watch"]) if STATE["watch"] else None
     s["lang"] = lang
     s["books"] = books
     s["bible_done"] = sum(b["done"] for b in books)
@@ -371,6 +373,9 @@ def chapter_payload(code, ch, lang):
 LAYERS = [
     ("translations", "translations by a taught model", [
         ("karen", "Sgaw Karen, from our English, by the model taught on the Karen Bible", "job:translate-ksw"),
+        ("burmese", "Burmese, from our English, by NLLB-200", "job:translate-my"),
+        ("shan", "Shan (Tai Yai), from our English, by NLLB-200; Genesis to 2 Samuel 13 were written by Claude "
+                 "agents from the Hebrew", "job:translate-shn"),
     ]),
     # Not a study layer: the voices, and the Hakka text the Hakka voice reads.
     # Each is a long job of its own, started and stopped here (work.py keeps
@@ -504,6 +509,12 @@ def foreign_jobs():
                 break
         if "build_theology.py" in cmd:
             job = "trajectories" if "--trajectories" in cmd else "book-arguments"
+        elif "mt_translate.py" in cmd:
+            # One script writes Karen, Burmese and Shan, and which it is writing
+            # is in --lang: a Burmese run used to show as Karen's, under a stop
+            # button that said Karen.
+            m = re.search(r"--lang[\s=]+(\S+)", cmd)
+            job = f"translate-{m.group(1)}" if m else None
         elif "translate_lexicon.py" in cmd:
             m = re.search(r"--lang\s+(\S+)", cmd)
             job = f"lexicon-{m.group(1)}" if m else None
@@ -873,6 +884,99 @@ def start_supervisor():
     if WANTED:
         print(f"jobs to keep running: {', '.join(sorted(WANTED))}")
     threading.Thread(target=supervise, daemon=True, name="supervise").start()
+    threading.Thread(target=watch_jobs, daemon=True, name="watch-jobs").start()
+
+
+# ------------------------------------------------- a job's chapter, live
+# A translation job runs outside this server (scripts/mt_translate.py, for
+# Burmese and Shan), so the panel at the top - which follows only a run
+# started from the Run row - sat at "—" through a whole night of Burmese, and
+# the job's card said only how many chapters were done. The job now writes
+# the chapter it is on to logs/live/ at every batch, and this turns that file
+# into the same kind of events a run of our own sends: the page shows the
+# verses as they come, in the same views.
+LIVE_DIR = ROOT / "logs" / "live"
+
+
+def live_job():
+    """The newest logs/live file of a job that is still running, read, or None.
+    A file left behind by a job that has stopped is not taken for a live one."""
+    best = None
+    for f in LIVE_DIR.glob("mt_*.json") if LIVE_DIR.exists() else []:
+        try:
+            m = f.stat().st_mtime
+            if best is None or m > best[0]:
+                best = (m, f)
+        except OSError:
+            continue
+    if not best:
+        return None
+    try:
+        d = json.loads(best[1].read_text(encoding="utf-8"))
+        import psutil
+        if not psutil.pid_exists(int(d["pid"])) or d.get("lang") not in TARGETS or d.get("book") not in NAME2META:
+            return None
+        return d
+    except (OSError, ValueError, KeyError, ImportError):
+        return None
+
+
+def watched_text(d):
+    return "\n".join(f"[{n}] {t}" for n, t in sorted(((int(n), t) for n, t in d["verses"].items())))
+
+
+def watch_jobs():
+    """Every half second: has the live job's file changed, and to what."""
+    seen = None                                   # (book, chapter, lang) on screen
+    last = None                                   # the file's 'updated' last sent
+    listed = set()                                # chapters put in the session's list
+    while True:
+        time.sleep(0.5)
+        d = None if STATE["running"] else live_job()
+        if not d:
+            if seen:
+                seen = last = None
+                with LOCK:
+                    STATE["watch"] = None
+                publish({"type": "wend"})
+            continue
+        if d.get("updated") == last:
+            continue
+        last = d.get("updated")
+        key = (d["book"], d["chapter"], d["lang"])
+        meta = NAME2META[d["book"]]
+        if key != seen:
+            seen = key
+            src = source_verses(d["book"], d["chapter"])
+            langs = {s["lang"] for s in src}
+            w = {"book": d["book"], "chapter": d["chapter"], "target": d["lang"], "verses": d["total"],
+                 "lang": langs.pop() if len(langs) == 1 else "mixed", "src": src,
+                 "chapters": sorted(norm_chapters(meta), key=int), "translated": translated_chapters(meta, d["lang"]),
+                 "started": d["started"], "engine": d.get("engine", ""), "job": True}
+            with LOCK:
+                STATE["watch"] = {**w, "text": watched_text(d), "tokens": d["tokens"], "phase": d["phase"]}
+            publish({"type": "wstart", **STATE["watch"]})
+            if not d.get("finished"):
+                continue
+        text = watched_text(d)
+        with LOCK:
+            w = STATE["watch"]
+            fresh = [int(n) for n in d["verses"] if f"[{n}] " not in (w["text"] if w else "")]
+            if w:
+                w.update(text=text, tokens=d["tokens"], phase=d["phase"])
+        publish({"type": "wtext", "text": text, "tokens": d["tokens"], "phase": d["phase"], "fresh": fresh})
+        done = [x for x in (d.get("last"), {**d, "got": len(d["verses"]), "expected": d["total"]} if d.get("finished") else None)
+                if x and (x["book"], x["chapter"], d["lang"]) not in listed]
+        for x in done:
+            listed.add((x["book"], x["chapter"], d["lang"]))
+            rec = {"book": x["book"], "chapter": x["chapter"], "got": x["got"], "expected": x["expected"],
+                   "seconds": x.get("seconds") or 0, "tokens": x.get("tokens") or 0, "attempts": 1,
+                   "status": "OK" if x.get("status") == "OK" else "WARN", "target": d["lang"]}
+            rec["tps"] = round(rec["tokens"] / rec["seconds"], 1) if rec["seconds"] else None
+            with LOCK:
+                STATE["recent"].insert(0, rec)
+                del STATE["recent"][40:]
+            publish({"type": "wdone", "book": x["book"], "chapter": x["chapter"], "target": d["lang"]})
 
 
 _wtok = {"mtime": None, "size": None, "data": None}
@@ -981,17 +1085,16 @@ def apk_running_elsewhere():
 def apk_languages():
     """Every target with how many chapters it has, against the whole: the
     choices the APK's language picker offers. Only a finished one can be
-    ticked; build_site.py counts verses and has the last word, this counts
-    files, which is enough to know what to offer."""
+    ticked, and finished is what build_site.py --complete-only will call
+    finished - the same count, from scripts/finished.py. This used to count
+    files, and offered Japanese as finished on the strength of 1189 of them
+    while the APK left it out for one chapter with verses missing: the menu
+    said "all 11 languages" over an APK of ten."""
     if time.time() - APK.get("langs_at", 0.0) > 60:
-        whole = 0
-        for f in (ROOT / "sources" / "normalized").glob("*.json"):
-            try:
-                whole += len(json.loads(f.read_text(encoding="utf-8"))["chapters"])
-            except (ValueError, KeyError):
-                pass
-        APK["langs"] = [{"code": c, "name": t["name"], "native": t["native"], "whole": whole,
-                         "have": len(list((ROOT / "output" / c / "json").glob("*.json")))}
+        import finished
+        got = finished.count()
+        APK["langs"] = [{"code": c, "name": t["name"], "native": t["native"], "whole": got[c]["whole"],
+                         "have": got[c]["have"], "hollow": got[c]["hollow"][:6], "hollows": len(got[c]["hollow"])}
                         for c, t in TARGETS.items()]
         APK["langs_at"] = time.time()
     return APK["langs"]
@@ -1673,6 +1776,9 @@ label.chk { display:flex; align-items:center; gap:.25rem; color:var(--muted); fo
 #work .wtot b { color:var(--fg); font-variant-numeric:tabular-nums; font-weight:600; }
 /* The model work's two parts: to do, a card a job, and done, the rungs above. */
 #work { max-height:62vh; overflow-y:auto; }
+/* While a chapter is being written the text below is what is being watched, and the cards above it
+   (62vh of a short window) left it a strip a few pixels high; they keep a scrolling quarter instead. */
+body.live #work { max-height:24vh; }
 #work .hd { flex-wrap:wrap; }
 #work .hd .sp, #work .card .sp { flex:1; }
 #work .hd .gpu { font-size:11px; padding:.1rem .5rem; border:1px solid var(--border); border-radius:999px; background:var(--card); white-space:nowrap; }
@@ -1798,6 +1904,10 @@ p.ov { margin:0 0 .5em; white-space:normal; }
 #text .w.sel { background:var(--accent); color:#fff; box-shadow:0 0 0 2px var(--accent); }
 .chhead .astat { margin-left:auto; font-style:italic; }
 .chhead .astat.busy { color:var(--accent); animation:pulse 1.4s infinite; }
+.chhead .follow { margin-left:auto; align-self:center; font:600 13px system-ui; min-height:32px; padding:0 .8rem; border-radius:999px;
+                  border:1px solid var(--accent); background:transparent; color:var(--accent); cursor:pointer; }
+.chhead .astat + .follow { margin-left:.6rem; }
+.chhead .follow:hover, .chhead .follow:focus-visible { background:var(--accent); color:#fff; }
 .grid .notes { grid-column:1 / -1; }
 .cmp { border-bottom:1px solid var(--border); padding:.5rem 0; white-space:normal; }
 .cmp .row { display:grid; grid-template-columns:5.5rem 1fr; gap:.6rem; padding:.12rem 0; align-items:baseline; }
@@ -1865,6 +1975,9 @@ body.mobile #text.plain { max-width:none; } body.mobile #text { padding:.9rem 1r
 #apkLangs label { display:flex; align-items:center; gap:.5rem; padding:.3rem .35rem; border-radius:6px; font-size:13px; cursor:pointer; }
 #apkLangs label:hover { background:var(--soft); }
 #apkLangs label input { padding:0; margin:0; width:1rem; height:1rem; }
+#apkLangs label.later { cursor:default; color:var(--muted); }
+#apkLangs label.later:hover { background:none; }
+#apkLangs label.later .n { margin-left:auto; font-size:11px; font-variant-numeric:tabular-nums; }
 #apkLangs .hint { font-size:11px; color:var(--muted); margin:.35rem .35rem 0; max-width:15rem; }
 /* eBible on this PC: the Desktop and Start menu icons, as a small menu beside
    the APK, since both are ways of taking the project out of this window. A
@@ -1982,6 +2095,11 @@ const LANGS = __LANGS__, TARGETS = __TARGETS__, TCODES = Object.keys(TARGETS);
 const NL = String.fromCharCode(10);
 let engines = {};                                         // {target: model that wrote the chapter on show}
 let S = null, cur = null, browsing = null, lastActive = null, translatedSet = new Set(), pending = false, browseSeq = 0;
+/* A job running outside the server (watch_jobs) is followed as a run of our own is, until a chapter is
+   picked to read: then the panel stays on that, and the chapter head offers to follow the job again. */
+let following = true, fresh = new Set();
+const watching = () => !!(S && !S.running && S.watch && following);
+const liveNow = () => !!(S && S.running) || watching();
 let texts = {};                                   // {target code: "[1] ...\n[2] ..." text} for the chapter on screen
 let tl = localStorage.getItem('liveTl'); if (!TARGETS[tl]) tl = '__DEFAULT__';
 let view = localStorage.getItem('liveView') || 'par';   // tr | orig | par | all
@@ -2114,6 +2232,7 @@ async function ensureAlign(v){
   finally { aligning.delete(key); }
 }
 $('text').addEventListener('click', e => {
+  if (e.target.closest('#follow')) { following = true; browsing = null; fresh = new Set(); refresh(); return; }
   const w = e.target.closest('.w');
   if (!w) { if (sel) { sel = null; paint(); } return; }
   const [side, v, i] = w.dataset.k.split(':');
@@ -2173,7 +2292,8 @@ function renderTabs(v, avail, L){
 function render(){
   pending = false;
   const box = $('text');
-  const running = !!(S && S.running);
+  const running = liveNow(), job = watching() && !!(cur && cur.job);
+  document.body.classList.toggle('live', running);
   const src = cur && cur.src && cur.src.length ? cur.src : null;
   const L = LANGS[(cur && cur.lang) || 'hbo'] || LANGS.hbo;
   const rtl = L.dir === 'rtl', ocls = 'orig ' + L.script.toLowerCase();
@@ -2192,10 +2312,16 @@ function render(){
   box.setAttribute('lang', (v === 'orig' || v === 'lxx') ? '' : tl);
   box.setAttribute('dir', (v === 'tr') ? tdir(tl) : 'ltr');
   const live = running && cur && cur.target === tl;
-  const caret = live ? '<span class="caret"></span>' : '';
+  // A job writes a batch of verses at a time, shortest first, so no one verse is "being written":
+  // the ones that just came are lit instead of a caret following the last.
+  const caret = live && !job ? '<span class="caret"></span>' : '';
   if (alignStatus && statusKey !== chapKey()) alignStatus = '';   // status belongs to another chapter/language
   const astat = v === 'par' ? `<small class="astat${aligning.size ? ' busy' : ''}" id="astat">${esc(alignStatus || 'click a word to see its counterpart')}</small>` : '';
-  const head = cur ? `<div class="chhead"><h2>${cur.book} ${cur.chapter}</h2><small>${L.name}${running ? ' → ' + TARGETS[cur.target].name + ' · translating' : (avail.length ? ' → ' + avail.map(t => TARGETS[t].native).join(' · ') : ' · not translated yet')}</small>${astat}</div>` : '';
+  const W = S && !S.running && S.watch;
+  const follow = W && !following ? `<button type="button" class="follow" id="follow">Follow the ${esc(TARGETS[W.target].name)} job · ${esc(W.book)} ${W.chapter}</button>` : '';
+  const doing = job ? ` → ${TARGETS[cur.target].name} · ${esc(cur.phase || 'translating')} · ${Object.keys(parseVerses(texts[cur.target]).vs).length} of ${cur.verses} verses${cur.engine ? ' · ' + esc(cur.engine) : ''}`
+    : running ? ' → ' + TARGETS[cur.target].name + ' · translating' : (avail.length ? ' → ' + avail.map(t => TARGETS[t].native).join(' · ') : ' · not translated yet');
+  const head = cur ? `<div class="chhead"><h2>${cur.book} ${cur.chapter}</h2><small>${L.name}${doing}</small>${astat}${follow}</div>` : '';
   if (!cur) {
     box.innerHTML = `<div class="empty"><h3>Nothing selected</h3>Pick a book in the list on the right (or the Run box) to read its original text and any translations, or choose a target language and press Start. Text appears here as the model writes it.</div>`;
     return;
@@ -2212,15 +2338,15 @@ function render(){
     const {vs, notes, n} = parseVerses(texts[tl]);
     let html = head + '<div class="grid">';
     for (const s of src) {
-      const e = vs[s.v], writing = live && s.v === n;
-      const cls = e === undefined ? 'e todo' : (writing ? 'e active' : 'e');
+      const e = vs[s.v], writing = live && !job && s.v === n;
+      const cls = e === undefined ? 'e todo' : (writing || (job && fresh.has(s.v)) ? 'e active' : 'e');
       html += `<div class="o ${ocls}" dir="${rtl?'rtl':'ltr'}"><sup>${s.v}</sup>${tag(s)}${wrap(s.text, 's', s.v, false)}</div>
         <div class="${cls}" id="row-${s.v}" dir="${tdir(tl)}"><sup>${s.v}</sup>${e === undefined ? '…' : (writing ? ruby(esc(e)) + caret : (tl === 'ja-easy' ? ruby(esc(e)) : wrap(e, 't', s.v, true)))}</div>`;
     }
     if (notes) html += `<div class="notes">${ruby(esc(notes))}</div>`;
     box.innerHTML = html + '</div>';
     paint();
-    if (live && n !== lastActive) { lastActive = n; const r = document.getElementById('row-' + n); if (r) r.scrollIntoView({block:'center', behavior:'smooth'}); }
+    if (live && !job && n !== lastActive) { lastActive = n; const r = document.getElementById('row-' + n); if (r) r.scrollIntoView({block:'center', behavior:'smooth'}); }
     return;
   }
   if (v === 'all') {
@@ -2230,13 +2356,13 @@ function render(){
       html += `<div class="cmp" id="row-${s.v}"><div class="row"><span class="lab">${L.name} ${s.v}</span><span class="txt ${ocls}" dir="${rtl?'rtl':'ltr'}">${tag(s)}${esc(s.text)}</span></div>`;
       if (s.lxx) html += `<div class="row"><span class="lab">LXX</span><span class="txt orig greek">${esc(s.lxx)}</span></div>`;
       for (const t of avail) {
-        const e = parsed[t].vs[s.v], act = running && cur.target === t && parsed[t].n === s.v;
+        const e = parsed[t].vs[s.v], act = running && cur.target === t && (job ? fresh.has(s.v) : parsed[t].n === s.v);
         html += `<div class="row"><span class="lab" title="${esc(engines[t] ? 'written by ' + engines[t] : '')}">${TARGETS[t].native}</span><span class="txt ${act?'active':''}" lang="${t}" dir="${tdir(t)}">${e === undefined ? '…' : ruby(esc(e)) + (act ? '<span class="caret"></span>' : '')}</span></div>`;
       }
       html += '</div>';
     }
     box.innerHTML = html;
-    if (running && cur) { const n = parsed[cur.target] && parsed[cur.target].n; if (n !== lastActive) { lastActive = n; const r = document.getElementById('row-' + n); if (r) r.scrollIntoView({block:'center', behavior:'smooth'}); } }
+    if (running && !job && cur) { const n = parsed[cur.target] && parsed[cur.target].n; if (n !== lastActive) { lastActive = n; const r = document.getElementById('row-' + n); if (r) r.scrollIntoView({block:'center', behavior:'smooth'}); } }
     return;
   }
   const atBottom = box.scrollHeight - box.scrollTop - box.clientHeight < 80;
@@ -2250,7 +2376,7 @@ function render(){
 }
 
 function tick(){
-  if (!cur || !(S && S.running) || !cur.started) return;
+  if (!cur || !liveNow() || !cur.started) return;
   const el = (Date.now()/1000 - cur.started);
   $('el').textContent = el < 60 ? el.toFixed(0)+'s' : Math.floor(el/60)+'m '+Math.floor(el%60)+'s';
   $('tok').textContent = cur.tokens;
@@ -2586,20 +2712,24 @@ function applySnapshot(s){
   const pill = $('pill');
   pill.textContent = s.running ? s.status : (s.error ? 'error' : s.status);
   pill.className = 'pill' + (s.running ? ' run' : (s.error ? ' err' : ''));
+  if (!s.running && s.watch) { pill.textContent = `${TARGETS[s.watch.target].name} job: ${s.watch.book} ${s.watch.chapter}`; pill.className = 'pill run'; }
   pill.title = s.run ? `run: ${s.run.book} ${s.run.chapters} → ${s.run.lang}` : '';
   $('start').disabled = s.running; $('stop').disabled = !s.running;
   $('prev').disabled = s.running; $('next').disabled = s.running;
   if (s.current) { cur = s.current; texts = {[cur.target]: cur.text}; if (cur.target !== tl) setTl(cur.target); browsing = null; runStrip(cur);
     if (view === 'orig' || view === 'lxx') { view = 'par'; localStorage.setItem('liveView', view); } }
+  else if (!s.running && s.watch && following) { cur = {...s.watch}; texts = {[cur.target]: cur.text}; browsing = null;
+    if (cur.target !== tl) setTl(cur.target, true); runStrip(cur);
+    if (view === 'orig' || view === 'lxx') { view = 'par'; localStorage.setItem('liveView', view); } }
   else if (!cur && s.last) { cur = s.last; texts = {[cur.target]: cur.text}; }
   if (s.error) texts[tl] = 'ERROR: ' + s.error;
-  if (!s.running && !browsing && cur && cur.book) {          // a run just ended (or the page loaded after one): hand the
+  if (!s.running && !browsing && following && !s.watch && cur && cur.book) {          // a run just ended (or the page loaded after one): hand the
     const b = (s.books || []).find(x => x.name === cur.book);  // chapter to browse mode so the strip is clickable again
     if (b) { $('book').value = b.code; $('ch').value = cur.chapter; browse(); }
   }
   if (cur) {
     $('cur').textContent = cur.book + ' ' + cur.chapter; $('vv').textContent = cur.verses; bookProgress(cur.book);
-    if (!s.running && cur.started) { $('tok').textContent = cur.tokens; const r = s.recent[0];
+    if (!s.running && !watching() && cur.started) { $('tok').textContent = cur.tokens; const r = s.recent[0];
       if (r && r.book === cur.book && r.chapter === cur.chapter) { $('el').textContent = r.seconds + 's'; $('tps').textContent = r.tps || '—'; } }
   }
   totals(s);
@@ -2619,12 +2749,12 @@ function applySnapshot(s){
     html += `<div class="bk ${cls}" data-code="${b.code}"><span>${b.name}</span><span class="b"><i style="width:${b.total?100*b.done/b.total:0}%"></i></span><span class="ct">${b.done}/${b.total}</span></div>`;
   }
   $('books').innerHTML = html;
-  document.querySelectorAll('#books .bk').forEach(d => d.onclick = () => { if (S.running) return; $('book').value = d.dataset.code; $('ch').value = '1'; browse(); });
+  document.querySelectorAll('#books .bk').forEach(d => d.onclick = () => { if (S.running) return; following = false; $('book').value = d.dataset.code; $('ch').value = '1'; browse(); });
   if (s.recent.length) $('recent').innerHTML = s.recent.map(r =>
     `<div class="rec" data-b="${r.book}" data-c="${r.chapter}" data-t="${r.target}"><span>${r.book} ${r.chapter} <small>${TARGETS[r.target].native} · ${r.got}/${r.expected} vv${r.attempts>1?' · 2 tries':''}</small></span>
      <span class="${r.status==='OK'?'ok':'warn'}">${r.status==='OK'?'OK':'WARN'} <small>${r.seconds}s${r.tps?' · '+r.tps+' t/s':''}</small></span></div>`).join('');
-  document.querySelectorAll('#recent .rec').forEach(d => d.onclick = () => { if (S.running) return;
-    const b = S.books.find(x => x.name === d.dataset.b); if (b) { $('book').value = b.code; $('ch').value = d.dataset.c; if (d.dataset.t !== tl) setTl(d.dataset.t); else browse(); } });
+  document.querySelectorAll('#recent .rec').forEach(d => d.onclick = () => { if (S.running) return; following = false;
+    const b = S.books.find(x => x.name === d.dataset.b); if (b) { $('book').value = b.code; $('ch').value = d.dataset.c; if (d.dataset.t !== tl) setTl(d.dataset.t); browse(); } });
   if (!s.running && !s.current && !browsing && !cur) browse();
   schedule(); tick();
 }
@@ -2634,7 +2764,7 @@ function renderStrip(book, target, chapters, current, doneSet, clickable){
   const strip = $('strip'); strip.hidden = false;
   strip.innerHTML = `<span class="lbl">${book} · ${TARGETS[target].native}</span>` + chapters.map(c =>
     `<a class="${+c === +current ? 'on' : (doneSet.has(String(c)) ? 'tr' : '')}" data-c="${c}">${c}</a>`).join('');
-  if (clickable) strip.querySelectorAll('a').forEach(a => a.onclick = () => { $('ch').value = a.dataset.c; browse(); });
+  if (clickable) strip.querySelectorAll('a').forEach(a => a.onclick = () => { following = false; $('ch').value = a.dataset.c; browse(); });
   const on = strip.querySelector('a.on'); if (on) { if (!clickable) on.classList.add('live'); on.scrollIntoView({block:'nearest', inline:'nearest'}); }
 }
 function runStrip(c){ if (c && c.chapters) renderStrip(c.book, c.target, c.chapters.map(String), c.chapter, new Set((c.translated || []).map(String)), false); }
@@ -2665,6 +2795,7 @@ async function browse(){
 }
 function step(dir){
   if (S && S.running) return;
+  following = false;
   if (!browsing) return browse();
   const i = browsing.chapters.indexOf(String(browsing.chapter)) + dir;
   if (i < 0 || i >= browsing.chapters.length) return;
@@ -2672,7 +2803,7 @@ function step(dir){
 }
 $('prev').onclick = () => step(-1);
 $('next').onclick = () => step(1);
-$('book').onchange = () => { $('ch').value = ''; browse(); };
+$('book').onchange = () => { following = false; $('ch').value = ''; browse(); };
 $('ch').onchange = browse;
 document.addEventListener('keydown', e => {
   if (e.target.tagName === 'INPUT' || e.target.tagName === 'SELECT' || (S && S.running)) return;
@@ -2688,7 +2819,7 @@ function connect(){
     const m = JSON.parse(e.data);
     if (m.type === 'snapshot') applySnapshot(m);
     else if (m.type === 'token') { if (cur) { texts[cur.target] = (texts[cur.target] || '') + m.t; cur.tokens++; } schedule(); }
-    else if (m.type === 'start') { lastActive = null; browsing = null;
+    else if (m.type === 'start') { lastActive = null; browsing = null; following = true;
       if (m.target !== tl) setTl(m.target, true);
       if (view === 'orig' || view === 'lxx') setView('par');      // always watch the text arrive
       cur = {book:m.book, chapter:m.chapter, verses:m.verses, lang:m.lang, src:m.src, target:m.target,
@@ -2700,6 +2831,19 @@ function connect(){
     else if (m.type === 'warn') { $('pill').textContent = 'retrying'; $('pill').className = 'pill err'; $('pill').title = m.message; console.warn(m.message); }
     else if (m.type === 'done' || m.type === 'skip') { const a = $('strip').querySelector(`a[data-c="${m.chapter}"]`); if (a && cur && cur.book === m.book) { a.classList.remove('on'); a.classList.add('tr'); } refresh(); }
     else if (m.type === 'run') refresh();
+    else if (m.type === 'wstart') { fresh = new Set(); if (S) S.watch = m;
+      if (following && !(S && S.running)) { lastActive = null; browsing = null; cur = {...m}; texts = {[m.target]: m.text};
+        if (m.target !== tl) setTl(m.target, true);
+        if (view === 'orig' || view === 'lxx') setView('par');
+        runStrip(cur); $('cur').textContent = m.book + ' ' + m.chapter; $('vv').textContent = m.verses; bookProgress(m.book);
+        $('pill').textContent = `${TARGETS[m.target].name} job: ${m.book} ${m.chapter}`; $('pill').className = 'pill run'; }
+      schedule(); tick(); }
+    else if (m.type === 'wtext') { if (S && S.watch) Object.assign(S.watch, {text: m.text, tokens: m.tokens, phase: m.phase});
+      if (watching() && cur && cur.job) { texts[cur.target] = m.text; cur.tokens = m.tokens; cur.phase = m.phase;
+        if (m.fresh.length) fresh = new Set(m.fresh);
+        schedule(); tick(); } }
+    else if (m.type === 'wdone') { const a = $('strip').querySelector(`a[data-c="${m.chapter}"]`); if (a && cur && cur.book === m.book) { a.classList.remove('on'); a.classList.add('tr'); } refresh(); }
+    else if (m.type === 'wend') { fresh = new Set(); if (S) S.watch = null; refresh(); }
     else if (m.type === 'model') loadModels();
   };
   es.onerror = () => { es.close(); if (ES === es) setTimeout(connect, 2000); };
@@ -2731,16 +2875,24 @@ function apkLangsDraw(langs, busy){
   $('apkLangsSum').title = 'Languages this APK will carry: ' + (picked.join(', ') || 'none');
   const list = $('apkLangList');
   if (list.contains(document.activeElement)) return;      // do not redraw under the reader's finger
-  // Only a finished language can be ticked, so only those are rows; the
-  // ones still being translated are one line underneath, with how far
-  // each has got, so the list stays short as the project adds languages.
-  list.innerHTML = done.map(l => `<label><input type="checkbox" value="${l.code}"${apkOut.includes(l.code) ? '' : ' checked'}>`
-      + `<span>${apkEsc(l.native)}${l.native !== l.name ? ' <span style="color:var(--muted)">' + apkEsc(l.name) + '</span>' : ''}</span></label>`).join('')
-    || '<p class="hint">No language is finished yet: the APK carries the original text alone.</p>';
-  const later = apkLangsSeen.filter(l => !apkDone(l));
-  $('apkLangsLater').textContent = later.length
-    ? 'Still being translated: ' + later.map(l => `${l.native} ${l.have}/${l.whole}`).join(' · ') : '';
+  // Every language is a row, finished or not. The unfinished ones used to
+  // be one grey line underneath, and a language just added (Shan, at 293
+  // chapters) looked as if the menu had never heard of it. Only a finished
+  // one can be ticked, as before: the others are shown with how far they
+  // have got, and cannot go into an APK until every chapter is there.
+  const row = l => apkDone(l)
+    ? `<label><input type="checkbox" value="${l.code}"${apkOut.includes(l.code) ? '' : ' checked'}>`
+      + `<span>${apkEsc(l.native)}${l.native !== l.name ? ' <span style="color:var(--muted)">' + apkEsc(l.name) + '</span>' : ''}</span></label>`
+    : `<label class="later" title="${apkEsc(l.name)} is not finished, so it cannot go into the APK yet${apkEsc(apkWhy(l))}"><input type="checkbox" value="${l.code}" disabled>`
+      + `<span>${apkEsc(l.native)}${l.native !== l.name ? ' <span>' + apkEsc(l.name) + '</span>' : ''}</span><span class="n">${l.have}/${l.whole}</span></label>`;
+  list.innerHTML = [...done, ...apkLangsSeen.filter(l => !apkDone(l))].map(row).join('');
+  $('apkLangsLater').textContent = apkLangsSeen.length && !done.length
+    ? 'No language is finished yet: the APK carries the original text alone.' : '';
 }
+// A language can have every file and still not be finished: a chapter whose
+// verses are missing does not count, and the row says which, since "1188/1189"
+// alone sends nobody to 1 Samuel 13.
+const apkWhy = l => l.hollows ? ` - verses are missing in ${l.hollow.join(', ')}${l.hollows > l.hollow.length ? ' and ' + (l.hollows - l.hollow.length) + ' more' : ''} (scripts/verify.py --lang ${l.code})` : '';
 const apkEsc = x => String(x).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'})[c]);
 $('apkLangList').onchange = e => {
   const c = e.target.value;
@@ -2768,6 +2920,16 @@ async function apkBar(){
     const name = s.apk.split(/[\\/]/).pop(), mins = Math.round((Date.now() / 1000 - (s.finished || 0)) / 60);
     m.textContent = `ready: ${name} · ${(s.size / 1048576).toFixed(1)} MB · ${mins < 1 ? 'just now' : mins < 90 ? mins + ' min ago' : new Date(s.finished * 1000).toLocaleString()}`;
     m.className = 'ok'; m.title = s.apk + (s.chapters ? '\ntranslated chapters: ' + s.chapters : '');
+    // The APK in dist/ is the languages of the day it was made. One finished
+    // or ticked since is in the menu and not in the file, and "ready" said
+    // nothing of it: say which, so the copy handed on is not short of them.
+    const built = (s.chapters || '').split(',').map(x => x.split('=')[0].trim()).filter(Boolean);
+    const lacks = apkPicked().filter(c => !built.includes(c));
+    if (built.length && lacks.length) {
+      const names = lacks.map(c => (apkLangsSeen.find(l => l.code === c) || {}).name || c).join(', ');
+      m.textContent = `out of date, make it again: ${name} has no ${names}`;   // the long part last, where the ellipsis falls
+      m.className = 'err'; m.title = s.apk + '\nhas: ' + built.join(', ') + '\nlacks: ' + lacks.join(', ');
+    }
   } else if (s.state === 'failed') {
     m.textContent = 'failed: ' + (s.error || 'see logs/apk_build.log'); m.className = 'err';
     m.title = (s.error || '') + '\n\nThe whole story is in logs/apk_build.log';

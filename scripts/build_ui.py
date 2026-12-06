@@ -51,6 +51,14 @@ SITE = ROOT / "scripts" / "build_site.py"
 OUT = ROOT / "targets" / "ui" / "ui.json"
 BATCH = 25                     # strings per call: small enough that one bad reply costs little
 TRIES = 3
+# Languages the chat model cannot be trusted to write. Its Burmese read fluently
+# and said the wrong thing - Chapters in the word for verses, the Septuagint as a
+# book of judgement - as the translation trial found (trials/my/report.md), and
+# it writes no Karen or Shan at all (trials/shn/report.md). Their interface
+# waits for a speaker; their books' names are written by hand from a printed
+# Bible (Burmese from Judson's, each name checked against his text). Left out
+# unless named, so a run over every language does not fill them back in.
+NOT_BY_MODEL = {"my", "ksw", "shn"}
 
 
 def marked():
@@ -281,7 +289,7 @@ def main():
                 print(f"   {s[:80]}…")
         return
     langs = [x.strip() for x in a.lang.split(",") if x.strip()] if a.lang else \
-            [c for c in TARGETS if c != "en"]
+            [c for c in TARGETS if c != "en" and c not in NOT_BY_MODEL]
     bad = [l for l in langs if l not in TARGETS]
     if bad:
         raise SystemExit(f"unknown language(s): {', '.join(bad)}")

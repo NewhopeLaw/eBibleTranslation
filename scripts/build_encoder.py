@@ -76,7 +76,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 import manifest                                                  # noqa: E402
-from books import BOOKS, TARGETS                                 # noqa: E402
+from books import BOOKS                                          # noqa: E402
 from build_vectors import verses                                 # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -219,9 +219,11 @@ def main():
     except ImportError:
         need("torch and onnx")
 
-    whole = len(list((ROOT / "output" / "en" / "json").glob("*.json")))
-    langs = [c.strip() for c in a.langs.split(",") if c.strip()] or [
-        c for c in TARGETS if len(list((ROOT / "output" / c / "json").glob("*.json"))) >= whole]
+    # Finished as scripts/finished.py counts it, verses against the source: a
+    # count of chapter files took in a language with a hollow chapter, and gave
+    # the phone search for a language it does not carry.
+    import finished
+    langs = [c.strip() for c in a.langs.split(",") if c.strip()] or finished.codes()
     if not langs:
         raise SystemExit("no translation is complete — name one with --langs to build it anyway")
     corpus = {c: verses(c) for c in langs}

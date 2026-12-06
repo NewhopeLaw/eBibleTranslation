@@ -142,7 +142,10 @@ def name_inventory(chapters_out):
 
 QUOTES = [("“", "”"), ("「", "」"), ("『", "』"), ("«", "»")]
 WORDS = re.compile(r"[^\W\d_]{4,}", re.UNICODE)
-UNSPACED = {"zh", "yue", "nan", "hak", "ja", "ja-easy", "th"}   # written without spaces between words
+# Written without spaces between words - or, in Myanmar script, with vowel
+# signs and tone marks that \w does not count as letters, so a word comes apart
+# at every one of them and Burmese, Karen and Shan had no words to compare.
+UNSPACED = {"zh", "yue", "nan", "hak", "ja", "ja-easy", "th", "my", "ksw", "shn"}
 _refs = {}
 
 

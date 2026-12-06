@@ -743,20 +743,26 @@ model, reading and building APKs do not.
 
 - [x] Sources fetched and normalized (66 books, 31,102 verses)
 - [x] Prompt, glossary, name table, driver, verifier, site builder
-- [x] The whole Bible, 1,189 chapters with every verse present, in seven
-  languages (counted against the source on 22 November 2026, the way
-  `build_site.py --complete-only` counts):
+- [x] The whole Bible, 1,189 chapters with every verse present, in ten
+  languages (counted on this PC on 2 December 2026 by `scripts/finished.py`,
+  the one list the APK, the dashboard's language menu and its mobile preview
+  all read):
   - English, Chinese, Spanish, Thai — `qwen3:32b`, from the Hebrew and Greek
-  - Taiwanese, Hakka — from our Mandarin: word table, then `qwen3.5:35b-a3b`
+  - Taiwanese, Hakka — from our Mandarin: word table, then `qwen3.5:35b-a3b`;
+    both read aloud by voices made for them (`docs/taiwanese-student.md`,
+    `docs/hakka-student.md`), on the PC and in the APK
+  - Tagalog — written by Claude agents from the Hebrew and Greek
+  - Burmese — NLLB-200, from our English
   - Sgaw Karen — the MADLAD model taught on Mason's Karen Bible, from our English
-- [ ] Burmese — 630 of 1,189 chapters (NLLB-200, from our English)
-- [ ] Japanese — 208 of 1,189 chapters
-- [ ] Cantonese, Easy Japanese — one chapter each, as a test of the rules
-- [ ] Shan — on trial (`work.py` job `trial-shn`), run 2026-11-22: NLLB-200 is
-      the best that runs here, both chat models fail, and Claude Opus's four
-      chapters are a placeholder for them; no candidate read by a Shan speaker
-- [ ] Vietnamese, Korean, Uyghur, Indonesian, Malay — declared in
-  `TARGETS`, nothing translated
+  - Shan — NLLB-200 from our English, after a trial (`trials/shn/report.md`);
+    Genesis to 2 Samuel 13 by Claude agents from the Hebrew
+- [ ] Japanese — 1,188 of 1,189 chapters (verses missing in 1 Samuel 13)
+- [ ] Vietnamese — 940 of 1,189 chapters (verses missing in 1 Samuel 13 and
+  Numbers 17)
+- [ ] Cantonese — 156 of 1,189 chapters
+- [ ] Easy Japanese — one chapter, as a test of the rules
+- [ ] Korean, Uyghur, Indonesian, Malay — declared in `TARGETS`, nothing
+  translated
 - [ ] A verifier report over every chapter of every finished language.
   `logs/verify_<lang>.md` covers all 1,189 chapters for English, Spanish, Thai
   and Karen, and those reports still carry flags to be read (mostly SHORT, a

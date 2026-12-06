@@ -102,9 +102,11 @@ def main():
     ap.add_argument("--train", action="store_true", help="questions to train on, written to train.jsonl")
     a = ap.parse_args()
     dest = TRAIN if a.train else TESTS
-    whole = len(list((ROOT / "output" / "en" / "json").glob("*.json")))
-    langs = [c.strip() for c in a.langs.split(",") if c.strip()] or [
-        c for c in TARGETS if len(list((ROOT / "output" / c / "json").glob("*.json"))) >= whole]
+    # Finished as scripts/finished.py counts it, verses against the source,
+    # not by counting chapter files, which takes in a language with a hollow
+    # chapter.
+    import finished
+    langs = [c.strip() for c in a.langs.split(",") if c.strip()] or finished.codes()
     pool = passages()
     random.Random(7).shuffle(pool)
     if a.train:
