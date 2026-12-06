@@ -454,7 +454,7 @@ described once in `TARGETS` in `scripts/books.py`:
 | `hak` | Hakka, Han-character prose (Sixian, MOE characters) | `prompts/targets/hak.txt` | `targets/hak/` | `output/hak/` |
 | `vi` | Vietnamese | `prompts/targets/vi.txt` | `targets/vi/` | `output/vi/` |
 | `ko` | Korean | `prompts/targets/ko.txt` | `targets/ko/` | `output/ko/` |
-| `tr` | Turkish | `prompts/targets/tr.txt` | `targets/tr/` | `output/tr/` |
+| `ug` | Uyghur (Arabic script, right-to-left) | `prompts/targets/ug.txt` | `targets/ug/` | `output/ug/` |
 | `id` | Indonesian | `prompts/targets/id.txt` | `targets/id/` | `output/id/` |
 | `ms` | Malay | `prompts/targets/ms.txt` | `targets/ms/` | `output/ms/` |
 | `ja-easy` | やさしい日本語 (Easy Japanese: short sentences, furigana on all but the most basic kanji) | `prompts/targets/ja-easy.txt` | `targets/ja-easy/` | `output/ja-easy/` |
@@ -462,9 +462,8 @@ described once in `TARGETS` in `scripts/books.py`:
 | `my` | Burmese — machine-translated from our English by NLLB-200, see below | — | `targets/my/` | `output/my/` |
 
 Easy Japanese writes furigana as `{漢字|かんじ}`; the reader and dashboard
-render it as ruby text, the markdown output as 漢字（かんじ）. A right-to-left
-target would set `"dir": "rtl"` in `TARGETS` for the direction of its columns;
-Persian did, until the project kept to the languages of Asia and Southeast Asia.
+render it as ruby text, the markdown output as 漢字（かんじ）. Uyghur is
+right-to-left: `"dir": "rtl"` in `TARGETS` sets the direction of its columns.
 
 `prompts/system_prompt.txt` is the language-neutral core (the absolute rules,
 the notes format, the output shape); the per-target file supplies STYLE and
@@ -671,6 +670,59 @@ built.
 For a Play upload the AAB still comes from `android/sync_assets.sh` and Gradle,
 as `android/README.md` describes.
 
+### The reader on the web, and its Download tray
+
+`.github/workflows/pages.yml` publishes the reader on GitHub Pages from each
+push to `main`, built with `--complete-only --downloads`. The `--downloads`
+flag gives that copy, and no other, a **Download** button in the header (and a
+way into it from Display), opening a tray that offers two things:
+
+- **The Android app.** The visitor picks a language (or every language),
+  whether English comes beside it, and whether it searches by meaning, and the
+  tray shows the size of what that comes to. The workflow builds every one of
+  those (`scripts/release_apks.py`): every language, each language alone, and
+  English with each of the others, each once with search by meaning and once
+  without (`build_apk.py --no-meaning`, which leaves out the model and ONNX
+  Runtime: Thai alone is about 18 MB that way). They go in the `reader-apk`
+  Release, because the site cannot hold them: with the model in most of them
+  they come to well over a gigabyte, and a Pages site has 1 GB in all. The file names stay the same from
+  one publish to the next, so a link to one keeps working; the Release notes say
+  which commit they were built from. They are signed with the PC's debug key
+  (the `ANDROID_DEBUG_KEYSTORE` secret, the base64 of `~/.android/debug.keystore`),
+  so each new copy installs over the last and over the copies already handed round.
+- **A newer version, for the app.** The app has no network, so its Display
+  tray has **Check for a newer version**, a link to this site carrying the
+  app's version number, its languages and whether it searches by meaning. The
+  page opens the tray at once, says whether the Release has anything newer,
+  and has the same choice already picked. The address is `build_site.py
+  --site-url`, or `EBIBLE_SITE_URL`, and defaults to this repository's Pages.
+- **The offline reader, for a computer.** A zip put together in the visitor's
+  browser from what the site already serves: the page, cut to the languages
+  they tick, and the files of `site/morph/` that go with the search, search by
+  meaning and study layers they tick. The tray shows what each part comes to
+  zipped (measured at publish time by `build_site.py`) and the total. Unzipped,
+  it is `index.html` and its `morph/` folder, opened from the file as
+  `start_reader.cmd` opens the reader here.
+
+The recordings of Taiwanese and Hakka are not offered: they are not in git, and
+at more than a gigabyte for Hakka alone they are not something to put together
+in a browser.
+
+#### The search model on GitHub
+
+The APKs search by meaning with the model when the workflow can fetch it, and
+with the table otherwise. The model is made on the PC (`scripts/build_encoder.py`)
+and is not in git, so the PC puts it in a Release of its own after building it,
+and starts the workflow by hand, since an upload is not a push:
+
+```
+gh release create meaning-model --title "Search model for the Android reader" --notes "site/model/ from scripts/build_encoder.py" --latest=false site/model/*
+gh release upload meaning-model site/model/* --clobber     # after each rebuild
+gh workflow run pages.yml
+```
+
+The encoder is multilingual-e5-small (MIT licence), cut down and stored as int8.
+
 ### The app as one folder (`scripts/package_app.py`)
 
 `python scripts/package_app.py` builds `dist/eBible-app/`: the dashboard, the
@@ -709,7 +761,7 @@ model, reading and building APKs do not.
   Numbers 17)
 - [ ] Cantonese — 156 of 1,189 chapters
 - [ ] Easy Japanese — one chapter, as a test of the rules
-- [ ] Korean, Turkish, Indonesian, Malay — declared in `TARGETS`, nothing
+- [ ] Korean, Uyghur, Indonesian, Malay — declared in `TARGETS`, nothing
   translated
 - [ ] A verifier report over every chapter of every finished language.
   `logs/verify_<lang>.md` covers all 1,189 chapters for English, Spanish, Thai
