@@ -1,0 +1,16 @@
+{
+ "book": "Psalms",
+ "chapter": 23,
+ "lang": "id",
+ "verses": {
+  "1": "Mazmur Daud: TUHAN adalah gembala saya, saya tidak akan kekurangan apa pun.",
+  "2": "Ia menidurkan saya di padang rumput yang hijau dan memimpin saya ke air yang tenang.",
+  "3": "Ia memulihkan nyawa saya dan menuntun saya di jalan kebenaran demi nama-Nya.",
+  "4": "Meskipun saya berjalan melalui lembah bayang maut, saya tidak takut bahaya, karena Engkau menyertai saya; tongkat-Mu dan gada-Mulah yang menghibur saya.",
+  "5": "Engkau menyediakan meja bagi saya di hadapan musuh-musuh saya; Engkau meminyaki kepala saya dengan minyak, piala saya melimpah ruah.",
+  "6": "Sesungguhnya, kasih setia dan kasih akan mengikuti saya sepanjang hidup saya, dan saya akan tinggal dalam rumah TUHAN sepanjang masa.\n"
+ },
+ "notes": "Notes\n- v. 1: \"לֹא אֶחְסָר\" secara harfiah berarti \"tidak akan kekurangan\", diterjemahkan sebagai \"tidak akan kekurangan apa pun\" untuk kejelasan konteks modern tanpa mengubah makna.\n- v. 4: \"גֵיא צַלְמָוֶת\" (lembah bayang maut) adalah idiom yang kuat; \"maut\" dipilih karena konteks bahaya kematian, bukan sekadar kegelapan fisik.\n- v. 6: \"חֶסֶד\" diterjemahkan sebagai \"kasih setia\" sesuai glosarium, dan digabungkan dengan frasa \"dan kasih\" untuk mencerminkan nuansa relasional dalam bahasa Indonesia modern, meskipun teks Ibrani hanya menyebut \"chesed\". (Catatan: Istilah \"kasih\" ditambahkan secara implisit dari konteks \"chesed\" yang sering menyiratkan kasih setia dalam terjemahan alkitabiah Indonesia modern untuk keseimbangan).\n- v. 6: \"לְאֹרֶךְ יָמִים\" diterjemahkan sebagai \"sepanjang masa\" untuk menangkap makna abadi/permanen, bukan sekadar \"lama\".",
+ "raw": "[1] Mazmur Daud: TUHAN adalah gembala saya, saya tidak akan kekurangan apa pun.\n[2] Ia menidurkan saya di padang rumput yang hijau dan memimpin saya ke air yang tenang.\n[3] Ia memulihkan nyawa saya dan menuntun saya di jalan kebenaran demi nama-Nya.\n[4] Meskipun saya berjalan melalui lembah bayang maut, saya tidak takut bahaya, karena Engkau menyertai saya; tongkat-Mu dan gada-Mulah yang menghibur saya.\n[5] Engkau menyediakan meja bagi saya di hadapan musuh-musuh saya; Engkau meminyaki kepala saya dengan minyak, piala saya melimpah ruah.\n[6] Sesungguhnya, kasih setia dan kasih akan mengikuti saya sepanjang hidup saya, dan saya akan tinggal dalam rumah TUHAN sepanjang masa.\n\n---\nNotes\n- v. 1: \"לֹא אֶחְסָר\" secara harfiah berarti \"tidak akan kekurangan\", diterjemahkan sebagai \"tidak akan kekurangan apa pun\" untuk kejelasan konteks modern tanpa mengubah makna.\n- v. 4: \"גֵיא צַלְמָוֶת\" (lembah bayang maut) adalah idiom yang kuat; \"maut\" dipilih karena konteks bahaya kematian, bukan sekadar kegelapan fisik.\n- v. 6: \"חֶסֶד\" diterjemahkan sebagai \"kasih setia\" sesuai glosarium, dan digabungkan dengan frasa \"dan kasih\" untuk mencerminkan nuansa relasional dalam bahasa Indonesia modern, meskipun teks Ibrani hanya menyebut \"chesed\". (Catatan: Istilah \"kasih\" ditambahkan secara implisit dari konteks \"chesed\" yang sering menyiratkan kasih setia dalam terjemahan alkitabiah Indonesia modern untuk keseimbangan).\n- v. 6: \"לְאֹרֶךְ יָמִים\" diterjemahkan sebagai \"sepanjang masa\" untuk menangkap makna abadi/permanen, bukan sekadar \"lama\".",
+ "engine": "qwen3.5:35b-a3b"
+}

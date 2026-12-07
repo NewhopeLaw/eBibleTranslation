@@ -1,0 +1,20 @@
+=== 2026-12-06 14:13:42 trial lo (chat models through Ollama, NLLB and MADLAD on the CPU)
+[lo] qwen3:32b
+    Genesis 1 [lo]: attempt 1 looped on 'ຂອງຕົ້ນໄມ້ທີ່ເກີດຂຶ້ນໃນການເກີດ', retrying (2/3)
+  Genesis 1 [lo]: 31/31 vv, 234s, 2480 tokens out [OK]
+  Ruth 1 [lo]: 22/22 vv, 119s, 5023 tokens out [OK]
+  Psalms 23 [lo]: 6/6 vv, 32s, 1463 tokens out [OK]
+    John 1 [lo]: attempt 1 looped on 'ອິງໃສ່', retrying (2/3)
+  John 1 [lo]: 51/51 vv, 289s, 3917 tokens out [OK]
+[lo] qwen3.5:35b-a3b
+  Genesis 1 [lo]: 31/31 vv, 43s, 4345 tokens out [OK]
+  Ruth 1 [lo]: 22/22 vv, 24s, 4014 tokens out [OK]
+  Psalms 23 [lo]: 6/6 vv, 9s, 1397 tokens out [OK]
+  John 1 [lo]: 51/51 vv, 36s, 6510 tokens out [OK]
+[lo] nllb-200
+`torch_dtype` is deprecated! Use `dtype` instead!
+  Genesis 1 [lo] nllb-200: 31 vv, 28s
+  Ruth 1 [lo] nllb-200: 22 vv, 24s
+  Psalms 23 [lo] nllb-200: 6 vv, 4s
+  John 1 [lo] nllb-200: 51 vv, 35s
+[lo] madlad-400

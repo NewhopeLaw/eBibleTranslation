@@ -1,0 +1,8 @@
+# Zechariah 4
+
+¹ Thiên sứ đang đối thoại với tôi đã quay lại và đánh thức tôi như người được đánh thức khỏi giấc ngủ. ² Ông hỏi tôi: “Ngươi thấy gì?” Tôi đáp: “Tôi thấy một ngọn đèn bằng vàng nguyên khối, có một đèn cầy trên đầu nó, và bảy ngọn đèn treo trên nó. Bảy cái ống dẫn dầu cũng được đặt cho bảy ngọn đèn ấy.” ³ Bên phải đèn cầy có hai cây ô-liu, một bên trái, một bên phải. ⁴ Tôi thưa với thiên sứ đang đối thoại với tôi: “Thưa chủ tôi, những vật này là gì vậy?” ⁵ Thiên sứ đáp: “Ngươi không biết những thứ này là gì sao?” Tôi thưa: “Thưa không, thưa chủ tôi.” ⁶ Ông đáp lại: “Đây là lời của CHÚA gửi đến Xô-rô-ba-bên: ‘Không phải bằng sức mạnh, cũng không phải bằng quyền lực, mà là bằng thần khí của Ta,’ CHÚA các đạo binh phán.” ⁷ “Ngươi là ai, hỡi núi lớn đứng trước mặt Xô-rô-ba-bên? Hãy lui lại, và cho đá đầu tiên được kéo ra, sẽ được đặt đúng chỗ của nó.” ⁸ Rồi có lời của CHÚA đến tôi rằng: ⁹ “Các tay của Xô-rô-ba-bên sẽ xây cất ngôi nhà này, và chính tay ông sẽ hoàn thành công việc. Vậy ngươi sẽ nhận biết rằng CHÚA các đạo binh đã sai tôi đến với ngươi.” ¹⁰ “Vì nếu một người coi thường những ngày đầu, sau đó sẽ vui mừng khi thấy đá đầu tiên được đặt trong tay Xô-rô-ba-bên. Bảy con mắt của CHÚA đang rảo bước khắp mặt đất.” ¹¹ Tôi thưa với ông: “Thưa chủ tôi, hai cây ô-liu này ở hai bên đèn có ý nghĩa gì?” ¹² Tôi tiếp tục hỏi lần nữa: “Thưa chủ tôi, hai nhánh ô-liu đang chảy dầu từ hai cái bình đồng vàng, rót dầu vào các ống dẫn đèn, có ý nghĩa gì vậy?” ¹³ Ông đáp: “Ngươi không biết chúng là gì sao?” Tôi thưa: “Thưa không, thưa chủ tôi.” ¹⁴ Ông nói: “Đây là hai người con của ánh sáng, đứng hầu chủ của toàn cõi đất.”
+
+---
+
+Notes
+- v. 10: "bảy con mắt của CHÚA" được hiểu theo cách ẩn dụ, diễn tả sự hiện diện và giám sát toàn diện của CHÚA.

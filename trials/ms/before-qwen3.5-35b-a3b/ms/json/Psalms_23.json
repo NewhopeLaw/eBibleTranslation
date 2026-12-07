@@ -1,0 +1,16 @@
+{
+ "book": "Psalms",
+ "chapter": 23,
+ "lang": "ms",
+ "verses": {
+  "1": "Mazmur bagi Daud: TUHAN adalah gembalaku, aku tidak kekurangan apa-apa.",
+  "2": "Ia membaringkan aku di padang rumput yang hijau; Ia menuntunku ke air yang tenang.",
+  "3": "Ia menyegarkan jiwaku; Ia menuntunku di jalan kebenaran demi nama-Nya.",
+  "4": "Walaupun aku berjalan dalam lembah kegelapan maut, aku tidak takut bahaya, karena Engkau menyertai aku; gada-Mu dan tongkat-Mu itulah yang menghiburanku.",
+  "5": "Engkau menyediakan meja bagi saya di depan mata musuh-musuhku; Engkau meminyaki kepalaku dengan minyak, pialaku melimpah ruah.",
+  "6": "Sesungguhnya, kasih setia dan kebaikan akan mengikuti aku sepanjang hidupku, dan aku akan diam dalam rumah TUHAN untuk selama-lamanya.\n"
+ },
+ "notes": "Notes\n- v. 2: Frasa \"bînôt deša\" (di padang rumput yang hijau) diterjemahkan secara harfiah sebagai \"padang rumput yang hijau\" untuk mengekalkan imej gembala, walaupun konteksnya boleh merujuk kepada tempat penggembalaan yang lebih luas.\n- v. 4: Frasa \"gêi tsalmâveth\" (lembah bayangan kematian) diterjemahkan sebagai \"lembah kegelapan maut\" untuk menekankan sifat menakutkan dan gelapnya, selaras dengan makna Ibrani \"tsal-mavet\".\n- v. 5: Kata \"rôshî\" (kepala saya) diterjemahkan sebagai \"kepalaku\" dalam konteks penyembahan atau penghormatan, di mana meminyami kepala adalah tanda kemuliaan dan penerimaan.\n- v. 6: Frasa \"tôb wâhesed\" (kebaikan dan kasih setia) diterjemahkan secara berurutan sebagai \"kasih setia dan kebaikan\" untuk mengekalkan penekanan pada sifat Tuhan yang setia, walaupun susunan Ibrani boleh ditafsirkan berbeza.",
+ "raw": "[1] Mazmur bagi Daud: TUHAN adalah gembalaku, aku tidak kekurangan apa-apa.\n[2] Ia membaringkan aku di padang rumput yang hijau; Ia menuntunku ke air yang tenang.\n[3] Ia menyegarkan jiwaku; Ia menuntunku di jalan kebenaran demi nama-Nya.\n[4] Walaupun aku berjalan dalam lembah kegelapan maut, aku tidak takut bahaya, karena Engkau menyertai aku; gada-Mu dan tongkat-Mu itulah yang menghiburanku.\n[5] Engkau menyediakan meja bagi saya di depan mata musuh-musuhku; Engkau meminyaki kepalaku dengan minyak, pialaku melimpah ruah.\n[6] Sesungguhnya, kasih setia dan kebaikan akan mengikuti aku sepanjang hidupku, dan aku akan diam dalam rumah TUHAN untuk selama-lamanya.\n\n---\nNotes\n- v. 2: Frasa \"bînôt deša\" (di padang rumput yang hijau) diterjemahkan secara harfiah sebagai \"padang rumput yang hijau\" untuk mengekalkan imej gembala, walaupun konteksnya boleh merujuk kepada tempat penggembalaan yang lebih luas.\n- v. 4: Frasa \"gêi tsalmâveth\" (lembah bayangan kematian) diterjemahkan sebagai \"lembah kegelapan maut\" untuk menekankan sifat menakutkan dan gelapnya, selaras dengan makna Ibrani \"tsal-mavet\".\n- v. 5: Kata \"rôshî\" (kepala saya) diterjemahkan sebagai \"kepalaku\" dalam konteks penyembahan atau penghormatan, di mana meminyami kepala adalah tanda kemuliaan dan penerimaan.\n- v. 6: Frasa \"tôb wâhesed\" (kebaikan dan kasih setia) diterjemahkan secara berurutan sebagai \"kasih setia dan kebaikan\" untuk mengekalkan penekanan pada sifat Tuhan yang setia, walaupun susunan Ibrani boleh ditafsirkan berbeza.",
+ "engine": "qwen3.5:35b-a3b"
+}

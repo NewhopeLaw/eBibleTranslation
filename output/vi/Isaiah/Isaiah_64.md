@@ -1,0 +1,10 @@
+# Isaiah 64
+
+¹ Nếu Ngài xé trời ra, các núi sẽ rung chuyển trước mặt Ngài, và sẽ tan chảy như lửa. ² Chúng giống như sáp trước lửa, sẽ tan chảy, và lửa sẽ thiêu hủy kẻ chống nghịch; danh Ngài sẽ được tỏ ra giữa những kẻ nghịch cựu. Trước mặt Ngài, các dân tộc sẽ hoảng sợ. ³ Khi Ngài làm nên những điều kỳ diệu, các núi sẽ rung chuyển trước mặt Ngài. ⁴ Từ đời xưa, chúng con chưa từng nghe, tai chúng con chưa từng nghe, mắt chúng con chưa từng thấy một vị thần nào khác ngoài Ngài, và những việc Ngài làm cho những ai trông đợi Ngài. ⁵ Ngài sẽ gặp gỡ những người làm điều công chính, và các đường lối Ngài sẽ được họ nhớ đến. Này! Ngài đã nổi giận, và chúng con đã phạm tội; vì thế chúng con lạc lối. ⁶ Chúng con trở nên ô uế hết thảy, như vải bẩn, công lý của chúng con cũng như y phục bị đốt cháy. Chúng con đã tàn tạ như lá khô vì tội lỗi, và gió đã cuốn chúng con đi. ⁷ Không ai kêu cầu danh Ngài, không ai thức tỉnh và nương náu nơi Ngài, vì Ngài đã giấu mặt lại khỏi chúng con, và phó chúng con cho tay tội lỗi. ⁸ Bây giờ, CHÚA ơi, Ngài là Cha chúng con, chúng con chỉ là đất sét, còn Ngài là Đấng tạo dựng chúng con, mọi người chúng con đều là tác phẩm tay Ngài. ⁹ Xin Ngài chớ nổi giận quá đáng, và chớ nhớ mãi tội lỗi chúng con. Xin Ngài nhìn đến chúng con, vì chúng con là dân Ngài. ¹⁰ Thành thánh của Ngài trở thành hoang mạc, Si-ôn hóa ra đồng không, và Giê-ru-sa-lem trở nên trống vắng. ¹¹ Nhà thánh của chúng con, nơi rạng ngời vẻ đẹp mà cha ông chúng con đã ca ngợi, nay trở thành đống tro bụi, và mọi vẻ vinh quang của chúng con bị hủy diệt.
+
+---
+
+Notes
+- v. 1: “tan chảy như lửa” là cách diễn giải tự nhiên của "ὡς κηρὸς ἀπὸ πυρὸς τήκεται" trong Septuagint, nhưng không có trong Hebrew. Tôi chọn dịch tự do theo hình ảnh lửa và sáp trong LXX, vì hình ảnh "fire melting wax" là ẩn dụ quen thuộc trong văn hóa phương Tây.
+- v. 4: "từ đời xưa" (mê-ôlâm) là từ chỉ thời gian xa xưa, không có nghĩa là "vĩnh cửu" như trong một số bản dịch. Tôi chọn "từ đời xưa" để giữ đúng ngữ nghĩa lịch sử.
+- v. 10: "trống vắng" có thể là dịch nghĩa đen của "midbar" (hoang mạc), nhưng tôi chọn từ này để phù hợp với ngữ cảnh thành phố bị bỏ hoang.

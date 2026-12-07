@@ -1,6 +1,6 @@
 # Verification report — Spanish (es)
 Chapters checked: 1189
-Flags: 2692
+Flags: 2691
 
 - 1 Chronicles 4:26: SHORT — 17 chars vs 37 source (possible truncation)
 - 1 Corinthians 1:7: SHORT — 84 chars vs 106 source (possible truncation)
@@ -2190,7 +2190,6 @@ Flags: 2692
 - NAME? 'Vaya' (1x) vs 'Vayan' (5x) — same person/place spelled two ways?
 - NAME? 'Vendrá' (1x) vs 'Vendrán' (2x) — same person/place spelled two ways?
 - NAME? 'Viene' (1x) vs 'Vienes' (1x) — same person/place spelled two ways?
-- Luke 7: QUOTES — 3 closing » with nothing open (v. 8, 35, 42)
 - NAME? 'Ofrecedlos' (1x) vs 'Ofreciendo' (1x) — same person/place spelled two ways?
 - NAME? 'Betania' (4x) vs 'Betsaida' (2x) — same person/place spelled two ways?
 - NAME? 'Betania' (4x) vs 'Betzaida' (1x) — same person/place spelled two ways?

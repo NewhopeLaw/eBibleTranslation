@@ -161,6 +161,11 @@ TARGETS = {
     "ug": {"name": "Uyghur", "native": "ئۇيغۇرچە", "latin": False, "ratio": 0.7, "dir": "rtl"},
     "id": {"name": "Indonesian", "native": "Bahasa Indonesia", "latin": True, "ratio": 0.8},
     "ms": {"name": "Malay", "native": "Bahasa Melayu", "latin": True, "ratio": 0.8},
+    # Written by Claude agents in a Claude Code session (scripts/session_chapter.py),
+    # not by the model on the GPU: the user asked for it to be done that way,
+    # fifty agents at once, rather than wait weeks for qwen on one card.
+    "tl": {"name": "Tagalog", "native": "Tagalog", "latin": True, "ratio": 0.9,
+           "note": "written by Claude agents from the Hebrew and Greek, not yet read by a Tagalog speaker"},
     "ja-easy": {"name": "Easy Japanese", "native": "やさしい日本語", "latin": False, "ratio": 0.3,
                 "note": "yasashii nihongo: short sentences, common words, furigana as {漢字|かんじ}"},
     # Written by NLLB-200 from our English (scripts/mt_translate.py). A trial
@@ -171,20 +176,34 @@ TARGETS = {
     # lexicon jobs off a language not yet decided on.
     "my": {"name": "Burmese", "native": "မြန်မာ", "latin": False, "ratio": 0.6, "mt": "mya_Mymr",
            "note": "machine translation from the English (NLLB-200), not yet read by a Burmese speaker"},
-    # Written by a translation model from our English (scripts/
-    # mt_translate.py), not by the chat model from the originals: Qwen answers
-    # in Burmese, NLLB-200 has no Karen, and MADLAD-400's "ksw" is Shan (see
-    # README), so MADLAD was taught Karen from Mason's Karen Bible
-    # (scripts/train_karen.py) and that model wrote output/ksw. "mt" marks it
-    # as that kind of target; translate.py leaves it alone.
+    # Mason's Karen Bible of 1853, set to our verse numbers (scripts/
+    # mason_karen.py). Qwen answers in Burmese, NLLB-200 has no Karen and
+    # MADLAD-400's "ksw" is Shan, so MADLAD was taught Karen from Mason
+    # (scripts/train_karen.py) and wrote output/ksw from our English; twenty
+    # Claude reviewers read it against Mason on 2026-12-06 and found two verses
+    # in three wrong - Solomon called Saul, negatives dropped - and in place of
+    # mending it verse by verse, Mason's own text replaced it. "published" says
+    # the text is a printed translation, not ours, and keeps mt_translate.py and
+    # the queue from writing over it; "mt" still keeps the chat model off it.
     "ksw": {"name": "Sgaw Karen", "native": "ကညီကျိာ်", "latin": False, "ratio": 0.6, "mt": "ksw",
-            "note": "machine translation from the English, not yet read by a Karen speaker"},
-    # Shan (Tai Yai), on trial: scripts/trial_lang.py has each candidate write
-    # four chapters before any of them is given the Bible. No "mt" code yet,
-    # because which model writes it is what the trial is for; once one is
-    # chosen, "trial" gives way to "mt" as it did for Burmese.
-    "shn": {"name": "Shan", "native": "တႆး", "latin": False, "ratio": 0.6, "trial": True,
-            "note": "Tai Yai, in Shan script; on trial, not yet read by a Shan speaker"},
+            "published": "Mason's Karen Bible (1853)",
+            "note": "Mason's Karen Bible of 1853, set to this Bible's verse numbers; not translated by this project"},
+    # Shan (Tai Yai). The trial (scripts/trial_lang.py, trials/shn/report.md)
+    # put NLLB-200 ahead on the one measure there was, how much of our English
+    # is left when the Shan is put back, and neither chat model here wrote Shan
+    # at all; so "trial" gave way to "mt" on 2026-11-22, as it did for Burmese.
+    # Genesis to 2 Samuel 13 were written earlier that day by Claude agents from
+    # the Hebrew (scripts/session_chapter.py) and are left as they are: each
+    # chapter's engine line says which wrote it.
+    "shn": {"name": "Shan", "native": "တႆး", "latin": False, "ratio": 0.6, "mt": "shn_Mymr",
+            "note": "Tai Yai, in Shan script; machine translation, not yet read by a Shan speaker"},
+    # Lao and Khmer, on trial since 2026-12-06: Thai's two neighbours, and the
+    # two languages of the region NLLB-200 and MADLAD-400 both list that had
+    # no Bible here. Which model writes each is what the trial is for.
+    "lo": {"name": "Lao", "native": "ລາວ", "latin": False, "ratio": 0.6, "trial": True,
+           "note": "on trial, not yet read by a Lao speaker"},
+    "km": {"name": "Khmer", "native": "ខ្មែរ", "latin": False, "ratio": 0.6, "trial": True,
+           "note": "on trial, not yet read by a Khmer speaker"},
 }
 DEFAULT_TARGET = "en"
 

@@ -25,6 +25,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from books import BOOKS, LANGS, MIXED, TARGETS, chapter_lang, slug, verse_lang
 from finished import whole as whole_chapter
+import lang_menu
 import readaloud as RA
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -236,6 +237,11 @@ dialog.sheet::backdrop { background:var(--scrim); }
 .rowlist button[aria-expanded] .chev { flex:none; color:var(--muted); transition:transform .15s; }
 .rowlist button[aria-expanded="true"] .chev { transform:rotate(90deg); }
 .rowlist .sub { margin-left:.9rem; border-left:2px solid var(--border); padding-left:.2rem; }
+/* A heading over a group of languages: quieter than the section's own heading
+   above it, and the rows under it set in, so it reads as part of the list. */
+.lgh { padding:.55rem .7rem .2rem; font:600 calc(12px * var(--ui))/1.3 system-ui,sans-serif; color:var(--muted); }
+.langs .rowlist .lgh { padding:.45rem .55rem .15rem; }
+.getopts .sub { margin-left:.9rem; border-left:2px solid var(--border); padding-left:.2rem; }
 .chgrid { display:grid; grid-template-columns:repeat(auto-fill,minmax(48px,1fr)); gap:.4rem; }
 .chgrid a { display:flex; align-items:center; justify-content:center; min-height:48px;
   border:1px solid var(--edge); border-radius:12px; text-decoration:none; color:var(--fg);
@@ -872,9 +878,11 @@ try {
 const DATA = __DATA__;
 const ORDER = __ORDER__;
 const LANGS = __LANGS__;
-// {code: {name, native}} in canonical order. Alone on its line, as DATA is: the
-// Download tray finds both by their line when it cuts the page (CUT_ANCHORS).
+// {code: {name, native, group?, menu?}} in the menus' order (scripts/lang_menu.py),
+// which every list of languages on the page walks. Alone on its line, as DATA
+// is: the Download tray finds both by their line when it cuts the page (CUT_ANCHORS).
 const TARGETS = __TARGETS__;
+const LANGGROUPS = __LANGGROUPS__;    // {heading: its name in its own language}
 /* The chapters read aloud by a voice made for the language, where no phone or
    computer has one (scripts/build_audio.py): {lang: {"John|1": [[verse, start,
    end], ...]}}, the recording beside the page at audio/<lang>/John_01.ogg. */
@@ -927,6 +935,26 @@ function firstRunLang(list){
   if (!d) return null;
   return list.includes(d) ? d : (list.find(x => x.split("-")[0] === d) || null);
 }
+/* The menus list the languages in the order TARGETS comes in (scripts/
+   lang_menu.py lays it out), and a run of languages under one heading - the
+   Chinese ones - is drawn as a group by `wrap`. A heading over a single
+   language says nothing the row does not, so a build that carries only one of
+   a group shows it as a row like any other. */
+function inGroups(codes, row, wrap){
+  let h = "";
+  for (let i = 0; i < codes.length; ) {
+    const g = (TARGETS[codes[i]] || {}).group;
+    let j = i + 1;
+    if (g) while (j < codes.length && (TARGETS[codes[j]] || {}).group === g) j++;
+    const rows = codes.slice(i, j).map(row).join("");
+    h += g && j - i > 1 ? wrap(g, rows) : rows;
+    i = j;
+  }
+  return h;
+}
+/* In its own language and in English, as each row is, since a reader looking
+   for Chinese does not know what it is called in the language on the screen. */
+const groupLabel = g => LANGGROUPS[g] && LANGGROUPS[g] !== t(g) ? `${LANGGROUPS[g]} · ${t(g)}` : t(g);
 let tl = localStorage.getItem("tl");
 if (!haveTargets.includes(tl)) tl = firstRunLang(haveTargets) || haveTargets[0] || "en";
 /* English is always offered: it is the language the page is written in, and
@@ -966,7 +994,7 @@ function setDl(d){
   if (!haveDisplay.includes(d) || d === dl) return;
   dl = d; localStorage.setItem("dl", d);
   document.documentElement.setAttribute("lang", d);
-  applyChrome(); route(); redrawSheet();
+  applyChrome(); fillTlSel(); route(); redrawSheet();      // the select's group heading is in the display language too
 }
 /* Every link to a reference goes through here. A theme, an entry or a list of
    hits is drawn over the chapter without changing the address, so a link back
@@ -977,7 +1005,8 @@ function goto(h){ if (location.hash === h) route(); else location.hash = h; }
 function setTl(t){ PREVIEWTL = null; tl = t; localStorage.setItem("tl", t); $("#tlSel").value = t; if (view === "orig") { view = "tr"; localStorage.setItem("view", view); } route(); rehear(); }
 const tlSel = $("#tlSel");
 function fillTlSel(){
-  tlSel.innerHTML = haveTargets.map(t => `<option value="${t}">${TARGETS[t].native}</option>`).join("");
+  tlSel.innerHTML = inGroups(haveTargets, t => `<option value="${t}">${TARGETS[t].native}</option>`,
+                             (g, rows) => `<optgroup label="${esc(groupLabel(g)).replace(/"/g, "&quot;")}">${rows}</optgroup>`);
   tlSel.value = tl;
   tlSel.style.display = haveTargets.length < 2 ? "none" : "";
 }
@@ -3503,15 +3532,19 @@ const row = (attrs, name, note, on) => `<button type="button" ${attrs} class="${
 function dlRows(){
   /* Every language is offered under its own name, because a reader looking for
      it does not know what it is called in the language on the screen. */
-  return haveDisplay.filter(d => d === "en" || d === dl || carried(d)).map(d => row(`data-dl="${d}"`, esc((TARGETS[d] || {}).native || d),
-                                  esc((TARGETS[d] || {}).name || d), d === dl)).join("");
+  return inGroups(haveDisplay.filter(d => d === "en" || d === dl || carried(d)),
+                  d => row(`data-dl="${d}"`, esc((TARGETS[d] || {}).native || d),
+                           esc((TARGETS[d] || {}).menu || (TARGETS[d] || {}).name || d), d === dl), langGroup);
 }
 function langRows(){
-  let h = "";
-  for (const t of haveTargets)
-    h += row(`data-lang="${t}"`, esc(TARGETS[t].native), esc(TARGETS[t].name), view !== "orig" && tl === t);
-  return h + row(`data-lang="__orig"`, esc(t('Original')), esc(t('Hebrew, Aramaic, Greek')), view === "orig");
+  return inGroups(haveTargets, x => row(`data-lang="${x}"`, esc(TARGETS[x].native), esc(TARGETS[x].menu || TARGETS[x].name),
+                                        view !== "orig" && tl === x), langGroup)
+    + row(`data-lang="__orig"`, esc(t('Original')), esc(t('Hebrew, Aramaic, Greek')), view === "orig");
 }
+/* A group of rows under its heading, set in like the rows that open onto more
+   rows, and named as a group for a screen reader. */
+const langGroup = (g, rows) => `<div class="lgrp" role="group" aria-label="${attr(groupLabel(g))}">`
+  + `<div class="lgh" aria-hidden="true">${esc(groupLabel(g))}</div><div class="sub">${rows}</div></div>`;
 /* Counted things are said with the number in front and the word after, in
    every language alike, so the word can be translated on its own. */
 const countChapters = n => `${n} ${t(n === 1 ? 'chapter' : 'chapters')}`;
@@ -4086,8 +4119,9 @@ const APPLE_PHONE = /iPhone|iPad|iPod/i.test(navigator.userAgent) || (navigator.
 const CAN_DEFLATE = (() => { try { new CompressionStream("deflate-raw"); return true; } catch (e) { return false; } })();
 const mb = n => { const m = n / 1048576; return (m < 10 ? m.toFixed(1) : String(Math.round(m))) + " MB"; };
 /* The native name in its own script's font, the English name in the tray's. */
-const langLabel = c => !TARGETS[c] ? esc(c) : TARGETS[c].native && TARGETS[c].native !== TARGETS[c].name
-  ? `<span lang="${attr(c)}">${esc(TARGETS[c].native)}</span> · ${esc(TARGETS[c].name)}` : esc(TARGETS[c].name);
+/* A row in a list of languages: under the Chinese heading, zh is the Mandarin. */
+const langLabel = c => { const T = TARGETS[c]; if (!T) return esc(c); const nm = T.menu || T.name;
+  return T.native && T.native !== nm ? `<span lang="${attr(c)}">${esc(T.native)}</span> · ${esc(nm)}` : esc(nm); };
 const nativeName = c => TARGETS[c] ? `<span lang="${attr(c)}">${esc(TARGETS[c].native || TARGETS[c].name)}</span>` : esc(c);
 /* The app is picked in three parts - which language, English beside it or
    not, search by meaning or not - and the three answers name one of the APKs
@@ -4165,9 +4199,9 @@ function drawGet(){
     + `<p class="hint">${esc(t("This page to keep: one file and a folder beside it, opened in any web browser with no connection. It comes as a zip, made here in your browser from the parts you choose."))}</p>`
     + `<div class="shead">${esc(t("Languages"))}</div>`
     + `<div class="getopts" role="group" aria-label="${attr(t("Languages"))}">`
-    + Object.keys(DOWNLOADS.page.langs).map(c => `<label><input type="checkbox" data-getlang="${c}"${GET.langs.includes(c) ? " checked" : ""}${busy ? " disabled" : ""}>`
+    + inGroups(Object.keys(DOWNLOADS.page.langs), c => `<label><input type="checkbox" data-getlang="${c}"${GET.langs.includes(c) ? " checked" : ""}${busy ? " disabled" : ""}>`
         + `<span class="nm"><b>${langLabel(c)}</b></span>`
-        + `<span class="ct">${mb(DOWNLOADS.page.langs[c][CAN_DEFLATE ? "gz" : "raw"])}</span></label>`).join("")
+        + `<span class="ct">${mb(DOWNLOADS.page.langs[c][CAN_DEFLATE ? "gz" : "raw"])}</span></label>`, langGroup)
     + `</div><div class="getfixed"><span>${esc(t("Always included: the Hebrew, Aramaic and Greek, and the reader itself"))}</span><span class="ct">${mb(DOWNLOADS.page.base[CAN_DEFLATE ? "gz" : "raw"])}</span></div>`
     + `<div class="shead">${esc(t("With it"))}</div><div class="getopts" role="group" aria-label="${attr(t("With it"))}">`
     + opt("search", "Search the text", "Finds a word at once. Without it, search reads through the whole Bible and is slow.")
@@ -4219,7 +4253,7 @@ function drawApkPick(){
   h += `<div class="shead">${esc(t("Language"))}</div>`
     + `<div class="getopts" role="radiogroup" aria-label="${attr(t("Which language the app carries"))}">`
     + (every ? radio("", esc(t("Every language")), Object.keys(TARGETS).filter(c => langs.includes(c)).map(nativeName).join(", ")) : "")
-    + langs.map(c => radio(c, langLabel(c), "")).join("")
+    + inGroups(langs, c => radio(c, langLabel(c), ""), langGroup)
     + `</div><div class="getopts" role="group" aria-label="${attr(t("With it"))}" id="apkOpts"></div>`
     + `<a class="primary share" id="getApkGo" href="${attr(x.href)}">${BOOKMARK}<span id="getApkLb">${esc(t("Download the app"))} · ${mb(x.bytes)}</span></a>`
     + `<p class="hint">${esc(t("Open the file once it has arrived to install it. It is not from the Play Store, so the phone asks once to allow installs from this browser. After that it reads with no network."))}</p>`;
@@ -4303,9 +4337,12 @@ function cutPage(text, langs, readerOnly){
   return text.slice(0, i + at.length) + madeBy(langs) + text.slice(e);
 }
 function madeBy(langs){
-  const groups = new Map();
+  const groups = new Map(), printed = [];
   for (const c of langs) {
     const T = TARGETS[c]; if (!T || !T.engine) continue;
+    // A published Bible in a target's place is not a machine translation (see made_text).
+    const pub = DOWNLOADS.page.langs[c].published;
+    if (pub) { printed.push(`${T.name} is ${pub}, a published translation set to this Bible's verse numbers, not a translation by this project.`); continue; }
     const k = T.engine + "\u0000" + (DOWNLOADS.page.langs[c].mt ? 1 : 0);
     if (!groups.has(k)) groups.set(k, {engine: T.engine, mt: DOWNLOADS.page.langs[c].mt, names: []});
     groups.get(k).names.push(T.name);
@@ -4318,6 +4355,7 @@ function madeBy(langs){
       : `${who} ${one ? "was" : "were"} produced from the Hebrew, Aramaic and Greek above by ${engine}, `
         + `a language model run on the project's own machine, checked and corrected by the project.`;
   });
+  parts.push(...printed);
   return parts.length ? esc(parts.join(" ")).replace(/"/g, "&quot;") : "none are carried in this copy.";
 }
 
@@ -4706,10 +4744,16 @@ def made_text(targets, made):
     the day a second engine wrote one of them from the English instead of the
     originals. Now it is written from the chapter files at build time.
     """
-    groups = {}
+    groups, printed = {}, []
     for code, t in targets.items():
         engine = main_engine(made.get(code))
         if not engine:
+            continue
+        # A published Bible put in a target's place (Mason's, for Karen) is
+        # nobody's machine translation, and saying so would be false twice over.
+        if t.get("published"):
+            printed.append(f"{t['name']} is {t['published']}, a published translation set to this Bible's "
+                           f"verse numbers, not a translation by this project.")
             continue
         groups.setdefault((engine, bool(t.get("mt"))), []).append(t["name"])
     parts = []
@@ -4723,6 +4767,7 @@ def made_text(targets, made):
         else:
             parts.append(f"{who} {verb} produced from the Hebrew, Aramaic and Greek above by {engine}, "
                          f"a language model run on the project's own machine, checked and corrected by the project.")
+    parts += printed
     return html.escape(" ".join(parts)) if parts else "none are carried in this copy."
 
 
@@ -4802,10 +4847,11 @@ def downloads_offer(page: str, data: dict, targets: dict, out_dir: Path, apks_fi
     whatever scripts/release_apks.py built and listed in apks.json.
     """
     langs = {}
-    for code in targets:
+    for code in lang_menu.order(targets):          # the tray lists them in this order
         part = {b: {c: e["tr"][code] for c, e in chs.items() if code in e["tr"]} for b, chs in data.items()}
         raw = json.dumps(part, ensure_ascii=False).encode("utf-8")
-        langs[code] = {"raw": len(raw), "gz": deflated(raw), "mt": bool(targets[code].get("mt"))}
+        langs[code] = {"raw": len(raw), "gz": deflated(raw), "mt": bool(targets[code].get("mt")),
+                       "published": targets[code].get("published", "")}
     whole = page.encode("utf-8")
     base = {"raw": len(whole) - sum(v["raw"] for v in langs.values()),
             "gz": deflated(whole) - sum(v["gz"] for v in langs.values())}
@@ -4960,11 +5006,17 @@ def main():
             .replace("__LANGS__", json.dumps({**LANGS, "mixed": MIXED}))
             .replace("__RECORDED__", json.dumps(recorded, separators=(",", ":")))
             .replace("__PHONEVOICE__", json.dumps(phonevoice, ensure_ascii=False, separators=(",", ":")))
-            .replace("__TARGETS__", json.dumps({c: {"name": t["name"], "native": t["native"], "dir": t.get("dir", "ltr"),
+            # In the order the menus show them, which is not TARGETS' own.
+            # `targets` itself stays in TARGETS' order, and so does the build
+            # line below, which build_apk.py compares with finished.py's list.
+            .replace("__TARGETS__", json.dumps({c: {"name": targets[c]["name"], "native": targets[c]["native"],
+                                                     "dir": targets[c].get("dir", "ltr"),
                                                      "engine": main_engine(made.get(c)),
                                                      # a second-hand, machine-only translation says so above its text
-                                                     "caveat": t.get("note", "") if t.get("mt") else ""}
-                                                 for c, t in targets.items()}, ensure_ascii=False))
+                                                     "caveat": targets[c].get("note", "") if targets[c].get("mt") else "",
+                                                     **lang_menu.extra(c)}
+                                                 for c in lang_menu.order(targets)}, ensure_ascii=False))
+            .replace("__LANGGROUPS__", json.dumps(lang_menu.headings(), ensure_ascii=False))
             .replace("__MADE__", made_text(targets, made))
             .replace("__ABBREV__", json.dumps(
                 {k: v.replace(" ", "_") for k, v in ABBREV.items()}))

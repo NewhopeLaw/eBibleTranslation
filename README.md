@@ -458,7 +458,7 @@ described once in `TARGETS` in `scripts/books.py`:
 | `id` | Indonesian | `prompts/targets/id.txt` | `targets/id/` | `output/id/` |
 | `ms` | Malay | `prompts/targets/ms.txt` | `targets/ms/` | `output/ms/` |
 | `ja-easy` | やさしい日本語 (Easy Japanese: short sentences, furigana on all but the most basic kanji) | `prompts/targets/ja-easy.txt` | `targets/ja-easy/` | `output/ja-easy/` |
-| `ksw` | Sgaw Karen — machine-translated from our English by MADLAD-400, see below | — | `targets/ksw/` (names only) | `output/ksw/` |
+| `ksw` | Sgaw Karen — Mason's Karen Bible of 1853, set to our verse numbers, see below | — | `targets/ksw/` (names only) | `output/ksw/` |
 | `my` | Burmese — machine-translated from our English by NLLB-200, see below | — | `targets/my/` | `output/my/` |
 
 Easy Japanese writes furigana as `{漢字|かんじ}`; the reader and dashboard
@@ -491,9 +491,25 @@ on held-out chapters, 34.9 after a pass over the mined name table,
 target marked with an `mt` code (a language put through a translation model
 from our *English*, never from the originals; `translate.py` leaves those
 alone), then wrote all 1,189 chapters with it - fluent Karen in Mason's
-register with the meaning right roughly two times in three, a draft for a
-Karen reader to correct, and every chapter and the reader's footer say so.
-No phone or computer ships a Sgaw Karen voice, so the reader's Listen is not
+register with the meaning right, it was thought, roughly two times in three.
+
+It was worse than that. On 2026-12-06 twenty Claude reviewers read the whole
+of it verse by verse against our English and Mason's verse beside it, and
+flagged two verses in three: Solomon called Saul through 1 Kings, the
+Philistines "Pharaoh's people", negatives dropped, one word standing in for
+praise, salvation, statutes and wisdom alike. The corrections they offered
+were, nineteen times in twenty, Mason's own verse. So `output/ksw` is now
+Mason's Bible itself, set to our verse numbers by `scripts/mason_karen.py`:
+the standard Hebrew/English differences (Malachi 3:19-24 is Mason's 4:1-6 and
+so on), each of which an alignment of the two Karen texts by shared letters
+also found; the Psalm titles, which Mason keeps as a heading and Hebrew counts
+as verse 1 or 1-2; and six places where one side divides a verse and the
+other does not, cut by hand at a clause. Mason translated the King James's text, so a verse
+can say what the KJV says where our English, from the Hebrew and Greek, says
+something else; and his module sometimes puts a clause one verse early or
+late (Genesis 1:1-2, Acts 1:1-2), which is most of what the verifier's SHORT
+flags are. TARGETS marks Karen `published`, and the reader's footer names it as
+Mason's, not this project's. No phone or computer ships a Sgaw Karen voice, so the reader's Listen is not
 offered for it; the voice work is in `NGAW KAREN TTS/`.
 
 Burmese goes the same way for a different reason. The chat models write it
@@ -753,7 +769,8 @@ model, reading and building APKs do not.
     `docs/hakka-student.md`), on the PC and in the APK
   - Tagalog — written by Claude agents from the Hebrew and Greek
   - Burmese — NLLB-200, from our English
-  - Sgaw Karen — the MADLAD model taught on Mason's Karen Bible, from our English
+  - Sgaw Karen — Mason's Karen Bible (1853) itself, set to our verse numbers
+    (`scripts/mason_karen.py`); the MADLAD draft it replaced was two-thirds wrong
   - Shan — NLLB-200 from our English, after a trial (`trials/shn/report.md`);
     Genesis to 2 Samuel 13 by Claude agents from the Hebrew
 - [ ] Japanese — 1,188 of 1,189 chapters (verses missing in 1 Samuel 13)

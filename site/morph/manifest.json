@@ -35,11 +35,11 @@
   "built": 1790642722.9043539
  },
  "search-index": {
-  "count": 11481325,
+  "count": 23600882,
   "unit": "postings",
-  "note": "10 texts indexed for search",
+  "note": "17 texts indexed for search",
   "script": "build_index.py",
-  "built": 1790137072.5752356
+  "built": 1796611803.3506625
  },
  "morphology": {
   "count": 442835,
@@ -105,11 +105,11 @@
   "built": 1791049488.3736098
  },
  "fields": {
-  "count": 16940,
+  "count": 16958,
   "unit": "lexemes sorted",
   "note": "fields of meaning",
   "script": "build_domains.py",
-  "built": 1795385257.6041875
+  "built": 1796412958.809075
  },
  "vectors": {
   "count": 218064,
@@ -126,17 +126,17 @@
   "built": 1790104099.4405134
  },
  "interface": {
-  "count": 2955,
+  "count": 3178,
   "unit": "strings",
   "note": "the reader's own words, and the books' names",
   "script": "build_ui.py",
-  "built": 1790302197.7169602
+  "built": 1796261622.9846337
  },
  "encoder": {
-  "count": 218064,
+  "count": 342671,
   "unit": "verse vectors",
-  "note": "search by meaning with the model on the phone (en, zh, es, th, nan, hak, ksw)",
+  "note": "search by meaning with the model on the phone (en, zh, es, ja, th, nan, hak, tl, my, ksw, shn)",
   "script": "build_encoder.py",
-  "built": 1793737077.8538425
+  "built": 1796261138.4921782
  }
 }

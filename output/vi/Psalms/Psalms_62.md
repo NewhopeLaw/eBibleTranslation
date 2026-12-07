@@ -1,0 +1,9 @@
+# Psalms 62
+
+¹ Bài ca trưởng ban. Dành cho nhạc khí của Giê-đu-thun. Một bài ca của Đa-vít. ² Tôi chỉ yên lặng trước mặt Đức Chúa Trời, vì từ Ngài mà sự cứu rỗi của tôi đến. ³ Thật vậy, chính Ngài là đá tảng của tôi, là sự cứu rỗi của tôi, là người gìn giữ tôi; tôi sẽ không bị lung lay. ⁴ Hỡi những người, các ngươi sẽ tiếp tục cậy dựa vào con người? Các ngươi sẽ giết hại nhau như tường rào bị nghiêng sập, như hàng rào bị xô đổ. ⁵ Họ lập mưu lừa gạt, họ nói lời giả dối qua môi, họ chúc phước bằng miệng, nhưng trong lòng lại rủa sả. Sê-la. ⁶ Tôi chỉ yên lặng trước mặt Đức Chúa Trời, vì từ Ngài mà hy vọng của tôi đến. ⁷ Thật vậy, chính Ngài là Đức Chúa Trời của tôi, là sự cứu rỗi của tôi, là người gìn giữ tôi; tôi sẽ không bị lung lay. ⁸ Vào Đức Chúa Trời là nơi tôi nhờ cậy, và vào Ngài là sự vinh quang của tôi. Ngài là đá tảng vững bền, là nơi ẩn náu của tôi. ⁹ Hãy cậy dựa vào Ngài luôn mãi, hỡi toàn thể dân chúng! Hãy dổ lòng mình ra trước mặt Ngài, vì Ngài là Đức Chúa Trời của chúng ta. Sê-la. ¹⁰ Thật vậy, con người chỉ là hư không, con người chỉ là dối trá; cân đong của chúng nặng nề gian dối. Tất cả chúng đều chỉ là hư không. ¹¹ Đừng cậy dựa vào sự giàu có, đừng ước ao của cải bất chính. Khi của cải dâng trào, đừng để tim ngươi say mê. ¹² Đức Chúa Trời đã phán một lời, và tôi đã nghe hai điều rằng: “Sức mạnh thuộc về Đức Chúa Trời!” ¹³ Lòng yêu thương thuộc về Ngài, hỡi CHÚA, vì chính Ngài sẽ trả công cho mỗi người theo việc họ đã làm.
+
+---
+
+Notes
+- v. 10: "cân đong của chúng nặng nề gian dối" là dịch "בְּמֹאזְנַיִם לַעֲלוֹת" theo nghĩa ẩn dụ: cân đong dùng để gian lận, chứ không phải nghĩa đen là "đôi cân".
+- v. 12-13: "Một lời" và "hai điều" có thể là cách nhấn mạnh, không nhất thiết là hai câu hoàn toàn khác nhau. Chọn dịch theo hướng giữ cấu trúc này để phản ánh nguyên văn.

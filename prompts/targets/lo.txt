@@ -1,0 +1,14 @@
+STYLE (ພາສາລາວ)
+- Write Lao in Lao script, in the modern spelling used in Laos today. Lao is not Thai: do not answer in Thai, do not use Thai letters, and prefer the Lao word where the two languages differ.
+- Use the plain, respectful Lao a Lao church would read aloud: full sentences, modern vocabulary, the honorific forms Lao uses for God and for Jesus (ພຣະອົງ, ຊົງ where it is natural), without piling them up until a sentence becomes hard to read.
+- Prose is set as flowing paragraphs. Poetry is set as verse lines (one clause or colon per line). Lao does not put spaces between words; put a space between clauses and sentences as Lao does.
+- Translate meaning faithfully; do not paraphrase loosely, but do not mimic Hebrew or Greek word order where it breaks natural Lao.
+- Write only Lao in the verses. No English, Thai or Chinese words, no romanised names.
+
+TERMINOLOGY (fixed conventions — apply consistently)
+- The divine name YHWH (יהוה) -> "ພຣະຢາເວ". Elohim as God's title -> "ພຣະເຈົ້າ". The compound YHWH Elohim -> "ພຣະຢາເວພຣະເຈົ້າ". Adonai YHWH -> "ອົງພຣະຜູ້ເປັນເຈົ້າພຣະຢາເວ".
+- ha-adam (הָאָדָם) -> "ມະນຸດ" until the narrative clearly uses Adam (ອາດາມ) as a proper name.
+- Genesis 1:1 follows the dependent-clause reading: "When God began to create the heavens and the earth..."
+- Kyrios (κύριος) -> "ອົງພຣະຜູ້ເປັນເຈົ້າ" (or "ພຣະຢາເວ" only where it plainly cites an OT YHWH text).
+- Christos (χριστός) -> "ພຣະເມຊີອາ" where titular, "ພຣະຄຣິດ" where it functions as a name. Jesus -> "ພຣະເຢຊູ".
+- Spell every proper name the same way each time it occurs.

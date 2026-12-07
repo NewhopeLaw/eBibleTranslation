@@ -1,0 +1,16 @@
+{
+ "book": "Psalms",
+ "chapter": 128,
+ "lang": "vi",
+ "verses": {
+  "1": "Thơ ca dâng lên các bậc đi lên: Phước cho tất cả những ai kính sợ CHÚA, những người đi theo các con đường Ngài.\n",
+  "2": "Tay ngươi sẽ được thỏa lòng khi ngươi ăn; điều tốt lành sẽ đến cho ngươi.\n",
+  "3": "Vợ ngươi sẽ như một vườn nho trĩu quả trên các sườn của ngôi nhà ngươi; con trai ngươi sẽ như những mầm cây ô-liu xanh tốt quanh bàn ngươi.\n",
+  "4": "Nào xem, người kính sợ CHÚA thật sẽ được chúc phước như vậy.\n",
+  "5": "CHÚA sẽ chúc phước ngươi từ Si-ôn; ngươi sẽ thấy sự tốt lành của Giê-ru-sa-lem suốt cả đời ngươi.\n",
+  "6": "Ngươi sẽ thấy các con cháu của con trai ngươi; bình an sẽ trên Y-sơ-ra-ên.\n"
+ },
+ "notes": "Notes  \n- v. 1: “shir ha-ma'lot” được dịch là “thơ ca dâng lên các bậc đi lên” theo nghĩa truyền thống, giữ nguyên tính chất lời cầu nguyện của bài thánh vịnh.  \n- v. 5: “mizion” được dịch là “từ Si-ôn” thay vì “từ đỉnh Si-ôn” để giữ trôi chảy và tự nhiên trong tiếng Việt.  \n- v. 6: “shelom al Yisrael” được dịch là “bình an sẽ trên Y-sơ-ra-ên” để nhấn mạnh sự chúc phước cuối cùng cho toàn thể dân tộc.",
+ "raw": "[1] Thơ ca dâng lên các bậc đi lên: Phước cho tất cả những ai kính sợ CHÚA, những người đi theo các con đường Ngài.\n\n[2] Tay ngươi sẽ được thỏa lòng khi ngươi ăn; điều tốt lành sẽ đến cho ngươi.\n\n[3] Vợ ngươi sẽ như một vườn nho trĩu quả trên các sườn của ngôi nhà ngươi; con trai ngươi sẽ như những mầm cây ô-liu xanh tốt quanh bàn ngươi.\n\n[4] Nào xem, người kính sợ CHÚA thật sẽ được chúc phước như vậy.\n\n[5] CHÚA sẽ chúc phước ngươi từ Si-ôn; ngươi sẽ thấy sự tốt lành của Giê-ru-sa-lem suốt cả đời ngươi.\n\n[6] Ngươi sẽ thấy các con cháu của con trai ngươi; bình an sẽ trên Y-sơ-ra-ên.\n\n---  \nNotes  \n- v. 1: “shir ha-ma'lot” được dịch là “thơ ca dâng lên các bậc đi lên” theo nghĩa truyền thống, giữ nguyên tính chất lời cầu nguyện của bài thánh vịnh.  \n- v. 5: “mizion” được dịch là “từ Si-ôn” thay vì “từ đỉnh Si-ôn” để giữ trôi chảy và tự nhiên trong tiếng Việt.  \n- v. 6: “shelom al Yisrael” được dịch là “bình an sẽ trên Y-sơ-ra-ên” để nhấn mạnh sự chúc phước cuối cùng cho toàn thể dân tộc.",
+ "engine": "qwen3:32b"
+}

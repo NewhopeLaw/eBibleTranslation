@@ -1,0 +1,12 @@
+{
+ "book": "Psalms",
+ "chapter": 117,
+ "lang": "vi",
+ "verses": {
+  "1": "Hỡi muôn dân, hãy ngợi khen CHÚA! Hỡi muôn nước, hãy hát tôn vinh Ngài!\n",
+  "2": "Vì Ngài đã tỏ lòng yêu thương thành tín với chúng ta; sự trung tín của CHÚA tồn tại muôn đời. Hãy ngợi khen Ngài!\n"
+ },
+ "notes": "Notes  \n- v. 2: \"gibbor\" không phải là danh từ \"người hùng\", mà là động từ \"gavará\" (củng cố, làm vững chắc) ở thì quá khứ, dùng để diễn tả sự chắc chắn và bền vững của lòng yêu thương của CHÚA. Do đó dịch là \"thì lòng yêu thương của Ngài đã được củng cố trên chúng ta\".",
+ "raw": "[1] Hỡi muôn dân, hãy ngợi khen CHÚA! Hỡi muôn nước, hãy hát tôn vinh Ngài!\n\n[2] Vì Ngài đã tỏ lòng yêu thương thành tín với chúng ta; sự trung tín của CHÚA tồn tại muôn đời. Hãy ngợi khen Ngài!  \n\n---  \nNotes  \n- v. 2: \"gibbor\" không phải là danh từ \"người hùng\", mà là động từ \"gavará\" (củng cố, làm vững chắc) ở thì quá khứ, dùng để diễn tả sự chắc chắn và bền vững của lòng yêu thương của CHÚA. Do đó dịch là \"thì lòng yêu thương của Ngài đã được củng cố trên chúng ta\".",
+ "engine": "qwen3:32b"
+}

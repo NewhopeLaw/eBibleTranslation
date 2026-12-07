@@ -1,0 +1,21 @@
+{
+ "book": "Psalms",
+ "chapter": 64,
+ "lang": "vi",
+ "verses": {
+  "1": "Bài ca của Đa-vít.\n",
+  "2": "Đức Chúa Trời ơi, xin nghe tiếng cầu khẩn của con. Khi con kêu cầu đến Ngài, xin cứu mạng con khỏi kẻ thù.\n",
+  "3": "Xin Ngài che dấu con khỏi mưu kế của người gian ác, khỏi bão giông do tay kẻ làm điều dữ gây ra.\n",
+  "4": "Họ đã dũa lưỡi như gươm, bắn những mũi tên đắng cay từ miệng mình.\n",
+  "5": "Họ âm mưu bắn người ngay thẳng bất ngờ, không hề sợ sệt.\n",
+  "6": "Họ tự an ủi nhau về điều ác, bàn tính ẩn giấu bẫy phục. Họ nói: \"Ai sẽ thấy chúng ta?\"\n",
+  "7": "Họ tìm kiếm điều gian dối, âm thầm dò xét kỹ lưỡng. Có người đến, lòng sâu thẳm như vực.\n",
+  "8": "Nhưng Đức Chúa Trời đã giương cao mũi tên, những nhát đánh của họ trở thành ngớ ngẩn.\n",
+  "9": "Họ bị chính lưỡi mình phản bội. Ai thấy họ cũng đều kinh ngạc.\n",
+  "10": "Mọi người đều kinh sợ, và thuật lại việc Đức Chúa Trời đã làm, họ hiểu rõ những điều Ngài đã làm.\n",
+  "11": "Người công chính sẽ vui mừng nhờ CHÚA, người ngay thẳng sẽ nương tựa nơi Ngài. Mọi người lòng ngay thẳng sẽ hớn hở reo vui.\n"
+ },
+ "notes": "Notes\n- v. 1: \"לַמְנַצֵּחַ\" được dịch là \"Bài ca của Đa-vít\" theo nghĩa \"cho trưởng nhạc\" – nhưng vì thiếu ngữ cảnh cụ thể, dịch theo hướng dễ hiểu là \"Bài ca của Đa-vít\".\n- v. 4: \"לְשׁוֹנָם דָּרְכוּ חִצָּם דָּבָר מָֽר\" – \"lưỡi họ đã bắn mũi tên đắng cay\", dịch theo cách tự nhiên trong tiếng Việt, không theo trật tự từ tiếng Hê-bơ-rơ.\n- v. 7: \"יַֽחְפְּשׂוּ־עוֹלֹת תַּמְנוּ חֵפֶשׂ\" – \"họ tìm kiếm điều gian dối, âm thầm dò xét kỹ lưỡng\", dịch theo nghĩa, không theo cấu trúc câu Hê-bơ-rơ.",
+ "raw": "[1] Bài ca của Đa-vít.\n\n[2] Đức Chúa Trời ơi, xin nghe tiếng cầu khẩn của con. Khi con kêu cầu đến Ngài, xin cứu mạng con khỏi kẻ thù.\n\n[3] Xin Ngài che dấu con khỏi mưu kế của người gian ác, khỏi bão giông do tay kẻ làm điều dữ gây ra.\n\n[4] Họ đã dũa lưỡi như gươm, bắn những mũi tên đắng cay từ miệng mình.\n\n[5] Họ âm mưu bắn người ngay thẳng bất ngờ, không hề sợ sệt.\n\n[6] Họ tự an ủi nhau về điều ác, bàn tính ẩn giấu bẫy phục. Họ nói: \"Ai sẽ thấy chúng ta?\"\n\n[7] Họ tìm kiếm điều gian dối, âm thầm dò xét kỹ lưỡng. Có người đến, lòng sâu thẳm như vực.\n\n[8] Nhưng Đức Chúa Trời đã giương cao mũi tên, những nhát đánh của họ trở thành ngớ ngẩn.\n\n[9] Họ bị chính lưỡi mình phản bội. Ai thấy họ cũng đều kinh ngạc.\n\n[10] Mọi người đều kinh sợ, và thuật lại việc Đức Chúa Trời đã làm, họ hiểu rõ những điều Ngài đã làm.\n\n[11] Người công chính sẽ vui mừng nhờ CHÚA, người ngay thẳng sẽ nương tựa nơi Ngài. Mọi người lòng ngay thẳng sẽ hớn hở reo vui.\n\n---\nNotes\n- v. 1: \"לַמְנַצֵּחַ\" được dịch là \"Bài ca của Đa-vít\" theo nghĩa \"cho trưởng nhạc\" – nhưng vì thiếu ngữ cảnh cụ thể, dịch theo hướng dễ hiểu là \"Bài ca của Đa-vít\".\n- v. 4: \"לְשׁוֹנָם דָּרְכוּ חִצָּם דָּבָר מָֽר\" – \"lưỡi họ đã bắn mũi tên đắng cay\", dịch theo cách tự nhiên trong tiếng Việt, không theo trật tự từ tiếng Hê-bơ-rơ.\n- v. 7: \"יַֽחְפְּשׂוּ־עוֹלֹת תַּמְנוּ חֵפֶשׂ\" – \"họ tìm kiếm điều gian dối, âm thầm dò xét kỹ lưỡng\", dịch theo nghĩa, không theo cấu trúc câu Hê-bơ-rơ.",
+ "engine": "qwen3:32b"
+}

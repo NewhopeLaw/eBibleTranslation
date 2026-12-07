@@ -1,0 +1,17 @@
+{
+ "book": "Psalms",
+ "chapter": 120,
+ "lang": "vi",
+ "verses": {
+  "1": "Thơ ca dâng lên CHÚA. Khi tôi gặp hoạn nạn, tôi kêu cầu Ngài, và Ngài đã đáp lại.\n",
+  "2": "CHÚA ơi, xin cứu mạng tôi khỏi lời dối trá, khỏi lưỡi gian tà.\n",
+  "3": "Lưỡi gian tà sẽ được điều gì, và sẽ thêm được điều gì cho ngươi? Đó là mũi tên của người mạnh, luyện bằng lửa.\n",
+  "4": "Mũi tên của người mạnh đã được luyện bằng lửa, giống như những than hồng trong rừng hoang.\n",
+  "5": "Ôi khốn thay tôi! Vì tôi đã xa quê hương lâu quá, tôi ở giữa các lều của Kê-đa.\n",
+  "6": "Linh hồn tôi đã sống lâu quá giữa những kẻ ghét hòa bình.\n",
+  "7": "Tôi vốn yêu hòa bình, nhưng khi tôi nói, họ chỉ muốn chiến tranh.\n"
+ },
+ "notes": "Notes\n- v. 3: \"lưỡi gian tà\" được hiểu là \"lưỡi gian dối\", và \"mũi tên của người mạnh\" là hình ảnh so sánh cho lời độc ác, sắc bén và có sức sát thương.",
+ "raw": "[1] Thơ ca dâng lên CHÚA. Khi tôi gặp hoạn nạn, tôi kêu cầu Ngài, và Ngài đã đáp lại.\n\n[2] CHÚA ơi, xin cứu mạng tôi khỏi lời dối trá, khỏi lưỡi gian tà.\n\n[3] Lưỡi gian tà sẽ được điều gì, và sẽ thêm được điều gì cho ngươi? Đó là mũi tên của người mạnh, luyện bằng lửa.\n\n[4] Mũi tên của người mạnh đã được luyện bằng lửa, giống như những than hồng trong rừng hoang.\n\n[5] Ôi khốn thay tôi! Vì tôi đã xa quê hương lâu quá, tôi ở giữa các lều của Kê-đa.\n\n[6] Linh hồn tôi đã sống lâu quá giữa những kẻ ghét hòa bình.\n\n[7] Tôi vốn yêu hòa bình, nhưng khi tôi nói, họ chỉ muốn chiến tranh.\n\n---\nNotes\n- v. 3: \"lưỡi gian tà\" được hiểu là \"lưỡi gian dối\", và \"mũi tên của người mạnh\" là hình ảnh so sánh cho lời độc ác, sắc bén và có sức sát thương.",
+ "engine": "qwen3:32b"
+}

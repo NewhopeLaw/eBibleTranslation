@@ -1,0 +1,5 @@
+{
+  "_comment": "Key Hebrew/Aramaic/Greek terms with their fixed Lao renderings, injected into every prompt. Empty for the trial: the few fixed terms are in prompts/targets/lo.txt, and no Lao Bible is to hand as text to take more from. To be filled before anything past the trial is written.",
+  "hebrew": {},
+  "greek": {}
+}

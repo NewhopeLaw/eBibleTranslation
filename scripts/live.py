@@ -28,6 +28,7 @@ from urllib.parse import parse_qs
 sys.path.insert(0, str(Path(__file__).parent))
 import translate as T                                                  # noqa: E402
 from books import BOOKS, DEFAULT_TARGET, LANGS, MIXED, TARGETS, slug, verse_lang   # noqa: E402
+import lang_menu   # noqa: E402
 import readaloud as RA                                                 # noqa: E402
 import ask as ASK                                                      # noqa: E402
 
@@ -1103,9 +1104,13 @@ def apk_languages():
     if time.time() - APK.get("langs_at", 0.0) > 60:
         import finished
         got = finished.count()
-        APK["langs"] = [{"code": c, "name": t["name"], "native": t["native"], "whole": got[c]["whole"],
-                         "have": got[c]["have"], "hollow": got[c]["hollow"][:6], "hollows": len(got[c]["hollow"])}
-                        for c, t in TARGETS.items()]
+        # In the menus' order, so the Chinese languages stand together as
+        # they do in the reader; the APK carries them in TARGETS' order all
+        # the same, since build_site.py does the carrying.
+        APK["langs"] = [{"code": c, "name": TARGETS[c]["name"], "native": TARGETS[c]["native"], "whole": got[c]["whole"],
+                         "have": got[c]["have"], "hollow": got[c]["hollow"][:6], "hollows": len(got[c]["hollow"]),
+                         **lang_menu.extra(c)}
+                        for c in lang_menu.order(TARGETS)]
         APK["langs_at"] = time.time()
     return APK["langs"]
 
@@ -1136,7 +1141,9 @@ def apk_start(setup=False, full=False, langs=()):
     cmd = [sys.executable, str(ROOT / "scripts" / "build_apk.py")]
     if full:
         cmd.append("--full")
-    langs = [c for c in langs if c in TARGETS]
+    # Ticked in the menu's order; named to the build in TARGETS', so an APK
+    # carrying the same languages has the same file name either way.
+    langs = [c for c in TARGETS if c in langs]
     if langs:
         cmd += ["--langs", ",".join(langs)]
     if setup:
@@ -1457,8 +1464,9 @@ class Handler(BaseHTTPRequestHandler):
         q = self._query()
         if path in ("/", "/index.html"):
             body = (PAGE.replace("__LANGS__", json.dumps({**LANGS, "mixed": MIXED}, ensure_ascii=False))
-                        .replace("__TARGETS__", json.dumps({c: {"name": t["name"], "native": t["native"], "dir": t.get("dir", "ltr")}
-                                                            for c, t in TARGETS.items()}, ensure_ascii=False))
+                        .replace("__TARGETS__", json.dumps({c: {"name": TARGETS[c]["name"], "native": TARGETS[c]["native"],
+                                                                "dir": TARGETS[c].get("dir", "ltr"), **lang_menu.extra(c)}
+                                                            for c in lang_menu.order(TARGETS)}, ensure_ascii=False))
                         .replace("__DEFAULT__", DEFAULT_TARGET)
                         .replace("__READALOUD_CSS__", RA.CSS)
                         .replace("__READALOUD_JS__", RA.js('#text', '.grid .o, .grid .e, .cmp .row .txt, p.ov, .notes, #text'))).encode("utf-8")
@@ -1988,6 +1996,8 @@ body.mobile #text.plain { max-width:none; } body.mobile #text { padding:.9rem 1r
 #apkLangs label.later { cursor:default; color:var(--muted); }
 #apkLangs label.later:hover { background:none; }
 #apkLangs label.later .n { margin-left:auto; font-size:11px; font-variant-numeric:tabular-nums; }
+#apkLangs .gh { font-size:11px; font-weight:600; color:var(--muted); padding:.4rem .35rem .1rem; }
+#apkLangs .grp label { padding-left:.9rem; }
 #apkLangs .hint { font-size:11px; color:var(--muted); margin:.35rem .35rem 0; max-width:15rem; }
 /* eBible on this PC: the Desktop and Start menu icons, as a small menu beside
    the APK, since both are ways of taking the project out of this window. A
@@ -2269,7 +2279,23 @@ function setTl(t, fromStream){ tl = t; localStorage.setItem('liveTl', t); $('lan
   if (!fromStream) connect();
   refresh();
   if (browsing) browse(); else render(); }
-$('lang').innerHTML = TCODES.map(t => `<option value="${t}">${TARGETS[t].native}</option>`).join('') + '<option value="all">All languages</option>';
+/* TARGETS comes in the menus' order (scripts/lang_menu.py), and a run of
+   languages under one heading - the Chinese ones - is drawn by `wrap`, as the
+   reader draws it. One language alone needs no heading over it. */
+function inGroups(codes, row, wrap){
+  let h = '';
+  for (let i = 0; i < codes.length; ) {
+    const g = (TARGETS[codes[i]] || {}).group;
+    let j = i + 1;
+    if (g) while (j < codes.length && (TARGETS[codes[j]] || {}).group === g) j++;
+    const rows = codes.slice(i, j).map(row).join('');
+    h += g && j - i > 1 ? wrap(g, rows) : rows;
+    i = j;
+  }
+  return h;
+}
+$('lang').innerHTML = inGroups(TCODES, t => `<option value="${t}">${TARGETS[t].native}</option>`, (g, rows) => `<optgroup label="${g}">${rows}</optgroup>`)
+  + '<option value="all">All languages</option>';
 $('lang').value = tl; $('tlname').textContent = TARGETS[tl].name;
 $('lang').onchange = () => { if ($('lang').value !== 'all') setTl($('lang').value); };
 
@@ -2892,10 +2918,15 @@ function apkLangsDraw(langs, busy){
   // have got, and cannot go into an APK until every chapter is there.
   const row = l => apkDone(l)
     ? `<label><input type="checkbox" value="${l.code}"${apkOut.includes(l.code) ? '' : ' checked'}>`
-      + `<span>${apkEsc(l.native)}${l.native !== l.name ? ' <span style="color:var(--muted)">' + apkEsc(l.name) + '</span>' : ''}</span></label>`
+      + `<span>${apkEsc(l.native)}${l.native !== (l.menu || l.name) ? ' <span style="color:var(--muted)">' + apkEsc(l.menu || l.name) + '</span>' : ''}</span></label>`
     : `<label class="later" title="${apkEsc(l.name)} is not finished, so it cannot go into the APK yet${apkEsc(apkWhy(l))}"><input type="checkbox" value="${l.code}" disabled>`
-      + `<span>${apkEsc(l.native)}${l.native !== l.name ? ' <span>' + apkEsc(l.name) + '</span>' : ''}</span><span class="n">${l.have}/${l.whole}</span></label>`;
-  list.innerHTML = [...done, ...apkLangsSeen.filter(l => !apkDone(l))].map(row).join('');
+      + `<span>${apkEsc(l.native)}${l.native !== (l.menu || l.name) ? ' <span>' + apkEsc(l.menu || l.name) + '</span>' : ''}</span><span class="n">${l.have}/${l.whole}</span></label>`;
+  // The finished ones first, as before, and within each part the Chinese
+  // languages under their heading when two or more of them stand together.
+  const byCode = Object.fromEntries(apkLangsSeen.map(l => [l.code, l]));
+  const part = ls => inGroups(ls.map(l => l.code), c => row(byCode[c]),
+                              (g, rows) => `<div class="grp" role="group" aria-label="${apkEsc(g)}"><div class="gh" aria-hidden="true">${apkEsc(g)}</div>${rows}</div>`);
+  list.innerHTML = part(done) + part(apkLangsSeen.filter(l => !apkDone(l)));
   $('apkLangsLater').textContent = apkLangsSeen.length && !done.length
     ? 'No language is finished yet: the APK carries the original text alone.' : '';
 }

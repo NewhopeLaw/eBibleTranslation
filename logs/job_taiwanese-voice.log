@@ -459,3 +459,1431 @@ Numbers 17: 28 verses, 281s of audio in 2860s
 Numbers 19: 22 verses, 249s of audio in 1238s
 Numbers 18: 32 verses, 390s of audio in 3084s
 Numbers 20: 29 verses, 296s of audio in 1363s
+--- started by the dashboard 2026-11-22 18:29
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py:1355: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:35.)
+  return t.to(
+Trainable Parameters: 4.481M
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\df\io.py:9: UserWarning: `torchaudio.backend.common.AudioMetaData` has been moved to `torchaudio.AudioMetaData`. Please update the import path.
+  from torchaudio.backend.common import AudioMetaData
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py:1355: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:35.)
+  return t.to(
+Trainable Parameters: 4.481M
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\df\io.py:9: UserWarning: `torchaudio.backend.common.AudioMetaData` has been moved to `torchaudio.AudioMetaData`. Please update the import path.
+  from torchaudio.backend.common import AudioMetaData
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py:1355: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:35.)
+  return t.to(
+Trainable Parameters: 4.481M
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\df\io.py:9: UserWarning: `torchaudio.backend.common.AudioMetaData` has been moved to `torchaudio.AudioMetaData`. Please update the import path.
+  from torchaudio.backend.common import AudioMetaData
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py:1355: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:35.)
+  return t.to(
+Trainable Parameters: 4.481M
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\df\io.py:9: UserWarning: `torchaudio.backend.common.AudioMetaData` has been moved to `torchaudio.AudioMetaData`. Please update the import path.
+  from torchaudio.backend.common import AudioMetaData
+Numbers 24: 25 verses, 250s of audio in 555s
+Numbers 21: 35 verses, 383s of audio in 755s
+Numbers 23: 30 verses, 332s of audio in 715s
+Numbers 22: 41 verses, 439s of audio in 1015s
+Numbers 25: 19 verses, 186s of audio in 516s
+Numbers 27: 23 verses, 219s of audio in 718s
+Numbers 28: 31 verses, 316s of audio in 886s
+Numbers 30: 17 verses, 167s of audio in 498s
+Numbers 26: 65 verses, 592s of audio in 1746s
+Numbers 29: 39 verses, 455s of audio in 1463s, no reading for 嘅
+Numbers 34: 29 verses, 213s of audio in 802s
+Numbers 32: 42 verses, 411s of audio in 1475s
+Numbers 31: 54 verses, 457s of audio in 1549s
+Numbers 33: 56 verses, 403s of audio in 1381s, no reading for 棵
+Numbers 36: 13 verses, 152s of audio in 507s
+Numbers 35: 34 verses, 336s of audio in 1497s
+Deuteronomy 1: 46 verses, 478s of audio in 1975s
+Deuteronomy 2: 37 verses, 406s of audio in 1737s
+Deuteronomy 6: 25 verses, 248s of audio in 725s
+Deuteronomy 5: 33 verses, 333s of audio in 984s
+Deuteronomy 8: 20 verses, 216s of audio in 628s
+Traceback (most recent call last):
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 716, in <module>
+    main()
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 691, in main
+    read_all(**how)
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 613, in read_all
+    audio, unread, times = read(voice, passage, clean=cleaner, pitch=PITCH if pitch is None else pitch)
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 472, in read
+    wav, unknown = voice.say(piece, show)
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 373, in say
+    b, ub = self.say(text[cut:], show)
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 372, in say
+    a, ua = self.say(text[:cut], show)
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 372, in say
+    a, ua = self.say(text[:cut], show)
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 372, in say
+    a, ua = self.say(text[:cut], show)
+  [Previous line repeated 967 more times]
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 368, in say
+    wav = self.sound(phon)
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 345, in sound
+    _, mel, _, _ = self.tts.inference(x)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\code\tacotron2.py", line 595, in inference
+    mel_outputs, gate_outputs, alignments = self.decoder.inference(
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\code\tacotron2.py", line 496, in inference
+    mel_output, gate_output, alignment = self.decode(decoder_input)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\code\tacotron2.py", line 422, in decode
+    self.attention_context, self.attention_weights = self.attention_layer(
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\code\tacotron2.py", line 135, in forward
+    alignment = self.get_alignment_energies(
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\code\tacotron2.py", line 116, in get_alignment_energies
+    processed_attention_weights = self.location_layer(
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\code\tacotron2.py", line 81, in forward
+    processed_attention = self.location_conv(attention_weights_cat)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\code\tacotron2.py", line 44, in forward
+    conv_signal = self.conv(signal)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\conv.py", line 371, in forward
+    return self._conv_forward(input, self.weight, self.bias)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\conv.py", line 366, in _conv_forward
+    return F.conv1d(
+RecursionError: maximum recursion depth exceeded while calling a Python object
+Deuteronomy 7: 26 verses, 327s of audio in 948s
+Traceback (most recent call last):
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 716, in <module>
+    main()
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 689, in main
+    read_all_together(a.workers, passed, **how)
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 652, in read_all_together
+    read_all(**how)
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 613, in read_all
+    audio, unread, times = read(voice, passage, clean=cleaner, pitch=PITCH if pitch is None else pitch)
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 472, in read
+    wav, unknown = voice.say(piece, show)
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 373, in say
+    b, ub = self.say(text[cut:], show)
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 372, in say
+    a, ua = self.say(text[:cut], show)
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 372, in say
+    a, ua = self.say(text[:cut], show)
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 372, in say
+    a, ua = self.say(text[:cut], show)
+  [Previous line repeated 966 more times]
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 368, in say
+    wav = self.sound(phon)
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 345, in sound
+    _, mel, _, _ = self.tts.inference(x)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\code\tacotron2.py", line 595, in inference
+    mel_outputs, gate_outputs, alignments = self.decoder.inference(
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\code\tacotron2.py", line 496, in inference
+    mel_output, gate_output, alignment = self.decode(decoder_input)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\code\tacotron2.py", line 422, in decode
+    self.attention_context, self.attention_weights = self.attention_layer(
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\code\tacotron2.py", line 135, in forward
+    alignment = self.get_alignment_energies(
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\code\tacotron2.py", line 116, in get_alignment_energies
+    processed_attention_weights = self.location_layer(
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\code\tacotron2.py", line 81, in forward
+    processed_attention = self.location_conv(attention_weights_cat)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\code\tacotron2.py", line 44, in forward
+    conv_signal = self.conv(signal)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\conv.py", line 371, in forward
+    return self._conv_forward(input, self.weight, self.bias)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\conv.py", line 366, in _conv_forward
+    return F.conv1d(
+RecursionError: maximum recursion depth exceeded while calling a Python object
+--- started by the dashboard 2026-11-22 20:41
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py:1355: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:35.)
+  return t.to(
+Trainable Parameters: 4.481M
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\df\io.py:9: UserWarning: `torchaudio.backend.common.AudioMetaData` has been moved to `torchaudio.AudioMetaData`. Please update the import path.
+  from torchaudio.backend.common import AudioMetaData
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py:1355: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:35.)
+  return t.to(
+Trainable Parameters: 4.481M
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\df\io.py:9: UserWarning: `torchaudio.backend.common.AudioMetaData` has been moved to `torchaudio.AudioMetaData`. Please update the import path.
+  from torchaudio.backend.common import AudioMetaData
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py:1355: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:35.)
+  return t.to(
+Trainable Parameters: 4.481M
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\df\io.py:9: UserWarning: `torchaudio.backend.common.AudioMetaData` has been moved to `torchaudio.AudioMetaData`. Please update the import path.
+  from torchaudio.backend.common import AudioMetaData
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py:1355: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:35.)
+  return t.to(
+Trainable Parameters: 4.481M
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\df\io.py:9: UserWarning: `torchaudio.backend.common.AudioMetaData` has been moved to `torchaudio.AudioMetaData`. Please update the import path.
+  from torchaudio.backend.common import AudioMetaData
+Deuteronomy 10: 22 verses, 263s of audio in 796s
+Deuteronomy 9: 29 verses, 335s of audio in 985s
+Deuteronomy 3: 29 verses, 339s of audio in 1242s
+Deuteronomy 11: 32 verses, 353s of audio in 1083s
+Deuteronomy 13: 19 verses, 224s of audio in 746s
+Deuteronomy 12: 31 verses, 369s of audio in 1169s, no reading for 棵
+Deuteronomy 15: 23 verses, 252s of audio in 766s
+Deuteronomy 14: 29 verses, 238s of audio in 783s
+Deuteronomy 16: 22 verses, 236s of audio in 703s
+Traceback (most recent call last):
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 716, in <module>
+    main()
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 691, in main
+    read_all(**how)
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 613, in read_all
+    audio, unread, times = read(voice, passage, clean=cleaner, pitch=PITCH if pitch is None else pitch)
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 472, in read
+    wav, unknown = voice.say(piece, show)
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 373, in say
+    b, ub = self.say(text[cut:], show)
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 372, in say
+    a, ua = self.say(text[:cut], show)
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 372, in say
+    a, ua = self.say(text[:cut], show)
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 372, in say
+    a, ua = self.say(text[:cut], show)
+  [Previous line repeated 967 more times]
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 368, in say
+    wav = self.sound(phon)
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 345, in sound
+    _, mel, _, _ = self.tts.inference(x)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\code\tacotron2.py", line 595, in inference
+    mel_outputs, gate_outputs, alignments = self.decoder.inference(
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\code\tacotron2.py", line 496, in inference
+    mel_output, gate_output, alignment = self.decode(decoder_input)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\code\tacotron2.py", line 422, in decode
+    self.attention_context, self.attention_weights = self.attention_layer(
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\code\tacotron2.py", line 135, in forward
+    alignment = self.get_alignment_energies(
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\code\tacotron2.py", line 116, in get_alignment_energies
+    processed_attention_weights = self.location_layer(
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\code\tacotron2.py", line 81, in forward
+    processed_attention = self.location_conv(attention_weights_cat)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\code\tacotron2.py", line 44, in forward
+    conv_signal = self.conv(signal)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\conv.py", line 371, in forward
+    return self._conv_forward(input, self.weight, self.bias)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\conv.py", line 366, in _conv_forward
+    return F.conv1d(
+RecursionError: maximum recursion depth exceeded while calling a Python object
+Deuteronomy 18: 22 verses, 220s of audio in 622s
+Deuteronomy 17: 20 verses, 232s of audio in 637s
+Deuteronomy 19: 21 verses, 221s of audio in 606s
+Deuteronomy 20: 20 verses, 248s of audio in 645s
+Deuteronomy 21: 23 verses, 261s of audio in 700s
+Deuteronomy 22: 29 verses, 295s of audio in 831s
+Deuteronomy 23: 26 verses, 250s of audio in 631s
+Deuteronomy 24: 22 verses, 260s of audio in 683s
+Deuteronomy 25: 19 verses, 205s of audio in 576s
+Deuteronomy 26: 19 verses, 237s of audio in 600s
+Deuteronomy 27: 26 verses, 235s of audio in 573s
+Deuteronomy 30: 20 verses, 212s of audio in 543s
+Deuteronomy 29: 28 verses, 313s of audio in 779s
+Deuteronomy 28: 69 verses, 650s of audio in 1661s
+Deuteronomy 31: 30 verses, 380s of audio in 923s
+Deuteronomy 34: 12 verses, 127s of audio in 312s
+Deuteronomy 32: 52 verses, 508s of audio in 1165s
+Deuteronomy 33: 29 verses, 311s of audio in 730s
+Joshua 1: 18 verses, 232s of audio in 559s
+Joshua 3: 17 verses, 200s of audio in 474s
+Joshua 2: 24 verses, 251s of audio in 600s
+Joshua 5: 15 verses, 195s of audio in 454s
+Joshua 4: 24 verses, 261s of audio in 629s
+Joshua 6: 27 verses, 328s of audio in 773s, no reading for 她
+Joshua 7: 26 verses, 373s of audio in 904s
+Joshua 9: 27 verses, 309s of audio in 756s
+Joshua 8: 35 verses, 434s of audio in 1051s
+Joshua 12: 24 verses, 215s of audio in 2128s
+Joshua 11: 23 verses, 301s of audio in 4031s
+Joshua 10: 43 verses, 565s of audio in 6526s, no reading for 棵
+Joshua 14: 15 verses, 199s of audio in 2517s
+Joshua 13: 33 verses, 352s of audio in 4889s
+Joshua 16: 10 verses, 104s of audio in 837s
+--- started by the dashboard 2026-11-29 15:13
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py:1355: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:35.)
+  return t.to(
+Trainable Parameters: 4.481M
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\df\io.py:9: UserWarning: `torchaudio.backend.common.AudioMetaData` has been moved to `torchaudio.AudioMetaData`. Please update the import path.
+  from torchaudio.backend.common import AudioMetaData
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py:1355: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:35.)
+  return t.to(
+Trainable Parameters: 4.481M
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\df\io.py:9: UserWarning: `torchaudio.backend.common.AudioMetaData` has been moved to `torchaudio.AudioMetaData`. Please update the import path.
+  from torchaudio.backend.common import AudioMetaData
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py:1355: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:35.)
+  return t.to(
+Trainable Parameters: 4.481M
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\df\io.py:9: UserWarning: `torchaudio.backend.common.AudioMetaData` has been moved to `torchaudio.AudioMetaData`. Please update the import path.
+  from torchaudio.backend.common import AudioMetaData
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py:1355: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:35.)
+  return t.to(
+Trainable Parameters: 4.481M
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\df\io.py:9: UserWarning: `torchaudio.backend.common.AudioMetaData` has been moved to `torchaudio.AudioMetaData`. Please update the import path.
+  from torchaudio.backend.common import AudioMetaData
+Joshua 17: 18 verses, 248s of audio in 535s
+Joshua 18: 28 verses, 286s of audio in 628s
+Joshua 20: 9 verses, 132s of audio in 280s
+Joshua 15: 63 verses, 519s of audio in 1062s
+Joshua 19: 51 verses, 441s of audio in 926s
+Joshua 21: 45 verses, 461s of audio in 980s
+Joshua 23: 16 verses, 218s of audio in 479s
+Joshua 22: 34 verses, 442s of audio in 966s
+Traceback (most recent call last):
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 716, in <module>
+    main()
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 691, in main
+    read_all(**how)
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 613, in read_all
+    audio, unread, times = read(voice, passage, clean=cleaner, pitch=PITCH if pitch is None else pitch)
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 472, in read
+    wav, unknown = voice.say(piece, show)
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 373, in say
+    b, ub = self.say(text[cut:], show)
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 372, in say
+    a, ua = self.say(text[:cut], show)
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 372, in say
+    a, ua = self.say(text[:cut], show)
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 372, in say
+    a, ua = self.say(text[:cut], show)
+  [Previous line repeated 967 more times]
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 368, in say
+    wav = self.sound(phon)
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 345, in sound
+    _, mel, _, _ = self.tts.inference(x)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\code\tacotron2.py", line 595, in inference
+    mel_outputs, gate_outputs, alignments = self.decoder.inference(
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\code\tacotron2.py", line 496, in inference
+    mel_output, gate_output, alignment = self.decode(decoder_input)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\code\tacotron2.py", line 422, in decode
+    self.attention_context, self.attention_weights = self.attention_layer(
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\code\tacotron2.py", line 135, in forward
+    alignment = self.get_alignment_energies(
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\code\tacotron2.py", line 116, in get_alignment_energies
+    processed_attention_weights = self.location_layer(
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\code\tacotron2.py", line 81, in forward
+    processed_attention = self.location_conv(attention_weights_cat)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\code\tacotron2.py", line 44, in forward
+    conv_signal = self.conv(signal)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\conv.py", line 371, in forward
+    return self._conv_forward(input, self.weight, self.bias)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\conv.py", line 366, in _conv_forward
+    return F.conv1d(
+RecursionError: maximum recursion depth exceeded while calling a Python object
+Judges 2: 23 verses, 268s of audio in 451s
+Judges 1: 36 verses, 390s of audio in 690s
+Joshua 24: 33 verses, 421s of audio in 730s
+Judges 3: 31 verses, 341s of audio in 615s
+Judges 4: 24 verses, 306s of audio in 526s
+Judges 5: 31 verses, 329s of audio in 608s
+Judges 7: 25 verses, 336s of audio in 612s, no reading for 舔
+Judges 6: 40 verses, 471s of audio in 853s
+Judges 8: 35 verses, 395s of audio in 753s
+Judges 10: 18 verses, 190s of audio in 329s
+Judges 12: 15 verses, 178s of audio in 316s
+Judges 11: 40 verses, 484s of audio in 863s
+Judges 9: 57 verses, 609s of audio in 1111s, no reading for 棵
+Judges 13: 25 verses, 296s of audio in 593s
+Judges 15: 20 verses, 246s of audio in 438s
+Judges 14: 20 verses, 280s of audio in 506s
+Judges 17: 13 verses, 149s of audio in 309s
+Judges 16: 31 verses, 431s of audio in 774s
+Judges 18: 31 verses, 356s of audio in 686s
+Judges 19: 30 verses, 379s of audio in 649s
+Judges 21: 25 verses, 278s of audio in 512s
+Ruth 1: 22 verses, 267s of audio in 494s
+Judges 20: 48 verses, 568s of audio in 1008s
+Ruth 2: 23 verses, 288s of audio in 525s
+Ruth 3: 18 verses, 217s of audio in 378s
+Ruth 4: 22 verses, 258s of audio in 487s
+1 Samuel 1: 28 verses, 321s of audio in 597s
+1 Samuel 3: 21 verses, 234s of audio in 408s
+1 Samuel 2: 36 verses, 441s of audio in 804s
+1 Samuel 5: 12 verses, 158s of audio in 281s, no reading for 嘅
+1 Samuel 4: 22 verses, 307s of audio in 574s
+1 Samuel 7: 17 verses, 227s of audio in 409s
+1 Samuel 6: 21 verses, 309s of audio in 569s
+1 Samuel 8: 22 verses, 210s of audio in 353s
+1 Samuel 11: 15 verses, 191s of audio in 333s
+1 Samuel 10: 27 verses, 313s of audio in 580s
+1 Samuel 9: 27 verses, 334s of audio in 600s
+1 Samuel 12: 25 verses, 306s of audio in 584s
+1 Samuel 13: 23 verses, 281s of audio in 511s
+--- started by the dashboard 2026-11-29 17:58
+--- started by the dashboard 2026-12-02 09:53
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py:1355: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:35.)
+  return t.to(
+Trainable Parameters: 4.481M
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\df\io.py:9: UserWarning: `torchaudio.backend.common.AudioMetaData` has been moved to `torchaudio.AudioMetaData`. Please update the import path.
+  from torchaudio.backend.common import AudioMetaData
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py:1355: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:35.)
+  return t.to(
+Trainable Parameters: 4.481M
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\df\io.py:9: UserWarning: `torchaudio.backend.common.AudioMetaData` has been moved to `torchaudio.AudioMetaData`. Please update the import path.
+  from torchaudio.backend.common import AudioMetaData
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py:1355: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:35.)
+  return t.to(
+Trainable Parameters: 4.481M
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\df\io.py:9: UserWarning: `torchaudio.backend.common.AudioMetaData` has been moved to `torchaudio.AudioMetaData`. Please update the import path.
+  from torchaudio.backend.common import AudioMetaData
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py:1355: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:35.)
+  return t.to(
+Trainable Parameters: 4.481M
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\df\io.py:9: UserWarning: `torchaudio.backend.common.AudioMetaData` has been moved to `torchaudio.AudioMetaData`. Please update the import path.
+  from torchaudio.backend.common import AudioMetaData
+1 Samuel 16: 23 verses, 304s of audio in 6092s
+forrtl: error (200): program aborting due to window-CLOSE event
+Image              PC                Routine            Line        Source             
+KERNELBASE.dll     00007FF957A179FD  Unknown               Unknown  Unknown
+KERNEL32.DLL       00007FF958CCDDA7  Unknown               Unknown  Unknown
+ntdll.dll          00007FF95A1F9C5C  Unknown               Unknown  Unknown
+forrtl: error (200): program aborting due to window-CLOSE event
+Image              PC                Routine            Line        Source             
+KERNELBASE.dll     00007FF957A179FD  Unknown               Unknown  Unknown
+KERNEL32.DLL       00007FF958CCDDA7  Unknown               Unknown  Unknown
+ntdll.dll          00007FF95A1F9C5C  Unknown               Unknown  Unknown
+forrtl: error (200): program aborting due to window-CLOSE event
+Image              PC                Routine            Line        Source             
+KERNELBASE.dll     00007FF957A179FD  Unknown               Unknown  Unknown
+KERNEL32.DLL       00007FF958CCDDA7  Unknown               Unknown  Unknown
+ntdll.dll          00007FF95A1F9C5C  Unknown               Unknown  Unknown
+forrtl: error (200): program aborting due to window-CLOSE event
+Image              PC                Routine            Line        Source             
+KERNELBASE.dll     00007FF957A179FD  Unknown               Unknown  Unknown
+KERNEL32.DLL       00007FF958CCDDA7  Unknown               Unknown  Unknown
+ntdll.dll          00007FF95A1F9C5C  Unknown               Unknown  Unknown
+--- started by the dashboard 2026-12-02 12:21
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py:1355: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:35.)
+  return t.to(
+Trainable Parameters: 4.481M
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\df\io.py:9: UserWarning: `torchaudio.backend.common.AudioMetaData` has been moved to `torchaudio.AudioMetaData`. Please update the import path.
+  from torchaudio.backend.common import AudioMetaData
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py:1355: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:35.)
+  return t.to(
+Trainable Parameters: 4.481M
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\df\io.py:9: UserWarning: `torchaudio.backend.common.AudioMetaData` has been moved to `torchaudio.AudioMetaData`. Please update the import path.
+  from torchaudio.backend.common import AudioMetaData
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py:1355: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:35.)
+  return t.to(
+Trainable Parameters: 4.481M
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\df\io.py:9: UserWarning: `torchaudio.backend.common.AudioMetaData` has been moved to `torchaudio.AudioMetaData`. Please update the import path.
+  from torchaudio.backend.common import AudioMetaData
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py:1355: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:35.)
+  return t.to(
+Trainable Parameters: 4.481M
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\df\io.py:9: UserWarning: `torchaudio.backend.common.AudioMetaData` has been moved to `torchaudio.AudioMetaData`. Please update the import path.
+  from torchaudio.backend.common import AudioMetaData
+1 Samuel 15: 35 verses, 401s of audio in 7699s
+--- started by the dashboard 2026-12-02 19:14
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py:1355: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:35.)
+  return t.to(
+Trainable Parameters: 4.481M
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\df\io.py:9: UserWarning: `torchaudio.backend.common.AudioMetaData` has been moved to `torchaudio.AudioMetaData`. Please update the import path.
+  from torchaudio.backend.common import AudioMetaData
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py:1355: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:35.)
+  return t.to(
+Trainable Parameters: 4.481M
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\df\io.py:9: UserWarning: `torchaudio.backend.common.AudioMetaData` has been moved to `torchaudio.AudioMetaData`. Please update the import path.
+  from torchaudio.backend.common import AudioMetaData
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py:1355: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:35.)
+  return t.to(
+Trainable Parameters: 4.481M
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\df\io.py:9: UserWarning: `torchaudio.backend.common.AudioMetaData` has been moved to `torchaudio.AudioMetaData`. Please update the import path.
+  from torchaudio.backend.common import AudioMetaData
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py:1355: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:35.)
+  return t.to(
+Trainable Parameters: 4.481M
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\df\io.py:9: UserWarning: `torchaudio.backend.common.AudioMetaData` has been moved to `torchaudio.AudioMetaData`. Please update the import path.
+  from torchaudio.backend.common import AudioMetaData
+1 Samuel 18: 30 verses, 346s of audio in 752s
+Deuteronomy 4: 49 verses, 577s of audio in 1227s
+1 Samuel 14: 52 verses, 673s of audio in 1324s
+1 Samuel 17: 58 verses, 644s of audio in 1409s
+1 Samuel 19: 24 verses, 294s of audio in 636s
+1 Samuel 21: 16 verses, 203s of audio in 431s
+1 Samuel 22: 23 verses, 299s of audio in 679s
+1 Samuel 23: 28 verses, 340s of audio in 738s
+1 Samuel 20: 42 verses, 518s of audio in 1116s
+1 Samuel 24: 23 verses, 262s of audio in 566s
+1 Samuel 27: 12 verses, 160s of audio in 346s
+1 Samuel 26: 25 verses, 333s of audio in 768s
+1 Samuel 28: 25 verses, 304s of audio in 637s
+1 Samuel 29: 11 verses, 169s of audio in 368s
+1 Samuel 31: 13 verses, 141s of audio in 306s
+1 Samuel 25: 44 verses, 561s of audio in 1196s
+2 Samuel 1: 27 verses, 276s of audio in 624s
+1 Samuel 30: 31 verses, 357s of audio in 757s
+2 Samuel 4: 12 verses, 166s of audio in 351s
+2 Samuel 2: 32 verses, 372s of audio in 853s
+2 Samuel 5: 25 verses, 262s of audio in 549s
+2 Samuel 3: 39 verses, 488s of audio in 1046s
+2 Samuel 6: 23 verses, 277s of audio in 602s
+2 Samuel 8: 18 verses, 192s of audio in 418s
+2 Samuel 7: 29 verses, 318s of audio in 719s
+2 Samuel 10: 19 verses, 238s of audio in 459s
+2 Samuel 11: 27 verses, 338s of audio in 735s
+2 Samuel 12: 31 verses, 393s of audio in 798s
+2 Samuel 13: 39 verses, 471s of audio in 1028s, no reading for 嚐
+2 Samuel 14: 33 verses, 421s of audio in 897s
+Traceback (most recent call last):
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 716, in <module>
+    main()
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 691, in main
+    read_all(**how)
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 613, in read_all
+    audio, unread, times = read(voice, passage, clean=cleaner, pitch=PITCH if pitch is None else pitch)
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 472, in read
+    wav, unknown = voice.say(piece, show)
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 372, in say
+    a, ua = self.say(text[:cut], show)
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 372, in say
+    a, ua = self.say(text[:cut], show)
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 372, in say
+    a, ua = self.say(text[:cut], show)
+  [Previous line repeated 968 more times]
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 368, in say
+    wav = self.sound(phon)
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 345, in sound
+    _, mel, _, _ = self.tts.inference(x)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\code\tacotron2.py", line 595, in inference
+    mel_outputs, gate_outputs, alignments = self.decoder.inference(
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\code\tacotron2.py", line 496, in inference
+    mel_output, gate_output, alignment = self.decode(decoder_input)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\code\tacotron2.py", line 422, in decode
+    self.attention_context, self.attention_weights = self.attention_layer(
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\code\tacotron2.py", line 135, in forward
+    alignment = self.get_alignment_energies(
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\code\tacotron2.py", line 116, in get_alignment_energies
+    processed_attention_weights = self.location_layer(
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\code\tacotron2.py", line 81, in forward
+    processed_attention = self.location_conv(attention_weights_cat)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\code\tacotron2.py", line 44, in forward
+    conv_signal = self.conv(signal)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\conv.py", line 371, in forward
+    return self._conv_forward(input, self.weight, self.bias)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\conv.py", line 366, in _conv_forward
+    return F.conv1d(
+RecursionError: maximum recursion depth exceeded while calling a Python object
+2 Samuel 15: 37 verses, 454s of audio in 929s
+2 Samuel 16: 23 verses, 291s of audio in 548s
+2 Samuel 17: 29 verses, 364s of audio in 583s
+2 Samuel 18: 32 verses, 395s of audio in 609s
+2 Samuel 20: 26 verses, 318s of audio in 505s
+2 Samuel 19: 44 verses, 538s of audio in 883s
+2 Samuel 21: 22 verses, 307s of audio in 487s
+2 Samuel 22: 51 verses, 404s of audio in 597s
+2 Samuel 24: 25 verses, 298s of audio in 445s
+2 Samuel 23: 39 verses, 430s of audio in 702s
+1 Kings 3: 28 verses, 322s of audio in 527s
+1 Kings 1: 53 verses, 612s of audio in 991s
+1 Kings 2: 46 verses, 553s of audio in 902s
+1 Kings 4: 20 verses, 160s of audio in 268s
+1 Kings 5: 32 verses, 343s of audio in 543s
+1 Kings 6: 38 verses, 354s of audio in 571s
+1 Kings 7: 51 verses, 451s of audio in 724s
+1 Kings 9: 28 verses, 312s of audio in 483s
+1 Kings 10: 29 verses, 333s of audio in 556s
+1 Kings 8: 66 verses, 766s of audio in 1199s
+1 Kings 11: 43 verses, 513s of audio in 845s
+1 Kings 12: 33 verses, 419s of audio in 656s
+1 Kings 13: 34 verses, 372s of audio in 592s
+1 Kings 14: 31 verses, 363s of audio in 579s, no reading for 棵
+1 Kings 15: 34 verses, 378s of audio in 637s
+1 Kings 17: 24 verses, 231s of audio in 400s
+1 Kings 16: 34 verses, 382s of audio in 622s
+1 Kings 19: 21 verses, 264s of audio in 423s
+1 Kings 18: 46 verses, 519s of audio in 826s
+1 Kings 21: 29 verses, 343s of audio in 540s, no reading for 舔
+1 Kings 20: 43 verses, 567s of audio in 913s
+2 Kings 1: 18 verses, 240s of audio in 392s
+1 Kings 22: 54 verses, 580s of audio in 947s, no reading for 伕 舔
+2 Kings 2: 25 verses, 334s of audio in 574s
+2 Kings 3: 27 verses, 324s of audio in 602s
+2 Kings 5: 27 verses, 360s of audio in 610s
+2 Kings 4: 44 verses, 499s of audio in 848s
+2 Kings 7: 20 verses, 279s of audio in 518s
+2 Kings 6: 33 verses, 406s of audio in 726s
+2 Kings 8: 29 verses, 357s of audio in 612s
+2 Kings 11: 20 verses, 250s of audio in 379s
+2 Kings 9: 37 verses, 474s of audio in 756s, no reading for 伕
+2 Kings 10: 36 verses, 479s of audio in 756s, no reading for 胄
+2 Kings 12: 22 verses, 251s of audio in 418s
+2 Kings 13: 25 verses, 293s of audio in 500s
+2 Kings 14: 29 verses, 333s of audio in 530s
+2 Kings 16: 20 verses, 231s of audio in 381s
+2 Kings 15: 38 verses, 417s of audio in 639s
+2 Kings 17: 41 verses, 490s of audio in 811s
+2 Kings 18: 37 verses, 453s of audio in 727s
+2 Kings 19: 37 verses, 451s of audio in 734s
+2 Kings 20: 21 verses, 261s of audio in 414s
+2 Kings 22: 20 verses, 227s of audio in 364s
+2 Kings 21: 26 verses, 273s of audio in 478s
+2 Kings 24: 20 verses, 240s of audio in 364s, no reading for 胄
+2 Kings 23: 37 verses, 511s of audio in 796s
+2 Kings 25: 30 verses, 355s of audio in 615s
+1 Chronicles 3: 24 verses, 210s of audio in 339s
+1 Chronicles 1: 54 verses, 380s of audio in 625s
+1 Chronicles 2: 55 verses, 444s of audio in 704s
+1 Chronicles 5: 41 verses, 387s of audio in 577s
+1 Chronicles 4: 43 verses, 428s of audio in 613s
+1 Chronicles 6: 66 verses, 471s of audio in 666s
+1 Chronicles 8: 40 verses, 273s of audio in 472s
+1 Chronicles 7: 40 verses, 446s of audio in 680s
+1 Chronicles 10: 14 verses, 151s of audio in 241s
+1 Chronicles 9: 44 verses, 475s of audio in 787s
+1 Chronicles 11: 47 verses, 371s of audio in 603s
+1 Chronicles 13: 14 verses, 153s of audio in 279s
+1 Chronicles 12: 41 verses, 405s of audio in 646s
+1 Chronicles 14: 17 verses, 162s of audio in 245s
+1 Chronicles 15: 29 verses, 303s of audio in 530s
+1 Chronicles 16: 43 verses, 362s of audio in 555s
+1 Chronicles 17: 27 verses, 312s of audio in 527s
+1 Chronicles 18: 17 verses, 193s of audio in 296s
+1 Chronicles 20: 8 verses, 115s of audio in 188s, no reading for 嘅
+1 Chronicles 19: 19 verses, 237s of audio in 385s
+1 Chronicles 22: 19 verses, 237s of audio in 378s
+1 Chronicles 21: 30 verses, 343s of audio in 538s
+1 Chronicles 23: 32 verses, 290s of audio in 457s
+1 Chronicles 24: 31 verses, 282s of audio in 449s
+1 Chronicles 25: 31 verses, 279s of audio in 387s
+1 Chronicles 26: 32 verses, 342s of audio in 538s
+1 Chronicles 28: 21 verses, 301s of audio in 493s
+1 Chronicles 27: 34 verses, 352s of audio in 594s
+1 Chronicles 29: 30 verses, 386s of audio in 638s
+2 Chronicles 1: 18 verses, 204s of audio in 345s
+2 Chronicles 2: 17 verses, 247s of audio in 391s
+2 Chronicles 3: 17 verses, 170s of audio in 294s
+2 Chronicles 4: 22 verses, 212s of audio in 339s
+2 Chronicles 5: 14 verses, 173s of audio in 277s
+2 Chronicles 8: 18 verses, 215s of audio in 371s
+2 Chronicles 7: 22 verses, 269s of audio in 414s
+2 Chronicles 6: 42 verses, 466s of audio in 771s
+2 Chronicles 10: 19 verses, 225s of audio in 351s
+2 Chronicles 9: 31 verses, 337s of audio in 559s
+2 Chronicles 12: 16 verses, 190s of audio in 307s
+2 Chronicles 11: 23 verses, 229s of audio in 384s
+2 Chronicles 14: 14 verses, 164s of audio in 264s
+2 Chronicles 13: 23 verses, 268s of audio in 452s
+2 Chronicles 15: 19 verses, 191s of audio in 319s
+2 Chronicles 16: 14 verses, 169s of audio in 281s
+2 Chronicles 17: 19 verses, 200s of audio in 313s
+2 Chronicles 19: 11 verses, 150s of audio in 222s
+2 Chronicles 18: 34 verses, 411s of audio in 641s, no reading for 伕
+2 Chronicles 21: 20 verses, 247s of audio in 393s
+2 Chronicles 22: 12 verses, 180s of audio in 284s
+2 Chronicles 20: 37 verses, 480s of audio in 768s
+2 Chronicles 23: 21 verses, 281s of audio in 466s
+2 Chronicles 24: 27 verses, 346s of audio in 597s
+2 Chronicles 25: 28 verses, 346s of audio in 581s
+2 Chronicles 27: 9 verses, 104s of audio in 147s
+2 Chronicles 26: 23 verses, 286s of audio in 439s
+2 Chronicles 28: 27 verses, 368s of audio in 573s
+2 Chronicles 30: 27 verses, 342s of audio in 553s
+2 Chronicles 29: 36 verses, 431s of audio in 701s
+2 Chronicles 31: 21 verses, 287s of audio in 462s
+2 Chronicles 33: 25 verses, 301s of audio in 449s
+2 Chronicles 32: 33 verses, 418s of audio in 658s, no reading for 嘅
+2 Chronicles 34: 33 verses, 430s of audio in 706s
+2 Chronicles 36: 23 verses, 281s of audio in 486s
+2 Chronicles 35: 27 verses, 379s of audio in 601s
+Ezra 1: 11 verses, 125s of audio in 202s
+Ezra 3: 13 verses, 193s of audio in 337s
+Ezra 4: 24 verses, 306s of audio in 468s
+Ezra 5: 17 verses, 231s of audio in 368s
+Ezra 2: 70 verses, 492s of audio in 755s
+Ezra 6: 22 verses, 237s of audio in 361s
+Ezra 7: 28 verses, 333s of audio in 524s
+Ezra 9: 15 verses, 244s of audio in 394s
+Ezra 8: 36 verses, 397s of audio in 655s
+Nehemiah 1: 11 verses, 148s of audio in 238s
+Nehemiah 2: 20 verses, 248s of audio in 368s
+Ezra 10: 44 verses, 488s of audio in 787s
+Nehemiah 4: 17 verses, 184s of audio in 275s
+Nehemiah 6: 19 verses, 206s of audio in 319s
+Nehemiah 3: 38 verses, 426s of audio in 768s
+Nehemiah 5: 19 verses, 230s of audio in 375s
+Nehemiah 8: 18 verses, 277s of audio in 441s
+Nehemiah 9: 37 verses, 477s of audio in 716s
+Nehemiah 7: 72 verses, 520s of audio in 880s
+Nehemiah 10: 40 verses, 322s of audio in 526s
+Nehemiah 11: 36 verses, 378s of audio in 602s
+Nehemiah 12: 47 verses, 447s of audio in 722s
+Nehemiah 13: 31 verses, 382s of audio in 619s
+Esther 1: 22 verses, 309s of audio in 488s, no reading for 胄
+Esther 3: 15 verses, 219s of audio in 328s
+Esther 2: 23 verses, 317s of audio in 531s
+Esther 4: 17 verses, 211s of audio in 334s
+Esther 5: 14 verses, 181s of audio in 290s
+Esther 7: 10 verses, 139s of audio in 218s
+Esther 6: 14 verses, 178s of audio in 272s
+Esther 10: 3 verses, 31s of audio in 52s
+Esther 8: 17 verses, 266s of audio in 433s
+Job 1: 22 verses, 237s of audio in 369s
+Job 2: 13 verses, 149s of audio in 232s
+Esther 9: 32 verses, 386s of audio in 643s
+Job 4: 21 verses, 148s of audio in 239s
+Job 3: 26 verses, 199s of audio in 330s
+Job 5: 27 verses, 187s of audio in 309s
+Job 7: 21 verses, 174s of audio in 278s
+Job 6: 30 verses, 232s of audio in 337s
+Job 8: 22 verses, 155s of audio in 246s
+Job 10: 22 verses, 167s of audio in 272s
+Job 9: 35 verses, 248s of audio in 350s
+Job 11: 20 verses, 144s of audio in 237s
+Job 12: 25 verses, 177s of audio in 276s
+Job 14: 22 verses, 169s of audio in 237s
+Job 13: 28 verses, 197s of audio in 317s
+Job 17: 16 verses, 113s of audio in 158s
+Job 16: 22 verses, 171s of audio in 278s, no reading for 癒
+Job 15: 35 verses, 250s of audio in 377s
+Job 18: 21 verses, 134s of audio in 189s
+Job 19: 29 verses, 188s of audio in 286s
+Job 20: 29 verses, 217s of audio in 346s
+Job 21: 34 verses, 233s of audio in 363s
+Job 23: 17 verses, 120s of audio in 184s
+Job 22: 30 verses, 213s of audio in 339s
+Job 25: 6 verses, 42s of audio in 74s
+Job 26: 14 verses, 94s of audio in 146s
+Job 24: 25 verses, 214s of audio in 334s
+Job 27: 23 verses, 173s of audio in 285s
+Job 29: 25 verses, 161s of audio in 241s
+Job 28: 28 verses, 196s of audio in 290s
+Job 30: 31 verses, 228s of audio in 328s
+Job 32: 22 verses, 174s of audio in 269s
+Job 31: 40 verses, 266s of audio in 413s
+Job 33: 33 verses, 225s of audio in 320s
+Job 35: 16 verses, 107s of audio in 154s
+Job 34: 37 verses, 278s of audio in 433s
+Job 37: 24 verses, 192s of audio in 297s
+Job 36: 33 verses, 236s of audio in 357s
+Job 38: 41 verses, 267s of audio in 385s
+Job 39: 30 verses, 209s of audio in 302s
+Job 40: 32 verses, 190s of audio in 310s
+Psalms 1: 6 verses, 52s of audio in 85s
+Job 41: 26 verses, 176s of audio in 252s
+Psalms 2: 12 verses, 92s of audio in 137s
+Job 42: 17 verses, 176s of audio in 284s
+Psalms 3: 9 verses, 68s of audio in 104s
+Psalms 4: 9 verses, 78s of audio in 132s
+Psalms 6: 11 verses, 89s of audio in 131s
+Psalms 5: 13 verses, 128s of audio in 201s
+Psalms 8: 10 verses, 66s of audio in 104s
+Psalms 7: 18 verses, 160s of audio in 276s
+Psalms 9: 21 verses, 163s of audio in 246s
+Psalms 100: 5 verses, 44s of audio in 68s
+Psalms 10: 18 verses, 167s of audio in 250s
+Psalms 101: 8 verses, 70s of audio in 120s
+Psalms 103: 22 verses, 167s of audio in 255s
+Psalms 102: 29 verses, 211s of audio in 308s
+Psalms 104: 35 verses, 247s of audio in 376s
+Psalms 105: 45 verses, 303s of audio in 442s
+Psalms 106: 48 verses, 330s of audio in 465s
+Psalms 108: 14 verses, 104s of audio in 163s
+Psalms 107: 43 verses, 308s of audio in 430s
+Psalms 11: 7 verses, 71s of audio in 98s
+Psalms 110: 7 verses, 55s of audio in 81s
+Psalms 112: 10 verses, 76s of audio in 100s
+Psalms 111: 10 verses, 80s of audio in 122s
+Psalms 109: 31 verses, 232s of audio in 359s
+Psalms 113: 9 verses, 63s of audio in 81s, no reading for 胄
+Psalms 114: 8 verses, 53s of audio in 67s, no reading for 蹦
+Psalms 117: 2 verses, 15s of audio in 18s
+Psalms 115: 18 verses, 130s of audio in 181s
+Psalms 116: 19 verses, 126s of audio in 189s
+Psalms 118: 29 verses, 208s of audio in 281s
+Psalms 12: 9 verses, 81s of audio in 139s
+Psalms 120: 7 verses, 49s of audio in 76s
+Psalms 121: 8 verses, 52s of audio in 67s
+Psalms 123: 4 verses, 36s of audio in 56s
+Psalms 122: 9 verses, 63s of audio in 90s
+Psalms 124: 8 verses, 56s of audio in 82s
+Psalms 125: 5 verses, 47s of audio in 80s
+Psalms 126: 6 verses, 49s of audio in 74s
+Psalms 127: 5 verses, 52s of audio in 74s
+Psalms 128: 6 verses, 51s of audio in 73s
+Psalms 129: 8 verses, 60s of audio in 92s
+Psalms 13: 6 verses, 50s of audio in 87s
+Psalms 130: 8 verses, 54s of audio in 82s
+Psalms 131: 3 verses, 31s of audio in 42s
+Psalms 133: 3 verses, 27s of audio in 41s, no reading for 嘅
+Psalms 134: 3 verses, 24s of audio in 33s
+Psalms 132: 18 verses, 132s of audio in 183s
+Psalms 135: 21 verses, 166s of audio in 256s
+Psalms 136: 26 verses, 175s of audio in 221s
+Psalms 137: 9 verses, 71s of audio in 104s
+Psalms 138: 8 verses, 65s of audio in 91s
+Psalms 14: 7 verses, 86s of audio in 143s
+Psalms 139: 24 verses, 185s of audio in 275s
+Psalms 140: 14 verses, 117s of audio in 182s
+Psalms 141: 10 verses, 103s of audio in 178s
+Psalms 119: 176 verses, 1116s of audio in 1570s
+Psalms 142: 8 verses, 69s of audio in 104s
+Psalms 143: 12 verses, 117s of audio in 165s
+Psalms 144: 15 verses, 127s of audio in 195s
+Psalms 145: 21 verses, 147s of audio in 225s
+Psalms 146: 10 verses, 83s of audio in 127s, no reading for 胄
+Psalms 149: 9 verses, 65s of audio in 83s, no reading for 胄
+Psalms 148: 14 verses, 102s of audio in 133s
+Psalms 147: 20 verses, 143s of audio in 201s
+Psalms 15: 5 verses, 47s of audio in 71s
+Psalms 150: 6 verses, 43s of audio in 67s
+Psalms 16: 11 verses, 91s of audio in 130s
+Psalms 17: 15 verses, 134s of audio in 202s
+Psalms 19: 15 verses, 127s of audio in 201s
+Psalms 20: 10 verses, 79s of audio in 117s
+Psalms 21: 14 verses, 109s of audio in 176s
+Psalms 23: 6 verses, 47s of audio in 74s
+Psalms 18: 51 verses, 404s of audio in 604s
+Psalms 24: 10 verses, 82s of audio in 121s
+Psalms 22: 32 verses, 259s of audio in 412s
+Psalms 26: 12 verses, 84s of audio in 108s
+Psalms 25: 22 verses, 173s of audio in 255s
+Psalms 28: 9 verses, 107s of audio in 164s
+Psalms 27: 14 verses, 141s of audio in 230s
+Psalms 29: 11 verses, 89s of audio in 144s
+Psalms 30: 13 verses, 105s of audio in 154s
+Psalms 32: 11 verses, 103s of audio in 147s
+Psalms 31: 25 verses, 240s of audio in 348s
+Psalms 33: 22 verses, 160s of audio in 232s
+Psalms 34: 23 verses, 161s of audio in 214s, no reading for 嚐
+Psalms 36: 13 verses, 100s of audio in 148s
+Psalms 35: 28 verses, 249s of audio in 340s
+Psalms 38: 23 verses, 162s of audio in 243s
+Psalms 37: 40 verses, 301s of audio in 449s, no reading for 棵
+Psalms 39: 14 verses, 135s of audio in 218s
+Psalms 40: 18 verses, 182s of audio in 281s
+Psalms 41: 14 verses, 115s of audio in 193s
+Psalms 42: 12 verses, 128s of audio in 200s
+Psalms 43: 5 verses, 56s of audio in 96s
+Psalms 46: 12 verses, 101s of audio in 133s
+Psalms 44: 27 verses, 187s of audio in 262s
+Psalms 45: 18 verses, 149s of audio in 240s
+Psalms 47: 10 verses, 70s of audio in 92s
+Psalms 48: 15 verses, 115s of audio in 181s
+Psalms 49: 21 verses, 171s of audio in 249s
+Psalms 50: 23 verses, 170s of audio in 250s, no reading for 贓
+Psalms 53: 7 verses, 65s of audio in 98s
+Psalms 51: 21 verses, 157s of audio in 238s
+Psalms 52: 11 verses, 89s of audio in 149s
+Psalms 54: 9 verses, 69s of audio in 98s
+Psalms 56: 14 verses, 121s of audio in 164s
+Psalms 57: 12 verses, 105s of audio in 155s
+Psalms 55: 24 verses, 189s of audio in 305s
+Psalms 58: 12 verses, 106s of audio in 159s
+Psalms 61: 9 verses, 68s of audio in 99s
+Psalms 60: 14 verses, 116s of audio in 173s
+Psalms 59: 18 verses, 172s of audio in 262s
+Psalms 62: 13 verses, 115s of audio in 175s
+Psalms 64: 11 verses, 89s of audio in 129s
+Psalms 63: 12 verses, 88s of audio in 146s
+Psalms 67: 8 verses, 61s of audio in 92s
+Psalms 65: 14 verses, 106s of audio in 148s
+Psalms 66: 20 verses, 142s of audio in 208s
+Psalms 70: 6 verses, 60s of audio in 77s
+Psalms 68: 36 verses, 301s of audio in 468s, no reading for 踴
+Psalms 69: 37 verses, 304s of audio in 467s
+Psalms 71: 24 verses, 213s of audio in 327s
+Psalms 72: 20 verses, 172s of audio in 238s
+Psalms 73: 28 verses, 191s of audio in 271s
+Psalms 74: 23 verses, 188s of audio in 269s
+Psalms 75: 11 verses, 91s of audio in 137s
+Psalms 76: 13 verses, 96s of audio in 124s
+Psalms 77: 21 verses, 162s of audio in 234s
+Psalms 79: 13 verses, 133s of audio in 202s
+Psalms 80: 20 verses, 161s of audio in 231s, no reading for 嘅
+Psalms 81: 17 verses, 128s of audio in 180s
+Psalms 82: 8 verses, 59s of audio in 67s
+Psalms 83: 19 verses, 134s of audio in 175s
+Psalms 84: 13 verses, 113s of audio in 164s
+Psalms 78: 72 verses, 516s of audio in 767s
+Psalms 85: 14 verses, 102s of audio in 153s
+Psalms 86: 17 verses, 147s of audio in 204s
+Psalms 87: 7 verses, 60s of audio in 75s
+Psalms 88: 19 verses, 151s of audio in 227s
+Psalms 90: 17 verses, 143s of audio in 222s
+Psalms 91: 16 verses, 121s of audio in 181s
+Psalms 92: 16 verses, 102s of audio in 168s
+Psalms 93: 5 verses, 45s of audio in 89s
+Psalms 95: 11 verses, 82s of audio in 131s
+Psalms 89: 53 verses, 390s of audio in 621s, no reading for 嘅
+Psalms 94: 23 verses, 164s of audio in 283s
+Psalms 96: 13 verses, 104s of audio in 194s, no reading for 踴
+Psalms 97: 12 verses, 91s of audio in 140s
+Psalms 98: 9 verses, 67s of audio in 121s, no reading for 踴
+Psalms 99: 9 verses, 82s of audio in 158s
+Proverbs 2: 22 verses, 147s of audio in 242s
+Proverbs 1: 33 verses, 228s of audio in 373s, no reading for 贓
+Proverbs 3: 35 verses, 236s of audio in 405s
+Proverbs 4: 27 verses, 199s of audio in 326s
+Proverbs 5: 23 verses, 165s of audio in 264s
+Proverbs 7: 27 verses, 186s of audio in 334s, no reading for 她
+Proverbs 6: 35 verses, 260s of audio in 448s
+Proverbs 8: 36 verses, 263s of audio in 455s
+Proverbs 9: 18 verses, 124s of audio in 204s
+Proverbs 10: 32 verses, 237s of audio in 489s
+Proverbs 11: 31 verses, 230s of audio in 500s
+Proverbs 12: 28 verses, 197s of audio in 488s
+Proverbs 13: 25 verses, 182s of audio in 421s
+Proverbs 15: 33 verses, 245s of audio in 518s
+Proverbs 14: 35 verses, 249s of audio in 575s
+Proverbs 16: 33 verses, 241s of audio in 598s, no reading for 贓
+Proverbs 18: 24 verses, 171s of audio in 356s
+Proverbs 17: 28 verses, 210s of audio in 445s
+Proverbs 19: 29 verses, 211s of audio in 478s
+Proverbs 20: 30 verses, 229s of audio in 534s
+Proverbs 21: 31 verses, 226s of audio in 583s
+Proverbs 22: 29 verses, 200s of audio in 486s
+Proverbs 23: 35 verses, 243s of audio in 577s, no reading for 嘅
+Proverbs 24: 34 verses, 238s of audio in 593s, no reading for 嚐
+Proverbs 25: 28 verses, 196s of audio in 427s
+Proverbs 26: 28 verses, 189s of audio in 412s
+Proverbs 27: 27 verses, 209s of audio in 522s
+Proverbs 28: 28 verses, 201s of audio in 417s
+Proverbs 29: 27 verses, 194s of audio in 395s, no reading for 贓
+Ecclesiastes 1: 18 verses, 148s of audio in 256s
+Proverbs 31: 31 verses, 211s of audio in 388s
+Proverbs 30: 33 verses, 264s of audio in 501s
+Ecclesiastes 3: 22 verses, 192s of audio in 311s
+Ecclesiastes 4: 17 verses, 172s of audio in 309s
+Ecclesiastes 2: 26 verses, 285s of audio in 526s
+Ecclesiastes 6: 12 verses, 135s of audio in 252s
+Ecclesiastes 5: 19 verses, 194s of audio in 372s
+Ecclesiastes 7: 29 verses, 261s of audio in 467s
+Ecclesiastes 8: 17 verses, 187s of audio in 354s
+Ecclesiastes 9: 18 verses, 216s of audio in 369s
+Ecclesiastes 11: 10 verses, 108s of audio in 246s
+Ecclesiastes 10: 20 verses, 173s of audio in 324s
+Ecclesiastes 12: 14 verses, 138s of audio in 272s
+Song of Songs 1: 17 verses, 134s of audio in 260s
+Song of Songs 3: 11 verses, 118s of audio in 231s
+Song of Songs 2: 17 verses, 165s of audio in 288s
+Song of Songs 5: 16 verses, 162s of audio in 246s
+Song of Songs 6: 12 verses, 129s of audio in 210s, no reading for 胄
+Song of Songs 4: 16 verses, 197s of audio in 321s
+Song of Songs 7: 14 verses, 135s of audio in 224s
+Song of Songs 8: 14 verses, 156s of audio in 269s
+Isaiah 1: 31 verses, 329s of audio in 568s
+Isaiah 2: 22 verses, 222s of audio in 408s
+Isaiah 3: 26 verses, 241s of audio in 434s
+Isaiah 4: 6 verses, 74s of audio in 120s
+Isaiah 6: 13 verses, 154s of audio in 265s
+Isaiah 7: 25 verses, 242s of audio in 458s, no reading for 棵
+Isaiah 5: 30 verses, 345s of audio in 609s
+Isaiah 8: 23 verses, 230s of audio in 388s
+Isaiah 9: 20 verses, 224s of audio in 418s
+Isaiah 11: 16 verses, 167s of audio in 322s
+Isaiah 12: 6 verses, 66s of audio in 107s
+Isaiah 10: 34 verses, 375s of audio in 692s
+Isaiah 13: 22 verses, 221s of audio in 400s
+Isaiah 15: 9 verses, 99s of audio in 188s
+Isaiah 14: 32 verses, 363s of audio in 612s
+Isaiah 16: 14 verses, 168s of audio in 317s
+Isaiah 17: 14 verses, 157s of audio in 309s
+Isaiah 18: 7 verses, 102s of audio in 161s
+Isaiah 20: 6 verses, 78s of audio in 127s
+Isaiah 21: 17 verses, 173s of audio in 307s, no reading for 嘅
+Isaiah 19: 25 verses, 279s of audio in 475s
+Isaiah 22: 25 verses, 243s of audio in 426s
+Isaiah 23: 18 verses, 192s of audio in 343s
+Isaiah 25: 12 verses, 147s of audio in 238s
+Isaiah 24: 23 verses, 222s of audio in 356s
+Isaiah 27: 13 verses, 146s of audio in 249s
+Isaiah 26: 21 verses, 207s of audio in 363s
+Isaiah 28: 29 verses, 319s of audio in 542s
+Isaiah 29: 24 verses, 254s of audio in 468s
+Isaiah 31: 9 verses, 118s of audio in 211s
+Isaiah 30: 33 verses, 379s of audio in 674s
+Isaiah 32: 20 verses, 192s of audio in 338s, no reading for 諂
+Isaiah 33: 24 verses, 251s of audio in 449s
+Isaiah 35: 10 verses, 131s of audio in 215s
+Isaiah 34: 17 verses, 192s of audio in 361s
+Isaiah 36: 22 verses, 255s of audio in 435s
+Isaiah 38: 22 verses, 239s of audio in 453s
+Isaiah 39: 8 verses, 107s of audio in 193s
+Isaiah 37: 38 verses, 420s of audio in 776s
+Isaiah 40: 31 verses, 345s of audio in 583s, no reading for 棵
+Isaiah 41: 29 verses, 313s of audio in 556s
+Isaiah 42: 25 verses, 271s of audio in 483s
+Isaiah 43: 28 verses, 304s of audio in 592s
+Isaiah 44: 28 verses, 348s of audio in 628s
+Isaiah 45: 25 verses, 303s of audio in 588s
+Isaiah 46: 13 verses, 154s of audio in 316s
+Isaiah 47: 15 verses, 173s of audio in 346s
+Isaiah 48: 22 verses, 228s of audio in 444s
+Isaiah 50: 11 verses, 144s of audio in 254s
+Isaiah 49: 26 verses, 315s of audio in 591s, no reading for 舔
+Isaiah 52: 15 verses, 170s of audio in 338s
+Isaiah 53: 12 verses, 146s of audio in 278s
+Isaiah 51: 23 verses, 309s of audio in 559s
+Isaiah 54: 17 verses, 199s of audio in 364s
+Isaiah 56: 12 verses, 130s of audio in 238s
+Isaiah 55: 13 verses, 142s of audio in 293s
+Isaiah 58: 14 verses, 208s of audio in 384s
+Isaiah 57: 21 verses, 243s of audio in 442s, no reading for 棵
+Isaiah 59: 21 verses, 245s of audio in 434s
+Isaiah 61: 11 verses, 152s of audio in 297s
+Isaiah 62: 12 verses, 143s of audio in 244s
+Isaiah 60: 22 verses, 259s of audio in 503s
+Isaiah 64: 11 verses, 110s of audio in 210s
+Isaiah 63: 19 verses, 210s of audio in 390s
+Jeremiah 1: 19 verses, 201s of audio in 346s
+Isaiah 65: 25 verses, 294s of audio in 566s
+Isaiah 66: 24 verses, 319s of audio in 576s
+Jeremiah 3: 25 verses, 313s of audio in 578s
+Jeremiah 4: 31 verses, 371s of audio in 648s
+Jeremiah 2: 37 verses, 430s of audio in 782s
+Jeremiah 5: 31 verses, 349s of audio in 626s
+Jeremiah 6: 30 verses, 344s of audio in 629s
+Jeremiah 7: 34 verses, 378s of audio in 702s
+Jeremiah 8: 23 verses, 277s of audio in 468s
+Jeremiah 9: 25 verses, 283s of audio in 518s
+Jeremiah 10: 25 verses, 254s of audio in 466s
+Jeremiah 11: 23 verses, 270s of audio in 533s
+Jeremiah 12: 17 verses, 208s of audio in 422s
+Jeremiah 13: 27 verses, 301s of audio in 560s, no reading for 胄
+Jeremiah 14: 22 verses, 260s of audio in 496s, no reading for 胄
+Jeremiah 15: 21 verses, 238s of audio in 474s
+Jeremiah 16: 21 verses, 233s of audio in 460s
+Jeremiah 18: 23 verses, 247s of audio in 462s
+Jeremiah 17: 27 verses, 323s of audio in 585s
+Jeremiah 19: 15 verses, 187s of audio in 382s
+Jeremiah 21: 14 verses, 179s of audio in 329s
+Jeremiah 20: 18 verses, 238s of audio in 445s
+Jeremiah 24: 10 verses, 122s of audio in 232s
+Jeremiah 22: 30 verses, 329s of audio in 633s
+Jeremiah 23: 40 verses, 466s of audio in 855s
+Jeremiah 26: 24 verses, 288s of audio in 567s
+Jeremiah 25: 38 verses, 400s of audio in 770s
+Jeremiah 28: 17 verses, 215s of audio in 405s
+Jeremiah 27: 22 verses, 268s of audio in 501s, no reading for 胄
+Jeremiah 29: 32 verses, 373s of audio in 684s
+Jeremiah 30: 24 verses, 257s of audio in 506s
+Jeremiah 31: 40 verses, 464s of audio in 865s
+Jeremiah 33: 26 verses, 298s of audio in 591s
+Jeremiah 32: 44 verses, 526s of audio in 1062s, no reading for 嘅
+Jeremiah 34: 22 verses, 300s of audio in 585s
+Jeremiah 35: 19 verses, 244s of audio in 516s
+Jeremiah 37: 21 verses, 225s of audio in 392s
+Jeremiah 36: 32 verses, 382s of audio in 737s
+Jeremiah 38: 28 verses, 360s of audio in 689s
+Jeremiah 39: 18 verses, 230s of audio in 442s
+Jeremiah 40: 16 verses, 230s of audio in 456s
+Jeremiah 41: 18 verses, 198s of audio in 385s
+Jeremiah 42: 22 verses, 274s of audio in 517s
+Jeremiah 45: 5 verses, 55s of audio in 91s
+Jeremiah 43: 13 verses, 156s of audio in 307s
+Jeremiah 47: 7 verses, 89s of audio in 157s
+Jeremiah 44: 30 verses, 386s of audio in 726s
+Jeremiah 46: 28 verses, 317s of audio in 586s
+Jeremiah 48: 47 verses, 478s of audio in 851s
+Jeremiah 49: 39 verses, 468s of audio in 892s
+Jeremiah 50: 46 verses, 562s of audio in 1096s
+Jeremiah 52: 34 verses, 364s of audio in 658s
+Lamentations 1: 22 verses, 324s of audio in 618s
+Jeremiah 51: 64 verses, 727s of audio in 1375s
+Lamentations 2: 22 verses, 324s of audio in 617s
+Lamentations 4: 22 verses, 227s of audio in 448s, no reading for 胄
+Lamentations 5: 22 verses, 145s of audio in 255s
+Lamentations 3: 66 verses, 399s of audio in 692s
+Ezekiel 2: 10 verses, 111s of audio in 179s
+Ezekiel 1: 28 verses, 282s of audio in 508s
+Ezekiel 4: 17 verses, 189s of audio in 351s
+Ezekiel 3: 27 verses, 314s of audio in 586s
+Ezekiel 6: 14 verses, 158s of audio in 324s
+Ezekiel 5: 17 verses, 214s of audio in 426s
+Ezekiel 9: 11 verses, 143s of audio in 269s
+Ezekiel 7: 27 verses, 306s of audio in 588s
+Ezekiel 8: 18 verses, 205s of audio in 415s
+Ezekiel 10: 22 verses, 225s of audio in 412s
+forrtl: error (200): program aborting due to window-CLOSE event
+Image              PC                Routine            Line        Source             
+KERNELBASE.dll     00007FF957A179FD  Unknown               Unknown  Unknown
+KERNEL32.DLL       00007FF958CCDDA7  Unknown               Unknown  Unknown
+ntdll.dll          00007FF95A1F9C5C  Unknown               Unknown  Unknown
+forrtl: error (200): program aborting due to window-CLOSE event
+Image              PC                Routine            Line        Source             
+KERNELBASE.dll     00007FF957A179FD  Unknown               Unknown  Unknown
+KERNEL32.DLL       00007FF958CCDDA7  Unknown               Unknown  Unknown
+ntdll.dll          00007FF95A1F9C5C  Unknown               Unknown  Unknown
+forrtl: error (200): program aborting due to window-CLOSE event
+Image              PC                Routine            Line        Source             
+KERNELBASE.dll     00007FF957A179FD  Unknown               Unknown  Unknown
+KERNEL32.DLL       00007FF958CCDDA7  Unknown               Unknown  Unknown
+ntdll.dll          00007FF95A1F9C5C  Unknown               Unknown  Unknown
+--- started by the dashboard 2026-12-03 17:53
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py:1355: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:35.)
+  return t.to(
+Trainable Parameters: 4.481M
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\df\io.py:9: UserWarning: `torchaudio.backend.common.AudioMetaData` has been moved to `torchaudio.AudioMetaData`. Please update the import path.
+  from torchaudio.backend.common import AudioMetaData
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py:1355: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:35.)
+  return t.to(
+Trainable Parameters: 4.481M
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\df\io.py:9: UserWarning: `torchaudio.backend.common.AudioMetaData` has been moved to `torchaudio.AudioMetaData`. Please update the import path.
+  from torchaudio.backend.common import AudioMetaData
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py:1355: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:35.)
+  return t.to(
+Trainable Parameters: 4.481M
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\df\io.py:9: UserWarning: `torchaudio.backend.common.AudioMetaData` has been moved to `torchaudio.AudioMetaData`. Please update the import path.
+  from torchaudio.backend.common import AudioMetaData
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py:1355: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:35.)
+  return t.to(
+Trainable Parameters: 4.481M
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\df\io.py:9: UserWarning: `torchaudio.backend.common.AudioMetaData` has been moved to `torchaudio.AudioMetaData`. Please update the import path.
+  from torchaudio.backend.common import AudioMetaData
+Ezekiel 11: 25 verses, 270s of audio in 554s
+Ezekiel 13: 23 verses, 278s of audio in 590s
+Ezekiel 12: 28 verses, 322s of audio in 718s
+Ezekiel 15: 8 verses, 81s of audio in 209s
+2 Samuel 9: 13 verses, 163s of audio in 939s
+Ezekiel 14: 23 verses, 302s of audio in 637s
+Ezekiel 19: 14 verses, 135s of audio in 326s
+Ezekiel 17: 24 verses, 315s of audio in 695s
+Ezekiel 18: 32 verses, 343s of audio in 798s
+Ezekiel 16: 63 verses, 659s of audio in 1515s
+Ezekiel 21: 37 verses, 406s of audio in 892s, no reading for 嘅
+Ezekiel 22: 31 verses, 315s of audio in 747s
+Ezekiel 20: 44 verses, 539s of audio in 1259s
+Ezekiel 25: 17 verses, 191s of audio in 440s
+Ezekiel 24: 27 verses, 265s of audio in 617s
+Ezekiel 26: 21 verses, 236s of audio in 530s
+Traceback (most recent call last):
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 716, in <module>
+    main()
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 689, in main
+    read_all_together(a.workers, passed, **how)
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 652, in read_all_together
+    read_all(**how)
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 613, in read_all
+    audio, unread, times = read(voice, passage, clean=cleaner, pitch=PITCH if pitch is None else pitch)
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 472, in read
+    wav, unknown = voice.say(piece, show)
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 373, in say
+    b, ub = self.say(text[cut:], show)
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 368, in say
+    wav = self.sound(phon)
+  File "D:\Home\4. AI\eBibleTranslation\scripts\taiwanese_speech.py", line 349, in sound
+    wav = self.voc.generate(mel, True, TARGET, OVERLAP, self.hp.mu_law)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\code\wavernn.py", line 241, in generate
+    if i % 100 == 0: self.gen_display(i, seq_len, b_size, start)
+  File "D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\code\wavernn.py", line 268, in gen_display
+    gen_rate = (i + 1) / (time.time() - start) * b_size / 1000
+ZeroDivisionError: float division by zero
+--- started by the dashboard 2026-12-03 18:54
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py:1355: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:35.)
+  return t.to(
+Trainable Parameters: 4.481M
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\df\io.py:9: UserWarning: `torchaudio.backend.common.AudioMetaData` has been moved to `torchaudio.AudioMetaData`. Please update the import path.
+  from torchaudio.backend.common import AudioMetaData
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py:1355: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:35.)
+  return t.to(
+Trainable Parameters: 4.481M
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\df\io.py:9: UserWarning: `torchaudio.backend.common.AudioMetaData` has been moved to `torchaudio.AudioMetaData`. Please update the import path.
+  from torchaudio.backend.common import AudioMetaData
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py:1355: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:35.)
+  return t.to(
+Trainable Parameters: 4.481M
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\df\io.py:9: UserWarning: `torchaudio.backend.common.AudioMetaData` has been moved to `torchaudio.AudioMetaData`. Please update the import path.
+  from torchaudio.backend.common import AudioMetaData
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py:1355: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:35.)
+  return t.to(
+Trainable Parameters: 4.481M
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\df\io.py:9: UserWarning: `torchaudio.backend.common.AudioMetaData` has been moved to `torchaudio.AudioMetaData`. Please update the import path.
+  from torchaudio.backend.common import AudioMetaData
+Ezekiel 29: 21 verses, 243s of audio in 554s
+Ezekiel 27: 36 verses, 309s of audio in 648s
+Ezekiel 28: 26 verses, 274s of audio in 619s
+Ezekiel 23: 49 verses, 496s of audio in 1106s
+Ezekiel 31: 18 verses, 228s of audio in 539s
+Ezekiel 30: 26 verses, 258s of audio in 642s
+Ezekiel 32: 32 verses, 365s of audio in 821s
+Ezekiel 35: 15 verses, 154s of audio in 328s
+Ezekiel 33: 33 verses, 362s of audio in 789s
+Ezekiel 34: 31 verses, 358s of audio in 821s
+Ezekiel 37: 28 verses, 323s of audio in 713s
+Ezekiel 36: 38 verses, 410s of audio in 941s
+Ezekiel 38: 23 verses, 299s of audio in 670s
+Ezekiel 39: 29 verses, 323s of audio in 775s
+Ezekiel 42: 20 verses, 207s of audio in 472s
+Ezekiel 41: 26 verses, 276s of audio in 633s
+Ezekiel 40: 49 verses, 459s of audio in 1046s
+Ezekiel 43: 27 verses, 311s of audio in 675s
+Ezekiel 45: 25 verses, 285s of audio in 620s
+Ezekiel 44: 31 verses, 355s of audio in 832s
+Ezekiel 46: 24 verses, 269s of audio in 572s
+Ezekiel 47: 23 verses, 262s of audio in 570s, no reading for 蹚
+Daniel 1: 21 verses, 230s of audio in 516s
+Ezekiel 48: 35 verses, 387s of audio in 851s
+Daniel 3: 33 verses, 423s of audio in 949s, no reading for 胄
+Daniel 2: 49 verses, 587s of audio in 1363s
+Daniel 5: 30 verses, 366s of audio in 798s
+Daniel 4: 34 verses, 424s of audio in 1014s, no reading for 棵
+Daniel 6: 29 verses, 355s of audio in 775s
+Daniel 7: 28 verses, 306s of audio in 659s
+Daniel 8: 27 verses, 310s of audio in 660s
+Daniel 9: 27 verses, 364s of audio in 746s
+Daniel 10: 21 verses, 234s of audio in 511s
+Daniel 12: 13 verses, 134s of audio in 307s
+Hosea 1: 9 verses, 99s of audio in 211s
+Hosea 3: 5 verses, 58s of audio in 132s
+Hosea 4: 19 verses, 205s of audio in 448s
+Hosea 5: 15 verses, 161s of audio in 372s
+Hosea 2: 25 verses, 294s of audio in 660s
+Hosea 6: 11 verses, 96s of audio in 211s
+Daniel 11: 45 verses, 484s of audio in 1081s
+Hosea 7: 16 verses, 167s of audio in 365s
+Hosea 8: 14 verses, 149s of audio in 359s
+Hosea 11: 11 verses, 125s of audio in 258s
+Hosea 9: 17 verses, 203s of audio in 437s
+Hosea 10: 15 verses, 197s of audio in 411s
+Hosea 12: 15 verses, 137s of audio in 341s
+Hosea 14: 10 verses, 121s of audio in 273s
+Hosea 13: 15 verses, 150s of audio in 318s
+Joel 3: 5 verses, 55s of audio in 119s
+Joel 1: 20 verses, 218s of audio in 449s
+Amos 1: 15 verses, 176s of audio in 350s
+Joel 4: 21 verses, 224s of audio in 509s
+Amos 2: 16 verses, 169s of audio in 358s
+Joel 2: 27 verses, 344s of audio in 701s
+Amos 3: 15 verses, 162s of audio in 341s
+Amos 4: 13 verses, 177s of audio in 385s, no reading for 恉
+Amos 6: 14 verses, 146s of audio in 338s
+Amos 5: 27 verses, 273s of audio in 543s
+Amos 7: 17 verses, 190s of audio in 403s
+Amos 8: 14 verses, 159s of audio in 312s
+Amos 9: 15 verses, 196s of audio in 459s
+Jonah 2: 11 verses, 99s of audio in 223s
+Jonah 1: 16 verses, 190s of audio in 418s
+Obadiah 1: 21 verses, 239s of audio in 546s
+Jonah 3: 10 verses, 98s of audio in 241s
+Jonah 4: 11 verses, 124s of audio in 284s, no reading for 棵
+Micah 2: 13 verses, 158s of audio in 329s
+Micah 3: 12 verses, 144s of audio in 305s
+Micah 1: 16 verses, 215s of audio in 496s
+Micah 4: 14 verses, 189s of audio in 408s
+Micah 5: 14 verses, 130s of audio in 290s
+Micah 6: 16 verses, 169s of audio in 377s
+Nahum 1: 14 verses, 154s of audio in 323s
+Nahum 2: 14 verses, 172s of audio in 352s
+Micah 7: 20 verses, 234s of audio in 493s
+Nahum 3: 19 verses, 205s of audio in 461s, no reading for 癒
+Habakkuk 1: 17 verses, 169s of audio in 375s
+Habakkuk 3: 19 verses, 183s of audio in 365s
+Habakkuk 2: 20 verses, 228s of audio in 461s
+Zephaniah 1: 18 verses, 196s of audio in 442s
+Zephaniah 2: 15 verses, 197s of audio in 424s
+Haggai 1: 15 verses, 167s of audio in 363s
+Zephaniah 3: 20 verses, 265s of audio in 609s
+Zechariah 1: 17 verses, 210s of audio in 489s
+Zechariah 2: 17 verses, 179s of audio in 387s
+Zechariah 3: 10 verses, 122s of audio in 262s
+Haggai 2: 23 verses, 293s of audio in 627s
+Zechariah 5: 11 verses, 112s of audio in 247s
+Zechariah 4: 14 verses, 149s of audio in 320s, no reading for 棵
+Zechariah 6: 15 verses, 151s of audio in 347s
+Zechariah 7: 14 verses, 153s of audio in 342s
+Zechariah 10: 12 verses, 143s of audio in 322s
+Zechariah 9: 17 verses, 201s of audio in 441s
+Zechariah 11: 17 verses, 178s of audio in 383s
+Zechariah 8: 23 verses, 266s of audio in 623s
+Zechariah 13: 9 verses, 117s of audio in 261s
+Zechariah 12: 14 verses, 189s of audio in 380s
+Malachi 1: 14 verses, 203s of audio in 404s
+Zechariah 14: 21 verses, 247s of audio in 520s
+Malachi 2: 17 verses, 221s of audio in 452s
+Malachi 3: 24 verses, 322s of audio in 680s
+every Taiwanese chapter is recorded
+every Taiwanese chapter is recorded
+every Taiwanese chapter is recorded
+every Taiwanese chapter is recorded
+--- started by the dashboard 2026-12-05 16:21
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py:1355: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:35.)
+  return t.to(
+Trainable Parameters: 4.481M
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\df\io.py:9: UserWarning: `torchaudio.backend.common.AudioMetaData` has been moved to `torchaudio.AudioMetaData`. Please update the import path.
+  from torchaudio.backend.common import AudioMetaData
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py:1355: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:35.)
+  return t.to(
+Trainable Parameters: 4.481M
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\df\io.py:9: UserWarning: `torchaudio.backend.common.AudioMetaData` has been moved to `torchaudio.AudioMetaData`. Please update the import path.
+  from torchaudio.backend.common import AudioMetaData
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py:1355: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:35.)
+  return t.to(
+Trainable Parameters: 4.481M
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\df\io.py:9: UserWarning: `torchaudio.backend.common.AudioMetaData` has been moved to `torchaudio.AudioMetaData`. Please update the import path.
+  from torchaudio.backend.common import AudioMetaData
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\torch\nn\modules\module.py:1355: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:35.)
+  return t.to(
+Trainable Parameters: 4.481M
+D:\Home\4. AI\eBibleTranslation\sources\taiwanese-tts\.venv\lib\site-packages\df\io.py:9: UserWarning: `torchaudio.backend.common.AudioMetaData` has been moved to `torchaudio.AudioMetaData`. Please update the import path.
+  from torchaudio.backend.common import AudioMetaData
+Matthew 17: 26 verses, 270s of audio in 1224s
+Luke 19: 48 verses, 390s of audio in 1565s, no reading for 棵
+Mark 6: 56 verses, 511s of audio in 1862s
+John 14: 31 verses, 296s of audio in 664s
+Matthew 13: 58 verses, 501s of audio in 1994s
+Acts 3: 26 verses, 255s of audio in 574s
+Genesis 6: 22 verses, 219s of audio in 461s
+Genesis 48: 22 verses, 289s of audio in 628s
+Genesis 37: 36 verses, 362s of audio in 770s
+Exodus 3: 22 verses, 268s of audio in 595s
+Exodus 4: 31 verses, 321s of audio in 664s
+Numbers 17: 28 verses, 274s of audio in 654s
+Numbers 16: 35 verses, 357s of audio in 791s
+Numbers 20: 29 verses, 309s of audio in 713s
+Numbers 23: 30 verses, 332s of audio in 703s
+Deuteronomy 26: 19 verses, 237s of audio in 531s
+Joshua 7: 26 verses, 361s of audio in 790s
+Judges 7: 25 verses, 338s of audio in 698s, no reading for 舔
+1 Kings 14: 31 verses, 369s of audio in 770s, no reading for 棵
+1 Samuel 7: 17 verses, 224s of audio in 446s
+2 Chronicles 2: 17 verses, 246s of audio in 505s
+1 Chronicles 29: 30 verses, 391s of audio in 837s
+1 Chronicles 8: 40 verses, 285s of audio in 614s
+Nehemiah 5: 19 verses, 221s of audio in 483s
+1 Samuel 9: 27 verses, 365s of audio in 754s
+Jeremiah 25: 38 verses, 397s of audio in 851s
+Ezekiel 11: 25 verses, 271s of audio in 551s
+Ezekiel 29: 21 verses, 240s of audio in 490s
+Jeremiah 32: 44 verses, 529s of audio in 1140s, no reading for 嘅
+Matthew 9: 38 verses, 359s of audio in 728s
+1 Kings 2: 46 verses, 557s of audio in 1161s
+Matthew 18: 34 verses, 316s of audio in 670s
+Matthew 23: 38 verses, 359s of audio in 778s
+Mark 3: 35 verses, 285s of audio in 600s
+Matthew 25: 46 verses, 400s of audio in 893s
+1 Kings 13: 34 verses, 372s of audio in 805s
+Mark 7: 36 verses, 320s of audio in 671s
+Luke 3: 38 verses, 415s of audio in 957s
+Luke 7: 50 verses, 473s of audio in 992s
+Luke 20: 47 verses, 388s of audio in 862s
+Mark 14: 72 verses, 640s of audio in 1499s
+Luke 23: 55 verses, 477s of audio in 1109s
+Luke 22: 71 verses, 549s of audio in 1192s
+Luke 24: 53 verses, 426s of audio in 961s
+John 6: 71 verses, 619s of audio in 1365s
+Acts 15: 40 verses, 365s of audio in 813s
+Acts 9: 43 verses, 416s of audio in 882s
+John 8: 59 verses, 541s of audio in 1202s
+Romans 4: 25 verses, 240s of audio in 565s
+1 Timothy 2: 15 verses, 124s of audio in 263s
+Acts 16: 40 verses, 387s of audio in 838s
+Acts 17: 34 verses, 350s of audio in 830s
+Genesis 21: 34 verses, 340s of audio in 758s
+Genesis 42: 38 verses, 402s of audio in 863s
+Exodus 10: 29 verses, 363s of audio in 809s
+Genesis 27: 46 verses, 507s of audio in 1070s
+Exodus 30: 38 verses, 321s of audio in 747s
+Exodus 35: 35 verses, 315s of audio in 678s
+Leviticus 10: 20 verses, 251s of audio in 579s
+Leviticus 7: 38 verses, 335s of audio in 772s
+Numbers 18: 32 verses, 398s of audio in 913s
+Numbers 3: 51 verses, 462s of audio in 1092s
+Numbers 14: 45 verses, 454s of audio in 1058s
+Numbers 22: 41 verses, 444s of audio in 1099s
+Numbers 27: 23 verses, 217s of audio in 538s
+Numbers 32: 42 verses, 413s of audio in 954s
+Numbers 31: 54 verses, 458s of audio in 1036s
+Deuteronomy 6: 25 verses, 254s of audio in 579s
+Numbers 33: 56 verses, 405s of audio in 909s, no reading for 棵
+Deuteronomy 25: 19 verses, 195s of audio in 477s
+Joshua 1: 18 verses, 228s of audio in 501s
+Deuteronomy 14: 29 verses, 246s of audio in 570s
+Joshua 18: 28 verses, 291s of audio in 696s
+Judges 4: 24 verses, 301s of audio in 676s
+Judges 3: 31 verses, 354s of audio in 805s
+Joshua 19: 51 verses, 443s of audio in 988s
+Ruth 2: 23 verses, 293s of audio in 666s
+2 Samuel 13: 39 verses, 484s of audio in 1087s, no reading for 嚐
+2 Kings 15: 38 verses, 431s of audio in 961s
+2 Kings 9: 37 verses, 469s of audio in 1092s
+2 Kings 17: 41 verses, 486s of audio in 1162s
+2 Kings 22: 20 verses, 251s of audio in 535s
+2 Chronicles 31: 21 verses, 295s of audio in 653s
+Job 29: 25 verses, 160s of audio in 368s
+2 Chronicles 20: 37 verses, 485s of audio in 1098s
+2 Chronicles 35: 27 verses, 378s of audio in 845s
+2 Chronicles 34: 33 verses, 433s of audio in 1002s
+Psalms 90: 17 verses, 147s of audio in 334s
+Job 31: 40 verses, 268s of audio in 583s
+Isaiah 36: 22 verses, 251s of audio in 572s
+Isaiah 38: 22 verses, 240s of audio in 560s
+Isaiah 58: 14 verses, 202s of audio in 430s
+Isaiah 10: 34 verses, 370s of audio in 846s
+Ezekiel 27: 36 verses, 304s of audio in 583s
+Daniel 1: 21 verses, 234s of audio in 447s
+Ezekiel 34: 31 verses, 344s of audio in 688s
+every Taiwanese chapter is recorded
+every Taiwanese chapter is recorded
+every Taiwanese chapter is recorded
+every Taiwanese chapter is recorded

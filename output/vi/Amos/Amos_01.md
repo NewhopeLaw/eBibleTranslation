@@ -1,0 +1,11 @@
+# Amos 1
+
+¹ Nói của A-mốt, người vốn ở Nô-đim, là người được CHÚA phán về Y-sơ-ra-ên trong đời Ô-xia, vua Giu-đa, và đời Giê-rô-bô-am, con Giô-ách, vua Y-sơ-ra-ên, hai năm trước trận động đất. ² CHÚA phán: Từ Si-ôn sẽ vang tiếng kêu khóc, từ Giê-ru-sa-lem sẽ vang tiếng Ngài; các đồng cỏ của mục tử sẽ sầu thảm, đỉnh Cạt-mên sẽ khô héo. ³ CHÚA phán: Vì tội của Đa-mách, Ngài sẽ trừng phạt ba tội, đến bốn tội Ngài sẽ không bỏ qua: vì họ đã dùng sắt sắc xé nứt bụng những người mang thai ở Gia-lê. ⁴ Ta sẽ sai lửa vào nhà Ha-xa-ên, nuốt trọn đồn lũy của con Ha-đát. ⁵ Ta sẽ đập đổ các cột của Đa-mách, tiêu diệt những ai ở đồng bằng A-ven, xé nát giống nòi từ thành Ê-đen, và dân A-rập sẽ bị lưu đày, phán CHÚA. ⁶ CHÚA phán: Vì tội của Ga-xa, Ngài sẽ trừng phạt ba tội, đến bốn tội Ngài sẽ không bỏ qua: vì họ đã bắt người đi lưu đày tận Ê-đôm, để bán họ cho kẻ khác. ⁷ Ta sẽ sai lửa vào thành Ga-xa, nuốt trọn các đồn lũy của nó. ⁸ Ta sẽ tiêu diệt những ai ở A-xát, xé nát giống nòi ở A-x-khê-lôn, giơ tay đánh A-khê-rôn, và tàn dư dân Phi-li-tin sẽ bị diệt vong, phán CHÚA. ⁹ CHÚA phán: Vì tội của Ty-rơ, Ngài sẽ trừng phạt ba tội, đến bốn tội Ngài sẽ không bỏ qua: vì họ đã bắt người đi lưu đày tận Ê-đôm, mà không nhớ đến giao ước anh em. ¹⁰ Ta sẽ sai lửa vào thành Ty-rơ, nuốt trọn các đồn lũy của nó. ¹¹ CHÚA phán: Vì tội của Ê-đôm, Ngài sẽ trừng phạt ba tội, đến bốn tội Ngài sẽ không bỏ qua: vì họ đã dùng gươm đuổi giết anh em mình, vì lòng thương xót đã tàn nhẫn, và vì lòng oán thạnh đã giữ mãi. ¹² Ta sẽ sai lửa vào Thê-man, nuốt trọn đồn lũy của thành Bát-ra. ¹³ CHÚA phán: Vì tội của con cái A-môn, Ngài sẽ trừng phạt ba tội, đến bốn tội Ngài sẽ không bỏ qua: vì họ đã xé nứt bụng những người mang thai ở Gia-lê, để mở rộng lãnh thổ của họ. ¹⁴ Ta sẽ thắp lửa trên tường thành Ráp-ba, nuốt trọn đồn lũy của nó trong tiếng hò reo ngày giao chiến, trong cơn giông tố ngày tận cùng. ¹⁵ Vua của họ sẽ bị lưu đày, quan của họ cũng vậy, phán CHÚA.
+
+---
+
+Notes
+- v. 1: "Nô-đim" là địa danh, không có tên chuẩn trong tiếng Việt nên giữ nguyên theo cách phiên âm từ tiếng Hebrew.
+- v. 4: "Ha-xa-ên" và "Ha-đát" là tên riêng, dịch theo bảng tên đã cung cấp.
+- v. 12: "Bát-ra" là phiên âm của "Bצְרָֽה" theo bảng tên được cung cấp.
+- v. 14: "Ráp-ba" là phiên âm của "Rַבָּה" theo bảng tên được cung cấp.

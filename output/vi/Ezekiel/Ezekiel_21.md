@@ -1,0 +1,41 @@
+# Ezekiel 21
+
+¹ CHÚA phán cùng tôi như vầy: ² Hỡi con người, hãy quay mặt hướng về phương nam và hãy dò xét, hãy rao truyền lời tiên tri đến rừng sa mạc ở miền nam. ³ Và hãy nói với rừng sa mạc ở miền nam: “Hỡi rừng sa mạc, hãy nghe lời CHÚA phán như vầy: Này, Ta sẽ giáng lửa xuống ngươi, lửa sẽ thiêu rụi ngươi. Mọi cây tươi và mọi cây khô đều sẽ bị thiêu cháy. Lưỡi lửa sẽ không tắt, ngọn lửa sẽ không dập. Mọi mặt người sẽ bị thiêu đốt từ phía nam cho đến phía bắc.” ⁴ Mọi huyết nhục sẽ thấy rằng Ta là CHÚA. Ta sẽ thiêu đốt rừng ấy, lửa sẽ không dập. ⁵ Tôi thưa: “Lạy CHÚA Tối Cao, những người ấy nói với tôi: ‘Anh ấy chỉ là một tiên tri.’” ⁶ CHÚA phán cùng tôi như vầy: ⁷ Hỡi con người, hãy quay mặt hướng về Giê-ru-sa-lem và hãy dò xét, hãy rao truyền lời tiên tri đến đất Y-sơ-ra-ên. ⁸ Và hãy nói với đất Y-sơ-ra-ên: “Hỡi đất Y-sơ-ra-ên, CHÚA phán như vầy: Này, Ta đang đến với ngươi, và Ta sẽ rút kiếm ra khỏi vỏ của nó, sẽ chặt ngươi, sẽ tiêu diệt khỏi ngươi kẻ công chính và kẻ gian ác.” ⁹ Vì Ta sẽ chặt khỏi ngươi kẻ công chính và kẻ gian ác, nên lưỡi kiếm của Ta sẽ được rút khỏi vỏ của nó, và sẽ hướng về mọi huyết nhục, từ phương nam cho đến phương bắc. ¹⁰ Mọi huyết nhục sẽ nhận biết rằng Ta là CHÚA. Ta đã rút lưỡi kiếm ra khỏi vỏ của nó, và nó sẽ không quay lại nữa. ¹¹ Hỡi con người, hãy than thở trong đau đớn ở bên hông, hãy than khóc thống thiết trước mặt họ. ¹² Và khi họ nói với ngươi: “Tại sao ngươi lại than khóc?” thì hãy nói: “Vì tin tức đã đến, và lòng mọi người sẽ tan vỡ, bàn tay mọi người sẽ run rẩy, và tinh thần mọi người sẽ tan biến. Mọi đầu gối sẽ bủn rủn như nước. Này, tin tức đã đến, và sẽ xảy ra,” CHÚA Tối Cao phán. ¹³ CHÚA phán cùng tôi như vầy: ¹⁴ Hỡi con người, hãy tiên tri và hãy nói: “Chúa phán như vầy: Lưỡi kiếm, lưỡi kiếm đã được mài sắc và được đánh bóng!” ¹⁵ Để giết mổ, lưỡi kiếm đã được mài sắc, để khiến nó sáng lóa, lưỡi kiếm đã được đánh bóng, để quăng đi, hoặc làm cho bẻ gãy một cây sào. ¹⁶ CHÚA đã trao nó cho người cầm, đã mài sắc nó, lưỡi kiếm đã được đánh bóng để giao vào tay kẻ giết người. ¹⁷ Hãy kêu lớn và than khóc, hỡi con người, vì lưỡi kiếm này đã đâm vào dân Ta, đâm vào mọi thủ lãnh Y-sơ-ra-ên. Họ đã bị đâm gục, và dân Ta đã bị đâm bởi lưỡi kiếm này. Vì thế, hãy vỗ tay và kêu lên. ¹⁸ Phải chăng một đòn sẽ được ném, hay một sào sẽ không bị gãy? CHÚA Tối Cao phán. ¹⁹ Hỡi con người, hãy tiên tri, hãy vỗ tay hai tay, và lưỡi kiếm sẽ được đánh đôi. Lưỡi kiếm thứ ba sẽ là lưỡi kiếm gây thương tích; lưỡi kiếm thứ ba là lưỡi kiếm gây thương tích lớn, đâm xuyên mọi người. ²⁰ Để khiến tim tan vỡ và số lượng người bị ngã gục tăng lên, tôi sẽ đặt lưỡi kiếm hai nhánh, mỗi nhánh được mài sắc để giết người. ²¹ Hãy quay phải, hãy đặt mặt ngươi hướng về phía nào ngươi định đi. ²² Tôi cũng sẽ vỗ tay vào tay tôi, và sẽ trút cơn giận của tôi. Ta là CHÚA, Ta đã phán như vậy. ²³ CHÚA phán cùng tôi như vầy: ²⁴ Hỡi con người, hãy chuẩn bị cho ngươi hai con đường để lưỡi kiếm của vua Ba-by-lôn đi qua. Từ một xứ duy nhất, hai con đường sẽ đi ra. Tay sẽ mở đầu đường, và người mở đầu đường sẽ lập nên con đường đi cho lưỡi kiếm đến thành Rạt-bạt, đến các con trai A-môn, và đến Giu-đa, đến Giê-ru-sa-lem, giữa thành. ²⁵ Vì vua Ba-by-lôn đã đứng trước đường mòn chính, ở đầu hai con đường, để xem bói, để ném tên, để hỏi qua các tượng, và để xem qua lá gan. ²⁶ Ở phía tay phải của ông, có bói toán để Giê-ru-sa-lem bị đâm, để đặt dấu hiệu, để mở miệng kêu la, để nâng tiếng lớn tiếng, để đặt dấu hiệu trên cửa thành, để đổ đất đống và xây những công sự. ²⁷ Nhưng đối với họ, đó chỉ là một lời bói toán vô ích trong mắt họ, và những lời thề giả dối họ đã lập. Đó là người nhớ lại tội lỗi để bị bắt. ²⁸ Vì thế, CHÚA Tối Cao phán: Vì các ngươi đã nhớ lại tội lỗi các ngươi khi các ngươi phơi bày tội lỗi các ngươi, khiến tội lỗi các ngươi được bày tỏ trong mọi hành động của các ngươi, nên vì các ngươi đã nhớ lại tội lỗi, các ngươi sẽ bị bắt. ²⁹ Hỡi kẻ phạm tội, kẻ gian dối là thủ lãnh Y-sơ-ra-ên, người mà ngày tận cùng của tội lỗi đã đến, ³⁰ CHÚA Tối Cao phán như vầy: Hãy cởi mão triều và tháo vương miện, vì đó không còn là vương miện của ngươi. Ta đã hạ người cao cả, và Ta đã nâng người thấp kém. ³¹ CHÚA Tối Cao phán như vầy: Đây là công lý, là điều sai trái, và Ta sẽ trao nó cho người đó. ³² CHÚA Tối Cao phán như vầy: Đây là điều sai trái, là điều sai trái, là điều sai trái! Ta sẽ trao nó, và nó sẽ không được xem là công lý cho đến khi người đáng lẽ được nó đến, và Ta sẽ trao nó cho người ấy. ³³ Hỡi con người, hãy tiên tri và hãy nói: CHÚA Tối Cao phán như vầy: Đến với các con trai A-môn và đến với sự nhục nhã của họ, và hãy nói: “Lưỡi kiếm, lưỡi kiếm đã được mở để giết mổ, đã được mài sắc để gây ngỡ ngàng!” ³⁴ Những lời hứa của ngươi đều vô ích, những lời bói toán của ngươi đều dối trá, để ngươi bị giao cho cổ họng những kẻ phạm tội, những kẻ gian ác mà ngày tận cùng của tội lỗi đã đến. ³⁵ Hãy quay trở lại nơi ngươi được tạo ra, nơi ngươi đã được sinh ra. Tôi sẽ xét xử ngươi ở đó. ³⁶ Ta sẽ trút cơn giận của Ta trên ngươi, trong lửa của sự căm phẫn của Ta, Ta sẽ thổi lên ngươi, và Ta sẽ giao ngươi cho tay những người hung bạo, những người phá hủy. ³⁷ Ngươi sẽ trở thành thức ăn cho lửa, máu ngươi sẽ nằm giữa đất. Không ai sẽ nhớ đến ngươi, vì Ta là CHÚA, Ta đã phán như vậy.
+
+---
+
+Notes
+- v. 1: “danh YHWH (יהוה) -> CHÚA” (theo quy ước danh xưng cố định)
+- v. 2: “danh YHWH (יהוה) -> CHÚA” (theo quy ước danh xưng cố định)
+- v. 3: “danh YHWH (יהוה) -> CHÚA” (theo quy ước danh xưng cố định)
+- v. 4: “danh YHWH (יהוה) -> CHÚA” (theo quy ước danh xưng cố định)
+- v. 6: “danh YHWH (יהוה) -> CHÚA” (theo quy ước danh xưng cố định)
+- v. 7: “danh YHWH (יהוה) -> CHÚA” (theo quy ước danh xưng cố định)
+- v. 8: “danh YHWH (יהוה) -> CHÚA” (theo quy ước danh xưng cố định)
+- v. 9: “danh YHWH (יהוה) -> CHÚA” (theo quy ước danh xưng cố định)
+- v. 10: “danh YHWH (יהוה) -> CHÚA” (theo quy ước danh xưng cố định)
+- v. 11: “danh YHWH (יהוה) -> CHÚA” (theo quy ước danh xưng cố định)
+- v. 12: “danh YHWH (יהוה) -> CHÚA” (theo quy ước danh xưng cố định)
+- v. 13: “danh YHWH (יהוה) -> CHÚA” (theo quy ước danh xưng cố định)
+- v. 14: “danh YHWH (יהוה) -> CHÚA” (theo quy ước danh xưng cố định)
+- v. 15: “danh YHWH (יהוה) -> CHÚA” (theo quy ước danh xưng cố định)
+- v. 16: “danh YHWH (יהוה) -> CHÚA” (theo quy ước danh xưng cố định)
+- v. 17: “danh YHWH (יהוה) -> CHÚA” (theo quy ước danh xưng cố định)
+- v. 18: “danh YHWH (יהוה) -> CHÚA” (theo quy ước danh xưng cố định)
+- v. 19: “danh YHWH (יהוה) -> CHÚA” (theo quy ước danh xưng cố định)
+- v. 20: “danh YHWH (יהוה) -> CHÚA” (theo quy ước danh xưng cố định)
+- v. 21: “danh YHWH (יהוה) -> CHÚA” (theo quy ước danh xưng cố định)
+- v. 22: “danh YHWH (יהוה) -> CHÚA” (theo quy ước danh xưng cố định)
+- v. 23: “danh YHWH (יהוה) -> CHÚA” (theo quy ước danh xưng cố định)
+- v. 24: “danh YHWH (יהוה) -> CHÚA” (theo quy ước danh xưng cố định)
+- v. 25: “danh YHWH (יהוה) -> CHÚA” (theo quy ước danh xưng cố định)
+- v. 26: “danh YHWH (יהוה) -> CHÚA” (theo quy ước danh xưng cố định)
+- v. 28: “danh YHWH (יהוה) -> CHÚA” (theo quy ước danh xưng cố định)
+- v. 30: “danh YHWH (יהוה) -> CHÚA” (theo quy ước danh xưng cố định)
+- v. 31: “danh YHWH (יהוה) -> CHÚA” (theo quy ước danh xưng cố định)
+- v. 32: “danh YHWH (יהוה) -> CHÚA” (theo quy ước danh xưng cố định)
+- v. 33: “danh YHWH (יהוה) -> CHÚA” (theo quy ước danh xưng cố định)
+- v. 34: “danh YHWH (יהוה) -> CHÚA” (theo quy ước danh xưng cố định)
+- v. 35: “danh YHWH (יהוה) -> CHÚA” (theo quy ước danh xưng cố định)
+- v. 36: “danh YHWH (יהוה) -> CHÚA” (theo quy ước danh xưng cố định)
+- v. 37: “danh YHWH (יהוה) -> CHÚA” (theo quy ước danh xưng cố định)

@@ -1,0 +1,12 @@
+# Psalms 10
+
+¹ CHÚA ơi, vì sao Ngài đứng xa xăm? Vì sao Ngài thinh lặng giữa lúc khó khăn? ² Vì lòng kiêu ngạo của kẻ gian ác, người nghèo bị áp bức; họ đặt kế gian tà, và đã tính toán. ³ Vì gian ác cười nhạo khi theo đuổi điều mình muốn, người cậy mình mạnh mà chê bai CHÚA. ⁴ Kẻ gian ác đã kiêu ngạo, tim nóng bỏng, nghĩ rằng không có Đức Chúa Trời; mọi âm mưu của họ đều vô ích. ⁵ Họ đi theo những con đường sai quấy, mọi lúc đều cao ngạo; công lý của Ngài cao hơn họ, những kẻ chống đối Ngài sẽ bị Ngài đánh bại. ⁶ Họ nói trong lòng: "Chúng ta sẽ không bị lung lay; qua đời này đến đời khác, chúng ta sẽ không gặp điều gian ác." ⁷ Miệng họ đầy lời gian dối, lưỡi họ đầy sự độc ác và lừa lọc; họ âm mưu gây hại, và nói điều gian ác. ⁸ Chúng ngồi trong nơi ẩn náu, trong các phòng kín, giết người vô tội; mắt chúng luôn tìm kiếm kẻ yếu đuối để cướp bóc. ⁹ Chúng ẩn mình như sư tử trong hang, như sư tử săn mồi trong bụi rậm; chúng cướp lấy người nghèo, bắt người yếu đuối vào bẫy. ¹⁰ Chúng vung lưỡi như dây cung, bắn tên đi, và những mũi tên ấy làm cho người nghèo bị thương. ¹¹ Chúng nói trong lòng: "CHÚA sẽ không nhớ đến điều này; Ngài đã quay mặt đi, Ngài sẽ không bao giờ nhìn lại." ¹² CHÚA ơi, xin đứng dậy, hỡi Đức Chúa Trời, hãy giơ tay lên, xin đừng quên những người yếu đuối. ¹³ Tại sao gian ác lại chê bai Đức Chúa Trời? Chúng nghĩ trong lòng rằng Ngài sẽ không tìm kiếm. ¹⁴ CHÚA ơi, Ngài đã thấy điều gian ác, sự khó khăn và sự nhục nhã của tôi; xin nhìn đến tôi, hãy để tôi trông cậy vào tay Ngài. ¹⁵ Hãy đập tan bàn tay của kẻ gian ác và độc ác; hãy tìm kiếm tội lỗi của chúng, nhưng sẽ không tìm thấy. ¹⁶ CHÚA là Vua, ngự trị đời đời và muôn đời; các dân tộc sẽ bị xóa sổ khỏi đất nước của họ. ¹⁷ CHÚA ơi, Ngài đã nghe tiếng kêu của người nghèo; Ngài sẽ cân nhắc tâm ý của họ, Ngài sẽ lắng tai nghe. ¹⁸ CHÚA sẽ xét xử người trẻ và người yếu đuối; người gian ác sẽ không còn tồn tại trên mặt đất nữa.
+
+---
+
+Notes
+- v. 1: Câu hỏi "vì sao" thể hiện nỗi thốt lòng của tác giả, không phải là câu hỏi thông thường.
+- v. 5: "Mọi lúc đều cao ngạo" dịch theo nghĩa "mishpat" là công lý, và "marom" là cao hơn, để truyền đạt sự vượt trội của công lý của Chúa.
+- v. 13: "Tại sao" dịch từ "lama", mở đầu câu hỏi đầy cảm xúc.
+- v. 14: "Cái nhục" dịch từ "cha'as" có thể mang nghĩa "vết nhục", "cái khó khăn", hoặc "đau đớn".
+- v. 15: "Tìm kiếm tội lỗi" dịch từ "tirdosh" thể hiện hành động tìm kiếm tội lỗi để trừng phạt.

@@ -1,0 +1,12 @@
+# Zechariah 10
+
+¹ Hãy cầu xin mưa từ CHÚA vào đúng mùa gặt, CHÚA sẽ làm sinh ra những đám mây và ban mưa rào cho họ, từng người một, cỏ xanh trên đồng. ² Vì các thầy đố đã nói dối, các tiên tri đã thấy những điềm giả dối, những giấc mộng vô ích, chúng nói những lời rỗng tuếch để an ủi. Vì thế, chúng như đàn chiên bị phân tán, vì không có người chăn dắt. ³ Trên những mục tử, cơn giận của Ta đã bùng lên, và trên những người giữ súc vật, Ta sẽ đòi hỏi. Vì CHÚA các đạo binh sẽ chăm sóc đoàn chiên của Ngài, nhà Giu-đa, và sẽ đặt họ như ngựa chiến của Ngài trong trận chiến. ⁴ Từ đó, nền móng được dựng nên, từ đó, đinh đóng vào, từ đó, cung tên chiến trận, từ đó, mọi người dạn dĩ sẽ đi ra cùng nhau. ⁵ Và chúng sẽ như những người chiến sĩ bước đi trên bùn trong các con đường trận mạc, và sẽ chiến đấu, vì CHÚA ở cùng họ, và những người cỡi ngựa sẽ bị đánh bại. ⁶ Ta sẽ làm cho nhà Giu-đa hùng mạnh, và sẽ cứu nhà Giô-sép. Ta sẽ cho họ nơi an cư, vì Ta đã yêu thương họ, và họ sẽ trở nên như những người không hề bị bỏ rơi; vì Ta là CHÚA, là Đức Chúa Trời của họ, và Ta sẽ lắng nghe họ. ⁷ Và họ sẽ hùng mạnh như những người chiến sĩ của Ê-phra-im, lòng họ sẽ vui sướng như rượu; những người con của họ sẽ thấy và vui mừng, lòng họ sẽ vui vẻ vì CHÚA. ⁸ Ta sẽ tỏ dấu hiệu cho họ và sẽ quy tụ họ, vì Ta sẽ cứu rỗi họ; họ sẽ nhân lên như trước đây. ⁹ Ta sẽ gieo họ giữa các dân tộc, và những người xa xôi sẽ nhớ đến Ta, họ sẽ nuôi dạy con cháu họ và trở lại. ¹⁰ Ta sẽ đưa họ trở lại từ xứ Ê-díp-tô, và từ A-si-ri Ta sẽ quy tụ họ; Ta sẽ dẫn họ đến xứ Giép-lai và Li-ban, và sẽ không còn ai bị bỏ sót. ¹¹ Họ sẽ qua biển sâu, và sẽ đập sóng biển, và mọi nơi hầm hố của sông sẽ trở nên khô cạn; vinh quang của A-si-ri sẽ bị hạ xuống, và gậy quyền lực của Ê-díp-tô sẽ bị gạt bỏ. ¹² Ta sẽ làm cho họ hùng mạnh trong CHÚA Đức Chúa Trời của họ, và họ sẽ tự hào trong tên của Ngài, CHÚA phán vậy.
+
+---
+
+Notes
+- v. 1: "Mưa vào đúng mùa gặt" là cách hiểu theo văn mạch "malqosh", thường chỉ mùa mưa đầu mùa, nhưng ở đây được diễn giải theo nghĩa ẩn dụ cho sự chăm sóc của CHÚA.
+- v. 2: "Giáo sĩ" và "tiên tri" được dịch từ "tirpim" và "qosim", hai từ này có thể đề cập đến các chức sắc tôn giáo hoặc người hành nghề tiên tri.
+- v. 3: "Mục tử" và "người giữ súc vật" có thể chỉ những người lãnh đạo dân, nhưng không nhất thiết là mục tử thật sự.
+- v. 6: "Ta sẽ cứu nhà Giô-sép" – dùng tên Giô-sép để chỉ cả chi phái Ê-phra-im, vốn là con của Giô-sép.
+- v. 11: "Sóng biển" và "hầm hố của sông" được dịch theo nghĩa ẩn dụ cho khó khăn và cản trở.

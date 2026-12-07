@@ -1,0 +1,11 @@
+# Psalms 86
+
+¹ Đa-vít dâng lời cầu nguyện: CHÚA ơi, xin ngã tai xuống, hãy đáp lại tôi, vì tôi là kẻ nghèo hèn và cơ hàn. ² Xin giữ gìn mạng tôi, vì tôi là người ngay thẳng. Hỡi Đức Chúa Trời, xin cứu tôi, người tôi nương nhờ vào Ngài. ³ CHÚA ơi, xin thương xót tôi, vì tôi kêu cầu Ngài từng ngày. ⁴ Xin làm cho lòng tôi được vui sướng, vì tôi đã dâng lên Ngài chính mạng sống tôi, hỡi CHÚA. ⁵ Vì chính Ngài là CHÚA, tốt lành và tha thứ, Ngài đầy dẫy tình yêu thương dành cho những ai kêu cầu Ngài. ⁶ CHÚA ơi, xin lắng nghe lời cầu nguyện của tôi, hãy chú ý đến tiếng van xin của tôi. ⁷ Trong ngày tôi gặp khó khăn, tôi sẽ kêu cầu Ngài, vì Ngài sẽ đáp lại tôi. ⁸ Không có ai bằng Ngài giữa các thần linh, hỡi CHÚA, và không có ai làm được những việc như Ngài. ⁹ Mọi dân tộc mà Ngài đã dựng nên sẽ đến và sấp mình thờ lạy trước mặt Ngài, CHÚA ơi, và tôn vinh danh Ngài. ¹⁰ Vì Ngài là Đấng vĩ đại, làm nên những điều kỳ diệu. Ngài là Đức Chúa Trời, là Đấng duy nhất lớn lao. ¹¹ CHÚA ơi, hãy dạy tôi đường lối Ngài, tôi sẽ đi theo chân lý của Ngài. Xin khiến lòng tôi một lòng kính sợ danh Ngài. ¹² Tôi sẽ tạ ơn Ngài, hỡi CHÚA là Đức Chúa Trời của tôi, bằng toàn tâm tôi, và tôi sẽ tôn vinh danh Ngài đời đời. ¹³ Vì tình yêu thương Ngài dành cho tôi là lớn lao, Ngài đã cứu mạng tôi khỏi nơi âm phủ sâu thẳm. ¹⁴ Đức Chúa Trời ơi, những kẻ gian ác nổi dậy chống tôi, và bọn hung tàn tìm mạng tôi, nhưng chúng chẳng đặt Ngài ra làm gì. ¹⁵ Còn Ngài, hỡi CHÚA là Đức Chúa Trời, là Đấng nhân hậu và giàu lòng thương xót, chậm giận và đầy dẫy tình yêu thương thật. ¹⁶ Xin nhìn đến tôi và thương xót tôi. Xin ban sức mạnh của Ngài cho tôi, kẻ tôi tớ Ngài, và cứu tôi, con cái của tôi tớ Ngài. ¹⁷ Xin làm một dấu hiệu tốt lành với tôi, để những kẻ ghét tôi thấy và xấu hổ, vì chính Ngài là CHÚA đã giúp đỡ và an ủi tôi.
+
+---
+
+Notes
+- v. 1: "תְּפִלָּה לְדָוִד" được dịch là "Đa-vít dâng lời cầu nguyện" theo văn mạch.
+- v. 4: "נַפְשִׁי" được dịch là "chính mạng sống tôi" để phản ánh ý nghĩa của "nephesh" trong ngữ cảnh dâng lên.
+- v. 10: "לְבַדֶּךָ" được dịch là "là Đấng duy nhất lớn lao" để truyền tải ý nghĩa độc đáo của Ngài.
+- v. 15: "אֵל־רַחוּם וְחַנּוּן" được dịch là "Đấng nhân hậu và giàu lòng thương xót" theo thông tục trong Kinh Thánh tiếng Việt.

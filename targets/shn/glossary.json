@@ -1,5 +1,36 @@
 {
-  "_comment": "Key Hebrew/Aramaic/Greek terms with their fixed Shan renderings, injected into every prompt. Empty on purpose: no Shan Bible is to hand to take them from (Cushing's of 1892 is not digitised, the modern ones are not ours to copy), and a rendering guessed here would be fixed into every chapter. To be filled from a Shan reader or a Shan Bible before anything past the trial is written.",
-  "hebrew": {},
-  "greek": {}
+  "_comment": "Key Hebrew/Aramaic/Greek terms with their fixed Shan renderings, injected into every prompt. No Shan Bible was to hand to take them from (Cushing's of 1892 is not digitised, the modern ones are not ours to copy), and for the trial this was left empty. It was filled on 2026-11-22, when the whole Bible was given to agents in a Claude Code session, because many agents writing at once and each choosing its own word for the LORD is worse than one guess kept throughout: one guess can be put right everywhere with a single replacement. They are Claude's choices, not a Shan church's, and a Shan reader is to correct them.",
+  "hebrew": {
+    "יהוה (YHWH)": "ၸဝ်ႈၽြႃး",
+    "אֱלֹהִים (Elohim, as God's title)": "ၽြႃးပဵၼ်ၸဝ်ႈ",
+    "יהוה אֱלֹהִים (YHWH Elohim)": "ၸဝ်ႈၽြႃး ၽြႃးပဵၼ်ၸဝ်ႈ",
+    "אֲדֹנָי יהוה (Adonai YHWH)": "ၸဝ်ႈၼၢႆး ၸဝ်ႈၽြႃး",
+    "אֲדֹנָי (Adonai, of God)": "ၸဝ်ႈၼၢႆး",
+    "יהוה צְבָאוֹת (YHWH of hosts)": "ၸဝ်ႈၽြႃး ၸဝ်ႈတပ်ႉသိုၵ်းၾႃႉ",
+    "מָשִׁיחַ (anointed one)": "ၽူႈထုၵ်ႇလူဝ်းၼမ်ႉမၼ်း",
+    "רוּחַ (spirit, of God)": "ဝိၺၢၼ်",
+    "בְּרִית (covenant)": "ၵႂၢမ်းမၢႆမီႈ",
+    "תּוֹרָה (torah, law)": "ပၵ်းပိူင်",
+    "כֹּהֵן (priest)": "ၽူႈပူၸႃး",
+    "נָבִיא (prophet)": "ၽူႈလၢတ်ႈတၢင်ၽြႃး",
+    "שְׁאוֹל (Sheol)": "မိူင်းၽီတၢႆ",
+    "סֶלָה (selah)": "သေႇလႃႇ"
+  },
+  "greek": {
+    "θεός (God)": "ၽြႃးပဵၼ်ၸဝ်ႈ",
+    "κύριος (Lord, of God or citing a YHWH text)": "ၸဝ်ႈၽြႃး",
+    "κύριος (Lord, of Jesus)": "ၸဝ်ႈၼၢႆး",
+    "Ἰησοῦς (Jesus)": "ယေႇသူႉ",
+    "Χριστός (as a name)": "ၶရိတ်ႉ",
+    "Χριστός (as a title, the Messiah)": "မေႇသိယႃႇ",
+    "πνεῦμα ἅγιον (Holy Spirit)": "ဝိၺၢၼ်သၢင်ႇထုၵ်ႇ",
+    "εὐαγγέλιον (gospel)": "ၶၢဝ်ႇလီ",
+    "βασιλεία τοῦ θεοῦ (kingdom of God)": "မိူင်းၽြႃးပဵၼ်ၸဝ်ႈ",
+    "διαθήκη (covenant)": "ၵႂၢမ်းမၢႆမီႈ",
+    "νόμος (law)": "ပၵ်းပိူင်",
+    "προφήτης (prophet)": "ၽူႈလၢတ်ႈတၢင်ၽြႃး",
+    "ἱερεύς (priest)": "ၽူႈပူၸႃး",
+    "ᾅδης (Hades)": "မိူင်းၽီတၢႆ",
+    "ἀμήν (amen)": "ဢႃႇမဵၼ်ႇ"
+  }
 }

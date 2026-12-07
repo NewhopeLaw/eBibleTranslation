@@ -1,0 +1,10 @@
+# Psalms 17
+
+¹ Lời nguyện của Đa-vít. Hỡi CHÚA, xin nghe lời tôi, xin tỏ sự công chính của tôi ra, xin lắng nghe lời cầu nguyện của tôi; xin đừng vờ như không nghe những lời giả dối. ² Sự xét đoán của tôi sẽ được tỏ ra trước mặt Ngài, mắt Ngài sẽ thấy điều ngay thẳng. ³ Ngài đã dò xét lòng tôi, đã xét tra tôi trong đêm; Ngài thử tôi như lửa, nhưng không tìm được sự gian ác trong tôi, không có điều sai quấy nơi miệng tôi. ⁴ Tôi đã tránh khỏi những việc người ta thường làm, tôi đã giữ lời Ngài dạy, không đi theo con đường gian ác. ⁵ Ngài đã đặt các bước tôi vững vàng trên các đường Ngài đi, vì vậy tôi không bị trượt ngã. ⁶ Tôi đã kêu cầu Ngài, vì Ngài đã đáp lại tôi, hỡi Đức Chúa Trời! Ngài đã ngửa tai nghe lời tôi, xin lắng nghe lời tôi nói. ⁷ Xin tỏ rõ sự yêu thương thành tín của Ngài, hỡi Đấng cứu giúp những người trông cậy vào Ngài, cứu họ khỏi những kẻ chống nghịch ở tay hữu Ngài. ⁸ Xin gìn giữ tôi như một đứa con trai được nuông chiều, che chở tôi dưới bóng cánh Ngài. ⁹ Xin cứu tôi khỏi những kẻ gian ác, những kẻ hành hạ tôi, những kẻ thù của tôi đang vây quanh tôi. ¹⁰ Miệng họ đầy sự gian ác, miệng họ nói lời kiêu ngạo. ¹¹ Bây giờ họ vây quanh tôi, mắt họ nhìn tìm cách hại tôi trên đất. ¹² Họ giống như sư tử đang rình bắt con mồi, như báo gấm núp trong bóng tối. ¹³ Hỡi CHÚA, xin đứng dậy, Ngài hãy tấn công, xin quở phạt họ, xin dùng gươm Ngài cứu linh hồn tôi khỏi kẻ gian ác. ¹⁴ Hỡi CHÚA, xin dùng tay Ngài trừng phạt những kẻ thù của Ngài, xin tống chúng ra khỏi đất, chia phần chúng cho kẻ sống; xin để của cải ẩn giấu của Ngài làm đầy bụng chúng, chúng sẽ được no nê và để lại phần dư cho con cái chúng. ¹⁵ Còn tôi, tôi sẽ được thấy sự công chính của Ngài, tôi sẽ no nê khi được nhìn thấy vinh quang Ngài.
+
+---
+
+Notes
+- v. 1: "לְדָוִד" được dịch là "của Đa-vít" theo thể loại thơ nguyện cầu mang tên thánh.
+- v. 13: "חַרְבֶּךָ" là "gươm Ngài", không dịch theo cách thường thấy là "lưỡi gươm" để giữ tính mạch lạc của lời kêu cứu.
+- v. 14: "מִמְתִים מֵחֶלֶד" được hiểu theo nghĩa "những kẻ chết đi rồi sẽ không còn", dịch là "những kẻ chết đi rồi sẽ không còn" để truyền đạt ý nghĩa rõ ràng.

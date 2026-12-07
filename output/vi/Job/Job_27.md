@@ -1,0 +1,12 @@
+# Job 27
+
+¹ Gióp tiếp tục nói và đáp rằng: ² CHÚA Toàn năng đã phán xét tôi công minh, và Đấng Toàn năng đã làm tôi đau khổ. ³ Vì mạng sống tôi vẫn còn trong tôi, và thần linh của Đức Chúa Trời vẫn ở trong mũi tôi. ⁴ Nếu miệng tôi nói điều gian ác, hoặc lưỡi tôi nói đến điều phạm pháp— ⁵ thì tôi xin lên án mình! Tôi sẽ không để sự vô tội của tôi tan biến khỏi tôi cho đến chết. ⁶ Tôi đứng vững trong sự công chính của tôi, và tôi sẽ không lùi bước. Vì tôi không biết điều gì sai trái trong lòng tôi. ⁷ Nhưng nếu kẻ thù tôi giống như kẻ gian ác, và nếu những người muốn hại tôi giống như những kẻ phạm tội— ⁸ thì điều gì có thể là hy vọng cho kẻ gian ác, khi mà chính Đức Chúa Trời hủy diệt nó? ⁹ Đức Chúa Trời có nghe tiếng kêu cứu của hắn chăng? Khi tai nạn đến, có ai giúp đỡ hắn chăng? ¹⁰ Có ai dám can đảm trước mặt Ngài? Có ai được Ngài nghe tiếng cầu xin chăng? ¹¹ Tôi sẽ chỉ cho các ngươi điều đã được tay Đức Chúa Trời bày tỏ, điều mà chính Đấng Toàn năng đã dạy tôi, tôi sẽ không giấu diếm. ¹² Các ngươi hãy xem kỹ đi, vì điều gì các ngươi làm là vô ích và điên rồ. ¹³ Phần chia của người gian ác là với Đức Chúa Trời, và kẻ hung ác sẽ nhận lấy phần của Đấng Toàn năng. ¹⁴ Nếu kẻ ác sinh ra nhiều con trai, thì chúng sẽ bị giết; nếu con cháu hắn đông đúc, thì chúng sẽ không được no đủ. ¹⁵ Những người thừa kế hắn sẽ bị chôn trong mộ, và những người góa của hắn sẽ không được ai thương xót. ¹⁶ Nếu hắn tích trữ bạc như bùn, và dự trữ vàng như đất, ¹⁷ thì người công chính sẽ mặc lấy, và người ngay lành sẽ chia lấy. ¹⁸ Hắn xây nhà như một ngôi nhà tạm, và như một cái lều, hắn dựng nên nơi ở. ¹⁹ Hắn ngủ một giấc giàu có, nhưng sẽ không tỉnh dậy. Mắt hắn mở ra, nhưng sẽ không còn thấy gì nữa. ²⁰ Sóng dữ sẽ xô hắn đi như nước; đêm đến, bão tố sẽ cuốn hắn đi. ²¹ Ánh sáng buổi sáng sẽ nâng hắn lên, và gió sẽ hất hắn khỏi nơi ở. ²² Ngài sẽ ném hắn và sẽ không thương xót; từ tay Ngài, hắn sẽ phải trốn chạy. ²³ Ngài sẽ giáng tay xuống đầu hắn và sẽ xô hắn khỏi nơi ở hắn.
+
+---
+
+Notes
+- v. 2: "CHÚA Toàn năng" – dùng "Toàn" như tên rút gọn của "Toàn năng", theo tên đã cung cấp.
+- v. 10: "Đức Chúa Trời" – dùng để dịch "Elohim", phù hợp với văn mạch nơi Gióp đang nói về sự không thể cứu rỗi kẻ gian ác.
+- v. 11: "Đấng Toàn năng" – dịch "Shaddai", theo tên rút gọn đã cung cấp.
+- v. 13: "kẻ hung ác" – dịch "eretz" như "hung ác", theo ngữ cảnh.
+- v. 23: "xô hắn khỏi nơi ở hắn" – dịch "yishpok aleimo capeimo" theo hình ảnh của tay giáng xuống và xô đi.

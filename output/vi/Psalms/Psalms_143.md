@@ -1,0 +1,8 @@
+# Psalms 143
+
+¹ Đa-vít hát thơ. CHÚA ơi, xin hãy lắng nghe lời cầu nguyện của tôi, xin hãy nghe tiếng tôi van nài. CHÚA ơi, xin đáp lại tôi theo sự trung thành của Ngài, theo sự công chính của Ngài. ² Và xin đừng xét xử tôi theo luật pháp, vì không một người nào đứng vững trước mặt Ngài. ³ Vì kẻ thù đã rượt đuổi linh hồn tôi, khiến tôi suýt ngã xuống đất; Ngài đã đặt tôi vào nơi tối tăm như người chết vĩnh viễn. ⁴ Linh hồn tôi bị bao phủ trong u sầu, lòng tôi trong tôi đã lặng thinh. ⁵ Tôi nhớ lại những ngày xưa cũ, tôi suy gẫm mọi việc của Ngài, tôi suy tư về các công việc do tay Ngài làm. ⁶ Tôi giang tay ra hướng Ngài, linh hồn tôi như đất khát khô khát khao được Ngài. Hãy ẩn giấu. ⁷ CHÚA ơi, xin mau đáp lại tôi, vì linh hồn tôi gần kiệt sức rồi. Xin đừng che mặt Ngài khỏi tôi, kẻo tôi sẽ giống như những kẻ đi xuống huyệt mồ. ⁸ Xin ban cho tôi tình yêu thành tín của Ngài vào buổi sáng, vì tôi đã tin cậy nơi Ngài. Xin chỉ cho tôi con đường tôi phải đi, vì tôi đã trao linh hồn tôi cho Ngài. ⁹ CHÚA ơi, xin giải cứu tôi khỏi kẻ thù, vì tôi đã nương náu nơi Ngài. ¹⁰ Xin dạy tôi làm theo ý muốn của Ngài, vì Ngài là Đức Chúa Trời của tôi. Linh Ngài tốt lành sẽ dẫn dắt tôi trên đường bằng phẳng. ¹¹ Vì danh Ngài, CHÚA ơi, xin cho tôi sống theo sự công chính của Ngài, xin cứu linh hồn tôi khỏi cảnh đau đớn. ¹² Và nhờ tình yêu thành tín của Ngài, xin tiêu diệt kẻ thù của tôi, xin hủy diệt mọi kẻ bức hại linh hồn tôi, vì tôi là tôi tớ Ngài.
+
+---
+
+Notes
+- v. 6: “סֶֽלָה” được dịch là “Hãy ẩn giấu” theo cách hiểu phổ biến trong văn học thánh vịnh, dù từ này có thể mang nhiều nghĩa khác như “ngừng lại” hoặc “nhấn mạnh”. Việc dịch theo hướng “ẩn giấu” phù hợp với mạch cảm xúc của vịnh và cách dùng như trong Sáng thế 19:30.

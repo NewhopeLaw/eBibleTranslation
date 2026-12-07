@@ -85,6 +85,53 @@ PLANS = {
             "own": ("ၵ-ႊ", "Shan"),
             "foreign": ("ကခစဆညနဖဟအ", "Burmese"),
             "script": (0x1000, 0x109F)},
+    # Lao and Khmer. Each has Bibles in print and none that may be had as
+    # text: eBible.org carries no Lao at all, and its two Khmer Bibles (1954
+    # and 2005) are the Bible Society in Cambodia's and not for download. So
+    # they are read as Shan is, by the way back into English, with the same
+    # caution. Lao's risk is Thai: the two are close, a model has read far
+    # more Thai, and Lao has its own block, so a verse with a Thai letter in
+    # it has slipped. Khmer has no such neighbour and only its script is counted.
+    "lo": {"models": ["qwen3:32b", "qwen3.5:35b-a3b"],
+           "chapters": ["Gen.1", "Ruth.1", "Ps.23", "John.1"],
+           "references": [],
+           "nllb": "lao_Laoo",
+           "madlad": "lo",
+           "back": "lao_Laoo",
+           "own": ("ກ-ໟ", "Lao"),
+           "foreign": ("ก-๛", "Thai"),
+           "script": (0x0E80, 0x0EFF)},
+    "km": {"models": ["qwen3:32b", "qwen3.5:35b-a3b"],
+           "chapters": ["Gen.1", "Ruth.1", "Ps.23", "John.1"],
+           "references": [],
+           "nllb": "khm_Khmr",
+           "madlad": "km",
+           "back": "khm_Khmr",
+           "own": ("ក-៹", "Khmer"),
+           "script": (0x1780, 0x17FF)},
+    # Indonesian and Malay. Nobody doubts the chat models write them; what a
+    # trial has to find out is whether they keep the two apart. They are one
+    # language written two ways, and a model asked for Malay slides into the
+    # Indonesian it has read far more of: karena for kerana, bahwa for bahawa,
+    # surga for syurga. So each is counted for the other's spellings, verse by
+    # verse - a short list of words that are spelt one way on each side and
+    # mean the same, not a dictionary. No published Bible is in sources/ for
+    # either, so the meaning is read the way Shan's is, by the way back into
+    # English, with the same caution: it flatters NLLB's own chapters.
+    "id": {"models": ["qwen3:32b", "qwen3.5:35b-a3b"],
+           "chapters": ["Gen.1", "Ruth.1", "Ps.23", "John.1"],
+           "references": [],
+           "nllb": "ind_Latn",
+           "back": "ind_Latn",
+           "other": ("kerana bahawa syurga wang mahu beza kurnia", "Malay"),
+           "script": (0x41, 0x24F)},
+    "ms": {"models": ["qwen3:32b", "qwen3.5:35b-a3b"],
+           "chapters": ["Gen.1", "Ruth.1", "Ps.23", "John.1"],
+           "references": [],
+           "nllb": "zsm_Latn",
+           "back": "zsm_Latn",
+           "other": ("karena bahwa yaitu surga sorga uang mau bisa beda karunia arti coba istri", "Indonesian"),
+           "script": (0x41, 0x24F)},
 }
 NLLB_DIR = ROOT / "models" / "nllb-200-distilled-1.3B"
 MADLAD = "google/madlad400-3b-mt"      # from the Hugging Face cache, where train_karen.py left it
@@ -276,6 +323,7 @@ def score(lang):
     chrf = chrf_scorer()
     own = re.compile(f"[{plan['own'][0]}]") if plan.get("own") else None
     foreign = re.compile(f"[{plan['foreign'][0]}]") if plan.get("foreign") else None
+    other = re.compile(r"\b(" + "|".join(plan["other"][0].split()) + r")\b", re.I) if plan.get("other") else None
     rows = []
     # Each reference Bible is also scored as if it were a candidate, against
     # the others: what two human translations score against each other is the
@@ -325,6 +373,8 @@ def score(lang):
                 "back": back,
                 "own": sum(1 for t in vv.values() if own.search(t)) if own else None,
                 "foreign": sum(1 for t in vv.values() if foreign.search(t)) if foreign else None,
+                "other": sum(1 for t in vv.values() if other.search(t)) if other else None,
+                "others": sorted({m.lower() for t in vv.values() for m in other.findall(t)}) if other else [],
                 "zawgyi": sum(1 for t in vv.values() if ZAWGYI.search(t)),
                 "spoken": sum(t.count(w) for t in vv.values() for w in SPOKEN)})
     return rows, list(refs), chrf is not None
@@ -360,6 +410,9 @@ def report(lang):
         cols.append((f"verses with {plan['own'][1]} letters", lambda r: r["own"]))
     if plan.get("foreign"):
         cols.append((f"verses with {plan['foreign'][1]} letters", lambda r: r["foreign"]))
+    if plan.get("other"):
+        cols.append((f"verses with {plan['other'][1]} spellings",
+                     lambda r: f"{r['other']}" + (f" ({', '.join(r['others'])})" if r["others"] else "")))
     if plan.get("burmese"):
         cols += [("Zawgyi verses", lambda r: r["zawgyi"]), ("spoken-register words", lambda r: r["spoken"])]
     lines += ["| model | chapter | verses | " + " | ".join(h for h, _ in cols) + " |",

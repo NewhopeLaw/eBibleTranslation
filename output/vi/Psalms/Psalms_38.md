@@ -1,0 +1,11 @@
+# Psalms 38
+
+¹ Đạo ca của Đa-vít để nhớ lại. ² CHÚA ơi, xin đừng trách phạt tôi bằng cơn giận, và đừng trừng phạt tôi bằng cơn thịnh nộ. ³ Vì tên lửa Ngài đã xuyên thấu tôi, và tay Ngài đã đè nặng lên tôi. ⁴ Trên thân thể tôi chẳng còn chút lành lặn nào vì cơn giận của Ngài; trên xương tôi chẳng còn chút bình an nào vì tội lỗi tôi. ⁵ Vì tội lỗi tôi đã vươn cao hơn đầu tôi, tựa gánh nặng nặng trịch đè nặng tôi. ⁶ Bạn bè tôi đã xa lánh tôi, vì sự dại dột của tôi, chúng đã quay lưng. ⁷ Tôi đã mệt mỏi, tôi đã suy sụp đến cùng, cả ngày tôi đi rong rêu buồn phiền. ⁸ Vì lòng tôi đã đầy dẫy những lời chế nhạo, và trên thân thể tôi chẳng còn chút lành lặn nào. ⁹ Tôi đã sầu khổ và bị sỉ nhục đến cùng, tôi đã kêu khóc vì nỗi khổ đau trong tim tôi. ¹⁰ Chúa ơi, trước mặt Ngài, mọi khao khát của tôi dâng lên, và tiếng than thở của tôi không giấu kín khỏi Ngài. ¹¹ Lòng tôi đã xao lãng, sức mạnh của tôi đã bỏ rơi tôi; ánh sáng của đôi mắt tôi cũng đã không còn ở cùng tôi. ¹² Những người bạn thân và những người hàng xóm của tôi, vốn ở gần tôi, nay đứng xa xa lại, và những người thân thiết nay cũng đứng từ xa. ¹³ Những kẻ tìm mạng tôi đã lên kế hoạch; những kẻ tìm hại tôi nói những lời giả dối, cả ngày chúng mưu mô. ¹⁴ Tôi thì như người điếc không nghe, như người câm không mở miệng. ¹⁵ Tôi giống như người không nghe được, không có lời trách móc nào ở trong miệng. ¹⁶ CHÚA ơi, tôi đã trông cậy vào Ngài. Lạy Chúa, Đức Chúa Trời của tôi, xin Ngài đáp lại. ¹⁷ Vì tôi nghĩ rằng, kẻ thù tôi sẽ vui mừng khi tôi sa ngã, và khi tôi vấp ngã, chúng sẽ vui mừng. ¹⁸ Tôi thì như người bị đánh đòn, và nỗi đau của tôi luôn luôn ở trước mắt tôi. ¹⁹ Vì tôi sẽ thú tội lỗi của tôi, tôi sẽ lo lắng vì tội tôi. ²⁰ Kẻ thù tôi vẫn sống, và chúng càng ngày càng thù ghét tôi một cách vô cớ. ²¹ Những người đền đáp điều xấu thay vì điều tốt, chúng đã lừa gạt tôi, vì tôi theo đuổi sự công chính. ²² CHÚA ơi, xin đừng bỏ rơi tôi, xin đừng xa lánh tôi, hỡi Đức Chúa Trời của tôi. ²³ Lạy Chúa, Đấng cứu rỗi tôi, xin mau đến cứu giúp tôi.
+
+---
+
+Notes
+- v. 2: "CHÚA" là danh YHWH.
+- v. 14-15: "điếc", "câm", là hình ảnh nói quá.
+- v. 16: "Đức Chúa Trời của tôi" theo "אֱלֹהָֽי" (elohai).
+- v. 22: "Lạy Chúa" là "אֲדֹנָי" (adonai), "Đấng cứu rỗi tôi" là "יְשׁוּעָתִֽי" (yeshuati).

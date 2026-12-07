@@ -1,0 +1,8 @@
+# Exodus 11
+
+¹ CHÚA phán với Môi-se: “Một tai họa nữa Ta sẽ giáng xuống Pha-ra-ôn và Ai Cập, sau đó Ta sẽ để các ngươi ra khỏi nơi này. Khi ấy, Pha-ra-ôn sẽ trục xuất các ngươi hoàn toàn khỏi đất này.” ² “Hãy nói với dân chúng, mỗi người hãy xin người bên cạnh mình, và phụ nữ xin từ người bà con của mình, những vật bằng bạc và bằng vàng.” ³ CHÚA đã ban ơn cho dân Y-sơ-ra-ên trong mắt người Ai Cập. Môi-se được coi là người lớn lao, đáng kính trọng trong đất Ai Cập, cả trong mắt đầy tớ của Pha-ra-ôn và trong mắt nhân dân. ⁴ Môi-se nói: “CHÚA phán thế này: Khoảng giữa đêm, Ta sẽ đi vào giữa Ai Cập.” ⁵ “Mọi người con trai đầu lòng trong xứ Ai Cập, từ người con trai đầu lòng của Pha-ra-ôn ngồi trên ngai, đến người con trai đầu lòng của đầy tớ ngoài xay lúa, và mọi người con trai đầu lòng của súc vật, sẽ chết.” ⁶ “Sẽ có tiếng kêu lớn ở khắp xứ Ai Cập, một tiếng kêu chưa từng có và sẽ không bao giờ có nữa.” ⁷ “Trong dân Y-sơ-ra-ên, không một con chó nào sủa lại ai—không kẻ nào trong số họ, từ người đến súc vật—nhằm cho các ngươi biết rằng CHÚA phân biệt Ai Cập và Y-sơ-ra-ên.” ⁸ “Tất cả đầy tớ ngươi sẽ đến gặp ta và quỳ gối xuống trước mặt ta, nói rằng: ‘Xin ngươi hãy đi, ngươi và toàn thể dân ngươi, như ngươi đã nói.’ Khi đó, ta sẽ ra đi.” Nói xong, Môi-se rời khỏi mặt Pha-ra-ôn, trong cơn giận dữ. ⁹ CHÚA phán với Môi-se: “Pha-ra-ôn sẽ không nghe các ngươi, để Ta nhân dịp này nhân lên các dấu lạ của Ta trong xứ Ai Cập.” ¹⁰ Môi-se và A-rôn làm tất cả những dấu lạ này trước mặt Pha-ra-ôn. CHÚA làm cứng lòng Pha-ra-ôn, nên ông không chịu để con cái Y-sơ-ra-ên rời khỏi đất của mình.
+
+---
+
+Notes
+- v. 7: "không một con chó nào sủa lại ai" là dịch theo "לֹא יֶחֱרַץ־כֶּלֶב לְשֹׁנוֹ" (không có tiếng lưỡi nào của con chó nào sẽ sủa), giữ nguyên hình ảnh ẩn dụ.

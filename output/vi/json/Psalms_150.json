@@ -1,0 +1,16 @@
+{
+ "book": "Psalms",
+ "chapter": 150,
+ "lang": "vi",
+ "verses": {
+  "1": "Hỡi các ngươi, hãy ngợi khen CHÚA! Hãy ngợi khen Ngài trong nơi thánh Ngài, hãy ngợi khen Ngài trên trời cao, nơi sức mạnh Ngài hiện hữu.\n",
+  "2": "Hãy ngợi khen Ngài vì các kỳ công Ngài làm, hãy ngợi khen Ngài theo dồi dào vinh quang Ngài.\n",
+  "3": "Hãy ngợi khen Ngài với tiếng kèn rống, hãy ngợi khen Ngài với cây đàn và cây cít.\n",
+  "4": "Hãy ngợi khen Ngài với tiếng trống và điệu múa, hãy ngợi khen Ngài với dây đàn và nhạc khí.\n",
+  "5": "Hãy ngợi khen Ngài với tiếng chuông vang dội, hãy ngợi khen Ngài với tiếng chuông rộn rã.\n",
+  "6": "Hễ ai có linh hồn, đều hãy ngợi khen CHÚA! Hỡi các ngươi, hãy ngợi khen CHÚA!\n"
+ },
+ "notes": "Notes\n- v. 1: \"Yah\" (יָהּ) là cách rút gọn của danh YHWH, dịch là \"CHÚA\" theo quy ước.",
+ "raw": "[1] Hỡi các ngươi, hãy ngợi khen CHÚA! Hãy ngợi khen Ngài trong nơi thánh Ngài, hãy ngợi khen Ngài trên trời cao, nơi sức mạnh Ngài hiện hữu.\n\n[2] Hãy ngợi khen Ngài vì các kỳ công Ngài làm, hãy ngợi khen Ngài theo dồi dào vinh quang Ngài.\n\n[3] Hãy ngợi khen Ngài với tiếng kèn rống, hãy ngợi khen Ngài với cây đàn và cây cít.\n\n[4] Hãy ngợi khen Ngài với tiếng trống và điệu múa, hãy ngợi khen Ngài với dây đàn và nhạc khí.\n\n[5] Hãy ngợi khen Ngài với tiếng chuông vang dội, hãy ngợi khen Ngài với tiếng chuông rộn rã.\n\n[6] Hễ ai có linh hồn, đều hãy ngợi khen CHÚA! Hỡi các ngươi, hãy ngợi khen CHÚA!\n\n---\nNotes\n- v. 1: \"Yah\" (יָהּ) là cách rút gọn của danh YHWH, dịch là \"CHÚA\" theo quy ước.",
+ "engine": "qwen3:32b"
+}

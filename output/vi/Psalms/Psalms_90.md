@@ -1,0 +1,11 @@
+# Psalms 90
+
+¹ Một lời cầu nguyện của Môi-se, người của Đức Chúa Trời: CHÚA là nơi ẩn náu của chúng con từ đời này qua đời khác. ² Trước khi các núi được sinh ra, trước khi đất và thế gian được hình thành, và từ đời đời cho đến đời đời, Ngài là Ðức Chúa Trời. ³ Ngài khiến con người trở nên hèn hạ, Ngài phán: "Hỡi những con cái loài người, hãy trở về." ⁴ Vì một ngàn năm trong mắt Ngài chỉ là ngày hôm qua, là đêm vừa qua xong. ⁵ Ngài khiến họ như cỏ xanh nảy mầm buổi sáng, buổi sáng nọ sẽ tàn phai. ⁶ Sáng nay họ nở hoa, buổi chiều họ rụng mất, khô héo, úa tàn. ⁷ Vì chúng con đã tiêu tan trong cơn thạnh nộ Ngài, và trong cơn giận dữ Ngài, chúng con hoảng hốt. ⁸ Ngài đã nếm phần tội lỗi chúng con trước mặt Ngài, và phần đời chúng con phơi bày dưới ánh sáng thánh mặt Ngài. ⁹ Vì mọi ngày của chúng con đều tiêu tan dưới sự thạnh nộ Ngài, chúng con tiêu mòn như một con bọ ngựa. ¹⁰ Tuổi đời con người thường là bảy mươi năm, và nếu mạnh mẽ thì tám mươi năm; nhưng phần lớn chúng con là lao nhọc và đau đớn, vì đời người mau qua, và chúng con chóng qua đi như bóng. ¹¹ Ai biết được sức mạnh cơn giận Ngài và sự sợ hãi từ sự phẫn nộ của Ngài? ¹² Xin dạy chúng con đếm năm tháng của đời mình, để chúng con học biết khôn ngoan. ¹³ CHÚA ơi, xin trở lại, xin thương xót đầy tớ Ngài bao giờ? ¹⁴ Xin cho chúng con được no lòng với tình yêu thương Ngài buổi sáng, và chúng con sẽ vui mừng, hớn hở trong mọi ngày của đời mình. ¹⁵ Xin làm cho chúng con vui mừng như những ngày Ngài đã phạt chúng con, như những năm tháng chúng con đã thấy điều dữ. ¹⁶ Xin để công việc Ngài được tỏ ra cho đầy tớ Ngài và vinh quang Ngài cho con cháu họ. ¹⁷ Xin cho sự đẹp lòng của CHÚA, Ðức Chúa Trời chúng con, ở trên chúng con, và hãy lập nên công việc tay chúng con cho chúng con.
+
+---
+
+Notes
+- v. 1: "một lời cầu nguyện của Môi-se" – từ "תְּפִלָּה" dịch là "lời cầu nguyện", không dùng "bài ca" hay "thánh vịnh".
+- v. 8: "phần đời chúng con phơi bày dưới ánh sáng thánh mặt Ngài" – "עֲלֻמֵנוּ" có thể hiểu là "đời sống chúng con bị phơi bày", dịch theo nghĩa chuyển.
+- v. 10: "cũng như một con bọ ngựa" – "כְמוֹ־הֶֽגֶה" là "như một con bọ ngựa", không dùng "như sương" như nhiều bản dịch.
+- v. 11: "sức mạnh cơn giận Ngài và sự sợ hãi từ sự phẫn nộ của Ngài" – "עֶבְרָתֶֽךָ" dịch là "sự phẫn nộ" và "כְיִרְאָתְךָ" là "sự sợ hãi", không dùng "sự giận dữ" để tránh lặp lại.

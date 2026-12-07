@@ -1,0 +1,9 @@
+# Hosea 11
+
+¹ Tôi đã yêu mến Y-sơ-ra-ên từ khi nó còn nhỏ, tôi đã gọi con trai mình từ Ê-díp-tô. ² Người ta đã gọi họ như vậy, nhưng họ vẫn bỏ đi, sùng bái các thần Ba-an và đốt hương cho các tượng chạm trổ. ³ Tôi đã dắt dắt Ép-ra-ím bằng tay tôi, tôi đã bồng bế họ trên vai tôi; nhưng họ không biết rằng tôi đang chữa lành họ. ⁴ Tôi đã trói họ bằng sợi dây của con người, tôi đã trói họ bằng dây tình yêu; tôi đã trở nên như người gánh gánh nặng trên má họ, và tôi sẽ dỗ dành họ, tôi sẽ nuôi dưỡng họ. ⁵ Họ sẽ không trở về đất Ê-díp-tô nữa, A-si-ri sẽ là vua của họ, vì họ đã từ chối trở lại. ⁶ Và gươm giáo sẽ tàn phá các thành phố của họ, lửa sẽ nuốt chửng họ, và nó sẽ nuốt chửng theo ý kiến của họ. ⁷ Dân của tôi sẽ tan rã vì cơn giận của tôi, và họ sẽ không được nâng cao; họ sẽ kêu cầu Chúa, nhưng không ai đáp lại. ⁸ Làm sao tôi có thể bỏ ngươi, Ép-ra-ím? Làm sao tôi có thể từ bỏ ngươi, Y-sơ-ra-ên? Tôi sẽ đặt ngươi như A-đam, như một nơi yên bình. Nhưng lòng tôi đã quay sang ngươi, tôi đã đau đớn vì sự hối tiếc. ⁹ Tôi sẽ không đổ cơn giận của tôi, tôi sẽ không để ngươi bị tiêu diệt, Ép-ra-ím, vì tôi là Đức Chúa Trời, không phải con người; tôi là Đấng Thánh giữa ngươi, và tôi sẽ không vào thành. ¹⁰ Sau Đức Chúa Trời, họ sẽ đi theo như sư tử gầm thét; vì chính Ngài sẽ gầm thét, và những đứa con sẽ kinh hoàng từ biển. ¹¹ Họ sẽ kinh hoàng như chim chóc từ Ê-díp-tô, như chim én từ đất A-si-ri, và tôi sẽ đặt họ lại trong các nhà của họ, Đức Giê-hô-va phán.
+
+---
+
+Notes
+- v. 4: "dây tình yêu" là một cách diễn đạt tự nhiên hóa của "dây tình yêu thương" (חַבְלֵי אָהָבָה) để giữ nhịp điệu và mạch văn trong tiếng Việt.
+- v. 9: "Đấng Thánh giữa ngươi" là bản dịch của "בְּקִרְבְּךָ קָדוֹשׁ", dịch theo nghĩa "Thánh giữa ngươi" thay vì cách hiểu thông thường "Thánh trong ngươi". Đây là một lựa chọn mang tính giải thích theo văn mạch.
