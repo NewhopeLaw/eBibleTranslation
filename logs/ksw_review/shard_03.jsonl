@@ -1,0 +1,986 @@
+{"ref": "Leviticus 15:1", "kind": "name", "severity": "high", "note": "Aaron missing; Moses made a speaker alongside the LORD instead of the LORD speaking to Moses and Aaron", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့ဒီးစီၤအၤဟရိၣ်, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Leviticus 15:2", "kind": "meaning", "severity": "high", "note": "discharge rendered as 'death'; ends 'is not in vain' instead of 'is unclean'"}
+{"ref": "Leviticus 15:3", "kind": "meaning", "severity": "medium", "note": "discharge rendered as 'death', flowing 'from his hand'; law garbled"}
+{"ref": "Leviticus 15:4", "kind": "meaning", "severity": "low", "note": "man with discharge rendered as 'one who is empty/vain'"}
+{"ref": "Leviticus 15:5", "kind": "meaning", "severity": "medium", "note": "'touches the bed' rendered as 'touches the road'"}
+{"ref": "Leviticus 15:7", "kind": "meaning", "severity": "high", "note": "'touches the skin of the one with the discharge' rendered as 'touches the hand of a killer'"}
+{"ref": "Leviticus 15:8", "kind": "meaning", "severity": "medium", "note": "clean person rendered as 'vain/empty' person; sense of clean vs discharge lost"}
+{"ref": "Leviticus 15:9", "kind": "missing", "severity": "medium", "note": "riding animal and the man with discharge lost; vague 'thing that carries'"}
+{"ref": "Leviticus 15:10", "kind": "meaning", "severity": "medium", "note": "'under him' becomes 'on him'; washes his hands instead of clothes"}
+{"ref": "Leviticus 15:11", "kind": "meaning", "severity": "medium", "note": "conditions garbled: who touched what and the unwashed hands confused"}
+{"ref": "Leviticus 15:12", "kind": "meaning", "severity": "high", "note": "'one with the discharge' rendered 'a killer'; clay vessel broken / wooden vessel rinsed garbled"}
+{"ref": "Leviticus 15:13", "kind": "meaning", "severity": "high", "note": "seven days rendered seven YEARS (နံၣ် for နံၤ); discharge rendered 'one who makes images'"}
+{"ref": "Leviticus 15:14", "kind": "meaning", "severity": "high", "note": "eighth day rendered 'second year day'; birds wrong (Mason: ထိၣ်လွံၢ်, ကးက့ၣ်ဖိ); 'tent of meeting' muddled"}
+{"ref": "Leviticus 15:15", "kind": "meaning", "severity": "high", "note": "atonement rendered 'do wrong'; discharged person rendered 'killer'"}
+{"ref": "Leviticus 15:18", "kind": "meaning", "severity": "low", "note": "woman rendered 'another person'; 'both' lost"}
+{"ref": "Leviticus 15:19", "kind": "meaning", "severity": "high", "note": "'has a menstrual flow' rendered 'if she dies'; seven days rendered seven years"}
+{"ref": "Leviticus 15:20", "kind": "loop", "severity": "medium", "note": "'lies' clause repeated; 'sits' clause lost"}
+{"ref": "Leviticus 15:22", "kind": "meaning", "severity": "low", "note": "'bathe in water' rendered 'sit in water'"}
+{"ref": "Leviticus 15:24", "kind": "meaning", "severity": "high", "note": "seven days rendered seven years"}
+{"ref": "Leviticus 15:25", "kind": "meaning", "severity": "medium", "note": "woman garbled; beyond-her-period distinction lost"}
+{"ref": "Leviticus 15:28", "kind": "name", "severity": "high", "note": "invented personal name inserted as subject; seven days rendered seven years"}
+{"ref": "Leviticus 15:29", "kind": "meaning", "severity": "high", "note": "eighth day rendered 'second year day'; bird names wrong"}
+{"ref": "Leviticus 15:30", "kind": "meaning", "severity": "high", "note": "atonement rendered 'do wrong'"}
+{"ref": "Leviticus 15:32", "kind": "meaning", "severity": "low", "note": "discharge and emission both rendered 'vain'; muddled"}
+{"ref": "Leviticus 15:33", "kind": "meaning", "severity": "medium", "note": "garbled list; 'tent/law' confusion and nonsense reduplication"}
+{"done": "Leviticus 15", "verses": 33, "flagged": 25}
+{"ref": "Leviticus 16:2", "kind": "name", "severity": "high", "note": "speaker becomes Jacob instead of the LORD; Aaron called Moses' son not brother; holy place/veil/mercy seat garbled into 'earth' and 'water'"}
+{"ref": "Leviticus 16:3", "kind": "meaning", "severity": "medium", "note": "bull rendered as young sheep; sin offering rendered 'protection'"}
+{"ref": "Leviticus 16:4", "kind": "meaning", "severity": "high", "note": "linen tunic/undergarments/sash/turban replaced with nonsense words; washes garments instead of body"}
+{"ref": "Leviticus 16:5", "kind": "meaning", "severity": "medium", "note": "two male goats rendered sheep; congregation rendered 'house'"}
+{"ref": "Leviticus 16:6", "kind": "meaning", "severity": "high", "note": "make atonement rendered 'do wrong'"}
+{"ref": "Leviticus 16:8", "kind": "name", "severity": "medium", "note": "Azazel misspelled (Mason ဧ့စ့ၤစ့လး); casting lots garbled"}
+{"ref": "Leviticus 16:9", "kind": "meaning", "severity": "medium", "note": "offer as sin offering rendered 'so that he does wrong'"}
+{"ref": "Leviticus 16:10", "kind": "name", "severity": "high", "note": "Azazel spelled differently again; goat becomes bird; atonement rendered 'do wrong'; wilderness rendered 'outside the earth'"}
+{"ref": "Leviticus 16:11", "kind": "meaning", "severity": "high", "note": "bull rendered 'turban'; atonement rendered 'do wrong'; household rendered 'his fathers'"}
+{"ref": "Leviticus 16:12", "kind": "meaning", "severity": "high", "note": "censer, coals, altar and incense lost; replaced with nonsense"}
+{"ref": "Leviticus 16:13", "kind": "meaning", "severity": "medium", "note": "incense and mercy seat garbled"}
+{"ref": "Leviticus 16:14", "kind": "meaning", "severity": "medium", "note": "seven times rendered seven years; bull as sheep; mercy seat garbled"}
+{"ref": "Leviticus 16:16", "kind": "meaning", "severity": "high", "note": "atonement rendered 'destroy the holy place'; extra 'I pity him'"}
+{"ref": "Leviticus 16:17", "kind": "meaning", "severity": "medium", "note": "make atonement in the holy place rendered 'become protection on earth'"}
+{"ref": "Leviticus 16:18", "kind": "meaning", "severity": "high", "note": "atonement for the altar rendered 'destroy it'; bull/goat both 'sheep'"}
+{"ref": "Leviticus 16:19", "kind": "meaning", "severity": "high", "note": "seven times rendered seven years; purify rendered 'do wrong'"}
+{"ref": "Leviticus 16:20", "kind": "meaning", "severity": "high", "note": "atonement rendered 'destroy'"}
+{"ref": "Leviticus 16:21", "kind": "meaning", "severity": "medium", "note": "wilderness rendered 'outside the earth'; goat word garbled"}
+{"ref": "Leviticus 16:23", "kind": "meaning", "severity": "medium", "note": "linen garments rendered as 'book'; garbled"}
+{"ref": "Leviticus 16:24", "kind": "meaning", "severity": "high", "note": "atonement rendered 'do wrong'; holy place as 'holy house'"}
+{"ref": "Leviticus 16:25", "kind": "meaning", "severity": "medium", "note": "burn fat 'in the house' instead of on the altar"}
+{"ref": "Leviticus 16:26", "kind": "name", "severity": "medium", "note": "Azazel misspelled; camp rendered 'country'"}
+{"ref": "Leviticus 16:27", "kind": "loop", "severity": "high", "note": "taken INTO the camp instead of outside; 'kill with fire'; hides/flesh/dung become 'flesh, flesh, flesh'"}
+{"ref": "Leviticus 16:28", "kind": "meaning", "severity": "low", "note": "bathes hands instead of body"}
+{"ref": "Leviticus 16:29", "kind": "loop", "severity": "high", "note": "seventh month/tenth day rendered with 'years'; afflict souls rendered 'destroy'; phrase repeated three times"}
+{"ref": "Leviticus 16:30", "kind": "meaning", "severity": "high", "note": "atonement rendered 'destroy you'"}
+{"ref": "Leviticus 16:31", "kind": "meaning", "severity": "medium", "note": "afflict your souls rendered as nonsense"}
+{"ref": "Leviticus 16:32", "kind": "meaning", "severity": "medium", "note": "anointed/ordained priest garbled; linen garments nonsense"}
+{"ref": "Leviticus 16:33", "kind": "meaning", "severity": "high", "note": "atonement rendered 'do wrong'; holy of holies rendered 'great great great sacrifice'; extra 'bed'"}
+{"ref": "Leviticus 16:34", "kind": "missing", "severity": "high", "note": "'once a year' lost; atonement rendered 'do wrong'; 'so he did' lost"}
+{"done": "Leviticus 16", "verses": 34, "flagged": 30}
+{"ref": "Leviticus 17:1", "kind": "meaning", "severity": "high", "note": "Moses made the speaker alongside the LORD instead of the LORD speaking to Moses", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Leviticus 17:3", "kind": "meaning", "severity": "medium", "note": "bull/sheep/goat all rendered sheep; outside the camp rendered 'in the land'"}
+{"ref": "Leviticus 17:4", "kind": "meaning", "severity": "medium", "note": "bloodguilt garbled; 'cut off' rendered 'killed'"}
+{"ref": "Leviticus 17:5", "kind": "meaning", "severity": "medium", "note": "sacrifices of well-being rendered 'protection'"}
+{"ref": "Leviticus 17:6", "kind": "meaning", "severity": "high", "note": "burns the BLOOD instead of the fat; pleasing aroma lost"}
+{"ref": "Leviticus 17:7", "kind": "meaning", "severity": "high", "note": "goat idols rendered sheep; prohibition garbled"}
+{"ref": "Leviticus 17:8", "kind": "meaning", "severity": "medium", "note": "offering or sacrifice garbled into 'protection'"}
+{"ref": "Leviticus 17:10", "kind": "meaning", "severity": "medium", "note": "foreigners 'who live for blood'; cut off from people rendered 'killed outside the earth'"}
+{"ref": "Leviticus 17:11", "kind": "meaning", "severity": "high", "note": "atonement rendered 'destroy yourselves'; blood 'makes you wrong'"}
+{"ref": "Leviticus 17:13", "kind": "meaning", "severity": "medium", "note": "hunting a wild animal or bird lost; 'brings sheep from the land'"}
+{"ref": "Leviticus 17:14", "kind": "meaning", "severity": "high", "note": "negation lost: reads 'you must eat blood'; first clause lost"}
+{"ref": "Leviticus 17:15", "kind": "missing", "severity": "high", "note": "eating what was torn by an animal lost; washing clothes rendered 'throw away his hand'"}
+{"ref": "Leviticus 17:16", "kind": "meaning", "severity": "low", "note": "bathe body rendered wash hands"}
+{"done": "Leviticus 17", "verses": 16, "flagged": 13}
+{"ref": "Leviticus 18:1", "kind": "meaning", "severity": "high", "note": "Moses made the speaker alongside the LORD instead of the LORD speaking to Moses", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Leviticus 18:3", "kind": "name", "severity": "high", "note": "Egypt rendered Israel; Canaan misspelled (Mason ကနၤဧၣ်); negation particle တ missing so reads as a command to follow them"}
+{"ref": "Leviticus 18:6", "kind": "meaning", "severity": "high", "note": "near relatives and uncovering nakedness lost; meaningless 'bring his hand'"}
+{"ref": "Leviticus 18:7", "kind": "meaning", "severity": "high", "note": "mother rendered father throughout; 'your father is you'"}
+{"ref": "Leviticus 18:9", "kind": "meaning", "severity": "high", "note": "sister rendered son/father's son; meaning lost"}
+{"ref": "Leviticus 18:10", "kind": "meaning", "severity": "high", "note": "son's daughter and daughter's daughter both rendered 'son's son'"}
+{"ref": "Leviticus 18:11", "kind": "meaning", "severity": "medium", "note": "uncover nakedness rendered nonsense; relation muddled"}
+{"ref": "Leviticus 18:12", "kind": "meaning", "severity": "high", "note": "father's sister rendered father's wife"}
+{"ref": "Leviticus 18:13", "kind": "meaning", "severity": "high", "note": "mother's sister rendered father's wife / father's father"}
+{"ref": "Leviticus 18:14", "kind": "meaning", "severity": "high", "note": "uncle rendered son; aunt rendered son's wife"}
+{"ref": "Leviticus 18:15", "kind": "meaning", "severity": "medium", "note": "relation rendered 'wife's child son'; uncovering garbled"}
+{"ref": "Leviticus 18:16", "kind": "meaning", "severity": "high", "note": "brother's wife rendered son's wife"}
+{"ref": "Leviticus 18:17", "kind": "meaning", "severity": "high", "note": "woman and her daughter rendered son and son; 'abomination/relatives' garbled"}
+{"ref": "Leviticus 18:18", "kind": "missing", "severity": "high", "note": "wife's sister lost; verse unintelligible"}
+{"ref": "Leviticus 18:19", "kind": "missing", "severity": "medium", "note": "menstrual impurity lost"}
+{"ref": "Leviticus 18:20", "kind": "meaning", "severity": "high", "note": "negation particle တ missing: reads 'you must lie with your neighbour's wife'"}
+{"ref": "Leviticus 18:21", "kind": "name", "severity": "medium", "note": "Molech misspelled (Mason မိလး); offspring rendered 'blood'"}
+{"ref": "Leviticus 18:22", "kind": "meaning", "severity": "high", "note": "'as with a woman' rendered 'as with his father'; negation particle missing"}
+{"ref": "Leviticus 18:23", "kind": "name", "severity": "high", "note": "animal rendered 'one who makes vain'; invented name (Adam's wife?) inserted"}
+{"ref": "Leviticus 18:25", "kind": "meaning", "severity": "medium", "note": "'I punished it' lost; vomited out weakened"}
+{"ref": "Leviticus 18:29", "kind": "meaning", "severity": "medium", "note": "cut off from their people rendered garbled 'from their fathers' hand'"}
+{"done": "Leviticus 18", "verses": 30, "flagged": 21}
+{"ref": "Leviticus 19:1", "kind": "meaning", "severity": "high", "note": "Moses made the speaker alongside the LORD", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Leviticus 19:2", "kind": "meaning", "severity": "medium", "note": "Israelites rendered 'king Israel'; 'for I am holy' lost and replaced by 'not right'"}
+{"ref": "Leviticus 19:3", "kind": "meaning", "severity": "medium", "note": "mother rendered father ('your father and your father')"}
+{"ref": "Leviticus 19:4", "kind": "meaning", "severity": "medium", "note": "idols and molten gods garbled; negation particle missing"}
+{"ref": "Leviticus 19:6", "kind": "meaning", "severity": "medium", "note": "eaten rendered 'kill/do again'; burned rendered 'kill with fire'"}
+{"ref": "Leviticus 19:7", "kind": "meaning", "severity": "medium", "note": "third day rendered 'third year day'; 'not accepted' garbled"}
+{"ref": "Leviticus 19:8", "kind": "meaning", "severity": "medium", "note": "cut off from people rendered 'killed from kings' hand'"}
+{"ref": "Leviticus 19:9", "kind": "meaning", "severity": "high", "note": "harvest, corners and gleanings all lost; nonsense"}
+{"ref": "Leviticus 19:10", "kind": "meaning", "severity": "medium", "note": "vineyard and grapes garbled"}
+{"ref": "Leviticus 19:11", "kind": "meaning", "severity": "high", "note": "steal/lie rendered 'boast/kill'; negation missing"}
+{"ref": "Leviticus 19:12", "kind": "meaning", "severity": "high", "note": "swear falsely by my name lost; 'in my house'"}
+{"ref": "Leviticus 19:13", "kind": "meaning", "severity": "medium", "note": "withholding wages overnight garbled"}
+{"ref": "Leviticus 19:14", "kind": "meaning", "severity": "high", "note": "deaf rendered nonsense; blind rendered 'upright-hearted'"}
+{"ref": "Leviticus 19:15", "kind": "meaning", "severity": "high", "note": "reads 'act like the poor / like the many'; partiality and fair judging lost"}
+{"ref": "Leviticus 19:16", "kind": "loop", "severity": "medium", "note": "second clause lost; 'I am the LORD' repeated"}
+{"ref": "Leviticus 19:17", "kind": "meaning", "severity": "high", "note": "hate brother / rebuke neighbour garbled"}
+{"ref": "Leviticus 19:18", "kind": "meaning", "severity": "high", "note": "'love your neighbour as yourself' lost; 'I am angry with your people'"}
+{"ref": "Leviticus 19:19", "kind": "meaning", "severity": "high", "note": "crossbreeding rendered 'gather yourselves'; two-fabric garment lost"}
+{"ref": "Leviticus 19:20", "kind": "meaning", "severity": "high", "note": "slave woman / redemption garbled; contradictory"}
+{"ref": "Leviticus 19:21", "kind": "meaning", "severity": "medium", "note": "guilt offering rendered 'protection'; ram rendered generic animal"}
+{"ref": "Leviticus 19:22", "kind": "meaning", "severity": "high", "note": "atonement rendered 'do wrong'; 'ten sheep'; forgiveness lost"}
+{"ref": "Leviticus 19:23", "kind": "meaning", "severity": "medium", "note": "planting a fruit tree rendered 'sacrifice'"}
+{"ref": "Leviticus 19:25", "kind": "missing", "severity": "high", "note": "only 'I am the LORD your God' left; fifth-year fruit clause lost"}
+{"ref": "Leviticus 19:26", "kind": "loop", "severity": "medium", "note": "divination/sorcery lost; clause repeated"}
+{"ref": "Leviticus 19:27", "kind": "meaning", "severity": "medium", "note": "hair/temples garbled into 'turban'"}
+{"ref": "Leviticus 19:28", "kind": "loop", "severity": "medium", "note": "tattoo lost; first clause repeated"}
+{"ref": "Leviticus 19:29", "kind": "meaning", "severity": "medium", "note": "daughter rendered son"}
+{"ref": "Leviticus 19:30", "kind": "meaning", "severity": "medium", "note": "reverence my sanctuary rendered 'pity my land'"}
+{"ref": "Leviticus 19:31", "kind": "meaning", "severity": "high", "note": "mediums/wizards rendered 'killers'; negation missing"}
+{"ref": "Leviticus 19:32", "kind": "missing", "severity": "medium", "note": "'fear your God' lost; standing up garbled"}
+{"ref": "Leviticus 19:34", "kind": "name", "severity": "high", "note": "Egypt rendered Israel"}
+{"ref": "Leviticus 19:36", "kind": "name", "severity": "high", "note": "Egypt rendered Israel: 'brought you to the land of Israel'"}
+{"done": "Leviticus 19", "verses": 37, "flagged": 32}
+{"ref": "Leviticus 20:1", "kind": "meaning", "severity": "high", "note": "Moses made the speaker alongside the LORD", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Leviticus 20:2", "kind": "name", "severity": "medium", "note": "Molech misspelled (Mason မိလး); offspring rendered 'blood'; 'said, said' and stray 'not'"}
+{"ref": "Leviticus 20:3", "kind": "name", "severity": "medium", "note": "Molech misspelled; sanctuary rendered 'my house'; holy name rendered 'head of my land'"}
+{"ref": "Leviticus 20:4", "kind": "meaning", "severity": "high", "note": "'turn a blind eye' rendered 'when the people kill him'; Molech lost"}
+{"ref": "Leviticus 20:5", "kind": "name", "severity": "medium", "note": "Molech spelled a third way (စီၤမံၣ်လၤ)"}
+{"ref": "Leviticus 20:6", "kind": "meaning", "severity": "medium", "note": "omens rendered 'protection'; idolatry lost"}
+{"ref": "Leviticus 20:8", "kind": "loop", "severity": "high", "note": "consecrate yourselves rendered 'sacrifice yourselves' twice; be holy lost"}
+{"ref": "Leviticus 20:10", "kind": "meaning", "severity": "high", "note": "curses rendered 'kills'; mother rendered father"}
+{"ref": "Leviticus 20:12", "kind": "meaning", "severity": "medium", "note": "daughter-in-law rendered 'his wife's child'"}
+{"ref": "Leviticus 20:13", "kind": "meaning", "severity": "medium", "note": "man rendered 'child'; 'as with a woman' lost"}
+{"ref": "Leviticus 20:14", "kind": "meaning", "severity": "high", "note": "woman and her mother lost; repeated nonsense"}
+{"ref": "Leviticus 20:15", "kind": "meaning", "severity": "high", "note": "animal rendered 'killer'"}
+{"ref": "Leviticus 20:16", "kind": "meaning", "severity": "high", "note": "animal rendered 'sacrifice'"}
+{"ref": "Leviticus 20:17", "kind": "meaning", "severity": "high", "note": "sister rendered 'widow'; father's/mother's daughter both 'father's son'; cut off rendered killed"}
+{"ref": "Leviticus 20:18", "kind": "meaning", "severity": "high", "note": "woman rendered 'son'; garbled; cut off 'from their kings' hand'"}
+{"ref": "Leviticus 20:19", "kind": "meaning", "severity": "high", "note": "aunt rendered son/father"}
+{"ref": "Leviticus 20:20", "kind": "meaning", "severity": "high", "note": "sister-in-law rendered 'his father'; childless lost"}
+{"ref": "Leviticus 20:21", "kind": "meaning", "severity": "high", "note": "brother rendered father; childless garbled"}
+{"ref": "Leviticus 20:23", "kind": "meaning", "severity": "medium", "note": "negation particle missing; abhorred rendered 'angry'"}
+{"ref": "Leviticus 20:24", "kind": "meaning", "severity": "medium", "note": "milk and honey lost; 'set apart from the peoples' rendered 'outside the earth'"}
+{"ref": "Leviticus 20:25", "kind": "meaning", "severity": "medium", "note": "clean/unclean animals and birds garbled ('sheep', 'blood')"}
+{"ref": "Leviticus 20:27", "kind": "loop", "severity": "high", "note": "diviner rendered 'killer' repeated; woman rendered father"}
+{"done": "Leviticus 20", "verses": 27, "flagged": 22}
+{"ref": "Leviticus 21:1", "kind": "meaning", "severity": "high", "note": "Moses made the speaker alongside the LORD", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Leviticus 21:3", "kind": "meaning", "severity": "high", "note": "exception turned into 'not'; mother/daughter/brother rendered father/son"}
+{"ref": "Leviticus 21:4", "kind": "meaning", "severity": "medium", "note": "unmarried sister rendered son"}
+{"ref": "Leviticus 21:5", "kind": "meaning", "severity": "high", "note": "baldness, beard and gashes all rendered nonsense"}
+{"ref": "Leviticus 21:6", "kind": "meaning", "severity": "medium", "note": "name rendered 'word'; bread/food of God nonsense"}
+{"ref": "Leviticus 21:7", "kind": "meaning", "severity": "high", "note": "prostitute/defiled/divorced woman garbled; subject switches to 'I'"}
+{"ref": "Leviticus 21:8", "kind": "meaning", "severity": "high", "note": "consecrate rendered 'make vain' throughout: inverts meaning"}
+{"ref": "Leviticus 21:9", "kind": "name", "severity": "high", "note": "invented name inserted for priest's daughter; 'dishonours her father' rendered sexual sin with father"}
+{"ref": "Leviticus 21:10", "kind": "meaning", "severity": "high", "note": "anointing oil rendered 'chicken' (ဆီ for သိ); head not shaven rendered 'hand'"}
+{"ref": "Leviticus 21:11", "kind": "meaning", "severity": "medium", "note": "mother rendered father"}
+{"ref": "Leviticus 21:12", "kind": "meaning", "severity": "medium", "note": "sanctuary rendered 'earth'; anointing oil rendered 'chicken'"}
+{"ref": "Leviticus 21:13", "kind": "missing", "severity": "medium", "note": "virgin lost"}
+{"ref": "Leviticus 21:14", "kind": "meaning", "severity": "high", "note": "widow/divorced/prostitute garbled; virgin of his people rendered 'a son's child'"}
+{"ref": "Leviticus 21:15", "kind": "meaning", "severity": "low", "note": "offspring rendered 'blood'"}
+{"ref": "Leviticus 21:16", "kind": "meaning", "severity": "high", "note": "Moses made the speaker alongside the LORD", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Leviticus 21:17", "kind": "meaning", "severity": "high", "note": "generations rendered 'twenty years'; defect lost"}
+{"ref": "Leviticus 21:18", "kind": "loop", "severity": "high", "note": "list of defects lost; one clause repeated three times"}
+{"ref": "Leviticus 21:19", "kind": "meaning", "severity": "high", "note": "broken hand/foot rendered 'kills his hand'"}
+{"ref": "Leviticus 21:20", "kind": "loop", "severity": "high", "note": "list of defects garbled; 'kill' repeated"}
+{"ref": "Leviticus 21:21", "kind": "name", "severity": "high", "note": "invented name after Aaron; descendants rendered 'fathers'"}
+{"ref": "Leviticus 21:23", "kind": "loop", "severity": "medium", "note": "sanctuary rendered 'my land'; clause repeated"}
+{"ref": "Leviticus 21:24", "kind": "missing", "severity": "low", "note": "'spoke to' lost; verse trails off"}
+{"done": "Leviticus 21", "verses": 24, "flagged": 22}
+{"ref": "Leviticus 22:1", "kind": "meaning", "severity": "high", "note": "Moses made the speaker alongside the LORD", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Leviticus 22:3", "kind": "meaning", "severity": "medium", "note": "'throughout your generations' rendered 'on this day'; cut off rendered killed"}
+{"ref": "Leviticus 22:4", "kind": "meaning", "severity": "high", "note": "leper and discharge lost; descendants rendered 'fathers'; second half nonsense"}
+{"ref": "Leviticus 22:5", "kind": "loop", "severity": "medium", "note": "creeping thing lost; phrase repeated"}
+{"ref": "Leviticus 22:6", "kind": "meaning", "severity": "low", "note": "condition muddled: reads 'let him not wash ... not eat'"}
+{"ref": "Leviticus 22:7", "kind": "meaning", "severity": "medium", "note": "sunset rendered morning; cleansed rendered nonsense"}
+{"ref": "Leviticus 22:10", "kind": "missing", "severity": "medium", "note": "outsider rendered 'outside the earth'; hired worker lost"}
+{"ref": "Leviticus 22:11", "kind": "meaning", "severity": "high", "note": "priest buying a person with money lost; 'gives to one with Sabbath'"}
+{"ref": "Leviticus 22:12", "kind": "name", "severity": "high", "note": "invented personal name for the priest's daughter; marrying a foreigner lost"}
+{"ref": "Leviticus 22:13", "kind": "meaning", "severity": "high", "note": "daughter rendered son; widow/divorced rendered 'brought, divorced, killed'"}
+{"ref": "Leviticus 22:14", "kind": "meaning", "severity": "high", "note": "fifth part rendered 'ten ten'"}
+{"ref": "Leviticus 22:17", "kind": "meaning", "severity": "high", "note": "Moses made the speaker alongside the LORD", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Leviticus 22:19", "kind": "loop", "severity": "medium", "note": "cattle/sheep/goats all 'sheep' repeated; without blemish lost"}
+{"ref": "Leviticus 22:20", "kind": "loop", "severity": "high", "note": "defective animal clause lost; 'not bring a person' repeated"}
+{"ref": "Leviticus 22:21", "kind": "meaning", "severity": "high", "note": "'no defect in it' rendered 'let there be no good in it'; peace offering rendered protection"}
+{"ref": "Leviticus 22:22", "kind": "loop", "severity": "high", "note": "list of defects lost; one clause repeated three times"}
+{"ref": "Leviticus 22:23", "kind": "meaning", "severity": "medium", "note": "clipped/cut-ear animal and freewill vs vow distinction garbled"}
+{"ref": "Leviticus 22:24", "kind": "missing", "severity": "medium", "note": "crushed/maimed/torn/cut list lost"}
+{"ref": "Leviticus 22:25", "kind": "loop", "severity": "medium", "note": "marred/flawed rendered nonsense repeated"}
+{"ref": "Leviticus 22:26", "kind": "meaning", "severity": "high", "note": "Moses made the speaker alongside the LORD", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Leviticus 22:27", "kind": "meaning", "severity": "high", "note": "seven days rendered seven years; mother rendered wife; eighth day rendered 'blood day'"}
+{"ref": "Leviticus 22:28", "kind": "meaning", "severity": "medium", "note": "negation missing; calf/same day garbled"}
+{"ref": "Leviticus 22:29", "kind": "meaning", "severity": "medium", "note": "thanksgiving offering 'protection'; acceptable rendered 'in vain'"}
+{"ref": "Leviticus 22:30", "kind": "meaning", "severity": "low", "note": "morning rendered evening"}
+{"ref": "Leviticus 22:33", "kind": "name", "severity": "high", "note": "Egypt rendered Israel"}
+{"done": "Leviticus 22", "verses": 33, "flagged": 25}
+{"ref": "Leviticus 23:1", "kind": "meaning", "severity": "high", "note": "Moses made the speaker alongside the LORD", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Leviticus 23:2", "kind": "loop", "severity": "medium", "note": "'said, said'; appointed feasts rendered 'this day'; holy convocation rendered 'holy protection'"}
+{"ref": "Leviticus 23:3", "kind": "meaning", "severity": "high", "note": "six days / seventh day rendered with 'years'; Sabbath rendered 'morning' (မုၢ်ဆ့ၣ်ထီၣ်) not Mason's အိၣ်ဘှံးနံၤ"}
+{"ref": "Leviticus 23:4", "kind": "meaning", "severity": "medium", "note": "holy convocations rendered 'holy protection'"}
+{"ref": "Leviticus 23:5", "kind": "meaning", "severity": "high", "note": "first month rendered 'year one month'; Passover rendered 'bringing something against the LORD'"}
+{"ref": "Leviticus 23:6", "kind": "meaning", "severity": "high", "note": "fifteenth rendered fourteenth (with 'year'); seven days rendered seven years"}
+{"ref": "Leviticus 23:7", "kind": "meaning", "severity": "medium", "note": "'no work of service' rendered 'do no great sacrifice'"}
+{"ref": "Leviticus 23:8", "kind": "meaning", "severity": "high", "note": "seven days and seventh day rendered with 'years'"}
+{"ref": "Leviticus 23:9", "kind": "meaning", "severity": "high", "note": "Moses made the speaker alongside the LORD", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Leviticus 23:10", "kind": "meaning", "severity": "medium", "note": "harvest and sheaf of firstfruits rendered nonsense"}
+{"ref": "Leviticus 23:11", "kind": "meaning", "severity": "high", "note": "day after the Sabbath rendered 'morning, twenty-first year'; waving rendered nonsense"}
+{"ref": "Leviticus 23:12", "kind": "meaning", "severity": "medium", "note": "year-old rendered 'two years'; without blemish lost"}
+{"ref": "Leviticus 23:13", "kind": "meaning", "severity": "high", "note": "two tenths rendered 'twenty-ten'; quarter hin garbled; pleasing aroma rendered as 'deceit'"}
+{"ref": "Leviticus 23:14", "kind": "meaning", "severity": "medium", "note": "dried cakes/green ears garbled"}
+{"ref": "Leviticus 23:15", "kind": "meaning", "severity": "high", "note": "seven full weeks rendered 'seven years ten'; Sabbath rendered morning"}
+{"ref": "Leviticus 23:16", "kind": "meaning", "severity": "high", "note": "fifty days rendered seventy"}
+{"ref": "Leviticus 23:17", "kind": "meaning", "severity": "medium", "note": "two tenths rendered 'twenty-ten'; loaves garbled"}
+{"ref": "Leviticus 23:18", "kind": "meaning", "severity": "high", "note": "seven lambs rendered seventeen; bull rendered 'ten ten ten sheep'; aroma rendered 'deceit'"}
+{"ref": "Leviticus 23:19", "kind": "extra", "severity": "medium", "note": "three offerings listed instead of two; peace offering rendered protection"}
+{"ref": "Leviticus 23:20", "kind": "meaning", "severity": "medium", "note": "wave offering of firstfruits garbled"}
+{"ref": "Leviticus 23:22", "kind": "meaning", "severity": "medium", "note": "harvest/corners/gleanings rendered nonsense"}
+{"ref": "Leviticus 23:23", "kind": "meaning", "severity": "high", "note": "Moses made the speaker alongside the LORD", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Leviticus 23:24", "kind": "meaning", "severity": "high", "note": "seventh month rendered 'seventh year'; trumpets lost"}
+{"ref": "Leviticus 23:25", "kind": "meaning", "severity": "medium", "note": "negation particle missing"}
+{"ref": "Leviticus 23:26", "kind": "meaning", "severity": "high", "note": "Moses made the speaker alongside the LORD", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Leviticus 23:27", "kind": "loop", "severity": "high", "note": "Day of Atonement rendered 'day of protection'; humble souls rendered 'destroy yourselves' twice"}
+{"ref": "Leviticus 23:28", "kind": "meaning", "severity": "medium", "note": "atonement rendered 'protection'"}
+{"ref": "Leviticus 23:29", "kind": "meaning", "severity": "high", "note": "humble rendered 'do wrong'; cut off rendered 'killed from the king's hand'"}
+{"ref": "Leviticus 23:32", "kind": "meaning", "severity": "high", "note": "Sabbath of rest lost; ninth day rendered 'twenty-first'; humble rendered 'do wrong'"}
+{"ref": "Leviticus 23:33", "kind": "meaning", "severity": "high", "note": "Moses made the speaker alongside the LORD", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Leviticus 23:34", "kind": "meaning", "severity": "high", "note": "'king Israel'; fifteenth rendered fourteenth; Feast of Booths rendered 'altar'; seven years"}
+{"ref": "Leviticus 23:35", "kind": "loop", "severity": "high", "note": "holy convocation lost; 'great great great sacrifice' twice, negation missing on first"}
+{"ref": "Leviticus 23:36", "kind": "loop", "severity": "medium", "note": "eighth day rendered morning; offering clause repeated; seven years"}
+{"ref": "Leviticus 23:37", "kind": "meaning", "severity": "medium", "note": "grain offerings rendered 'chicken'; convocations 'protection'"}
+{"ref": "Leviticus 23:38", "kind": "meaning", "severity": "medium", "note": "gifts, vows, freewill offerings all rendered 'protection'"}
+{"ref": "Leviticus 23:39", "kind": "meaning", "severity": "high", "note": "fifteenth rendered fourteenth year; eighth day rendered 'blood day'; produce lost"}
+{"ref": "Leviticus 23:40", "kind": "meaning", "severity": "high", "note": "fruit, palm, leafy boughs, willows rendered 'sheep heads'; seven years"}
+{"ref": "Leviticus 23:41", "kind": "loop", "severity": "medium", "note": "seventh month lost; phrase repeated"}
+{"ref": "Leviticus 23:42", "kind": "meaning", "severity": "high", "note": "booths rendered 'boasting'; seven years"}
+{"ref": "Leviticus 23:43", "kind": "name", "severity": "high", "note": "Egypt rendered Israel; booths rendered 'water'"}
+{"ref": "Leviticus 23:44", "kind": "name", "severity": "low", "note": "children of Israel rendered 'king Israel'"}
+{"done": "Leviticus 23", "verses": 44, "flagged": 41}
+{"ref": "Leviticus 24:1", "kind": "meaning", "severity": "high", "note": "Moses made the speaker alongside the LORD", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Leviticus 24:2", "kind": "meaning", "severity": "medium", "note": "'bring Israelites to you' instead of commanding them to bring oil; pure olive oil garbled"}
+{"ref": "Leviticus 24:3", "kind": "meaning", "severity": "medium", "note": "veil of the Testimony rendered 'protection'; 'until morning' rendered 'until this day'; 'behind the LORD'"}
+{"ref": "Leviticus 24:4", "kind": "meaning", "severity": "low", "note": "'before the LORD' rendered 'behind the LORD'"}
+{"ref": "Leviticus 24:5", "kind": "meaning", "severity": "medium", "note": "fine flour lost; two-tenths rendered 'twenty-ten'"}
+{"ref": "Leviticus 24:6", "kind": "meaning", "severity": "medium", "note": "two rows of six garbled; table lost; subject 'I'"}
+{"ref": "Leviticus 24:7", "kind": "meaning", "severity": "medium", "note": "frankincense lost; memorial rendered protection"}
+{"ref": "Leviticus 24:8", "kind": "meaning", "severity": "medium", "note": "Sabbath rendered morning; covenant rendered law; 'from king Israel's hand'"}
+{"ref": "Leviticus 24:9", "kind": "meaning", "severity": "medium", "note": "most holy rendered 'great great great sacrifice'"}
+{"ref": "Leviticus 24:10", "kind": "name", "severity": "high", "note": "Egyptian father lost; invented personal names for the woman's son and the Israelite man; 'Aaron's sons' extra"}
+{"ref": "Leviticus 24:11", "kind": "name", "severity": "high", "note": "Shelomith, Dibri, Dan misspelled (Mason နီၢ်ၡလိမံး, စီၤဒံးဘရံၤ, စီၤဒၣ်); mother rendered wife; extra invented name; blasphemy rendered 'did wrong'"}
+{"ref": "Leviticus 24:13", "kind": "meaning", "severity": "high", "note": "Moses made the speaker alongside the LORD", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Leviticus 24:14", "kind": "meaning", "severity": "high", "note": "the one who cursed rendered 'the killer'; outside the camp rendered 'into the land'"}
+{"ref": "Leviticus 24:15", "kind": "name", "severity": "high", "note": "invented vocative name added; 'curses God' rendered 'kills God'"}
+{"ref": "Leviticus 24:16", "kind": "meaning", "severity": "high", "note": "blasphemes the Name rendered 'kills the LORD's voice'; foreigner/native rendered priest/Israelites"}
+{"ref": "Leviticus 24:18", "kind": "meaning", "severity": "low", "note": "animal rendered vague 'thing'"}
+{"ref": "Leviticus 24:19", "kind": "meaning", "severity": "medium", "note": "neighbour rendered 'his father'"}
+{"ref": "Leviticus 24:20", "kind": "loop", "severity": "high", "note": "wound/eye/tooth all rendered 'head for head' three times"}
+{"ref": "Leviticus 24:22", "kind": "meaning", "severity": "low", "note": "one judgment rendered 'protection'"}
+{"ref": "Leviticus 24:23", "kind": "meaning", "severity": "high", "note": "outside the camp rendered 'into the land'; cursed rendered 'killer'; 'commanded Moses' lost"}
+{"done": "Leviticus 24", "verses": 23, "flagged": 20}
+{"ref": "Leviticus 25:1", "kind": "name", "severity": "high", "note": "Jacob made the speaker; Moses and Mount Sinai lost", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့လၢကစၢၢ်စံၤနါအလိၤ, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Leviticus 25:2", "kind": "meaning", "severity": "medium", "note": "'the land must rest' rendered 'they will put the land on this day'"}
+{"ref": "Leviticus 25:3", "kind": "missing", "severity": "medium", "note": "'for six years' lost twice"}
+{"ref": "Leviticus 25:4", "kind": "meaning", "severity": "high", "note": "negation particle missing: reads 'you must sow your field'; sabbath rendered 'morning'"}
+{"ref": "Leviticus 25:5", "kind": "meaning", "severity": "medium", "note": "negation missing; year of rest rendered 'morning year'"}
+{"ref": "Leviticus 25:6", "kind": "meaning", "severity": "medium", "note": "servant, maid, hired worker garbled"}
+{"ref": "Leviticus 25:7", "kind": "meaning", "severity": "medium", "note": "livestock and wild animals rendered vague 'thing'"}
+{"ref": "Leviticus 25:8", "kind": "meaning", "severity": "high", "note": "numbers garbled; forty-nine rendered twenty-nine"}
+{"ref": "Leviticus 25:9", "kind": "meaning", "severity": "medium", "note": "Day of Atonement rendered 'day of sacrifice'; horn rendered 'iron head sound'"}
+{"ref": "Leviticus 25:10", "kind": "meaning", "severity": "high", "note": "fiftieth year rendered fortieth; jubilee rendered 'this day'"}
+{"ref": "Leviticus 25:11", "kind": "loop", "severity": "high", "note": "fiftieth rendered fortieth; negation missing; clause repeated"}
+{"ref": "Leviticus 25:12", "kind": "meaning", "severity": "medium", "note": "year of liberty rendered 'rising-day year'"}
+{"ref": "Leviticus 25:13", "kind": "meaning", "severity": "medium", "note": "jubilee rendered 'this day'; inheritance rendered 'sacrifice'"}
+{"ref": "Leviticus 25:14", "kind": "meaning", "severity": "medium", "note": "sell/buy/deceive garbled; negation missing"}
+{"ref": "Leviticus 25:15", "kind": "meaning", "severity": "medium", "note": "jubilee rendered 'this day'; buy/sell by harvests lost"}
+{"ref": "Leviticus 25:16", "kind": "loop", "severity": "high", "note": "'lower when fewer' lost: both clauses say 'raise it when years are many'"}
+{"ref": "Leviticus 25:17", "kind": "meaning", "severity": "medium", "note": "deceive rendered 'beg'; fear rendered 'know'; negation missing"}
+{"ref": "Leviticus 25:21", "kind": "meaning", "severity": "high", "note": "blessing rendered 'protection'; sixth year rendered fourth"}
+{"ref": "Leviticus 25:22", "kind": "meaning", "severity": "high", "note": "eighth year rendered fourth; new harvest rendered 'evening'"}
+{"ref": "Leviticus 25:23", "kind": "meaning", "severity": "medium", "note": "'must not be sold' rendered 'must not be set up'; 'the LORD said' inserted"}
+{"ref": "Leviticus 25:25", "kind": "meaning", "severity": "high", "note": "brother rendered son; 'becomes poor' rendered 'sojourns'; redemption garbled"}
+{"ref": "Leviticus 25:26", "kind": "meaning", "severity": "medium", "note": "'has no one to redeem' garbled"}
+{"ref": "Leviticus 25:28", "kind": "meaning", "severity": "medium", "note": "jubilee rendered 'morning year'"}
+{"ref": "Leviticus 25:29", "kind": "meaning", "severity": "medium", "note": "walled city rendered 'king's city'; redemption period garbled"}
+{"ref": "Leviticus 25:30", "kind": "meaning", "severity": "medium", "note": "'before the year is complete' rendered 'on that day'; jubilee rendered 'this day'"}
+{"ref": "Leviticus 25:31", "kind": "meaning", "severity": "medium", "note": "unwalled villages rendered 'without turban'; jubilee rendered 'this day'"}
+{"ref": "Leviticus 25:33", "kind": "meaning", "severity": "medium", "note": "city of his inheritance rendered 'king's city'; jubilee rendered 'this day'; 'the LORD said' inserted"}
+{"ref": "Leviticus 25:34", "kind": "meaning", "severity": "medium", "note": "suburb fields rendered 'road'; 'the LORD said' inserted"}
+{"ref": "Leviticus 25:35", "kind": "meaning", "severity": "medium", "note": "brother rendered father; 'becomes poor' lost"}
+{"ref": "Leviticus 25:36", "kind": "meaning", "severity": "medium", "note": "interest/profit lost; fear rendered 'know'"}
+{"ref": "Leviticus 25:37", "kind": "meaning", "severity": "high", "note": "prohibition on lending at interest lost; garbled"}
+{"ref": "Leviticus 25:38", "kind": "name", "severity": "high", "note": "Egypt rendered Israel; Canaan misspelled (Mason ကနၤဧၣ်)"}
+{"ref": "Leviticus 25:39", "kind": "meaning", "severity": "high", "note": "brother rendered son/daughter; becoming poor and selling himself lost"}
+{"ref": "Leviticus 25:40", "kind": "meaning", "severity": "medium", "note": "hired worker rendered 'gatherer'; jubilee rendered 'this day'"}
+{"ref": "Leviticus 25:42", "kind": "name", "severity": "high", "note": "Egypt rendered Israel"}
+{"ref": "Leviticus 25:43", "kind": "meaning", "severity": "medium", "note": "negation missing; fear rendered 'rejoice'"}
+{"ref": "Leviticus 25:44", "kind": "meaning", "severity": "medium", "note": "female servants garbled; buying rendered 'put'"}
+{"ref": "Leviticus 25:45", "kind": "meaning", "severity": "medium", "note": "buying rendered 'put away'; families rendered fathers"}
+{"ref": "Leviticus 25:46", "kind": "meaning", "severity": "high", "note": "prohibition lost: reads 'you must be king over your sons, the Israelites'"}
+{"ref": "Leviticus 25:47", "kind": "loop", "severity": "high", "note": "foreigner becoming rich and brother selling himself lost; 'sojourner' repeated"}
+{"ref": "Leviticus 25:48", "kind": "meaning", "severity": "medium", "note": "relative rendered 'priest'"}
+{"ref": "Leviticus 25:49", "kind": "meaning", "severity": "high", "note": "brother/uncle/cousin rendered father/father's father; redeem rendered 'clothe'"}
+{"ref": "Leviticus 25:50", "kind": "meaning", "severity": "medium", "note": "jubilee rendered 'this day'; hired worker wages lost"}
+{"ref": "Leviticus 25:51", "kind": "meaning", "severity": "medium", "note": "redemption price garbled"}
+{"ref": "Leviticus 25:52", "kind": "meaning", "severity": "high", "note": "fewer years rendered 'more years'"}
+{"ref": "Leviticus 25:54", "kind": "meaning", "severity": "medium", "note": "jubilee rendered 'vain year'; children rendered fathers"}
+{"ref": "Leviticus 25:55", "kind": "name", "severity": "high", "note": "Egypt rendered Israel; servants rendered 'in my hand'"}
+{"done": "Leviticus 25", "verses": 55, "flagged": 47}
+{"ref": "Leviticus 26:1", "kind": "meaning", "severity": "medium", "note": "idols, carved images, pillars, stones lost; 'make yourselves vain'"}
+{"ref": "Leviticus 26:2", "kind": "meaning", "severity": "medium", "note": "reverence my sanctuary rendered 'pity my house'; Sabbath rendered morning"}
+{"ref": "Leviticus 26:4", "kind": "meaning", "severity": "high", "note": "rain rendered FIRE; trees rendered water"}
+{"ref": "Leviticus 26:5", "kind": "loop", "severity": "high", "note": "threshing/harvest/planting rendered repeated nonsense"}
+{"ref": "Leviticus 26:6", "kind": "meaning", "severity": "high", "note": "peace rendered 'protection'; removing dangerous beasts rendered 'I will set up lies on the earth'"}
+{"ref": "Leviticus 26:7", "kind": "meaning", "severity": "low", "note": "chase rendered 'bring'"}
+{"ref": "Leviticus 26:8", "kind": "meaning", "severity": "high", "note": "five/hundred/ten thousand rendered 'great ones / hundreds'"}
+{"ref": "Leviticus 26:10", "kind": "meaning", "severity": "medium", "note": "old harvest rendered 'big thing'; clearing for new lost"}
+{"ref": "Leviticus 26:13", "kind": "name", "severity": "high", "note": "Egypt rendered Israel; slaves rendered 'vain'"}
+{"ref": "Leviticus 26:15", "kind": "loop", "severity": "medium", "note": "'not do my law' repeated four times; reject/despise/break covenant lost"}
+{"ref": "Leviticus 26:16", "kind": "meaning", "severity": "medium", "note": "consumption and fever garbled; seed rendered 'blood'"}
+{"ref": "Leviticus 26:17", "kind": "meaning", "severity": "high", "note": "reversed: 'you will kill your enemies' instead of being struck down; fleeing lost"}
+{"ref": "Leviticus 26:18", "kind": "meaning", "severity": "medium", "note": "seven times rendered seven persons; discipline rendered destroy"}
+{"ref": "Leviticus 26:19", "kind": "meaning", "severity": "high", "note": "sky rendered earth; bronze rendered oil; pride lost"}
+{"ref": "Leviticus 26:20", "kind": "meaning", "severity": "low", "note": "trees rendered 'foot'; produce rendered 'body'"}
+{"ref": "Leviticus 26:21", "kind": "meaning", "severity": "high", "note": "'not listen to me' rendered 'not kill me'"}
+{"ref": "Leviticus 26:22", "kind": "meaning", "severity": "high", "note": "wild animals rendered 'images'; livestock garbled"}
+{"ref": "Leviticus 26:23", "kind": "meaning", "severity": "medium", "note": "walk contrary rendered 'sojourn with me'"}
+{"ref": "Leviticus 26:24", "kind": "meaning", "severity": "high", "note": "wrath rendered fear; seven times rendered seven years"}
+{"ref": "Leviticus 26:25", "kind": "meaning", "severity": "medium", "note": "fleeing into cities rendered 'bring to your land'; plague rendered 'trouble'"}
+{"ref": "Leviticus 26:26", "kind": "meaning", "severity": "medium", "note": "ten women rendered ten persons; oven rendered 'hot water'"}
+{"ref": "Leviticus 26:27", "kind": "meaning", "severity": "high", "note": "'not listen to me' rendered 'not kill me'"}
+{"ref": "Leviticus 26:28", "kind": "meaning", "severity": "high", "note": "fury rendered fear; seven times rendered seven years; discipline rendered 'make wrong'"}
+{"ref": "Leviticus 26:30", "kind": "loop", "severity": "high", "note": "altars/pillars rendered 'kill your protection' twice; idols lost; 'despise' rendered 'kill'"}
+{"ref": "Leviticus 26:31", "kind": "meaning", "severity": "medium", "note": "wasteland rendered 'outside the earth'; fragrance rendered 'flesh'"}
+{"ref": "Leviticus 26:32", "kind": "meaning", "severity": "medium", "note": "desolate/appalled rendered nonsense"}
+{"ref": "Leviticus 26:33", "kind": "meaning", "severity": "medium", "note": "scatter among nations rendered 'outside the earth'; desolate rendered 'image'"}
+{"ref": "Leviticus 26:34", "kind": "loop", "severity": "medium", "note": "sabbaths rendered 'morning years'; desolation lost; phrase repeated"}
+{"ref": "Leviticus 26:36", "kind": "meaning", "severity": "medium", "note": "faint-hearted and leaf's whisper garbled"}
+{"ref": "Leviticus 26:37", "kind": "meaning", "severity": "medium", "note": "brother rendered fathers"}
+{"ref": "Leviticus 26:39", "kind": "meaning", "severity": "medium", "note": "rot away rendered 'faint'; sins rendered 'enemies'"}
+{"ref": "Leviticus 26:40", "kind": "meaning", "severity": "medium", "note": "confess rendered 'protect'; rebellion garbled"}
+{"ref": "Leviticus 26:41", "kind": "meaning", "severity": "medium", "note": "circumcised hearts and accepting guilt garbled"}
+{"ref": "Leviticus 26:42", "kind": "name", "severity": "high", "note": "Isaac and Abraham misspelled (Mason စီၤအံၤစဲး, စီၤအၤဘြၤဟၣ်); remember rendered 'know'"}
+{"ref": "Leviticus 26:43", "kind": "meaning", "severity": "medium", "note": "sabbaths/desolation/guilt garbled"}
+{"ref": "Leviticus 26:44", "kind": "loop", "severity": "high", "note": "'I will kill them / will not kill them' repeated and contradictory"}
+{"ref": "Leviticus 26:45", "kind": "name", "severity": "high", "note": "Egypt rendered Israel; nations rendered 'outside the earth'"}
+{"ref": "Leviticus 26:46", "kind": "name", "severity": "high", "note": "Moses rendered as invented name; Sinai misspelled (Mason ကစၢၢ်စံၤနါ); statutes/judgments/teachings all 'protection'"}
+{"done": "Leviticus 26", "verses": 46, "flagged": 38}
+{"ref": "Leviticus 27:1", "kind": "meaning", "severity": "high", "note": "Moses made the speaker alongside the LORD", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Leviticus 27:2", "kind": "missing", "severity": "medium", "note": "valuation of persons lost; 'set it like yourselves'"}
+{"ref": "Leviticus 27:3", "kind": "meaning", "severity": "high", "note": "twenty to sixty rendered 'twenty to twenty'; fifty shekels garbled; shekel spelled oddly (Mason ၡက့လး)"}
+{"ref": "Leviticus 27:4", "kind": "meaning", "severity": "medium", "note": "female rendered 'a shekel person'"}
+{"ref": "Leviticus 27:5", "kind": "meaning", "severity": "high", "note": "five to twenty rendered twenty and twenty; female rendered male; ten shekels rendered twenty"}
+{"ref": "Leviticus 27:6", "kind": "meaning", "severity": "high", "note": "five and three shekels both rendered four; female rendered male"}
+{"ref": "Leviticus 27:7", "kind": "meaning", "severity": "high", "note": "sixty rendered twenty; fifteen rendered ten; female rendered male"}
+{"ref": "Leviticus 27:9", "kind": "meaning", "severity": "high", "note": "animal vowed as sacrifice rendered 'protection on the earth'; 'shall be holy' lost"}
+{"ref": "Leviticus 27:10", "kind": "meaning", "severity": "low", "note": "'bad' rendered 'flesh'"}
+{"ref": "Leviticus 27:11", "kind": "missing", "severity": "medium", "note": "unclean animal lost"}
+{"ref": "Leviticus 27:12", "kind": "meaning", "severity": "medium", "note": "assess value rendered 'protect'"}
+{"ref": "Leviticus 27:13", "kind": "meaning", "severity": "high", "note": "fifth part rendered fourteen"}
+{"ref": "Leviticus 27:14", "kind": "loop", "severity": "medium", "note": "assess rendered 'protect' repeated; 'bad' lost"}
+{"ref": "Leviticus 27:15", "kind": "missing", "severity": "medium", "note": "fifth part lost; dedicator rendered 'one who did wrong'"}
+{"ref": "Leviticus 27:16", "kind": "meaning", "severity": "high", "note": "barley rendered 'blood'; fifty shekels garbled"}
+{"ref": "Leviticus 27:17", "kind": "meaning", "severity": "high", "note": "Jubilee rendered 'sitting-day year'; dedicate rendered 'do wrong'"}
+{"ref": "Leviticus 27:18", "kind": "meaning", "severity": "medium", "note": "after Jubilee / remaining years / reduction garbled"}
+{"ref": "Leviticus 27:19", "kind": "meaning", "severity": "high", "note": "fifth part rendered 'ten ten'"}
+{"ref": "Leviticus 27:20", "kind": "meaning", "severity": "medium", "note": "'not redeemed and sold' garbled"}
+{"ref": "Leviticus 27:21", "kind": "meaning", "severity": "medium", "note": "Jubilee rendered 'this day'; 'belongs to the priest' lost"}
+{"ref": "Leviticus 27:22", "kind": "meaning", "severity": "medium", "note": "dedicate rendered 'do wrong'; bought field garbled"}
+{"ref": "Leviticus 27:23", "kind": "meaning", "severity": "medium", "note": "Jubilee rendered 'this day'; assessment rendered 'protection'"}
+{"ref": "Leviticus 27:24", "kind": "meaning", "severity": "medium", "note": "Jubilee rendered 'sitting-day year'; original owner rendered 'father of the earth'"}
+{"ref": "Leviticus 27:25", "kind": "name", "severity": "low", "note": "gerah and shekel spelled differently from Mason (က့ရၤ, ၡက့လး)"}
+{"ref": "Leviticus 27:26", "kind": "meaning", "severity": "high", "note": "firstborn lost; ox/sheep rendered 'mountain/hill'"}
+{"ref": "Leviticus 27:27", "kind": "meaning", "severity": "high", "note": "unclean animal lost; fifth rendered 'ten ten'; sale at value rendered 'worship'"}
+{"ref": "Leviticus 27:28", "kind": "meaning", "severity": "high", "note": "devoted things garbled; man/beast negated; most holy rendered 'great sacrifice'"}
+{"ref": "Leviticus 27:29", "kind": "meaning", "severity": "high", "note": "inverted: 'let him not be put to death'"}
+{"ref": "Leviticus 27:30", "kind": "meaning", "severity": "medium", "note": "grain rendered 'oil', fruit of trees rendered 'foot'"}
+{"ref": "Leviticus 27:31", "kind": "loop", "severity": "high", "note": "fifth part lost; clause repeated three times"}
+{"ref": "Leviticus 27:32", "kind": "loop", "severity": "high", "note": "herd and flock rendered 'sheep and bird'; clause repeated three times; rod lost"}
+{"ref": "Leviticus 27:33", "kind": "meaning", "severity": "medium", "note": "male/female rendered 'one child and another'"}
+{"ref": "Leviticus 27:34", "kind": "name", "severity": "low", "note": "Sinai misspelled (Mason ကစၢၢ်စံၤနါ); commandments rendered protection"}
+{"done": "Leviticus 27", "verses": 34, "flagged": 33}
+{"ref": "Numbers 1:1", "kind": "name", "severity": "high", "note": "reads 'when Israel came back to the land of Israel, twentieth year'; Egypt, Moses, Sinai wilderness, tent of meeting and first day lost", "fix": "ဒီးလၢအဟးထီၣ်ကွံာ်လၢကီၢ်အဲၤကူပတူးအလီၢ်ခံ, ခံနံၣ်တနံၣ်, လါခံလါတလါထီၣ်တနံၤန့ၣ်ယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့လၢပှၢ်မုၢ်ကနၢစံၤနါလၢတၢ်အိၣ်ဖှိၣ်အဒဲပူၤ, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Numbers 1:2", "kind": "meaning", "severity": "medium", "note": "census garbled; 'each male' rendered 'son and daughter'"}
+{"ref": "Numbers 1:3", "kind": "meaning", "severity": "medium", "note": "'go out to war' rendered 'go and assemble'"}
+{"ref": "Numbers 1:4", "kind": "extra", "severity": "medium", "note": "tribe rendered 'king's land'; 'and Aaron said' inserted"}
+{"ref": "Numbers 1:5", "kind": "name", "severity": "high", "note": "Shedeur and Elizur misspelled and order garbled; Reuben misspelled (Mason ရူၤဘ့ၣ်); whole line duplicated"}
+{"ref": "Numbers 1:6", "kind": "name", "severity": "medium", "note": "Simeon, Zurishaddai, Shelumiel misspelled (Mason စူၤမ့းအိၣ်, စူၤရံၡးဒံၤ, ၡလူမံၤအ့လး)"}
+{"ref": "Numbers 1:7", "kind": "name", "severity": "medium", "note": "Amminadab, Nahshon misspelled (Mason ဧမံၤနဒး, နၤဃၡိၣ်)"}
+{"ref": "Numbers 1:8", "kind": "name", "severity": "medium", "note": "Issachar, Zuar, Nethanel misspelled (Mason ယံးစၣ်ကၢ်, စူဧၢ်, နၤသန့လး)"}
+{"ref": "Numbers 1:9", "kind": "name", "severity": "medium", "note": "Zebulun, Helon, Eliab misspelled (Mason စဘူလိၣ်, ဃ့လူၣ်, အလံအာ်)"}
+{"ref": "Numbers 1:10", "kind": "name", "severity": "high", "note": "Elishama rendered 'Israel'; Ephraim and Manasseh lost; Joseph misspelled; Pedahzur/Gamaliel garbled"}
+{"ref": "Numbers 1:11", "kind": "name", "severity": "medium", "note": "Benjamin, Gideoni misspelled (Mason ဘံၣ်ယၤမံၣ်, ကံးဒဧိနံၤ)"}
+{"ref": "Numbers 1:12", "kind": "name", "severity": "low", "note": "Ammishaddai, Ahiezer misspelled (Mason ဧးမံၤၡးဒံၤ, အဃံၤဧ့စ့ၢ်)"}
+{"ref": "Numbers 1:13", "kind": "name", "severity": "medium", "note": "Ocran, Pagiel misspelled (Mason ဧးကရၣ်, ပးကံၤအ့လး)"}
+{"ref": "Numbers 1:14", "kind": "name", "severity": "medium", "note": "Deuel, Eliasaph misspelled (Mason ဒဧူၤအ့လး, အ့လယၤစာ်)"}
+{"ref": "Numbers 1:15", "kind": "name", "severity": "high", "note": "Naphtali rendered like Ephraim (နးဖရဲၣ်); Enan, Ahira misspelled (Mason နးသၤလံ, ဧ့နၣ်, အဃံရၤ)"}
+{"ref": "Numbers 1:16", "kind": "meaning", "severity": "medium", "note": "'called by the community' rendered 'priests said'; leaders rendered priests"}
+{"ref": "Numbers 1:17", "kind": "extra", "severity": "medium", "note": "'whose names were listed' lost; 'and Aaron said' inserted"}
+{"ref": "Numbers 1:18", "kind": "meaning", "severity": "high", "note": "first day of second month rendered 'month two years, twenty-first day'; families rendered 'dust of the earth'"}
+{"ref": "Numbers 1:19", "kind": "name", "severity": "high", "note": "wilderness of Sinai rendered 'land of Zuri'"}
+{"ref": "Numbers 1:20", "kind": "name", "severity": "high", "note": "Reuben misspelled and called 'sons of Aaron'; firstborn of Israel lost"}
+{"ref": "Numbers 1:21", "kind": "meaning", "severity": "high", "note": "46,500 garbled (Mason လွံၢ်ကလးဒီးဃုကထိဒီးယဲၢ်ကယၤ); Reuben misspelled"}
+{"ref": "Numbers 1:22", "kind": "name", "severity": "high", "note": "Simeon garbled into two invented names"}
+{"ref": "Numbers 1:23", "kind": "meaning", "severity": "high", "note": "59,300 rendered '1,900 and 300'; Simeon misspelled"}
+{"ref": "Numbers 1:24", "kind": "meaning", "severity": "medium", "note": "sons of Gad rendered 'kings'; going to war rendered 'bring things'"}
+{"ref": "Numbers 1:25", "kind": "meaning", "severity": "high", "note": "45,650 garbled ('forty forty ninety ninety')"}
+{"ref": "Numbers 1:27", "kind": "meaning", "severity": "high", "note": "74,600 garbled (Mason နွံကလးဒီးလွံၢ်ကထိဒီးဃုကယၤ)"}
+{"ref": "Numbers 1:28", "kind": "name", "severity": "high", "note": "whole census formula replaced by a string of invented names"}
+{"ref": "Numbers 1:29", "kind": "meaning", "severity": "high", "note": "54,400 garbled (Mason ယဲၢ်ကလးဒီးလွံၢ်ကထိဒီးလွံၢ်ကယၤ); Issachar misspelled"}
+{"ref": "Numbers 1:30", "kind": "name", "severity": "high", "note": "Zebulun garbled into two invented names"}
+{"ref": "Numbers 1:31", "kind": "meaning", "severity": "high", "note": "57,400 garbled (Mason ယဲၢ်ကလးဒီးနွံကထိဒီးလွံၢ်ကယၤ)"}
+{"ref": "Numbers 1:32", "kind": "name", "severity": "medium", "note": "Joseph misspelled; 'Israel's fathers' inserted"}
+{"ref": "Numbers 1:33", "kind": "meaning", "severity": "high", "note": "40,500 rendered '40,000 + 2,000 + 2,000'"}
+{"ref": "Numbers 1:34", "kind": "name", "severity": "medium", "note": "Manasseh misspelled (Mason မနၤရှ့ၤ)"}
+{"ref": "Numbers 1:35", "kind": "meaning", "severity": "high", "note": "32,200 rendered '300 200 200'"}
+{"ref": "Numbers 1:37", "kind": "meaning", "severity": "high", "note": "35,400 rendered '300 400 400'"}
+{"ref": "Numbers 1:38", "kind": "extra", "severity": "medium", "note": "'Israel's fathers' inserted after Dan"}
+{"ref": "Numbers 1:39", "kind": "meaning", "severity": "high", "note": "62,700 garbled (Mason ဃုကလးဒီးခံကထိဒီးနွံကယၤ)"}
+{"ref": "Numbers 1:40", "kind": "name", "severity": "high", "note": "Asher garbled and joined to 'Aaron'"}
+{"ref": "Numbers 1:41", "kind": "meaning", "severity": "high", "note": "41,500 garbled"}
+{"ref": "Numbers 1:42", "kind": "name", "severity": "medium", "note": "Naphtali misspelled (Mason နးသၤလံ)"}
+{"ref": "Numbers 1:43", "kind": "meaning", "severity": "high", "note": "53,400 garbled; Naphtali spelled like Ephraim"}
+{"ref": "Numbers 1:44", "kind": "name", "severity": "high", "note": "Moses rendered Jacob; leaders rendered kings"}
+{"ref": "Numbers 1:45", "kind": "meaning", "severity": "medium", "note": "'able to go to war' rendered 'must return'"}
+{"ref": "Numbers 1:46", "kind": "meaning", "severity": "high", "note": "603,550 garbled (Mason ဃုကလီၤဒီးသၢကထိဒီးယဲၢ်ကယၤဒီးယဲၢ်ဆံ)"}
+{"ref": "Numbers 1:48", "kind": "meaning", "severity": "high", "note": "Moses made the speaker alongside the LORD", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Numbers 1:49", "kind": "meaning", "severity": "high", "note": "negation particle missing on both clauses: reads 'you must number Levi'"}
+{"ref": "Numbers 1:50", "kind": "meaning", "severity": "medium", "note": "Tent of the Testimony rendered 'way of protection'; furnishings rendered 'sacrifices'"}
+{"ref": "Numbers 1:51", "kind": "meaning", "severity": "medium", "note": "'whoever comes near without permission' rendered 'whoever gathers'"}
+{"ref": "Numbers 1:52", "kind": "extra", "severity": "medium", "note": "banners/divisions lost; 'and Aaron said' inserted"}
+{"ref": "Numbers 1:53", "kind": "meaning", "severity": "medium", "note": "plague rendered 'trouble'; community rendered 'king Israel's house'"}
+{"ref": "Numbers 1:54", "kind": "missing", "severity": "low", "note": "'commanded Moses' lost"}
+{"done": "Numbers 1", "verses": 54, "flagged": 51}
+{"ref": "Numbers 2:1", "kind": "meaning", "severity": "high", "note": "the LORD dropped: Moses and Aaron become the speakers", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့, ဒီးစီၤအၤဟရိၣ်, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Numbers 2:2", "kind": "meaning", "severity": "medium", "note": "banner rendered 'head'; Tent of the Testimony rendered 'protection'"}
+{"ref": "Numbers 2:3", "kind": "loop", "severity": "high", "note": "east/sunrise lost; Nahshon line repeated; Amminadab/Nahshon misspelled (Mason ဧမံၤနဒး, နၤဃၡိၣ်)"}
+{"ref": "Numbers 2:4", "kind": "meaning", "severity": "high", "note": "74,600 garbled (Mason နွံကလးဒီးလွံၢ်ကထိဒီးဃုကယၤ)"}
+{"ref": "Numbers 2:5", "kind": "name", "severity": "medium", "note": "Issachar, Zuar, Nethanel misspelled (Mason ယံးစၣ်ကၢ်, စူဧၢ်, နၤသန့လး)"}
+{"ref": "Numbers 2:6", "kind": "meaning", "severity": "high", "note": "54,400 garbled"}
+{"ref": "Numbers 2:7", "kind": "name", "severity": "medium", "note": "Zebulun, Helon, Eliab misspelled"}
+{"ref": "Numbers 2:8", "kind": "meaning", "severity": "high", "note": "57,400 garbled"}
+{"ref": "Numbers 2:9", "kind": "meaning", "severity": "high", "note": "186,400 garbled; 'first to set out' rendered 'return'"}
+{"ref": "Numbers 2:10", "kind": "name", "severity": "high", "note": "south lost; Reuben spelled two ways in one verse; Shedeur/Elizur misspelled"}
+{"ref": "Numbers 2:11", "kind": "meaning", "severity": "high", "note": "count garbled"}
+{"ref": "Numbers 2:12", "kind": "name", "severity": "medium", "note": "Simeon, Zurishaddai, Shelumiel misspelled; leader rendered 'king'"}
+{"ref": "Numbers 2:13", "kind": "meaning", "severity": "high", "note": "59,300 garbled"}
+{"ref": "Numbers 2:14", "kind": "name", "severity": "medium", "note": "Reuel/Deuel and Eliasaph misspelled"}
+{"ref": "Numbers 2:15", "kind": "meaning", "severity": "high", "note": "45,650 garbled"}
+{"ref": "Numbers 2:16", "kind": "meaning", "severity": "high", "note": "151,450 garbled; 'second to set out' rendered 'two persons return'"}
+{"ref": "Numbers 2:17", "kind": "meaning", "severity": "medium", "note": "Tent rendered 'protection'; banners rendered 'mountain'"}
+{"ref": "Numbers 2:18", "kind": "meaning", "severity": "high", "note": "west rendered EAST; banner rendered 'mountain'; Ammihud/Elishama misspelled"}
+{"ref": "Numbers 2:19", "kind": "meaning", "severity": "high", "note": "40,500 garbled"}
+{"ref": "Numbers 2:20", "kind": "name", "severity": "medium", "note": "Manasseh, Pedahzur, Gamaliel misspelled (Mason မနၤရှ့ၤ, ပၤဒၤစူၢ်, ကမၤလ့လး)"}
+{"ref": "Numbers 2:21", "kind": "meaning", "severity": "high", "note": "32,200 rendered '3,000 2,000 200'"}
+{"ref": "Numbers 2:22", "kind": "name", "severity": "low", "note": "Gideoni misspelled (Mason ကံးဒဧိနံၤ)"}
+{"ref": "Numbers 2:23", "kind": "meaning", "severity": "high", "note": "35,400 garbled"}
+{"ref": "Numbers 2:24", "kind": "meaning", "severity": "high", "note": "107,100 garbled; 'third to set out' rendered 'ten and one'"}
+{"ref": "Numbers 2:25", "kind": "name", "severity": "medium", "note": "north lost; Dan rendered ဒၤနး; Ammishaddai/Ahiezer misspelled"}
+{"ref": "Numbers 2:26", "kind": "meaning", "severity": "high", "note": "62,700 garbled"}
+{"ref": "Numbers 2:27", "kind": "name", "severity": "medium", "note": "Ocran, Pagiel misspelled; leader rendered 'king'"}
+{"ref": "Numbers 2:28", "kind": "meaning", "severity": "high", "note": "41,500 garbled"}
+{"ref": "Numbers 2:29", "kind": "name", "severity": "medium", "note": "Naphtali, Enan, Ahira misspelled (Mason နးသၤလံ, ဧ့နၣ်, အဃံရၤ)"}
+{"ref": "Numbers 2:30", "kind": "meaning", "severity": "high", "note": "53,400 garbled"}
+{"ref": "Numbers 2:31", "kind": "meaning", "severity": "high", "note": "total garbled; Dan misspelled; 'last to set out' rendered 'two persons'"}
+{"ref": "Numbers 2:32", "kind": "meaning", "severity": "high", "note": "603,550 garbled"}
+{"done": "Numbers 2", "verses": 34, "flagged": 32}
+{"ref": "Numbers 3:1", "kind": "name", "severity": "high", "note": "Moses rendered as invented name (စီၤၡံၡး) twice; 'descendants' lost; Sinai misspelled"}
+{"ref": "Numbers 3:2", "kind": "name", "severity": "medium", "note": "Nadab, Abihu, Eleazar, Ithamar misspelled (Mason နၤဒး, အဘံဟူၤ, အလၤဧစၢ်, အံသမၢ်); 'firstborn' lost"}
+{"ref": "Numbers 3:3", "kind": "meaning", "severity": "low", "note": "anointed rendered 'set up'"}
+{"ref": "Numbers 3:4", "kind": "name", "severity": "high", "note": "wilderness of Sinai rendered 'land of Zuri'; Eleazar replaced by Aaron; Ithamar garbled; 'no children' lost"}
+{"ref": "Numbers 3:5", "kind": "meaning", "severity": "high", "note": "Moses made the speaker alongside the LORD", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Numbers 3:6", "kind": "meaning", "severity": "medium", "note": "Aaron the priest rendered 'king Aaron'"}
+{"ref": "Numbers 3:7", "kind": "meaning", "severity": "medium", "note": "'guard responsibilities' rendered 'put him'"}
+{"ref": "Numbers 3:8", "kind": "meaning", "severity": "medium", "note": "furnishings and responsibilities garbled"}
+{"ref": "Numbers 3:9", "kind": "meaning", "severity": "medium", "note": "Aaron's sons rendered 'Aaron's fathers'"}
+{"ref": "Numbers 3:10", "kind": "meaning", "severity": "medium", "note": "guarding priesthood rendered 'protection' repeated; inner sanctuary lost"}
+{"ref": "Numbers 3:11", "kind": "meaning", "severity": "high", "note": "Moses made the speaker alongside the LORD", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Numbers 3:12", "kind": "meaning", "severity": "high", "note": "firstborn rendered 'Israelite fathers'"}
+{"ref": "Numbers 3:13", "kind": "name", "severity": "high", "note": "Egypt rendered Israel; firstborn rendered 'image-makers'; consecrated rendered 'did wrong'"}
+{"ref": "Numbers 3:14", "kind": "name", "severity": "high", "note": "LORD speaks to Jacob; wilderness of Sinai rendered 'land of Zuri'"}
+{"ref": "Numbers 3:15", "kind": "meaning", "severity": "low", "note": "'a month old' rendered 'a year and a month'"}
+{"ref": "Numbers 3:17", "kind": "name", "severity": "medium", "note": "Gershon, Kohath misspelled (Mason က့ရၡိၣ်, ကဃး); 'sons' rendered fathers"}
+{"ref": "Numbers 3:18", "kind": "name", "severity": "high", "note": "extra names added; Libni, Shimei misspelled (Mason လံးဘနံၤ, ၡံမံၤ)"}
+{"ref": "Numbers 3:19", "kind": "name", "severity": "medium", "note": "Amram, Izhar, Hebron, Uzziel misspelled (Mason ဧၤမရၣ်, ယံးစတၢ်, ဃ့ဘြိၣ်, ဧူးစံၤအ့လး)"}
+{"ref": "Numbers 3:20", "kind": "name", "severity": "low", "note": "Mahli, Mushi misspelled (Mason မးဃလံၤ, မူၡံၤ)"}
+{"ref": "Numbers 3:21", "kind": "name", "severity": "low", "note": "Libni spelled differently again"}
+{"ref": "Numbers 3:22", "kind": "meaning", "severity": "high", "note": "7,500 rendered 7,900"}
+{"ref": "Numbers 3:23", "kind": "meaning", "severity": "high", "note": "west rendered EAST"}
+{"ref": "Numbers 3:24", "kind": "name", "severity": "low", "note": "Lael, Eliasaph misspelled (Mason လၤအ့လး, အ့လယၤစာ်)"}
+{"ref": "Numbers 3:25", "kind": "meaning", "severity": "medium", "note": "covering rendered 'turban'; Tent of Meeting rendered 'protection'"}
+{"ref": "Numbers 3:26", "kind": "meaning", "severity": "medium", "note": "courtyard curtains and cords garbled"}
+{"ref": "Numbers 3:27", "kind": "name", "severity": "low", "note": "Izhar, Uzziel and Kohath misspelled"}
+{"ref": "Numbers 3:28", "kind": "meaning", "severity": "high", "note": "8,600 garbled; 'guarded the holy things' rendered 'put things outside the earth'"}
+{"ref": "Numbers 3:29", "kind": "meaning", "severity": "medium", "note": "southern side lost/garbled"}
+{"ref": "Numbers 3:30", "kind": "name", "severity": "low", "note": "Uzziel and Elizaphan misspelled (Mason ဧူးစံၤအ့လး, အလံစဖၣ်)"}
+{"ref": "Numbers 3:31", "kind": "meaning", "severity": "high", "note": "ark rendered 'iron head'; table rendered a name (Zuri); lampstand 'fire head'; curtain rendered 'oil'"}
+{"ref": "Numbers 3:32", "kind": "meaning", "severity": "medium", "note": "Eleazar misspelled; leaders rendered kings; guarding holy things garbled"}
+{"ref": "Numbers 3:34", "kind": "meaning", "severity": "high", "note": "6,200 rendered 2,200; 'a month old' rendered 'this day'"}
+{"ref": "Numbers 3:35", "kind": "name", "severity": "medium", "note": "Abihail and Zuriel misspelled; northern side garbled"}
+{"ref": "Numbers 3:36", "kind": "loop", "severity": "high", "note": "bars, posts, sockets all rendered 'turban' repeated"}
+{"ref": "Numbers 3:37", "kind": "meaning", "severity": "medium", "note": "courtyard posts/pegs/cords garbled"}
+{"ref": "Numbers 3:38", "kind": "meaning", "severity": "medium", "note": "Aaron's sons rendered 'Israel's fathers'; Israel misspelled"}
+{"ref": "Numbers 3:39", "kind": "name", "severity": "high", "note": "Moses rendered invented name; 22,000 garbled"}
+{"ref": "Numbers 3:40", "kind": "meaning", "severity": "high", "note": "the LORD dropped: Moses speaks; firstborn rendered 'head child'"}
+{"ref": "Numbers 3:41", "kind": "meaning", "severity": "high", "note": "'take the Levites for me' lost; livestock rendered 'household'"}
+{"ref": "Numbers 3:43", "kind": "meaning", "severity": "high", "note": "22,273 garbled"}
+{"ref": "Numbers 3:44", "kind": "meaning", "severity": "high", "note": "Moses made the speaker alongside the LORD", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Numbers 3:45", "kind": "missing", "severity": "medium", "note": "livestock lost; firstborn rendered 'head of fathers'"}
+{"ref": "Numbers 3:46", "kind": "meaning", "severity": "high", "note": "273 rendered 2,073"}
+{"ref": "Numbers 3:47", "kind": "meaning", "severity": "high", "note": "five shekels rendered twelve; shekel/gerah misspelled"}
+{"ref": "Numbers 3:48", "kind": "meaning", "severity": "medium", "note": "redemption silver rendered 'protection'"}
+{"ref": "Numbers 3:49", "kind": "meaning", "severity": "high", "note": "silver rendered 'oil'; Moses 'puts the Israelites' instead of taking the money"}
+{"ref": "Numbers 3:50", "kind": "meaning", "severity": "high", "note": "1,365 shekels garbled"}
+{"ref": "Numbers 3:51", "kind": "meaning", "severity": "medium", "note": "redemption silver garbled"}
+{"done": "Numbers 3", "verses": 51, "flagged": 48}
+{"ref": "Numbers 4:1", "kind": "meaning", "severity": "high", "note": "the LORD dropped: Moses and Aaron made the speakers", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့ဒီးစီၤအၤဟရိၣ်, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Numbers 4:2", "kind": "name", "severity": "low", "note": "Kohath misspelled; clans rendered 'lands'"}
+{"ref": "Numbers 4:3", "kind": "meaning", "severity": "high", "note": "fifty years rendered twenty"}
+{"ref": "Numbers 4:4", "kind": "meaning", "severity": "medium", "note": "'most holy things' rendered 'great offering'"}
+{"ref": "Numbers 4:5", "kind": "meaning", "severity": "medium", "note": "'when the camp sets out' rendered 'when the assembly gathers'; veil garbled"}
+{"ref": "Numbers 4:6", "kind": "meaning", "severity": "high", "note": "leather covering, blue cloth and poles garbled into 'turban' and 'pictures'"}
+{"ref": "Numbers 4:7", "kind": "meaning", "severity": "high", "note": "table of presence and its dishes garbled ('iron head'); bread rendered loosely"}
+{"ref": "Numbers 4:8", "kind": "loop", "severity": "medium", "note": "crimson cloth lost; 'cover' repeated"}
+{"ref": "Numbers 4:9", "kind": "meaning", "severity": "medium", "note": "lampstand, wicks and snuffers garbled"}
+{"ref": "Numbers 4:10", "kind": "meaning", "severity": "medium", "note": "carrying poles rendered 'offering'"}
+{"ref": "Numbers 4:11", "kind": "meaning", "severity": "high", "note": "golden altar rendered 'protection'; poles lost"}
+{"ref": "Numbers 4:12", "kind": "meaning", "severity": "high", "note": "holy vessels put 'in an oil pot'; blue cloth and poles lost"}
+{"ref": "Numbers 4:13", "kind": "meaning", "severity": "medium", "note": "altar rendered 'protection'; removing ashes lost"}
+{"ref": "Numbers 4:14", "kind": "meaning", "severity": "high", "note": "altar utensils garbled; leather covering and poles replaced by unrelated words"}
+{"ref": "Numbers 4:15", "kind": "meaning", "severity": "medium", "note": "'Aaron and his sons' rendered 'Aaron and Kohath'; Kohath spelled two ways"}
+{"ref": "Numbers 4:16", "kind": "meaning", "severity": "medium", "note": "Eleazar misspelled; incense and continual offering lost, oil repeated"}
+{"ref": "Numbers 4:17", "kind": "meaning", "severity": "high", "note": "the LORD dropped from formula", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့ဒီးစီၤအၤဟရိၣ်, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Numbers 4:18", "kind": "meaning", "severity": "high", "note": "negation lost: 'do not destroy' becomes 'you must kill'"}
+{"ref": "Numbers 4:19", "kind": "name", "severity": "high", "note": "'Aaron and his sons' rendered 'Aaron and Israel'"}
+{"ref": "Numbers 4:21", "kind": "meaning", "severity": "high", "note": "Moses made the speaker", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Numbers 4:22", "kind": "name", "severity": "low", "note": "Gershon misspelled"}
+{"ref": "Numbers 4:23", "kind": "meaning", "severity": "high", "note": "fifty years rendered forty"}
+{"ref": "Numbers 4:25", "kind": "meaning", "severity": "medium", "note": "tabernacle curtains and entrance screen garbled; 'on the earth' inserted"}
+{"ref": "Numbers 4:26", "kind": "meaning", "severity": "medium", "note": "courtyard hangings rendered 'turban'; cords lost"}
+{"ref": "Numbers 4:27", "kind": "name", "severity": "high", "note": "'by the mouth of Aaron and his sons' rendered Israel, Joshua and Jacob"}
+{"ref": "Numbers 4:28", "kind": "name", "severity": "low", "note": "Ithamar misspelled (Mason အံသမၢ်)"}
+{"ref": "Numbers 4:30", "kind": "meaning", "severity": "high", "note": "fifty years rendered twenty"}
+{"ref": "Numbers 4:31", "kind": "loop", "severity": "high", "note": "frames, bars, posts, sockets all rendered 'turban' repeated"}
+{"ref": "Numbers 4:32", "kind": "meaning", "severity": "medium", "note": "courtyard posts, pegs and cords garbled"}
+{"ref": "Numbers 4:33", "kind": "name", "severity": "medium", "note": "Ithamar misspelled and doubled; 'son of Aaron the priest' lost"}
+{"ref": "Numbers 4:34", "kind": "meaning", "severity": "medium", "note": "'registered' rendered 'said'"}
+{"ref": "Numbers 4:35", "kind": "meaning", "severity": "high", "note": "fifty years rendered twenty"}
+{"ref": "Numbers 4:36", "kind": "meaning", "severity": "high", "note": "2,750 garbled"}
+{"ref": "Numbers 4:37", "kind": "name", "severity": "high", "note": "'in Moses' hand' rendered 'in Jacob's hand'"}
+{"ref": "Numbers 4:39", "kind": "meaning", "severity": "high", "note": "fifty years rendered twenty"}
+{"ref": "Numbers 4:40", "kind": "meaning", "severity": "high", "note": "2,630 garbled; clans rendered 'chief priests'"}
+{"ref": "Numbers 4:41", "kind": "loop", "severity": "high", "note": "verse replaced by a list of invented names"}
+{"ref": "Numbers 4:43", "kind": "meaning", "severity": "high", "note": "fifty years rendered twenty"}
+{"ref": "Numbers 4:44", "kind": "meaning", "severity": "high", "note": "3,200 rendered 500"}
+{"ref": "Numbers 4:45", "kind": "name", "severity": "high", "note": "'in Moses' hand' rendered 'in Jacob's hand'; Merari misspelled"}
+{"ref": "Numbers 4:46", "kind": "name", "severity": "high", "note": "Moses replaced by invented name"}
+{"ref": "Numbers 4:47", "kind": "meaning", "severity": "high", "note": "fifty years rendered twenty"}
+{"ref": "Numbers 4:48", "kind": "meaning", "severity": "high", "note": "8,580 garbled"}
+{"ref": "Numbers 4:49", "kind": "name", "severity": "high", "note": "Moses rendered Jacob throughout"}
+{"done": "Numbers 4", "verses": 49, "flagged": 44}
+{"ref": "Numbers 5:1", "kind": "meaning", "severity": "high", "note": "Moses made the speaker", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Numbers 5:2", "kind": "meaning", "severity": "high", "note": "'those with a discharge' rendered 'murderers'; 'from the camp' rendered 'from the house'"}
+{"ref": "Numbers 5:3", "kind": "meaning", "severity": "medium", "note": "'outside the camp' rendered 'into the land'"}
+{"ref": "Numbers 5:4", "kind": "name", "severity": "high", "note": "second Moses rendered Jacob; 'outside the camp' rendered 'into the house'"}
+{"ref": "Numbers 5:5", "kind": "meaning", "severity": "high", "note": "Moses made the speaker", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Numbers 5:6", "kind": "meaning", "severity": "medium", "note": "'man or woman' rendered 'a person or a person'; breaking faith with the LORD lost"}
+{"ref": "Numbers 5:7", "kind": "meaning", "severity": "high", "note": "a fifth rendered a tenth"}
+{"ref": "Numbers 5:8", "kind": "meaning", "severity": "high", "note": "'has no next of kin' condition lost; atonement rendered 'destroys him'"}
+{"ref": "Numbers 5:9", "kind": "meaning", "severity": "medium", "note": "priest rendered 'protector'; contributions rendered 'tithes of great offerings'"}
+{"ref": "Numbers 5:10", "kind": "meaning", "severity": "high", "note": "'holy things' rendered 'what a wrongdoer does'"}
+{"ref": "Numbers 5:11", "kind": "meaning", "severity": "high", "note": "Moses made the speaker", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Numbers 5:12", "kind": "meaning", "severity": "high", "note": "wife's unfaithfulness lost; reads 'a man acts like his wife'"}
+{"ref": "Numbers 5:13", "kind": "meaning", "severity": "high", "note": "husband rendered 'father'; witness rendered 'protector'"}
+{"ref": "Numbers 5:14", "kind": "loop", "severity": "medium", "note": "spirit of jealousy repeated; 'whether defiled or not' lost"}
+{"ref": "Numbers 5:15", "kind": "meaning", "severity": "high", "note": "priest rendered 'protector'; barley flour rendered money; frankincense rendered 'pictures'; oil rendered 'iron'"}
+{"ref": "Numbers 5:17", "kind": "meaning", "severity": "medium", "note": "clay bowl rendered 'iron head'; dust from the tabernacle floor garbled"}
+{"ref": "Numbers 5:18", "kind": "name", "severity": "high", "note": "the woman given an invented name; 'water of bitterness' rendered 'water that kills'"}
+{"ref": "Numbers 5:19", "kind": "meaning", "severity": "high", "note": "woman given a name; husband rendered 'your wife'; 'clean from the curse' inverted"}
+{"ref": "Numbers 5:20", "kind": "meaning", "severity": "high", "note": "husband rendered 'your wife' twice"}
+{"ref": "Numbers 5:21", "kind": "meaning", "severity": "medium", "note": "woman given a name; thigh and belly curse garbled"}
+{"ref": "Numbers 5:22", "kind": "meaning", "severity": "medium", "note": "belly and thigh rendered head and hands; 'the woman' rendered 'others'"}
+{"ref": "Numbers 5:24", "kind": "meaning", "severity": "medium", "note": "bitterness/judgment rendered 'protection'"}
+{"ref": "Numbers 5:25", "kind": "missing", "severity": "medium", "note": "waving the offering lost; altar rendered 'offering'"}
+{"ref": "Numbers 5:26", "kind": "meaning", "severity": "high", "note": "burned 'on the earth' not the altar; woman given a name"}
+{"ref": "Numbers 5:27", "kind": "meaning", "severity": "high", "note": "husband rendered 'father'; belly and thigh rendered 'neck' and 'head'"}
+{"ref": "Numbers 5:28", "kind": "meaning", "severity": "high", "note": "woman given a name; 'able to conceive' lost"}
+{"ref": "Numbers 5:29", "kind": "loop", "severity": "high", "note": "one clause repeated four times; law of jealousy lost"}
+{"ref": "Numbers 5:31", "kind": "name", "severity": "high", "note": "both the man and the woman rendered as one invented name"}
+{"done": "Numbers 5", "verses": 31, "flagged": 28}
+{"ref": "Numbers 6:1", "kind": "meaning", "severity": "high", "note": "Moses made the speaker", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Numbers 6:2", "kind": "name", "severity": "medium", "note": "Nazirite misspelled (Mason နစၤရံဖိ); the vow itself lost"}
+{"ref": "Numbers 6:3", "kind": "meaning", "severity": "high", "note": "'I will not drink money'; dried grapes rendered a name"}
+{"ref": "Numbers 6:4", "kind": "meaning", "severity": "medium", "note": "'all the days of the vow' rendered 'one day'; seeds to skins lost, phrase repeated"}
+{"ref": "Numbers 6:5", "kind": "meaning", "severity": "high", "note": "'all the days' rendered 'one day'; razor lost; growing the hair garbled"}
+{"ref": "Numbers 6:6", "kind": "meaning", "severity": "medium", "note": "'all the days of the vow' rendered 'one day'"}
+{"ref": "Numbers 6:7", "kind": "meaning", "severity": "high", "note": "mother rendered 'wife'; brother and sister rendered 'son' and 'daughter'"}
+{"ref": "Numbers 6:8", "kind": "meaning", "severity": "medium", "note": "'all the days' rendered 'one day'"}
+{"ref": "Numbers 6:9", "kind": "meaning", "severity": "high", "note": "seventh day rendered 'seven years'; sudden death garbled"}
+{"ref": "Numbers 6:10", "kind": "meaning", "severity": "high", "note": "eighth day rendered 'two years'; turtledoves and pigeons rendered rams"}
+{"ref": "Numbers 6:11", "kind": "meaning", "severity": "high", "note": "atonement rendered 'do wrong'; consecrating the head rendered 'pictures'"}
+{"ref": "Numbers 6:12", "kind": "missing", "severity": "medium", "note": "rededicating the days lost; year-old lamb lost"}
+{"ref": "Numbers 6:13", "kind": "meaning", "severity": "medium", "note": "tent of meeting rendered 'tent of protection'"}
+{"ref": "Numbers 6:14", "kind": "meaning", "severity": "high", "note": "lambs rendered 'ten heads'; 'without blemish' rendered 'not righteous'"}
+{"ref": "Numbers 6:15", "kind": "meaning", "severity": "high", "note": "unleavened bread and wafers garbled; oil rendered money and chicken"}
+{"ref": "Numbers 6:16", "kind": "meaning", "severity": "medium", "note": "sin offering rendered 'protection'"}
+{"ref": "Numbers 6:17", "kind": "meaning", "severity": "medium", "note": "peace offering rendered 'protection'; basket rendered money; grain offering rendered burnt offering"}
+{"ref": "Numbers 6:19", "kind": "loop", "severity": "high", "note": "'ten ten' repeated; shoulder, cake and wafer garbled"}
+{"ref": "Numbers 6:20", "kind": "meaning", "severity": "high", "note": "wave offering rendered 'kill'; breast and thigh rendered 'iron head' and 'oil'"}
+{"ref": "Numbers 6:22", "kind": "meaning", "severity": "high", "note": "Moses made the speaker", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Numbers 6:23", "kind": "meaning", "severity": "medium", "note": "bless rendered 'protect'"}
+{"ref": "Numbers 6:24", "kind": "meaning", "severity": "medium", "note": "'bless you and keep you' rendered 'offer you and establish you'"}
+{"ref": "Numbers 6:25", "kind": "meaning", "severity": "high", "note": "'make his face shine' lost; 'be gracious' rendered 'empty you'"}
+{"ref": "Numbers 6:26", "kind": "meaning", "severity": "high", "note": "'lift his face' lost; peace rendered 'protection'"}
+{"ref": "Numbers 6:27", "kind": "meaning", "severity": "high", "note": "'my name' rendered 'my house'; bless rendered 'protect'"}
+{"done": "Numbers 6", "verses": 27, "flagged": 25}
+{"ref": "Numbers 7:1", "kind": "name", "severity": "high", "note": "Moses rendered an invented name; anointed/consecrated rendered 'threw away' and 'offered'"}
+{"ref": "Numbers 7:2", "kind": "meaning", "severity": "medium", "note": "'in charge of the census' rendered 'among their protectors'"}
+{"ref": "Numbers 7:3", "kind": "meaning", "severity": "medium", "note": "six carts and twelve oxen garbled; chieftain rendered an invented name; 'before the tabernacle' rendered 'into the house'"}
+{"ref": "Numbers 7:4", "kind": "meaning", "severity": "high", "note": "Moses made the speaker", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Numbers 7:5", "kind": "meaning", "severity": "medium", "note": "'take from them' rendered 'give to them'; tent of meeting rendered 'tent of protection'"}
+{"ref": "Numbers 7:6", "kind": "meaning", "severity": "medium", "note": "oxen rendered another animal"}
+{"ref": "Numbers 7:7", "kind": "meaning", "severity": "medium", "note": "two carts rendered 'two people'; oxen rendered sheep; Gershon misspelled"}
+{"ref": "Numbers 7:8", "kind": "meaning", "severity": "high", "note": "four carts and eight oxen rendered '4,000 money and 4,000 sheep'; Ithamar misspelled"}
+{"ref": "Numbers 7:10", "kind": "meaning", "severity": "low", "note": "anointed rendered 'spread'; offering rendered 'protection'"}
+{"ref": "Numbers 7:11", "kind": "name", "severity": "high", "note": "the LORD rendered Jacob"}
+{"ref": "Numbers 7:12", "kind": "name", "severity": "high", "note": "day first; father and son names garbled and swapped (Nahshon/Amminadab)"}
+{"ref": "Numbers 7:13", "kind": "meaning", "severity": "medium", "note": "silver plate and basin rendered money and a name; shekel misspelled; flour rendered 'pictures'; grain offering rendered burnt offering"}
+{"ref": "Numbers 7:14", "kind": "meaning", "severity": "medium", "note": "golden ladle of ten shekels: weight lost; incense rendered 'pictures'"}
+{"ref": "Numbers 7:15", "kind": "meaning", "severity": "medium", "note": "bull, ram and lamb all rendered 'sheep'"}
+{"ref": "Numbers 7:16", "kind": "meaning", "severity": "medium", "note": "male goat garbled; sin offering rendered 'protection'"}
+{"ref": "Numbers 7:17", "kind": "meaning", "severity": "high", "note": "peace-offering counts wrong (two/five replaced by two, four or ten); peace offering rendered 'protection'; names garbled"}
+{"ref": "Numbers 7:18", "kind": "name", "severity": "high", "note": "day second; father and son names garbled and swapped (Nethanel/Zuar; Issachar misspelled)"}
+{"ref": "Numbers 7:19", "kind": "meaning", "severity": "medium", "note": "silver plate and basin rendered money and a name; shekel misspelled; flour rendered 'pictures'; grain offering rendered burnt offering"}
+{"ref": "Numbers 7:20", "kind": "meaning", "severity": "medium", "note": "golden ladle of ten shekels: weight lost; incense rendered 'pictures'"}
+{"ref": "Numbers 7:21", "kind": "meaning", "severity": "medium", "note": "bull, ram and lamb all rendered 'sheep'"}
+{"ref": "Numbers 7:22", "kind": "meaning", "severity": "medium", "note": "male goat garbled; sin offering rendered 'protection'"}
+{"ref": "Numbers 7:23", "kind": "meaning", "severity": "high", "note": "peace-offering counts wrong (two/five replaced by two, four or ten); peace offering rendered 'protection'; names garbled"}
+{"ref": "Numbers 7:24", "kind": "name", "severity": "high", "note": "day third, rendered 'third year'; father and son names garbled and swapped (Eliab/Helon)"}
+{"ref": "Numbers 7:25", "kind": "meaning", "severity": "medium", "note": "silver plate and basin rendered money and a name; shekel misspelled; flour rendered 'pictures'; grain offering rendered burnt offering"}
+{"ref": "Numbers 7:26", "kind": "meaning", "severity": "medium", "note": "golden ladle of ten shekels: weight lost; incense rendered 'pictures'"}
+{"ref": "Numbers 7:27", "kind": "meaning", "severity": "medium", "note": "bull, ram and lamb all rendered 'sheep'"}
+{"ref": "Numbers 7:28", "kind": "meaning", "severity": "medium", "note": "male goat garbled; sin offering rendered 'protection'"}
+{"ref": "Numbers 7:29", "kind": "meaning", "severity": "high", "note": "peace-offering counts wrong (two/five replaced by two, four or ten); peace offering rendered 'protection'; names garbled"}
+{"ref": "Numbers 7:30", "kind": "name", "severity": "high", "note": "day fourth, rendered 'fourth year'; father and son names garbled and swapped (Elizur/Shedeur; Reuben misspelled)"}
+{"ref": "Numbers 7:31", "kind": "meaning", "severity": "medium", "note": "silver plate and basin rendered money and a name; shekel misspelled; flour rendered 'pictures'; grain offering rendered burnt offering"}
+{"ref": "Numbers 7:32", "kind": "meaning", "severity": "medium", "note": "golden ladle of ten shekels: weight lost; incense rendered 'pictures'"}
+{"ref": "Numbers 7:33", "kind": "meaning", "severity": "medium", "note": "bull, ram and lamb all rendered 'sheep'"}
+{"ref": "Numbers 7:34", "kind": "meaning", "severity": "medium", "note": "male goat garbled; sin offering rendered 'protection'"}
+{"ref": "Numbers 7:35", "kind": "meaning", "severity": "high", "note": "peace-offering counts wrong (two/five replaced by two, four or ten); peace offering rendered 'protection'; names garbled"}
+{"ref": "Numbers 7:36", "kind": "name", "severity": "high", "note": "day fifth; father and son names garbled and swapped (Shelumiel/Zurishaddai; Simeon misspelled)"}
+{"ref": "Numbers 7:37", "kind": "meaning", "severity": "medium", "note": "silver plate and basin rendered money and a name; shekel misspelled; flour rendered 'pictures'; grain offering rendered burnt offering"}
+{"ref": "Numbers 7:38", "kind": "meaning", "severity": "medium", "note": "golden ladle of ten shekels: weight lost; incense rendered 'pictures'"}
+{"ref": "Numbers 7:39", "kind": "meaning", "severity": "medium", "note": "bull, ram and lamb all rendered 'sheep'"}
+{"ref": "Numbers 7:40", "kind": "meaning", "severity": "medium", "note": "male goat garbled; sin offering rendered 'protection'"}
+{"ref": "Numbers 7:41", "kind": "meaning", "severity": "high", "note": "peace-offering counts wrong (two/five replaced by two, four or ten); peace offering rendered 'protection'; names garbled"}
+{"ref": "Numbers 7:42", "kind": "name", "severity": "high", "note": "day sixth, rendered 'clean day'; father and son names garbled and swapped (Eliasaph/Deuel)"}
+{"ref": "Numbers 7:43", "kind": "meaning", "severity": "medium", "note": "silver plate and basin rendered money and a name; shekel misspelled; flour rendered 'pictures'; grain offering rendered burnt offering"}
+{"ref": "Numbers 7:44", "kind": "meaning", "severity": "medium", "note": "golden ladle of ten shekels: weight lost; incense rendered 'pictures'"}
+{"ref": "Numbers 7:45", "kind": "meaning", "severity": "medium", "note": "bull, ram and lamb all rendered 'sheep'"}
+{"ref": "Numbers 7:46", "kind": "meaning", "severity": "medium", "note": "male goat garbled; sin offering rendered 'protection'"}
+{"ref": "Numbers 7:47", "kind": "meaning", "severity": "high", "note": "peace-offering counts wrong (two/five replaced by two, four or ten); peace offering rendered 'protection'; names garbled"}
+{"ref": "Numbers 7:48", "kind": "name", "severity": "high", "note": "day seventh, rendered 'seventh year'; father and son names garbled and swapped (Elishama/Ammihud)"}
+{"ref": "Numbers 7:49", "kind": "meaning", "severity": "medium", "note": "silver plate and basin rendered money and a name; shekel misspelled; flour rendered 'pictures'; grain offering rendered burnt offering"}
+{"ref": "Numbers 7:50", "kind": "meaning", "severity": "medium", "note": "golden ladle of ten shekels: weight lost; incense rendered 'pictures'"}
+{"ref": "Numbers 7:51", "kind": "meaning", "severity": "medium", "note": "bull, ram and lamb all rendered 'sheep'"}
+{"ref": "Numbers 7:52", "kind": "meaning", "severity": "medium", "note": "male goat garbled; sin offering rendered 'protection'"}
+{"ref": "Numbers 7:53", "kind": "meaning", "severity": "high", "note": "peace-offering counts wrong (two/five replaced by two, four or ten); peace offering rendered 'protection'; names garbled"}
+{"ref": "Numbers 7:54", "kind": "name", "severity": "high", "note": "day eighth, rendered 'tenth day'; father and son names garbled and swapped (Gamaliel/Pedahzur; Manasseh misspelled)"}
+{"ref": "Numbers 7:55", "kind": "meaning", "severity": "medium", "note": "silver plate and basin rendered money and a name; shekel misspelled; flour rendered 'pictures'; grain offering rendered burnt offering"}
+{"ref": "Numbers 7:56", "kind": "meaning", "severity": "medium", "note": "golden ladle of ten shekels: weight lost; incense rendered 'pictures'"}
+{"ref": "Numbers 7:57", "kind": "meaning", "severity": "medium", "note": "bull, ram and lamb all rendered 'sheep'"}
+{"ref": "Numbers 7:58", "kind": "meaning", "severity": "medium", "note": "male goat garbled; sin offering rendered 'protection'"}
+{"ref": "Numbers 7:59", "kind": "meaning", "severity": "high", "note": "peace-offering counts wrong (two/five replaced by two, four or ten); peace offering rendered 'protection'; names garbled"}
+{"ref": "Numbers 7:60", "kind": "name", "severity": "high", "note": "day ninth, rendered 'clean day'; father and son names garbled and swapped (Abidan/Gideoni; Benjamin misspelled)"}
+{"ref": "Numbers 7:61", "kind": "meaning", "severity": "medium", "note": "silver plate and basin rendered money and a name; shekel misspelled; flour rendered 'pictures'; grain offering rendered burnt offering"}
+{"ref": "Numbers 7:62", "kind": "meaning", "severity": "medium", "note": "golden ladle of ten shekels: weight lost; incense rendered 'pictures'"}
+{"ref": "Numbers 7:63", "kind": "meaning", "severity": "medium", "note": "bull, ram and lamb all rendered 'sheep'"}
+{"ref": "Numbers 7:64", "kind": "meaning", "severity": "medium", "note": "male goat garbled; sin offering rendered 'protection'"}
+{"ref": "Numbers 7:65", "kind": "meaning", "severity": "high", "note": "peace-offering counts wrong (two/five replaced by two, four or ten); peace offering rendered 'protection'; names garbled"}
+{"ref": "Numbers 7:66", "kind": "name", "severity": "high", "note": "day tenth, rendered 'ten ten'; father and son names garbled and swapped (Ahiezer/Ammishaddai)"}
+{"ref": "Numbers 7:67", "kind": "meaning", "severity": "medium", "note": "silver plate and basin rendered money and a name; shekel misspelled; flour rendered 'pictures'; grain offering rendered burnt offering"}
+{"ref": "Numbers 7:68", "kind": "meaning", "severity": "medium", "note": "golden ladle of ten shekels: weight lost; incense rendered 'pictures'"}
+{"ref": "Numbers 7:69", "kind": "meaning", "severity": "medium", "note": "bull, ram and lamb all rendered 'sheep'"}
+{"ref": "Numbers 7:70", "kind": "meaning", "severity": "medium", "note": "male goat garbled; sin offering rendered 'protection'"}
+{"ref": "Numbers 7:71", "kind": "meaning", "severity": "high", "note": "peace-offering counts wrong (two/five replaced by two, four or ten); peace offering rendered 'protection'; names garbled"}
+{"ref": "Numbers 7:72", "kind": "name", "severity": "high", "note": "day eleventh; father and son names garbled and swapped (Pagiel/Ochran)"}
+{"ref": "Numbers 7:73", "kind": "meaning", "severity": "medium", "note": "silver plate and basin rendered money and a name; shekel misspelled; flour rendered 'pictures'; grain offering rendered burnt offering"}
+{"ref": "Numbers 7:74", "kind": "meaning", "severity": "medium", "note": "golden ladle of ten shekels: weight lost; incense rendered 'pictures'"}
+{"ref": "Numbers 7:75", "kind": "meaning", "severity": "medium", "note": "bull, ram and lamb all rendered 'sheep'"}
+{"ref": "Numbers 7:76", "kind": "meaning", "severity": "medium", "note": "male goat garbled; sin offering rendered 'protection'"}
+{"ref": "Numbers 7:77", "kind": "meaning", "severity": "high", "note": "peace-offering counts wrong (two/five replaced by two, four or ten); peace offering rendered 'protection'; names garbled"}
+{"ref": "Numbers 7:78", "kind": "name", "severity": "high", "note": "day twelfth, rendered 'twelfth year'; father and son names garbled and swapped (Ahira/Enan; Naphtali rendered Ephraim)"}
+{"ref": "Numbers 7:79", "kind": "meaning", "severity": "medium", "note": "silver plate and basin rendered money and a name; shekel misspelled; flour rendered 'pictures'; grain offering rendered burnt offering"}
+{"ref": "Numbers 7:80", "kind": "meaning", "severity": "medium", "note": "golden ladle of ten shekels: weight lost; incense rendered 'pictures'"}
+{"ref": "Numbers 7:81", "kind": "meaning", "severity": "medium", "note": "bull, ram and lamb all rendered 'sheep'"}
+{"ref": "Numbers 7:82", "kind": "meaning", "severity": "medium", "note": "male goat garbled; sin offering rendered 'protection'"}
+{"ref": "Numbers 7:83", "kind": "meaning", "severity": "high", "note": "peace-offering counts wrong (two/five replaced by two, four or ten); peace offering rendered 'protection'; names garbled"}
+{"ref": "Numbers 7:84", "kind": "meaning", "severity": "medium", "note": "twelve rendered 'ten-two-ten'; silver plates and basins rendered money; chieftains lost"}
+{"ref": "Numbers 7:85", "kind": "meaning", "severity": "medium", "note": "silver rendered a name ('Zuri'); shekel weights unclear"}
+{"ref": "Numbers 7:86", "kind": "meaning", "severity": "medium", "note": "golden ladles rendered 'iron heads'; incense rendered 'pictures'; ten shekels each lost"}
+{"ref": "Numbers 7:87", "kind": "meaning", "severity": "high", "note": "counts wrong (twelve rams rendered 22, lambs 20); sin-offering goats lost"}
+{"ref": "Numbers 7:88", "kind": "meaning", "severity": "high", "note": "all counts wrong (24, 60, 60, 60 garbled)"}
+{"ref": "Numbers 7:89", "kind": "name", "severity": "high", "note": "Moses rendered an invented name; mercy seat rendered 'protection'; cherubim misspelled"}
+{"done": "Numbers 7", "verses": 89, "flagged": 88}
+{"ref": "Numbers 8:1", "kind": "meaning", "severity": "high", "note": "Moses made the speaker", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Numbers 8:2", "kind": "meaning", "severity": "medium", "note": "lamps 'shine toward the front' rendered 'come into the lamp'"}
+{"ref": "Numbers 8:3", "kind": "missing", "severity": "low", "note": "'commanded Moses' lost"}
+{"ref": "Numbers 8:4", "kind": "missing", "severity": "medium", "note": "hammered work from base to flowers lost; 'pattern shown' rendered 'said'"}
+{"ref": "Numbers 8:5", "kind": "meaning", "severity": "high", "note": "Moses made the speaker", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Numbers 8:6", "kind": "meaning", "severity": "high", "note": "purify rendered 'do wrong to'"}
+{"ref": "Numbers 8:7", "kind": "meaning", "severity": "medium", "note": "shaving the whole body garbled"}
+{"ref": "Numbers 8:8", "kind": "meaning", "severity": "high", "note": "bulls rendered rams; grain offering rendered burnt offering; flour rendered chicken; sin offering rendered 'do wrong'"}
+{"ref": "Numbers 8:11", "kind": "meaning", "severity": "medium", "note": "wave offering rendered 'establish'"}
+{"ref": "Numbers 8:12", "kind": "meaning", "severity": "high", "note": "bulls rendered sheep; atone rendered 'destroy'"}
+{"ref": "Numbers 8:13", "kind": "meaning", "severity": "medium", "note": "'you' rendered 'I'; wave offering lost"}
+{"ref": "Numbers 8:15", "kind": "meaning", "severity": "high", "note": "purify rendered 'do wrong to'; wave offering lost"}
+{"ref": "Numbers 8:16", "kind": "meaning", "severity": "high", "note": "firstborn rendered 'young women'; 'the LORD said' inserted"}
+{"ref": "Numbers 8:17", "kind": "name", "severity": "high", "note": "Egypt rendered Israel; animals rendered 'of the earth'"}
+{"ref": "Numbers 8:19", "kind": "meaning", "severity": "high", "note": "atone rendered 'destroy'; 'come near the sanctuary' garbled"}
+{"ref": "Numbers 8:20", "kind": "name", "severity": "high", "note": "first Moses rendered Jacob"}
+{"ref": "Numbers 8:21", "kind": "meaning", "severity": "high", "note": "purified rendered 'removed'; wave offering lost; atonement rendered 'destroy'"}
+{"ref": "Numbers 8:23", "kind": "meaning", "severity": "high", "note": "Moses made the speaker", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Numbers 8:24", "kind": "meaning", "severity": "high", "note": "twenty-five rendered twenty-four"}
+{"ref": "Numbers 8:25", "kind": "meaning", "severity": "high", "note": "fifty years rendered twenty"}
+{"ref": "Numbers 8:26", "kind": "meaning", "severity": "medium", "note": "brothers rendered fathers"}
+{"done": "Numbers 8", "verses": 26, "flagged": 21}
+{"ref": "Numbers 9:1", "kind": "meaning", "severity": "high", "note": "Egypt rendered Israel; wilderness of Sinai and first month lost; Moses 'returned' instead of being spoken to"}
+{"ref": "Numbers 9:2", "kind": "meaning", "severity": "high", "note": "Passover rendered 'great offering'; 'appointed time' rendered 'one day'"}
+{"ref": "Numbers 9:3", "kind": "meaning", "severity": "medium", "note": "statutes and rules rendered 'protection'; first month lost"}
+{"ref": "Numbers 9:4", "kind": "meaning", "severity": "medium", "note": "Passover rendered 'great offering'"}
+{"ref": "Numbers 9:5", "kind": "name", "severity": "high", "note": "Moses rendered an invented name; Sinai rendered 'land of Zuri'; first month lost"}
+{"ref": "Numbers 9:6", "kind": "meaning", "severity": "high", "note": "'Aaron said' inserted as speaker; Passover rendered 'going around'"}
+{"ref": "Numbers 9:7", "kind": "meaning", "severity": "medium", "note": "'why should we be kept back' rendered as a request to be set apart"}
+{"ref": "Numbers 9:9", "kind": "meaning", "severity": "high", "note": "Moses made the speaker", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Numbers 9:10", "kind": "meaning", "severity": "high", "note": "second month rendered 'second year'; Passover rendered 'great offering'"}
+{"ref": "Numbers 9:11", "kind": "meaning", "severity": "medium", "note": "month garbled; bitter herbs rendered 'pictures'"}
+{"ref": "Numbers 9:12", "kind": "meaning", "severity": "high", "note": "'until morning' rendered 'until evening'; 'break no bone' lost"}
+{"ref": "Numbers 9:13", "kind": "meaning", "severity": "high", "note": "Passover rendered Sabbath ('morning'); 'cut off' rendered 'killed'"}
+{"ref": "Numbers 9:14", "kind": "meaning", "severity": "medium", "note": "'one statute' rendered 'protection'; sojourner garbled"}
+{"ref": "Numbers 9:15", "kind": "meaning", "severity": "medium", "note": "'until morning' rendered 'until this day'"}
+{"ref": "Numbers 9:16", "kind": "meaning", "severity": "high", "note": "cloud by day rendered fire; day and night both 'one day'"}
+{"ref": "Numbers 9:17", "kind": "meaning", "severity": "high", "note": "cloud rendered 'Israel's Jacob'; 'set out' rendered 'gathered'"}
+{"ref": "Numbers 9:18", "kind": "meaning", "severity": "high", "note": "journeyed rendered 'gathered' so both clauses say the same; cloud over tabernacle garbled"}
+{"ref": "Numbers 9:19", "kind": "missing", "severity": "medium", "note": "cloud and 'kept the LORD's charge' lost"}
+{"ref": "Numbers 9:20", "kind": "missing", "severity": "medium", "note": "cloud 'a few days' lost"}
+{"ref": "Numbers 9:21", "kind": "meaning", "severity": "medium", "note": "cloud rendered another word; morning rendered evening; 'every year' inserted"}
+{"ref": "Numbers 9:22", "kind": "meaning", "severity": "high", "note": "two days, a month or a year rendered 'two years, a year'"}
+{"ref": "Numbers 9:23", "kind": "name", "severity": "high", "note": "Moses rendered Jacob"}
+{"done": "Numbers 9", "verses": 23, "flagged": 22}
+{"ref": "Numbers 10:1", "kind": "meaning", "severity": "high", "note": "Moses made the speaker", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Numbers 10:2", "kind": "meaning", "severity": "high", "note": "silver trumpets rendered 'iron heads'; hollow rendered 'secret'; calling the congregation rendered 'bring the protectors'", "fix": "တ့န့ၢ်ကွဲၤစ့ခံဖျၢၣ်လၢနဂီၢ်တက့ၢ်. နဘၣ်ပိာ်အီၤလီၤ. ဒီးကအိၣ်လၢနဂီၢ်ဒ်သိးနကကိးထီၣ်တၢ်အိၣ်ဖှိၣ်, ဒီးဒ်သိးနကဒုးလဲၤပှၤအိၣ်လၢသူၣ်ဒဲအလီၢ်ပူၤန့ၣ်အတၢ်လီၤ."}
+{"ref": "Numbers 10:3", "kind": "meaning", "severity": "medium", "note": "congregation rendered 'protectors'", "fix": "ဒီးတုၤပှၤအူထီၣ်အီၤဒီး, ပှၤအိၣ်ဖှိၣ်ဖိဘၣ်အိၣ်ဖှိၣ်လၢနအိၣ်ဖဲတၢ်အိၣ်ဖှိၣ်အဒဲအကျဲစၢၤန့ၣ်ခဲလၢာ်လီၤ."}
+{"ref": "Numbers 10:4", "kind": "meaning", "severity": "medium", "note": "trumpet rendered 'iron head'", "fix": "ဒီးပှၤမ့ၢ်အူတဖျၢၣ်ဧိၤဒီး, ပဒိၣ်တဖၣ်, ပှၤအံၣ်စရ့လးဖိအကထိတဖၣ်အခိၣ်, ဘၣ်အိၣ်ဖှိၣ်လၢနအိၣ်လီၤ."}
+{"ref": "Numbers 10:5", "kind": "meaning", "severity": "high", "note": "camps on the east rendered 'on the earth'", "fix": "တုၤသုအူတၢ်အသီၣ်ဖးဒိၣ်ဒီး, ပှၤသူၣ်ဒဲလၢမုၢ်ထီၣ်တခီန့ၣ်ဘၣ်လဲၤတၢ်လီၤ."}
+{"ref": "Numbers 10:6", "kind": "meaning", "severity": "high", "note": "camps on the south/west rendered east, clause repeated", "fix": "တုၤသုအူတၢ်သီၣ်ဖးဒိၣ်ခံဘျီတဘျီန့ၣ်ဒီး, ပှၤသူၣ်ဒဲလၢကလံၤထံးတခီန့ၣ်ဘၣ်လဲၤတၢ်လီၤ. လၢအလဲၤတၢ်အဂီၢ်န့ၣ်ဘၣ်အူတၢ်လၢအသီၣ်ဖးဒိၣ်လီၤ."}
+{"ref": "Numbers 10:7", "kind": "meaning", "severity": "high", "note": "congregation rendered 'high priest'; 'not a long blast' rendered 'on one day'", "fix": "တုၤပှၤအိၣ်ဖှိၣ်ဖိကအိၣ်ဖှိၣ်ဒီး, သုဘၣ်အူတၢ်ဘၣ်ဆၣ်ဒီး, တဘၣ်အိၣ်ဒီးတၢ်သီၣ်ဖးဒိၣ်ဘၣ်."}
+{"ref": "Numbers 10:8", "kind": "meaning", "severity": "medium", "note": "'statute forever' rendered 'protection for this day'", "fix": "ဒီးပှၤလုၢ်တၢ်အဒိၣ်တဖၣ်, စီၤအၤဟရိၣ်အဖိခွါတဖၣ်ဘၣ်အူကွဲၤလီၤ. ဒီးကကဲထီၣ်လၢတၢ်အလုၢ်အလၢ်အထူအယိာ်ဒီးသုအစိၤစိၤအဃၣ်ဃၣ်လီၤ."}
+{"ref": "Numbers 10:9", "kind": "meaning", "severity": "high", "note": "'go to war' rendered 'return'; remembered rendered 'protection'; saved rendered 'return'", "fix": "ဒီးသုမ့ၢ်ဒုးသုးလၢသုကီၢ်ပူၤဒီးသုဒုၣ်သုဒါလၢအမၤအၢမၤသီသုဒီး, သုဘၣ်အူကွဲၤဒီးအသီၣ်ဖးဒိၣ်, ဒီးသုကဘၣ်တၢ်သ့ၣ်နီၣ်ထီၣ်က့ၤသုလၢယွၤသုကစၢ်အမဲာ်ညါ, ဒီးသုကဘၣ်တၢ်အုၣ်က့ၤခီၣ်က့ၤသုလၢသုဒုၣ်သုဒါအစုပူၤလီၤ."}
+{"ref": "Numbers 10:10", "kind": "loop", "severity": "high", "note": "festivals and new moons all rendered 'this day' repeated; peace offering and memorial rendered 'protection'", "fix": "ဒီးလၢသုသူၣ်ခုသးခုအမုၢ်နံၤတဖၣ်, ဒီးလၢသုမၤဘူၣ်အဆၢကတီၢ်, ဒီးလၢသုလါတဖၣ်အခီၣ်ထံးန့ၣ်သုဘၣ်အူကွဲၤဖဲသုတၢ်လုၢ်မ့ၣ်အူ, ဒီးဖဲသုတၢ်လုၢ်မၤဃူမၤဖိး, ဒ်သိးအကကဲထီၣ်နီၣ်သ့ၣ်နီၣ်ထီၣ်က့ၤတၢ်လၢသုဂီၢ်လၢသုကစၢ်အမဲာ်ညါလီၤ. ယဲဒၣ်အံၤယမ့ၢ်ယွၤသုကစၢ်လီၤ."}
+{"ref": "Numbers 10:11", "kind": "meaning", "severity": "low", "note": "cloud rendered an unclear word", "fix": "ဒီးလၢခံနံၣ်တနံၣ်, လါခံလါတလါထီၣ်အနံၤခံဆံန့ၣ်တၢ်မၤအသးလၢတၢ်ဒုးထီထီၣ်တၢ်အၢၣ်လၢတၢ်အၢၣ်လီၤအီလီၤအအိၣ်အလီၢ်အဖီခိၣ်လီၤ."}
+{"ref": "Numbers 10:12", "kind": "meaning", "severity": "medium", "note": "wilderness rendered 'money'; set out rendered 'gathered'; Paran misspelled", "fix": "ဒီးပှၤအံၣ်စရ့လးဖိဟးထီၣ်လၢပှၢ်မုၢ်ကနၢစံၤနါအပူၤ, ဒီးတၢ်အၢၣ်အိၣ်ကတီၢ်ဝဲလၢပှၢ်မုၢ်ကနၢပၤရၣ်လီၤ."}
+{"ref": "Numbers 10:13", "kind": "name", "severity": "high", "note": "Moses rendered Jacob; 'first time' lost", "fix": "ဟးဝဲလၢအခီၣ်ထံးတဘျီဒ်ယွၤမၤလိာ်တၢ်အသိး, လၢစီၤမိၤရှ့အစုပူၤလီၤ."}
+{"ref": "Numbers 10:14", "kind": "name", "severity": "high", "note": "Nahshon and Amminadab garbled and swapped", "fix": "ဒီးလဲၤဆိလၢပှၤယူဒၤဖိအပှၤသူၣ်ဒဲအသုးဖိအလၣ်, ဒ်အသုးမုၢ်တဖၣ်အသိးန့ၣ်, ဒီးစီၤဧမံၤနဒးအဖိခွါစီၤနၤဃၡိၣ်အိၣ်ဝဲလၢအသုးမုၢ်အဖီခိၣ်လီၤ."}
+{"ref": "Numbers 10:15", "kind": "name", "severity": "medium", "note": "Nethanel, Zuar and Issachar misspelled", "fix": "ဒီးစီၤစူဧၢ်အဖိခွါစီၤနၤသန့လးအိၣ်ဝဲလၢပှၤယံးစၢ်ကၣ်အဒူၣ်အသုးမုၢ်အဖီခိၣ်လီၤ."}
+{"ref": "Numbers 10:16", "kind": "name", "severity": "medium", "note": "Eliab, Helon and Zebulun misspelled", "fix": "ဒီးစီၤဃ့လူၢ်အဖိခွါစီၤအလံအာ်အိၣ်ဝဲလၢစဘူလိၣ်အဒူၣ်အသုးမုၢ်အဖီခိၣ်လီၤ."}
+{"ref": "Numbers 10:17", "kind": "meaning", "severity": "medium", "note": "'the tabernacle was taken down' rendered 'the assembly put down'; carrying lost", "fix": "ဒီးပှၤရူာ်လီၤကွံာ်တၢ်အိၣ်အလီၢ်, ဒီးစီၤက့ရၡိၣ်အဖိခွါတဖၣ်, ဒီးစီၤမရၤရံၤအဖိခွါတဖၣ်လဲၤစိာ်တၢ်အိၣ်အလီၢ်လီၤ."}
+{"ref": "Numbers 10:18", "kind": "name", "severity": "medium", "note": "Reuben's standard rendered money; Elizur and Shedeur misspelled", "fix": "ဒီးပှၤရူၤဘ့ၣ်ဖိအပှၤသူၣ်ဒဲအသုးဖိအလၣ်လဲၤဝဲဒ်အသုးမုၢ်တဖၣ်အသိးန့ၣ်, ဒီးစီၤၡဒ့အူၢ်အဖိခွါစီၤအလံစူၢ်အိၣ်ဝဲလၢအသုးမုၢ်အဖီခိၣ်န့ၣ်လီၤ."}
+{"ref": "Numbers 10:19", "kind": "name", "severity": "medium", "note": "Shelumiel and Zurishaddai misspelled; Simeon rendered 'Zuri'", "fix": "ဒီးစီၤစူရံၡးဒံၤအဖိခွါစီၤၡလူမံအ့လးအိၣ်ဝဲလၢပှၤစူၤမ့းအိၣ်အဒူၣ်အသုးမုၢ်အဖီခိၣ်လီၤ."}
+{"ref": "Numbers 10:20", "kind": "name", "severity": "medium", "note": "Eliasaph and Deuel misspelled", "fix": "ဒီးစီၤဒဧူၤအ့လးအဖိခွါစီၤအ့လးယၤစာ်န့ၣ်အိၣ်ဝဲလၢပှၤကးအဒူၣ်အသုးမုၢ်အဖီခိၣ်န့ၣ်လီၤ."}
+{"ref": "Numbers 10:21", "kind": "meaning", "severity": "medium", "note": "Aaron inserted; tabernacle set up before their arrival lost", "fix": "ဒီးပှၤကဃးဖိလဲၤစိာ်ထီၣ်တၢ်အလီၢ်စီဆှံလီၤ. ဒီးလၢအဝဲသ့ၣ်တချုးတုၤဒံးဘၣ်ဒီး, ပှၤသူၣ်ထီၣ်တၢ်အိၣ်ဖှိၣ်အလီၢ်လီၤ."}
+{"ref": "Numbers 10:22", "kind": "name", "severity": "medium", "note": "Ephraim's standard rendered money and 'came back'; Elishama and Ammihud misspelled", "fix": "ဒီးပှၤအ့ဖရဲၣ်ဖိအပှၤသူၣ်ဒဲအသုးဖိအလၣ်လဲၤဝဲဒ်အသုးမုၢ်တဖၣ်အသိးန့ၣ်, ဒီးစီၤဧးမံဟူးအဖိခွါစီၤအလံၡမၤန့ၣ်အိၣ်ဝဲလၢအသုးမုၢ်အဖီခိၣ်န့ၣ်လီၤ."}
+{"ref": "Numbers 10:23", "kind": "name", "severity": "medium", "note": "Gamaliel, Pedahzur and Manasseh misspelled", "fix": "ဒီးစီၤပဒၤစူၢ်အဖိခွါစီၤကမၤလ့လးန့ၣ်အိၣ်ဝဲလၢပှၤမနၤရှ့ၤအဒူၣ်အဖီခိၣ်လီၤ."}
+{"ref": "Numbers 10:24", "kind": "name", "severity": "medium", "note": "Abidan and Gideoni misspelled", "fix": "ဒီးစီၤကံးဒဧိၤနံၤအဖိခွါစီၤအဘံဒၣ်အိၣ်ဝဲလၢပှၤဘံၣ်ယၤမံၣ်အဒူၣ်အသုးမုၢ်အဖီခိၣ်န့ၣ်လီၤ."}
+{"ref": "Numbers 10:25", "kind": "name", "severity": "medium", "note": "Ahiezer and Ammishaddai misspelled; Dan misspelled; standard rendered money", "fix": "ဒီးပှၤဒၣ်ဖိအပှၤသူၣ်ဒဲအသုးဖိအလၣ်န့ၣ်လဲၤတၢ်လီၤ. မ့ၢ်အအိၣ်လၢပှၤသူၣ်ဒဲအဖုတဖၣ်ခဲလၢာ်အလီၢ်ခံလၢအသုးမုၢ်တဖၣ်အကျါလီၤ. ဒီးစီၤဧးမံၤၡးဒံၤအဖိခွါစီၤအဃံၤဧ့စ့ၢ်အိၣ်ဝဲလၢအသုးမုၢ်အဖီခိၣ်န့ၣ်လီၤ."}
+{"ref": "Numbers 10:26", "kind": "name", "severity": "medium", "note": "Pagiel, Ochran and Asher misspelled", "fix": "ဒီးစီၤဧးကရၣ်အဖိခွါစီၤပးကံၤအ့လးအိၣ်ဝဲလၢပှၤအၤရှ့ၢ်အဒူၣ်အသုးမုၢ်အဖီခိၣ်လီၤ."}
+{"ref": "Numbers 10:27", "kind": "name", "severity": "medium", "note": "Ahira, Enan and Naphtali misspelled", "fix": "ဒီးစီၤဧ့နၣ်အဖိခွါစီၤအဃံရၤအိၣ်ဝဲလၢပှၤနးသၤလံအဒူၣ်အသုးမုၢ်အဖီခိၣ်န့ၣ်လီၤ."}
+{"ref": "Numbers 10:29", "kind": "name", "severity": "high", "note": "Hobab and Reuel garbled; 'Moses' father-in-law' rendered 'Jacob's father'", "fix": "ဒီးစီၤမိၤရှ့စံးဘၣ်အမံၤပှၢ်ပှၤမံးဒယၣ်ဖိစီၤရဧူၤအ့လးအဖိခွါစီၤဃိဘာ်ဒီဘူးဒီတံၢ်ဒီးစီၤမိၤရှ့, ပဝဲဒၣ်အံၤပလဲၤတၢ်ဆူတၢ်အလီၢ်လၢယွၤစံး, ယကဟ့ၣ်လီၤအီၤလၢသုန့ၣ်လီၤ. ဟဲဒီးပှၤတက့ၢ်, ဒီးပကမၤဂ့ၤနၤလီၤ. အဂ့ၢ်ဒ်အံၤ, ယွၤကတိၤတၢ်ဂ့ၤလၢအံၣ်စရ့လးအဂ့ၢ်လီၤ."}
+{"ref": "Numbers 10:30", "kind": "meaning", "severity": "high", "note": "negation lost: 'I will not go' becomes 'I will come'", "fix": "ဒီးအဝဲဒၣ်စံးဘၣ်အီၤ, ယတလဲၤဘၣ်. ယကက့ၤက့ၤဆူယကီၢ်ဒၣ်ယဲ, ဒီးဆူယဘူးယတံၢ်ဒၣ်ယဲအအိၣ်လီၤ."}
+{"ref": "Numbers 10:31", "kind": "meaning", "severity": "high", "note": "'do not leave us' rendered 'make us return'; 'O LORD' inserted; wilderness rendered 'earth'", "fix": "ဒီးစံးဝဲဒၣ်, လဲၤသဒၣ်လၢ်ပှၤတဂ့ၤ. အဂ့ၢ်ဒ်အံၤ, နသ့ၣ်ညါလၢပဘၣ်သူၣ်ဒဲလၢပှၢ်မုၢ်ကနၢလီၤ, ဒီးနကကဲထီၣ်ဘၣ်လၢပဂီၢ်လၢပမဲာ်အလီၢ်လီၤ."}
+{"ref": "Numbers 10:33", "kind": "meaning", "severity": "high", "note": "mountain rendered money; three days' journey lost; ark rendered 'word'", "fix": "ဒီးဟးထီၣ်ဝဲလၢယွၤအကစၢၢ်သၢနံၤကျဲ, ဒီးလၢအသၢနံၤကျဲန့ၣ်ယွၤအတၢ်အၢၣ်လီၤအီလီၤအတလါလဲၤလၢအမဲာ်ညါဒ်သိးအကဃုန့ၢ်အအိၣ်ဘှံးအလီၢ်လၢအဂီၢ်လီၤ."}
+{"ref": "Numbers 10:34", "kind": "meaning", "severity": "medium", "note": "'set out from the camp' rendered 'returned to the house'", "fix": "တုၤအဟးထီၣ်ကွံာ်လၢသူၣ်ဒဲအလီၢ်ဒီး, ယွၤအတၢ်အၢၣ်အိၣ်လၢအဖီခိၣ်လၢမုၢ်ဆါခီလီၤ."}
+{"ref": "Numbers 10:35", "kind": "name", "severity": "high", "note": "Moses rendered Jacob; ark rendered 'iron head'; scatter rendered 'return'; 'those who hate you' rendered 'those who pity you'", "fix": "ဒီးတုၤတလါန့ၣ်လဲၤတၢ်လၢညါဒီး, တၢ်မၤအသးလၢစီၤမိၤရှ့စံးဝဲဒၣ်, ဂဲၤဆၢထၢၣ်ယွၤဧၢ, ဒီးမ်နဒုၣ်နဒါလီၤပြံလီၤပြါတက့ၢ်. မ်ပှၤလၢအသးဟ့နၤန့ၣ်ဃ့ၢ်လၢနမဲာ်ညါတက့ၢ်."}
+{"ref": "Numbers 10:36", "kind": "meaning", "severity": "medium", "note": "ten thousands rendered 'one thousand'", "fix": "ဒီးတုၤအအိၣ်ဘှံးဝဲဒီး, စံးဝဲဒၣ်, ဟဲက့ၤကဒါက့ၤ, ကစၢ်ဧၢ, ဆူအံၣ်စရ့လးအကထိတဖၣ်အစုတကလးတဖၣ်အအိၣ်န့ၣ်တက့ၢ်."}
+{"done": "Numbers 10", "verses": 36, "flagged": 34}
+{"ref": "Numbers 11:1", "kind": "meaning", "severity": "high", "note": "complaining rendered 'pictures'; fire consuming the edge of the camp rendered 'killed the army's head'", "fix": "ဒီးပှၤဂီၢ်မုၢ်မၤသးဒ်ပှၤကဒူးကဒ့ၣ်တၢ်အၢလၢယွၤအနၢ်ပူၤ, ဒီးယွၤနၢ်ဟူဝဲ, ဒီးအသးထီၣ်, ဒီးယွၤအမ့ၣ်အူကဲၤဝဲလၢအကျါဒီးအီၣ်ကွံာ်တၢ်လၢပှၤသူၣ်ဒဲအလီၢ်အကတၢၢ်တဖၣ်န့ၣ်လီၤ."}
+{"ref": "Numbers 11:2", "kind": "name", "severity": "high", "note": "Moses rendered Jacob", "fix": "ဒီးပှၤဂီၢ်မုၢ်န့ၣ်ကိးထီၣ်ဆူစီၤမိၤရှ့, ဒီးစီၤမိၤရှ့ဘါထုကဖၣ်ယွၤ, ဒီးမ့ၣ်အူလီၤပံာ်ကွံာ်ဝဲလီၤ."}
+{"ref": "Numbers 11:3", "kind": "name", "severity": "low", "note": "Taberah misspelled (Mason တးဘဧ့ရၤ)", "fix": "ဒီးယုၢ်တၢ်အလီၢ်န့ၣ်အမံၤလၢတးဘဧ့ရၤလီၤ. အဂ့ၢ်ဒ်အံၤ, ယွၤအမ့ၣ်အူအီၣ်တၢ်လၢအကျါလီၤ."}
+{"ref": "Numbers 11:4", "kind": "meaning", "severity": "high", "note": "the rabble lost; wept rendered 'died'", "fix": "ဒီးပှၤဃါဃုာ်ဖိဂီၢ်မုၢ်လၢအကျါသးကွံတၢ်, ဒီးပှၤအံၣ်စရ့လးဖိစ့ၢ်ကီးဟီၣ်ကဒီး, ဒီးစံးဝဲဒၣ်, မ့ၢ်မတၤကဒုးအီၣ်ပှၤလၢတၢ်ညၣ်လဲၣ်,"}
+{"ref": "Numbers 11:5", "kind": "meaning", "severity": "high", "note": "fish rendered bread; cucumbers, melons, leeks, onions, garlic rendered pictures, money, oil", "fix": "ပသ့ၣ်နီၣ်ထီၣ်က့ၤဒ့ၣ်ဧိၤညၣ်ဧိၤလၢပအီၣ်လၢကီၢ်အဲၤကူပတူးအပူၤကလီကလီ, ဒံသၣ်န့ၣ်, ဒီးတဲၣ်တီသၣ်န့ၣ်, ဒီးပကျၢ, ဒီးပသၢသၣ်ဂီၤ, ဒီးပသၢသၣ်ဝါလီၤ."}
+{"ref": "Numbers 11:6", "kind": "meaning", "severity": "medium", "note": "'our soul is dried up' rendered 'our heart burns'", "fix": "မ့မ့ၢ်ခဲကနံၣ်အံၤပသးဃ့ထီကွံာ်လံ. လၢမၤနၤအဖီခိၣ်န့ၣ်တၢ်တအိၣ်ဘၣ်လၢပမဲာ်ညါနီတမံၤဘၣ်."}
+{"ref": "Numbers 11:7", "kind": "meaning", "severity": "medium", "note": "coriander and bdellium lost", "fix": "ဒီးမၤနၤန့ၣ်မၤအသးဒ်နၣ်နၣ်အချံသိး, ဒီးအမဲာ်မၤသးဒ်ချိၣ်လ့ၤအမဲာ်အသိးန့ၣ်လီၤ."}
+{"ref": "Numbers 11:8", "kind": "meaning", "severity": "medium", "note": "grinding, pounding and boiling garbled; taste rendered 'like chicken'", "fix": "ဒီးပှၤဂီၢ်မုၢ်လဲၤဝ့ၤဝီၤ, ဒီးထၢထီၣ်ဝဲ, ဒီးဂူာ်ဝဲလၢဆၢၣ်ဂူာ်မ့ၢ်ဂ့ၤ, တိၢ်ဝဲလၢဆၢၣ်ပူၤမ့ၢ်ဂ့ၤ, ဒီးကုၢ်ဝဲလၢသပၢၤပူၤ, ဒီးမၤကိၣ်ဘ့ၣ်ဘၣ်လၢအီၤလီၤ. ဒီးလ့ၣ်ကွၢ်အီၤန့ၣ်မၤသးဒ်သိသံကစဲာ်အတၢ်လ့ၣ်ကွၢ်အသိးန့ၣ်လီၤ."}
+{"ref": "Numbers 11:9", "kind": "meaning", "severity": "low", "note": "dew rendered 'small water'", "fix": "ဒီးတုၤပစီၤထံလီၤဘၣ်လၢပှၤသူၣ်ဒဲအလီၢ်ဒီး, မၤနၤန့ၣ်လီၤဘၣ်လၢအဖီခိၣ်လီၤ."}
+{"ref": "Numbers 11:10", "kind": "meaning", "severity": "high", "note": "weeping rendered 'killing'; Moses rendered an invented name; 'displeasing to Moses' rendered 'Moses did wrong'", "fix": "ဒီးစီၤမိၤရှ့နၢ်ဟူပှၤဂီၢ်မုၢ်ဟီၣ်ဝဲလၢအဒူၣ်တဖၣ်, တဂၤဖဲအဒဲအကျဲစၢၤ, တဂၤဖဲအဒဲအကျဲစၢၤ, ဒီးယွၤအသးထီၣ်ကဲၤထီၣ်ဝဲလီၤ. ဒီးမ့ၢ်တၢ်အၢလၢစီၤမိၤရှ့အမဲာ်စ့ၢ်ကီးလီၤ."}
+{"ref": "Numbers 11:11", "kind": "meaning", "severity": "medium", "note": "'why have you dealt ill with your servant' garbled", "fix": "ဒီးစီၤမိၤရှ့စံးဘၣ်ယွၤ, ဘၣ်မနုၤလၢနမၤအၢနခ့နပှၤလဲၣ်. ဒီးဘၣ်မနုၤလၢယတဘၣ်ဘျုးဘၣ်ဖှိၣ်လၢနမဲာ်ညါဒီး, နပာ်ပှၤဂီၢ်မုၢ်ခဲလၢာ်အံၤအတၢ်ဝံလၢယလိၤလဲၣ်."}
+{"ref": "Numbers 11:12", "kind": "meaning", "severity": "medium", "note": "'conceive' and 'nursing father' blurred; bosom rendered hand", "fix": "ယဒၢထီၣ်ယဲပှၤဂီၢ်မုၢ်ခဲလၢာ်အံၤဧါ. ယထီၣ်ဖိအီၤယဲဧါ. ဒ်သိးနကစံးဘၣ်ယၤ, စိာ်အီၤလၢနသးနါပှၢ်ဒ်ပှၤကွၢ်ဖိသၣ်စိာ်ဖိဆံးအသိးဆူကီၢ်လၢနဆိၣ်တၢ်လၢအဂ့ၢ်အကျိၤဒီးအပၢ်တဖၣ်န့ၣ်ဧါ."}
+{"ref": "Numbers 11:13", "kind": "meaning", "severity": "high", "note": "meat rendered 'pictures' and 'covering'; weeping rendered 'dying'", "fix": "ယကအိၣ်ဒီးတၢ်ညၣ်လၢယကဟ့ၣ်လီၤပှၤခဲလၢာ်အံၤလၢလဲၣ်. အဂ့ၢ်ဒ်အံၤ, ဟီၣ်ဝဲလၢယအိၣ်ဒီးစံးဝဲဒၣ်, ဟ့ၣ်လီၤပှၤလၢတၢ်ညၣ်ဒ်သိးပကအီၣ်တၢ်တက့ၢ်."}
+{"ref": "Numbers 11:14", "kind": "meaning", "severity": "medium", "note": "'too heavy for me' rendered 'his heart pictures'", "fix": "ယစိာ်ယဲပှၤခဲလၢာ်အတၢ်အံၤတဂၤဃီတကဲဘၣ်. အဂ့ၢ်ဒ်အံၤ, ဃၢကဲၣ်ဆိးလၢယဂီၢ်လီၤ."}
+{"ref": "Numbers 11:15", "kind": "meaning", "severity": "medium", "note": "'found favor' rendered 'see protection'", "fix": "နမ့ၢ်မၤယၤဒ်န့ၣ်ဒီး, ယမ့ၢ်ဘၣ်ဘျုးဘၣ်ဖှိၣ်လၢနမဲာ်ညါဒီး, မၤသံလၢ်ယၤသပှၢ်တၢၢ်တက့ၢ်. ဒီးမ်ယသုတထံၣ်ဘၣ်ယတၢ်နးတၢ်ဖှီၣ်တဂ့ၤ."}
+{"ref": "Numbers 11:16", "kind": "meaning", "severity": "high", "note": "the LORD dropped: Moses made the speaker; elders rendered kings", "fix": "ဒီးယွၤစံးဘၣ်စီၤမိၤရှ့, လၢယအိၣ်အံၤဒုးအိၣ်ဖှိၣ်ပသူၣ်က့သးပှၢ်နွံဆံလၢနသ့ၣ်ညါလၢအမ့ၢ်ပှၤဂီၢ်မုၢ်အသူၣ်က့သးပှၢ်, ဒီးအပှၤကွဲးလံာ်, ဒီးဟဲစိာ်အီၤဆူတၢ်အိၣ်ဖှိၣ်အဒဲပူၤ, ဒ်သိးအကဆၢထၢၣ်ဖဲန့ၣ်ဒီးနၤအံၤတက့ၢ်."}
+{"ref": "Numbers 11:17", "kind": "meaning", "severity": "high", "note": "'speak with you' rendered 'know you'; the spirit rendered 'righteousness'", "fix": "ဒီးယကဟဲလီၤဒီးကတိၤတၢ်ဒီးနၤဖဲန့ၣ်, ဒီးယကဟံးန့ၢ်သးလၢအအိၣ်လၢနလိၤတနီၤ, ဒီးယကပာ်လီၤလၢအလိၤ, ဒီးအဝဲသ့ၣ်ဘၣ်စိာ်ဒီးနၤလၢပှၤဂီၢ်မုၢ်သ့ၣ်အတၢ်ဝံ, ဒီးနတစိာ်ဘၣ်တဂၤဃီဘၣ်."}
+{"ref": "Numbers 11:18", "kind": "meaning", "severity": "high", "note": "tomorrow rendered 'this day'; meat rendered pictures and bread; Egypt rendered Israel", "fix": "ဒီးစံးဘၣ်ပှၤဂီၢ်မုၢ်, မၤစီဆှံသုသးလၢခဲဂီၤကိာ်အဂီၢ်တက့ၢ်, ဒီးသုကအီၣ်တၢ်ညၣ်လီၤ. အဂ့ၢ်ဒ်အံၤ, သုဟီၣ်လၢယွၤအနၢ်ပူၤဒီးစံး, မ့ၢ်မတၤကဒုးအီၣ်ပှၤလၢတၢ်ညၣ်လဲၣ်, အဂ့ၢ်ဒ်အံၤ, လၢပအိၣ်လၢကီၢ်အဲၤကူပတူးအပူၤန့ၣ်တၢ်ဂ့ၤအိၣ်ဒီးပှၤလီၤ. ဒီးယွၤကဟ့ၣ်လီၤသုလၢတၢ်ညၣ်ဒ်သိးသုကအီၣ်ဘၣ်လီၤ."}
+{"ref": "Numbers 11:19", "kind": "meaning", "severity": "high", "note": "days rendered years; five rendered 'big'", "fix": "ဒီးသုကအီၣ်တၢ်ထဲတနံၤတမ့ၢ်ဘၣ်, ထဲခံနံၤတမ့ၢ်ဘၣ်, ထဲယဲၢ်နံၤတမ့ၢ်ဘၣ်, ထဲဆံဆဲၣ်နံၤတမ့ၢ်ဘၣ်, ထဲအနံၤခံဆံတမ့ၢ်ဘၣ်,"}
+{"ref": "Numbers 11:20", "kind": "meaning", "severity": "high", "note": "'a whole month' and 'out of your nostrils' lost; 'despised the LORD' rendered 'bring out the LORD'; Egypt rendered Israel", "fix": "မ့ၢ်တလါညါတုၤအဟဲထီၣ်လၢသုနါဒ့ပူၤ, ဒီးကကဲထီၣ်တၢ်သးကလဲၤလၢသုဂီၢ်လီၤ. အဂ့ၢ်ဒ်အံၤ, သုတပးကဲဘၣ်ယွၤလၢအအိၣ်လၢသုကျါ, ဒီးသုဟီၣ်တ့ၢ်လၢအမဲာ်ညါဒီးစံး, ပဟဲထီၣ်လၢအဲၤကူပတူးမ့ၢ်အဘၣ်မနုၤလဲၣ်န့ၣ်လီၤ."}
+{"ref": "Numbers 11:21", "kind": "meaning", "severity": "high", "note": "600,000 footmen rendered 'a thousand'", "fix": "ဒီးစီၤမိၤရှ့စံးဝဲဒၣ်ပှၤဂီၢ်မုၢ်လၢယအိၣ်လၢအကျါန့ၣ်မ့ၢ်ပှၤလဲၤလၢခီၣ်ဃုကလီၤလီၤ. ဒီးနစံးလံ, ယကဟ့ၣ်လီၤအီၤလၢတၢ်ညၣ်, ဒီးကအီၣ်ဘၣ်တလါညါလီၤ."}
+{"ref": "Numbers 11:22", "kind": "meaning", "severity": "medium", "note": "herds rendered sheep; sufficiency lost", "fix": "သိဒီးမဲာ်တဲးလဲးအဖုတဖၣ်, ဒီးဂီၤဘုၣ်ဂီၤဖံးအဖုတဖၣ်မ့ၢ်ဘၣ်တၢ်မၤသံအီၤလၢအဂီၢ်န့ၣ်ဒီး, ကအါလံလၢအဂီၢ်ဧါ. ကယဲၢ်ဒ့ၣ်ဧိၤညၣ်ဧိၤလၢပီၣ်လဲၣ်ပူၤန့ၣ်ကဘၣ်တၢ်ဒုးအိၣ်ဖှိၣ်အီၤလၢအဂီၢ်ဒ်သိးကလၢလၢအဂီၢ်ဧါ."}
+{"ref": "Numbers 11:23", "kind": "name", "severity": "high", "note": "the LORD's speech given to Jacob", "fix": "ဒီးယွၤစံးဘၣ်စီၤမိၤရှ့, ယွၤအစုန့ၣ်မ့ၢ်အဖုၣ်လီၤလံဧါ, ယကလုၢ်ဒီးနၤအံၤတီတတီလဲၣ်န့ၣ်နကထံၣ်ဘၣ်ခဲကနံၣ်အံၤလီၤ."}
+{"ref": "Numbers 11:24", "kind": "meaning", "severity": "medium", "note": "elders rendered heads; Tent rendered house", "fix": "ဒီးစီၤမိၤရှ့ဟးထီၣ်ဝဲ, ဒီးစံးဘၣ်ပှၤဂီၢ်မုၢ်လၢယွၤအကလုၢ်ကထါ, ဒီးဒုးအိၣ်ဖှိၣ်ပှၤအံၣ်စရ့လးဖိအသူၣ်က့သးပှၢ်နွံဆံ, ဒီးပာ်အီၤဝးတရံးဒဲန့ၣ်လီၤ."}
+{"ref": "Numbers 11:25", "kind": "meaning", "severity": "high", "note": "Jacob inserted as speaker; cloud rendered water; prophesying garbled", "fix": "ဒီးယွၤဟဲလီၤလၢတၢ်အၢၣ်အပူၤ, ဒီးကတိၤတၢ်ဒီးအီၤဒီးဟံးန့ၢ်သးအိၣ်လၢအလိၤတနီၤ, ဒီးဟ့ၣ်လီၤဝဲလၢပှၤသူၣ်က့သးပှၢ်နွံဆံလီၤ. ဒီးတုၤသးန့ၣ်အိၣ်ဝဲလၢအလိၤဒီး, တၢ်မၤအသးလၢအကတိၤတၢ်လၢဝံအကျိာ်လီၤ. မ့မ့ၢ်လၢခံတမၤလၢၤဘၣ်."}
+{"ref": "Numbers 11:26", "kind": "name", "severity": "medium", "note": "Eldad and Medad misspelled; prophesying garbled", "fix": "ဒီးပှၤခံဂၤအိၣ်လီၤတဲာ်လၢပှၤသူၣ်ဒဲအလီၢ်ပူၤလီၤ. တဂၤအမံၤမ့ၢ်စီၤအ့လဒး, ဒီးအဝဲတဂၤအမံၤမ့ၢ်စီၤမ့ဒးလီၤ. ဒီးသးန့ၣ်အိၣ်ဝဲလၢအလိၤလီၤ. ဒီးမ့ၢ်ဝဲလၢပှၤလၢအမံၤကွဲးအသးတဖၣ်ဘၣ်ဆၣ်ဒီး, တလဲၤထီၣ်ဘၣ်ဆူဒဲပူၤဘၣ်, ဒီးကတိၤတၢ်လၢဝံအကျိာ်လၢပှၤသူၣ်ဒဲအလီၢ်ပူၤလီၤ."}
+{"ref": "Numbers 11:27", "kind": "meaning", "severity": "high", "note": "prophesying rendered 'killing righteousness'", "fix": "ဒီးပှၤဖိၣ်သၣ်ခွါတဂၤဃ့ၢ်စံးဘၣ်စီၤမိၤရှ့, ဒီးစံးဝဲဒၣ်, စီၤအ့လဒးဒီးစီၤမ့ဒးန့ၣ်ကတိၤတၢ်လၢဝံအကျိာ်လၢပှၤသူၣ်ဒဲအလီၢ်ပူၤလီၤ."}
+{"ref": "Numbers 11:28", "kind": "name", "severity": "high", "note": "Joshua son of Nun garbled; Moses rendered an invented name; 'forbid them' rendered 'hide them'", "fix": "ဒီးစီၤမိၤရှ့အခ့အပှၤလၢအပှၤဖိၣ်သၣ်ခွါအကျါ, စီၤနိၣ်အဖိခွါစီၤယိၤရှူတဂၤကတိၤဆၢတၢ်ဒီးစံးဝဲဒၣ်, မိၤရှ့ကစၢ်ဧၢ, တြီအီၤတက့ၢ်."}
+{"ref": "Numbers 11:29", "kind": "meaning", "severity": "medium", "note": "the LORD's people rendered kings", "fix": "ဒီးစီၤမိၤရှ့စံးဘၣ်အီၤ, နသးက့ၣ်အီၤလၢယဂီၢ်ဧါ, မ်ကယဲၢ်ယွၤအပှၤဂီၢ်မုၢ်ခဲလၢာ်မ့ၢ်ဝံဧိၤမီၣ်ဧိၤတက့ၢ်. မ်ယွၤပာ်အသးလၢအလိၤတက့ၢ်."}
+{"ref": "Numbers 11:30", "kind": "meaning", "severity": "medium", "note": "elders rendered fathers; camp rendered land", "fix": "ဒီးစီၤမိၤရှ့လဲၤနုာ်လၢပှၤသူၣ်ဒဲအလီၢ်, အဝဲဒၣ်ဒီးပှၤအံၣ်စရ့လးဖိအသူၣ်က့သးပှၢ်တဖၣ်လီၤ."}
+{"ref": "Numbers 11:31", "kind": "name", "severity": "high", "note": "Jacob inserted; quail rendered money; two cubits garbled", "fix": "ဒီးကလံၤဟးထီၣ်လၢယွၤအအိၣ်, ဒီးဟဲစိာ်ထိၣ်ဘှၢၣ်လၢပီၣ်လဲၣ်, ဒီးဒုးလီၤတဲာ်ဝဲလၢပှၤသူၣ်ဒဲအလီၢ်ဃၢၤတနံၤကျဲဃၣ်ဃၣ်ဖဲအံၤဒီးတနံၤကျဲဃၣ်ဃၣ်ဖဲန့ၣ်ဝးတရံးပှၤသူၣ်ဒဲအလီၢ်လၢဟီၣ်ခိၣ်အဖီခိၣ်ခံပျၢ်ဃၣ်ဃၣ်လီၤ."}
+{"ref": "Numbers 11:32", "kind": "meaning", "severity": "high", "note": "quail rendered another word; ten homers rendered 'ten empty'", "fix": "ဒီးပှၤဂီၢ်မုၢ်ဆၢထၢၣ်သ့တနံၤကျၢၤန့ၣ်, ဒီးသီတနၤကျၢၤ, ဒီးမုၢ်ဆ့ၣ်ထီၣ်တနံၤသ့တနံၤကျၢၤ, ဒီးထၢဖှိၣ်ထီၣ်ထိၣ်ဘှၢၣ်တဖၣ်လီၤ. ဒီးပှၤလၢအထၢဖှိၣ်အစှၤကတၢၢ်န့ၣ်ထၢဖှိၣ်ဃိမ့ၢ်ဆံဆဲၣ်ဖျၢၣ်လီၤ. ဒီးလိလီၤဝဲဝးတရံးပှၤသူၣ်ဒဲအလီၢ်ကိးပူၤဒဲးလီၤ."}
+{"ref": "Numbers 11:33", "kind": "meaning", "severity": "medium", "note": "meat between teeth garbled", "fix": "ဒီးတၢ်ညၣ်အိၣ်ဒံးလၢအမဲအဘၢၣ်စၢၤအဖၢမုၢ်, တချုးအ့ၣ်ဘျဲးဒံးဘၣ်ဒီး, ယွၤအသးထီၣ်ကဲၤထီၣ်ဘၣ်ပှၤဂီၢ်မုၢ်, ဒီးယွၤတီၢ်ပှၤဂီၢ်မုၢ်ဒီးတၢ်သံသတြိာ်နးမးလီၤ."}
+{"ref": "Numbers 11:34", "kind": "name", "severity": "medium", "note": "Kibroth-hattaavah misspelled; craving rendered 'doing wrong'", "fix": "ဒီးယုၢ်ဝဲတၢ်အလီၢ်န့ၣ်အမံၤလၢကံးဘြိၤဟးတဝၤလီၤ. အဂ့ၢ်ဒ်အံၤ, ခူၣ်လီၤကွံာ်ပှၤလၢအသးကွံတၢ်တဖၣ်ဖဲန့ၣ်လီၤ."}
+{"ref": "Numbers 11:35", "kind": "name", "severity": "low", "note": "Kibroth-hattaavah and Hazeroth misspelled", "fix": "ဒီးပှၤဂီၢ်မုၢ်ဟးထီၣ်လၢကံးဘြိၤဟးတဝၤဒီးလဲၤဝဲဆူဃစ့ရိၤ, ဒီးအိၣ်ဝဲဆိးဝဲလၢဃစ့ရိၤန့ၣ်လီၤ."}
+{"done": "Numbers 11", "verses": 35, "flagged": 35}
+{"ref": "Numbers 12:1", "kind": "name", "severity": "high", "note": "Miriam misspelled and given a male title; Moses rendered an invented name; 'spoke against' and Cushite wife garbled", "fix": "ဒီးနီၢ်မံးရယၣ်ဒီးစီၤအၤဟရိၣ်ကတိၤထီဒါစီၤမိၤရှ့, လၢပှၤကူၤၡးမုၣ်လၢအန့ၢ်မါလၢအီၤအဂ့ၢ်အကျိၤလီၤ. အဂ့ၢ်ဒ်အံၤန့ၢ်မါလၢကူၤၡးမုၣ်တဂၤလီၤ."}
+{"ref": "Numbers 12:3", "kind": "name", "severity": "high", "note": "Moses rendered an invented name; humble rendered 'pitiful'", "fix": "(ဒီးစီၤမိၤရှ့တဂၤန့ၣ်အသးစူၤန့ၣ်ကယဲၢ်ပှၤလၢဟီၣ်ခိၣ်ချၢခဲလၢာ်တက့ၢ်လီၤ. )"}
+{"ref": "Numbers 12:4", "kind": "meaning", "severity": "medium", "note": "Miriam misspelled; 'come out to the Tent' rendered 'bring you three into the house'", "fix": "ဒီးယွၤစံးဘၣ်စီၤမိၤရှ့, ဒီးစီၤအၤဟရိၣ်, ဒီးနီၢ်မံးရယၣ်သတူၢ်ကလာ်, လဲၤထီၣ်သုဝဲသၢဂၤဆူတၢ်အိၣ်ဖှိၣ်အဒဲတက့ၢ်, ဒီးလဲၤထီၣ်ဝဲသၢဂၤလီၤ."}
+{"ref": "Numbers 12:5", "kind": "name", "severity": "high", "note": "Jacob inserted as speaker; pillar of cloud rendered 'Israel's turban'", "fix": "ဒီးယွၤဟဲလီၤလၢတၢ်အၢၣ်အထူၣ်, ဒီးဆၢထၢၣ်လၢကျဲစၢၤ, ဒီးကိးန့ၢ်စီၤအၤဟရိၣ်ဒီးနီၢ်မံးရယၣ်, ဒီးလဲၤထီၣ်ဝဲခံဂၤလၢာ်လီၤ."}
+{"ref": "Numbers 12:6", "kind": "meaning", "severity": "medium", "note": "vision rendered 'knowledge'; dream garbled", "fix": "ဒီးစံးဝဲဒၣ်, ကနၣ်ယကလုၢ်တက့ၢ်. ဝံမ့ၢ်အိၣ်လၢသုကျါတဂၤဒီး, ယၤယွၤအံၤယကဘိးဘၣ်သ့ၣ်ညါအီၤလၢယဂ့ၢ်ယကျိၤဒၣ်ယၢလၢတၢ်ထံၣ်လၢညါခီ, ဒီးယကကတိၤတၢ်ဒီးအီၤလၢတၢ်မံမီၢ်အပူၤလီၤ."}
+{"ref": "Numbers 12:8", "kind": "meaning", "severity": "high", "note": "'not in riddles' rendered 'not about righteousness'; 'not afraid' rendered 'not look'; Moses rendered an invented name", "fix": "ယကကတိၤတၢ်ဒီးအီၤထးခိၣ်ဒီးထးခိၣ်, လၢတၢ်အိၣ်ဖျါ, ဒီးလၢတၢ်ကတိၤဒိတမ့ၢ်ဘၣ်, ဒီးယွၤအက့ၢ်အဂီၤန့ၣ်ကထံၣ်ဘၣ်ဝဲလီၤ. မၤသးဒ်န့ၣ်ဒီးသုကတိၤထီဒါယခ့ယပှၤစီၤမိၤရှ့န့ၣ်သုတပျံၤဘၣ်မ့ၢ်အဘၣ်မနုၤလဲၣ်."}
+{"ref": "Numbers 12:9", "kind": "meaning", "severity": "high", "note": "an invented name made the speaker; anger rendered pity", "fix": "ဒီးယွၤအသးကဲၤထီၣ်ဘၣ်အီၤ, ဒီးဟးထီၣ်ကွံာ်ဝဲလီၤ."}
+{"ref": "Numbers 12:10", "kind": "meaning", "severity": "high", "note": "cloud rendered fire; Miriam rendered Israel; leprosy put on Aaron instead of Miriam", "fix": "ဒီးတၢ်အၢၣ်န့ၣ်ဟးထီၣ်ကွံာ်လၢဒဲအဖီခိၣ်, ဒီးကွၢ်ကွၢ်, နီၢ်မံးရယၣ်ဘၣ်တၢ်ဆါအၢ, ဒ်မူခိၣ်ဖီအသိးန့ၣ်လီၤ. ဒီးစီၤအၤဟရိၣ်ကွၢ်နီၢ်မံးရယၣ်, ဒီးကွၢ်ကွၢ်, ဘၣ်တၢ်ဆါအၢလီၤ."}
+{"ref": "Numbers 12:11", "kind": "meaning", "severity": "high", "note": "'my lord' (Moses) rendered 'my God'; 'acted foolishly' rendered 'did good'", "fix": "ဒီးစီၤအၤဟရိၣ်စံးဘၣ်စီၤမိၤရှ့, အိ, ကစၢ်ဧၢ, တၢ်လၢပမၤဒ်ပှၤဟးဂီၤဖိအသိး, ဒီးပမၤကမၣ်ဘၣ်တၢ်န့ၣ်မ်နသုတပာ်လၢ်တၢ်ဒဲးဘးလၢပလိၤတဂ့ၤ."}
+{"ref": "Numbers 12:12", "kind": "meaning", "severity": "medium", "note": "'from the womb' lost; half rendered ten", "fix": "မ်အဝဲဒၣ်သုတမၤလၢ်အသးဒ်ပှၤအသံလၢဖဲအဟဲထီၣ်လၢအမိၢ်အဒၢလီၢ်အညၣ်ဘၣ်တၢ်အီၣ်ကွံာ်အီၤတဝာ်အသိးန့ၣ်တဂ့ၤ."}
+{"ref": "Numbers 12:14", "kind": "meaning", "severity": "high", "note": "Jacob made the speaker; spit rendered 'killed'; seven days rendered seven years", "fix": "ဒီးယွၤစံးဘၣ်စီၤမိၤရှ့, အပၢ်မ့ၢ်ထဲအထူးပှဲာ်လၢအမဲာ်ဒီး, ကမဲာ်ဆှးနွံနံၤတမ့ၢ်ဘၣ်ဧါ, မ်အဘၣ်တၢ်ပာ်လီၤဖးအီၤဒီးပှၤသူၣ်ဒဲအလီၢ်ဆူခိနွံနံၤတက့ၢ်, လၢခံက့ၤဒီးကဘၣ်တၢ်တူၢ်လိာ်က့ၤအီၤလီၤ."}
+{"ref": "Numbers 12:15", "kind": "meaning", "severity": "high", "note": "'shut out' rendered 'killed'; seven days rendered seven years", "fix": "ဒီးနီၢ်မံးရယၣ်ဘၣ်တၢ်ပာ်လီၤဖးအီၤဒီးပှၤသူၣ်ဒဲအလီၢ်ဆူခိနွံနံၤလီၤ. ဒီးတချုးတၢ်တူၢ်လိာ်နီၢ်မံးရယၣ်ဘၣ်ဒီး, ပှၤဂီၢ်မုၢ်တလဲၤထီၣ်ဘၣ်လီၤ."}
+{"ref": "Numbers 12:16", "kind": "name", "severity": "medium", "note": "Hazeroth and Paran misspelled; wilderness rendered another word", "fix": "လၢခံက့ၤဒီးပှၤဂီၢ်မုၢ်ဟးထီၣ်ဝဲလၢဃစ့ရိၤ, ဒီးသူၣ်အဒဲလၢပှၢ်မုၢ်ကနၢပၤရၣ်လီၤ."}
+{"done": "Numbers 12", "verses": 16, "flagged": 13}
+{"ref": "Numbers 13:1", "kind": "meaning", "severity": "high", "note": "Moses made the speaker", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Numbers 13:2", "kind": "meaning", "severity": "high", "note": "'spy out the land' rendered 'bring the land'; one man per tribe replaced by invented names", "fix": "မၢလီၤပှၤလဲၤကွၢ်ကီၢ်ကနၤဧၣ်လၢယဟ့ၣ်လီၤအီၤလၢပှၤအံၣ်စရ့လးဖိတက့ၢ်. လၢအပၢ်အဒူၣ်န့ၣ်သုဘၣ်မၤအီၤတဒူၣ်တဂၤ, တဒူၣ်တဂၤ, ပဒိၣ်လၢအကျါကိးဂၤဒဲးလီၤ."}
+{"ref": "Numbers 13:3", "kind": "meaning", "severity": "low", "note": "wilderness rendered 'land'", "fix": "ဒီးဖဲယွၤအထးခိၣ်န့ၣ်စီၤမိၤရှ့မၢလီၤအီၤလၢပှၢ်မုၢ်ကနၢပၤရၣ်အပူၤလီၤ. ပှၤခဲလၢာ်န့ၣ်မ့ၢ်ပှၤအံၣ်စရ့လးဖိအခိၣ်တဖၣ်လီၤ."}
+{"ref": "Numbers 13:4", "kind": "name", "severity": "medium", "note": "Shammua and Zaccur misspelled; names rendered tribes", "fix": "ဒီးအအံၤမ့ၢ်အမံၤတဖၣ်လီၤ. လၢရူၤဘ့ၣ်တဒူၣ်ဖိအကျါန့ၣ်စီၤစးကူၢ်အဖိခွါစီၤၡးမူၤ,"}
+{"ref": "Numbers 13:5", "kind": "name", "severity": "medium", "note": "Shaphat, Hori and Simeon misspelled", "fix": "လၢစူၤမ့းအိၣ်တဒူၣ်ဖိအကျါန့ၣ်စီၤဃိရံၤအဖိခွါစီၤၡၤဖး,"}
+{"ref": "Numbers 13:6", "kind": "name", "severity": "low", "note": "Caleb and Jephunneh misspelled", "fix": "လၢယူဒၤတဒူၣ်ဖိအကျါန့ၣ်စီၤယဖူန့ၤအဖိခွါစီၤကၤလ့း,"}
+{"ref": "Numbers 13:7", "kind": "name", "severity": "medium", "note": "Igal and Joseph garbled", "fix": "လၢယံးစၣ်ကၢ်တဒူၣ်ဖိအကျါန့ၣ်စီၤယိၤသးအဖိခွါစီၤယံးကအၤလး,"}
+{"ref": "Numbers 13:8", "kind": "name", "severity": "medium", "note": "Hoshea son of Nun garbled", "fix": "လၢအ့ၤဖရဲၣ်တဒူၣ်ဖိအကျါန့ၣ်စီၤနိၣ်အဖိခွါစီၤယိၤရှူ,"}
+{"ref": "Numbers 13:9", "kind": "name", "severity": "medium", "note": "Palti and Raphu misspelled; Benjamin misspelled", "fix": "လၢဘံၣ်ယၤမံၣ်တဒူၣ်ဖိအကျါန့ၣ်စီၤရါဖူၤအဖိခွါစီၤပးလတံၤ,"}
+{"ref": "Numbers 13:10", "kind": "name", "severity": "medium", "note": "Gaddiel and Sodi garbled", "fix": "လၢစဘူလိၣ်တဒူၣ်ဖိအကျါန့ၣ်စီၤစိဒံၤအဖိခွါစီၤကးဒံၤအ့လး,"}
+{"ref": "Numbers 13:11", "kind": "name", "severity": "medium", "note": "Gaddi and Susi garbled", "fix": "လၢယိၤသးတဒူၣ်ဖိအကျါန့ၣ်ပှၤမနၤရှ့ၤတဒူၣ်ဖိန့ၣ်စီၤစူစံၤအဖိခွါစီၤကၤဒံ,"}
+{"ref": "Numbers 13:12", "kind": "name", "severity": "medium", "note": "Ammiel and Gemalli garbled", "fix": "လၢဒၣ်တဒူၣ်ဖိအကျါန့ၣ်စီၤကမးလံၤအဖိခွါစီၤဧးမံၤအ့လး,"}
+{"ref": "Numbers 13:13", "kind": "name", "severity": "high", "note": "Michael rendered Jacob; Sethur misspelled", "fix": "လၢအၤရှ့ၢ်တဒူၣ်ဖိအကျါန့ၣ်စီၤမံၤက့လးအဖိခွါစီၤစသူၢ်,"}
+{"ref": "Numbers 13:14", "kind": "name", "severity": "medium", "note": "Nahbi and Vophsi garbled; Naphtali rendered Ephraim", "fix": "လၢနးသၤလံတဒူၣ်ဖိအကျါန့ၣ်စီၤဝးဖစံၤအဖိခွါစီၤဃၤနဘံ,"}
+{"ref": "Numbers 13:15", "kind": "name", "severity": "medium", "note": "Geuel and Machi garbled", "fix": "လၢကးတဒူၣ်ဖိအကျါန့ၣ်စီၤမၤကံအဖိခွါစီၤကအူၤအ့လးန့ၣ်လီၤ."}
+{"ref": "Numbers 13:16", "kind": "name", "severity": "high", "note": "Moses rendered Jacob twice; renaming Hoshea as Joshua garbled", "fix": "အဝဲသ့ၣ်တဖၣ်န့ၣ်မ့ၢ်ပှၤလၢစီၤမိၤရှ့မၢအလဲၤကွၢ်ထံဧိၤကီၢ်ဧိၤအမံၤတဖၣ်လီၤ. ဒီးစီၤမိၤရှ့ယုၢ်စီၤနိၣ်အဖိခွါစီၤယိၤရှူအမံၤလၢစီၤယဟိၤရှူလီၤ."}
+{"ref": "Numbers 13:17", "kind": "meaning", "severity": "medium", "note": "Negev rendered money; 'go up' rendered 'return'", "fix": "ဒီးစီၤမိၤရှ့မၢအလဲၤကွၢ်ကီၢ်ကနၤဧၣ်, ဒီးစံးဘၣ်အီၤ, လဲၤထီၣ်လၢအံၤလၢကလံၤထံးတခီ, ဒီးလဲၤထီၣ်ဆူကစၢၢ်ကလိန့ၣ်တက့ၢ်."}
+{"ref": "Numbers 13:18", "kind": "meaning", "severity": "medium", "note": "strong/weak rendered good/right; few rendered big", "fix": "ဒီးကွၢ်ကီၢ်တဘ့ၣ်န့ၣ်မ့ၢ်အမၤသးဒ်လဲၣ်, ဒီးပှၤဂီၢ်မုၢ်လၢအအိၣ်လၢအပူၤန့ၣ်မ့ၢ်အဂံၢ်အဘါဆူၣ်ဧါ, အဂံၢ်အဘါစၢ်ဧါ, မ့ၢ်စှၤဂၤဧါ, မ့ၢ်အါဂၤဧါ,"}
+{"ref": "Numbers 13:19", "kind": "meaning", "severity": "medium", "note": "'good or bad' rendered 'good or good'; camps and fortified cities both rendered 'house'", "fix": "ဒီးကီၢ်လၢအဝဲသ့ၣ်အိၣ်လၢအပူၤန့ၣ်မ့ၢ်အမၤသးဒ်လဲၣ်, မ့ၢ်ဂ့ၤဧါ, မ့ၢ်အၢဧါ, ခူဧိၤဝ့ၢ်ဧိၤလၢအအိၣ်ဝဲဆိးဝဲလၢအပူၤန့ၣ်မ့ၢ်အမၤသးဒ်လဲၣ်, ဝ့ၢ်တဝီတဖၣ်, မ့ၢ်ဝ့ၢ်အိၣ်ဒီးအခိၣ်ဒူတဖၣ်လဲၣ်,"}
+{"ref": "Numbers 13:20", "kind": "meaning", "severity": "high", "note": "fertile/barren rendered 'empty'; trees rendered roads; 'the LORD said' inserted", "fix": "ဒီးကီၢ်န့ၣ်မ့ၢ်အမၤသးဒ်လဲၣ်, မ့ၢ်တၢ်သိ, မ့ၢ်တၢ်ဃဲၤလဲၣ်, သ့ၣ်အိၣ်တအိၣ်လၢအပူၤလဲၣ်, ပာ်သုသးခူတလ့ၢ်တက့ၢ်, ဒီးဟဲက့ၤစိာ်လၢကီၢ်န့ၣ်အတၤသၣ်တက့ၢ်. တၢ်လၢမုၢ်နံၤတဖၣ်န့ၣ်မ့ၢ်စပံးသၣ်မံဆိအမုၢ်နံၤတဖၣ်လီၤ."}
+{"ref": "Numbers 13:21", "kind": "name", "severity": "medium", "note": "wilderness of Zin rendered 'money Zuri'; Rehob and Hamath misspelled", "fix": "ဒီးအဝဲသ့ၣ်လဲၤထီၣ်ဝဲ, ဒီးကွၢ်ထံဧိၤကီၢ်ဧိၤလၢပှၢ်မုၢ်ကနၢစံၣ်ပၢၢ်လၢရဃိာ်ဖဲပှၤလဲၤဆူဃမါသးလီၤ."}
+{"ref": "Numbers 13:22", "kind": "name", "severity": "medium", "note": "Negev rendered 'land seven'; Hebron, the Anakim names and Zoan misspelled", "fix": "ဒီးလဲၤထီၣ်လၢကလံၤထံး, ဒီးလဲၤတုၤလၢဃ့ဘြိၣ်ဒီးစီၤဧနးအဖိအလံၤ, စီၤအဃံမ့ၣ်, စီၤရှ့ၤၡဲ, ဒီးစီၤတးလမဲအိၣ်ဝဲဖဲန့ၣ်လီၤ. (ဒီးဝ့ၢ်ဃ့ဘြိၣ်ဘၣ်တၢ်တ့အီၤနွံနံၣ်ဆိန့ၢ်ဝ့ၢ်စိၤဧၣ်လၢအဲၤကူပတူးအပူၤတက့ၢ်လီၤ. )"}
+{"ref": "Numbers 13:23", "kind": "meaning", "severity": "medium", "note": "valley rendered money; pomegranates and figs rendered money", "fix": "ဒီးလဲၤတုၤလၢထံအ့ၡကိၤလး, ဒီးပဲာ်လီၤစပံးမုၢ်အဒ့တဒ့အိၣ်ဒီးစပံးသၣ်တကူၤဖဲန့ၣ်, ဒီးယိးဝဲလၢနီၣ်ယိးဘိလၢပှၤခံဂၤအဘၢၣ်စၢၤလီၤ. ဒီးဟဲစိာ်စ့ၢ်ကီးသလဲသၣ်ဒီးချၢၣ်ဒၢသၣ်လီၤ."}
+{"ref": "Numbers 13:24", "kind": "meaning", "severity": "medium", "note": "valley rendered money", "fix": "ဒီးပှၤယုၢ်တၢ်အလီၢ်န့ၣ်အမံၤလၢထံအ့ၡကိၤလးလၢစပံးသၣ်တကူၤလၢပှၤအံၣ်စရ့လးဖိပဲာ်လီၤအီၤဖဲန့ၣ်အဃိလီၤ."}
+{"ref": "Numbers 13:25", "kind": "meaning", "severity": "high", "note": "forty days rendered 'fortieth year'", "fix": "ဒီးအနံၤလွံၢ်ဆံအလီၢ်ခံန့ၣ်ဟဲက့ၤကဒါက့ၤဝဲလၢအကွၢ်ထံဧိၤကီၢ်ဧိၤလီၤ."}
+{"ref": "Numbers 13:26", "kind": "meaning", "severity": "medium", "note": "congregation rendered house; Kadesh misspelled; report rendered 'protection'; fruit lost", "fix": "ဒီးဟဲက့ၤ, ဒီးလဲၤဆူစီၤမိၤရှ့, ဒီးစီၤအၤဟရိၣ်, ဒီးကယဲၢ်ပှၤအံၣ်စရ့လးဖိအတၢ်အိၣ်ဖှိၣ်အအိၣ်လၢပှၢ်မုၢ်ကနၢပၤရၣ်, လၢကၤဒ့ၣ်, ဒီးဟဲက့ၤစိာ်တၢ်ကတိၤလၢအဂီၢ်, ဒီးလၢကယဲၢ်တၢ်အိၣ်ဖှိၣ်အဂီၢ်, ဒီးဒုးနဲၣ်အီၤလၢကီၢ်န့ၣ်အတၤသၣ်လီၤ."}
+{"ref": "Numbers 13:27", "kind": "meaning", "severity": "high", "note": "'milk and honey' rendered 'chickens and birds'", "fix": "ဒီးစံးဘၣ်တဲဘၣ်အီၤ, ဒီးစံးဝဲဒၣ်, ပလဲၤနုာ်ကီၢ်န့ၣ်ဖဲနမၢပလဲၤ, ဒီးယွၤမၤဝဲဒီးတၢ်နုၢ်ထံဒီးကနဲစီလီၤ. ဒီးအဝဲအံၤမ့ၢ်အတၤသၣ်လီၤ."}
+{"ref": "Numbers 13:28", "kind": "missing", "severity": "medium", "note": "strong people and fortified cities lost", "fix": "ဘၣ်ဆၣ်ဒီးပှၤဂီၢ်မုၢ်လၢအအိၣ်ဝဲဆိးဝဲလၢကီၢ်ပူၤန့ၣ်အဂံၢ်ဆူၣ်အဘါဆူၣ်, ဒီးအဝ့ၢ်တဖၣ်အိၣ်ဒီးအခိၣ်ဒူ, ဒိၣ်မး, ဒီးပထံၣ်ဘၣ်စ့ၢ်ကီးစီၤဧနးအဖိအလံၤဖဲန့ၣ်လီၤ."}
+{"ref": "Numbers 13:29", "kind": "name", "severity": "medium", "note": "Negev rendered 'morning'; Hittites, Jebusites misspelled; Amorites rendered Amalekites; sea rendered water", "fix": "ဒီးပှၤဧမၤလ့းဖိအိၣ်ဝဲဆိးဝဲလၢကလံၤထံးတခီ, ဒီးပှၤဃ့ၤသးဖိ, ဒီးပှၤယဘူၣ်ဖိ, ဒီးပှၤအမိၢ်ဖိအိၣ်ဝဲဆိးဝဲလၢကစၢၢ်ကလိ, ဒီးပှၤကနၤဧၣ်ဖိအိၣ်ဝဲလၢပီၣ်လဲၣ်နံၤ, ဒီးလၢထံယၢ်ဒ့ၣ်အဃၢၤလီၤ."}
+{"ref": "Numbers 13:30", "kind": "meaning", "severity": "high", "note": "'quieted the people' rendered 'destroyed the people'; 'the LORD said' inserted", "fix": "ဒီးစီၤကၤလ့းတဂၤန့ၣ်ဒုးအိၣ်ဘှီၣ်ပှၤဂီၢ်မုၢ်လၢစီၤမိၤရှ့အမဲာ်ညါ, ဒီးစံးဝဲဒၣ်, မ်ပလဲၤထီၣ်တဘျီဃီဒီးမၤန့ၢ်အီၤတက့ၢ်. အဂ့ၢ်ဒ်အံၤ, ပမၤနၢၤမၤဃၣ်အီၤသ့ကစီဒီလီၤ."}
+{"ref": "Numbers 13:31", "kind": "meaning", "severity": "medium", "note": "'stronger than we' rendered 'they wrong us'", "fix": "မ့မ့ၢ်ပှၤလၢအလဲၤထီၣ်ဒီးအီၤတဖၣ်စံးဝဲဒၣ်, ပလဲၤထီဒါပှၤဂီၢ်မုၢ်န့ၣ်တသ့ဘၣ်. အဂ့ၢ်ဒ်အံၤ, အဂံၢ်အဘါဆူၣ်န့ၢ်ပဂံၢ်ပဘါတက့ၢ်လီၤ."}
+{"ref": "Numbers 13:32", "kind": "loop", "severity": "high", "note": "clause repeated; bad report lost; giants rendered 'wind people'", "fix": "ဒီးဟဲစိာ်ထီၣ်တၢ်ကတိၤအအၢဘၣ်ဃးဒီးကီၢ်န့ၣ်လၢအလဲၤကွၢ်ဝဲဆူပှၤအံၣ်စရ့လးဖိအအိၣ်, ဒီးစံးဝဲဒၣ်, ကီၢ်လၢပလဲၤကွၢ်အီၤတဘ့ၣ်န့ၣ်မ့ၢ်ကီၢ်လၢအအီၣ်ကွံာ်ပှၤလၢအအိၣ်အဆိးလၢအပူၤ, ဒီးကယဲၢ်ပှၤလၢပထံၣ်ဘၣ်လၢအပူၤန့ၣ်မ့ၢ်ပှၤလၢအနီၢ်ဒိၣ်လီၤ."}
+{"ref": "Numbers 13:33", "kind": "meaning", "severity": "medium", "note": "grasshoppers rendered 'pictures'; Nephilim misspelled", "fix": "ဒီးပထံၣ်ဘၣ်ပှၤနီၢ်ဒိၣ်ဖိဖဲန့ၣ်, စီၤဧနးအဖိအလံၤဟဲလၢပှၤနီၢ်ဒိၣ်လီၤဒီးလၢပမဲာ်ညါဒၣ်ပဝဲန့ၣ်ပမၤသးဒ်ဒွဲၣ်ဧိၤတြၤဧိၤအသိးန့ၣ်, ဒီးဒ်န့ၣ်အသိးလၢအဝဲသ့ၣ်တဖၣ်အမဲာ်ညါလီၤ."}
+{"done": "Numbers 13", "verses": 33, "flagged": 33}
+{"ref": "Numbers 14:1", "kind": "meaning", "severity": "high", "note": "outcry rendered 'killed'", "fix": "ဒီးတၢ်အိၣ်ဖှိၣ်ဖိခဲလၢာ်ထုထီၣ်အကလုၢ်, ဒီးပှၤဂီၢ်မုၢ်ဟီၣ်ဝဲသီတနၤကျၢၤလီၤ."}
+{"ref": "Numbers 14:2", "kind": "name", "severity": "high", "note": "Egypt rendered Israel; wilderness rendered land", "fix": "ဒီးပှၤအံၣ်စရ့လးဖိခဲလၢာ်ကဒူးကဒ့ၣ်တၢ်လၢစီၤမိၤရှ့အလိၤ, ဒီးလၢစီၤအၤဟရိၣ်အလိၤလီၤ. ဒီးတၢ်အိၣ်ဖှိၣ်ဖိခဲလၢာ်စံးဘၣ်အီၤ, အိ, မ်ပသံတ့ၢ်လံလၢကီၢ်အဲၤကူပတူးအပူၤန့ၣ်တက့ၢ်. မ့တမ့ၢ်ဘၣ်ဒီးမ်ပသံတ့ၢ်လၢပှၢ်မုၢ်ကနၢအံၤတက့ၢ်."}
+{"ref": "Numbers 14:3", "kind": "meaning", "severity": "high", "note": "wives rendered sons; captured garbled; Egypt rendered Israel", "fix": "ဒီးယွၤဒုးဟဲပှၤဆူကီၢ်အံၤဒ်သိးပကလီၤဃံၤလၢနးဧိၤဘီဧိၤ, ဒီးပဖိပမါပဖိပလံၤကကဲထီၣ်တၢ်ဂုာ်န့ၢ်န့ၣ်မ့ၢ်အဘၣ်မနုၤလဲၣ်. ပက့ၤက့ၤဆူကီၢ်အဲၤကူပတူးန့ၣ်တဂ့ၤဘၣ်ဧါ."}
+{"ref": "Numbers 14:4", "kind": "name", "severity": "high", "note": "Egypt rendered Israel", "fix": "ဒီးကတိၤလိာ်အသးတဂၤဒီးတဂၤ, မ်ပပာ်ထီၣ်ပှၤတဂၤလၢပခိၣ်, ဒီးက့ၤက့ၤဆူကီၢ်အဲၤကူပတူးန့ၣ်တက့ၢ်."}
+{"ref": "Numbers 14:5", "kind": "meaning", "severity": "medium", "note": "'fell on their faces' rendered 'sat quietly'", "fix": "ဒီးစီၤမိၤရှ့ဒီးစီၤအၤဟရိၣ်ထိၣ်လီၤပှီၤအသးလၢပှၤအံၣ်စရ့လးဖိအတၢ်အိၣ်ဖှိၣ်ရိဖှိၣ်ခဲလၢာ်အမဲာ်ညါလီၤ."}
+{"ref": "Numbers 14:6", "kind": "meaning", "severity": "medium", "note": "'tore their clothes' rendered 'removed'; Jephunneh misspelled", "fix": "ဒီးစီၤနိၣ်အဖိခွါစီၤယိၤရှူ, ဒီးစီၤယဖူန့ၤအဖိခွါစီၤကၤလ့းအိၣ်လၢပှၤလၢအလဲၤကွၢ်ကီၢ်အကျါန့ၣ်ဖှီအကူအသိးလီၤ."}
+{"ref": "Numbers 14:7", "kind": "meaning", "severity": "medium", "note": "'exceedingly good' blurred; scouting rendered negated", "fix": "ဒီးကတိၤတၢ်ဒီးပှၤအံၣ်စရ့လးဖိအတၢ်အိၣ်ဖှိၣ်ခဲလၢာ်, ဒီးစံးဝဲ, ကီၢ်လၢပခီဂာ်အီၤဒ်သိးပကကွၢ်အီၤတဘ့ၣ်န့ၣ်မ့ၢ်ကီၢ်ဂ့ၤဂ့ၤကလဲာ်တဘ့ၣ်လီၤ."}
+{"ref": "Numbers 14:8", "kind": "meaning", "severity": "high", "note": "Moses inserted as speaker under an invented name; 'pleased with us' rendered 'does wrong to me'; milk and honey rendered 'sword and birds'", "fix": "ယွၤမ့ၢ်ဘၣ်အသးလၢပှၤဒီး, ကဒုးလဲၤနုာ်ပှၤဆူကီၢ်ပူၤန့ၣ်, ဒီးဟ့ၣ်လီၤအီၤလၢပှၤလီၤ. မ့ၢ်ကီၢ်လၢအယွၤဝဲဒီးတၢ်နုၢ်ထံဒီးကနဲစီလီၤ."}
+{"ref": "Numbers 14:9", "kind": "meaning", "severity": "high", "note": "'do not rebel' rendered 'do not kill'; their protection rendered 'turban'", "fix": "ထဲပူထီၣ်လၢယွၤတဂ့ၤ, ဒီးပျံၤပှၤဂီၢ်မုၢ်အိၣ်ဝဲလၢကီၢ်ပူၤန့ၣ်တဂ့ၤ, အဂ့ၢ်ဒ်အံၤ, မ့ၢ်ဝဲလၢတၢ်အီၣ်လၢပဂီၢ်လီၤ. အတၢ်တဒီတဒါန့ၣ်ဟါမၢ်ကွံာ်လံဒီးယွၤအိၣ်ဒီးပှၤလီၤ. ပျံၤအီၤတဂ့ၤ."}
+{"ref": "Numbers 14:10", "kind": "meaning", "severity": "medium", "note": "stone them rendered 'bring them with stones'; glory 'appeared' rendered 'brought'", "fix": "ဒီးတၢ်အိၣ်ဖှိၣ်ခဲလၢာ်မၤလိာ်လၢပှၤကကွံာ်အီၤလၢလၢၢ်လီၤ. ဒီးယွၤအလၤကပီၤအိၣ်ဖျါထီၣ်လၢတၢ်အိၣ်ဖှိၣ်အဒဲပူၤလၢပှၤအံၣ်စရ့လးဖိခဲလၢာ်အမဲာ်ညါလီၤ."}
+{"ref": "Numbers 14:11", "kind": "meaning", "severity": "high", "note": "the LORD dropped: Moses made the speaker; signs rendered 'protection'", "fix": "ဒီးယွၤစံးဘၣ်စီၤမိၤရှ့, ပှၤဂီၢ်မုၢ်အံၤကမၤယၤတရီတပါဆံးယံာ်လဲၣ်, လၢကယဲၢ်တၢ်လီၤလးလၢယမၤလၢအကျါခဲလၢာ်အဃိန့ၣ်တနာ်ယၤဘၣ်ဒီးကအိၣ်ဆံးယံာ်လဲၣ်."}
+{"ref": "Numbers 14:12", "kind": "meaning", "severity": "medium", "note": "'a great nation' rendered 'great land'", "fix": "ယကကျီကွံာ်အီၤဒီးတၢ်သံသတြိာ်, ဒီးမၤဟးဂီၤအီၤ, ဒီးယကမၤနၤလၢပှၤတကလုာ်ဒိၣ်န့ၢ်အဝဲသ့ၣ်တဖၣ်တက့ၢ်လီၤ."}
+{"ref": "Numbers 14:14", "kind": "meaning", "severity": "medium", "note": "pillar of cloud lost; day and night both 'one day'", "fix": "ဒီးကစံးဘၣ်ပှၤကီၢ်ဖိတဖၣ်အံၤလီၤ. နၢ်ဟူလံ, ယွၤဧၢ, လၢနအိၣ်လၢပှၤဂီၢ်မုၢ်အံၤအကျါ, ယွၤဧၢ, လၢပှၤကွၢ်ဆၢနမဲာ်, ဒီးလၢတၢ်အၢၣ်ဆၢထၢၣ်ဝဲလၢအဖီခိၣ်, ဒီးလၢနလဲၤလၢအမဲာ်ညါလၢတၢ်အၢၣ်အထူၣ်လၢမုၢ်ဆါ, ဒီးလၢမ့ၣ်အူအထူၣ်လၢမုၢ်နၤလီၤ."}
+{"ref": "Numbers 14:15", "kind": "meaning", "severity": "medium", "note": "fame rendered 'protection'", "fix": "ဒီးနမ့ၢ်မၤသံပှၤတကလုာ်ဒ်ပှၤတဂၤဃီအသိးန့ၣ်ဒီး, ပှၤကလုာ်တဖၣ်လၢအနၢ်ဟူနကစီၣ်န့ၣ်ကကတိၤတၢ်ဒီးစံး,"}
+{"ref": "Numbers 14:16", "kind": "meaning", "severity": "medium", "note": "wilderness rendered 'night'", "fix": "မ့ၢ်ယွၤဒုးလဲၤနုာ်ပှၤဂီၢ်မုၢ်အံၤဆူကီၢ်လၢအဆိၣ်လီၤအသးလၢအဂ့ၢ်အကျိၤဒီးအီၤတသ့ဘၣ်သတးဒီး, မၤသံအီၤလၢပှၢ်မုၢ်ကနၢန့ၣ်လီၤ."}
+{"ref": "Numbers 14:17", "kind": "meaning", "severity": "medium", "note": "'be great' rendered 'pictures'", "fix": "ဒီးခဲကနံၣ်အံၤကစၢ်ဧၢ, မ်နစိနကမီၤကဒိၣ်ဝဲ, ဒ်နကတိၤတၢ်အသိးန့ၣ်တက့ၢ်, နစံး,"}
+{"ref": "Numbers 14:18", "kind": "meaning", "severity": "high", "note": "'slow to anger, abounding in love' rendered 'hard and right'; third generation rendered tenth", "fix": "ယွၤအသးထီၣ်ကီ, ဒီးအဘျုးအဖှိၣ်အါ, ပျၢ်ဝဲတၢ်အၢတၢ်သီ, ဒီးတၢ်သရူးကမၣ်, ဒီးတပာ်ဘၣ်တၢ်ဒဲးဘးလ့ၤတက့ၤဘၣ်န့ၣ်တမ့ၢ်ဘၣ်. ဒုးအိၣ်သကိးအပၢ်တဖၣ်အတၢ်ဒဲးဘးလၢအဖိတဖၣ်, တုၤလီၤလၢသၢစိၤတစိၤ, ဒီးလွံၢ်စိၤတစိၤလီၤ."}
+{"ref": "Numbers 14:19", "kind": "name", "severity": "high", "note": "Egypt rendered Israel", "fix": "ပျၢ်လၢ်ပှၤဂီၢ်မုၢ်အတၢ်အၢတၢ်သီ, ဒ်နဘျုးဒိၣ်ဖှိၣ်အါအသိး, ဒီးဒ်နပျၢ်ပှၤဂီၢ်မုၢ်အံၤအတၢ်လၢအဲၤကူပတူးတုၤလီၤလၢခဲကနံၣ်အံၤဒၣ်လဲာ်အသိးန့ၣ်တက့ၢ်."}
+{"ref": "Numbers 14:22", "kind": "meaning", "severity": "high", "note": "signs rendered 'protection'; Egypt rendered Israel; 'my voice' rendered 'my death'", "fix": "မ့ၢ်ကယဲၢ်ပှၤတဖၣ်န့ၣ်လၢအထံၣ်ဘၣ်ယလၤကပီၤ, ဒီးယတၢ်လီၤလးလၢယမၤလၢအဲၤကူပတူးအပူၤ, ဒီးလၢပှၢ်မုၢ်ကနၢ, ဒီးလ့ပစီယၤဆံဆဲၣ်ဘျီအံၤ, တဒိကနၣ်ယကကလုၢ်ယကထါဘၣ်ဒီး,"}
+{"ref": "Numbers 14:23", "kind": "missing", "severity": "low", "note": "KSW is close; fix keeps Mason's wording but restores the children clause that EN carries", "fix": "တထံၣ်ဘၣ်ကီၢ်လၢယဆိၣ်လီၤယသးဒီးအပၢ်တဖၣ်န့ၣ်လ့ၤတက့ၤဘၣ်. ယတဟ့ၣ်လီၤအီၤလၢအဝဲသ့ၣ်ဘၣ်. မ့မ့ၢ်အဖိအလံၤလၢအတသ့ၣ်ညါတၢ်ဂ့ၤတၢ်အၢဘၣ်တဖၣ်န့ၣ်ယကဟ့ၣ်လီၤအီၤလၢအဝဲသ့ၣ်, ဒီးအဝဲသ့ၣ်ကန့ၢ်ဘၣ်သါအီၤလီၤ."}
+{"ref": "Numbers 14:24", "kind": "name", "severity": "high", "note": "Caleb rendered 'Israel'", "fix": "မ့မ့ၢ်ယခ့ယပှၤစီၤကၤလ့းတဂၤန့ၣ်မ့ၢ်အအိၣ်ဒီးအသးတမံၤဒၣ်, ဒီးပိာ်ယခံလၢလၢပှဲၤပှဲၤသတးဒီး, ယကဒုးလဲၤနုာ်အီၤဆူကီၢ်ဖဲအလဲၤတၢ်, ဒီးအချံအသၣ်ကန့ၢ်ဘၣ်သါအီၤလီၤ. ဒီးပှၤဧမၤလ့းဖိ, ဒီးပှၤကနၤဧၣ်ဖိအိၣ်ဝဲဆိးဝဲလၢပျီပူၤလီၤ."}
+{"ref": "Numbers 14:25", "kind": "meaning", "severity": "medium", "note": "Red Sea rendered 'hot sea'; wilderness rendered land", "fix": "ဃၣ်ကဒါက့ၤ, ဒီးလဲၤသုဝဲဆူပှၢ်မုၢ်ကနၢလၢကျဲပီၣ်လဲၣ်ဂီၤန့ၣ်တက့ၢ်."}
+{"ref": "Numbers 14:26", "kind": "meaning", "severity": "high", "note": "the LORD dropped: Moses and Aaron made the speakers", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့ဒီးစီၤအၤဟရိၣ်, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Numbers 14:27", "kind": "meaning", "severity": "medium", "note": "wicked congregation rendered 'great offerings'", "fix": "တၢ်အိၣ်ဖှိၣ်အအၢအသီအံၤကကဒူးကဒ့ၣ်တၢ်လၢယလိၤဆံးယံာ်လဲၣ်, ပှၤအံၣ်စရ့လးဖိအတၢ်ကဒူးကဒ့ၣ်တၢ်လၢယလိၤန့ၣ်ယနၢ်ဟူလံ."}
+{"ref": "Numbers 14:29", "kind": "meaning", "severity": "high", "note": "wilderness rendered 'hot land'; numbered men rendered fathers; 'grumbled against me' rendered 'killed me'", "fix": "ဒီးသုစိၣ်တဖၣ်ကလီၤဃံၤလၢပှၢ်မုၢ်ကနၢအံၤ, ဒီးကယဲၢ်ပှၤလၢအဘၣ်တၢ်ဂံၢ်အီၤ, ဒ်တၢ်ဂံၢ်ဖှိၣ်သုခဲလၢာ်လၢသုသးပှၢ်အနံၣ်ခံဆံဒီးဆူအဖီခိၣ်အသိး, လၢအကဒူးကဒ့ၣ်တၢ်လၢယလိၤတဖၣ်န့ၣ်,"}
+{"ref": "Numbers 14:30", "kind": "meaning", "severity": "medium", "note": "'except Caleb and Joshua' lost, so they seem excluded too; names misspelled", "fix": "မ့ၢ်မး, သုတဘၣ်လဲၤနုာ်ဆူကီၢ်လၢယဆိၣ်လီၤယသးလၢယကဒုးအိၣ်ဒုးဆိးသုလၢအပူၤန့ၣ်ဘၣ်. ကလဲၤနုာ်ထဲစီၤယဖူန့ၤအဖိခွါစီၤကၤလ့း, ဒီးစီၤနိၣ်အဖိခွါစီၤယိၤရှူဧိၤလီၤ."}
+{"ref": "Numbers 14:31", "kind": "meaning", "severity": "medium", "note": "'taken as prey' rendered 'going around'; despised rendered 'did wrong'", "fix": "မ့မ့ၢ်သုဖိဆံးလၢသုစံးလၢအကကဲထီၣ်တၢ်ဂုာ်န့ၢ်တဖၣ်န့ၣ်ယကဒုးလဲၤနုာ်အီၤ, ဒီးကသ့ၣ်ညါဝဲကီၢ်တဘ့ၣ်လၢသုမၤတရီတပါအီၤန့ၣ်လီၤ."}
+{"ref": "Numbers 14:32", "kind": "meaning", "severity": "medium", "note": "wilderness rendered 'hot land'", "fix": "မ့မ့ၢ်သုဝဲဒၣ်အံၤသုစိၣ်တဖၣ်ကလီၤဃံၤလၢပှၢ်မုၢ်ကနၢအံၤလီၤ."}
+{"ref": "Numbers 14:33", "kind": "meaning", "severity": "high", "note": "'shepherds forty years' rendered 'look on faces'; faithlessness rendered 'righteousness'", "fix": "ဒီးသုဖိသုလံၤကဟးဝ့ၤဝီၤတၢ်လၢပှၢ်မုၢ်ကနၢအနံၣ်လွံၢ်ဆံ, ဒီးကစိာ်သုတၢ်ကမၣ်မုၣ်ကမၣ်ခွါတုၤသုစိၣ်လၢာ်လၢပှၢ်မုၢ်ကနၢလီၤ."}
+{"ref": "Numbers 14:34", "kind": "meaning", "severity": "medium", "note": "forty days of scouting rendered forty years; 'a year for each day' lost", "fix": "ဒ်နံၤအတၢ်ဂံၢ်လၢသုလဲၤကွၢ်ကီၢ်န့ၣ်, အနံၤလွံၢ်ဆံအသိးန့ၣ်, တနံၣ်လၢတနံၤအဂီၢ်, တနံၣ်လၢတနံၤအဂီၢ်, သုဘၣ်တူၢ်သုတၢ်အၢတၢ်သီ, အနံၣ်လွံၢ်ဆံလီၤ. ဒီးသုကသ့ၣ်ညါယတၢ်ဂုၤက့ၤယသးလီၤ."}
+{"ref": "Numbers 14:35", "kind": "meaning", "severity": "medium", "note": "wicked congregation rendered 'dust of the earth'", "fix": "ယဲဒၣ်ယွၤအံၤယကတိၤလံတၢ်လံ. တၢ်အိၣ်ဖှိၣ်အအၢအသီအံၤလၢအအိၣ်ဖှိၣ်ရိဖှိၣ်ထီဒါယၤခဲလၢာ်မ့ၢ်မးယကမၤအီၤလၢတၢ်အံၤလီၤကလၢာ်ဝဲလၢပှၢ်မုၢ်ကနၢအံၤ, ဒီးကသံဝဲဖဲအံၤလီၤ."}
+{"ref": "Numbers 14:36", "kind": "name", "severity": "high", "note": "Moses rendered an invented name; spreading the bad report lost", "fix": "ဒီးပှၤလၢစီၤမိၤရှ့မၢအလဲၤကွၢ်ကီၢ်န့ၣ်လၢအဟဲက့ၤ, ဒီးဒုးကဒူးကဒ့ၣ်ပှၤဂီၢ်မုၢ်ခဲလၢာ်လၢအလိၤ, လၢအဟဲစိာ်အကစီၣ်အအၢအဃိန့ၣ်,"}
+{"ref": "Numbers 14:37", "kind": "meaning", "severity": "low", "note": "'before the LORD' rendered 'in the LORD's anger'", "fix": "ပှၤတဖၣ်လၢအဟဲစိာ်ကီၢ်အကစီၣ်အအၢန့ၣ်သံဝဲလၢတၢ်သံသတြိာ်လၢယွၤအမဲာ်ညါလီၤ."}
+{"ref": "Numbers 14:38", "kind": "name", "severity": "low", "note": "Jephunneh and Nun misspelled", "fix": "မ့မ့ၢ်စီၤနိၣ်အဖိခွါစီၤယိၤရှူဒီးစီၤယဖူန့ၤအဖိခွါစီၤကၤလ့းလၢအအိၣ်ဝဲလၢပှၤလၢအလဲၤကွၢ်ကီၢ်န့ၣ်အကျါမူဒံးဝဲလီၤ."}
+{"ref": "Numbers 14:40", "kind": "meaning", "severity": "medium", "note": "'go up' rendered 'return'", "fix": "ဒီးမုၢ်ဆ့ၣ်ထီၣ်န့ၣ်အဝဲသ့ၣ်တဖၣ်ဂဲၤဆၢထၢၣ်ဂီၤဂီၤဒီးလဲၤထီၣ်ဆူကစၢၢ်ဒီခိၣ်, ဒီးစံးဝဲဒၣ်, ကွၢ်ကွၢ်, ပှၤလီၤ, ဒီးပကလဲၤထီၣ်ဆူတၢ်အလီၢ်လၢယွၤစံးတ့ၢ်လီၤ. အဂ့ၢ်ဒ်အံၤ, ပမၤလံတၢ်ဒဲးဘးလံ."}
+{"ref": "Numbers 14:41", "kind": "missing", "severity": "medium", "note": "'it will not succeed' lost", "fix": "ဒီးစီၤမိၤရှ့စံးဝဲဒၣ်, တၢ်အံၤကဲထီၣ်တသ့ဘၣ်သတးဒီးဘၣ်မနုၤလၢသုလုၣ်သ့ၣ်ခါပတာ်ယွၤအတၢ်မၤလိာ်န့ၣ်လဲၣ်."}
+{"ref": "Numbers 14:42", "kind": "meaning", "severity": "high", "note": "'you will be struck down before your enemies' rendered 'you will kill your enemies'; 'do not go up' garbled", "fix": "လဲၤထီၣ်တဂ့ၤ, အဂ့ၢ်ဒ်အံၤ, ယွၤတအိၣ်ဘၣ်လၢသုကျါဘၣ်. ဒ်သိးသုသုတဘၣ်တၢ်ကျီသံကွံာ်သုလၢသုဒုၣ်သုဒါအမဲာ်ညါတဂ့ၤလီၤ."}
+{"ref": "Numbers 14:44", "kind": "name", "severity": "high", "note": "ark of the covenant lost; Moses rendered an invented name twice", "fix": "ဘၣ်ဆၣ်ဒီးအဝဲသ့ၣ်ပာ်အသးကဖိလိတုၤအလဲၤထီၣ်ဆူကစၢၢ်ဒီခိၣ်လီၤ. ဒီးယွၤအတၢ်အၢၣ်လီၤအီလီၤအတလါ, ဒီးစီၤမိၤရှ့န့ၣ်တဟးထီၣ်ဘၣ်လၢပှၤသူၣ်ဒဲအလီၢ်ဘၣ်."}
+{"ref": "Numbers 14:45", "kind": "loop", "severity": "medium", "note": "'killed' repeated; Hormah lost", "fix": "ဒီးပှၤဧမၤလ့းဖိဟဲလီၤ, ဒီးပှၤကနၤဧၣ်ဖိလၢအအိၣ်လၢကစၢၢ်ကလိန့ၣ်ဒီးကျီကွံာ်အီၤ, ဒီးမၤဃၣ်အီၤတုၤလၢဃိၢ်မါလီၤ."}
+{"done": "Numbers 14", "verses": 45, "flagged": 39}
+{"ref": "Numbers 15:1", "kind": "meaning", "severity": "high", "note": "Moses made the speaker", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Numbers 15:3", "kind": "meaning", "severity": "high", "note": "olah and zevach left as garbled names; freewill offering rendered 'protection'; pleasing aroma rendered 'heart pictures'; herd and flock rendered 'oil and fire'", "fix": "ဒီးကလုၢ်တၢ်လၢမ့ၣ်အူလၢယွၤအဂီၢ်, တၢ်လုၢ်မ့ၣ်အူမ့ၢ်ဂ့ၤ, တၢ်လုၢ်ဘၣ်ဃးဒီးမၤတီအကလုၢ်လၢအဆိၣ်တၢ်မ့ၢ်ဂ့ၤ, တၢ်ဟ့ၣ်ဒၣ်တၢ်မ့ၢ်ဂ့ၤ, တၢ်မၤဘူၣ်အဆၢအကတီၢ်ဒ်သိးသုကမၤတၢ်နၢမူလၢယွၤအဂီၢ်, တၢ်လၢဂီၤဘုၣ်ဂီၤဖံးအကျါမ့ၢ်ဂ့ၤ, လၢသိလၢမဲာ်တဲးလဲးအကျါမ့ၢ်ဂ့ၤ,"}
+{"ref": "Numbers 15:4", "kind": "meaning", "severity": "medium", "note": "tenth of an ephah and quarter hin garbled", "fix": "ပှၤလၢအမၤဘူၣ်ယွၤလၢအတၢ်မၤဘူၣ်န့ၣ်ဘၣ်ဟဲစိာ်တၢ်မၤဘူၣ်ကိၣ်, ကိၣ်ကမူၣ်တအ့စရိၣ်ဃါဃုာ်ဒီးသိတဟံၣ်လွံၢ်ပူတပူ,"}
+{"ref": "Numbers 15:5", "kind": "meaning", "severity": "high", "note": "quarter hin rendered forty; offerings rendered names; lamb rendered oil", "fix": "ဒီးစပံးထံတဟံၣ်လွံၢ်ပူတပူလၢတၢ်လုၢ်အီအဂီၢ်န့ၣ်နဘၣ်မၤန့ၢ်ဒီးတၢ်လုၢ်မ့ၣ်အူမ့ၢ်ဂ့ၤ, တၢ်လုၢ်မ့ၢ်ဂ့ၤ, လၢသိဖိတဒုအဂီၢ်လီၤ."}
+{"ref": "Numbers 15:6", "kind": "meaning", "severity": "high", "note": "two tenths rendered twenty; three tenths rendered thirty", "fix": "ဒီးလၢသိဖါတဒုအဂီၢ်န့ၣ်နဘၣ်မၤန့ၢ်လၢတၢ်မၤဘူၣ်ကိၣ်အဂီၢ်, ကိၣ်ကမူခံအ့စရိၣ်ဃါဃုာ်ဒီးသိတဟံၣ်သၢပူတပူ,"}
+{"ref": "Numbers 15:7", "kind": "meaning", "severity": "high", "note": "three tenths rendered thirteen; 'it is not right' inserted", "fix": "ဒီးလၢတၢ်လုၢ်အီအဂီၢ်န့ၣ်နဘၣ်မၤဘူၣ်စပံးထံတဟံၣ်သၢပူတပူ, တၢ်နၢမူလၢယွၤအဂီၢ်လီၤ."}
+{"ref": "Numbers 15:8", "kind": "meaning", "severity": "high", "note": "bull lost; reads 'you must do wrong for Israel'", "fix": "ဒီးတုၤနမၤန့ၢ်ဂီၤဖံးဖါတဒုလၢတၢ်လုၢ်မ့ၣ်အူအဂီၢ်မ့ၢ်ဂ့ၤ, လၢတၢ်လုၢ်ဘၣ်ဃးဒီးမၤတီအကလုၢ်လၢအဆိၣ်တၢ်လၢအဂီၢ်မ့ၢ်ဂ့ၤ, လၢတၢ်လုၢ်မၤဃူမၤဖိးမ့ၢ်ဂ့ၤ, လၢယွၤအဂီၢ်ဒီး,"}
+{"ref": "Numbers 15:9", "kind": "meaning", "severity": "high", "note": "three tenths and half hin garbled", "fix": "ဘၣ်ဟဲစိာ်ဂီၤဖံးဖါတဒု, အိၣ်ဒီးတၢ်မၤဘူၣ်ကိၣ်ကမူၣ်လၢသၢအ့စရိၣ်ဃါဃုာ်ဒီးသိဖးဖီဟံၣ်,"}
+{"ref": "Numbers 15:10", "kind": "meaning", "severity": "medium", "note": "half a hin rendered 'one ten'", "fix": "ဒီးနဘၣ်ဟဲစိာ်လၢတၢ်လုၢ်အီအဂီၢ်န့ၣ်စပံးထံဖးဖီဟံၣ်, လၢတၢ်လုၢ်မ့ၣ်အူအဂီၢ်, ဒီးတၢ်နၢမူလၢယွၤအဂီၢ်လီၤ."}
+{"ref": "Numbers 15:11", "kind": "meaning", "severity": "medium", "note": "bull, ram, lamb and goat all rendered sheep", "fix": "လၢဂီၤဖံးဖါတဒုအဂီၢ်မ့ၢ်ဂ့ၤ, လၢသိဖါတဒုအဂီၢ်မ့ၢ်ဂ့ၤ, လၢသိဖိတဒုအဂီၢ်မ့ၢ်ဂ့ၤ, လၢမဲာ်တဲးလဲးဖိတဒုအဂီၢ်မ့ၢ်ဂ့ၤ, ဘၣ်မၤဒ်န့ၣ်လီၤ."}
+{"ref": "Numbers 15:12", "kind": "meaning", "severity": "low", "note": "'each animal' rendered 'each person'", "fix": "ဒ်အအိၣ်ပှဲၤအံၤပှဲၤနုၤအသိးန့ၣ်သုဘၣ်မၤတၢ်လီၤ. သုဘၣ်မၤတဒုအဂီၢ်တဒုအဂီၢ်ဒ်န့ၣ်သိးလီၤ."}
+{"ref": "Numbers 15:13", "kind": "meaning", "severity": "low", "note": "pleasing aroma rendered 'plates'", "fix": "လၢအမၤဘူၣ်တၢ်လုၢ်မ့ၣ်အူ, တၢ်နၢမူလၢယွၤအဂီၢ်န့ၣ်ကယဲၢ်ပှၤလၢအအိၣ်ဖျဲၣ်လၢကီၢ်ပူၤခဲလၢာ်ဘၣ်မၤတၢ်တဖၣ်န့ၣ်ဒ်န့ၣ်သိးလီၤ."}
+{"ref": "Numbers 15:14", "kind": "meaning", "severity": "medium", "note": "sojourner garbled; generations rendered 'this day'", "fix": "ဒီးပှၤတခီဘီမုၢ်ဖိမ့ၢ်အိၣ်မ့ၢ်ဆိးလၢသုကျါ, ဖဲဒၣ်ပှၤလၢအအိၣ်လၢသုကျါလၢသုစၢၤသုသွဲၣ်အပူၤတဂၤဂၤ, ဒီးမ့ၢ်မၤတၢ်လုၢ်မ့ၣ်အူတၢ်နၢမူလၢယွၤအဂီၢ်ဒီး, ဒ်သုမၤသုဝဲအသိးန့ၣ်အဝဲဒၣ်ဘၣ်မၤဒ်န့ၣ်အသိးလီၤ."}
+{"ref": "Numbers 15:15", "kind": "meaning", "severity": "medium", "note": "statute rendered 'protection'; forever rendered 'this day'", "fix": "တၢ်အလုၢ်အလၢ်အိၣ်တမံၤဃီလၢပှၤအိၣ်ဖှိၣ်သုဝဲ, ဒီးလၢပှၤတခီဘီမုၢ်ဖိလၢအအိၣ်လၢသုကျါအဂီၢ်လီၤ. တၢ်အလုၢ်အလၢ်အထူအယိာ်လီၤလၢသုစၢၤသုသွဲၣ်အစိၤစိၤအဃၣ်ဃၣ်လီၤ. ဒ်သုဝဲသ့ၣ်အသိးန့ၣ်ပှၤတခီဘီမုၢ်ဖိကဒ်န့ၣ်အသိးလၢယွၤအမဲာ်ညါလီၤ."}
+{"ref": "Numbers 15:16", "kind": "meaning", "severity": "medium", "note": "law and rule rendered 'protection'", "fix": "တၢ်သိၣ်တၢ်သီတမံၤဃီ, ဒီးတၢ်စံၣ်ညီၣ်တမံၤဃီအိၣ်လၢသုဂီၢ်, ဒီးပှၤတခီဘီမုၢ်ဖိလၢအအိၣ်အဆိးလၢသုကျါအဂီၢ်လီၤ."}
+{"ref": "Numbers 15:17", "kind": "meaning", "severity": "high", "note": "Moses made the speaker", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Numbers 15:18", "kind": "meaning", "severity": "low", "note": "Israelites rendered 'Lord Israel'", "fix": "ကတိၤတၢ်ဒီးပှၤအံၣ်စရ့လးဖိ, ဒီးစံးဘၣ်အီၤ, တုၤသုဟဲနုာ်လၢကီၢ်ပူၤလၢယဒုးဟဲသုလၢအပူၤဒီး,"}
+{"ref": "Numbers 15:19", "kind": "meaning", "severity": "medium", "note": "contribution rendered 'protection'", "fix": "တုၤသုအီၣ်ကီၢ်န့ၣ်အကိၣ်ဒီး, တၢ်ကမၤအသးလၢသုဘၣ်ဝံၢ်ထီၣ်တၢ်ဝံၢ်လၢယွၤအဂီၢ်လီၤ."}
+{"ref": "Numbers 15:20", "kind": "meaning", "severity": "medium", "note": "dough and cake rendered 'pictures'; threshing floor rendered burnt offering", "fix": "သုဘၣ်ဝံၢ်ထီၣ်ကိၣ်ဘ့ၣ်ဘၣ်တဘ့ၣ်လၢသုကိၣ်သံကစဲာ်အဆိလၢတၢ်ဝံၢ်လီၤ. ဒ်တၢ်ဝံၢ်ဘၣ်ဃးဒီးပယီၢ်ဘုအလီၢ်အသိးန့ၣ်, သုဘၣ်ဝံၢ်အီၤလီၤ."}
+{"ref": "Numbers 15:21", "kind": "meaning", "severity": "medium", "note": "dough rendered 'pictures'; generations rendered years", "fix": "လၢသုကိၣ်သံကစဲာ်ဆိအပူၤန့ၣ်သုဘၣ်ဟ့ၣ်ယွၤလၢတၢ်ဝံၢ်လီၤလၢသုစၢၤသုသွဲၣ်အစိၤစိၤအဃၣ်ဃၣ်လီၤ."}
+{"ref": "Numbers 15:22", "kind": "meaning", "severity": "medium", "note": "unintentional sin lost; commandments rendered 'protection'", "fix": "ဒီးသုမ့ၢ်ဟးဖျိးတၢ်, ဒီးတတိၢ်န့ၢ်ဘၣ်ကယဲၢ်တၢ်မၤလိာ်န့ၣ်လၢယွၤစံးဘၣ်စီၤမိၤရှ့,"}
+{"ref": "Numbers 15:23", "kind": "name", "severity": "high", "note": "Moses rendered Jacob; generations rendered 'this day'", "fix": "ကယဲၢ်တၢ်လၢယွၤမၤလိာ်သုလၢစီၤမိၤရှ့အစုပူၤ, လၢမုၢ်တနံၤလၢယွၤမၤလိာ်စီၤမိၤရှ့လံၤလံၤန့ၣ်လီၤလၢသုစၢၤသုသွဲၣ်အစိၤစိၤအဃၣ်ဃၣ်ဒီး,"}
+{"ref": "Numbers 15:24", "kind": "meaning", "severity": "high", "note": "bull rendered money; male goat rendered sheep; unintentional sin garbled", "fix": "တၢ်ကမၤအသးလၢပှၤမ့ၢ်ကမၣ်တၢ်လၢအဟးဖျိးတၢ်အဃိလၢအအိၣ်တဒၢဒီးတၢ်အိၣ်ဖှိၣ်အမဲာ်ဒီး, တၢ်အိၣ်ဖှိၣ်ခဲလၢာ်ဘၣ်လုၢ်ဂီၤဖံးဖါဖိတဒုလၢတၢ်လုၢ်မ့ၣ်အူ, လၢတၢ်နၢမူလၢယွၤအဂီၢ်အိၣ်ဒီးအတၢ်မၤဘူၣ်ကိၣ်, ဒီးအတၢ်လုၢ်အီ, ဒ်တၢ်စံၣ်ညီၣ်အသိး, ဒီးမဲာ်တဲးလဲးဖိလၢတၢ်လုၢ်တၢ်ဒဲးဘးလီၤ."}
+{"ref": "Numbers 15:25", "kind": "meaning", "severity": "high", "note": "atonement and forgiveness lost ('the priest protects... does wrong'); unintentional rendered 'did not know'", "fix": "ဒီးပှၤလုၢ်တၢ်အဒိၣ်ဘၣ်မၤတၢ်ပူၤဖျဲးလၢပှၤအံၣ်စရ့လးဖိအတၢ်အိၣ်ဖှိၣ်ခဲလၢာ်အဂီၢ်, ဒီးတၢ်ကပျၢ်အတၢ်လီၤ. အဂ့ၢ်ဒ်အံၤ, မ့ၢ်တၢ်ဟးဖျိးတၢ်လီၤ. ဒီးဘၣ်ဟဲစိာ်အတၢ်မၤဘူၣ်တၢ်လုၢ်မ့ၣ်အူလၢယွၤအဂီၢ်, ဒီးအတၢ်လုၢ်တၢ်ဒဲးဘးဆူယွၤအမဲာ်ညါလၢအဟးဖျိးတၢ်အဃိလီၤ."}
+{"ref": "Numbers 15:26", "kind": "meaning", "severity": "high", "note": "'the LORD said' inserted; forgiven rendered 'protected'", "fix": "ဒီးတၢ်ကပျၢ်ပှၤအံၣ်စရ့လးဖိအတၢ်အိၣ်ဖှိၣ်ခဲလၢာ်အတၢ်, ဒီးပှၤတခီဘီမုၢ်ဖိလၢအအိၣ်လၢအကျါအတၢ်လီၤ. အဂ့ၢ်ဒ်အံၤ, ပှၤဂီၢ်မုၢ်ခဲလၢာ်အိၣ်လၢတၢ်ဟးဖျိးတၢ်အပူၤလီၤ."}
+{"ref": "Numbers 15:27", "kind": "meaning", "severity": "high", "note": "one-year-old female goat rendered 'ten ten male sheep'", "fix": "ဒီးပှၤတဂၤဂၤမ့ၢ်မၤတၢ်ဒဲးဘးလၢအဟးဖျိးတၢ်အဃိဒီး, ဘၣ်ဟဲစိာ်မဲာ်တဲးလဲးမိၢ်တနံၣ်ဖိတဒု, လၢတၢ်လုၢ်တၢ်ဒဲးဘးလီၤ."}
+{"ref": "Numbers 15:28", "kind": "meaning", "severity": "high", "note": "atonement rendered 'destroy'", "fix": "ဒီးလၢအမၤတၢ်ဒဲးဘးလၢယၤယွၤအမဲာ်ညါလၢအဟးဖျိးတၢ်အဃိ, ပှၤလုၢ်တၢ်အဒိၣ်ဘၣ်မၤတၢ်ပူၤဖျဲးလၢအမၤတၢ်ဒဲးဘးလၢအဟးဖျိးတၢ်အဃိ, ဒ်သိးအကမၤတၢ်ပူၤဖျဲးလၢအဂီၢ်လီၤ. ဒီးတၢ်ကပျၢ်အတၢ်လီၤ."}
+{"ref": "Numbers 15:29", "kind": "meaning", "severity": "medium", "note": "one law rendered 'protection'", "fix": "ဒီးလၢပှၤလၢအအိၣ်ဖျဲၣ်လၢပှၤအံၣ်စရ့လးဖိအကျါအဂီၢ်မ့ၢ်ဂ့ၤ, လၢပှၤတခီဘီမုၢ်ဖိလၢအအိၣ်အဆိးလၢအကျါအဂီၢ်မ့ၢ်ဂ့ၤ, သုဘၣ်အိၣ်ဒီးတၢ်သိၣ်တၢ်သီတမံၤဃီလၢပှၤလၢအမၤတၢ်ဒဲးဘးလၢအဟးဖျိးတၢ်အဃိတဂၤအဂီၢ်လီၤ."}
+{"ref": "Numbers 15:30", "kind": "meaning", "severity": "high", "note": "'with a high hand' lost; native and foreigner rendered 'not on earth'; blaspheme rendered 'destroy'; 'cut off' rendered 'killed by kings'", "fix": "မ့မ့ၢ်ပှၤလၢအမၤတၢ်ဒီးအစုယူာ်ထီၣ်အသးတဂၤန့ၣ်, ပှၤအိၣ်ဖျဲၣ်လၢကီၢ်ပူၤမ့ၢ်ဂ့ၤ, ပှၤတခီဘီမုၢ်ဖိမ့ၢ်ဂ့ၤ, အဝဲန့ၣ်မၤတရီတပါယွၤ, ဒီးကဘၣ်တၢ်ဒီၣ်တဲာ်ကွံာ်အီၤဒီးအပှၤတကလုာ်ဒၣ်အီၤလီၤ."}
+{"ref": "Numbers 15:31", "kind": "meaning", "severity": "medium", "note": "despised rendered 'hid'; 'cut off' rendered 'killed'", "fix": "မ့ၢ်အတပးကဲဘၣ်ယွၤအကလုၢ်အကထါဘၣ်. ဒီးလုၣ်သ့ၣ်ခါပတာ်အတၢ်မၤလိာ်ဒီး, အဝဲတဂၤန့ၣ်ကဘၣ်တၢ်ဒီၣ်တဲာ်ကွံာ်အီၤသပှၢ်တၢၢ်လီၤ. အတၢ်ဒဲးဘးန့ၣ်ကအိၣ်လၢအလိၤလီၤ."}
+{"ref": "Numbers 15:32", "kind": "meaning", "severity": "high", "note": "the man gathering wood on the Sabbath lost entirely; Aaron inserted", "fix": "ဒီးပှၤအံၣ်စရ့လးဖိအိၣ်ဝဲလၢပှၢ်မုၢ်ကနၢအဖၢမုၢ်ဒီး, တၢ်မၤအသးလၢအထံၣ်န့ၢ်ပှၤတဂၤလၢအထၢဖှိၣ်သ့ၣ်မုၣ်လၢအိၣ်ဘှံးနံၤန့ၣ်လီၤ."}
+{"ref": "Numbers 15:33", "kind": "name", "severity": "high", "note": "Moses rendered an invented name; man brought to 'a picture person'", "fix": "ဒီးပှၤလၢအထံၣ်န့ၢ်အထၢဖှိၣ်သ့ၣ်မုၣ်တဖၣ်န့ၣ်ဟဲစိာ်အီၤဆူစီၤမိၤရှ့, ဒီးစီၤအၤဟရိၣ်, ဒီးတၢ်အိၣ်ဖှိၣ်ခဲလၢာ်အအိၣ်လီၤ."}
+{"ref": "Numbers 15:34", "kind": "meaning", "severity": "medium", "note": "custody garbled", "fix": "ဒီးအဝဲသ့ၣ်ပာ်အီၤလၢတၢ်ပၢၤအီၤအပူၤလီၤ. အဂ့ၢ်ဒ်အံၤ, ဘၣ်မၤအီၤဒ်လဲၣ်ဒ်လဲၣ်န့ၣ်တၢ်တဒုးနဲၣ်ဒံးဘၣ်."}
+{"ref": "Numbers 15:35", "kind": "name", "severity": "high", "note": "Moses rendered Jacob as speaker; stoning garbled; 'outside the camp' rendered 'in the land'", "fix": "ဒီးယွၤစံးဘၣ်စီၤမိၤရှ့, ပှၤတဂၤန့ၣ်ကဘၣ်တၢ်မၤသံအီၤသပှၢ်တၢၢ်လီၤ. တၢ်အိၣ်ဖှိၣ်ခဲလၢာ်ဘၣ်ကွံာ်အီၤလၢလၢၢ်လၢပှၤသူၣ်ဒဲအလီၢ်လၢခိလီၤ."}
+{"ref": "Numbers 15:36", "kind": "meaning", "severity": "medium", "note": "'outside the camp' rendered 'into the land'; stoning lost; Moses lost", "fix": "ဒီးတၢ်အိၣ်ဖှိၣ်ဖိခဲလၢာ်လဲၤစိာ်အီၤလၢပှၤသူၣ်ဒဲအလီၢ်လၢခိ, ဒီးကွံာ်အီၤလၢလၢၢ်, ဒီးသံဝဲ, ဒ်ယွၤမၤလိာ်စီၤမိၤရှ့အသိးန့ၣ်လီၤ."}
+{"ref": "Numbers 15:37", "kind": "meaning", "severity": "high", "note": "Moses made the speaker", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Numbers 15:38", "kind": "meaning", "severity": "high", "note": "tassels rendered 'pictures'; blue cord rendered 'twenty years'", "fix": "ကတိၤတၢ်ဒီးပှၤအံၣ်စရ့လးဖိဒီးစံးဘၣ်အီၤ, လၢအကမၤတၢ်နွံလၢအကူအသိးအဃၢၤလီၤလၢအစၢၤအသွဲၣ်အစိၤစိၤအဃၣ်ဃၣ်, ဒီးပာ်လၢတၢ်ဃၢၤအတၢ်နွံအဖီခိၣ်လၢပျံၤဘ့ၣ်ဘၣ်လါလီၤ."}
+{"ref": "Numbers 15:39", "kind": "meaning", "severity": "high", "note": "negation inverted: 'you will not know the commandments'; 'not follow your heart' garbled", "fix": "ဒီးကကဲထီၣ်ဝဲလၢတၢ်နွံလၢသုဂီၢ်, ဒ်သိးသုကကွၢ်အီၤ, ဒီးသ့ၣ်နီၣ်ထီၣ်က့ၤကယဲၢ်ယွၤအတၢ်မၤလိာ်, ဒီးတိၢ်န့ၢ်အီၤ, ဒီးဒ်သိးသုသုတဃုလူၤဒၣ်သုသးဒၣ်သုဝဲ, ဒီးဖဲသုမဲာ်ဒၣ်သုဝဲလၢသုလူၤမၤကမၣ်ထွဲတ့ၢ်အခံန့ၣ်တဂ့ၤလီၤ."}
+{"ref": "Numbers 15:40", "kind": "meaning", "severity": "medium", "note": "'be holy to your God' rendered 'be protection to your God'", "fix": "ဒီးဒ်သိးသုကသ့ၣ်နီၣ်ထီၣ်က့ၤတၢ်, ဒီးတိၢ်န့ၢ်ကယဲၢ်ယတၢ်မၤလိာ်, ဒီးကဲထီၣ်ပှၤစီဆှံလၢသုကစၢ်အဂီၢ်လီၤ."}
+{"ref": "Numbers 15:41", "kind": "name", "severity": "high", "note": "Egypt rendered Israel", "fix": "ယဲဒၣ်အံၤ, ယမ့ၢ်ယွၤသုကစၢ်လၢအဒုးဟးထီၣ်ကွံာ်သုလၢကီၢ်အဲၤကူပတူးအပူၤ, ဒ်သိးယကကဲထီၣ်သုကစၢ်လီၤ. တၢ်လၢယၤအံၤ, ယမ့ၢ်ယွၤသုကစၢ်လီၤ."}
+{"done": "Numbers 15", "verses": 41, "flagged": 40}
+{"ref": "Numbers 16:1", "kind": "name", "severity": "high", "note": "Korah's ancestry garbled (Izhar, Kohath, Levi strung as one line); Dathan, Abiram, Eliab, On, Peleth misspelled", "fix": "ဒီးစီၤလ့ၤဝံအဖိခွါစီၤကဃးအဖိခွါ, စီၤယံးစတၢ်အဖိခွါ, စီၤကိၤရးအိၣ်ဒီးစီၤရူၤဘ့ၣ်အဖိခွါတဖၣ်စီၤအလံအာ်အဖိခွါ, စီၤဒၤသၣ်ဒီးစီၤအဘံရၣ်, ဒီးစီၤပ့ၤလ့းအဖိခွါစီၤအိၣ်, ဟံးန့ၢ်အသကိးတဖၣ်,"}
+{"ref": "Numbers 16:2", "kind": "meaning", "severity": "high", "note": "250 garbled; 'rose up before Moses' rendered 'went down to Moses'", "fix": "ဒီးဂဲၤဆၢထၢၣ်လၢစီၤမိၤရှ့အမဲာ်ညါ, အိၣ်ဒီးပှၤအံၣ်စရ့လးဖိတနီၤနီၤ, ပဒိၣ်လၢတၢ်အိၣ်ဖှိၣ်အပူၤ, ပှၤဒိးတၢ်ကိးအီၤလၢတၢ်အိၣ်ဖှိၣ်အပူၤ, ပှၤလၢအမံၤဟူသၣ်ဖျါခံကယၤယဲၢ်ဆံ,"}
+{"ref": "Numbers 16:3", "kind": "meaning", "severity": "high", "note": "Moses rendered Jacob; 'the whole community is holy' rendered 'all the high priests'; assembly rendered house", "fix": "ဒီးအိၣ်ဖှိၣ်ရိဖှိၣ်ထီဒါစီၤမိၤရှ့ဒီးစီၤအၤဟရိၣ်, ဒီးစံးဘၣ်အီၤ, အါလံလၢသုဂီၢ်လံ. အဂ့ၢ်ဒ်အံၤ, ပှၤအိၣ်ဖှိၣ်ခဲလၢာ်န့ၣ်မ့ၢ်အစီဆှံကိးဂၤဒဲး, ဒီးယွၤအိၣ်လၢအကျါလီၤ. ဒီးသုပာ်ထီၣ်ထီသုသးလၢယွၤအတၢ်အိၣ်ဖှိၣ်အဖီခိၣ်န့ၣ်မ့ၢ်အဘၣ်မနုၤလဲၣ်."}
+{"ref": "Numbers 16:4", "kind": "meaning", "severity": "medium", "note": "'fell on his face' rendered 'came upon him'", "fix": "ဒီးစီၤမိၤရှ့နၢ်ဟူဝဲ, ဒီးထိၣ်လီၤပှီၤအသးလီၤ."}
+{"ref": "Numbers 16:5", "kind": "meaning", "severity": "medium", "note": "morning rendered 'this day'; 'show' rendered 'know'; 'bring near' rendered 'bring'", "fix": "ဒီးကတိၤတၢ်ဒီးစီၤကိၤရးဒီးအတၢ်အိၣ်ဖှိၣ်ခဲလၢာ်, ဒီးစံးဝဲဒၣ်, ခဲဂီၤကိာ်ယွၤကလီၣ်ဖျါထီၣ်ပှၤလၢအမ့ၢ်အတၢ်, ဒီးလၢအစီဆှံန့ၣ်, ဒီးကဒုးသုးဘူးအီၤဆူအအိၣ်, ပှၤလၢအဃုထၢအီၤန့ၣ်ကဒုးသုးဘူးအီၤဆူအအိၣ်လီၤ."}
+{"ref": "Numbers 16:6", "kind": "meaning", "severity": "high", "note": "censers lost; Korah named twice; 'take' rendered 'make return'", "fix": "မၤတၢ်အံၤတက့ၢ်, သုဝဲသ့ၣ်, စီၤကိၤရးဒီးအတၢ်အိၣ်ဖှိၣ်ခဲလၢာ်, ဟံးန့ၢ်သပၢၤမ့ၣ်အူ,"}
+{"ref": "Numbers 16:7", "kind": "meaning", "severity": "medium", "note": "tomorrow rendered 'this day'; incense rendered 'pictures'; 'you have gone too far' garbled", "fix": "ဒီးပာ်မ့ၣ်အူလၢအပူၤ, ဒီးပာ်တၢ်နၢမူဆိၣ်ကဲၤလၢအပူၤလၢယွၤအမဲာ်ညါခဲဂီၤကိာ်န့ၣ်တက့ၢ်. ဒီးတၢ်ကမၤအသးလၢပှၤလၢယွၤဃုထၢအီၤန့ၣ်အဝဲဒၣ်တၢ်စီဆှံဝဲလီၤ. အါလံလၢသုဂီၢ်လံ, စီၤလ့ၤဝံအဖိခွါသ့ၣ်ဧၢ."}
+{"ref": "Numbers 16:8", "kind": "missing", "severity": "low", "note": "Korah dropped as addressee", "fix": "ဒီးစီၤမိၤရှ့စံးဘၣ်စီၤကိၤရး, ဒိကနၣ်လၢ်တက့ၢ်, စီၤလ့ၤဝံအဖိခွါသ့ၣ်ဧၢ,"}
+{"ref": "Numbers 16:9", "kind": "meaning", "severity": "medium", "note": "congregation rendered house; tabernacle rendered 'way'; 'stand before them' rendered 'gather on the earth'", "fix": "အံၣ်စရ့လးအကစၢ်နီၤဖးသုလၢအံၣ်စရ့လးအတၢ်အိၣ်ဖှိၣ်အပူၤ, ဒ်သိးအကဒုးဟဲဘူးသုဒီးအကစၢ်ဒၣ်ဝဲ, ဒ်သိးသုကမၤယွၤအတၢ်အိၣ်အလီၢ်အတၢ်မၤ, ဒီးဆၢထၢၣ်လၢတၢ်အိၣ်ဖှိၣ်အမဲာ်ညါ, ဒ်သိးသုကမၤအခ့အပှၤအတၢ်မၤန့ၣ်, မ့ၢ်တၢ်အဆံးတမံၤလၢသုမဲာ်ညါစ့ၢ်ကီးဧါ,"}
+{"ref": "Numbers 16:10", "kind": "meaning", "severity": "medium", "note": "brothers rendered father; priesthood rendered 'great offering'", "fix": "ဒီးဒုးလဲၤဘူးလံနၤ, ဒီးစီၤလ့ၤဝံအဖိခွါ, နဒီပုၢ်ဝဲၢ်ခဲလၢာ်အိၣ်ဒီးနၤလံ, ဒီးသုဃုစ့ၢ်ကီးပှၤလုၢ်တၢ်အဒိၣ်အတၢ်ဧါ."}
+{"ref": "Numbers 16:11", "kind": "meaning", "severity": "high", "note": "'gathered against the LORD' rendered 'put the LORD aside'; 'grumble against him' rendered 'kill him'", "fix": "အကူၢ်မ့ၢ်ဒ်န့ၣ်ဒီးနဲဒၣ်ဒီးနတၢ်အိၣ်ဖှိၣ်ခဲလၢာ်အိၣ်ဖှိၣ်ထီဒါယွၤလီၤ. ဒီးစီၤအၤဟရိၣ်န့ၣ်မ့ၢ်တၢ်ဒ်လဲၣ်ဒ်လဲၣ်လၢသုကဒူးကဒ့ၣ်တၢ်လၢအလိၤလဲၣ်."}
+{"ref": "Numbers 16:12", "kind": "meaning", "severity": "high", "note": "negation lost: 'we will not come up' becomes 'we come up'; Eliab, Dathan, Abiram misspelled", "fix": "ဒီးစီၤမိၤရှ့မၢပှၤလဲၤကိးန့ၢ်စီၤအလံအာ်အဖိခွါစီၤဒၤသၣ်ဒီးစီၤအဘံရၣ်, ဒီးအဝဲသ့ၣ်စံးဝဲဒၣ်, ပတလဲၤဘၣ်,"}
+{"ref": "Numbers 16:13", "kind": "meaning", "severity": "high", "note": "'milk and honey' rendered 'water and birds'; wilderness rendered 'this day'; 'make yourself prince' rendered 'become king among'", "fix": "နဒုးဟးထီၣ်ပှၤလၢကီၢ်လၢအယွၤဒီးတၢ်နုၢ်ထံဒီးကနဲစီ, ဒ်သိးပကဘၣ်တၢ်မၤသံပှၤလၢပှၢ်မုၢ်ကနၢန့ၣ်တအါဘၣ်ဒီး, မ့ၢ်နပာ်နသးလၢနကကဲပဒိၣ်သပှၢ်တၢၢ်လၢပဖီခိၣ်ဧါ,"}
+{"ref": "Numbers 16:14", "kind": "meaning", "severity": "high", "note": "milk and honey rendered 'sword and blood'; fields rendered 'land head'; 'put out the eyes' rendered 'kill'", "fix": "လၢန့ၣ်အမဲာ်ညါနတဒုးဟဲပှၤဆူကီၢ်လၢအယွၤဝဲဒီးတၢ်နုၢ်ထံဒီးကနဲစီဘၣ်, နတဟ့ၣ်သါဘၣ်ပှၤလၢစံာ်ဧိၤပှဲၤဧိၤ, လၢစပံးအလီၢ်ဘၣ်. နကအူခွဲးထီၣ်ကွံာ်ပှၤတဖၣ်န့ၣ်အမဲာ်စ့ၢ်ကီးဧါ. ပတလဲၤဘၣ်."}
+{"ref": "Numbers 16:15", "kind": "meaning", "severity": "high", "note": "'do not respect their offering' rendered 'do it to the LORD, do not know them'; donkey lost", "fix": "ဒီးစီၤမိၤရှ့အသးထီၣ်ကဲၤထီၣ်ဒိၣ်မး, ဒီးစံးဘၣ်ယွၤ, ကွၢ်အတၢ်မၤဘူၣ်တဂ့ၤ, ယတဟံးန့ၢ်ဘၣ်ကသ့ၣ်ယီၤတဒုဧိၤလၢအီၤ, ဒီးယတမၤအၢဘၣ်အီၤနီတဂၤဘၣ်."}
+{"ref": "Numbers 16:16", "kind": "meaning", "severity": "medium", "note": "tomorrow rendered 'this day'", "fix": "ဒီးစီၤမိၤရှ့စံးဘၣ်စီၤကိၤရး, ခဲဂီၤကိာ်နဲဒၣ်ဒီးနတၢ်အိၣ်ဖှိၣ်ခဲလၢာ်အိၣ်လၢယွၤအမဲာ်ညါ, နဲဒၣ်ဒီးအဝဲသ့ၣ်တဖၣ်, ဒီးစီၤအၤဟရိၣ်တက့ၢ်."}
+{"ref": "Numbers 16:17", "kind": "loop", "severity": "high", "note": "'2,000 and 210 people' repeated many times; censers lost", "fix": "ဒီးမ်ပှၤဟံးန့ၢ်တဂၤအသပၢၤမ့ၣ်အူဒၣ်ဝဲ, တဂၤအသပၢၤမ့ၣ်အူဒၣ်ဝဲ, ဒီးပာ်တၢ်နၢမူဆိၣ်ကဲၤလၢအပူၤ, ဒီးဟဲစိာ်ဆူယွၤအမဲာ်ညါတဂၤအသပၢၤမ့ၣ်အူဒၣ်ဝဲ, တဂၤအသပၢၤမ့ၣ်အူဒၣ်ဝဲ, သပၢၤမ့ၣ်အူခံကယၤယဲၢ်ဆံ, နဲဒၣ်စ့ၢ်ကီးဒီးစီၤအၤဟရိၣ်တဂၤအသပၢၤမ့ၣ်အူဒၣ်ဝဲ, တဂၤအသပၢၤမ့ၣ်အူဒၣ်ဝဲန့ၣ်တက့ၢ်."}
+{"ref": "Numbers 16:18", "kind": "name", "severity": "high", "note": "Moses rendered an invented name; censers and incense garbled", "fix": "ဒီးဟံးန့ၢ်ဝဲတဂၤအသပၢၤမ့ၣ်အူဒၣ်ဝဲ, ဒီးပာ်မ့ၣ်အူလၢအပူၤ, ဒီးပာ်တၢ်နၢမူဆိၣ်ကဲၤလၢအဖီခိၣ်, ဒီးဆၢထၢၣ်လၢတၢ်အိၣ်ဖှိၣ်အဒဲအကျဲစၢၤအိၣ်ဒီးစီၤမိၤရှ့, ဒီးစီၤအၤဟရိၣ်လီၤ."}
+{"ref": "Numbers 16:19", "kind": "meaning", "severity": "medium", "note": "'Korah said' inserted; congregation rendered 'protectors'; glory 'appeared' rendered 'brought'", "fix": "ဒီးစီၤကိၤရးဒုးအိၣ်ဖှိၣ်အတၢ်အိၣ်ဖှိၣ်ခဲလၢာ်ထီဒါအီၤဆူတၢ်အိၣ်ဖှိၣ်အဒဲအကျဲစၢၤလီၤ. ဒီးယွၤအလၤကပီၤအိၣ်ဖျါထီၣ်လၢတၢ်အိၣ်ဖှိၣ်ခဲလၢာ်အမဲာ်ညါလီၤ."}
+{"ref": "Numbers 16:20", "kind": "meaning", "severity": "high", "note": "Moses made the speaker; Aaron dropped", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့ဒီးစီၤအၤဟရိၣ်, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Numbers 16:21", "kind": "meaning", "severity": "high", "note": "congregation rendered 'earth'; 'in a moment' rendered 'one year ten'", "fix": "မၤလီၤဖးသုသးဒီးတၢ်အိၣ်ဖှိၣ်အံၤအအိၣ်, ဒ်သိးယကဒုးတၢ်အီၣ်ကွံာ်အီၤသတူၢ်ကလာ်တက့ၢ်."}
+{"ref": "Numbers 16:22", "kind": "meaning", "severity": "medium", "note": "'fell on their faces' rendered 'sat quietly'; 'God of the spirits of all flesh' garbled; congregation rendered earth", "fix": "ဒီးထိၣ်လီၤပှီၤအသးဒီးစံးဝဲဒၣ်, ကစၢ်ဧၢ, ကယဲၢ်တၢ်ညၣ်ခဲလၢာ်အသးတဖၣ်အကစၢ်ဧၢ, ပှၤတဂၤမၤတၢ်ဒဲးဘး, ဒီးနသးကထီၣ်ဘၣ်တၢ်အိၣ်ဖှိၣ်ခဲလၢာ်စ့ၢ်ကီးဧါ."}
+{"ref": "Numbers 16:23", "kind": "meaning", "severity": "high", "note": "Moses made the speaker", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Numbers 16:24", "kind": "meaning", "severity": "high", "note": "'get away from' rendered 'return to'; 'say' doubled", "fix": "ကတိၤတၢ်ဒီးတၢ်အိၣ်ဖှိၣ်, ဒီးစံးဘၣ်အီၤ, ဟးထီၣ်ကွံာ်လၢတၢ်ဝးတရံးစီၤကိၤရး, ဒီးစီၤဒၤသၣ်, ဒီးစီၤအဘံရၣ်အဒဲတက့ၢ်."}
+{"ref": "Numbers 16:25", "kind": "meaning", "severity": "medium", "note": "elders rendered fathers", "fix": "ဒီးစီၤမိၤရှ့ဂဲၤဆၢထၢၣ်, ဒီးလဲၤဆူစီၤဒၤသၣ်ဒီးစီၤအဘံရၣ်အအိၣ်, ဒီးပှၤအံၣ်စရ့လးဖိအပှၤသူၣ်က့သးပှၢ်တဖၣ်ပိာ်ထီၣ်အခံလီၤ."}
+{"ref": "Numbers 16:26", "kind": "meaning", "severity": "high", "note": "wicked men rendered high priests; 'touch nothing of theirs' lost its negation; 'swept away' rendered 'gathered'", "fix": "ဒီးကတိၤတၢ်ဒီးတၢ်အိၣ်ဖှိၣ်ဒီးစံးဝဲဒၣ်, ဟးထီၣ်ကွံာ်လၢ်လၢပှၤအၢတဖၣ်အံၤအဒဲတက့ၢ်. ဒီးထိးအတၢ်နီတမံၤတဂ့ၤ, သုကဘၣ်တၢ်အီၣ်ကွံာ်ဘၣ်ဖုးသုလၢအတၢ်ဒဲးဘးခဲလၢာ်အပူၤလီၤ."}
+{"ref": "Numbers 16:27", "kind": "name", "severity": "medium", "note": "Dathan and Abiram rendered as other invented names", "fix": "ဒီးဟးထီၣ်ကွံာ်ဝဲလၢစီၤကိၤရး, စီၤဒၤသၣ်, ဒီးစီၤအဘံရၣ်အဒဲကိးခီဒဲး, ဒီးစီၤဒၤသၣ်ဒီးစီၤအဘံရၣ်ဟဲထီၣ်ဒီးဆၢထၢၣ်ဝဲလၢအဒဲတဖၣ်အကျဲစၢၤန့ၣ်, ဒီးအမါတဖၣ်, ဒီးအဖိခွါတဖၣ်, ဒီးအဖိဆံးတဖၣ်လီၤ."}
+{"ref": "Numbers 16:28", "kind": "meaning", "severity": "low", "note": "'sent me' rendered 'brought me'", "fix": "ဒီးစီၤမိၤရှ့စံးဝဲဒၣ်, လၢအဝဲအံၤသုကသ့ၣ်ညါလၢယွၤမၢလီၤယၤဒ်သိးယကမၤတၢ်မၤတဖၣ်န့ၣ်, (အဂ့ၢ်ဒ်အံၤ, တမ့ၢ်ဘၣ်ယၤလၢယသးဒၣ်ယဲဘၣ်. )"}
+{"ref": "Numbers 16:29", "kind": "meaning", "severity": "low", "note": "'sent me' rendered 'brought me'", "fix": "ပှၤတဖၣ်န့ၣ်မ့ၢ်သံဒ်ပှၤခဲလၢာ်သံဝဲအသိး, ဒီးတၢ်မ့ၢ်အိၣ်သကိးအီၤဒ်တၢ်အိၣ်သကိးပှၤခဲလၢာ်အသိးဒီး, ယွၤတမၢလီၤယၤဘၣ်."}
+{"ref": "Numbers 16:30", "kind": "meaning", "severity": "high", "note": "'something new' rendered 'righteousness'; Sheol rendered 'Zuri'; despised rendered 'wronged'", "fix": "မ့မ့ၢ်ယွၤမ့ၢ်တ့လီၤတၢ်အသီတမံၤ, ဒီးဟီၣ်ခိၣ်မ့ၢ်အဲးထီၣ်အထးခိၣ်, ဒီးယူၢ်လီၤကွံာ်အီၤဒီးကယဲၢ်တၢ်အိၣ်ဒီးအီၤခဲလၢာ်, ဒီးအဝဲသ့ၣ်မူဝဲဒီးလဲၤလီၤဆူပျုၤပူၤဒီး, သုကသ့ၣ်ညါလၢပှၤတဖၣ်န့ၣ်မၤတရီတပါယွၤလံလီၤ."}
+{"ref": "Numbers 16:31", "kind": "meaning", "severity": "high", "note": "the ground splitting open lost; replaced by an invented prayer", "fix": "ဒီးတုၤအကတိၤတၢ်ကတိၤခဲလၢာ်န့ၣ်ဝံၤဒီး, တၢ်မၤအသးလၢဟီၣ်ခိၣ်အိၣ်လၢအဖီလာ်သ့ၣ်ဖး,"}
+{"ref": "Numbers 16:32", "kind": "meaning", "severity": "low", "note": "possessions rendered 'everything that happens'", "fix": "ဒီးဟီၣ်ခိၣ်အဲးထီၣ်အထးခိၣ်, ဒီးယူၢ်လီၤကွံာ်အီၤဒီးအဟံၣ်တဖၣ်, ဒီးကယဲၢ်ပှၤကညီလၢအအိၣ်ဒီးစီၤကိၤရး, ဒီးအစုလီၢ်အခီၣ်ခိၣ်ခဲလၢာ်,"}
+{"ref": "Numbers 16:33", "kind": "meaning", "severity": "medium", "note": "Sheol rendered 'Zuri'; 'perished' rendered 'died'", "fix": "အဝဲသ့ၣ်တဖၣ်, ဒီးကယဲၢ်ပှၤအိၣ်ဒီးအီၤခဲလၢာ်မူဝဲဒီးလဲၤလီၤဆူပျုၤပူၤဒီးဟီၣ်ခိၣ်ကျၢၢ်ဘၢတၢ်လၢအဖီခိၣ်, ဒီးဟါမၢ်ကွံာ်ဝဲလၢတၢ်အိၣ်ဖှိၣ်အပူၤတကူၢ်သ့ၣ်လီၤ."}
+{"ref": "Numbers 16:34", "kind": "meaning", "severity": "medium", "note": "fled rendered 'made a road'; 'swallow us' rendered 'swallow you'; 'O LORD' inserted", "fix": "ဒီးကယဲၢ်ပှၤအံၣ်စရ့လးဖိလၢအအိၣ်ဝးတရံးအီၤန့ၣ်ဃ့ၢ်ဝဲလၢအဝဲသ့ၣ်အတၢ်ကိးပသူအမဲာ်ညါလီၤ. အဂ့ၢ်ဒ်အံၤ, စံးဝဲဒၣ်, ဟီၣ်ခိၣ်ကယူၢ်ကွံာ်ဘၣ်ဖုးပှၤလီၤ."}
+{"ref": "Numbers 16:35", "kind": "meaning", "severity": "high", "note": "250 garbled; incense rendered 'pictures'", "fix": "ဒီးမ့ၣ်အူဟဲထီၣ်လၢယွၤအအိၣ်, ဒီးအီၣ်ကွံာ်ပှၤခံကယၤယဲၢ်ဆံလၢအမၤဘူၣ်တၢ်နၢမူဆိၣ်ကဲၤလီၤ."}
+{"done": "Numbers 16", "verses": 35, "flagged": 35}

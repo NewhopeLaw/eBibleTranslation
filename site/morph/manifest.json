@@ -4,7 +4,7 @@
   "unit": "links",
   "note": "shown when a verse number is clicked",
   "script": "build_refs.py",
-  "built": 1789189700.9228346
+  "built": 1796615987.0246558
  },
  "text-notes": {
   "count": 13340,
@@ -18,7 +18,7 @@
   "unit": "places",
   "note": "the map and the places tab",
   "script": "build_places.py",
-  "built": 1789189625.0069396
+  "built": 1796615988.760987
  },
  "chronology": {
   "count": 291,
@@ -35,11 +35,11 @@
   "built": 1790642722.9043539
  },
  "search-index": {
-  "count": 23600882,
+  "count": 23605617,
   "unit": "postings",
-  "note": "17 texts indexed for search",
+  "note": "18 texts indexed for search",
   "script": "build_index.py",
-  "built": 1796611803.3506625
+  "built": 1796703844.6952589
  },
  "morphology": {
   "count": 442835,
@@ -74,7 +74,7 @@
   "unit": "links",
   "note": "passages that share their wording",
   "script": "build_refs.py",
-  "built": 1789189702.5611591
+  "built": 1796615988.5804062
  },
  "themes": {
   "count": 630,

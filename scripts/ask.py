@@ -55,6 +55,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 from books import BOOKS, DEFAULT_TARGET, TARGETS, slug           # noqa: E402
+import versify                                                    # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
@@ -179,7 +180,10 @@ def topics():
 
 
 def ref_of(vid):
-    return f"{BYNUM[vid // 1000000]['name']} {vid // 1000 % 1000}:{vid % 1000}"
+    """In King James numbers, as the model and the reader both count."""
+    name = BYNUM[vid // 1000000]['name']
+    kc, _, lab = versify.to_kjv(name, vid // 1000 % 1000, vid % 1000)
+    return f"{name} {kc}:{lab}"
 
 
 # ------------------------------------------------------------ the references
@@ -201,12 +205,22 @@ def verses_of(ref):
     meta = BOOKNAME.get(re.sub(r"\s+", " ", m.group(1)).strip().lower())
     if not meta:
         return []
-    book, ch = meta["num"] * 1000000, int(m.group(2))
+    # The model writes references as the King James numbers them (Joel 2:28,
+    # Psalm 51:1); the ids are the source's (Joel 3:1, Psalm 51:3).
+    book, ch, name = meta["num"] * 1000000, int(m.group(2)), meta["name"]
+    vid = lambda c, v: book + c * 1000 + v
+    def ends(kc):                                            # a whole King James chapter, in source ids
+        units = versify._load()["_chapters"].get(name, {}).get(str(kc))
+        if units is None:
+            return vid(kc, 1), vid(kc, 999)
+        return (vid(*units[0][:2]), vid(*units[-1][:2])) if units else (None, None)
     if m.group(3) is None:                                  # "Psalm 23", or "Psalm 23-24"
-        first, last = book + ch * 1000 + 1, book + int(m.group(5) or ch) * 1000 + 999
+        first, last = ends(ch)[0], ends(int(m.group(5) or ch))[1]
+        if first is None or last is None:
+            return []
     else:
-        first = book + ch * 1000 + int(m.group(3))
-        last = book + int(m.group(4) or ch) * 1000 + int(m.group(5) or m.group(3))
+        first = vid(*versify.from_kjv(name, ch, int(m.group(3))))
+        last = vid(*versify.from_kjv(name, int(m.group(4) or ch), int(m.group(5) or m.group(3))))
     have = shape()
     if first not in have:
         return []
@@ -366,9 +380,8 @@ def _search(q, lang, text):
         english = [w for w in WORD.findall(q) if fold(w) not in STOPW][:8]
         words = [] if lang == "en" else english
 
-    # The model's references, in its order; then a verse either side of each,
-    # because it counts the Psalms' titles and the ends of Joel and Malachi the
-    # English way and this text does not. Then what the words found.
+    # The model's references, in its order (verses_of reads them in King James
+    # numbers, which is how the model counts), then what the words found.
     have, order, origin, dropped = shape(), [], {}, []
 
     def take(vid, how):
@@ -387,9 +400,6 @@ def _search(q, lang, text):
         for vid in vids:
             if len(order) < NAMED_VERSES:
                 take(vid, "named")
-    for vids in named:
-        take(vids[0] - 1, "beside")
-        take(vids[-1] + 1, "beside")
     for vid, _ in found_by_words(english, words, text, lang):
         take(vid, "found")
 

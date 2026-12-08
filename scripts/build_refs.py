@@ -25,6 +25,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 import manifest                                       # noqa: E402
 from books import BOOKS, slug   # noqa: E402
+import versify                  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 MORPH = ROOT / "site" / "morph"
@@ -46,8 +47,16 @@ PER_BOOK = 3
 
 # ---------------------------------------------------------------- cross-references
 def parse_ref(r):
+    """OpenBible numbers as the King James does; the page and every layer under
+    it go by the source's numbers, so the reference is turned into those here.
+    Read as they stood, the cross-references of Joel 3:1 were Joel 3:1's in
+    English - the nations judged - beside the Hebrew verse that pours out the
+    Spirit."""
     m = re.match(r"^([1-3]?[A-Za-z]+)\.(\d+)\.(\d+)$", r)
-    return (m.group(1), int(m.group(2)), int(m.group(3))) if m else None
+    if not m or m.group(1) not in NAME:
+        return None
+    c, v = versify.from_kjv(NAME[m.group(1)], int(m.group(2)), int(m.group(3)))
+    return m.group(1), c, v
 
 
 def build_xrefs():

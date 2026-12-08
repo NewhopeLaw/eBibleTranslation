@@ -18,9 +18,27 @@ from books import TARGETS
 # not know what it is called in the language on the screen.
 GROUPS = {"Chinese": {"native": "中文", "codes": ("zh", "yue", "nan", "hak")}}
 
-# A language set beside another rather than where it was added: Easy Japanese
-# is for the same readers as the Japanese, and was otherwise eleven rows away.
-BESIDE = {"ja-easy": "ja"}
+# The menus run roughly from the most speakers to the fewest, so the languages
+# most readers want are at the top rather than wherever they happened to be
+# taken on. Uyghur is the exception: it is set straight after the Chinese
+# group, because its readers are in China and look for it there. A language
+# not named here goes at the end, in TARGETS' order, until it is placed.
+MENU = ["en",                          # ~1.5 billion, first and second language
+        "zh", "yue", "nan", "hak",     # Chinese, ~1.2 billion together
+        "ug",                          # beside the Chinese, not by number
+        "es",                          # ~560 million
+        "id",                          # ~250 million
+        "ja", "ja-easy",               # ~125 million; Easy Japanese is for the same readers
+        "vi",                          # ~86 million
+        "ko",                          # ~81 million
+        "tl",                          # ~80 million with second-language speakers
+        "th",                          # ~60 million
+        "my",                          # ~43 million
+        "ms",                          # ~33 million in Malaysia
+        "km",                          # ~17 million
+        "lo",                          # ~7 million in Laos
+        "shn",                         # ~3 million
+        "ksw"]                         # ~2 million
 
 # A row's English name where the heading over it already says the rest: under
 # "Chinese", zh is the Mandarin. TARGETS keeps "Chinese", which the prompts
@@ -33,19 +51,12 @@ def group_of(code: str) -> str | None:
 
 
 def order(codes) -> list:
-    """`codes` in menu order. A group stands where its first member stands in
-    TARGETS, with its members together in TARGETS' order; a language BESIDE
-    another comes straight after it. Any subset works: a build that carries
-    only some of a group, or not the language another is set beside, still
-    gets the rest in their places."""
+    """`codes` in menu order: MENU's, then anything MENU does not name in
+    TARGETS' order. Any subset works: a build that carries only some
+    languages still gets them in their places."""
     pos = {c: i for i, c in enumerate(TARGETS)}
-
-    def anchor(c):
-        g = group_of(c)
-        if g:
-            return min(pos[m] for m in GROUPS[g]["codes"] if m in pos)
-        return pos.get(BESIDE.get(c), pos[c])
-    return sorted(codes, key=lambda c: (anchor(c), pos[c]))
+    rank = {c: i for i, c in enumerate(MENU)}
+    return sorted(codes, key=lambda c: (rank.get(c, len(MENU)), pos.get(c, len(pos))))
 
 
 def extra(code: str) -> dict:

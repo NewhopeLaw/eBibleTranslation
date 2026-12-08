@@ -1,0 +1,905 @@
+{"ref": "Numbers 33:1", "kind": "name", "severity": "high", "note": "Moses rendered as Jacob (ယၤကိာ်)", "fix": "ပှၤအံၣ်စရ့လးဖိအိၣ်ဖှိၣ်ရိဖှိၣ်န့ၣ်ဟဲဝဲလၢကီၢ်အဲၤကူပတူးအပူၤ, ဒ်အသုးမုၢ်တဖၣ်အသိး, လၢစီၤမိၤရှ့, ဒီးစီၤအၤဟရိၣ်အစုပူၤလီၤ."}
+{"ref": "Numbers 33:2", "kind": "loop", "severity": "medium", "note": "'Moses said' instead of wrote; 'their way gathered' repeated; departures/stages garbled"}
+{"ref": "Numbers 33:3", "kind": "meaning", "severity": "high", "note": "date garbled (fourteen, not fifteenth of first month); invents 'the king of Israel returned to Israel'; Egyptians replaced by Israelites; Rameses misspelled"}
+{"ref": "Numbers 33:4", "kind": "meaning", "severity": "high", "note": "says the Israelites killed those the LORD killed and the LORD killed their gods; EN: Egyptians were burying their firstborn, LORD judged their gods"}
+{"ref": "Numbers 33:5", "kind": "name", "severity": "low", "note": "Rameses and Succoth misspelled against Mason (ရၤမစ့, စူးကိၤသး); 'set out' rendered as 'gathered'"}
+{"ref": "Numbers 33:7", "kind": "name", "severity": "medium", "note": "Pi-Hahiroth, Baal-Zephon, Migdol garbled; Red Sea not clear; Etham not Mason's အ့သၣ်"}
+{"ref": "Numbers 33:8", "kind": "meaning", "severity": "high", "note": "three-day journey became three months (သၢလါ); Pi-Hahiroth garbled"}
+{"ref": "Numbers 33:9", "kind": "meaning", "severity": "medium", "note": "'set out from Marah' became 'camped at Marah'; seventy palm trees garbled; Elim misspelled (Mason အ့လံၣ်)"}
+{"ref": "Numbers 33:10", "kind": "name", "severity": "low", "note": "Elim spelled ဧၤလၤ (Mason အ့လံၣ်)"}
+{"ref": "Numbers 33:11", "kind": "name", "severity": "low", "note": "wilderness of Sin not Mason's ပှၢ်မုၢ်ကနၢစံၤ"}
+{"ref": "Numbers 33:14", "kind": "meaning", "severity": "high", "note": "negation lost: says there was water for the people to drink; also 'set out from Alush' became 'camped at'"}
+{"ref": "Numbers 33:15", "kind": "name", "severity": "medium", "note": "Sinai rendered စူၤရံ (Mason စံၤနါ)"}
+{"ref": "Numbers 33:16", "kind": "name", "severity": "low", "note": "wilderness of Sinai became mountain (ကစၢၢ်); Kibroth-Hattaavah misspelled"}
+{"ref": "Numbers 33:25", "kind": "name", "severity": "low", "note": "Makheloth spelled ၡကၤလၤ (Mason မၤကဟ့လိး); inconsistent in 33:26 (ယၤကၤလၤ)"}
+{"ref": "Numbers 33:26", "kind": "name", "severity": "low", "note": "Makheloth spelled ယၤကၤလၤ"}
+{"ref": "Numbers 33:35", "kind": "name", "severity": "low", "note": "place Avraham given person title စီၤ; Ezion-geber misspelled (Mason ဧ့စယိၣ်က့းဘ့ၢ်)"}
+{"ref": "Numbers 33:37", "kind": "name", "severity": "medium", "note": "Mount Hor garbled (ကစူၤရံဃၣ်, Mason ကစၢၢ်ဃိၢ်); 'edge of the land of' lost"}
+{"ref": "Numbers 33:38", "kind": "meaning", "severity": "high", "note": "fifth month became seventh (နွံ); 'Aaron the priest' title dropped; 'first day' garbled"}
+{"ref": "Numbers 33:39", "kind": "name", "severity": "low", "note": "Mount Hor spelled ဃူ (Mason ဃိၢ်); 123 rendering doubtful"}
+{"ref": "Numbers 33:40", "kind": "name", "severity": "low", "note": "Canaan spelled ကၤနၣ် (Mason ကနၤဧၣ်); Arad spelled အၤရး (Mason ဧရး); Negev lost"}
+{"ref": "Numbers 33:44", "kind": "name", "severity": "medium", "note": "Moab rendered မါဘၤ (Mason မိၤအး); wadis became mountains"}
+{"ref": "Numbers 33:47", "kind": "name", "severity": "medium", "note": "Moab rendered မါဘၤ; hills/facing Nebo garbled"}
+{"ref": "Numbers 33:48", "kind": "name", "severity": "high", "note": "Moab as မံၣ်; Jordan rendered like Jerusalem (ယရူၤၡယၤ), repeated twice; Jericho missing"}
+{"ref": "Numbers 33:49", "kind": "name", "severity": "medium", "note": "Jordan as ယံးဒယၣ်; plains of Moab rendered ယၤဘံၣ်"}
+{"ref": "Numbers 33:50", "kind": "meaning", "severity": "high", "note": "'Moses said, the LORD said'; plains of Moab became 'plain of Jacob'; Jordan as Jerusalem-like ယရူၤၡၣ; Jericho missing", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့လၢမိၤအးအပျီပူၤလၢထံယၢ်ဒ့ၣ်အနံၤသဃီၤဒီးယရံၤဃိ, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Numbers 33:51", "kind": "meaning", "severity": "medium", "note": "'know the Israelites' instead of 'speak to'; Jordan missing; Canaan misspelled"}
+{"ref": "Numbers 33:52", "kind": "meaning", "severity": "high", "note": "dispossess became kill; images became 'their heads'; altars became 'kill their priests'"}
+{"ref": "Numbers 33:54", "kind": "meaning", "severity": "high", "note": "'to the few a smaller portion' replaced by repeat of 'to the many give more'"}
+{"ref": "Numbers 33:55", "kind": "meaning", "severity": "low", "note": "thorns in your sides/arrows in flanks blurred into 'trouble in your belly'"}
+{"done": "Numbers 33", "verses": 56, "flagged": 29}
+{"ref": "Numbers 34:1", "kind": "meaning", "severity": "medium", "note": "speaker reversed: 'Moses said, the LORD said' instead of the LORD spoke to Moses", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Numbers 34:2", "kind": "meaning", "severity": "medium", "note": "'Command the Israelites' lost; clauses jumbled ('say, Canaanites'); 'with its boundaries' lost"}
+{"ref": "Numbers 34:3", "kind": "name", "severity": "medium", "note": "wilderness of Sin rendered as Syria-like စူၤရံ; Dead Sea rendered only 'head of the sea'"}
+{"ref": "Numbers 34:5", "kind": "name", "severity": "high", "note": "'stream of Egypt' rendered as 'valley of Israel'"}
+{"ref": "Numbers 34:6", "kind": "meaning", "severity": "high", "note": "western boundary rendered as east (မုၢ်ထီၣ်); Mason has မုၢ်နုာ်", "fix": "ဒီးသုကီၢ်ဃၢၤလၢမုၢ်နုာ်တခီန့ၣ်ကမ့ၢ်ပီၣ်လဲၣ်ဖးဒိၣ်လီၤ. မ့ၢ်သုကီၢ်ဃၢၤလၢမုၢ်နုာ်တခီလီၤ."}
+{"ref": "Numbers 34:7", "kind": "meaning", "severity": "high", "note": "northern boundary rendered as east; 'measure' became 'suffer trouble' (ကိၢ်တၢ်ဂီၤ); Mount Hor garbled"}
+{"ref": "Numbers 34:8", "kind": "name", "severity": "medium", "note": "Mount Hor garbled (ကစူၤရံဃၣ်; Mason ကစၢၢ်ဃိၢ်)"}
+{"ref": "Numbers 34:9", "kind": "meaning", "severity": "medium", "note": "northern boundary rendered as east (မုၢ်ထီၣ်)"}
+{"ref": "Numbers 34:11", "kind": "meaning", "severity": "medium", "note": "'toward the springs' lost; Sea of Chinnereth became a mountain valley (ကစၢၢ်ကလိ)"}
+{"ref": "Numbers 34:13", "kind": "meaning", "severity": "high", "note": "'commanded the Israelites' lost; nine tribes and half-tribe became 'the king ...and king ten'; 'by lot' lost"}
+{"ref": "Numbers 34:14", "kind": "meaning", "severity": "high", "note": "'has taken its inheritance' became 'did as their father's house'; half-tribe became 'ten'; Reuben and Manasseh misspelled (Mason ရူၤဘ့ၣ်, မနၤရှ့ၤ)"}
+{"ref": "Numbers 34:15", "kind": "meaning", "severity": "high", "note": "two tribes and half-tribe garbled ('two hands'); 'taken inheritance' became 'cast away testimony'; Jordan rendered Jerusalem-like (ယရူၤၡယၤ) twice; Jericho missing"}
+{"ref": "Numbers 34:16", "kind": "meaning", "severity": "medium", "note": "speaker reversed: 'Moses said, the LORD said'", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Numbers 34:17", "kind": "name", "severity": "medium", "note": "Eleazar and Joshua misspelled (Mason စီၤအလၤဧစၢ်, စီၤယိၤရှူ); 'son of Nun' rendered as two persons"}
+{"ref": "Numbers 34:18", "kind": "loop", "severity": "medium", "note": "'a king from the land for you' repeated; one leader from each tribe lost"}
+{"ref": "Numbers 34:20", "kind": "name", "severity": "medium", "note": "Simeon rendered စူၤရံ (Syria-like; Mason စူၤမ့းအိၣ်); Shmuel/Ammihud garbled"}
+{"ref": "Numbers 34:22", "kind": "name", "severity": "medium", "note": "Yagil rendered as Jacob (ယၤကိာ်)"}
+{"ref": "Numbers 34:23", "kind": "name", "severity": "medium", "note": "Joseph rendered ယၤစိာ် (Mason ယိၤသး); Hananel garbled"}
+{"ref": "Numbers 34:25", "kind": "name", "severity": "medium", "note": "Zebulun rendered ၡဘံၣ် (Mason စဘူလိၣ်)"}
+{"ref": "Numbers 34:26", "kind": "name", "severity": "low", "note": "Issachar misspelled (Mason ယံးစၣ်ကၢ်); Paltiel garbled; 'tribe of' lost"}
+{"ref": "Numbers 34:27", "kind": "name", "severity": "low", "note": "Ahijud and Shelomi garbled"}
+{"ref": "Numbers 35:1", "kind": "meaning", "severity": "high", "note": "speaker reversed; plains of Moab became 'way of Jacob in Judah'; Jordan Jerusalem-like; Jericho missing", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့လၢမိၤအးအပျီပူၤလၢယၢ်ဒ့ၣ်အနံၤ, သဃီၤဒီးယရံၤဃိ, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Numbers 35:2", "kind": "meaning", "severity": "medium", "note": "'Command the Israelites' became 'give the Israelites'; 'from their inheritance' rendered as priest-word"}
+{"ref": "Numbers 35:3", "kind": "meaning", "severity": "medium", "note": "suburbs for livestock and animals lost; garbled 'in their middle'"}
+{"ref": "Numbers 35:5", "kind": "script", "severity": "high", "note": "Burmese word သွင် in text; directions and 'two thousand cubits' garbled (ခံကခါ, ခံကခိ); city in the middle lost"}
+{"ref": "Numbers 35:6", "kind": "meaning", "severity": "high", "note": "six cities of refuge became four (လွံၢ်)"}
+{"ref": "Numbers 35:7", "kind": "meaning", "severity": "high", "note": "forty-eight cities became forty-four"}
+{"ref": "Numbers 35:8", "kind": "meaning", "severity": "high", "note": "'from the less deduct' became 'from the many' (both many); 'Levites give to Levites'"}
+{"ref": "Numbers 35:9", "kind": "meaning", "severity": "medium", "note": "speaker reversed", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးစီၤမိၤရှ့, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Numbers 35:12", "kind": "meaning", "severity": "medium", "note": "cities became houses; 'until he stands before the assembly for judgment' garbled into gathering on the earth"}
+{"ref": "Numbers 35:13", "kind": "meaning", "severity": "medium", "note": "'six' not rendered (ဃံဃံ garbled)"}
+{"ref": "Numbers 35:15", "kind": "meaning", "severity": "medium", "note": "foreigner and resident both rendered 'refugee'; six garbled (ဆိၣ်ဂၤ)"}
+{"ref": "Numbers 35:16", "kind": "meaning", "severity": "medium", "note": "iron weapon rendered သိ (oil?) not iron (နး); strike as 'measure'"}
+{"ref": "Numbers 35:18", "kind": "missing", "severity": "medium", "note": "'wooden object' missing; just 'strikes with his hand'"}
+{"ref": "Numbers 35:20", "kind": "meaning", "severity": "high", "note": "pushing in hatred / hurling from ambush became 'kills him, keeps him, keeps him'"}
+{"ref": "Numbers 35:22", "kind": "meaning", "severity": "medium", "note": "'without enmity', 'without ambush' garbled into 'not kill him' twice"}
+{"ref": "Numbers 35:23", "kind": "meaning", "severity": "high", "note": "negation lost: says he WAS his enemy"}
+{"ref": "Numbers 35:24", "kind": "meaning", "severity": "high", "note": "'judge between' became 'do wrong to' (မၤကမၣ်)"}
+{"ref": "Numbers 35:25", "kind": "meaning", "severity": "medium", "note": "rescue garbled ('killer's blood from his hand'); city of refuge became earth/house"}
+{"ref": "Numbers 35:26", "kind": "meaning", "severity": "high", "note": "reversed: says he comes INTO the city of refuge rather than goes out beyond its boundary"}
+{"ref": "Numbers 35:27", "kind": "meaning", "severity": "medium", "note": "'outside the boundary of the city of refuge' became 'in the land of the king's house'"}
+{"ref": "Numbers 35:29", "kind": "meaning", "severity": "low", "note": "'for your generations' became 'today'"}
+{"ref": "Numbers 35:31", "kind": "meaning", "severity": "high", "note": "negation lost: 'you must bring back something for the life' instead of must not accept ransom"}
+{"ref": "Numbers 35:32", "kind": "meaning", "severity": "high", "note": "negation lost and garbled: 'you must bring back the killer to the earth... until the witness dies'"}
+{"ref": "Numbers 35:33", "kind": "meaning", "severity": "high", "note": "negation lost: 'you must defile the land'; atonement clause inverted"}
+{"ref": "Numbers 35:34", "kind": "meaning", "severity": "high", "note": "negation misplaced: 'you must pollute the land... I do not dwell among you'"}
+{"done": "Numbers 34", "verses": 29, "flagged": 21}
+{"done": "Numbers 35", "verses": 34, "flagged": 24}
+{"ref": "Numbers 36:1", "kind": "name", "severity": "high", "note": "genealogy replaced by a string of invented names (incl. Jacob); Gilead, Machir, Joseph wrong"}
+{"ref": "Numbers 36:2", "kind": "meaning", "severity": "high", "note": "command garbled; inheritance of Tzlofchad given to 'Israel's women' instead of his daughters; 'by lot' lost"}
+{"ref": "Numbers 36:3", "kind": "meaning", "severity": "medium", "note": "inheritance rendered as 'deeds' (တၢ်မၤအသး); 'subtracted' became 'added'"}
+{"ref": "Numbers 36:4", "kind": "meaning", "severity": "high", "note": "Jubilee became 'twentieth year'; 'subtracted from our tribe' became 'added'"}
+{"ref": "Numbers 36:5", "kind": "meaning", "severity": "medium", "note": "'Moses gave an order by the command of the LORD' garbled ('Israelites are what the LORD said'); Joseph misspelled (ယၤစူၤၡၣ်; Mason ယိၤသး)"}
+{"ref": "Numbers 36:7", "kind": "meaning", "severity": "low", "note": "inheritance rendered as 'deeds' (တၢ်မၤအသး)"}
+{"ref": "Numbers 36:8", "kind": "meaning", "severity": "high", "note": "'every daughter' became 'a son'; Israelites became 'Aaronites'"}
+{"ref": "Numbers 36:10", "kind": "meaning", "severity": "medium", "note": "daughters became sons (ဖိခွါ); Moses omitted"}
+{"ref": "Numbers 36:11", "kind": "meaning", "severity": "high", "note": "daughters given male title စီၤ and called sons; 'married their uncle's sons' became 'married their fathers' fathers'"}
+{"ref": "Numbers 36:12", "kind": "name", "severity": "medium", "note": "Joseph (ယၤစိာ်) and Manasseh (မၤနါၡါ) misspelled; Mason ယိၤသး, မနၤရှ့ၤ"}
+{"ref": "Numbers 36:13", "kind": "name", "severity": "high", "note": "Moses rendered Jacob; plains of Moab rendered ယၤဘံၣ်; Jordan Jerusalem-like, repeated; Jericho missing"}
+{"done": "Numbers 36", "verses": 13, "flagged": 11}
+{"ref": "Deuteronomy 1:1", "kind": "name", "severity": "high", "note": "Moses rendered as Jacob (ယၤကိာ်); Jordan as ယၤဒယၣ်"}
+{"ref": "Deuteronomy 1:2", "kind": "meaning", "severity": "medium", "note": "eleven days became 'ten ten'; Horeb (ဃၤရၤ) and Seir misspelled (Mason ဃိၤရ့း, စ့ဧၢ်)"}
+{"ref": "Deuteronomy 1:3", "kind": "meaning", "severity": "medium", "note": "first of the month became twelfth day; 'spoke to the Israelites' lost"}
+{"ref": "Deuteronomy 1:4", "kind": "name", "severity": "medium", "note": "Sihon, Og (rendered အၤဃၣ်), Amorites, Heshbon misspelled against Mason (စံဃိၣ်, ဧိာ်, ပှၤအမိၢ်ဖိ, ဃ့ၡဘိၣ်)"}
+{"ref": "Deuteronomy 1:5", "kind": "missing", "severity": "medium", "note": "'set out to explain this law' missing; Moab rendered ယၤဘံၣ်; 'said, said'"}
+{"ref": "Deuteronomy 1:6", "kind": "meaning", "severity": "medium", "note": "'you have had enough living here' became 'you dwell on this mountain'; Horeb garbled"}
+{"ref": "Deuteronomy 1:7", "kind": "name", "severity": "high", "note": "'mountain of the Amorites' became 'mountain of the Israelites'; Arabah, lowland lost"}
+{"ref": "Deuteronomy 1:8", "kind": "name", "severity": "high", "note": "Abraham rendered as Aaron; Isaac misspelled; 'enter' became 'return'"}
+{"ref": "Deuteronomy 1:9", "kind": "meaning", "severity": "medium", "note": "'I cannot bear you alone' garbled; 'alone' lost; 'at that time' became 'this year'"}
+{"ref": "Deuteronomy 1:10", "kind": "meaning", "severity": "medium", "note": "stars of the heavens became stars of the earth (ဟီၣ်ခိၣ်)"}
+{"ref": "Deuteronomy 1:11", "kind": "meaning", "severity": "high", "note": "'increase you' became 'command you'; 'bless you' became 'do wrong to you' (မၤကမၣ်)"}
+{"ref": "Deuteronomy 1:13", "kind": "loop", "severity": "low", "note": "wise/understanding/experienced became 'know, know'"}
+{"ref": "Deuteronomy 1:15", "kind": "loop", "severity": "high", "note": "'wise and experienced' became 'witness, witness'; thousands/hundreds/fifties/tens garbled as thousand, thousand, ten-ten, ten-ten; officers lost"}
+{"ref": "Deuteronomy 1:16", "kind": "meaning", "severity": "medium", "note": "'hear between brothers, judge righteously' became 'know your fathers, know righteousness'"}
+{"ref": "Deuteronomy 1:17", "kind": "meaning", "severity": "high", "note": "negations lost: 'must act in judgment', 'must look at men's faces'; small and great became 'many'"}
+{"ref": "Deuteronomy 1:21", "kind": "meaning", "severity": "low", "note": "'do not fear, do not be afraid' rendered as an odd double 'be at ease... not'"}
+{"ref": "Deuteronomy 1:23", "kind": "meaning", "severity": "high", "note": "'the matter pleased me' became 'offended me' (မၤကမၣ်ယၤ)"}
+{"ref": "Deuteronomy 1:25", "kind": "loop", "severity": "medium", "note": "'brought to our hand' three times; fruit of the land and report lost"}
+{"ref": "Deuteronomy 1:27", "kind": "meaning", "severity": "high", "note": "'because the LORD hates us' became 'because the LORD has compassion on us'; grumbled became prayed"}
+{"ref": "Deuteronomy 1:28", "kind": "meaning", "severity": "medium", "note": "'great and lofty people', 'fortified to the heavens' garbled into 'many and troubled'"}
+{"ref": "Deuteronomy 1:30", "kind": "name", "severity": "high", "note": "Egypt rendered as Israel"}
+{"ref": "Deuteronomy 1:31", "kind": "meaning", "severity": "medium", "note": "'as a man carries his son' became 'as a man puts his father'; wilderness became earth"}
+{"ref": "Deuteronomy 1:33", "kind": "missing", "severity": "medium", "note": "'fire by night, cloud by day' became 'this day in fire' twice; cloud missing"}
+{"ref": "Deuteronomy 1:34", "kind": "extra", "severity": "high", "note": "inserts 'Jacob said' before the LORD heard"}
+{"ref": "Deuteronomy 1:36", "kind": "meaning", "severity": "medium", "note": "'he has followed the LORD' became 'he commanded the LORD'; Caleb misspelled (Mason ကၤလ့း)"}
+{"ref": "Deuteronomy 1:37", "kind": "name", "severity": "high", "note": "'the LORD was angry with me because of you' replaced by invented speaker စီၤၡံယၤ"}
+{"ref": "Deuteronomy 1:38", "kind": "name", "severity": "medium", "note": "Joshua son of Nun misspelled (Mason စီၤနိၣ်အဖိခွါစီၤယိၤရှူ); 'encourage him' became 'put righteousness on him'"}
+{"ref": "Deuteronomy 1:39", "kind": "meaning", "severity": "medium", "note": "'possess it' became 'cast it away'; burden became enemies"}
+{"ref": "Deuteronomy 1:40", "kind": "meaning", "severity": "low", "note": "wilderness and 'Red Sea' blurred to 'land' and 'sea'"}
+{"ref": "Deuteronomy 1:41", "kind": "meaning", "severity": "low", "note": "'fastened your weapons' garbled ('measured back')"}
+{"ref": "Deuteronomy 1:42", "kind": "meaning", "severity": "high", "note": "negations lost: 'go and fight'; 'I am not with you' / struck down garbled"}
+{"ref": "Deuteronomy 1:44", "kind": "name", "severity": "high", "note": "Amorite became Israelites; bees became sea creatures; Seir and Hormah misspelled"}
+{"ref": "Deuteronomy 1:46", "kind": "missing", "severity": "low", "note": "'many days' missing"}
+{"done": "Deuteronomy 1", "verses": 46, "flagged": 33}
+{"ref": "Deuteronomy 2:1", "kind": "meaning", "severity": "high", "note": "Red Sea route became 'way of Israel'; wilderness became earth; 'many days' became 'one day'; Seir garbled (Mason စ့ဧၢ်)"}
+{"ref": "Deuteronomy 2:3", "kind": "meaning", "severity": "medium", "note": "'enough circling this mountain' became 'brought Syria (ကစူၤရံ) in vain'"}
+{"ref": "Deuteronomy 2:4", "kind": "name", "severity": "medium", "note": "brothers became fathers; 'passing through their territory' lost; Esau and Seir misspelled (Mason ဧ့ၡီၤ, စ့ဧၢ်)"}
+{"ref": "Deuteronomy 2:5", "kind": "meaning", "severity": "medium", "note": "'do not provoke them' lost its negation; 'the LORD said' inserted; 'step of a foot' lost; Seir and Esau garbled"}
+{"ref": "Deuteronomy 2:6", "kind": "meaning", "severity": "medium", "note": "'buy with silver' became 'bring ... with oil' (သိ; Mason စ့)"}
+{"ref": "Deuteronomy 2:8", "kind": "name", "severity": "medium", "note": "Esau, Seir, Eilat misspelled; Ezion-geber given person title; Moab rendered မံၣ်; 'passed by' became 'brought'"}
+{"ref": "Deuteronomy 2:9", "kind": "name", "severity": "high", "note": "speaker became Jacob; 'Do not provoke Moab' garbled, Moab missing; descendants of Lot became Lot's fathers"}
+{"ref": "Deuteronomy 2:10", "kind": "loop", "severity": "low", "note": "'numerous, numerous'; tall became strong"}
+{"ref": "Deuteronomy 2:11", "kind": "name", "severity": "low", "note": "Moabites rendered မံၣ်ဖိ (Mason မိၤအးဖိ)"}
+{"ref": "Deuteronomy 2:12", "kind": "meaning", "severity": "medium", "note": "'previously' became 'today'; descendants became fathers; 'drove out and destroyed' became 'killed, killed'; Seir misspelled"}
+{"ref": "Deuteronomy 2:13", "kind": "meaning", "severity": "low", "note": "stream of Zered became a mountain valley"}
+{"ref": "Deuteronomy 2:14", "kind": "meaning", "severity": "high", "note": "thirty-eight years became fourteen (တဆံလွံၢ်)"}
+{"ref": "Deuteronomy 2:16", "kind": "meaning", "severity": "medium", "note": "'from among the people' became 'by the king's hand'"}
+{"ref": "Deuteronomy 2:17", "kind": "name", "severity": "high", "note": "'The LORD spoke to me' became 'Jacob said, the LORD said'", "fix": "ဒီးယွၤကတိၤတၢ်ဒီးယၤ, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Deuteronomy 2:18", "kind": "name", "severity": "low", "note": "Moab rendered မါဘၤ"}
+{"ref": "Deuteronomy 2:19", "kind": "meaning", "severity": "medium", "note": "'do not provoke' lost negation; descendants of Lot became fathers; Ammon misspelled (Mason ဧၣ်မိၣ်)"}
+{"ref": "Deuteronomy 2:20", "kind": "meaning", "severity": "low", "note": "'previously' became 'today'"}
+{"ref": "Deuteronomy 2:22", "kind": "name", "severity": "low", "note": "Esau and Seir misspelled (ဧ့ၡဲ, ၡံၣ်); descendants became fathers"}
+{"ref": "Deuteronomy 2:23", "kind": "name", "severity": "low", "note": "Gaza misspelled (ကၤစၤ; Mason ဧးစၤ)"}
+{"ref": "Deuteronomy 2:24", "kind": "meaning", "severity": "medium", "note": "'rise up' became 'return'; 'begin to conquer' lost; Sihon/Heshbon/Amorite misspelled (Mason စံဃိၣ်, ဃ့ၡဘိၣ်, ပှၤအမိၢ်ဖိ)"}
+{"ref": "Deuteronomy 2:25", "kind": "meaning", "severity": "medium", "note": "'under heaven' became 'on earth'; 'tremble and be in anguish' became 'turn, turn'"}
+{"ref": "Deuteronomy 2:26", "kind": "missing", "severity": "medium", "note": "'words of peace' missing; wilderness of Kedemoth became mountain valley; Sihon/Heshbon misspelled"}
+{"ref": "Deuteronomy 2:28", "kind": "meaning", "severity": "medium", "note": "'buy food with silver' became 'put trouble with oil'"}
+{"ref": "Deuteronomy 2:29", "kind": "name", "severity": "low", "note": "Seir, Moab, Jordan misspelled"}
+{"ref": "Deuteronomy 2:30", "kind": "meaning", "severity": "medium", "note": "'hardened his spirit' became 'made trouble'; Heshbon given person title"}
+{"ref": "Deuteronomy 2:31", "kind": "name", "severity": "high", "note": "speaker became Jacob; Sihon spelled ၡၤဟၣ်"}
+{"ref": "Deuteronomy 2:32", "kind": "meaning", "severity": "medium", "note": "'all his people' became 'all the kings'; 'to battle' became 'to gather'"}
+{"ref": "Deuteronomy 2:33", "kind": "meaning", "severity": "medium", "note": "'his sons' became 'the kings'"}
+{"ref": "Deuteronomy 2:34", "kind": "meaning", "severity": "high", "note": "'men, women, children' became 'king, fathers, sons, old people'; 'not sparing a survivor' garbled toward not killing"}
+{"ref": "Deuteronomy 2:35", "kind": "meaning", "severity": "medium", "note": "livestock became 'household'; spoil of cities garbled"}
+{"ref": "Deuteronomy 2:36", "kind": "meaning", "severity": "medium", "note": "'not a single city was too strong for us' garbled; Arnon rendered အၤရၣ်"}
+{"done": "Deuteronomy 2", "verses": 37, "flagged": 31}
+{"ref": "Deuteronomy 3:1", "kind": "name", "severity": "medium", "note": "Og rendered အၤဃး (Mason ဧိာ်)"}
+{"ref": "Deuteronomy 3:2", "kind": "meaning", "severity": "high", "note": "speaker became Jacob; 'Do not fear him' lacks negation; Sihon/Heshbon misspelled"}
+{"ref": "Deuteronomy 3:3", "kind": "meaning", "severity": "high", "note": "'Og and all his people' became 'Og and all Israel'; 'until no survivor left' became 'so that you not kill him'"}
+{"ref": "Deuteronomy 3:4", "kind": "meaning", "severity": "medium", "note": "'not a city we did not take' garbled into 'the king we did not take'; Argob became a people; Og misspelled"}
+{"ref": "Deuteronomy 3:5", "kind": "meaning", "severity": "medium", "note": "'all these cities' became 'all the Perizzite cities'; fortified became 'resting'"}
+{"ref": "Deuteronomy 3:6", "kind": "meaning", "severity": "high", "note": "'destroyed' became 'did wrong to' (မၤကမၣ်); men, women, children became 'people, fathers, sons'"}
+{"ref": "Deuteronomy 3:7", "kind": "meaning", "severity": "medium", "note": "livestock and spoil became 'deeds' (တၢ်မၤအသး)"}
+{"ref": "Deuteronomy 3:8", "kind": "name", "severity": "low", "note": "Jordan, Hermon, Amorites misspelled (Mason ယၢ်ဒ့ၣ်, ဃ့ရမိၣ်, ပှၤအမိၢ်ဖိ)"}
+{"ref": "Deuteronomy 3:9", "kind": "name", "severity": "low", "note": "Hermon spelled ဃၤရၣ်, differs from 3:8"}
+{"ref": "Deuteronomy 3:11", "kind": "meaning", "severity": "medium", "note": "iron bed not rendered as iron (Mason ထး); nine cubits became 'a thousand'"}
+{"ref": "Deuteronomy 3:12", "kind": "meaning", "severity": "medium", "note": "'half the mountain of Gilead' became 'ten'; stream of Arnon became a mountain; Reuben misspelled"}
+{"ref": "Deuteronomy 3:13", "kind": "meaning", "severity": "medium", "note": "rest of Gilead treated as a person (စီၤ); half-tribe of Manasseh garbled; Argob misspelled"}
+{"ref": "Deuteronomy 3:14", "kind": "name", "severity": "medium", "note": "Jair son of Manasseh garbled; 'named them after himself' lost"}
+{"ref": "Deuteronomy 3:15", "kind": "name", "severity": "low", "note": "Machir spelled မးက့လး (Mason မၤကံၢ်)"}
+{"ref": "Deuteronomy 3:16", "kind": "name", "severity": "low", "note": "Jabbok rendered ယၤဘံၣ် (Mason ယးဘိး); Reuben misspelled"}
+{"ref": "Deuteronomy 3:17", "kind": "name", "severity": "medium", "note": "'under the slopes of Pisgah' became 'in Israel'"}
+{"ref": "Deuteronomy 3:18", "kind": "meaning", "severity": "medium", "note": "'go as pioneers ahead of your brothers' became 'bring with your fathers'"}
+{"ref": "Deuteronomy 3:19", "kind": "meaning", "severity": "low", "note": "livestock became household; burden became trouble"}
+{"ref": "Deuteronomy 3:22", "kind": "meaning", "severity": "medium", "note": "'Do not fear' lacks negation; 'fights for you' became 'gathers for you'"}
+{"ref": "Deuteronomy 3:24", "kind": "meaning", "severity": "high", "note": "'shown your greatness and mighty hand' garbled ('your hand in vain'); 'heaven or earth' became 'earth and earth'"}
+{"ref": "Deuteronomy 3:26", "kind": "meaning", "severity": "high", "note": "'Do not speak to me of this any more' lost its negation"}
+{"ref": "Deuteronomy 3:27", "kind": "meaning", "severity": "medium", "note": "four directions garbled (west became east); 'not cross this Jordan' became 'not return'"}
+{"ref": "Deuteronomy 3:28", "kind": "meaning", "severity": "medium", "note": "'command Joshua and encourage him' garbled ('put thing, O Joshua, please him'); 'go before' became 'return'"}
+{"done": "Deuteronomy 3", "verses": 29, "flagged": 23}
+{"ref": "Deuteronomy 4:1", "kind": "meaning", "severity": "medium", "note": "'listen' became 'trouble' (ကိၢ်တၢ်ဂီၤ); 'go in and possess' became 'return'"}
+{"ref": "Deuteronomy 4:2", "kind": "meaning", "severity": "high", "note": "negation lost: 'you must add to the word'; subtract clause garbled"}
+{"ref": "Deuteronomy 4:3", "kind": "extra", "severity": "high", "note": "Baal Peor turned into a list of persons with စီၤ titles killed; 'every man who followed Baal Peor' lost"}
+{"ref": "Deuteronomy 4:6", "kind": "meaning", "severity": "medium", "note": "'wisdom and understanding' became 'testimony, testimony'; 'great nation' became 'many people'"}
+{"ref": "Deuteronomy 4:7", "kind": "meaning", "severity": "medium", "note": "'near to it' became 'surrounds it'; 'whenever we call upon Him' missing"}
+{"ref": "Deuteronomy 4:9", "kind": "meaning", "severity": "medium", "note": "'forget what your eyes saw' garbled; 'my heart', 'my life' wrong person; children's children garbled"}
+{"ref": "Deuteronomy 4:10", "kind": "meaning", "severity": "high", "note": "'I will let them hear My words' became 'I will kill them my testimony'; Horeb misspelled"}
+{"ref": "Deuteronomy 4:11", "kind": "loop", "severity": "high", "note": "'to the heart of the heavens' became 'on the earth'; 'dark cloud and thick darkness' became 'fire in vain' twice"}
+{"ref": "Deuteronomy 4:13", "kind": "meaning", "severity": "low", "note": "Ten Words rendered 'ten ten words'"}
+{"ref": "Deuteronomy 4:14", "kind": "meaning", "severity": "medium", "note": "'to possess' became 'cast it away'; crossing became returning"}
+{"ref": "Deuteronomy 4:15", "kind": "meaning", "severity": "medium", "note": "'did not see any form' became 'did not see anything good'; Horeb misspelled"}
+{"ref": "Deuteronomy 4:16", "kind": "meaning", "severity": "high", "note": "'make an idol' became 'make yourselves like a priest'; 'male or female' became 'like a child' twice"}
+{"ref": "Deuteronomy 4:17", "kind": "meaning", "severity": "high", "note": "'any animal on the earth' became 'human on earth'; bird garbled"}
+{"ref": "Deuteronomy 4:18", "kind": "missing", "severity": "medium", "note": "creeping thing garbled ('things that bring'); fish missing"}
+{"ref": "Deuteronomy 4:19", "kind": "meaning", "severity": "medium", "note": "'lift eyes to the sky' became 'to the earth'; 'drawn away and worship' became 'destroy yourself'; 'distributed to nations' became 'commanded'"}
+{"ref": "Deuteronomy 4:20", "kind": "name", "severity": "high", "note": "Egypt became Israel; iron furnace became 'house of oil'; 'His people, His inheritance' became 'his king and deeds'"}
+{"ref": "Deuteronomy 4:21", "kind": "name", "severity": "high", "note": "invented speaker စီၤၡံဒၤ; 'angry' became 'turned away'; 'not cross the Jordan' lost"}
+{"ref": "Deuteronomy 4:23", "kind": "meaning", "severity": "medium", "note": "'make an idol, an image' became 'do testimony to yourselves'"}
+{"ref": "Deuteronomy 4:24", "kind": "meaning", "severity": "medium", "note": "'jealous God' became 'God who surrounds'"}
+{"ref": "Deuteronomy 4:25", "kind": "meaning", "severity": "high", "note": "'do evil in the sight of the LORD' became 'do good' (မၤတၢ်ဂ့ၤ); making an idol lost"}
+{"ref": "Deuteronomy 4:26", "kind": "meaning", "severity": "medium", "note": "'you will be destroyed' became 'you will kill yourselves'; 'possess' became 'gather'"}
+{"ref": "Deuteronomy 4:27", "kind": "name", "severity": "high", "note": "inserts 'Jacob said'; 'left few in number' missing"}
+{"ref": "Deuteronomy 4:28", "kind": "meaning", "severity": "medium", "note": "wood and stone became 'road and stars' (ကျဲ, လၢၤ; Mason လၢၢ် for stone); 'which neither see nor hear' became 'you do not see/hear'"}
+{"ref": "Deuteronomy 4:29", "kind": "meaning", "severity": "low", "note": "'find Him' became 'know Him'; 'soul' just repeats 'heart'"}
+{"ref": "Deuteronomy 4:30", "kind": "meaning", "severity": "medium", "note": "'in your distress, in the last days' became 'when you are in vain, today'"}
+{"ref": "Deuteronomy 4:31", "kind": "meaning", "severity": "low", "note": "promise 'He will not abandon' rendered as wish 'may He not'"}
+{"ref": "Deuteronomy 4:32", "kind": "meaning", "severity": "medium", "note": "'Ask now of the days of old' became 'now said, look'; the rhetorical question garbled"}
+{"ref": "Deuteronomy 4:34", "kind": "name", "severity": "high", "note": "'taken one nation from another' became 'earth from earth'; signs and wonders became 'good and bad'; Egypt became Israel"}
+{"ref": "Deuteronomy 4:35", "kind": "meaning", "severity": "low", "note": "'there is no other besides Him' rendered unclearly ('none fits Him')"}
+{"ref": "Deuteronomy 4:36", "kind": "meaning", "severity": "medium", "note": "'from the heavens' became 'on the earth'; 'let His voice be heard to instruct you' lost"}
+{"ref": "Deuteronomy 4:37", "kind": "name", "severity": "high", "note": "Egypt became Israel; 'chose their descendants' lost; 'great power' became gladness"}
+{"ref": "Deuteronomy 4:38", "kind": "meaning", "severity": "low", "note": "'greater and mightier' became 'more numerous and more troubled'"}
+{"ref": "Deuteronomy 4:39", "kind": "meaning", "severity": "high", "note": "'heavens above and earth below' became 'earth and earth'; 'you must know' became 'please yourself'"}
+{"ref": "Deuteronomy 4:40", "kind": "meaning", "severity": "high", "note": "negation inverted: 'so that you may not live long on the land'; 'for all days' became 'today'"}
+{"ref": "Deuteronomy 4:42", "kind": "meaning", "severity": "high", "note": "'kills his neighbor' became 'kills his father'; 'yesterday or the day before' lost"}
+{"ref": "Deuteronomy 4:43", "kind": "name", "severity": "low", "note": "Bezer, Ramoth, Golan, Manassites misspelled (Mason ဘ့စ့ၢ်, ရၤမိး, ကိလၣ်, မနၤရှ့ၤဖိ); desert became 'land'"}
+{"ref": "Deuteronomy 4:45", "kind": "name", "severity": "high", "note": "Moses became Jacob; Egypt became Israel; testimonies/statutes/judgments all the same word"}
+{"ref": "Deuteronomy 4:46", "kind": "name", "severity": "high", "note": "Sihon 'king of the Amorites' became 'king of the Israelites'; 'Moses and the sons of Israel' became 'Moses and Aaron's sons'"}
+{"ref": "Deuteronomy 4:47", "kind": "meaning", "severity": "medium", "note": "'took his land' became 'cast away'; Og and Jordan misspelled"}
+{"ref": "Deuteronomy 4:48", "kind": "name", "severity": "low", "note": "Aroer, Arnon (as mountain), Sion, Hermon misspelled"}
+{"ref": "Deuteronomy 4:49", "kind": "name", "severity": "medium", "note": "Arabah became 'all the land of Israel'; salt sea became 'hot sea'; Pisgah misspelled"}
+{"done": "Deuteronomy 4", "verses": 49, "flagged": 41}
+{"ref": "Deuteronomy 5:1", "kind": "meaning", "severity": "medium", "note": "'listen' became 'pray'; statutes and judgments became 'wisdom, wisdom'; 'keep' became 'look'"}
+{"ref": "Deuteronomy 5:2", "kind": "name", "severity": "low", "note": "Horeb spelled ဟၤရံၤ (Mason ဃိၤရ့း)"}
+{"ref": "Deuteronomy 5:4", "kind": "meaning", "severity": "medium", "note": "cloud became 'messenger' (ကလူး); 'with a great voice, He added nothing' became 'did not forget it'; stone tablets garbled"}
+{"ref": "Deuteronomy 5:6", "kind": "name", "severity": "high", "note": "Egypt became Israel; house of slavery became house of trouble", "fix": "ယမ့ၢ်ယွၤနယွၤလၢအဟဲစိာ်နၤလၢကီၢ်အဲၤကူပတူးအပူၤ, လၢပှၤကုၢ်ဖိအဟံၣ်ပူၤလီၤ."}
+{"ref": "Deuteronomy 5:7", "kind": "meaning", "severity": "high", "note": "commandment lacks negation (no တ): reads 'you must have gods besides me'", "fix": "အိၣ်ဒီးကစၢ်အဂုၤအဂၤတဖၣ်လၢယမဲာ်ညါတဂ့ၤ."}
+{"ref": "Deuteronomy 5:8", "kind": "meaning", "severity": "high", "note": "idol became 'testimony'; heavens above became earth; waters under the earth became water in heaven"}
+{"ref": "Deuteronomy 5:9", "kind": "meaning", "severity": "high", "note": "'must not bow' lacks negation and became 'rest'; jealous became 'hating'; third and fourth generations became twentieth and fortieth years"}
+{"ref": "Deuteronomy 5:10", "kind": "meaning", "severity": "medium", "note": "steadfast love to thousands garbled; 'those who love Me' lost"}
+{"ref": "Deuteronomy 5:11", "kind": "meaning", "severity": "high", "note": "'must not take the name in vain' lacks negation (no တ)"}
+{"ref": "Deuteronomy 5:13", "kind": "meaning", "severity": "medium", "note": "six days rendered as years (ဃူနံၣ်; Mason ဃုနံၤ)"}
+{"ref": "Deuteronomy 5:14", "kind": "meaning", "severity": "high", "note": "'you must not do any work' lacks negation; seventh day became 'seven years'; animals garbled; outsider became Israel"}
+{"ref": "Deuteronomy 5:15", "kind": "name", "severity": "high", "note": "Egypt became Israel; slave became messenger; 'remember' became 'look'"}
+{"ref": "Deuteronomy 5:16", "kind": "meaning", "severity": "high", "note": "'father and mother' became 'father and father'; 'live long' garbled"}
+{"ref": "Deuteronomy 5:17", "kind": "meaning", "severity": "high", "note": "'You must not murder' lacks negation: reads 'you must kill people'", "fix": "နတဘၣ်မၤသံပှၤဘၣ်."}
+{"ref": "Deuteronomy 5:19", "kind": "meaning", "severity": "high", "note": "'You must not steal' lacks negation (no တ)", "fix": "နတဘၣ်လုးဘၣ်."}
+{"ref": "Deuteronomy 5:20", "kind": "meaning", "severity": "high", "note": "'must not give false testimony' lacks negation; neighbor became 'your compassion'"}
+{"ref": "Deuteronomy 5:21", "kind": "meaning", "severity": "high", "note": "neighbor garbled ('your hater'); house/field/servant/ox/donkey became trouble, ease, power, messenger; subject 'I'"}
+{"ref": "Deuteronomy 5:22", "kind": "meaning", "severity": "medium", "note": "cloud became oil (သိ), darkness became sea; 'added nothing' unclear"}
+{"ref": "Deuteronomy 5:23", "kind": "meaning", "severity": "low", "note": "mountain 'burning' became 'killing'; elders became fathers"}
+{"ref": "Deuteronomy 5:24", "kind": "meaning", "severity": "medium", "note": "'it is possible for God to speak to man and he live' became a wish 'may God speak to us'"}
+{"ref": "Deuteronomy 5:26", "kind": "missing", "severity": "low", "note": "'among all flesh' missing"}
+{"ref": "Deuteronomy 5:27", "kind": "meaning", "severity": "low", "note": "'approach' became 'bring'; 'hear' garbled (နး)"}
+{"ref": "Deuteronomy 5:29", "kind": "meaning", "severity": "low", "note": "'fear Me' became 'know Me'"}
+{"ref": "Deuteronomy 5:31", "kind": "name", "severity": "high", "note": "'But you' became an invented name 'O Mr Silu' (စီၤစီလူး); commandments/statutes/judgments all one word; teach became know"}
+{"ref": "Deuteronomy 5:32", "kind": "meaning", "severity": "medium", "note": "'left' rendered with Syria-like စူၤရံ; 'keep to do' became 'strive'"}
+{"done": "Deuteronomy 5", "verses": 33, "flagged": 25}
+{"ref": "Deuteronomy 6:1", "kind": "meaning", "severity": "medium", "note": "'to possess' became 'cast it away'; teach became know; statutes/judgments same word"}
+{"ref": "Deuteronomy 6:2", "kind": "meaning", "severity": "low", "note": "'fear the LORD' became 'know'; 'days may be long' garbled"}
+{"ref": "Deuteronomy 6:3", "kind": "meaning", "severity": "medium", "note": "'increase greatly' became 'gather'; 'milk and honey' garbled (iron and trouble)"}
+{"ref": "Deuteronomy 6:5", "kind": "loop", "severity": "medium", "note": "'heart, life, strength' became 'heart, heart, heart'"}
+{"ref": "Deuteronomy 6:7", "kind": "meaning", "severity": "low", "note": "'lie down and rise' garbled; 'speaking of them' became 'know'"}
+{"ref": "Deuteronomy 6:8", "kind": "meaning", "severity": "medium", "note": "'attach as a sign on your arm' became 'trouble it in your hand'; frontlets became testimony"}
+{"ref": "Deuteronomy 6:9", "kind": "meaning", "severity": "low", "note": "doorposts became 'plain' (ပျုၤ)"}
+{"ref": "Deuteronomy 6:10", "kind": "name", "severity": "high", "note": "Isaac rendered Esau-like (ဧ့ၡၤဃၣ်); Abraham misspelled; 'great and good cities' became 'king's lands, cities, heads, holy ones'"}
+{"ref": "Deuteronomy 6:11", "kind": "meaning", "severity": "high", "note": "vineyards and olive groves garbled; 'satisfied' became 'angry' (သးကိာ်); 'you did not fill' became 'I'"}
+{"ref": "Deuteronomy 6:12", "kind": "name", "severity": "high", "note": "Egypt became Israel; slavery became trouble", "fix": "ဒီးသုဘၣ်ပာ်သုသးလၢသုတသးပ့ၤနီၣ်ဘၣ်ယွၤလၢအဟဲစိာ်သုလၢကီၢ်အဲၤကူပတူး, လၢပှၤကုၢ်ဖိအဟံၣ်ပူၤလီၤ."}
+{"ref": "Deuteronomy 6:13", "kind": "meaning", "severity": "medium", "note": "'fear the LORD' weakened; 'serve Him, swear by His name' became 'I must serve, I must swear'"}
+{"ref": "Deuteronomy 6:14", "kind": "meaning", "severity": "high", "note": "negation lost: 'you must follow other gods'"}
+{"ref": "Deuteronomy 6:15", "kind": "meaning", "severity": "medium", "note": "jealous became 'troubled'; warning turned into 'may He not be angry'"}
+{"ref": "Deuteronomy 6:16", "kind": "meaning", "severity": "low", "note": "'test' became 'do wrong to'"}
+{"ref": "Deuteronomy 6:18", "kind": "meaning", "severity": "high", "note": "'so that it may go well for you' became 'so that you do wrong' (မၤကမၣ်); 'enter and possess' became 'return and gather'"}
+{"ref": "Deuteronomy 6:20", "kind": "meaning", "severity": "medium", "note": "'tomorrow' became 'today'; 'asks' became 'knows'"}
+{"ref": "Deuteronomy 6:21", "kind": "name", "severity": "high", "note": "Egypt became Israel twice; slaves became messengers"}
+{"ref": "Deuteronomy 6:22", "kind": "name", "severity": "high", "note": "Egypt became Israel; signs and wonders became 'testimony' three times"}
+{"ref": "Deuteronomy 6:23", "kind": "meaning", "severity": "low", "note": "'us' became 'me'"}
+{"ref": "Deuteronomy 6:24", "kind": "name", "severity": "high", "note": "inserts 'Jacob said'"}
+{"ref": "Deuteronomy 6:25", "kind": "missing", "severity": "medium", "note": "'if we keep to do all these commandments' lost"}
+{"done": "Deuteronomy 6", "verses": 25, "flagged": 21}
+{"ref": "Deuteronomy 7:1", "kind": "name", "severity": "low", "note": "several nations misspelled against Mason (Girgashites, Amorites, Hivites, Jebusites); 'entering to possess' became 'return'; stronger became 'more troubled'"}
+{"ref": "Deuteronomy 7:2", "kind": "meaning", "severity": "high", "note": "'must not make a covenant or show mercy' lacks negation (no တ)"}
+{"ref": "Deuteronomy 7:3", "kind": "meaning", "severity": "high", "note": "prohibitions lack negation; daughters became sons throughout"}
+{"ref": "Deuteronomy 7:4", "kind": "meaning", "severity": "high", "note": "'turn your son away from following Me' became 'bring your son to Me'"}
+{"ref": "Deuteronomy 7:5", "kind": "meaning", "severity": "medium", "note": "pillars, sacred trees, carved idols all became 'their crowns' (ခိၣ်သလုး)"}
+{"ref": "Deuteronomy 7:6", "kind": "meaning", "severity": "low", "note": "'treasured possession' became 'His hand'"}
+{"ref": "Deuteronomy 7:7", "kind": "meaning", "severity": "medium", "note": "'not because you were more numerous' garbled; 'fewest' became 'you are not one'"}
+{"ref": "Deuteronomy 7:8", "kind": "name", "severity": "high", "note": "Egypt became Israel; house of slavery became 'in vain'"}
+{"ref": "Deuteronomy 7:9", "kind": "meaning", "severity": "medium", "note": "'a thousand generations' became 'a thousand days'"}
+{"ref": "Deuteronomy 7:10", "kind": "meaning", "severity": "high", "note": "'repays those who hate Him' became 'in vain puts the strong'; 'does not delay' became 'does not kill'"}
+{"ref": "Deuteronomy 7:13", "kind": "loop", "severity": "medium", "note": "'bless' rendered as 'testify'; 'multiply' became 'gather'; cattle and sheep became 'your oil's head' twice"}
+{"ref": "Deuteronomy 7:14", "kind": "meaning", "severity": "medium", "note": "'most blessed' became 'witness of all'; no barrenness among you or livestock garbled"}
+{"ref": "Deuteronomy 7:15", "kind": "name", "severity": "high", "note": "inserts 'Jacob said'; diseases of Egypt became Israel's deeds; removal of sickness garbled"}
+{"ref": "Deuteronomy 7:16", "kind": "meaning", "severity": "high", "note": "'do not pity', 'do not worship their gods' lack negation; snare became oath"}
+{"ref": "Deuteronomy 7:17", "kind": "meaning", "severity": "medium", "note": "'If you say in your heart' became 'You must say'"}
+{"ref": "Deuteronomy 7:18", "kind": "name", "severity": "high", "note": "'must not fear' lacks negation; Egyptians became Israelites"}
+{"ref": "Deuteronomy 7:19", "kind": "meaning", "severity": "medium", "note": "trials, signs, wonders all 'testimony'; strong hand and outstretched arm became 'troubled hand' twice"}
+{"ref": "Deuteronomy 7:20", "kind": "meaning", "severity": "medium", "note": "hornets unclear; 'remain and are hidden' became 'gathered and troubled'"}
+{"ref": "Deuteronomy 7:21", "kind": "meaning", "severity": "medium", "note": "'do not fear' rendered 'be at ease... not'; 'awesome' became 'inside'"}
+{"ref": "Deuteronomy 7:22", "kind": "meaning", "severity": "high", "note": "'gradually' became 'in vain'; wild animals became humans"}
+{"ref": "Deuteronomy 7:23", "kind": "missing", "severity": "low", "note": "'great confusion' missing"}
+{"ref": "Deuteronomy 7:24", "kind": "meaning", "severity": "low", "note": "'eliminate their names from under heaven' became 'kill their peoples on earth'"}
+{"ref": "Deuteronomy 7:25", "kind": "meaning", "severity": "high", "note": "'do not desire silver or gold' lacks negation and became 'iron and Syria' (စူၤရံ); abomination became 'wrong'"}
+{"ref": "Deuteronomy 7:26", "kind": "meaning", "severity": "low", "note": "'detest and abhor' became 'be angry'"}
+{"done": "Deuteronomy 7", "verses": 26, "flagged": 24}
+{"ref": "Deuteronomy 8:1", "kind": "meaning", "severity": "medium", "note": "'multiply' rendered ကဆှီ (unclear); 'enter to possess' became 'return'"}
+{"ref": "Deuteronomy 8:2", "kind": "missing", "severity": "medium", "note": "'to test you by affliction' and 'or not' lost; wilderness became earth; 'remember' became 'know'"}
+{"ref": "Deuteronomy 8:3", "kind": "meaning", "severity": "high", "note": "hunger and manna became 'made you troubled' twice; 'not by bread alone' became 'not by trouble'; 'word from the mouth of the LORD' became 'all in the LORD's hand'"}
+{"ref": "Deuteronomy 8:4", "kind": "meaning", "severity": "medium", "note": "'your foot did not blister' became a repeat of the clothing clause"}
+{"ref": "Deuteronomy 8:5", "kind": "meaning", "severity": "high", "note": "'as a father disciplines his son' became 'as a father destroys his father'; LORD 'does wrong to you'"}
+{"ref": "Deuteronomy 8:6", "kind": "meaning", "severity": "low", "note": "'fear Him' became 'look at His face'"}
+{"ref": "Deuteronomy 8:8", "kind": "meaning", "severity": "high", "note": "wheat, barley, vines, figs, pomegranates, olive oil, honey garbled into oil, wine, 'fire fruit', mountain valley, blood"}
+{"ref": "Deuteronomy 8:9", "kind": "meaning", "severity": "medium", "note": "'not lack food' became 'not suffer'; 'mine copper' became 'you will suffer'"}
+{"ref": "Deuteronomy 8:10", "kind": "meaning", "severity": "low", "note": "'bless the LORD' rendered as 'testify'"}
+{"ref": "Deuteronomy 8:13", "kind": "meaning", "severity": "medium", "note": "cattle and flocks became 'your heart, your oil'; 'have multiplied/increased' missing"}
+{"ref": "Deuteronomy 8:14", "kind": "name", "severity": "high", "note": "Egypt became Israel; 'heart become proud' became 'trouble'; 'forget' negated to 'not forget'"}
+{"ref": "Deuteronomy 8:15", "kind": "meaning", "severity": "medium", "note": "vipers and scorpions became water and oil creatures; flinty rock became 'rock in vain'"}
+{"ref": "Deuteronomy 8:16", "kind": "meaning", "severity": "high", "note": "'to do good for you in the end' became 'to do wrong to you today'; wilderness became darkness"}
+{"ref": "Deuteronomy 8:17", "kind": "meaning", "severity": "medium", "note": "'you may say' became 'you do not say'; 'my strength' became 'my testimony'"}
+{"ref": "Deuteronomy 8:19", "kind": "meaning", "severity": "medium", "note": "'if you forget' became 'I said, you forget'; bow down became 'cut down'"}
+{"ref": "Deuteronomy 8:20", "kind": "meaning", "severity": "high", "note": "'if you do not obey the voice of the LORD' became 'if you do not kill the LORD's death' (မၤသံ)"}
+{"done": "Deuteronomy 8", "verses": 20, "flagged": 16}
+{"ref": "Deuteronomy 9:1", "kind": "meaning", "severity": "medium", "note": "'Listen' became 'carry yourself'; 'great cities' became 'great kings'; 'fortified to the heavens' became 'more troubled than the earth'"}
+{"ref": "Deuteronomy 9:2", "kind": "meaning", "severity": "medium", "note": "descendants of Anak became 'king Anak's sons'; tall and stout garbled; 'you know' became 'I know'"}
+{"ref": "Deuteronomy 9:4", "kind": "meaning", "severity": "medium", "note": "'Do not say in your heart' lost its negation (only a trailing 'it is not')"}
+{"ref": "Deuteronomy 9:5", "kind": "name", "severity": "high", "note": "Abraham rendered as Aaron; Isaac misspelled"}
+{"ref": "Deuteronomy 9:7", "kind": "name", "severity": "high", "note": "Egypt became Israel; 'remember' became 'look'"}
+{"ref": "Deuteronomy 9:8", "kind": "meaning", "severity": "high", "note": "'provoked the LORD / He was angry' became 'pleased' (မၤသးဘၣ်); Horeb misspelled"}
+{"ref": "Deuteronomy 9:9", "kind": "meaning", "severity": "medium", "note": "stone tablets became stars (လၢၤ)"}
+{"ref": "Deuteronomy 9:10", "kind": "name", "severity": "high", "note": "inserts 'Jacob said'; 'finger of God' became 'hand'; assembly became house; 'day of the fire' became 'year of fire'"}
+{"ref": "Deuteronomy 9:12", "kind": "name", "severity": "high", "note": "Egypt became Israel; 'go down quickly' became 'return, return'; molten calf garbled"}
+{"ref": "Deuteronomy 9:13", "kind": "loop", "severity": "medium", "note": "'stubborn and stiff-necked' became 'crown, crown'"}
+{"ref": "Deuteronomy 9:14", "kind": "meaning", "severity": "low", "note": "'from under heaven' became 'on the earth'"}
+{"ref": "Deuteronomy 9:16", "kind": "meaning", "severity": "high", "note": "molten calf became 'sun's crown'; 'turned aside from the path' became 'turned to the path'"}
+{"ref": "Deuteronomy 9:17", "kind": "meaning", "severity": "medium", "note": "tablets became 'iron heads'; 'broke them' became 'turned away'"}
+{"ref": "Deuteronomy 9:18", "kind": "meaning", "severity": "medium", "note": "'fell down before the LORD' lost; 'as before' became 'like today'; provoking clause garbled"}
+{"ref": "Deuteronomy 9:19", "kind": "meaning", "severity": "low", "note": "'I was afraid' became 'troubled'; 'at that time' became 'today'"}
+{"ref": "Deuteronomy 9:20", "kind": "meaning", "severity": "high", "note": "'the LORD was very angry with Aaron' became 'had compassion' (သးကညီၤ)"}
+{"ref": "Deuteronomy 9:21", "kind": "meaning", "severity": "medium", "note": "'the calf' became 'now' (ခဲကနံၣ်အံၤ)"}
+{"ref": "Deuteronomy 9:22", "kind": "meaning", "severity": "high", "note": "Meribah/Graves of Thirst garbled; 'provoked the LORD' became 'destroyed the LORD'"}
+{"ref": "Deuteronomy 9:23", "kind": "meaning", "severity": "low", "note": "'take possession' became 'put yourselves'; believe/listen both 'know'"}
+{"ref": "Deuteronomy 9:25", "kind": "loop", "severity": "medium", "note": "forty days repeated; 'because the LORD said He would destroy you' became 'may He kill you'"}
+{"ref": "Deuteronomy 9:26", "kind": "meaning", "severity": "high", "note": "'do not destroy Your people' opens as 'destroy Your people'; 'redeemed' became 'destroyed'; Egypt became Israel; 'I brought out'"}
+{"ref": "Deuteronomy 9:27", "kind": "name", "severity": "high", "note": "Abraham became Israel; 'do not look upon stubbornness' became 'know their trouble' three times"}
+{"ref": "Deuteronomy 9:28", "kind": "meaning", "severity": "high", "note": "'they may say' became 'you do not say'; 'because He hates them' and 'to kill them' negated"}
+{"ref": "Deuteronomy 9:29", "kind": "meaning", "severity": "low", "note": "inheritance rendered as testimony"}
+{"done": "Deuteronomy 9", "verses": 29, "flagged": 24}
+{"ref": "Deuteronomy 10:1", "kind": "meaning", "severity": "high", "note": "'carve two tablets' became 'turn away'; 'make a wooden chest' became 'put yourself on an iron head' (ထးခိၣ်)"}
+{"ref": "Deuteronomy 10:2", "kind": "meaning", "severity": "medium", "note": "tablets became 'plain' (ပျုၤ); chest became 'iron head'; 'which you broke' lost"}
+{"ref": "Deuteronomy 10:3", "kind": "meaning", "severity": "medium", "note": "acacia chest became 'iron head of oil'; tablets garbled"}
+{"ref": "Deuteronomy 10:4", "kind": "name", "severity": "high", "note": "inserts 'Jacob said'; tablets became mountains; mountain became Syria-like ကစူၤရံ; giver became invented 'Mr Mr Yakaa'"}
+{"ref": "Deuteronomy 10:5", "kind": "meaning", "severity": "medium", "note": "chest became 'iron head'"}
+{"ref": "Deuteronomy 10:6", "kind": "meaning", "severity": "medium", "note": "'died and was buried' became 'died and they killed him'; 'his son' lost; Eleazar misspelled (Mason စီၤအလၤဧစၢ်)"}
+{"ref": "Deuteronomy 10:7", "kind": "name", "severity": "low", "note": "Gudgodah misspelled (Mason ကူးဒကိဒၤ)"}
+{"ref": "Deuteronomy 10:8", "kind": "meaning", "severity": "medium", "note": "'at that time' became 'today'; chest became iron head; 'bless in His name' became 'give testimony in His heart'"}
+{"ref": "Deuteronomy 10:9", "kind": "meaning", "severity": "low", "note": "share/inheritance rendered as 'hand'"}
+{"ref": "Deuteronomy 10:11", "kind": "name", "severity": "high", "note": "inserts 'Jacob said'; 'go ahead of the people' became 'gather the people'"}
+{"ref": "Deuteronomy 10:12", "kind": "meaning", "severity": "high", "note": "'only to fear the LORD' became 'not to fear'; 'what does the LORD ask' became 'how does He please you'; love became please"}
+{"ref": "Deuteronomy 10:14", "kind": "meaning", "severity": "high", "note": "heavens and heaven of heavens all became earth"}
+{"ref": "Deuteronomy 10:15", "kind": "meaning", "severity": "medium", "note": "'chose to love your ancestors and chose you' garbled into 'did like your fathers'"}
+{"ref": "Deuteronomy 10:16", "kind": "meaning", "severity": "high", "note": "'circumcise your hearts' became 'make your hearts troubled'"}
+{"ref": "Deuteronomy 10:17", "kind": "meaning", "severity": "medium", "note": "Lord of lords became 'God of kings'; awesome became troubled; 'no favoritism, no bribe' became 'may He not know people, not go take'"}
+{"ref": "Deuteronomy 10:18", "kind": "meaning", "severity": "medium", "note": "orphan and widow became 'son' and 'wife'; food and clothing became strength and trouble"}
+{"ref": "Deuteronomy 10:19", "kind": "name", "severity": "high", "note": "Egypt became Israel; foreigner became 'resting one'"}
+{"ref": "Deuteronomy 10:20", "kind": "meaning", "severity": "low", "note": "'cling to Him' became 'command Him'"}
+{"ref": "Deuteronomy 10:22", "kind": "name", "severity": "high", "note": "Egypt became Israel; stars of the heavens became stars of the earth"}
+{"done": "Deuteronomy 10", "verses": 22, "flagged": 19}
+{"ref": "Deuteronomy 11:1", "kind": "meaning", "severity": "low", "note": "'keep His charge' became 'put down His heart'; 'all the days' lost"}
+{"ref": "Deuteronomy 11:2", "kind": "meaning", "severity": "medium", "note": "'discipline' and 'greatness' garbled; strong hand and outstretched arm became 'head' and 'troubled hand'"}
+{"ref": "Deuteronomy 11:3", "kind": "name", "severity": "high", "note": "Egypt became Israel twice (Pharaoh 'king of Israel'); signs became 'testimony'"}
+{"ref": "Deuteronomy 11:4", "kind": "name", "severity": "high", "note": "army of Egypt became 'the Israelites' way'; horses became mountains, chariots became messengers; 'as they pursued you' lost"}
+{"ref": "Deuteronomy 11:5", "kind": "meaning", "severity": "low", "note": "wilderness became earth; place became house"}
+{"ref": "Deuteronomy 11:6", "kind": "name", "severity": "medium", "note": "Dathan, Abiram, Eliab, Reuben run together as a chain of titles; spellings off (Mason ဒၤသၣ်, အဘံရၣ်, အလံအာ်, ရူၤဘ့ၣ်); 'swallowed' unclear"}
+{"ref": "Deuteronomy 11:8", "kind": "meaning", "severity": "medium", "note": "'grow strong' became 'command yourselves'; 'possess' became 'rest'"}
+{"ref": "Deuteronomy 11:9", "kind": "meaning", "severity": "medium", "note": "'their descendants' became 'their blood'; 'milk and honey' became 'iron and birds'"}
+{"ref": "Deuteronomy 11:10", "kind": "name", "severity": "high", "note": "Egypt became Israel; 'water with your feet like a vegetable garden' became 'carry away with your heart like a Jerusalem-like garden'"}
+{"ref": "Deuteronomy 11:11", "kind": "meaning", "severity": "medium", "note": "'rain of the heavens' became 'water from the earth'; hills and valleys became mountains twice"}
+{"ref": "Deuteronomy 11:12", "kind": "meaning", "severity": "medium", "note": "'looks after it' became 'commands it'; 'eyes of the LORD' became 'troubled heart'; year became day"}
+{"ref": "Deuteronomy 11:13", "kind": "meaning", "severity": "medium", "note": "'if you listen and obey' became 'if you are troubled'"}
+{"ref": "Deuteronomy 11:14", "kind": "meaning", "severity": "medium", "note": "'rain in its season, early and late' became 'water in a day, head and head'; grain became oil"}
+{"ref": "Deuteronomy 11:15", "kind": "meaning", "severity": "medium", "note": "'grass in your fields for your livestock' garbled ('for your father'); 'satisfied' garbled"}
+{"ref": "Deuteronomy 11:16", "kind": "meaning", "severity": "high", "note": "warning lost: reads 'you will serve gods and turn with them'"}
+{"ref": "Deuteronomy 11:17", "kind": "meaning", "severity": "high", "note": "'shut up the heavens so there is no rain' became 'smooth the earth, and water must'"}
+{"ref": "Deuteronomy 11:18", "kind": "meaning", "severity": "low", "note": "sign/symbol rendered as testimony; 'mind' repeats 'heart'"}
+{"ref": "Deuteronomy 11:21", "kind": "meaning", "severity": "medium", "note": "'may be long' became 'will vanish' (ကလၢၢ်ကွံာ်)"}
+{"ref": "Deuteronomy 11:22", "kind": "meaning", "severity": "low", "note": "'cling to Him' became 'swear back to Him'"}
+{"ref": "Deuteronomy 11:23", "kind": "meaning", "severity": "medium", "note": "'inherit great and mighty nations' became 'make many peoples troubled'"}
+{"ref": "Deuteronomy 11:24", "kind": "meaning", "severity": "high", "note": "'every place your foot treads' missing; wilderness became earth; western sea became east"}
+{"ref": "Deuteronomy 11:25", "kind": "meaning", "severity": "medium", "note": "'no one will stand against you' became 'you will not gather among you'"}
+{"ref": "Deuteronomy 11:26", "kind": "meaning", "severity": "high", "note": "blessing and curse became 'testimony and killing'"}
+{"ref": "Deuteronomy 11:27", "kind": "meaning", "severity": "medium", "note": "blessing became testimony"}
+{"ref": "Deuteronomy 11:29", "kind": "name", "severity": "high", "note": "blessing/curse became testimony/killing; Gerizim became 'mountain Su', Ebal misspelled (Mason ကရံးစံၣ်, ဧ့ၤဘါလး)"}
+{"ref": "Deuteronomy 11:30", "kind": "meaning", "severity": "medium", "note": "'setting sun' rendered as rising; terebinth of Moreh became 'Moreh's crown'; Gilgal and Jordan misspelled"}
+{"ref": "Deuteronomy 11:31", "kind": "name", "severity": "high", "note": "Jordan rendered as Judah (ယူဒၤ)"}
+{"done": "Deuteronomy 11", "verses": 32, "flagged": 27}
+{"ref": "Deuteronomy 12:1", "kind": "meaning", "severity": "low", "note": "'to possess' became 'cast it away'"}
+{"ref": "Deuteronomy 12:2", "kind": "meaning", "severity": "medium", "note": "'destroy every place' became 'kill everything'; high mountains, hills, leafy trees became mountains, earth, sea"}
+{"ref": "Deuteronomy 12:3", "kind": "meaning", "severity": "high", "note": "'break down altars' became 'trouble'; pillars, poles, images all 'crowns'; 'erase their names' became 'kill their fathers'"}
+{"ref": "Deuteronomy 12:4", "kind": "meaning", "severity": "high", "note": "'do not act this way toward the LORD' lacks negation"}
+{"ref": "Deuteronomy 12:5", "kind": "meaning", "severity": "low", "note": "'place His name' became 'place His house'"}
+{"ref": "Deuteronomy 12:6", "kind": "extra", "severity": "high", "note": "tithes became 'Israel ten ten'; ends with stray 'Jacob said'; firstborn of cattle and flocks missing"}
+{"ref": "Deuteronomy 12:10", "kind": "meaning", "severity": "low", "note": "'drives out your enemies' became 'brings away'; 'dwell safely' became 'gather'"}
+{"ref": "Deuteronomy 12:11", "kind": "loop", "severity": "high", "note": "'testimony you put in your hand' repeated eight times, verse ends cut off"}
+{"ref": "Deuteronomy 12:12", "kind": "meaning", "severity": "medium", "note": "daughters became 'sons female'; servants became messengers; 'he has no portion' became 'he is with you not'"}
+{"ref": "Deuteronomy 12:15", "kind": "meaning", "severity": "medium", "note": "'may slaughter' became 'must kill'; towns became mountains; gazelle and deer became 'in vain'"}
+{"ref": "Deuteronomy 12:16", "kind": "meaning", "severity": "high", "note": "'do not eat the blood' lacks negation"}
+{"ref": "Deuteronomy 12:17", "kind": "meaning", "severity": "medium", "note": "list of tithes garbled (heart, 'your wives' crowns', 'my desire')"}
+{"ref": "Deuteronomy 12:18", "kind": "meaning", "severity": "medium", "note": "daughter became 'my son'; servants garbled; 'at the place the LORD chooses' lost"}
+{"ref": "Deuteronomy 12:20", "kind": "meaning", "severity": "medium", "note": "'I want to eat meat' garbled ('I do rice ... must do Ka')"}
+{"ref": "Deuteronomy 12:21", "kind": "meaning", "severity": "medium", "note": "'if the place is too far' lost; 'eat' became 'set up'; garbled"}
+{"ref": "Deuteronomy 12:22", "kind": "meaning", "severity": "low", "note": "gazelle and deer became 'oil child'"}
+{"ref": "Deuteronomy 12:23", "kind": "meaning", "severity": "high", "note": "'must not eat the life with the meat' lacks negation"}
+{"ref": "Deuteronomy 12:24", "kind": "meaning", "severity": "high", "note": "'Do not eat the blood' lacks negation: reads 'eat the blood'"}
+{"ref": "Deuteronomy 12:26", "kind": "meaning", "severity": "low", "note": "holy things became testimony"}
+{"ref": "Deuteronomy 12:27", "kind": "meaning", "severity": "medium", "note": "altar became 'house'"}
+{"ref": "Deuteronomy 12:28", "kind": "loop", "severity": "medium", "note": "'listen' became 'troubled'; 'do good to your children and my children' repeated"}
+{"ref": "Deuteronomy 12:30", "kind": "meaning", "severity": "medium", "note": "'be careful not to follow them' garbled; 'do not seek their gods' lost"}
+{"ref": "Deuteronomy 12:31", "kind": "meaning", "severity": "high", "note": "'must not do this' lacks negation; abominations became 'good and bad things'"}
+{"done": "Deuteronomy 12", "verses": 31, "flagged": 23}
+{"ref": "Deuteronomy 13:1", "kind": "meaning", "severity": "high", "note": "'do not add, do not subtract' lack negation"}
+{"ref": "Deuteronomy 13:2", "kind": "name", "severity": "high", "note": "prophet became a person 'Mr Nia' (စီၤနိအၤ); dreamer became 'one who knows the night'; sign/wonder both 'testimony'"}
+{"ref": "Deuteronomy 13:3", "kind": "meaning", "severity": "low", "note": "sign and wonder both rendered 'testimony'"}
+{"ref": "Deuteronomy 13:4", "kind": "meaning", "severity": "medium", "note": "'must not listen' became 'must be troubled'; dreamer became 'one who knows death'; testing became pleasing"}
+{"ref": "Deuteronomy 13:5", "kind": "meaning", "severity": "low", "note": "'fear Him' became 'know Him'; 'cling' became 'gather'"}
+{"ref": "Deuteronomy 13:6", "kind": "name", "severity": "high", "note": "Egypt became Israel; 'redeemed from slavery' became 'put away in vain'; dreamer became 'one who looks at oil'"}
+{"ref": "Deuteronomy 13:7", "kind": "meaning", "severity": "high", "note": "brother became son, 'son of your mother' became 'father's father', daughter became 'son female', closest friend became 'your hater'; 'secretly' lost"}
+{"ref": "Deuteronomy 13:8", "kind": "loop", "severity": "low", "note": "'around you' repeated; near/far lost"}
+{"ref": "Deuteronomy 13:9", "kind": "meaning", "severity": "high", "note": "all four prohibitions lack negation (no တ)"}
+{"ref": "Deuteronomy 13:10", "kind": "meaning", "severity": "low", "note": "'your hand first, the people's hand last' order lost"}
+{"ref": "Deuteronomy 13:11", "kind": "name", "severity": "high", "note": "Egypt became Israel; 'because he tried to turn you away' lost"}
+{"ref": "Deuteronomy 13:14", "kind": "meaning", "severity": "high", "note": "'wicked men' became 'good people' (ပှၤဂ့ၤ)"}
+{"ref": "Deuteronomy 13:15", "kind": "meaning", "severity": "medium", "note": "abomination became 'good and bad thing'"}
+{"ref": "Deuteronomy 13:16", "kind": "meaning", "severity": "low", "note": "livestock became 'valuables'"}
+{"ref": "Deuteronomy 13:17", "kind": "meaning", "severity": "medium", "note": "'burn the city' became 'burn the king'; plunder became offerings; square became road"}
+{"ref": "Deuteronomy 13:18", "kind": "meaning", "severity": "low", "note": "'show mercy, have mercy' became 'please you' twice; multiply became gather"}
+{"done": "Deuteronomy 13", "verses": 19, "flagged": 16}
+{"ref": "Deuteronomy 14:1", "kind": "meaning", "severity": "high", "note": "'children of the LORD' became 'fathers'; 'do not cut yourselves' lacks negation; shaving forehead garbled"}
+{"ref": "Deuteronomy 14:2", "kind": "meaning", "severity": "medium", "note": "'set apart/holy people' became 'fathers and king'; treasured possession became 'hand'"}
+{"ref": "Deuteronomy 14:3", "kind": "meaning", "severity": "high", "note": "'do not eat anything unclean' lacks negation (drink it)"}
+{"ref": "Deuteronomy 14:4", "kind": "meaning", "severity": "medium", "note": "oxen, sheep, goats garbled (ဘိ, oil, oil-child)"}
+{"ref": "Deuteronomy 14:5", "kind": "meaning", "severity": "medium", "note": "list of deer, gazelle, wild goats garbled (fire, etc.); none match Mason"}
+{"ref": "Deuteronomy 14:6", "kind": "meaning", "severity": "high", "note": "'chews the cud and has split hoof' became 'troubled, troubled'"}
+{"ref": "Deuteronomy 14:7", "kind": "meaning", "severity": "high", "note": "camel, rock badger, hare became 'mountain' three times; 'must not eat' lacks negation; 'the LORD said' inserted"}
+{"ref": "Deuteronomy 14:8", "kind": "meaning", "severity": "high", "note": "pig rendered သိ; 'must not eat their meat or touch carcasses' lacks negation"}
+{"ref": "Deuteronomy 14:9", "kind": "meaning", "severity": "high", "note": "fins and scales became 'plain and crowns'; 'may eat' became 'command yourselves'"}
+{"ref": "Deuteronomy 14:10", "kind": "meaning", "severity": "high", "note": "'must not eat' lacks negation; fins and scales garbled"}
+{"ref": "Deuteronomy 14:11", "kind": "meaning", "severity": "medium", "note": "'every clean bird' became 'everything on oil'"}
+{"ref": "Deuteronomy 14:12", "kind": "meaning", "severity": "high", "note": "'must not eat these' became 'command yourselves'; eagle, vulture, osprey became mountain etc."}
+{"ref": "Deuteronomy 14:13", "kind": "meaning", "severity": "medium", "note": "kite, raven garbled (messenger, in vain)"}
+{"ref": "Deuteronomy 14:14", "kind": "meaning", "severity": "medium", "note": "owl garbled ('trouble child ... it is not')"}
+{"ref": "Deuteronomy 14:15", "kind": "meaning", "severity": "medium", "note": "hoopoe, pelican, stork garbled (messenger, in vain, mountain)"}
+{"ref": "Deuteronomy 14:16", "kind": "loop", "severity": "medium", "note": "birds rendered 'fire-?' twice"}
+{"ref": "Deuteronomy 14:17", "kind": "meaning", "severity": "medium", "note": "hawk and bat became fire and oil"}
+{"ref": "Deuteronomy 14:18", "kind": "meaning", "severity": "medium", "note": "bat and owl became fire words"}
+{"ref": "Deuteronomy 14:19", "kind": "meaning", "severity": "high", "note": "'must not eat them' lacks negation; crawling bird garbled"}
+{"ref": "Deuteronomy 14:20", "kind": "meaning", "severity": "medium", "note": "'every clean bird' became 'everything on oil'"}
+{"ref": "Deuteronomy 14:21", "kind": "meaning", "severity": "high", "note": "'must not eat what dies of itself' lacks negation; 'sell to a foreigner' lost; holy people became priests; kid-in-mother's-milk garbled ('old old in father's water')"}
+{"ref": "Deuteronomy 14:22", "kind": "meaning", "severity": "medium", "note": "'tithe' became 'set up'; 'year after year' became day after day"}
+{"ref": "Deuteronomy 14:23", "kind": "meaning", "severity": "medium", "note": "firstborn of cattle and sheep became 'oil heads ten ten'; fear became 'look at face'"}
+{"ref": "Deuteronomy 14:24", "kind": "meaning", "severity": "medium", "note": "'if the distance is too great' garbled; ends 'you must not look back'"}
+{"ref": "Deuteronomy 14:25", "kind": "meaning", "severity": "medium", "note": "money rendered as oil (သိ; Mason စ့)"}
+{"ref": "Deuteronomy 14:26", "kind": "meaning", "severity": "medium", "note": "money became 'thing'; cattle/sheep/strong drink became oil, oil-child, bird-child; 'eat it there' became 'put it forward'"}
+{"ref": "Deuteronomy 14:27", "kind": "meaning", "severity": "high", "note": "'do not neglect the Levite' lacks negation: 'you must turn him away'"}
+{"ref": "Deuteronomy 14:29", "kind": "loop", "severity": "medium", "note": "'come, eat, be satisfied' repeated; orphan and widow became 'son' and 'wife'; bless became testify"}
+{"done": "Deuteronomy 14", "verses": 29, "flagged": 28}
+{"ref": "Deuteronomy 15:1", "kind": "meaning", "severity": "medium", "note": "'year of release' became 'sunrise year'"}
+{"ref": "Deuteronomy 15:2", "kind": "meaning", "severity": "high", "note": "'release any debt' garbled ('worship your children'); 'do not demand from your brother' became 'do not wrong your father'; release became 'remembrance'"}
+{"ref": "Deuteronomy 15:3", "kind": "meaning", "severity": "medium", "note": "'demand payment from a foreigner / release brother's debt' became 'command the resting ones and your father'"}
+{"ref": "Deuteronomy 15:4", "kind": "meaning", "severity": "high", "note": "'will certainly bless you' became 'will do wrong to you' (မၤကမၣ်); poor became 'compassionate'"}
+{"ref": "Deuteronomy 15:6", "kind": "meaning", "severity": "high", "note": "lend/borrow/rule over nations all became 'hide secretly'"}
+{"ref": "Deuteronomy 15:7", "kind": "meaning", "severity": "medium", "note": "poor brother garbled; 'harden heart / close hand' lost its sense"}
+{"ref": "Deuteronomy 15:9", "kind": "meaning", "severity": "medium", "note": "seventh year became 'seventh month, today'; 'eye hard against poor brother' became 'father enemy'"}
+{"ref": "Deuteronomy 15:10", "kind": "meaning", "severity": "medium", "note": "'do not let your heart feel bad' lacks negation; bless rendered testify"}
+{"ref": "Deuteronomy 15:11", "kind": "meaning", "severity": "high", "note": "inserts 'the LORD said'; 'poverty will never disappear' became 'enemies will not be on earth'; poor and needy became enemies"}
+{"ref": "Deuteronomy 15:12", "kind": "meaning", "severity": "medium", "note": "Hebrew woman became 'Mr Hebrew'; 'release him free' became 'bring him to you'; six years spelled ဃူ (Mason ဃု)"}
+{"ref": "Deuteronomy 15:14", "kind": "meaning", "severity": "low", "note": "threshing floor became 'your water'; bless became sanctify"}
+{"ref": "Deuteronomy 15:15", "kind": "name", "severity": "high", "note": "Egypt became Israel; slave became messenger; 'remember' became 'look'"}
+{"ref": "Deuteronomy 15:17", "kind": "meaning", "severity": "high", "note": "awl, ear, door, servant all garbled (trouble, water, plain)"}
+{"ref": "Deuteronomy 15:18", "kind": "meaning", "severity": "high", "note": "'must not feel it burdensome' lacks negation; six years became twelve (ဆံခံ)"}
+{"ref": "Deuteronomy 15:19", "kind": "meaning", "severity": "high", "note": "firstborn of cattle and sheep garbled into 'heads'; prohibitions on working/shearing lack negation"}
+{"ref": "Deuteronomy 15:20", "kind": "meaning", "severity": "medium", "note": "'before the LORD' became 'behind'; 'year by year' became 'a day'; adds 'so they not gather'"}
+{"ref": "Deuteronomy 15:21", "kind": "meaning", "severity": "high", "note": "defect became 'good thing'; 'must not sacrifice' lacks negation"}
+{"ref": "Deuteronomy 15:22", "kind": "meaning", "severity": "low", "note": "gazelle and deer became 'unclean oil'"}
+{"ref": "Deuteronomy 15:23", "kind": "meaning", "severity": "high", "note": "'must not eat its blood' lacks negation"}
+{"done": "Deuteronomy 15", "verses": 23, "flagged": 19}
+{"ref": "Deuteronomy 16:1", "kind": "name", "severity": "high", "note": "Passover rendered as 'circumcision' (ကူးတရံး); Egypt became Israel; Abib misspelled (Mason အါဘံာ်)"}
+{"ref": "Deuteronomy 16:2", "kind": "meaning", "severity": "medium", "note": "Passover became 'great sacrifice of fire and oil'; sheep and cattle lost"}
+{"ref": "Deuteronomy 16:3", "kind": "meaning", "severity": "high", "note": "'must not eat anything leavened' lacks negation; Egypt became Israel twice; seven days became seven years; 'all the days of your life' became 'twentieth year'"}
+{"ref": "Deuteronomy 16:4", "kind": "meaning", "severity": "medium", "note": "leaven became 'Ka fire'; 'until morning' became 'today'"}
+{"ref": "Deuteronomy 16:5", "kind": "meaning", "severity": "high", "note": "'must not sacrifice the Passover at any gate' lacks negation; Passover became circumcision"}
+{"ref": "Deuteronomy 16:6", "kind": "name", "severity": "high", "note": "Egypt became Israel; 'His name' became 'His anger'; 'when the sun goes down' became sunrise"}
+{"ref": "Deuteronomy 16:7", "kind": "meaning", "severity": "medium", "note": "cook became 'trouble'; morning became today; tents became house"}
+{"ref": "Deuteronomy 16:8", "kind": "meaning", "severity": "high", "note": "six days garbled; seventh day became 'seven years'; 'must not do any work' lacks negation"}
+{"ref": "Deuteronomy 16:9", "kind": "meaning", "severity": "high", "note": "seven weeks became 'seven years seven years'; 'start to cut grain' became 'do trouble'; 'day after Sabbath' became 'twentieth year'"}
+{"ref": "Deuteronomy 16:10", "kind": "meaning", "severity": "medium", "note": "Festival of Weeks became 'today'; blessing lost"}
+{"ref": "Deuteronomy 16:11", "kind": "meaning", "severity": "medium", "note": "orphan and widow garbled (widow twice as 'wife'); 'His name dwell' became 'rest'"}
+{"ref": "Deuteronomy 16:12", "kind": "name", "severity": "high", "note": "Egypt became Israel; slave became messenger; 'remember' became 'know'"}
+{"ref": "Deuteronomy 16:13", "kind": "meaning", "severity": "medium", "note": "Festival of Booths seven days became 'darkness seven years'; threshing floor became 'bed'"}
+{"ref": "Deuteronomy 16:14", "kind": "meaning", "severity": "medium", "note": "daughter became son; servants became messengers; orphan and widow garbled"}
+{"ref": "Deuteronomy 16:15", "kind": "meaning", "severity": "medium", "note": "'observe a festival' lost; 'only joyful' became 'forget'"}
+{"ref": "Deuteronomy 16:16", "kind": "meaning", "severity": "medium", "note": "three times a year became 'three days this year'; the three festivals became 'today' repeated"}
+{"ref": "Deuteronomy 16:18", "kind": "meaning", "severity": "high", "note": "judges/officials became witnesses; 'judge with righteous judgment' became 'do wrong to people'"}
+{"ref": "Deuteronomy 16:19", "kind": "meaning", "severity": "high", "note": "prohibitions weakened ('it is not that you must'); bribe became 'trouble'; 'blinds the wise' garbled"}
+{"ref": "Deuteronomy 16:20", "kind": "meaning", "severity": "low", "note": "'pursue' became 'bring'; possess became rest"}
+{"ref": "Deuteronomy 16:21", "kind": "meaning", "severity": "high", "note": "'must not plant an Asherah' lacks negation; altar lost"}
+{"ref": "Deuteronomy 16:22", "kind": "meaning", "severity": "high", "note": "'must not set up a stone' lacks negation; 'which the LORD hates' became 'is pleased with' (မၤသးဘၣ်)"}
+{"done": "Deuteronomy 16", "verses": 22, "flagged": 21}
+{"ref": "Deuteronomy 17:1", "kind": "meaning", "severity": "high", "note": "'do not sacrifice' lacks negation: 'you must kill the LORD with oil'; ox/sheep with defect garbled"}
+{"ref": "Deuteronomy 17:2", "kind": "meaning", "severity": "medium", "note": "'man or woman' became 'human or father'; 'evil in the sight of' became 'wrong in His ease'"}
+{"ref": "Deuteronomy 17:3", "kind": "meaning", "severity": "low", "note": "bowing became sitting; heavenly host became 'people of heaven'"}
+{"ref": "Deuteronomy 17:4", "kind": "meaning", "severity": "medium", "note": "abhorrent act became 'good and bad thing'"}
+{"ref": "Deuteronomy 17:5", "kind": "meaning", "severity": "medium", "note": "'man or woman' became 'father and father'"}
+{"ref": "Deuteronomy 17:8", "kind": "meaning", "severity": "medium", "note": "bloodshed, judgment, injury became 'death, testimony, fear'; 'arise and go' became 'gather'"}
+{"ref": "Deuteronomy 17:9", "kind": "meaning", "severity": "medium", "note": "'you must go/inquire' became 'I must go/know'"}
+{"ref": "Deuteronomy 17:15", "kind": "meaning", "severity": "high", "note": "'must not appoint a foreigner' lacks negation: reads 'you must appoint a foreigner as king'"}
+{"ref": "Deuteronomy 17:16", "kind": "name", "severity": "high", "note": "Egypt became Israel; horses rendered ကၣ် (Mason ကသ့ၣ်)"}
+{"ref": "Deuteronomy 17:17", "kind": "meaning", "severity": "medium", "note": "'wives' became 'who' (မတၤ); silver lost"}
+{"ref": "Deuteronomy 17:18", "kind": "meaning", "severity": "medium", "note": "'seated on his throne' became 'hears on the king's plain'; 'write a copy' became 'set up'"}
+{"ref": "Deuteronomy 17:19", "kind": "meaning", "severity": "high", "note": "purpose clauses inverted with 'lest' (ဒ်သိးအသုတ): 'so that he may not learn to fear / not observe'; 'all his days' became 'today'"}
+{"ref": "Deuteronomy 17:20", "kind": "meaning", "severity": "high", "note": "'that he may prolong his days' inverted to 'lest he'; adds Aaron"}
+{"done": "Deuteronomy 17", "verses": 20, "flagged": 13}
+{"ref": "Deuteronomy 18:1", "kind": "meaning", "severity": "medium", "note": "tribe of Levi rendered လၤဝါ; inheritance rendered as 'priest/offering'; offerings by fire lost"}
+{"ref": "Deuteronomy 18:2", "kind": "meaning", "severity": "low", "note": "inheritance rendered as testimony"}
+{"ref": "Deuteronomy 18:3", "kind": "meaning", "severity": "medium", "note": "ox garbled; shoulder, cheeks, stomach became 'hand, hand-head, hand-head'"}
+{"ref": "Deuteronomy 18:4", "kind": "meaning", "severity": "medium", "note": "grain became blood (သွံၣ်); fleece became 'bird head'"}
+{"ref": "Deuteronomy 18:5", "kind": "meaning", "severity": "medium", "note": "'he and his sons' became 'he and Israel'; 'stand and serve' became 'gather'"}
+{"ref": "Deuteronomy 18:10", "kind": "missing", "severity": "medium", "note": "diviner, augur, omen-reader, sorcerer collapsed into 'no one knows among you'"}
+{"ref": "Deuteronomy 18:11", "kind": "meaning", "severity": "medium", "note": "charmer, medium, necromancer became 'killer', 'kill the dead'"}
+{"ref": "Deuteronomy 18:12", "kind": "meaning", "severity": "low", "note": "'detests' became 'is troubled'"}
+{"ref": "Deuteronomy 18:13", "kind": "meaning", "severity": "high", "note": "'be blameless before the LORD' became 'may you do wrong to the LORD'"}
+{"ref": "Deuteronomy 18:14", "kind": "missing", "severity": "medium", "note": "first sentence (nations listened to enchanters and diviners) missing"}
+{"ref": "Deuteronomy 18:16", "kind": "missing", "severity": "medium", "note": "'asked the LORD at Horeb on the day of the assembly' missing"}
+{"ref": "Deuteronomy 18:18", "kind": "meaning", "severity": "low", "note": "mouth became 'plain' (ပျုၤ); 'speak to them' became 'to him'"}
+{"ref": "Deuteronomy 18:19", "kind": "meaning", "severity": "medium", "note": "'in My name' became 'in My house'; 'hold him accountable' became 'bring him'"}
+{"ref": "Deuteronomy 18:20", "kind": "name", "severity": "high", "note": "prophet became 'Mr Nia' (စီၤနိအၤ); 'in My name' became house; 'in the name of other gods' missing"}
+{"ref": "Deuteronomy 18:22", "kind": "name", "severity": "high", "note": "prophet became 'Mr Nia' twice; 'do not be afraid of him' became 'do not look at his face'"}
+{"done": "Deuteronomy 18", "verses": 22, "flagged": 15}
+{"ref": "Deuteronomy 19:1", "kind": "meaning", "severity": "low", "note": "'take it and live in their cities' became 'set it up and gather in their land'"}
+{"ref": "Deuteronomy 19:2", "kind": "meaning", "severity": "low", "note": "three cities rendered as three countries (ကီၢ်, not ဝ့ၢ်)"}
+{"ref": "Deuteronomy 19:4", "kind": "meaning", "severity": "low", "note": "'from yesterday or the day before' became 'this year and today'"}
+{"ref": "Deuteronomy 19:5", "kind": "meaning", "severity": "high", "note": "forest became country, tree became head, ax became oil; clause repeated twice; accident scene unintelligible"}
+{"ref": "Deuteronomy 19:6", "kind": "meaning", "severity": "medium", "note": "avenger of blood garbled; 'distance is long' lost; 'this year' repeated twice"}
+{"ref": "Deuteronomy 19:7", "kind": "meaning", "severity": "low", "note": "cities rendered as countries"}
+{"ref": "Deuteronomy 19:8", "kind": "extra", "severity": "high", "note": "inserted 'Jacob said' at start"}
+{"ref": "Deuteronomy 19:9", "kind": "meaning", "severity": "medium", "note": "'add three more cities to these three' became 'gather three countries in these three'"}
+{"ref": "Deuteronomy 19:11", "kind": "meaning", "severity": "medium", "note": "'hates his neighbor and lies in wait' lost; opening garbled"}
+{"ref": "Deuteronomy 19:12", "kind": "meaning", "severity": "low", "note": "elders of his city became 'heads of house'; 'send and take him from there' garbled"}
+{"ref": "Deuteronomy 19:13", "kind": "meaning", "severity": "medium", "note": "'do not show pity' garbled into 'let your heart be hot at the image'"}
+{"ref": "Deuteronomy 19:14", "kind": "meaning", "severity": "medium", "note": "'move the boundary marker' became 'bring it up'; inheritance became 'great offering'"}
+{"ref": "Deuteronomy 19:17", "kind": "meaning", "severity": "medium", "note": "'in dispute' became 'who did wrong'; priests became offerers; judges became witnesses"}
+{"ref": "Deuteronomy 19:18", "kind": "meaning", "severity": "medium", "note": "judges became witnesses; false witness against his brother garbled"}
+{"ref": "Deuteronomy 19:20", "kind": "meaning", "severity": "low", "note": "fear became 'look at face'"}
+{"ref": "Deuteronomy 19:21", "kind": "meaning", "severity": "high", "note": "'you must not show pity' became 'you must do'; eye became head; foot became 'straight'"}
+{"done": "Deuteronomy 19", "verses": 21, "flagged": 16}
+{"ref": "Deuteronomy 20:1", "kind": "name", "severity": "high", "note": "Egypt became Israel; 'do not fear them' became 'be at ease with them'; horses and chariots garbled", "fix": "တုၤနလဲၤထီၣ်ဒုးသုးဒီးနဒုၣ်နဒါ, ဒီးနထံၣ်ဘၣ်ကသ့ၣ်, ဒီးလ့ၣ်ကဟၣ်, ပှၤဂီၢ်မုၢ်အါန့ၢ်နၤတက့ၢ်ဒီး, ပျံၤအီၤတဂ့ၤ. အဂ့ၢ်ဒ်အံၤ, ယွၤနကစၢ်အိၣ်ဒီးနၤ, လၢအဒုးဟးထီၣ်ကွံာ်နၤလၢကီၢ်အဲၤကူပတူးအပူၤလီၤ."}
+{"ref": "Deuteronomy 20:3", "kind": "meaning", "severity": "high", "note": "'Listen' became 'be hot at the image'; 'go into battle' became 'return'; 'do not fear' lost its negation", "fix": "ဒီးဘၣ်စံးဘၣ်အီၤ, အံၣ်စရ့လးဧၢ, ကနၣ်တက့ၢ်. လၢမုၢ်မဆါတနံၤအံၤသုလဲၤဒုးသုးဒီးသုဒုၣ်သုဒါလီၤ. မ်သုသးအဂံၢ်အဘါသုတစၢ်လီၤတဂ့ၤ, ပျံၤတၢ်တဂ့ၤ, ကနိးတဂ့ၤ, ဘၣ်ယိၣ်တၢ်လၢအဃိတဂ့ၤ,"}
+{"ref": "Deuteronomy 20:5", "kind": "meaning", "severity": "medium", "note": "officers became priests; 'built a new house, not dedicated' garbled", "fix": "ဒီးပှၤကွဲးလံာ်တဖၣ်ဘၣ်ကတိၤတၢ်ဒီးပှၤဂီၢ်မုၢ်ဒီးစံး, ပှၤလၢအသူၣ်အဟံၣ်သီ, ဒီးတပာ်စီဆှံဒံးဘၣ်န့ၣ်မ့ၢ်မတၤတဂၤလဲၣ်, မ်အလဲၤတၢ်, ဒီးက့ၤက့ၤဆူအဟံၣ်တက့ၢ်. ကသံဘၣ်ဖုးလၢတၢ်ဒုးသုးအပူၤ, ဒီးပှၤဂၤကပာ်စီဆှံအီၤလီၤ."}
+{"ref": "Deuteronomy 20:6", "kind": "meaning", "severity": "medium", "note": "planted vineyard became 'put wine'; 'enjoyed its fruit' became 'go to its head'; battle became road", "fix": "ဒီးပှၤလၢအသူၣ်အစပံးမုၢ်အလီၢ်, ဒီးတအီၣ်ဒံးဘၣ်အတၤသၣ်န့ၣ်မ့ၢ်မတၤတဂၤလဲၣ်, မ်အလဲၤတၢ်, ဒီးက့ၤက့ၤဆူအဟံၣ်တက့ၢ်. ကသံဘၣ်ဖုးလၢတၢ်ဒုးသုးအပူၤ, ဒီးပှၤဂၤကအီၣ်အတၤသၣ်န့ၣ်လီၤ."}
+{"ref": "Deuteronomy 20:7", "kind": "meaning", "severity": "medium", "note": "'betrothed to a woman' became 'reconciled a boy'; battle became road", "fix": "ဒီးပှၤလၢအအဲၣ်တီအမါ, ဒီးအတဟံးန့ၢ်ဘၣ်အီၤဘၣ်န့ၣ်မ့ၢ်မတၤတဂၤလဲၣ်, မ်အလဲၤတၢ်, ဒီးက့ၤက့ၤဆူအဟံၣ်တက့ၢ်. ကသံဘၣ်ဖုးလၢတၢ်ဒုးသုးအပူၤ, ဒီးပှၤဂၤကဟံးန့ၢ်အီၤလီၤ."}
+{"ref": "Deuteronomy 20:8", "kind": "loop", "severity": "medium", "note": "officers became witnesses; afraid became 'heart hot'; triple repeat of one word", "fix": "ဒီးပှၤကွဲးလံာ်တဖၣ်န့ၣ်ဘၣ်ကတိၤဒံးဒီးပှၤဂီၢ်မုၢ်ဒီးစံး, မ့ၢ်မတၤပျံၤတၢ်, ဒီးအသးလီၤဘှါတဂၤလဲၣ်. မ်အလဲၤတၢ်, ဒီးက့ၤက့ၤဆူအဟံၣ်တက့ၢ်. အဒီပုၢ်ဝဲၢ်အသးကလီၤဘှါဘၣ်ဖုးဒ်အဝဲဒၣ်အသးအသိးန့ၣ်လီၤ."}
+{"ref": "Deuteronomy 20:9", "kind": "meaning", "severity": "low", "note": "officers became witnesses; commanders 'gather' rather than placed at the head", "fix": "ဒီးပှၤကွဲးလံာ်တဖၣ်န့ၣ်ကတိၤတၢ်ဒီးပှၤဂီၢ်မုၢ်လၢာ်ဝံၤဒီး, တၢ်ကမၤအသးလၢအဘၣ်ပာ်သုးမုၢ်အပဒိၣ်တဖၣ်လၢပှၤဂီၢ်မုၢ်အခိၣ်လီၤ."}
+{"ref": "Deuteronomy 20:10", "kind": "meaning", "severity": "medium", "note": "'offer it peace' became 'testify to it'; city became country", "fix": "တုၤနလဲၤဘူးဒီးဝ့ၢ်တဖျၢၣ်လၢနကဒုးတၢ်ဒီးအီၤဒီး, နဘၣ်ကိးထီၣ်တၢ်ဃူတၢ်ဖိးဒီးအီၤလီၤ."}
+{"ref": "Deuteronomy 20:11", "kind": "meaning", "severity": "low", "note": "'accepts your peace and opens to you' garbled", "fix": "ဒီးတၢ်ကမၤအသးလၢအမ့ၢ်စံးဆၢနၤလၢတၢ်အဃူအဖိး, ဒီးအိးထီၣ်လၢနဂီၢ်ဒီး, တၢ်ကမၤအသးလၢပှၤဂီၢ်မုၢ်လၢတၢ်ထံၣ်န့ၢ်အီၤလၢအပူၤခဲလၢာ်န့ၣ်ကကဲထီၣ်ပှၤဟ့ၣ်သွဲလၢနၤ, ဒီးဘၣ်မၤနတၢ်လီၤ."}
+{"ref": "Deuteronomy 20:12", "kind": "meaning", "severity": "medium", "note": "'does not accept peace' became 'does not destroy you'; besiege became kill", "fix": "ဒီးမ့ၢ်တမၤဃူမၤဖိးဘၣ်ဒီးနၤ, ဒီးမ့ၢ်ဒုးသုးဒီးနၤဒီးနကကဝီၤဃာ်အီၤလီၤ."}
+{"ref": "Deuteronomy 20:14", "kind": "meaning", "severity": "medium", "note": "women became males; livestock became 'things done'", "fix": "မ့မ့ၢ်ပိာ်မုၣ်ပိာ်မၢၤ, ဒီးဖိဒံဖိသၣ်, ဒီးဆၣ်ဖိကီၢ်ဖိအဒၢ, ဒီးကယဲၢ်တၢ်အိၣ်လၢဝ့ၢ်ပူၤ, အတၢ်ဖိတၢ်တၢ်လံၤခဲလၢာ်န့ၣ်နကဟံးန့ၢ်ဘၣ်လၢနဂီၢ်ဒၣ်နဲ, ဒီးနကအီၣ်ဘၣ်နဒုၣ်နဒါအတၢ်ဖိတၢ်လံၤလၢယွၤနကစၢ်ဟ့ၣ်လီၤနၤလီၤ."}
+{"ref": "Deuteronomy 20:15", "kind": "meaning", "severity": "medium", "note": "'very far from you' lost; inheritance became 'great offering'", "fix": "ဒီးဒ်န့ၣ်အသိးနဘၣ်မၤကယဲၢ်ဝ့ၢ်လၢအအိၣ်ဖးယံၤဒီးနၤ, လၢအတမ့ၢ်ဘၣ်ပှၤကလုာ်တဖၣ်အံၤအဝ့ၢ်ဘၣ်လီၤ."}
+{"ref": "Deuteronomy 20:17", "kind": "name", "severity": "medium", "note": "'utterly destroy' became kill; Hittite, Amorite, Canaanite, Perizzite, Hivite, Jebusite all misspelled", "fix": "နဘၣ်မၤဟးဂီၤအီၤစီဖ့ကလ့ၤ, ပှၤဃ့ၤသးဖိ, ဒီးပှၤအမိၢ်ဖိ, ဒီးပှၤကနၤဧၣ်ဖိ, ဒီးပရးစၤဖိ, ပှၤဃံၤဝံဖိ, ဒီးပှၤယဘူၣ်ဖိ, ဒ်ယွၤနကစၢ်မၤလိာ်နၤအသိးန့ၣ်,"}
+{"ref": "Deuteronomy 20:18", "kind": "meaning", "severity": "medium", "note": "'lest they teach you' became 'lest they not know you'", "fix": "ဒ်သိးအသုတသိၣ်လိသုလၢသုကမၤထွဲအတၢ်သးဘၣ်အၢခဲလၢာ်အခံလၢအမၤအကစၢ်, ဒ်သိးသုသုတမၤကမၣ်ဘၣ်ယွၤသုကစၢ်တဂ့ၤလီၤ."}
+{"ref": "Deuteronomy 20:19", "kind": "meaning", "severity": "high", "note": "'must not destroy its trees' became 'must kill its feet'; eat/cut prohibitions inverted", "fix": "တုၤနဒုးတၢ်ဒီးဝ့ၢ်တဖျၢၣ်ဒ်သိးနကမၤန့ၢ်အီၤ, ဒီးကဝီၤဃာ်အီၤအါနံၤအါသီဒီး, ကူာ်ဟးဂီၤအသ့ၣ်လၢကွါတဂ့ၤ. အဂ့ၢ်ဒ်အံၤ, နတအီၣ်ဘၣ်အသူၣ်အသၣ်, ဒီးနတဘၣ်ကူာ်လီၤကွံာ်အီၤဘၣ်, အဂ့ၢ်ဒ်အံၤ, သ့ၣ်လၢပျီပူၤမ့ၢ်ပှၤကညီလၢနကမၤတံာ်အီၤန့ၣ်ဧါ"}
+{"ref": "Deuteronomy 20:20", "kind": "name", "severity": "high", "note": "tree became 'straight'; siege works became invented person 'Mr Pa' (စီၤပၤ)", "fix": "နကမၤဟးဂီၤ, ဒီးကူာ်လီၤကွံာ်ထဲသ့ၣ်လၢနသ့ၣ်ညါလၢအတမ့ၢ်ဘၣ်သ့ၣ်တၢ်အီၣ်ဘၣ်. ဒီးနကမၤနီၣ်မၤတံာ်တၢ်လၢဝ့ၢ်အဃၢၤ, လၢအဒုးတၢ်ဒီးနၤတုၤအဘၣ်တၢ်မၤနၢၤအီၤလီၤ."}
+{"done": "Deuteronomy 20", "verses": 20, "flagged": 16}
+{"ref": "Deuteronomy 21:1", "kind": "meaning", "severity": "medium", "note": "possess became 'cast away'; 'lying in the field' became 'in the land'", "fix": "ပှၤမ့ၢ်ထံၣ်န့ၢ်ပှၤဘၣ်တၢ်မၤသံအီၤတဂၤမံလီၤလၢတၢ်ပျီပူၤလၢထံဧိၤကီၢ်ဧိၤအပူၤလၢယွၤနကစၢ်ဟ့ၣ်လီၤနၤဒ်သိးနကမၤန့ၢ်အီၤ, ဒီးမ့ၢ်မတၤမတၤမၤသံအီၤန့ၣ်ပှၤတသ့ၣ်ညါဘၣ်ဒီး,"}
+{"ref": "Deuteronomy 21:2", "kind": "meaning", "severity": "medium", "note": "elders became kings (စီၤပၤ); judges became witnesses; 'measure the distance' garbled", "fix": "နပှၤသူၣ်က့သးပှၢ်, ဒီးနပှၤစံၣ်ညီၣ်ကွီၢ်ဘၣ်ဟဲထီၣ်, ဒီးဘၣ်ထိၣ်တၢ်ဆူဝ့ၢ်တဖၣ်အိၣ်ဝးတရံးပှၤလၢအဘၣ်တၢ်မၤသံအီၤတဂၤ,"}
+{"ref": "Deuteronomy 21:3", "kind": "meaning", "severity": "medium", "note": "elders became kings; nearest town 'puts him'; heifer garbled", "fix": "ဒီးတၢ်ကမၤအသးလၢဝ့ၢ်တဖျၢၣ်လၢအအိၣ်ဘူးကတၢၢ်ဒီးပှၤလၢအဘၣ်တၢ်မၤသံအီၤ, ဝ့ၢ်တဝ့ၢ်န့ၣ်အပှၤသူၣ်က့သးပှၢ်ဘၣ်ဟံးန့ၢ်ဂီၤဖံးမိၢ်လၢပှၤတမၤဘၣ်တၢ်ဒီးအီၤ, လၢအတထုးတၢ်လၢနီၣ်ယိးဘိအပူၤဘၣ်တဒု,"}
+{"ref": "Deuteronomy 21:4", "kind": "meaning", "severity": "medium", "note": "valley rendered as the chariot word; 'break its neck' became 'catch its head'", "fix": "ဒီးပှၤသူၣ်က့သးပှၢ်ဘၣ်ဆှၢလီၤဂီၤဖံးမိၢ်ဆူထံဖိကျိယွၤဝဲအလီၢ်လီၤဆၢၣ်လၢပှၤတထဲၣ်ဘၣ်အီၤဂ့ၤ, တဖှံတၢ်လၢအပူၤဘၣ်ဂ့ၤ, ဒီးဘၣ်ဒီၣ်တဲာ်ကွံာ်ဂီၤဖံးမိၢ်အကိာ်ဖဲန့ၣ်လၢကစၢၢ်ကဆူးအပူၤန့ၣ်လီၤ."}
+{"ref": "Deuteronomy 21:5", "kind": "meaning", "severity": "high", "note": "'to bless in the name of the LORD' became 'to do wrong in the LORD's word'; disputes became testimony", "fix": "ဒီးပှၤလုၢ်တၢ်အဒိၣ်, စီၤလ့ၤဝံအဖိခွါဘၣ်သုးဘူးအသးလီၤ. အဂ့ၢ်ဒ်အံၤ, ယွၤနကစၢ်ဃုထၢအဝဲသ့ၣ်တဖၣ်န့ၣ်ဒ်သိးအကမၤအတၢ်, ဒီးဆိၣ်ဂ့ၤတၢ်လၢယွၤအမံၤလီၤ. ဒီးဖဲဒၣ်အဝဲသ့ၣ်အထးခိၣ်ကယဲၢ်တၢ်ကွီၢ်ဒီးတၢ်တီၢ်ကဘၣ်တၢ်စံၣ်ညီၣ်လီၤ."}
+{"ref": "Deuteronomy 21:6", "kind": "meaning", "severity": "medium", "note": "elders became kings; heifer became 'hot fire head'", "fix": "ဒီးကယဲၢ်ပှၤသူၣ်က့သးပှၢ်လၢဝ့ၢ်အိၣ်ဘူးကတၢၢ်ဒီးပှၤလၢအဘၣ်တၢ်မၤသံအီၤခဲလၢာ်န့ၣ်ဘၣ်သ့ကွံာ်အစုလၢဂီၤဖံးမိၢ်အဖီခိၣ်လၢအဘၣ်တၢ်ဒီၣ်တဲာ်ကွံာ်အကိာ်လၢတၢ်ကဆူးအပူၤန့ၣ်လီၤ."}
+{"ref": "Deuteronomy 21:8", "kind": "meaning", "severity": "high", "note": "'pardon' and 'redeemed' garbled; 'do not allow innocent blood to remain' lost its negation", "fix": "ယွၤဧၢ, မၤပူၤဖျဲးတၢ်ဒီးအံၣ်စရ့လးနပှၤဂီၢ်မုၢ်လၢနပှ့ၤက့ၤအီၤန့ၣ်တက့ၢ်, ဒီးပာ်တၢ်သွံၣ်လၢအတၢ်ဒဲးဘးတအိၣ်ဘၣ်လၢနပှၤဂီၢ်မုၢ်အံၣ်စရ့လးအလိၤတဂ့ၤ. ဒီးတၢ်သွံၣ်န့ၣ်ကပူၤဖျဲးဒီးအီၤလီၤ."}
+{"ref": "Deuteronomy 21:10", "kind": "meaning", "severity": "medium", "note": "'go out to war' became 'gather'; 'hands them over' and 'take captives' garbled", "fix": "တုၤနလဲၤထီၣ်ဒုးသုးဒီးနဒုၣ်နဒါ, ဒီးယွၤနကစၢ်ဟ့ၣ်လီၤအီၤလၢနစုပူၤ, ဒီးနဖီၣ်န့ၢ်မၢကဲကုၢ်အီၤ,"}
+{"ref": "Deuteronomy 21:11", "kind": "meaning", "severity": "medium", "note": "captives became 'hot image people'; 'woman of striking beauty' missing", "fix": "ဒီးနထံၣ်ဘၣ်လၢပှၤကဲကုၢ်ဖိအကျါပိာ်မုၣ်တဂၤလၢအက့ၢ်အဂီၤဂ့ၤ, ဒီးတၢ်မိၣ်န့ၢ်ဘၣ်နသးလၢအီၤလၢနမါဒီး,"}
+{"ref": "Deuteronomy 21:12", "kind": "meaning", "severity": "low", "note": "'trim her nails' became 'catch her hand'", "fix": "နဘၣ်ဟဲစိာ်အီၤဆူနဟံၣ်ပူၤ, ဒီးအဝဲဒၣ်ဘၣ်လူၤအခိၣ်, ဒီးသွဲၣ်အစုမ့ၣ်,"}
+{"ref": "Deuteronomy 21:13", "kind": "meaning", "severity": "high", "note": "'mourn her father and mother' became 'kill her father'; month became year", "fix": "ဒီးဘၣ်ဘ့ၣ်ကွံာ်အတၢ်အကုၢ်အပှၤအကူအသိး, ဒီးအိၣ်လၢနဟံၣ်, ဒီးဟီၣ်လၢအမိၢ်အပၢ်အဃိတလါညါ, ဒီးလၢအလီၢ်ခံန့ၣ်နကလဲၤနုာ်ဘၣ်ဆူအအိၣ်, ဒီးကဲထီၣ်အဝၤ, ဒီးအဝဲဒၣ်ကကဲထီၣ်နမါလီၤ."}
+{"ref": "Deuteronomy 21:14", "kind": "loop", "severity": "high", "note": "same clause repeated four times; 'send her away free' and 'not sell her for money' lost", "fix": "ဒီးမ့ၢ်တဘၣ်ဘၣ်နသးလၢအီၤဘၣ်ဒီး, တၢ်ကမၤအသးလၢနဘၣ်ဟ့ၣ်အလဲၤတၢ်ဖဲဒၣ်အသးလီၤ. နတဘၣ်ဆါကွံာ်အီၤလၢစ့လ့ၤတက့ၤဘၣ်. နတဘၣ်ကဲဘၣ်အကစၢ်ဘၣ်. အဂ့ၢ်ဒ်အံၤ, နဆီၣ်လီၤတ့ၢ်အီၤလီၤ."}
+{"ref": "Deuteronomy 21:15", "kind": "meaning", "severity": "medium", "note": "loved and unloved became 'angry' and 'not angry'; firstborn from the unloved wife garbled", "fix": "ပှၤမ့ၢ်အိၣ်ဒီးအမါခံဂၤ, တဂၤဘၣ်တၢ်အဲၣ်အီၤ, ဒီးတဂၤဘၣ်တၢ်သးဟ့အီၤ, ဒီးမ့ၢ်ဆံးစၢ်န့ၢ်အဖိလၢအဂီၢ်, ပှၤလၢအဘၣ်တၢ်အဲၣ်အီၤ, ဒီးပှၤလၢအဘၣ်တၢ်သးဟ့အီၤခံဂၤလိာ်, ဒီးအဖိဝဲၢ်ကိမ့ၢ်ပိာ်မုၣ်လၢအဘၣ်တၢ်သးဟ့အီၤအဖိဒီး,"}
+{"ref": "Deuteronomy 21:16", "kind": "meaning", "severity": "medium", "note": "double portion and firstborn garbled; 'king' inserted", "fix": "တုၤအဒုးန့ၢ်သါအဖိခွါတဖၣ်လၢတၢ်လၢအအိၣ်ဒီးအီၤဒီး, တၢ်ကမၤအသးလၢအတဘၣ်ပာ်ပှၤလၢအဘၣ်တၢ်အဲၣ်အီၤတဂၤအဖိခွါလၢပှၤလၢအဘၣ်တၢ်သးဟ့အီၤတဂၤအဖိခွါအဖိဝဲၢ်ကိအမဲာ်ညါဘၣ်."}
+{"ref": "Deuteronomy 21:17", "kind": "name", "severity": "high", "note": "invented names 'Mr Ama' and 'Israel' inserted; double portion rendered 'two persons'", "fix": "မ့ၢ်အဟ့ၣ်လီၤအီၤအဂီၢ်ခံစးလၢကယဲၢ်အတၢ်အိၣ်ဒီးအီၤအကျါသတးဒီး, ဘၣ်အၢၣ်လီၤအီလီၤပှၤလၢအဘၣ်တၢ်သးဟ့အီၤတဂၤအဖိလၢအမ့ၢ်အဖိဝဲၢ်ကိလီၤ. အဂ့ၢ်ဒ်အံၤ, အဝဲန့ၣ်မ့ၢ်အဂံၢ်အဘါအခိၣ်, တၢ်စံၣ်ညီၣ်ဘၣ်ဃးဒီးဝဲၢ်ကိအလီၢ်န့ၣ်မ့ၢ်အဝဲဒၣ်န့ၣ်အတၢ်လီၤ."}
+{"ref": "Deuteronomy 21:18", "kind": "meaning", "severity": "medium", "note": "mother became father (repeated); 'does not obey' became 'does not know'", "fix": "ပှၤမ့ၢ်အိၣ်ဒီးအဖိခွါလၢအနၢ်က့ၣ်လၢအပူထီၣ်, ဒီးတဒိကနၣ်ဘၣ်အပၢ်အကလုၢ်မ့ၢ်ဂ့ၤ, အမိၢ်အကလုၢ်မ့ၢ်ဂ့ၤ, ဒီးတုၤအသိၣ်ဃီၣ်အီၤဒီး, တဒိကနၣ်ဘၣ်ဒီး,"}
+{"ref": "Deuteronomy 21:19", "kind": "meaning", "severity": "medium", "note": "mother became wife; 'seize him' became 'cast him away'; elders became kings", "fix": "အမိၢ်အပၢ်ဘၣ်ဟံးန့ၢ်အီၤ, ဒီးဟဲစိာ်အီၤဆူအဝ့ၢ်အပှၤသူၣ်က့သးပှၢ်အအိၣ်, ဒီးဆူအလီၢ်အပဲတရီလီၤ."}
+{"ref": "Deuteronomy 21:20", "kind": "meaning", "severity": "medium", "note": "elders became kings; glutton became 'hot image'", "fix": "ဒီးဘၣ်စံးဘၣ်အဝ့ၢ်အပှၤသူၣ်က့သးပှၢ်, ပဖိခွါတဂၤအံၤမ့ၢ်အနၢ်က့ၣ်ဒီးပူထီၣ်ဝဲလီၤ, တကနၣ်ဘၣ်ပကလုၢ်ဘၣ်, မ့ၢ်ပှၤအီၣ်လုၣ်ကိဒီးအီလုၣ်ကပာ်တၢ်လီၤ."}
+{"ref": "Deuteronomy 21:21", "kind": "meaning", "severity": "medium", "note": "'stone him' lost; fear became 'look at face'", "fix": "ဒီးပှၤဝ့ၢ်ဖိခဲလၢာ်န့ၣ်ဘၣ်ကွံာ်အီၤလၢလၢၢ်တုၤအသံလီၤ. ဒီးနဘၣ်ပာ်ကွံာ်တၢ်အၢလၢသုကျါ, ဒီးအံၣ်စရ့လးခဲလၢာ်ကနၢ်ဟူ, ဒီးပျံၤတၢ်လီၤ."}
+{"ref": "Deuteronomy 21:22", "kind": "meaning", "severity": "medium", "note": "'hang on a tree' became 'hang in the water'; crime deserving death garbled", "fix": "ဒီးပှၤမ့ၢ်မၤတၢ်ကမၣ်လၢအကြၢးသံ, ဒီးမ့ၢ်ဘၣ်တၢ်မၤသံအီၤဒီး, နမ့ၢ်ဘျးထီၣ်အီၤလၢသ့ၣ်လိၤဒီး,"}
+{"ref": "Deuteronomy 21:23", "kind": "meaning", "severity": "high", "note": "'must not leave the body hanging overnight' lost its negation; 'hanged is cursed by God' became 'killer is a promise'", "fix": "အစိၣ်တဘၣ်အိၣ်လၢသ့ၣ်လိၤသီတနၤကျၢၤဘၣ်. နဘၣ်ခူၣ်လီၤကွံာ်အီၤလၢမုၢ်တနံၤဃီန့ၣ်, အဂ့ၢ်ဒ်အံၤ, ပှၤလၢအလီၤစဲၤလၢသ့ၣ်လိၤန့ၣ်ဘၣ်တၢ်ဆိၣ်အၢလၢယွၤလီၤ, ဒ်သိးနကီၢ်လၢယွၤနကစၢ်ဟ့ၣ်လီၤနၤလၢတၢ်န့ၢ်သါအဂီၢ်အသုတဘၣ်တၢ်မၤဘၣ်အၢအီၤတဂ့ၤလီၤ."}
+{"done": "Deuteronomy 21", "verses": 23, "flagged": 21}
+{"ref": "Deuteronomy 22:1", "kind": "meaning", "severity": "medium", "note": "wandering became 'heart hot'; 'do not ignore' became 'do not bring out'", "fix": "နမ့ၢ်ထံၣ်ဘၣ်နဒီပုၢ်ဝဲၢ်အဂီၤဖံးမ့ၢ်ဂ့ၤ, အသိမ့ၢ်ဂ့ၤ, ဟးဖျိးတၢ်ဒီး, ပာ်သဒၢနသးဒီးအီၤတဂ့ၤ, နဘၣ်ဒုးက့ၤက့ၤအီၤဆူနဒီပုၢ်ဝဲၢ်အအိၣ်သပှၢ်တၢၢ်လီၤ."}
+{"ref": "Deuteronomy 22:3", "kind": "meaning", "severity": "high", "note": "donkey became 'head-nose'; lost thing became 'dead'; cloak garbled", "fix": "ဒ်န့ၣ်အသိး, နဘၣ်မၤဒီးအကသ့ၣ်ယီၤ, ဒီးဒ်န့ၣ်အသိးနဘၣ်မၤဒီးအကူအသိး, ဒီးဒ်န့ၣ်အသိးနဘၣ်မၤဒီးကယဲၢ်တၢ်ဟါမၢ်တမံၤလၢ်လၢ်လၢနဒီပုၢ်ဝဲၢ်အတၢ်ဟါမၢ်ဒီးနထံၣ်န့ၢ်အီၤခဲလၢာ်လီၤ. ပာ်သဒၢနသးတဂ့ၤ."}
+{"ref": "Deuteronomy 22:4", "kind": "meaning", "severity": "high", "note": "'help him raise them up' became 'do not set them up'; donkey and ox garbled", "fix": "နဒီပုၢ်ဝဲၢ်အကသ့ၣ်ယီၤမ့ၢ်ဂ့ၤ, အဂီၤဖံးမ့ၢ်ဂ့ၤ, နမ့ၢ်ထံၣ်အလီၤဃံၤလၢကျဲပူၤဒီးပာ်သဒၢနသးဒီးအီၤတဂ့ၤ. နဘၣ်မၤစၢၤအီၤသပှၢ်တၢၢ်, ဒ်သိးနကဝံၣ်ဆၢထၢၣ်အီၤလီၤ."}
+{"ref": "Deuteronomy 22:5", "kind": "meaning", "severity": "high", "note": "man/woman garment law garbled: both clauses about males; garment became neck", "fix": "ပိာ်မုၣ်တဘၣ်ကူတဘၣ်သိးတၢ်လၢအဘၣ်ဃးဒီးပိာ်ခွါဘၣ်, ဒီးပိာ်ခွါတဘၣ်ကူတဘၣ်သိးပိာ်မုၣ်အဆ့ဘၣ်. အဂ့ၢ်ဒ်အံၤ, ကယဲၢ်ပှၤလၢအမၤတၢ်တဖၣ်န့ၣ်မ့ၢ်ယွၤနကစၢ်အတၢ်သးဘၣ်အၢလီၤ."}
+{"ref": "Deuteronomy 22:6", "kind": "meaning", "severity": "high", "note": "bird's nest became 'cow head'; mother became wife; law unintelligible", "fix": "နမ့ၢ်ဘၣ်သဃိာ်လၢကျဲပူၤဒီးထိၣ်အသွံလၢသ့ၣ်ခံမ့ၢ်ဂ့ၤ, လၢဟီၣ်ခိၣ်အလိၤမ့ၢ်ဂ့ၤ, ထိၣ်ဖိအိၣ်မ့ၢ်ဂ့ၤ, ထိၣ်ဒံၣ်အိၣ်မ့ၢ်ဂ့ၤ, ဒီးအမိၢ်ဟုလၢထိၣ်ဖီအဖီခိၣ်ဂ့ၤ, လၢထိၣ်ဒံၣ်အဖီၣ်ဂ့ၤန့ၣ်ဒီး, နတဘၣ်ဟံးန့ၢ်အမိၢ်ဒီးအဖိဘၣ်."}
+{"ref": "Deuteronomy 22:7", "kind": "meaning", "severity": "high", "note": "'let the mother go, take the young' became 'bring your father and your sons'", "fix": "နဘၣ်ပျၢ်အမိၢ်သပှၢ်တၢၢ်, ဒီးဟံးန့ၢ်အဖိလၢနဂီၢ်, ဒ်သိးတၢ်ကဂ့ၤထီၣ်လၢနဂီၢ်, ဒီးဒ်သိးနကထုးထီထီၣ်နမုၢ်နံၤလီၤ."}
+{"ref": "Deuteronomy 22:8", "kind": "meaning", "severity": "medium", "note": "'railing around your roof' garbled; 'if someone falls' garbled", "fix": "တုၤနမၤဟံၣ်သီတဖျၢၣ်ဒီး, နဘၣ်မၤနဟံၣ်ခိၣ်အခိၣ်ဒူ, ဒ်သိးပှၤမ့ၢ်လီၤတဲာ်ဖဲန့ၣ်ဒီး, နသုတဒုးဘၣ်တၢ်သွံၣ်လၢနဟံၣ်တဂ့ၤလီၤ."}
+{"ref": "Deuteronomy 22:9", "kind": "meaning", "severity": "medium", "note": "two kinds of seed became 'two persons'; vineyard became 'wine water'", "fix": "နတဘၣ်ဖှံနစပံးအလီၢ်လၢတၢ်ချံခံကလုာ်ဘၣ်, တၢ်ချံလၢနဖှံအီၤအတၤသၣ်, ဒီးနစပံးအလီၢ်အတၤသၣ်န့ၣ်ကကဲထီၣ်ဘၣ်ဖုးတၢ်ပာ်စီဆှံအီၤလီၤ."}
+{"ref": "Deuteronomy 22:10", "kind": "meaning", "severity": "high", "note": "'do not plow with ox and donkey' became chariot word and 'strike'; unintelligible", "fix": "နတဘၣ်ကွးထဲၣ်လၢဂီၤဖံးဒီးကသ့ၣ်ယီၤတပူၤဃီဘၣ်."}
+{"ref": "Deuteronomy 22:11", "kind": "meaning", "severity": "medium", "note": "wool and linen garbled", "fix": "နတဘၣ်ကူတဘၣ်သိးတၢ်အကူအသိးမၤဝဲလၢလုၣ်အါမံၤ, လၢသးကလးဒီးခီမၤတပူၤဃီဘၣ်."}
+{"ref": "Deuteronomy 22:12", "kind": "meaning", "severity": "high", "note": "'make tassels on four corners' became 'make your heart hot at image'", "fix": "နဘၣ်မၤယၣ်အနွံလၢနယၣ်လၢနလုးနသးလၢအီၤလွံၢ်ခီလီၤ."}
+{"ref": "Deuteronomy 22:13", "kind": "meaning", "severity": "medium", "note": "'comes to hate her' garbled", "fix": "ပှၤမ့ၢ်ဟံးန့ၢ်အမါ, ဒီးလဲၤနုာ်ဆူအအိၣ်, ဒီးသးဟ့အီၤ,"}
+{"ref": "Deuteronomy 22:14", "kind": "meaning", "severity": "high", "note": "false charge of harlotry became 'he is a killer'; virginity became 'killed the boy'", "fix": "ဒီးပာ်တၢ်မဲာ်ဆှးလၢအလိၤ, ဒီးဒုးအိၣ်ထီၣ်အမံၤအၢဒီး, စံး, ယဟံးန့ၢ်ပိာ်မုၣ်အံၤ, ဒီးတုၤယလဲၤနုာ်ဆူအအိၣ်ဒီး, ယထံၣ်န့ၢ်လၢအတမ့ၢ်ဘၣ်ပှၤမုၣ်လိၣ်ဘိဘၣ်ဒီး,"}
+{"ref": "Deuteronomy 22:15", "kind": "meaning", "severity": "medium", "note": "mother became father; evidence of virginity became 'boy's strength'", "fix": "ပိာ်မုၣ်အမိၢ်အပၢ်န့ၣ်ဘၣ်ဟံးန့ၢ်, ဒီးဟဲစိာ်တၢ်ဘၣ်ဃးဒီးပိာ်မုၣ်န့ၣ်အပှၤမုၣ်လိၣ်ဘိအလီၢ်ဆူဝ့ၢ်န့ၣ်အပှၤသူၣ်က့သးပှၢ်အအိၣ်လၢပဲတရီအပူၤန့ၣ်,"}
+{"ref": "Deuteronomy 22:16", "kind": "meaning", "severity": "low", "note": "'he hated her' garbled", "fix": "ဒီးပိာ်မုၣ်အပၢ်ဘၣ်စံးဘၣ်ပှၤသူၣ်က့သးပှၢ်တဖၣ်, ယဟ့ၣ်လီၤယဖိမုၣ်လၢပှၤတဂၤအံၤအမါ, ဒီးသးဟ့အီၤလီၤ."}
+{"ref": "Deuteronomy 22:17", "kind": "meaning", "severity": "high", "note": "bride became 'son's son'; evidence of virginity lost; elders became fathers", "fix": "ဒီးကွၢ်ကွၢ်, ပာ်တၢ်မဲာ်ဆှးလၢအလိၤဒီးစံး, ယထံၣ်န့ၢ်လၢနဖိမုၣ်တမ့ၢ်ဘၣ်ပှၤမုၣ်လိၣ်ဘိဘၣ်န့ၣ်လီၤ. ဘၣ်ဆၣ်ဒီးအဝဲတဖၣ်အံၤမ့ၢ်တၢ်ဘၣ်ဃးဒီးယဖိမုၣ်အပှၤမုၣ်လိၣ်ဘိအလီၢ်လီၤ. ဒီးဘၣ်ဒါလီၤယၣ်တဘ့ၣ်န့ၣ်လၢဝ့ၢ်အပှၤသူၣ်က့သးပှၢ်အမဲာ်ညါလီၤ."}
+{"ref": "Deuteronomy 22:18", "kind": "meaning", "severity": "medium", "note": "elders became kings; discipline became destroy", "fix": "ဒီးဝ့ၢ်အပှၤသူၣ်က့သးပှၢ်န့ၣ်ဘၣ်ဟံးန့ၢ်ပှၤပိာ်ခွါဒီးသိၣ်ဃီၣ်အီၤလီၤ."}
+{"ref": "Deuteronomy 22:19", "kind": "name", "severity": "high", "note": "shekels became invented 'Mr Shekel'; hundred became 'ten ten'; 'must not dismiss her' became 'must not kill her'", "fix": "ဒီးဘၣ်ဒုးလိးအီၤလၢစ့တကယၤ, ဒီးဟ့ၣ်လီၤဝဲလၢပိာ်မုၣ်အပၢ်လီၤ. အဂ့ၢ်ဒ်အံၤ, ဒုးအိၣ်ထီၣ်ပှၤမုၣ်လိၣ်ဘိလၢအံၣ်စရ့လးအကျါတဂၤအမံၤအၢလီၤ. ဒီးကအိၣ်ကဆိးဒီးအမါ, တစိၤဒၣ်အီၤန့ၣ်တဘၣ်ပာ်မၢ်အီၤဘၣ်."}
+{"ref": "Deuteronomy 22:20", "kind": "meaning", "severity": "medium", "note": "girl became boy; evidence became testimony", "fix": "မ့မ့ၢ်တၢ်တမံၤန့ၣ်မ့မ့ၢ်အမ့ၢ်အတီ, တၢ်ဘၣ်ဃးဒီးအပှၤမုၣ်လိၣ်ဘိအလီၢ်န့ၣ်မ့ၢ်တအိၣ်ဘၣ်လၢပိာ်မုၣ်အဂီၢ်ဘၣ်ဒီး,"}
+{"ref": "Deuteronomy 22:21", "kind": "meaning", "severity": "medium", "note": "girl became boy; stoning garbled; fornication lost", "fix": "ကဘၣ်ဟဲစိာ်ပိာ်မုၣ်ဆူအပၢ်အဟံၣ်အကျဲစၢၤ, ဒီးပှၤဝ့ၢ်ဖိန့ၣ်ဘၣ်ကွံာ်အီၤလၢၢ်တုၤအသံလီၤ. အဂ့ၢ်ဒ်အံၤ, မၤတၢ်အၢလၢအံၣ်စရ့လးအကျါလၢအမၤကမၣ်မုၣ်ကမၣ်ခွါလၢအပၢ်အဟံၣ်ပူၤလီၤ. ဒီးနဘၣ်ပာ်ကွံာ်တၢ်အၢလၢသုကျါလီၤ."}
+{"ref": "Deuteronomy 22:22", "kind": "meaning", "severity": "medium", "note": "married woman missing; 'both must die' garbled", "fix": "ပှၤမ့ၢ်ထံၣ်န့ၢ်ပှၤတဂၤဂၤမံဃုာ်ဒီးပိာ်မုၣ်လၢအအိၣ်ဒီးအဝၤဒီး, ကဘၣ်တၢ်မၤသံအီၤခံဂၤလိာ်လီၤ. ပိာ်ခွါလၢအမံဃုာ်ဒီးပိာ်မုၣ်, ဒီးပိာ်မုၣ်န့ၣ်လီၤ. ဒီးနဘၣ်ပာ်ကွံာ်တၢ်အၢလၢအံၣ်စရ့လးအပူၤလီၤ."}
+{"ref": "Deuteronomy 22:23", "kind": "loop", "severity": "high", "note": "phrase repeated; virgin betrothed to a man lost", "fix": "ဒီးပိာ်မုၣ်တဂၤ, ပှၤမုၣ်လိၣ်ဘိမ့ၢ်အဲၣ်တီဒီးအဝၤဒီး, ပှၤမ့ၢ်ထံၣ်န့ၢ်အီၤလၢဝ့ၢ်ပူၤ, ဒီးမံဃုာ်ဒီးအီၤဒီး,"}
+{"ref": "Deuteronomy 22:24", "kind": "meaning", "severity": "medium", "note": "neighbor's wife became father's wife", "fix": "သုဘၣ်ဟဲစိာ်အီၤခံဂၤလိာ်ဆူဝ့ၢ်အပဲတရီ, ဒီးသုဘၣ်ကွံာ်အီၤလၢလၢၢ်တုၤအသံလီၤ. ပိာ်မုၣ်တဂၤန့ၣ်အိၣ်ဝဲလၢဝ့ၢ်ပူၤ, ဒီးတကိးပသူထီၣ်ဘၣ်အဃိ, ဒီးပိာ်ခွါလၢအဆီၣ်လီၤပှၤလၢအဃၢၤအမါအဃိလီၤ. ဒီးသုဘၣ်မၤဟါမၢ်တၢ်အၢလၢသုကျါလီၤ."}
+{"ref": "Deuteronomy 22:25", "kind": "meaning", "severity": "medium", "note": "young woman became boy; betrothed lost", "fix": "မ့မ့ၢ်ပှၤမ့ၢ်ထံၣ်န့ၢ်ပိာ်မုၣ်လၢအဘၣ်တၢ်အဲၣ်တီတဂၤလၢပှၢ်လၢ်ကျါ, ဒီးမ့ၢ်ဖိးန့ၢ်ဆူၣ်, ဒီးမံဃုာ်ဒီးအီၤဒီး, ကဘၣ်သံထဲပိာ်ခွါလၢအမံဃုာ်ဒီးပိာ်မုၣ်တဂၤဧိၤလီၤ."}
+{"ref": "Deuteronomy 22:26", "kind": "meaning", "severity": "medium", "note": "young woman became boy; comparison garbled", "fix": "မ့မ့ၢ်ပိာ်မုၣ်တဂၤန့ၣ်နတဘၣ်မၤအီၤလၢတၢ်နီတမံၤဘၣ်. တၢ်ဒဲးဘးဘၣ်ဃးဒီးတၢ်သံန့ၣ်တအိၣ်လၢပိာ်မုၣ်အလိၤဘၣ်. အဂ့ၢ်ဒ်အံၤ, ဒ်ပှၤဂဲၤဆၢထၢၣ်ထီဒါဘၣ်ပှၤလၢအဃၢၤ, ဒီးမၤသံအီၤအသိးန့ၣ်, တၢ်တမံၤအံၤမ့ၢ်ဒ်န့ၣ်သိးလီၤ."}
+{"ref": "Deuteronomy 22:27", "kind": "name", "severity": "high", "note": "young woman became invented 'Mr Dama'; cried out became 'hot image'", "fix": "အဂ့ၢ်ဒ်အံၤ, ပိာ်ခွါထံၣ်န့ၢ်ပိာ်မုၣ်လၢပှၢ်လၢ်ကျါ, ပိာ်မုၣ်လၢအဘၣ်တၢ်အဲၣ်တီတဂၤကိးပသူထီၣ်, ဒီးပှၤအုၣ်က့ၤခီၣ်က့ၤအီၤတအိၣ်ဘၣ်လီၤ."}
+{"ref": "Deuteronomy 22:28", "kind": "meaning", "severity": "medium", "note": "'not betrothed' garbled; 'is caught' became 'look at face'", "fix": "ပှၤမ့ၢ်ထံၣ်န့ၢ်ပိာ်မုၣ်လၢအမ့ၢ်ပှၤမုၣ်လိၣ်ဘိလၢအတဘၣ်တၢ်အဲၣ်တီဘၣ်, ဒီးဖိးန့ၢ်ဆူၣ်, ဒီးမံဃုာ်ဒီးအီၤ, ဒီးပှၤထံၣ်န့ၢ်အီၤဒီး,"}
+{"ref": "Deuteronomy 22:29", "kind": "meaning", "severity": "medium", "note": "shekels of silver lost; 'must marry her' became 'bring her'; 'for the rest of his life' became 'today'", "fix": "ပှၤလၢအမံဃုာ်ဒီးပိာ်မုၣ်န့ၣ်, ဘၣ်ဟ့ၣ်ပိာ်မုၣ်အပၢ်လၢစ့ယဲၢ်ဆံ, ဒီးကကဲထီၣ်ဝဲလၢအမါလီၤ. မ့ၢ်လၢအဆီၣ်လီၤအီၤအဂ့ၢ်လီၤ. တဘၣ်ပာ်မၢ်ဘၣ်အီၤတစိၤဒၣ်အီၤဘၣ်."}
+{"done": "Deuteronomy 22", "verses": 29, "flagged": 28}
+{"ref": "Deuteronomy 23:1", "kind": "meaning", "severity": "high", "note": "'shall not take his father's wife' became 'shall not do like his father's wife'; nakedness clause garbled; no aligned Mason verse, fix left for a hand translation"}
+{"ref": "Deuteronomy 23:2", "kind": "meaning", "severity": "high", "note": "emasculated became 'hot image' people; assembly became house", "fix": "ပှၤလၢအဒံၣ်ဘၣ်တၢ်မၤတံာ်မ့ၢ်ဂ့ၤ, ပှၤလၢအတၢ်ဘၣ်ဒီၣ်တဲာ်ကွံာ်မ့ၢ်ဂ့ၤ, တဘၣ်လဲၤနုာ်ဘၣ်ဆူယွၤအတၢ်အိၣ်ဖှိၣ်ဘၣ်."}
+{"ref": "Deuteronomy 23:3", "kind": "meaning", "severity": "medium", "note": "tenth generation became 'second persons'; assembly became house", "fix": "ပှၤဒၢဘၢဖိတဘၣ်လဲၤနုာ်ဘၣ်ဆူယွၤအတၢ်အိၣ်ဖှိၣ်အပူၤဘၣ်. တုၤလီၤလၢအစိၤဆံဆဲၣ်စိၤတစိၤတလဲၤနုာ်ဘၣ်ဆူယွၤအတၢ်အိၣ်ဖှိၣ်ဘၣ်."}
+{"ref": "Deuteronomy 23:4", "kind": "name", "severity": "medium", "note": "Ammonite and Moabite misspelled; assembly became 'word'; tenth generation lost", "fix": "ပှၤဧၣ်မိၣ်ဖိမ့ၢ်ဂ့ၤ, ပှၤမိၤအးဖိမ့ၢ်ဂ့ၤ, တဘၣ်လဲၤနုာ်ဆူယွၤအတၢ်အိၣ်ဖှိၣ်ဘၣ်. တုၤလီၤလၢအစိၤဆံဆဲၣ်စိၤတစိၤတဘၣ်လဲၤနုာ်ဘၣ်ဆူယွၤအတၢ်အိၣ်ဖှိၣ်လီၤစိၤလီၤထီဘၣ်."}
+{"ref": "Deuteronomy 23:5", "kind": "name", "severity": "high", "note": "Egypt became Israel; Balaam son of Beor, Pethor, Aram Naharaim garbled; curse became kill", "fix": "အဂ့ၢ်ဒ်အံၤ, လၢသုဟးထီၣ်လၢအဲၤကူပတူးန့ၣ်အဝဲသ့ၣ်တဟဲသဂၢၢ်သုဒီးတၢ်အီၣ်လၢကျဲပူၤဘၣ်, ဒီးငါစီၤဘဧိၢ်အဖိခွါစီၤဘံးလၣ်, ပှၤပသူၢ်ဖိလၢကီၢ်မ့းစပတၤမံအပူၤတဂၤ, လၢစ့ဒ်သိးအကဆိၣ်အၢနၤလီၤ."}
+{"ref": "Deuteronomy 23:6", "kind": "extra", "severity": "medium", "note": "inserted 'Balaam said'; blessing became testimony", "fix": "ဘၣ်ဆၣ်ဒီးယွၤနကစၢ်တကနၣ်ဘၣ်စီၤဘံးလၣ်အကလုၢ်ဘၣ်. မ့မ့ၢ်ယွၤနကစၢ်မၢတၢ်ဆိၣ်အၢန့ၣ်ကဲထီၣ်တၢ်ဆိၣ်ဂ့ၤလၢနဂီၢ်လီၤ. အဂ့ၢ်ဒ်အံၤ, ယွၤနကစၢ်အဲၣ်နၤလီၤ."}
+{"ref": "Deuteronomy 23:7", "kind": "meaning", "severity": "high", "note": "'must not seek their peace' became 'must make their hearts good'", "fix": "နတဘၣ်ဃုအတၢ်ဃူတၢ်ဖိးဂ့ၤ, အတၢ်ဂ့ၤတၢ်ဘၣ်ဂ့ၤ, တစိၤဒၣ်နၤလီၤထူလီၤယိာ်ဘၣ်လီၤ."}
+{"ref": "Deuteronomy 23:8", "kind": "name", "severity": "high", "note": "Egyptian became Israelite; 'must not despise' lacks negation particle", "fix": "နတဘၣ်သးဟ့ပှၤအဒိၣ်ဖိဘၣ်. အဂ့ၢ်ဒ်အံၤ, မ့ၢ်နဒီပုၢ်ဝဲၢ်လီၤ. နတဘၣ်သးဟ့ပှၤအဲၤကူပတူးဖိဘၣ်. အဂ့ၢ်ဒ်အံၤ, နမ့ၢ်တ့ၢ်ပှၤတခီဘီမုၢ်ဖိလၢအကီၢ်ပူၤလီၤ."}
+{"ref": "Deuteronomy 23:9", "kind": "meaning", "severity": "medium", "note": "third generation became 'twenty twenty'; assembly became house", "fix": "အဖိအလံၤလၢအအိၣ်ဖျဲၣ်လၢအီၤသၢစိၤတစိၤန့ၣ်ကလဲၤနုာ်ဘၣ်ဝဲဆူယွၤအတၢ်အိၣ်ဖှိၣ်အပူၤလီၤ."}
+{"ref": "Deuteronomy 23:10", "kind": "meaning", "severity": "medium", "note": "'go out to war' became 'return'", "fix": "တုၤပှၤသုးမုၢ်လဲၤထီဒါနဒုၣ်နဒါဒီး, ပလီၢ်နသးလၢကယဲၢ်တၢ်အၢတၢ်သီတက့ၢ်."}
+{"ref": "Deuteronomy 23:11", "kind": "meaning", "severity": "high", "note": "'go outside the camp' became 'go into the land'; camp rendered land throughout", "fix": "ပှၤမ့ၢ်အိၣ်လၢသုကျါလၢအတကဆှီဘၣ်လၢတၢ်တကဆှီလၢအဘၣ်အီၤလၢမုၢ်နၤအဃိတဂၤဂၤဒီး, ကဘၣ်ဟးထီၣ်ဆူပှၤသူၣ်ဒဲအလီၢ်လၢခိလီၤ. တဘၣ်ဟဲနုာ်ဆူပှၤသူၣ်ဒဲအလီၢ်ပူၤဘၣ်."}
+{"ref": "Deuteronomy 23:12", "kind": "meaning", "severity": "medium", "note": "'when the sun sets' became 'when the sun rises'; camp became land", "fix": "ဒီးတၢ်ကမၤအသးလၢတုၤမုၢ်ဟါလီၤဒီး, ဘၣ်လုၣ်ထံ, ဒီးတုၤမုၢ်လီၤနုာ်ဒီး, ကဟဲက့ၤနုာ်ဆူပှၤသူၣ်ဒဲအလီၢ်ပူၤလီၤ."}
+{"ref": "Deuteronomy 23:13", "kind": "meaning", "severity": "medium", "note": "'outside the camp' became 'in the house'", "fix": "နဘၣ်အိၣ်ဒီးအလီၢ်လၢပှၤသူၣ်ဒဲအလီၢ်လၢခိ, ဒီးနဘၣ်လဲၤထီၣ်ဆူခိဖဲန့ၣ်လီၤ."}
+{"ref": "Deuteronomy 23:14", "kind": "meaning", "severity": "medium", "note": "staff on belt, dig and cover garbled", "fix": "ဒီးနဘၣ်အိၣ်ဒီးတပူာ်လၢနစုကဝဲၤအကျါ, ဒီးတုၤနလဲၤဆူခိဒီး, တၢ်ကမၤအသးလၢနဘၣ်ခူၣ်လီၤတၢ်လၢအီၤ, ဒီးနဘၣ်ဃၣ်နသးဒီးမၤဘၢကွံာ်တၢ်လၢအဟဲလီၤလၢနၤလီၤ."}
+{"ref": "Deuteronomy 23:15", "kind": "meaning", "severity": "high", "note": "'walks in your camp' became 'returns behind you'; 'not see anything indecent' became 'not know good'", "fix": "အဂ့ၢ်ဒ်အံၤ, ယွၤနကစၢ်လဲၤတၢ်လၢနသူၣ်ဒဲအလီၢ်ပူၤဒ်သိးအကမၤပူၤဖျဲးနၤ, ဒီးဒ်သိးအကဟ့ၣ်လီၤကွံာ်နဒုၣ်နဒါလၢအမဲာ်ညါလီၤ. ဒီးနသူၣ်ဒဲအလီၢ်ဘၣ်အိၣ်စီဆှံ, ဒ်သိးအသုတထံၣ်တၢ်တကဆှီဘၣ်လၢနပူၤ, ဒီးဃၣ်ဒူၣ်ချၢအသးလၢနၤတဂ့ၤလီၤ."}
+{"ref": "Deuteronomy 23:16", "kind": "meaning", "severity": "medium", "note": "escaped slave became 'nothing'; master became father", "fix": "ပှၤကုၢ်ဖိလၢအဃ့ၢ်ပူၤဖျဲးဒီးအကစၢ်ဆူနအိၣ်တဂၤဂၤန့ၣ်နတဘၣ်ဟ့ၣ်လီၤကွံာ်အီၤလၢအကစၢ်ဘၣ်."}
+{"ref": "Deuteronomy 23:17", "kind": "meaning", "severity": "high", "note": "'must not oppress them' lacks negation, reads 'must destroy them'", "fix": "ကအိၣ်ကဆိးဒီးနၤလၢသုကျါ, လၢအလီၢ်ပူၤဖဲအကဃုထၢလၢသုပဲတရီအပူၤတပူၤပူၤ, ဖဲဒၣ်အဂ့ၤလၢအမဲာ်ညါတပူၤလီၤ. နတဘၣ်မၤနးမၤဖှီၣ်အီၤဘၣ်."}
+{"ref": "Deuteronomy 23:18", "kind": "meaning", "severity": "high", "note": "prostitute became killer", "fix": "ပှၤဃဲသဲမုၣ်တဘၣ်အိၣ်လၢပှၤအံၣ်စရ့လးအဖိမုၣ်အကျါဘၣ်, ဒီးပှၤအဲၣ်ပကၢၤဖိတဘၣ်အိၣ်လၢပှၤအံၣ်စရ့လးအဖိခွါအကျါဘၣ်."}
+{"ref": "Deuteronomy 23:19", "kind": "meaning", "severity": "high", "note": "prostitute's price and dog's wages garbled; 'abomination to the LORD' became 'the LORD does wrong'", "fix": "ပှၤဃဲသဲမုၣ်အဘူးအလဲမ့ၢ်ဂ့ၤ, ထွံၣ်အပှ့ၤမ့ၢ်ဂ့ၤ, နတဘၣ်ဟဲစိာ်အီၤဆူယွၤနကစၢ်အဟံၣ်ပူၤလၢနတၢ်မၤဘူၣ်ဘၣ်ဃးဒီးဆိၣ်တၢ်တမံၤမံၤအဂီၢ်ဘၣ်. အဂ့ၢ်ဒ်အံၤ, အဝဲန့ၣ်ခံမံၤလိာ်မ့ၢ်တၢ်သးဘၣ်အၢလၢယွၤအမဲာ်ညါလီၤ."}
+{"ref": "Deuteronomy 23:20", "kind": "meaning", "severity": "medium", "note": "interest became spoil; silver became oil", "fix": "စ့အအ့ၣ်မ့ၢ်ဂ့ၤ, တၢ်အီၣ်အအ့ၣ်မ့ၢ်ဂ့ၤ, ဖဲဒၣ်တၢ်တမံၤမံၤလၢပှၤဒုးလိၢ်လၢအအ့ၣ်အဂီၢ်န့ၣ်နတဘၣ်ဒုးလိၢ်တၢ်လၢနဒီပုၢ်ဝဲၢ်လၢတၢ်အ့ၣ်အဂီၢ်ဘၣ်."}
+{"ref": "Deuteronomy 23:21", "kind": "meaning", "severity": "high", "note": "foreigner clause lost so the permission vanishes; bless became testify", "fix": "နကဒုးလိၢ်တၢ်လၢပှၤတခီဘီမုၢ်ဖိလၢတၢ်အ့ၣ်အဂီၢ်လီၤ. မ့မ့ၢ်နဒီပုၢ်ဝဲၢ်န့ၣ်နတဘၣ်ဒုးလိၢ်တၢ်လၢအီၤလၢတၢ်အ့ၣ်အဂီၢ်ဘၣ်, ဒ်သိးယွၤနကစၢ်ကဆိၣ်ဂ့ၤနၤလၢကယဲၢ်တၢ်လၢနပာ်နစုလၢအလိၤလၢကီၢ်ပူၤဖဲနလဲၤမၤန့ၢ်အီၤအဂ့ၢ်လီၤ."}
+{"ref": "Deuteronomy 23:22", "kind": "meaning", "severity": "medium", "note": "vow became 'be like the LORD'; 'demand it' became 'look at your heart'", "fix": "တုၤနဆိၣ်တၢ်ဆိၣ်လၢနကမၤဘူၣ်တၢ်လၢယွၤနကစၢ်ဒီး, သုးနံၤသုးသီလၢနကဟ့ၣ်အီၤတဂ့ၤ. အဂ့ၢ်ဒ်အံၤ, ယွၤနကစၢ်ကဃုဝဲလၢနၤသပှၢ်တၢၢ်, ဒီးကကဲထီၣ်တၢ်ဒဲးဘးလၢနလိၤလီၤ."}
+{"ref": "Deuteronomy 23:23", "kind": "loop", "severity": "medium", "note": "one clause repeated three times; vow lost", "fix": "မ့မ့ၢ်နမ့ၢ်ကီၤနသးဒ်သိးနသုတဆိၣ်တၢ်လၢနကမၤဘူၣ်တၢ်တဂ့ၤဒီး, တၢ်ဒဲးဘးတအိၣ်ဘၣ်လၢနလိၤဘၣ်."}
+{"ref": "Deuteronomy 23:24", "kind": "meaning", "severity": "medium", "note": "mouth rendered neck; voluntary offering became testimony", "fix": "တၢ်လၢအထီၣ်ဖျဲးလၢနထးခိၣ်န့ၣ်တိၢ်န့ၢ်, ဒီးမၤတက့ၢ်. တၢ်လၢနကမၤဘူၣ်ဒၣ်တၢ်န့ၣ်, ဒ်နဆိၣ်တၢ်လၢယွၤနကစၢ်အမဲာ်ညါလၢနကတိၤတၢ်လၢနထးခိၣ်အသိးန့ၣ်, မၤတက့ၢ်."}
+{"ref": "Deuteronomy 23:25", "kind": "meaning", "severity": "medium", "note": "neighbor garbled; container became neck", "fix": "တုၤနလဲၤနုာ်ဆူပှၤလၢနဃၢၤအစပံးအလီၢ်အပူၤဒီး, နကအီၣ်ဘၣ်စပံးသၣ်ဖဲဒၣ်နသးတုၤနဘျဲးအီၣ်လီၤ. ဘၣ်ဆၣ်ဒီးနတဘၣ်ဒၢနုာ်တၤသၣ်လၢတၢ်အပူၤဘၣ်."}
+{"ref": "Deuteronomy 23:26", "kind": "meaning", "severity": "medium", "note": "standing grain became head; sickle lost", "fix": "တုၤနလဲၤလၢပှၤလၢနဃၢၤအဘုအိၣ်ဆၢထၢၣ်အကျါဒီး, နကဒဲးဘၣ်အစဲၤလၢနစုလီၤ. မ့မ့ၢ်နထါဂဲာ်န့ၣ်နတဘၣ်ဝၢ်အီၤဆူပှၤလၢနဃၢၤအဘုအိၣ်ဆၢထၢၣ်ဘၣ်လီၤ."}
+{"done": "Deuteronomy 23", "verses": 26, "flagged": 26}
+{"ref": "Deuteronomy 24:1", "kind": "meaning", "severity": "high", "note": "certificate of divorce became 'a killing'; 'something indecent' garbled", "fix": "တုၤပှၤဟံးန့ၢ်အမါ, ဒီးအိၣ်ဃုာ်ဒီးအီၤဒီး, မ့ၢ်တဘၣ်ဘျုးဘၣ်ဖှိၣ်လၢအမဲာ်ညါလၢတၢ်ဘၣ်အၢတမံၤမံၤလၢအထံၣ်န့ၢ်လၢအလိၤအဃိဒီး, ကကွဲးဒၣ်ဝဲလၢလံာ်လီၤဖှၣ်တဘ့ၣ်လၢအဂီၢ်, ဒီးဟ့ၣ်လီၤအီၤလၢအစုပူၤ, ဒီးမၢအဟးထီၣ်ကွံာ်လၢအဟံၣ်ပူၤန့ၣ်တက့ၢ်."}
+{"ref": "Deuteronomy 24:2", "kind": "meaning", "severity": "medium", "note": "'marry another man' became 'be like many people'", "fix": "ဒီးတုၤအဟးထီၣ်ကွံာ်လၢအဟံၣ်ပူၤဒီး, ကလဲၤဒၣ်ဝဲ, ဒီးကကဲထီၣ်ဘၣ်ပှၤပိာ်ခွါတဂၤဒၣ်အမါလီၤ."}
+{"ref": "Deuteronomy 24:3", "kind": "meaning", "severity": "medium", "note": "hates garbled; 'if the second man dies' garbled", "fix": "ဒီးပှၤလၢခံတဂၤမ့ၢ်သးဟ့အီၤ, ဒီးကွဲးန့ၢ်အီၤလၢလံာ်လီၤဖှၣ်, ဒီးဟ့ၣ်ဝဲလၢအစုပူၤ, ဒီးမၢအဟးထီၣ်ကွံာ်လၢအဟံၣ်ပူၤမ့ၢ်ဂ့ၤ, ပှၤလၢခံတဂၤလၢအန့ၢ်မါလၢအီၤမ့ၢ်သံမ့ၢ်ဂ့ၤ,"}
+{"ref": "Deuteronomy 24:4", "kind": "name", "severity": "high", "note": "first husband became Aaron, repeated three times; abomination clause lost", "fix": "အဝၤလၢအခီၣ်ထံးလၢအမၢအဟးထီၣ်ကွံာ်တဂၤန့ၣ်တန့ၢ်က့ၤမါလၢအီၤလၢအဘၣ်တၢ်မၤအီၤတကဆှီဘၣ်အလီၢ်ခံန့ၣ်ဘၣ်. အဂ့ၢ်ဒ်အံၤ, တၢ်န့ၣ်မ့ၢ်တၢ်သးဘၣ်အၢလၢယွၤအမဲာ်ညါလီၤ. ဒီးနတဘၣ်ဒုးမၤတၢ်ဒဲးဘးလၢထံဧိၤကီၢ်ဧိၤလၢယွၤနကစၢ်ဟ့ၣ်လီၤနၤလၢတၢ်န့ၢ်သါအဂီၢ်ဘၣ်."}
+{"ref": "Deuteronomy 24:5", "kind": "meaning", "severity": "high", "note": "'remain at home a year to bring joy to his wife' became 'must not stay home today, must not pity his wife'", "fix": "တုၤပှၤဟံးန့ၢ်အမါသီဒီး, တဘၣ်လဲၤဒုးသုး, ဒီးပှၤတဘၣ်ပာ်တၢ်လၢအလိၤနီတမံၤဘၣ်. ကအိၣ်ပူၤဖျဲးလၢအဟံၣ်ပူၤတနံၣ်ညါ, ဒီးကဒုးသးခုအမါလၢအဟံးန့ၢ်ဝဲလီၤ."}
+{"ref": "Deuteronomy 24:6", "kind": "meaning", "severity": "high", "note": "mill and grinding stone garbled; prohibition lacks negation; pledge word repeated", "fix": "ဆၢၣ်ဂူာ်မ့ၢ်ဂ့ၤ, ဆၢၣ်ဂူာ်လၢၢ်လၢအဖီခိၣ်တဖျၢၣ်မ့ၢ်ဂ့ၤ, ပှၤတဘၣ်ဟံးကီၤဘၣ်. အဂ့ၢ်ဒ်အံၤ, မ့ၢ်အဟံးကီၤပှၤကညီအသးသမူလီၤ."}
+{"ref": "Deuteronomy 24:7", "kind": "meaning", "severity": "medium", "note": "stealing a person garbled; sold became killed", "fix": "ပှၤမ့ၢ်ထံၣ်န့ၢ်ပှၤဟုၣ်န့ၢ်ပှၤလၢအဒီပုၢ်ဝဲၢ်ပှၤအံၣ်စရ့လးဖိအကျါ, ဒီးမၢကဲကုၢ်အီၤ, ဒီးဆါကွံာ်အီၤဒီး, ပှၤလၢအဟုၣ်တၢ်တဂၤန့ၣ်ကဘၣ်တၢ်မၤသံအီၤလီၤ. နဘၣ်ပာ်ကွံာ်တၢ်အၢလၢသုကျါလီၤ."}
+{"ref": "Deuteronomy 24:8", "kind": "missing", "severity": "medium", "note": "leprosy missing; 'be very careful' garbled", "fix": "လၢတၢ်ဆါအၢအကတီၢ်န့ၣ်, ပလီၢ်နသးလၢနကတိၢ်န့ၢ်တၢ်လီၤတံၢ်လီၤဆဲး, ဒီးမၤဒ်ကယဲၢ်တၢ်လၢပှၤလုၢ်တၢ်အဒိၣ်, ဒီးပှၤလ့ၤဝံဖိကသိၣ်လိသုအသိးန့ၣ်တက့ၢ်. ဒ်ယမၤလိာ်အီၤအသိးန့ၣ်, သုဘၣ်ပလီၢ်သုသးလၢသုကမၤလီၤ."}
+{"ref": "Deuteronomy 24:9", "kind": "name", "severity": "high", "note": "Miriam became a man's name; Egypt became Israel; 'remember' moved to the end", "fix": "လၢသုဟးထီၣ်လၢအဲၤကူပတူးအပူၤအလီၢ်ခံန့ၣ်ယွၤမၤနီၢ်မံးရယၣ်လၢကျဲပူၤဒ်လဲၣ်ဒ်လဲၣ်န့ၣ်သ့ၣ်နီၣ်ထီၣ်က့ၤတက့ၢ်."}
+{"ref": "Deuteronomy 24:10", "kind": "meaning", "severity": "medium", "note": "'lend money' became 'hot image'; prohibition lacks negation", "fix": "တုၤနဒုးလိၢ်နဒီပုၢ်ဝဲၢ်လၢတၢ်ဒီးနတဘၣ်လဲၤနုာ်ဟံးန့ၢ်အတၢ်ဟ့ၣ်ကီၤလၢအဟံၣ်ပူၤဘၣ်."}
+{"ref": "Deuteronomy 24:11", "kind": "meaning", "severity": "medium", "note": "'stand outside' became 'put yourself in the land'; collateral became testimony", "fix": "နဘၣ်ဆၢထၢၣ်လၢခိ, ဒီးပှၤလၢနဒုးလိၢ်တၢ်လၢအီၤတဂၤဘၣ်ဟဲစိာ်အတၢ်ဟ့ၣ်ကီၤဆူနအိၣ်လၢခိလီၤ."}
+{"ref": "Deuteronomy 24:12", "kind": "meaning", "severity": "high", "note": "poor became enemy; 'must not sleep in his pledge' lacks negation", "fix": "ဒီးပှၤတဂၤန့ၣ်မ့ၢ်ဖှီၣ်မ့ၢ်ယာ်ဒီး, နတဘၣ်မံဒီးအတၢ်ဟ့ၣ်ကီၤဘၣ်."}
+{"ref": "Deuteronomy 24:13", "kind": "meaning", "severity": "medium", "note": "'sleep in it' became neck; bless garbled", "fix": "တုၤမုၢ်လီၤနုာ်ဒီး, နဘၣ်ဟ့ၣ်က့ၤအီၤလၢအတၢ်ဟ့ၣ်ကီၤန့ၣ်သပှၢ်တၢၢ်, ဒ်သိးအကမံလၢအယၣ်ဒၣ်ဝဲအပူၤ, ဒီးဆိၣ်ဂ့ၤနၤလီၤ. ဒီးကကဲထီၣ်တၢ်တီတၢ်လိၤလၢနဂီၢ်လၢယွၤနကစၢ်အမဲာ်ညါလီၤ."}
+{"ref": "Deuteronomy 24:14", "kind": "meaning", "severity": "medium", "note": "poor worker became priest; wages lost; cities became 'your dung'", "fix": "ပှၤဒိးလဲဖိလၢအဖှီၣ်အယာ်, အနးအဖှီၣ်လၢနဒီပုၢ်ဝဲၢ်အကျါမ့ၢ်ဂ့ၤ, လၢပှၤတခီဘီမုၢ်ဖိလၢနကီၢ်ပူၤအိၣ်လၢနပဲတရီအပူၤမ့ၢ်ဂ့ၤ, နတဘၣ်မၤအၢမၤဖှီၣ်အီၤဘၣ်."}
+{"ref": "Deuteronomy 24:15", "kind": "meaning", "severity": "high", "note": "wages became nose; 'before sunset' became 'at sunrise'; 'depends on it' lost", "fix": "နဘၣ်ဟ့ၣ်အီၤလၢအဘူးအလဲလၢအမုၢ်နံၤန့ၣ်, ဒီးမုၢ်တဘၣ်လီၤနုာ်လၢအဖီခိၣ်ဘၣ်. အဂ့ၢ်ဒ်အံၤ, မ့ၢ်အဖှီၣ်အယာ်ဒီး, တန့ၤအသးလၢအီၤလီၤ. မ့တမ့ၢ်ဘၣ်ဒ်န့ၣ်ဒီး, ကကိးထီၣ်ထီဒါဘၣ်ဖုးနၤဆူယွၤ, ဒီးတၢ်ဒဲးဘးကအိၣ်ဒီးနၤလီၤ."}
+{"ref": "Deuteronomy 24:16", "kind": "meaning", "severity": "high", "note": "parents and children both rendered fathers; 'for their own sin' became 'lest they sin'", "fix": "အပၢ်တဖၣ်တဘၣ်ဘၣ်တၢ်မၤသံအီၤလၢအဖိတဖၣ်အဃိ, ဒီးအဖိတဖၣ်တဘၣ်ဘၣ်တၢ်မၤသံအီၤလၢအပၢ်တဖၣ်အဃိဘၣ်. ပှၤကဘၣ်တၢ်မၤသံအီၤလၢအတၢ်ဒဲးဘးဒၣ်ဝဲအဃိလီၤ."}
+{"ref": "Deuteronomy 24:17", "kind": "loop", "severity": "high", "note": "orphan became boy; widow lost; clause repeated", "fix": "ပှၤတခီဘီမုၢ်ဖိမ့ၢ်ဂ့ၤ, ပှၤဖိၣ်ဃဲမ့ၢ်ဂ့ၤ, နတဘၣ်ဘိးဃၣ်ကပၤန့ၢ်အတၢ်စံၣ်ညီၣ်ဘၣ်, ဒီးနတဘၣ်ဟံးကီၤဘၣ်ပှၤမုၣ်ကမဲအကူအသိးဘၣ်."}
+{"ref": "Deuteronomy 24:18", "kind": "meaning", "severity": "low", "note": "remember became 'look'; slave rendered with an odd word", "fix": "နဘၣ်သ့ၣ်နီၣ်ထီၣ်က့ၤလၢနမ့ၢ်ပှၤကုၢ်ဖိလၢအဲၤကူပတူးအပူၤ, ဒီးယွၤနကစၢ်ပှ့ၤက့ၤနၤဖဲန့ၣ်လီၤ. မၤသးဒ်န့ၣ်ဒီးယမၤလိာ်နၤ, ဒ်သိးနကမၤတၢ်တမံၤန့ၣ်လီၤ."}
+{"ref": "Deuteronomy 24:19", "kind": "meaning", "severity": "high", "note": "reaping harvest became 'hot image'; sheaf garbled; widow lost", "fix": "တုၤနကူးဘုလၢနစံာ်ပူၤ, ဒီးနသးပ့ၤနီၣ်ဘုတကဒိၣ်ဒီး, နတဘၣ်က့ၤကဒါက့ၤဟံးန့ၢ်အီၤဘၣ်, ကအိၣ်ဝဲလၢပှၤတခီဘီမုၢ်ဖိအဂီၢ်, လၢပှၤဖိၣ်ဃဲအဂီၢ်, ဒီးလၢပှၤမုၣ်ကမဲအဂီၢ်, ဒ်သိးယွၤနကစၢ်ကဆိၣ်ဂ့ၤနၤလၢကယဲၢ်နမၤတၢ်လၢနစုန့ၣ်လီၤ."}
+{"ref": "Deuteronomy 24:20", "kind": "meaning", "severity": "medium", "note": "orphan became boy; widow became 'wife child'", "fix": "တုၤနတီၢ်နသ့ၣ်စၤယံးဒီး, နတဘၣ်မၤကဒီးအဒ့တဖၣ်လၢခံဘၣ်. ကအိၣ်လၢပှၤတခီဘီမုၢ်ဖိအဂီၢ်, ဒီးလၢပှၤဖိၣ်ဃဲအဂီၢ်, ဒီးလၢပှၤမုၣ်ကမဲအဂီၢ်လီၤ."}
+{"ref": "Deuteronomy 24:21", "kind": "meaning", "severity": "medium", "note": "gathering the vineyard garbled; orphan became boy; widow became 'wife child'", "fix": "တုၤနထၢဖှိၣ်စပံးသၣ်လၢနစပံးအလီၢ်ပူၤဒီး, နတဘၣ်ထၢဖှိၣ်လၢခံတၢ်လၢအအိၣ်လီၤတဲာ်ဘၣ်. ကအိၣ်လၢပှၤတခီဘီမုၢ်ဖိအဂီၢ်, လၢပှၤဖိၣ်ဃဲအဂီၢ်, ဒီးလၢပှၤမုၣ်ကမဲအဂီၢ်လီၤ."}
+{"ref": "Deuteronomy 24:22", "kind": "name", "severity": "high", "note": "Egypt became Israel; remember became 'look'", "fix": "ဒီးနဘၣ်သ့ၣ်နီၣ်ထီၣ်က့ၤလၢနမ့ၢ်ပှၤကုၢ်ဖိလၢကီၢ်အဲၤကူပတူးအပူၤလီၤ. မၤသးဒ်န့ၣ်ဒီးယမၤလိာ်နၤဒ်သိးနကမၤတၢ်တမံၤန့ၣ်လီၤ."}
+{"done": "Deuteronomy 24", "verses": 22, "flagged": 22}
+{"ref": "Deuteronomy 25:1", "kind": "meaning", "severity": "high", "note": "'judge fairly, acquit the just, condemn the guilty' became 'do wrong to the righteous'", "fix": "ဒီးပှၤမ့ၢ်လိာ်ကွီၢ်လိာ်အသး, ဒီးဟဲဆူတၢ်စံၣ်ညီၣ်ကွီၢ်, လၢတၢ်ကစံၣ်ညီၣ်ဝဲဒီး, တၢ်ကပာ်တီပှၤအတီ, ဒီးပာ်အၢပှၤအအၢ,"}
+{"ref": "Deuteronomy 25:2", "kind": "meaning", "severity": "high", "note": "beaten became killed throughout; number of lashes lost", "fix": "ဒီးတၢ်ကမၤအသးလၢပှၤအၢမ့ၢ်ဂ့ၤဘၣ်တၢ်တီၢ်အီၤဒီး, ပှၤစံၣ်ညီၣ်ကွီၢ်ကဒုးမံလီၤအီၤ, ဒီးဒုးတီၢ်ပှၤလၢအီၤလၢအမဲာ်ညါအဘျီပှဲၤအံၤပှဲၤနုၤ, ဒ်အတၢ်ကမၣ်အသိးန့ၣ်လီၤ."}
+{"ref": "Deuteronomy 25:3", "kind": "meaning", "severity": "medium", "note": "'forty, no more' became 'forty; do not beat him'; disgrace became destroy", "fix": "ကတီၢ်အီၤအဘျီလွံၢ်ဆံ, ဒီးတဘၣ်မၤအါထီၣ်ဝဲဘၣ်. မ့ၢ်မၤအါထီၣ်တၢ်တဖၣ်, ဒီးတီၢ်အီၤအါန့ၢ်အန့ၣ်လၢတၢ်တီၢ်အါဘျီဒီး, နဒီပုၢ်ဝဲၢ်ကလီၤဘှါလၢနမဲာ်ညါလီၤ."}
+{"ref": "Deuteronomy 25:4", "kind": "meaning", "severity": "high", "note": "'do not muzzle the ox treading grain' unintelligible", "fix": "တုၤဂီၤဘုၣ်ဂီၤဖံးယီၢ်ဘုဒီး, ပသံးဃာ်အထးခိၣ်တဂ့ၤ."}
+{"ref": "Deuteronomy 25:5", "kind": "meaning", "severity": "medium", "note": "'dies with no child' became 'one must die'; outsider became 'no one in the land'; brother-in-law became 'a boy'", "fix": "ဒီပုၢ်ဝဲၢ်ခွါတဖၣ်မ့ၢ်အိၣ်ဝဲဆိးဝဲတပူၤဃီဒီး, ပှၤတဂၤမ့ၢ်သံဒီးအဖိတအိၣ်ဘၣ်ဒီး, ပှၤလၢအသံတဂၤအမါန့ၣ်တဘၣ်န့ၢ်ဝၤလၢပှၤတဒူၣ်ဒၣ်ဖိဘၣ်. အဝၤအဒီပုၢ်ဝဲၢ်တဂၤဘၣ်လဲၤနုာ်ဆူအအိၣ်, ဒီးန့ၢ်မါလၢအီၤဒီးမၤအဝၤအဒီပုၢ်ဝဲၢ်အတၢ်လၢအဂီၢ်လီၤ."}
+{"ref": "Deuteronomy 25:6", "kind": "name", "severity": "high", "note": "Aaron inserted; 'name not erased' became 'must not kill him'", "fix": "ဒီးတၢ်ကမၤအသးလၢပှၤဖိဝဲၢ်ကိလၢအဆံးစၢ်န့ၢ်ဝဲတဂၤကထီၣ်ဘးဝဲလၢအဒီပုၢ်ဝဲၢ်လၢအသံတဂၤအမံၤ, ဒ်သိးအမံၤအသုတဟါမၢ်ဘၣ်လၢအံၣ်စရ့လးအပူၤတဂ့ၤလီၤ."}
+{"ref": "Deuteronomy 25:7", "kind": "meaning", "severity": "medium", "note": "brother-in-law refuses garbled; 'my son' inserted", "fix": "ဒီးဟံးန့ၢ်အဒီပုၢ်ဝဲၢ်အမါန့ၣ်မ့ၢ်တဘၣ်ဘၣ်ပှၤတဂၤန့ၣ်အသးဒီး, အဒီပုၢ်ဝဲၢ်အမါကလဲၤဆူပဲတရီလၢပှၤသူၣ်က့သးပှၢ်အအိၣ်ဒီးစံး, ယဝၤအဒီပုၢ်ဝဲၢ်တဂၤတအၢၣ်လီၤအီလီၤဒုးအိၣ်ထီၣ်အဒီပုၢ်ဝဲၢ်အမံၤလၢအံၣ်စရ့လးအပူၤဘၣ်. မၤယဝၤအဒီပုၢ်ဝဲၢ်အတၢ်န့ၣ်အသးတအိၣ်ဘၣ်."}
+{"ref": "Deuteronomy 25:8", "kind": "loop", "severity": "medium", "note": "elders became heads of house; 'and said' repeated three times", "fix": "ဒီးဝ့ၢ်အပှၤသူၣ်က့သးပှၢ်ဘၣ်ကိးန့ၢ်အီၤ, ဒီးကတိၤတၢ်ဒီးအီၤ, ဒီးအဝဲဒၣ်မ့ၢ်ဆၢထၢၣ်ဒီးစံး, ဟံးန့ၢ်ပိာ်မုၣ်န့ၣ်ယသးတအိၣ်ဘၣ်န့ၣ်ဒီး,"}
+{"ref": "Deuteronomy 25:9", "kind": "meaning", "severity": "high", "note": "sandal removal and spitting garbled", "fix": "အဒီပုၢ်ဝဲၢ်အမါဘၣ်လဲၤဆူအအိၣ်လၢပှၤသူၣ်က့သးပှၢ်အမဲာ်ညါ, ဒီးဃ့ၣ်လီၤကွံာ်အခီၣ်ဖံးလၢအခီၣ်လိၤ, ဒီးထူးပှဲာ်လၢအမဲာ်, ဒီးကစံးဆၢတၢ်ဒီးစံး, ပှၤလၢအတမၤထီၣ်ဘၣ်အဒီပုၢ်ဝဲၢ်အဟံၣ်န့ၣ်ကဘၣ်တၢ်မၤအီၤဒ်န့ၣ်သိးလီၤ."}
+{"ref": "Deuteronomy 25:10", "kind": "meaning", "severity": "medium", "note": "'house of him whose sandal was removed' became 'hot image house'", "fix": "ဒီးတၢ်ကကိးအမံၤလၢအံၣ်စရ့လးအပူၤလၢပှၤလၢအဘၣ်တၢ်ဃ့ၣ်လီၤကွံာ်အခီၣ်ဖံးန့ၣ်လီၤ."}
+{"ref": "Deuteronomy 25:11", "kind": "meaning", "severity": "medium", "note": "brother became father; seizing genitals became 'hand'", "fix": "ဒီးပှၤမ့ၢ်အ့ၣ်လိာ်ဆိးက့လိာ်အသးတဂၤဒီးတဂၤဒီး, အဝဲတဂၤအမါသုးဘူးအသးဒ်သိးအကမၤပူၤဖျဲးအဝၤလၢပှၤလၢအတီၢ်ဝဲအစုပူၤ, ဒီးယူာ်ထီၣ်အစု, ဒီးဟံးန့ၢ်အီၤလၢတၢ်မဲာ်ဆှးအလီၢ်ဒီး,"}
+{"ref": "Deuteronomy 25:12", "kind": "meaning", "severity": "medium", "note": "'cut off her hand' became 'kill her hand'", "fix": "နဘၣ်ဒီၣ်တဲာ်ကွံာ်အစုလီၤ. နမဲာ်တဘၣ်သးလီဘၣ်အီၤဘၣ်."}
+{"ref": "Deuteronomy 25:13", "kind": "meaning", "severity": "medium", "note": "two weights heavy and light garbled", "fix": "နတဘၣ်အိၣ်ဒီးစီၤပီၢ်သၣ်တမံၤ, ဒီးစီၤပီၢ်သၣ်တမံၤဒၣ်, အဒိၣ်ဒီးအဆံးလၢနထၢၣ်ပူၤဘၣ်."}
+{"ref": "Deuteronomy 25:14", "kind": "meaning", "severity": "medium", "note": "two measures large and small became 'two hot images, head and head'", "fix": "နတဘၣ်အိၣ်ဒီးနီၣ်ဃီၣ်တၢ်တမံၤ, ဒီးနီၣ်ဃီၣ်တၢ်တမံၤဒၣ်, အဒိၣ်ဒီးအဆံးလၢနဟံၣ်ပူၤဘၣ်."}
+{"ref": "Deuteronomy 25:15", "kind": "meaning", "severity": "low", "note": "just weight and measure garbled; inheritance became offering", "fix": "နဘၣ်အိၣ်ဒီးစီၤပီၢ်သၣ်အလၢအပှဲၤ, အတီအလိၤ, နဘၣ်အိၣ်ဒီးနီၣ်ဃီၣ်တၢ်အလၢအပှဲၤ, အတီအလိၤ, ဒ်သိးနမုၢ်နံၤလၢနအိၣ်လၢထံဧိၤကီၢ်ဧိၤအပူၤလၢယွၤနကစၢ်ဟ့ၣ်လီၤနၤတဖၣ်န့ၣ်ကထုးထီထီၣ်အသးလီၤ."}
+{"ref": "Deuteronomy 25:17", "kind": "name", "severity": "high", "note": "Amalek misspelled; Egypt became Israel; remember became 'look'", "fix": "လၢသုဟးထီၣ်ကွံာ်လၢအဲၤကူပတူးန့ၣ်ဧမၤလ့းမၤနၤလၢကျဲပူၤဒ်လဲၣ်ဒ်လဲၣ်န့ၣ်သ့ၣ်နီၣ်ထီၣ်က့ၤတက့ၢ်."}
+{"ref": "Deuteronomy 25:18", "kind": "meaning", "severity": "high", "note": "'exhausted and worn out' became 'I was glad'; stragglers lost; 'did not fear God' became 'you did not look at God's face'", "fix": "သဂၢၢ်နၤလၢကျဲပူၤ, ဒီးတုၤနသးလီၤဘှါဒီး, ဒီးတၢ်ဘှံးနသးဒီး, ကျီကွံာ်ပှၤလၢအဂံၢ်စၢ်ဘါစၢ်လၢနလီၢ်ခံကတၢၢ်, ဒီးတပျံၤဘၣ်ယွၤဘၣ်."}
+{"ref": "Deuteronomy 25:19", "kind": "name", "severity": "medium", "note": "Amalek spelled a third way; 'gives you rest' became 'destroys you'; 'do not forget' garbled", "fix": "ဒီးတၢ်ကမၤအသးဖဲယွၤနကစၢ်ကဒုးအိၣ်ဘှံးနၤလၢနဒုၣ်နဒါအိၣ်ဝးတရံးနၤလၢထံဧိၤကီၢ်ဧိၤအပူၤလၢယွၤနကစၢ်ဟ့ၣ်လီၤနၤလၢတၢ်န့ၢ်သါအဂီၢ်လၢသုကမၤန့ၢ်အီၤဒီး, နဘၣ်တြူာ်ကွံာ်တၢ်သ့ၣ်နီၣ်ထီၣ်က့ၤဧမၤလ့းလၢမူခိၣ်အဖီလာ်လီၤ. သုတသးပ့ၤနီၣ်တဂ့ၤ."}
+{"done": "Deuteronomy 25", "verses": 19, "flagged": 18}
+{"ref": "Deuteronomy 26:1", "kind": "meaning", "severity": "low", "note": "possess became 'cast away'; enter became return", "fix": "ဒီးတၢ်မၤအသးဖဲနလဲၤနုာ်ဆူကီၢ်ပူၤလၢယွၤနကစၢ်ဟ့ၣ်လီၤနၤလၢတၢ်န့ၢ်သါအဂီၢ်, ဒီးန့ၢ်ဘၣ်အီၤ, ဒီးအိၣ်ဖဲန့ၣ်ဒီး,"}
+{"ref": "Deuteronomy 26:2", "kind": "meaning", "severity": "high", "note": "first fruits and basket lost; 'place He chooses for His name' became 'house'; garbled", "fix": "နဘၣ်ဟံးန့ၢ်လၢကယဲၢ်ဟီၣ်ခိၣ်အတၤသၣ်ဆိလၢနဟဲစိာ်လၢနထံဧိၤကီၢ်ဧိၤလၢယွၤနကစၢ်ဟ့ၣ်လီၤနၤ, ဒီးပာ်လၢနာ်ပူၤ, ဒီးလဲၤတၢ်ဆူတၢ်အလီၢ်ဖဲယွၤနကစၢ်ကဃုထၢလၢအကပာ်အမံၤန့ၣ်လီၤ."}
+{"ref": "Deuteronomy 26:3", "kind": "meaning", "severity": "medium", "note": "'I declare' became 'I know'; entered became returned", "fix": "ဒီးဘၣ်လဲၤဆူပှၤလုၢ်တၢ်အဒိၣ်လၢအကအိၣ်လၢမုၢ်နံၤတဖၣ်န့ၣ်, ဒီးစံးဘၣ်အီၤ, လၢမုၢ်မဆါတနံၤအံၤယအၢၣ်လီၤအီလီၤလၢယွၤနကစၢ်လၢယဟဲနုာ်လံဆူကီၢ်ပူၤလၢယွၤဆိၣ်တၢ်ဒီးပပၢ်တဖၣ်လၢအကဟ့ၣ်လီၤပှၤလံ."}
+{"ref": "Deuteronomy 26:4", "kind": "meaning", "severity": "medium", "note": "priest became witness; basket became ship", "fix": "ဒီးပှၤလုၢ်တၢ်အဒိၣ်ဘၣ်ဟံးန့ၢ်နာ်တဖျၢၣ်လၢနစုပူၤ, ဒီးပာ်လီၤဝဲလၢယွၤနကစၢ်အတၢ်လုၢ်လီၢ်အမဲာ်ညါလီၤ."}
+{"ref": "Deuteronomy 26:5", "kind": "name", "severity": "high", "note": "Egypt became Israel; 'respond and say before the LORD' missing", "fix": "ဒီးနဘၣ်ကတိၤတၢ်ဒီးစံးလၢယွၤနကစၢ်အမဲာ်ညါ, ယပၢ်မ့ၢ်ပှၤစူၤရံဖိလၢအကဟးဂီၤတ့ၢ်, ဒီးလဲၤလီၤဆူအဲၤကူပတူးအပူၤ, ဒီးအိၣ်ဖဲန့ၣ်စှၤဂၤ, ဒီးကဲထီၣ်ဖဲန့ၣ်လၢပှၤတကလုာ်ဒိၣ်ဝဲ, ဒီးဆူၣ်ဝဲ, ဒီးအိၣ်အါဂၤလီၤ."}
+{"ref": "Deuteronomy 26:8", "kind": "name", "severity": "high", "note": "inserted 'Jacob said'; Egypt became Israel; signs became testimony", "fix": "ဒီးယွၤဒုးဟးထီၣ်ကွံာ်ပှၤလၢအဲၤကူပတူးအပူၤဒီးအစုဆူၣ်, ဒီးအစုယူာ်ထီၣ်အသး, ဒီးတၢ်ပျံၤအလီၢ်ဖးဒိၣ်, ဒီးတၢ်ပနီၣ်လီၤလး, ဒီးတၢ်လီၤလိၢ်လီၤလး,"}
+{"ref": "Deuteronomy 26:9", "kind": "meaning", "severity": "high", "note": "'milk and honey' garbled; us became you", "fix": "ဒီးဒုးဟဲနုာ်ပှၤဆူအလီၢ်ဖဲအံၤ, ဒီးဟ့ၣ်လီၤပှၤလၢကီၢ်တဘ့ၣ်အံၤ, ကီၢ်လၢအယွၤဒီးတၢ်နုၢ်ထံ, ဒီးကနဲစီလီၤ."}
+{"ref": "Deuteronomy 26:10", "kind": "meaning", "severity": "medium", "note": "first fruit garbled; 'bow down' garbled", "fix": "ဒီးခဲကနံၣ်အံၤကွၢ်ကွၢ်, ယွၤဧၢ, ယဟဲစိာ်တၤသၣ်ဘၣ်ဃးဒီးဟီၣ်ခိၣ်လၢနဟ့ၣ်လီၤလံယၤလံလီၤ. ဒီးနဘၣ်ပာ်လီၤအီၤလၢယွၤနကစၢ်အမဲာ်ညါလီၤ."}
+{"ref": "Deuteronomy 26:12", "kind": "meaning", "severity": "high", "note": "third year became another year; orphan and widow became 'hot image' twice", "fix": "ဒီးတုၤနနီၤဖးနတၢ်အါထီၣ်လၢဆံဆဲၣ်ပူတပူၤလၢနံၣ်သၢနံၣ်တနံၣ်, တၢ်ဆံဆဲၣ်ပူတပူအနံၣ်, ဒီးဟ့ၣ်လီၤတၢ်လၢပှၤလ့ၤဝံဖိ, ပှၤတခီဘီမုၢ်ဖိ, ပှၤဖိၣ်ဃဲ, ဒီးပှၤမုၣ်ကမဲ, ဒ်သိးအကအီၣ်တၢ်လၢနပဲတရီအပူၤဒီးဘျဲးအီၣ်ဝံၤဒီး,"}
+{"ref": "Deuteronomy 26:13", "kind": "meaning", "severity": "medium", "note": "orphan became boy; widow became 'wife child'", "fix": "နဘၣ်စံးလၢယွၤနကစၢ်အမဲာ်ညါ, ယဟဲစိာ်လံတၢ်စီဆှံလၢယဟံၣ်ပူၤ, ဒီးယဟ့ၣ်လီၤလံစ့ၢ်ကီးအီၤလၢပှၤလ့ၤဝံဖိ, ဒီးလၢပှၤတခီဘီမုၢ်ဖိ, ဒီးပှၤဖိၣ်ဃဲ, ဒီးပှၤမုၣ်ကမဲ, ဒ်ကယဲၢ်နတၢ်မၤလိာ်လၢနမၤလိာ်ယၤအသိးန့ၣ်လံ. ယတလုၣ်သ့ၣ်ခါပတာ်ဘၣ်နတၢ်မၤလိာ်ဘၣ်, ဒီးယတသးပ့ၤနီၣ်ဘၣ်တၢ်ဘၣ်."}
+{"ref": "Deuteronomy 26:14", "kind": "meaning", "severity": "medium", "note": "mourning became 'hot image'; second denial reads as future", "fix": "ယတအီၣ်ဘၣ်လၢအီၤလၢယသူၣ်အုးသးအုးဘၣ်, ယတမၤတၢ်လၢအီၤလၢတၢ်တကဆှီဘၣ်အပူၤ, ဒီးယတဟ့ၣ်လီၤတၢ်လၢအီၤလၢတၢ်သံအဃိဘၣ်. ယဒိကနၣ်လံယွၤယကစၢ်အကလုၢ်အကထါလံ."}
+{"ref": "Deuteronomy 26:15", "kind": "loop", "severity": "high", "note": "'look down from heaven and bless' replaced by repeated filler; milk and honey garbled", "fix": "ကွၢ်လီၤလၢနအိၣ်နဆိးအလီၢ်စီဆှံလၢမူခိၣ်, ဒီးဆိၣ်ဂ့ၤဆိၣ်ဝါနပှၤဂီၢ်မုၢ်အံၣ်စရ့လး, ဒီးထံဧိၤကီၢ်ဧိၤလၢနဟ့ၣ်လီၤပှၤ, ဒ်နဆိၣ်တၢ်ဒီးပပၢ်တဖၣ်အသိး, ကီၢ်တဘ့ၣ်လၢအယွၤဒီးတၢ်နုၢ်ထံဒီးကနဲစီန့ၣ်တက့ၢ်."}
+{"ref": "Deuteronomy 26:16", "kind": "meaning", "severity": "low", "note": "'heart and soul' became 'heart and heart'", "fix": "တၢ်လၢမုၢ်မဆါတနံၤအံၤယွၤနကစၢ်မၤလိာ်နၤဒ်သိးနကတိၢ်န့ၢ်တၢ်မၤလိာ်ဒီးတၢ်စံၣ်ညီၣ်တဖၣ်အံၤလီၤ. ဒီးနဘၣ်တိၢ်န့ၢ်, ဒီးမၤအီၤ, လၢနသူၣ်ကံၢ်သးလဲဒီးလၢနသးဒီဖျၢၣ်ညါလီၤ."}
+{"ref": "Deuteronomy 26:17", "kind": "meaning", "severity": "low", "note": "commandments and judgments both rendered testimony", "fix": "လၢမုၢ်မဆါတနံၤအံၤနအၢၣ်လီၤအီလီၤလံလၢယွၤမ့ၢ်နကစၢ်, ဒီးလၢနကပိာ်အကျဲတဖၣ်, ဒီးလၢနကတိၢ်န့ၢ်အတၢ်မၤလိာ်, ဒီးအတၢ်စံၣ်ညီၣ်, ဒီးလၢနကဒိကနၣ်အကလုၢ်လီၤ."}
+{"ref": "Deuteronomy 26:18", "kind": "missing", "severity": "medium", "note": "'to be His special possession' missing", "fix": "ဒီးလၢမုၢ်မဆါတနံၤအံၤယွၤအၢၣ်လီၤအီလီၤနၤလၢနမ့ၢ်အပှၤဂီၢ်မုၢ်, အတၢ်လုၢ်ဒိၣ်ပှ့ၤဒိၣ်ဒ်အကတိၤတၢ်ဒီးနၤအသိး, ဒီးလၢနဘၣ်တိၢ်န့ၢ်အတၢ်မၤလိာ်ခဲလၢာ်,"}
+{"ref": "Deuteronomy 26:19", "kind": "meaning", "severity": "medium", "note": "EN line itself borrows 'head not tail' from 28:13; Hebrew 26:19 is 'set you high above all nations in praise, name and honour'; Mason fix follows the Hebrew", "fix": "ဒီးလၢအကပာ်နၤလၢပှၤကိးကလုာ်ဒဲးလၢအတ့ဝဲခဲလၢာ်အဖီခိၣ်, လၢတၢ်စံးထီၣ်ပတြၢၤ, ဒီးလၢတၢ်အမံၤ, ဒီးလၢတၢ်လၤကပီၤ, ဒ်သိးနကကဲထီၣ်ပှၤစီဆှံတကလုာ်လၢယွၤနကစၢ်အဂီၢ်, ဒ်အကတိၤတၢ်အသိးန့ၣ်လီၤ."}
+{"done": "Deuteronomy 26", "verses": 19, "flagged": 16}
+{"ref": "Deuteronomy 27:1", "kind": "meaning", "severity": "medium", "note": "elders became fathers; 'keep all the commandment' became 'put your heart'", "fix": "ဒီးစီၤမိၤရှ့ဒီးအံၣ်စရ့လးအပှၤသူၣ်က့သးပှၢ်မၤလိာ်ပှၤဂီၢ်မုၢ်, ဒီးစံးဝဲဒၣ်, တၢ်မၤလိာ်လၢယမၤလိာ်သုလၢမုၢ်မဆါတနံၤအံၤ, တိၢ်န့ၢ်အီၤခဲလၢာ်တက့ၢ်."}
+{"ref": "Deuteronomy 27:2", "kind": "name", "severity": "medium", "note": "Jordan misspelled; cross became carry; 'plaster with lime' became 'hot image'", "fix": "ဒီးတၢ်ကမၤအသးလၢမုၢ်နံၤလၢသုကခီဂာ်ထံကျိယၢ်ဒ့ၣ်ဆူကီၢ်ပူၤလၢယွၤနကစၢ်ဟ့ၣ်လီၤနၤ, လၢနဘၣ်ပာ်ထီၣ်လၢၢ်ဖးဒိၣ်တဖၣ်, ဒီးဖှူအီၤဒီးအီကတ့ၣ်လီၤ."}
+{"ref": "Deuteronomy 27:3", "kind": "name", "severity": "medium", "note": "Jordan rendered like Israel; write became speak; milk and honey garbled", "fix": "ဒီးတုၤနခီဂာ်ဝံၤဒီး, နဘၣ်ကွဲးတၢ်သိၣ်တၢ်သီအတၢ်ကတိၤအံၤခဲလၢာ်လၢအလိၤ, ဒ်သိးနကလဲၤနုာ်ဆူထံဧိၤကီၢ်ဧိၤအပူၤလၢယွၤနကစၢ်ဟ့ၣ်လီၤနၤ, ကီၢ်တဘ့ၣ်လၢအယွၤဝဲဒီးတၢ်နုၢ်ထံ, ဒီးကနဲစီ, ဒ်ယွၤနပၢ်တဖၣ်အကစၢ်ကတိၤတၢ်ဒီးနၤအသိးန့ၣ်လီၤ."}
+{"ref": "Deuteronomy 27:4", "kind": "name", "severity": "medium", "note": "Jordan and Ebal misspelled; Mount became the chariot word; plaster became 'hot image'", "fix": "ဒီးတုၤသုခီဂာ်ထံကျိယၢ်ဒ့ၣ်ဒီး, တၢ်ကမၤအသးလၢသုဘၣ်ပာ်ထီၣ်လၢၢ်တဖၣ်လၢယမၤလိာ်သုလၢမုၢ်မဆါနံၤအံၤလၢကစၢၢ်ဧ့ၤဘါလးအလိၤ, ဒီးသုဘၣ်ဖှူအီၤဒီးအီကတ့ၣ်လီၤ."}
+{"ref": "Deuteronomy 27:5", "kind": "meaning", "severity": "high", "note": "'must not use iron on the stones' lost; altar of stones garbled", "fix": "ဒီးနဘၣ်မၤတၢ်လုၢ်လီၢ်လၢယွၤနကစၢ်အဂီၢ်, တၢ်လုၢ်လီၢ်လၢၢ်လီၤ. နတဘၣ်ယူာ်ထီၣ်ထးလၢအလိၤဘၣ်."}
+{"ref": "Deuteronomy 27:6", "kind": "meaning", "severity": "medium", "note": "uncut stones garbled", "fix": "နဘၣ်မၤယွၤနကစၢ်အတၢ်လုၢ်လီၢ်လၢလၢၢ်ဒီဖျၢၣ်တဖၣ်, ဒီးနဘၣ်လုၢ်တၢ်လုၢ်မ့ၣ်အူလၢအဖီခိၣ်လၢယွၤနကစၢ်အဂီၢ်လီၤ."}
+{"ref": "Deuteronomy 27:7", "kind": "meaning", "severity": "medium", "note": "peace offerings became 'kill testimony'", "fix": "ဒီးနဘၣ်လုၢ်တၢ်မၤဃူမၤဖိးဖဲန့ၣ်, ဒီးသးခုလၢယွၤနကစၢ်အမဲာ်ညါလီၤ."}
+{"ref": "Deuteronomy 27:8", "kind": "name", "severity": "high", "note": "invented speaker 'Mr Silu' inserted; 'clearly' lost", "fix": "ဒီးနဘၣ်ကွဲးတၢ်သိၣ်တၢ်သီအံၤအတၢ်ကတိၤခဲလၢာ်ဧ့ၢ်ဖျါလၢလၢၢ်အဖျၢၣ်တဖၣ်န့ၣ်အလိၤလီၤ."}
+{"ref": "Deuteronomy 27:9", "kind": "meaning", "severity": "medium", "note": "Levitical priests became 'Levi's kings'; 'be still' garbled", "fix": "ဒီးစီၤမိၤရှ့ဒီးပှၤလုၢ်တၢ်အဒိၣ်ပှၤလ့ၤဝံဖိကတိၤတၢ်ဒီးအံၣ်စရ့လးခဲလၢာ်, ဒီးစံးဝဲဒၣ်, ပလီၢ်နသး, ဒီးကနၣ်တက့ၢ်, အံၣ်စရ့လးဧၢ, တၢ်လၢမုၢ်မဆါတနံၤအံၤနကဲထီၣ်လံယွၤနကစၢ်အပှၤဂီၢ်မုၢ်လံ."}
+{"ref": "Deuteronomy 27:11", "kind": "name", "severity": "high", "note": "invented 'Mr Shasha' commands the people instead of Moses", "fix": "ဒီးတၢ်လၢမုၢ်တနံၤန့ၣ်စီၤမိၤရှ့မၤလိာ်ပှၤဂီၢ်မုၢ်, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Deuteronomy 27:12", "kind": "name", "severity": "high", "note": "Mount Gerizim garbled; Simeon became Syrian; Issachar, Joseph, Benjamin misspelled; Jordan misspelled", "fix": "တုၤသုလဲၤခီဂာ်ထံကျိယၢ်ဒ့ၣ်ဒီး, ပှၤတဖၣ်အံၤကဆၢထၢၣ်လၢကစၢၢ်ကရံးစံၣ်အလိၤဒ်သိးအကဆိၣ်ဂ့ၤပှၤဂီၢ်မုၢ်, စူၤမ့းအိၣ်, ဒီးလ့ၤဝံ, ဒီးယူဒၤ, ဒီးယံးစၣ်ကၢ်, ဒီးယိၤသး, ဒီးဘံၣ်ယၤမံၣ်လီၤ."}
+{"ref": "Deuteronomy 27:13", "kind": "name", "severity": "medium", "note": "Ebal, Reuben, Asher, Zebulun, Naphtali misspelled; curse became 'speak death'", "fix": "ဒီးပှၤတဖၣ်အံၤကဆၢထၢၣ်လၢကစၢၢ်ဧ့ၤဘါလးဒ်အကဆိၣ်အၢတၢ်, ရူၤဘ့ၣ်, ကးဒီးအၤရှ့ၢ်, ဒီးစဘူလိၣ်, ဒၣ်, ဒီးနးသးလံလီၤ."}
+{"ref": "Deuteronomy 27:14", "kind": "missing", "severity": "low", "note": "'in a loud voice' missing", "fix": "ဒီးပှၤလ့ၤဝံဖိကကတိၤတၢ်, ဒီးစံးဘၣ်ပှၤအံၣ်စရ့လးဖိလၢအကလုၢ်ဖးဒိၣ်,"}
+{"ref": "Deuteronomy 27:15", "kind": "meaning", "severity": "high", "note": "'Cursed is' became 'let him be killed' (whole chapter); abomination became 'good to the LORD'", "fix": "ပှၤလၢအတ့တၢ်ဂီၤစိးပျၤအသး, တၢ်ဂီၤသိအသး, တၢ်သးဘၣ်အၢလၢယွၤ, ပှၤမၤတၢ်ဖိအစုအတၢ်မၤ, ဒီးပာ်ဝဲလၢအလီၢ်ခူသူၣ်တဂၤန့ၣ်မ်အဘၣ်တၢ်ဆိၣ်အၢတက့ၢ်. ဒီးပှၤဂီၢ်မုၢ်ခဲလၢာ်ကစံးဆၢတၢ်ဒီးစံး, အၤမ့ၣ်."}
+{"ref": "Deuteronomy 27:16", "kind": "meaning", "severity": "high", "note": "dishonors became kills; mother became father; curse became kill", "fix": "ပှၤလၢအမၤအမိၢ်အပၢ်တရီတပါတဂၤန့ၣ်မ်အဘၣ်တၢ်ဆိၣ်အၢတက့ၢ်. ဒီးပှၤဂီၢ်မုၢ်ခဲလၢာ်ကစံး, အၤမ့ၣ်."}
+{"ref": "Deuteronomy 27:17", "kind": "missing", "severity": "high", "note": "the curse itself (removing the boundary marker) missing; only 'Amen' left", "fix": "ပှၤလၢအသုးပှၤလၢအဃၢၤအဟီၣ်ခိၣ်အပနီၣ်အလီၢ်တဂၤန့ၣ်မ်အဘၣ်တၢ်ဆိၣ်အၢတက့ၢ်. ဒီးပှၤဂီၢ်မုၢ်ခဲလၢာ်ကစံး, အၤမ့ၣ်."}
+{"ref": "Deuteronomy 27:18", "kind": "meaning", "severity": "high", "note": "blind became 'gentle'; curse became kill", "fix": "ပှၤလၢအမၢပှၤမဲာ်ဘျီၣ်ဟးဖျိးကျဲတဂၤန့ၣ်မ်အဘၣ်တၢ်ဆိၣ်အၢတက့ၢ်. ဒီးပှၤဂီၢ်မုၢ်ခဲလၢာ်ကစံး, အၤမ့ၣ်."}
+{"ref": "Deuteronomy 27:19", "kind": "meaning", "severity": "high", "note": "orphan became boy, widow 'wife child'; curse became kill; Amen misspelled", "fix": "ပှၤလၢအဘိးကမၣ်ပှၤတခီဘီမုၢ်ဖိ, ပှၤဖိၣ်ဃဲ, ပှၤမုၣ်ကမဲအတၢ်စံၣ်ညီၣ်တဂၤန့ၣ်မ်အဘၣ်တၢ်ဆိၣ်အၢတက့ၢ်. ဒီးပှၤဂီၢ်မုၢ်ခဲလၢာ်ကစံး, အၤမ့ၣ်."}
+{"ref": "Deuteronomy 27:20", "kind": "meaning", "severity": "medium", "note": "curse became kill; Amen misspelled", "fix": "ပှၤလၢအမံဃုာ်ဒီးအပၢ်အမါတဂၤန့ၣ်, မ်အဘၣ်တၢ်ဆိၣ်အၢတက့ၢ်. အဂ့ၢ်ဒ်အံၤ, သလဲထီၣ်အပၢ်အဆ့ခီၣ်ထံးလီၤ. ဒီးပှၤဂီၢ်မုၢ်ခဲလၢာ်ကစံး, အၤမ့ၣ်."}
+{"ref": "Deuteronomy 27:21", "kind": "missing", "severity": "high", "note": "the curse itself (lying with a beast) missing; only 'Amen' left", "fix": "ပှၤလၢအမံဃုာ်ဒီးဆၣ်ဖိကီၢ်ဖိတမံၤမံၤတဂၤန့ၣ်မ်အဘၣ်တၢ်ဆိၣ်အၢတက့ၢ်. ဒီးပှၤဂီၢ်မုၢ်ခဲလၢာ်ကစံး, အၤမ့ၣ်."}
+{"ref": "Deuteronomy 27:22", "kind": "meaning", "severity": "high", "note": "sister became 'father's son'; mother's daughter lost; curse became kill", "fix": "ပှၤလၢအမံဃုာ်ဒီးအဒီပုၢ်ဝဲၢ်မုၣ်တဂၤ, အပၢ်ဖိမုၣ်မ့ၢ်ဂ့ၤ, အမိၢ်ဖိမုၣ်မ့ၢ်ဂ့ၤ, မ်အဘၣ်တၢ်ဆိၣ်အၢတက့ၢ်. ဒီးပှၤဂီၢ်ခဲလၢာ်ကစံး, အၤမ့ၣ်."}
+{"ref": "Deuteronomy 27:23", "kind": "missing", "severity": "high", "note": "the curse itself (daughter-in-law) missing; only 'Amen' left", "fix": "ပှၤလၢအမံဃုာ်ဒီးအမံၤပှၢ်ပိာ်မုၣ်တဂၤန့ၣ်မ်အဘၣ်တၢ်ဆိၣ်အၢတက့ၢ်. ဒီးပှၤဂီၢ်မုၢ်ခဲလၢာ်ကစံး, အၤမ့ၣ်."}
+{"ref": "Deuteronomy 27:24", "kind": "meaning", "severity": "high", "note": "neighbor became father; 'in secret' garbled; curse became kill", "fix": "ပှၤလၢအကျီခူသူၣ်ပှၤလၢအဃၢၤတဂၤန့ၣ်မ်အဘၣ်တၢ်ဆိၣ်အၢတက့ၢ်. ဒီးပှၤဂီၢ်မုၢ်ခဲလၢာ်ကစံး, အၤမ့ၣ်."}
+{"ref": "Deuteronomy 27:25", "kind": "missing", "severity": "medium", "note": "bribe missing; curse became kill", "fix": "ပှၤလၢအဟံးန့ၢ်အဘူးအလဲဒ်သိးအကမၤသံပှၤလၢအတၢ်ဒဲးဘးတအိၣ်ဘၣ်တဂၤန့ၣ်မ်အဘၣ်တၢ်ဆိၣ်အၢတက့ၢ်. ဒီးပှၤဂီၢ်မုၢ်ခဲလၢာ်ကစံး, အၤမ့ၣ်."}
+{"ref": "Deuteronomy 27:26", "kind": "meaning", "severity": "high", "note": "curse became kill; Amen misspelled", "fix": "ပှၤလၢအတဒုးအိၣ်ဂၢၢ်ဆိးကျၢၤဘၣ်တၢ်သိၣ်တၢ်သီအံၤအတၢ်ကတိၤဒ်သိးအကမၤအီၤတဂၤန့ၣ်မ်အဘၣ်တၢ်ဆိၣ်အၢတက့ၢ်. ဒီးပှၤဂီၢ်မုၢ်ခဲလၢာ်ကစံး, အၤမ့ၣ်."}
+{"done": "Deuteronomy 27", "verses": 26, "flagged": 25}
+{"ref": "Deuteronomy 28:2", "kind": "meaning", "severity": "medium", "note": "blessings became testimonies; overtake became 'carry you'", "fix": "ဒီးနမ့ၢ်ဒိကနၣ်ယွၤနကစၢ်အကလုၢ်အကထါဒီး, ကယဲၢ်တၢ်ဆိၣ်ဂ့ၤအံၤကဘၣ်နၤ, ဒီးချုးန့ၢ်နၤလီၤ."}
+{"ref": "Deuteronomy 28:3", "kind": "meaning", "severity": "medium", "note": "'blessed' became 'become a witness'; city became land", "fix": "နကဘၣ်တၢ်ဆိၣ်ဂ့ၤလၢဝ့ၢ်ပူၤ, ဒီးနကဘၣ်တၢ်ဆိၣ်ဂ့ၤနၤလၢပှၢ်လၢ်ကျါလီၤ."}
+{"ref": "Deuteronomy 28:4", "kind": "name", "severity": "high", "note": "fruit of womb became Israel; livestock became 'Israel's way'; flocks became invented 'Mr Silu'", "fix": "တၢ်ဆိၣ်ဂ့ၤကဘၣ်နဒၢလီၢ်အတၤသၣ်, ဒီးနဟီၣ်ခိၣ်အတၤသၣ်, ဒီးနဆၣ်ဖိကီၢ်ဖိအဒၢအတၤသၣ်, ဒီးနဂီၤဘုၣ်ဂီၤဖံး, ဒီးနသိနမဲာ်တဲးလဲးအတၢ်အါထီၣ်လီၤ."}
+{"ref": "Deuteronomy 28:5", "kind": "meaning", "severity": "medium", "note": "grain stores became 'hot image'; blessed became witness", "fix": "တၢ်ဆိၣ်ဂ့ၤကဘၣ်နဃ့ၢ်ဧိၤကုဧိၤ, ဒီးနမၤကိၣ်အကျိးလီၤ."}
+{"ref": "Deuteronomy 28:6", "kind": "meaning", "severity": "medium", "note": "'come in / go out' both became 'return'; blessed became witness", "fix": "တုၤနဟဲနုာ်ဒီး, နကဘၣ်တၢ်ဆိၣ်ဂ့ၤ, ဒီးတုၤနဟးထီၣ်ဒီးနကဘၣ်တၢ်ဆိၣ်ဂ့ၤလီၤ."}
+{"ref": "Deuteronomy 28:7", "kind": "meaning", "severity": "high", "note": "enemies 'will eat you' and 'you will drink them'; fleeing lost", "fix": "နဒုၣ်နဒါလၢအဂဲၤဆၢထၢၣ်ထီဒါနၤတဖၣ်န့ၣ်ယွၤကဒုးကျီကွံာ်အီၤလၢနမဲာ်ညါလီၤ. ကဟဲထီၣ်ထီဒါနၤလၢကျဲတဘိ, ဒီးကဃ့ၢ်ထီၣ်ကွံာ်လၢနမဲာ်ညါလၢကျဲနွံဘိလီၤ."}
+{"ref": "Deuteronomy 28:8", "kind": "meaning", "severity": "low", "note": "blessing became testimony", "fix": "ယွၤကမၤလိာ်တၢ်ဆိၣ်ဂ့ၤလၢနသိၣ်ဧိၤဖီဧိၤအပူၤ, ဒီးလၢကယဲၢ်တၢ်လၢနပာ်နစုလၢအလိၤ, ဒီးကဆိၣ်ဂ့ၤနၤလၢထံဧိၤကီၢ်ဧိၤအပူၤလၢယွၤနကစၢ်ဟ့ၣ်လီၤနၤလီၤ."}
+{"ref": "Deuteronomy 28:10", "kind": "meaning", "severity": "medium", "note": "'name called over you' became 'you are the LORD's word'; fear became 'look at face'", "fix": "ဒီးပှၤကိးကလုာ်ဒဲးကထံၣ်လၢနဘၣ်တၢ်ကိးနၤလၢယွၤအမံၤ, ဒီးကပျံၤနၤလီၤ."}
+{"ref": "Deuteronomy 28:11", "kind": "name", "severity": "high", "note": "inserted 'Jacob said'; womb became Israel; livestock became fathers; bless became testimony", "fix": "ဒီးယွၤကမၤအါထီၣ်နၤလၢတၢ်ဂ့ၤ, လၢနဒၢလီၢ်အတၤသၣ်, လၢနဆၣ်ဖိကီၢ်ဖိအတၤသၣ်, ဒီးလၢနဟီၣ်ခိၣ်အတၤသၣ်လၢထံဧိၤကီၢ်ဧိၤအပူၤလၢယွၤဆိၣ်တၢ်ဒီးနပၢ်တဖၣ်လၢအကဟ့ၣ်လီၤနၤလီၤ."}
+{"ref": "Deuteronomy 28:12", "kind": "meaning", "severity": "medium", "note": "storehouse became 'head-nose'; lend/borrow became 'hide nations'", "fix": "ယွၤကအိးထီၣ်အတၢ်ပာ်ဖှိၣ်အဂ့ၤအလီၢ်, မူခိၣ်လၢနဂီၢ်, ဒ်သိးအကဟ့ၣ်လီၤနကီၢ်လၢတၢ်စူၤလၢအဆၢအကတီၢ်ဒၣ်ဝဲ, ဒီးဒ်သိးအကဆိၣ်ဂ့ၤကယဲၢ်နမၤတၢ်လၢနစုခဲလၢာ်လီၤ. ဒီးနကဒုးလိၢ်တၢ်လၢပှၤအါကလုာ်, ဒီးနတလိၢ်ဘၣ်တၢ်ဘၣ်."}
+{"ref": "Deuteronomy 28:13", "kind": "meaning", "severity": "medium", "note": "tail became hand; above/beneath garbled", "fix": "နမ့ၢ်ဒိကနၣ်ယွၤနကစၢ်အတၢ်မၤလိာ်လၢယမၤလိာ်နၤလၢမုၢ်မဆါတနံၤအံၤ, လၢနကတိၢ်န့ၢ်ဒီးမၤအီၤဒီး, ယွၤကပာ်နၤလၢတၢ်အခိၣ်, ဒီးတမ့ၢ်ဘၣ်တၢ်အမဲၢ်ဘၣ်, ဒီးနကအိၣ်ထဲပှၤအဖီခိၣ်, ဒီးနတအိၣ်ဘၣ်ဘၣ်လၢအဖီလာ်ဘၣ်."}
+{"ref": "Deuteronomy 28:14", "kind": "meaning", "severity": "high", "note": "'must not deviate' became 'must hide away'; other gods clause garbled", "fix": "ဒီးနတဘၣ်ဃၣ်ကွံာ်နသးလၢတၢ်ကတိၤလၢယမၤလိာ်နၤလၢမုၢ်မဆါတနံၤအံၤနီတထံၣ်ဘၣ်, ဆူနစုထွဲမ့ၢ်ဂ့ၤ, ဆူနစုစ့ၣ်မ့ၢ်ဂ့ၤ, ဒ်သိးနကပိာ်ကစၢ်အဂၤတဖၣ်အခံ, ဒီးမၤအတၢ်ဘၣ်."}
+{"ref": "Deuteronomy 28:16", "kind": "meaning", "severity": "medium", "note": "cursed rendered 'a vow/promise'", "fix": "နကဘၣ်တၢ်ဆိၣ်အၢနၤလၢဝ့ၢ်ပူၤ, ဒီးနကဘၣ်တၢ်ဆိၣ်အၢနၤလၢပှၢ်လၢ်ကျါလီၤ."}
+{"ref": "Deuteronomy 28:17", "kind": "meaning", "severity": "medium", "note": "grain stores became 'water head'; cursed became killed", "fix": "တၢ်ဆိၣ်အၢကဘၣ်နဃ့ၢ်ဧိၤကုဧိၤဒီးနမၤကိၣ်အကျိးလီၤ."}
+{"ref": "Deuteronomy 28:18", "kind": "name", "severity": "high", "note": "fruit of womb became Israel; cursed became killed", "fix": "တၢ်ဆိၣ်အၢကဘၣ်နဒၢလီၢ်အတၤသၣ်, ဒီးနဟီၣ်ခိၣ်အတၤသၣ်, ဒီးနဂီၤဘုၣ်ဂီၤဖံးဒီးနသိနမဲာ်တဲးလဲးအတၢ်အါထီၣ်လီၤ."}
+{"ref": "Deuteronomy 28:19", "kind": "meaning", "severity": "medium", "note": "cursed rendered 'promise'; come in / go out both 'return'", "fix": "တုၤနဟဲနုာ်ဒီး, နကဘၣ်တၢ်ဆိၣ်အၢ, ဒီးတုၤနဟးထီၣ်ဒီး, နကဘၣ်တၢ်ဆိၣ်အၢလီၤ."}
+{"ref": "Deuteronomy 28:20", "kind": "meaning", "severity": "medium", "note": "plague, fever, inflammation garbled; 'forsaken me' lost", "fix": "ကယဲၢ်တၢ်လၢနပာ်နစုလၢအလိၤဒ်သိးနကမၤတၢ်ခဲလၢာ်အပူၤန့ၣ်ယွၤကမၢလီၤတၢ်ဆိၣ်အၢ, ဒီးတၢ်ကိၢ်တၢ်ဂီၤ, ဒီးတၢ်နးတၢ်ဖှီၣ်ဆူနအိၣ်တုၤနကတုၤလၢတၢ်ဟးဂီၤ, ဒီးတုၤနကတုၤလၢတၢ်ဟးဂူာ်ဟးဂီၤချ့သဒံးလၢနမၤတၢ်အၢ, လၢနလဲၤသဒၣ်ယၤအဃိန့ၣ်လီၤ."}
+{"ref": "Deuteronomy 28:21", "kind": "meaning", "severity": "medium", "note": "'fasten the plague' became gather; possess became gather", "fix": "ယွၤကဒုးစဲဘူးနၤဒီးတၢ်သံသတြိာ်တုၤအမၤလၢာ်နၤလၢထံဧိၤကီၢ်ဧိၤအပူၤဖဲနလဲၤနုာ်ဒ်သိးနကမၤန့ၢ်အီၤလီၤ."}
+{"ref": "Deuteronomy 28:22", "kind": "meaning", "severity": "high", "note": "diseases became flesh, chariot word, blood; list unintelligible", "fix": "ဒီးယွၤကကျီကွံာ်နၤလၢတၢ်ဃဲၤထီၣ်ကွံာ်, ဒီးတၢ်ညၣ်ဂိၢ်ကိၢ်, ဒီးလၢတၢ်ညၣ်ဂီၢ်ကွၤ, ဒီးလၢတၢ်ကိၢ်တံၢ်သး, ဒီးလၢဟီၣ်ခိၣ်ဃ့, ဒီးလၢဘုစဲၤသိၣ်, ဒီးလၢဘုဘၣ်တၢ်ဆါ, ဒီးကလူၤနၤတုၤနတုၤလၢတၢ်ဟးဂူာ်ဟးဂီၤလီၤ."}
+{"ref": "Deuteronomy 28:23", "kind": "meaning", "severity": "high", "note": "sky became earth; bronze became iron (both halves the same)", "fix": "ဒီးမူခိၣ်လၢနခိၣ်အဖီခိၣ်ကကဲထီၣ်တိၢ်, ဒီးဟီၣ်ခိၣ်လၢအအိၣ်လၢနဖီလာ်ကကဲထီၣ်ထးလီၤ."}
+{"ref": "Deuteronomy 28:24", "kind": "meaning", "severity": "medium", "note": "dust became blood; sky became earth; 'today' inserted", "fix": "ဒီးယွၤကပာ်နကီၢ်အတၢ်စူၤလၢတၢ်ကမှံၤ, ဒီးဟီၣ်ခိၣ်အကမူၣ်လီၤ. ကဟဲလီၤဝဲလၢမူခိၣ်တုၤနတုၤလၢတၢ်ဟးဂူာ်ဟးဂီၤလီၤ."}
+{"ref": "Deuteronomy 28:25", "kind": "meaning", "severity": "medium", "note": "'go out one way, flee seven' garbled; scattering lost", "fix": "ယွၤကဒုးကျီကွံာ်နၤလၢနဒုၣ်နဒါအမဲာ်ညါလီၤ. နကလဲၤထီၣ်ဆူအအိၣ်လၢကျဲတဘိ, ဒီးနကဃ့ၢ်ကွံာ်လၢကျဲနွံဘိလၢအမဲာ်ညါလီၤ. ဒီးနကဘၣ်တၢ်မၤအၢနၤလၢကယဲၢ်ဘီမုၢ်အပူၤလၢဟီၣ်ခိၣ်ချၢခဲလၢာ်လီၤ."}
+{"ref": "Deuteronomy 28:26", "kind": "meaning", "severity": "medium", "note": "beasts became fathers; 'no one will scare them' became 'no one will kill them'", "fix": "ဒီးနစိၣ်ကကဲထီၣ်တၢ်အီၣ်လၢကယဲၢ်ထိၣ်ဧိၤလံၣ်ဧိၤလၢမူကပိာ်လိၤခဲလၢာ်အဂီၢ်, ဒီးလၢဆၣ်ဖိကီၢ်ဖိလၢဟီၣ်ခိၣ်ချၢအဂီၢ်, ဒီးပှၤတဃါဃ့ၢ်ကွံာ်ဘၣ်အီၤဘၣ်."}
+{"ref": "Deuteronomy 28:27", "kind": "name", "severity": "high", "note": "Egypt became Israel; boils, sores, scabies all became 'head-nose'", "fix": "ဒီးယွၤကတီၢ်နၤလၢအဲၤကူပတူးအဝ့, ဒီးလၢတၢ်အ့ၣ်ကီၢ်ဆါ, ဒီးလၢတၢ်လိၤသးအၢ, ဒီးလၢတၢ်လၢနဘျါတသ့ဘၣ်န့ၣ်လီၤ."}
+{"ref": "Deuteronomy 28:28", "kind": "meaning", "severity": "medium", "note": "blindness became fear; confusion became 'hot image'", "fix": "ဒီးယွၤကတီၢ်နၤလၢတၢ်လိၤသးပျုၢ်, ဒီးလၢတၢ်မဲာ်ဘျီၣ်, ဒီးလၢသးကမၢကမၣ်လီၤ."}
+{"ref": "Deuteronomy 28:29", "kind": "meaning", "severity": "high", "note": "groping at noon like the blind garbled; 'not succeed' became 'not do wrong'", "fix": "ဒီးနကကလၢၢ်တၢ်လၢမုၢ်ထူၣ်, ဒ်ပှၤမဲာ်ဘျီၣ်ကလၢၢ်တၢ်လၢတၢ်ခံးကျါအသိးန့ၣ်, ဒီးနတဘီၣ်တညီလၢနကျဲတဖၣ်အပူၤဘၣ်, ဒီးနကဘၣ်ထဲတၢ်မၤကိၢ်မၤဂီၤ, ဒီးတၢ်ဂုာ်န့ၢ်နတၢ်ကိးမုၢ်နံၤမုၢ်နၤဒဲး, ဒီးတၢ်အုၣ်က့ၤခီၣ်က့ၤတၢ်တအိၣ်ဘၣ်."}
+{"ref": "Deuteronomy 28:31", "kind": "meaning", "severity": "medium", "note": "donkey became son", "fix": "နဂီၤဖံးကဘၣ်တၢ်မၤသံအီၤလၢနမဲာ်ညါ, ဒီးနတအီၣ်ဘၣ်တၢ်လၢအီၤဘၣ်, နကသ့ၣ်ယီၤကဘၣ်တၢ်ဟံးန့ၢ်ဆူၣ်အီၤလၢနမဲာ်ညါ, ဒီးတၢ်တဟ့ၣ်က့ၤအီၤလၢနၤဘၣ်. နသိနမဲာ်တဲးလဲးကဘၣ်တၢ်ဟ့ၣ်လီၤအီၤလၢနဒုၣ်နဒါ, ဒီးတၢ်အုၣ်က့ၤခီၣ်က့ၤတအိၣ်ဘၣ်လၢနဂီၢ်ဘၣ်."}
+{"ref": "Deuteronomy 28:32", "kind": "meaning", "severity": "medium", "note": "'no strength to rescue' became 'destroy them'", "fix": "နဖိခွါဒီးနဖိမုၣ်တဖၣ်န့ၣ်ကဘၣ်တၢ်ဟ့ၣ်လီၤအီၤလၢပှၤကလုာ်အဂၤ, ဒီးနမဲာ်ကထံၣ်, ဒီးကလၢာ်ဝဲလၢအဃိသ့တနံၤကျၢၤ, ဒီးတၢ်အစိအကမီၤတအိၣ်ဘၣ်လၢနစုပူၤဘၣ်."}
+{"ref": "Deuteronomy 28:34", "kind": "meaning", "severity": "medium", "note": "'driven mad' garbled", "fix": "ဒီးနကပျုၢ်ထီၣ်လၢတၢ်အိၣ်ဖျါလၢနမဲာ်လၢနကထံၣ်ဘၣ်တၢ်အဃိလီၤ."}
+{"ref": "Deuteronomy 28:35", "kind": "meaning", "severity": "high", "note": "knees and shins garbled; 'soles of your feet' became 'my face'", "fix": "ဒီးယွၤကတီၢ်နခီၣ်လ့ၢ်ခိၣ်ဒီးနခီၣ်, လၢတၢ်ဝ့အၢလၢအဘျါတသ့ဘၣ်, ဒီးကကဲထီၣ်နပူၤလီၢ်လၢနခီၣ်ညါသးတုၤထီၣ်လၢနခိၣ်ဒးလီၤ."}
+{"ref": "Deuteronomy 28:36", "kind": "meaning", "severity": "medium", "note": "wood became road", "fix": "ယွၤကဟဲစိာ်နၤဒီးနစီၤပၤလၢနကပာ်လၢနဖီခိၣ်ဆူပှၤတကလုာ်လၢနဲဒၣ်, ဒီးနပၢ်တဖၣ်တသ့ၣ်ညါဘၣ်အီၤဘၣ်. ဒီးဖဲန့ၣ်နကမၤကစၢ်အဂၤတဖၣ်, သ့ၣ်ဧိၤဝၣ်ဧိၤဒီးလၢၢ်ဧိၤလ့ဧိၤအတၢ်လီၤ."}
+{"ref": "Deuteronomy 28:37", "kind": "meaning", "severity": "high", "note": "wonder, byword and proverb all became testimony", "fix": "ဒီးနကကဲထီၣ်တၢ်ကမၢကမၣ်အလီၢ်, ဒီးတၢ်ကတိၤဒိအလီၢ်, ဒီးတၢ်ကတိၤဆါအလီၢ်လၢပှၤကိးကလုာ်ဒဲးအကျါ, ဖဲဒၣ်ယွၤကဆှၢနၤလီၤ."}
+{"ref": "Deuteronomy 28:38", "kind": "meaning", "severity": "medium", "note": "'reap little' became 'gather much'", "fix": "နကလဲၤစိာ်ထီၣ်တၢ်ချံလၢအအါဆူနစံာ်ပူၤ, ဒီးနကထၢဖှိၣ်တၢ်လၢအစှၤလီၤ. အဂ့ၢ်ဒ်အံၤ, ဒွဲၣ်ဧိၤတြၤဧိၤကအီၣ်ကွံာ်အီၤလီၤ."}
+{"ref": "Deuteronomy 28:39", "kind": "meaning", "severity": "medium", "note": "worm became the oil/sheep word", "fix": "နကသူၣ်စပံးမုၢ်အလီၢ်တဖၣ်, ဒီးကတဲာ်ကတီၤအီၤ, ဒီးနတအီဘၣ်အစပံးထံ, ဒီးနတထၢဖှိၣ်ဘၣ်တၢ်ဘၣ်. အဂ့ၢ်ဒ်အံၤ, တၢ်ဖိဃၢ်ကအီၣ်ကွံာ်အီၤလီၤ."}
+{"ref": "Deuteronomy 28:40", "kind": "meaning", "severity": "medium", "note": "olive trees and oil garbled; dropping fruit became 'head comes up'", "fix": "နကအိၣ်ဒီးသ့ၣ်စၤယံးလၢနကီၢ်အဃၢၤခဲလၢာ်, ဒီးနတဖှူဘၣ်တၢ်ဒီးအသိဘၣ်. အဂ့ၢ်ဒ်အံၤ, နသ့ၣ်စၤယံးအသၣ်ကလီၤဘီလီၤ."}
+{"ref": "Deuteronomy 28:41", "kind": "meaning", "severity": "medium", "note": "daughters became sons; captivity garbled", "fix": "နကထီၣ်ဖိ, ဖိခွါဒီးဖိမုၣ်တဖၣ်, ဒီးနတမုာ်လၤဘၣ်ဒီးအီၤဘၣ်, အဂ့ၢ်ဒ်အံၤ, တၢ်ကဖီၣ်န့ၢ်မၢကဲကုၢ်အီၤလီၤ."}
+{"ref": "Deuteronomy 28:42", "kind": "meaning", "severity": "medium", "note": "trees became heads; locusts became chariot word", "fix": "ကယဲၢ်နသ့ၣ်ဧိၤဝၣ်ဧိၤ, ဒီးတၤသူၣ်တၤသၣ်လၢနကီၢ်ပူၤခဲလၢာ်န့ၣ်ဒွဲၣ်ဧိၤတြၤဧိၤကအီၣ်ကွံာ်လီၤ."}
+{"ref": "Deuteronomy 28:43", "kind": "meaning", "severity": "high", "note": "'you will fall beneath' became 'you will rise up'", "fix": "ပှၤတခီဘီမုၢ်ဖိလၢအအိၣ်လၢနကျါန့ၣ်ကထီၣ်ဝဲဆူနဖီခိၣ်ထီထီကလဲာ်, ဒီးနကလီၤပၢၢ်လၢတၢ်အဖီလာ်လီၤ."}
+{"ref": "Deuteronomy 28:44", "kind": "meaning", "severity": "medium", "note": "lend became 'dig out'; tail became blood", "fix": "ကဒုးလိၢ်တၢ်လၢနၤ, ဒီးနတဒုးလိၢ်ဘၣ်လၢအီၤဘၣ်. အဝဲဒၣ်ကကဲထီၣ်တၢ်အခိၣ်, ဒီးနကကဲထီၣ်တၢ်အမဲၢ်လီၤ."}
+{"ref": "Deuteronomy 28:45", "kind": "meaning", "severity": "medium", "note": "curses overtaking garbled; chariot word inserted", "fix": "ဒီးတၢ်ဆိၣ်အၢခဲလၢာ်န့ၣ်ကဘၣ်နၤ, ဒီးကလူၤနၤ, ဒီးချုးန့ၢ်နၤတုၤနတုၤလၢတၢ်ဟးဂူာ်ဟးဂီၤလီၤ. အဂ့ၢ်ဒ်အံၤ, နတဒိကနၣ်ဘၣ်ယွၤနကစၢ်အကလုၢ်အကထါဒ်သိးနကတိၢ်န့ၢ်အတၢ်မၤလိာ်, ဒီးအတၢ်သိၣ်တၢ်သီလၢအမၤလိာ်နၤဘၣ်လီၤ."}
+{"ref": "Deuteronomy 28:46", "kind": "meaning", "severity": "medium", "note": "sign and wonder became 'wisdom'", "fix": "ဒီးကဘၣ်နၤလၢတၢ်အပနီၣ်လီၤလးအဂီၢ်, ဒီးလၢတၢ်လီၤလိၢ်လီၤလးအဂီၢ်လီၤ, ဒီးကဘၣ်နချံနသၣ်လီၤစိၤလီၤထီလီၤ."}
+{"ref": "Deuteronomy 28:47", "kind": "meaning", "severity": "high", "note": "'with joy' became 'with testimony'; good heart became 'hot image'", "fix": "အဂ့ၢ်ဒ်အံၤ, နတမၤဘၣ်ယွၤနကစၢ်အတၢ်ဒီးနသူၣ်ဖှံသးညီ, ဒီးနသူၣ်ခုသးခုလၢတၢ်ခဲလၢာ်အါထီၣ်အဃိဘၣ်လီၤ."}
+{"ref": "Deuteronomy 28:48", "kind": "meaning", "severity": "high", "note": "hunger, thirst, nakedness all became 'hot image'; iron yoke garbled", "fix": "မၤသးဒ်န့ၣ်ဒီးနကမၤနဒုၣ်နဒါလၢယွၤကမၢလီၤထီဒါနၤတဖၣ်အတၢ်လၢတၢ်သၣ်ဝံၤနသး, ဒီးလၢတၢ်သူနသးလၢထံ, ဒီးလၢတၢ်အိၣ်ဘ့ၣ်ဆ့, ဒီးလၢတၢ်ကိးမံၤဒဲးတအါဘၣ်, ဒီးကပာ်နီၣ်ယိးဘိလၢထးလၢနကိာ်အဖီခိၣ်တုၤအမၤဟးဂူာ်ဟးဂီၤနၤလီၤ."}
+{"ref": "Deuteronomy 28:49", "kind": "meaning", "severity": "medium", "note": "nation became earth; eagle garbled", "fix": "ယွၤကဟဲစိာ်ပှၤတကလုာ်ထီဒါနၤလၢအယံၤ, လၢဟီၣ်ခိၣ်အကတၢၢ်, ဒ်လံာ်ကြီကြၣ်ယူၤဝဲအသိးန့ၣ်, ပှၤတကလုာ်လၢနနၢ်တပၢၢ်ဘၣ်အကျိာ်ဘၣ်."}
+{"ref": "Deuteronomy 28:50", "kind": "loop", "severity": "medium", "note": "clauses doubled; old and young both 'elders'", "fix": "ပှၤတကလုာ်လၢအမဲာ်ဒူသဃဲး, လၢအတကွၢ်မဲာ်ပှၤသူၣ်က့သးပှၢ်, ဒီးတဟ့ၣ်လီၤအဘျုးအဖှိၣ်လၢပှၤသးစၢ်ဘၣ်."}
+{"ref": "Deuteronomy 28:51", "kind": "loop", "severity": "high", "note": "'kill you' repeated; grain, oil, oxen garbled", "fix": "ဒီးကအီၣ်နဆၣ်ဖိကီၢ်ဖိအဒၢအတၤသၣ်, ဒီးနဟီၣ်ခိၣ်အတၤသၣ်တုၤနတုၤလၢတၢ်ဟးဂူာ်ဟးဂီၤလီၤ. ဒီးဘုဧိၤဟုဧိၤမ့ၢ်ဂ့ၤ, စပံးထံမ့ၢ်ဂ့ၤ, သိမ့ၢ်ဂ့ၤ, နဂီၤဘုၣ်ဂီၤဖံးဒီးနသိနမဲာ်တဲးလဲးအတၢ်အါထီၣ်မ့ၢ်ဂ့ၤတပာ်လီၤတဲာ်ဘၣ်လၢနဂီၢ်တုၤအမၤဟးဂူာ်ဟးဂီၤနၤလီၤ."}
+{"ref": "Deuteronomy 28:52", "kind": "meaning", "severity": "medium", "note": "high fortified walls became 'behind'; relied became 'look at face'", "fix": "ဒီးကကဝီၤဃာ်နၤလၢနပဲတရီခဲလၢာ်အပူၤတုၤနခိၣ်ဒူထီလီၤပှီၢ်လၢနတန့ၤနသးလၢအီၤလၢနထံဧိၤကီၢ်ဧိၤဒီဘ့ၣ်ညါအပူၤလီၤ. ဒီးကမၤတံာ်နၤလၢနပဲတရီခဲလၢာ်အပူၤလၢထံဧိၤကီၢ်ဧိၤဒီဘ့ၣ်ညါအပူၤလၢယွၤနကစၢ်ဟ့ၣ်လီၤနၤလီၤ."}
+{"ref": "Deuteronomy 28:53", "kind": "loop", "severity": "high", "note": "'hot image' clause repeated three times; eating flesh of children garbled; daughters became sons", "fix": "ဒီးလၢတၢ်ကဝီၤဃာ်, ဒီးလၢတၢ်ကတံာ်အပူၤလၢနဒုၣ်နဒါတဖၣ်ကမၤနးမၤဖှီၣ်နၤလၢအီၤန့ၣ်နကအီၣ်ဘၣ်နဒၢလီၢ်အတၤသၣ်, နဖိခွါ, ဒီးနဖိမုၣ်အညၣ်လၢယွၤနကစၢ်ဟ့ၣ်လီၤနၤလီၤ."}
+{"ref": "Deuteronomy 28:54", "kind": "meaning", "severity": "medium", "note": "gentle man turning cruel garbled; brother became father", "fix": "ပှၤပိာ်ခွါလၢအစၢ်လၢသုကျါ, ပှၤလၢအမုာ်လၤတၢ်ဂ့ၤဂ့ၤကလဲာ်တဂၤန့ၣ်အမဲာ်ကကွၢ်အၢအဒီပုၢ်ဝဲၢ်, ဒီးအမါလၢအသးနါပှၢ်အပူၤ, ဒီးအဖိအိၣ်လီၤတဲာ်တဖၣ်လၢအကပာ်လီၤတဲာ်ဝဲလီၤ."}
+{"ref": "Deuteronomy 28:55", "kind": "meaning", "severity": "medium", "note": "'nothing left' garbled; person shifts to 'I'", "fix": "မၤသးဒ်န့ၣ်ဒီးတဟ့ၣ်လီၤဘၣ်အီၤလၢအဖိအညၣ်လၢအကအီၣ်ဝဲနီတဂၤဘၣ်. အဂ့ၢ်ဒ်အံၤ, တၢ်တအိၣ်လီၤတဲာ်ဘၣ်လၢအဂီၢ်, လၢတၢ်ကဝီၤဃာ်အပူၤ, ဒီးလၢတၢ်ကတံာ်အပူၤလၢနဒုၣ်နဒါကမၤနးမၤဖှီၣ်နၤလၢအီၤလၢနပဲတရီခဲလၢာ်အပူၤလီၤ."}
+{"ref": "Deuteronomy 28:56", "kind": "name", "severity": "high", "note": "delicate woman became invented 'Mr Ama'; foot became hand", "fix": "ပှၤပိာ်မုၣ်လၢအစၢ်, လၢအမုာ်လၤတၢ်လၢသုကျါ, လၢအပာ်လီၤအခီၣ်ညါသးလၢဟီၣ်ခိၣ်အဖီခိၣ်တဘူၣ်ဘၣ်လၢအမုာ်လၤတၢ်ဒီးအစၢ်အဃိတဂၤန့ၣ်အမဲာ်ကကွၢ်အၢဆူအဝၤလၢအသးနါပှၢ်အပူၤ, ဒီးအဖိခွါ, ဒီးအဖိမုၣ်,"}
+{"ref": "Deuteronomy 28:57", "kind": "meaning", "severity": "medium", "note": "afterbirth garbled; 'lack of food' became 'give you rest'", "fix": "ဒီးအဟံၣ်လီၢ်လၢအဟဲလီၤလၢအခီၣ်ကဆူး, ဒီးအဖိလၢအကဆံးစၢ်အီၤလီၤ. အဂ့ၢ်ဒ်အံၤ, ကအီၣ်အီၤခူသူၣ်လၢတၢ်ခဲလၢာ်တအါဘၣ်အဃိလၢတၢ်ကဝီၤဃာ်, ဒီးလၢတၢ်ကတံာ်အပူၤလၢနဒုၣ်နဒါကမၤနးမၤဖှီၣ်နၤလၢအီၤလၢနပဲတရီအပူၤလီၤ."}
+{"ref": "Deuteronomy 28:58", "kind": "meaning", "severity": "medium", "note": "obey became know; fear the glorious name garbled", "fix": "နမ့ၢ်တပလီၢ်ဘၣ်နသးဒ်သိးနကမၤကယဲၢ်တၢ်သိၣ်တၢ်သီအံၤအတၢ်ကတိၤလၢအကွဲးအသးလၢလံာ်တဘ့ၣ်အံၤအပူၤ, ဒ်သိးနကပျံၤတၢ်အမံၤ, အိၣ်ဒီးအလၤကပီၤဒီးတၢ်ပျံၤအလီၢ်, ယွၤနကစၢ်န့ၣ်ဘၣ်ဒီး,"}
+{"ref": "Deuteronomy 28:60", "kind": "meaning", "severity": "medium", "note": "diseases of Egypt became 'gladness of Egyptians'", "fix": "ဒီးကဒုးဘၣ်နၤလၢအဲၤကူပတူးအတၢ်ဆူးတၢ်ဆါလၢနပျံၤအီၤကိးကလုာ်ဒဲး, ဒီးကစဲဘူးဒီးနၤလီၤ."}
+{"ref": "Deuteronomy 28:61", "kind": "meaning", "severity": "low", "note": "book of the law became testimony", "fix": "ဒီးကယဲၢ်တၢ်ဆါ, ဒီးကယဲၢ်တၢ်သံသတြိာ်လၢအတကွဲးဘၣ်အသးလၢလံာ်တၢ်သိၣ်တၢ်သီအံၤအပူၤခဲလၢာ်န့ၣ်ယွၤကဒုးဘၣ်နၤလၢအီၤတုၤနတုၤလၢတၢ်ဟးဂူာ်ဟးဂီၤလီၤ."}
+{"ref": "Deuteronomy 28:62", "kind": "meaning", "severity": "high", "note": "'left few' became 'gather'; stars of the sky became stones of the earth", "fix": "ဒီးသုမ့ၢ်အါတ့ၢ်ဒ်မူခိၣ်အဆၣ်ဧိၤဖီဧိၤအသိးဘၣ်ဆၣ်ဒီး, သုကအိၣ်လီၤတဲာ်စှၤဂၤလီၤ. အဂ့ၢ်ဒ်အံၤ, နတဒိကနၣ်ဘၣ်ယွၤနကစၢ်အကလုၢ်အကထါဘၣ်လီၤ."}
+{"ref": "Deuteronomy 28:63", "kind": "meaning", "severity": "medium", "note": "'glad' rendered 'forget'; removal from the land garbled", "fix": "ဒီးဒ်ယွၤသးခုလၢသုဖီခိၣ်ဒ်သိးအကမၤဂ့ၤသု, ဒီးမၤအါထီၣ်သုအသိးန့ၣ်, တၢ်ကမၤအသးလၢယွၤအသးကခုလၢသုဖီခိၣ်ဒ်သိးအကမၤဟးဂီၤသု, ဒီးမၤလၢာ်ကွံာ်သုဒ်န့ၣ်သိးလီၤ. ဒီးတၢ်ကထဲးကွံာ်သုလၢကီၢ်ပူၤဖဲနလဲၤမၤန့ၢ်အီၤလီၤ."}
+{"ref": "Deuteronomy 28:64", "kind": "extra", "severity": "high", "note": "inserted 'Jacob said'", "fix": "ဒီးယွၤကမၤလီၤပြံလီၤပြါနၤလၢပှၤကိးကလုာ်ဒဲးအကျါလၢဟီၣ်ခိၣ်အကတၢၢ်အံၤပၢၢ်လၢဟီၣ်ခိၣ်အကတၢၢ်န့ၣ်, ဒီးဖဲန့ၣ်နကမၤကစၢ်အဂၤတဖၣ်အတၢ်, လၢနဲဒၣ်ဒီးနပၢ်တဖၣ်တသ့ၣ်ညါဘၣ်အီၤ, သ့ၣ်ဧိၤဝၣ်ဧိၤ, ဒီးလၢၢ်ဧိၤလ့ဧိၤလီၤ."}
+{"ref": "Deuteronomy 28:65", "kind": "meaning", "severity": "medium", "note": "'no rest' reads as rest; restless heart became 'hot image'", "fix": "လၢပှၤကလုာ်တဖၣ်အကျါန့ၣ်နတအိၣ်ဘှံးဘၣ်, ဒီးနခီၣ်ညါသးအအိၣ်ဘှံးအလီၢ်တအိၣ်ဘၣ်, ဒီးယွၤကဟ့ၣ်လီၤနၤဖဲန့ၣ်လၢတၢ်အသးကနိး, ဒီးတၢ်အမဲာ်ခံး, ဒီးတၢ်အသးလီၤဘှါလီၤ."}
+{"ref": "Deuteronomy 28:66", "kind": "meaning", "severity": "medium", "note": "'fear night and day' lost; life hanging garbled", "fix": "ဒီးနသးသမူကလီၤစဲၤလၢနမဲာ်ညါ, ဒီးနကပျံၤတၢ်သ့သ့တနံၤသီသီတနၤ, ဒီးနသးတအိၣ်ဂၢၢ်ဆိးကျၢၤဘၣ်."}
+{"ref": "Deuteronomy 28:67", "kind": "meaning", "severity": "medium", "note": "morning became evening in both clauses", "fix": "လၢမုၢ်ဂီၤန့ၣ်နကစံး, မ့ၢ်မတၤကဟ့ၣ်လီၤယၤလၢမုၢ်ဟါတဂၤလဲၣ်န့ၣ်, ဒီးလၢမုၢ်ဟါန့ၣ်နကစံးမ့ၢ်မတၤကဟ့ၣ်လီၤယၤလၢမုၢ်ဂီၤတဂၤလဲၣ်န့ၣ်, လၢနသူၣ်ပျံၤသးပျံၤလၢနပျံၤတၢ်အဃိ, ဒီးလၢတၢ်အိၣ်ဖျါလၢနမဲာ်ထံၣ်ဘၣ်အီၤအဃိန့ၣ်လီၤ."}
+{"ref": "Deuteronomy 28:68", "kind": "name", "severity": "high", "note": "Egypt became Israel; 'no one will buy you' lost", "fix": "ဒီးယွၤကဒုးလဲၤကဒီးနၤဆူအဲၤကူပတူးလၢကဘီပူၤ, လၢကျဲလၢယစံးနၤ, နတထံၣ်လၢၤဘၣ်အီၤန့ၣ်ဘၣ်, ဒီးသုကဘၣ်တၢ်ဆါကွံာ်သုဆူသုဒုၣ်သုဒါလၢကုၢ်ပိာ်မုၣ်, ဒီးကုၢ်ပိာ်ခွါအဂီၢ်, ဒီးပှၤပှ့ၤတၢ်တအိၣ်ဘၣ်."}
+{"ref": "Deuteronomy 28:69", "kind": "name", "severity": "medium", "note": "Moab misspelled; covenant at Horeb garbled", "fix": "တၢ်တဖၣ်န့ၣ်မ့ၢ်တၢ်အၢၣ်လီၤအီလီၤအတၢ်ကတိၤလၢယွၤမၤလိာ်စီၤမိၤရှ့, လၢအကမၤဒီးပှၤအံၣ်စရ့လးဖိ, လၢကီၢ်မိၤအးအပူၤ, လၢတၢ်အၢၣ်လီၤအီလီၤလၢအမၤဒီးအီၤလၢဃိၤရ့းအလိၤအဖီခိၣ်န့ၣ်လီၤ."}
+{"done": "Deuteronomy 28", "verses": 69, "flagged": 63}
+{"ref": "Deuteronomy 29:1", "kind": "meaning", "severity": "medium", "note": "servants became fathers; Egypt missing; 'seen with your own eyes' became 'look'", "fix": "ဒီးစီၤမိၤရှ့ကိးထီၣ်ဆူအံၣ်စရ့လးခဲလၢာ်ဒီးစံးဘၣ်အီၤ, သုထံၣ်ဘၣ်လံကယဲၢ်တၢ်လၢယွၤမၤဝဲလၢသုမဲာ်ညါလၢကီၢ်အဲၤကူပတူးအပူၤ, လၢဖၤရိၤ, ဒီးလၢအခ့အပှၤခဲလၢာ်, ဒီးလၢအကီၢ်ဒီဘ့ၣ်ညါ,"}
+{"ref": "Deuteronomy 29:2", "kind": "meaning", "severity": "high", "note": "trials, signs and wonders all became testimony", "fix": "တၢ်လ့ပစီဖးဒိၣ်လၢနမဲာ်ထံၣ်ဘၣ်လံ, တၢ်ပနီၣ်လီၤလး, ဒီးတၢ်လီၤလိၢ်လီၤလးဖးဒိၣ်တဖၣ်န့ၣ်လီၤ."}
+{"ref": "Deuteronomy 29:3", "kind": "meaning", "severity": "low", "note": "'ears to hear' became 'ears to know'", "fix": "ဘၣ်ဆၣ်ဒီးယွၤတဟ့ၣ်လီၤဘၣ်သုသးလၢအသ့ၣ်ညါတၢ်, ဒီးသုမဲာ်လၢအထံၣ်တၢ်, ဒီးသုနၢ်လၢအနၢ်ဟူတၢ်တုၤမုၢ်မဆါတနံၤအံၤဘၣ်."}
+{"ref": "Deuteronomy 29:4", "kind": "meaning", "severity": "medium", "note": "sandals became 'children's clothes'; wilderness became earth", "fix": "ဒီးယဆှၢသုလၢပှၢ်မုၢ်ကနၢအနံၣ်လွံၢ်ဆံလီၤ. သုကူသုသိးတလီၢ်လံၤဘၣ်လၢသုလိၤဘၣ်. ဒီးနခီၣ်ဖံးတလီၢ်လံၤဘၣ်လၢနခီၣ်လိၤဘၣ်,"}
+{"ref": "Deuteronomy 29:6", "kind": "name", "severity": "medium", "note": "Heshbon, Sihon, Og, Bashan misspelled; battle garbled", "fix": "ဒီးတုၤသုဟဲတုၤလၢအလီၢ်ဖဲအံၤဒီး, ဃ့ၡဘိၣ်အစီၤပၤစံဃိၣ်, ဒီးဘၤၡၣ်အစီၤပၤဧိာ်ဟဲသဂၢၢ်ဒုးသုးဒီးပှၤ, ဒီးပကျီကွံာ်အီၤလီၤ."}
+{"ref": "Deuteronomy 29:7", "kind": "name", "severity": "medium", "note": "Reubenites and Manasseh misspelled", "fix": "ဒီးပမၤန့ၢ်အထံအကီၢ်, ဒီးပဟ့ၣ်လီၤအီၤလၢတၢ်န့ၢ်သါလၢပှၤရူၤဘ့ၣ်ဖိ, ဒီးလၢပှၤကးဖိ, ဒီးလၢပှၤမနၤရှ့ၤဖိတခီဒူၣ်လီၤ."}
+{"ref": "Deuteronomy 29:8", "kind": "meaning", "severity": "medium", "note": "'prosper/understand' became 'testify'", "fix": "ဒီးတိၢ်န့ၢ်တၢ်အၢၣ်လီၤအီလီၤအံၤအတၢ်ကတိၤ, ဒီးမၤအီၤဒ်သိးသုကဘီၣ်ထီၣ်ညီထီၣ်လၢကယဲၢ်တၢ်လၢသုမၤအီၤန့ၣ်တက့ၢ်."}
+{"ref": "Deuteronomy 29:9", "kind": "meaning", "severity": "low", "note": "elders became fathers; judges became kings", "fix": "တၢ်လၢမုၢ်မဆါတနံၤအံၤသုဆၢထၢၣ်ခဲလၢာ်လၢယွၤသုကစၢ်အမဲာ်ညါ, သုဒူၣ်တဖၣ်အခိၣ်တဖၣ်, သုသူၣ်က့သးပှၢ်, ဒီးသုပှၤကွဲးလံာ်, အံၣ်စရ့လးအပှၤကညီခဲလၢာ်,"}
+{"ref": "Deuteronomy 29:10", "kind": "meaning", "severity": "medium", "note": "'cuts your wood' became 'draws your oil'", "fix": "သုဖိဒံဖိသၣ်, သုဖိသုမါ, ဒီးနပှၤတခီဘီမုၢ်ဖိလၢအအိၣ်လၢနသူၣ်ဒဲအလီၢ်ပူၤလၢပှၤကူာ်နသ့ၣ်မုၣ်တုၤလၢပှၤဒၢၣ်နထံ,"}
+{"ref": "Deuteronomy 29:11", "kind": "meaning", "severity": "medium", "note": "oath became 'hot image'; enter became return", "fix": "ဒ်သိးနကနုာ်လၢတၢ်အၢၣ်လီၤအီလီၤဒီးယွၤနကစၢ်အပူၤ, ဒီးလၢအဆိၣ်တၢ်လၢအဆိၣ်ဒီးနၤလၢမုၢ်မဆါတနံၤအံၤအပူၤ,"}
+{"ref": "Deuteronomy 29:13", "kind": "meaning", "severity": "high", "note": "'not only with you' became 'I do not make it with you'", "fix": "ဒီးယမၤတၢ်အၢၣ်လီၤအီလီၤဒီးတၢ်ဆိၣ်အံၤထဲလၢသုဝဲဧိၤတမ့ၢ်ဘၣ်,"}
+{"ref": "Deuteronomy 29:16", "kind": "meaning", "severity": "medium", "note": "detestable things and idols became 'great offering'; wood became road; silver garbled", "fix": "ဒီးသုထံၣ်ဘၣ်လံအတၢ်သးဘၣ်အၢ, ဒီးအတၢ်ဂီၤ, သ့ၣ်ဧိၤဝၣ်ဧိၤ, ဒီးလၢၢ်ဧိၤလ့ဧိၤ, ဒီးကျိၣ်ဧိၤစ့ဧိၤ, ဒီးထူဧိၤလွဲဧိၤ, လၢအအိၣ်လၢအကျါလံ."}
+{"ref": "Deuteronomy 29:17", "kind": "meaning", "severity": "medium", "note": "heart turning away rendered 'heart hot, at rest'; root of bitterness garbled", "fix": "ပှၤပိာ်ခွါတဂၤဂ့ၤ, ပှၤပိာ်မုၣ်တဂၤဂ့ၤ, ပှၤတဒူၣ်ဂ့ၤ, ပှၤတဟံၣ်ဂ့ၤ, ကအိၣ်ဘၣ်ဖုးလၢသုကျါလၢအဃၣ်ကွံာ်အသးလၢယွၤပကစၢ်လၢမုၢ်မဆါတနံၤအံၤ, ဒ်သိးအကလဲၤမၤပှၤကလုာ်တဖၣ်န့ၣ်အကစၢ်သ့ၣ်အတၢ်မၤလီၤ. ကအိၣ်ဘၣ်ဖုးလၢသုကျါလၢတၢ်အဂံၢ်လၢအကဲထီၣ်သ့ၣ်ဖိစုၣ်, ဒီးသဘူးအပၤစံၣ်တူး,"}
+{"ref": "Deuteronomy 29:18", "kind": "meaning", "severity": "medium", "note": "'blesses himself in his heart' missing; stubbornness became anger", "fix": "ဒီးတုၤအနၢ်ဟူတၢ်ဆိၣ်အၢအံၤအတၢ်ကတိၤဒီး, တၢ်ကမၤအသးလၢအကဆိၣ်ဂ့ၤလီၤအသးလၢအသးကံၢ်ပူၤ, ဒီးကစံး, ယမ့ၢ်လဲၤတၢ်လၢယသးကီဒ်သိးယကပာ်တၢ်အီမူၤသံးလၢတၢ်သူယသးလၢထံအဖီခိၣ်နာ်သက့ဒီး, ယကအိၣ်ဃူအိၣ်ဖိးလီၤန့ၣ်လီၤ."}
+{"ref": "Deuteronomy 29:19", "kind": "meaning", "severity": "medium", "note": "anger and jealousy both 'hot image'", "fix": "ယွၤတပျၢ်ဘၣ်အီၤဘၣ်. မ့မ့ၢ်ယွၤအသးကထီၣ်, ဒီးအသးက့ၣ်န့ၣ်ကခုၣ်ထီၣ်ဘၣ်ပှၤတဂၤန့ၣ်, ဒီးကယဲၢ်တၢ်ဆိၣ်အၢလၢအကွဲးအသးလၢလံာ်ပူၤအံၤခဲလၢာ်ကဘၣ်အီၤ, ဒီးယွၤကတြူာ်ကွံာ်အမံၤလၢမူခိၣ်အဖီလာ်လီၤ."}
+{"ref": "Deuteronomy 29:20", "kind": "extra", "severity": "high", "note": "inserted 'Jacob said'; 'set apart for evil' became 'to do wrong'", "fix": "ဒီးယွၤကနီၤဖးအီၤလၢပှၤအံၣ်စရ့လးဖိကိးဒူၣ်ဒဲးအကျါ, လၢတၢ်အၢအဂီၢ်, ဒ်တၢ်အၢၣ်လီၤအီလီၤအတၢ်ဆိၣ်အၢခဲလၢာ်လၢအကွဲးအသးလၢလံာ်တၢ်သိၣ်တၢ်သီအံၤအပူၤအသိးန့ၣ်လီၤ."}
+{"ref": "Deuteronomy 29:21", "kind": "meaning", "severity": "medium", "note": "disasters became 'gladness'", "fix": "ဒီးပှၤတစိၤလၢသုလီၢ်ခံ, သုဖိသုလံၤ, လၢအကဂဲၤဆၢထၢၣ်လၢသုလီၢ်ခံ, ဒီးပှၤတခီဘီမုၢ်ဖိလၢအကဟဲလၢထံယံၤကီၢ်ယံၤတဖၣ်န့ၣ်ကစံး, တုၤအထံၣ်ဘၣ်ထံဧိၤကီၢ်ဧိၤအတၢ်နးတၢ်ဖှီၣ်, ဒီးတၢ်ဆူးတၢ်ဆါတဖၣ်လၢယွၤပာ်လၢအပူၤ,"}
+{"ref": "Deuteronomy 29:22", "kind": "name", "severity": "medium", "note": "sulfur and salt became chariot word twice; Sodom and Gomorrah misspelled", "fix": "ဒီးမ့ၣ်အူအီၣ်ကီၢ်ဒီဘ့ၣ်ညါဒီးကးဒီးအံသၣ်, ဒီးတဒိးတၢ်ဖှံအီၤ, ဒီးတသၣ်ထီၣ်ဘၣ်, ဒီးနီၣ်ဧိၤမံၤဧိၤတမဲထီၣ်ဘၣ်လၢအပူၤ, ဒ်တၢ်မၤဟးဂီၤစဒိၣ်, ဒီးဂမိၤရၤ, အၤဒမၤ, ဒီးစဘိအံၣ်လၢယွၤမၤဟးဂီၤလၢအသးထီၣ်, ဒီးအသးကိၢ်လူးအသိးန့ၣ်ဒီး,"}
+{"ref": "Deuteronomy 29:24", "kind": "name", "severity": "high", "note": "abandoned became killed; Egypt became Israel", "fix": "ဒီးပှၤကစံး, အဂ့ၢ်ဒ်အံၤ, မ့ၢ်အဝဲသ့ၣ်တဖၣ်လဲၤသဒၣ်ယွၤအပၢ်တဖၣ်အကစၢ်အတၢ်အၢၣ်လီၤအီလီၤလၢအအၢၣ်လီၤအီလီၤဝဲဒီးအီၤ, ဖဲအဒုးဟးထီၣ်ကွံာ်အီၤလၢကီၢ်အဲၤကူပတူးအပူၤလီၤ."}
+{"ref": "Deuteronomy 29:25", "kind": "meaning", "severity": "medium", "note": "bowed down became 'washed'", "fix": "အဂ့ၢ်ဒ်အံၤ, လဲၤမၤဝဲလၢကစၢ်အဂၤတဖၣ်အတၢ်, ဒီးဘါထီၣ်အီၤ, ကစၢ်တဖၣ်လၢအဝဲသ့ၣ်တသ့ၣ်ညါဘၣ်အီၤ, ဒီးလၢတၢ်တဟ့ၣ်လၢအဂီၢ်ဘၣ်လီၤ."}
+{"ref": "Deuteronomy 29:27", "kind": "meaning", "severity": "low", "note": "'his anger' became 'my anger', repeated", "fix": "ဒီးယွၤထဲးကွံာ်အီၤလၢကီၢ်ပူၤလၢတၢ်သူၣ်ထီၣ်, ဒီးတၢ်သးဟ့, ဒီးတၢ်သးကိၢ်လူးဒိၣ်ဒိၣ်ကလဲာ်, ဒီးကွံာ်တ့ၢ်ကွံာ်အီၤဆူကီၢ်အဂၤတဘ့ၣ်အပူၤ, ဒ်မုၢ်မဆါတနံၤအံၤအသိးန့ၣ်လီၤ."}
+{"ref": "Deuteronomy 29:28", "kind": "meaning", "severity": "low", "note": "revealed things became 'things said'; no aligned Mason verse, fix left for a hand translation"}
+{"done": "Deuteronomy 29", "verses": 28, "flagged": 22}
+{"ref": "Deuteronomy 30:1", "kind": "meaning", "severity": "medium", "note": "blessings became testimony; 'take them to heart' became 'cast them from your heart'", "fix": "ဒီးတုၤတၢ်တဖၣ်န့ၣ်ဘၣ်နၤခဲလၢာ်ဒီး, တၢ်ဆိၣ်ဂ့ၤဒီးတၢ်ဆိၣ်အၢလၢယပာ်လီၤလံလၢသုမဲာ်ညါ, ဒီးသုသ့ၣ်နီၣ်ထီၣ်က့ၤအီၤလၢပှၤကလုာ်ခဲလၢာ်အကျါဖဲယွၤဟီထီၣ်ကွံာ်နၤ,"}
+{"ref": "Deuteronomy 30:2", "kind": "meaning", "severity": "medium", "note": "'listen to his voice' became 'your heart is hot'", "fix": "ဒီးနက့ၤကဒါက့ၤဆူယွၤနကစၢ်, ဒီးနဒိကနၣ်အကလုၢ်, ဒ်ကယဲၢ်တၢ်လၢယမၤလိာ်နၤလၢမုၢ်မဆါတနံၤအံၤအသိးန့ၣ်, နဲဒၣ်, ဒီးနဖိနလံၤ, လၢနသူၣ်ကံၢ်သးလဲ, ဒီးနသးဒီဖျၢၣ်ညါဒီး,"}
+{"ref": "Deuteronomy 30:3", "kind": "meaning", "severity": "medium", "note": "'gather you from the peoples' became 'return you to the peoples'", "fix": "ယွၤနကစၢ်ကဒုးက့ၤက့ၤနကဲကုၢ်တၢ်, ဒီးကသးအိၣ်နၤ, ဒီးကဟဲက့ၤ, ဒီးထၢဖှိၣ်နၤလၢကယဲၢ်ပှၤကလုာ်အကျါဖဲယွၤနကစၢ်မၤလီၤပြံလီၤပြါနၤလီၤ."}
+{"ref": "Deuteronomy 30:5", "kind": "meaning", "severity": "high", "note": "'do good to you' became 'do wrong to you'", "fix": "ဒီးယွၤနကစၢ်ကဒုးက့ၤနုာ်နၤဆူထံဧိၤကီၢ်ဧိၤအပူၤလၢနပၢ်တဖၣ်မၤန့ၢ်အီၤဒီးနကမၤန့ၢ်အီၤ, ဒီးအဝဲဒၣ်ကမၤဂ့ၤနၤ, ဒီးဒုးအါထီၣ်နၤလၢနပၢ်တဖၣ်အဖီခိၣ်လီၤ."}
+{"ref": "Deuteronomy 30:6", "kind": "meaning", "severity": "high", "note": "circumcise became 'hot image'; descendants became blood", "fix": "ဒီးယွၤနကစၢ်ကကူးတရံးနသး, ဒီးနချံနသၣ်အသး, ဒ်သိးနကအဲၣ်ယွၤနကစၢ်လၢနသူၣ်ကံၢ်နသးလဲ, ဒီးနသးဒီဖျၢၣ်ညါ, ဒ်သိးနကမူလီၤ."}
+{"ref": "Deuteronomy 30:7", "kind": "meaning", "severity": "medium", "note": "'those who hate you' became 'those who pity you'", "fix": "ဒီးယွၤနကစၢ်ကပာ်လီၤတၢ်ဆိၣ်အၢအံၤခဲလၢာ်လၢနဒုၣ်နဒါအလိၤ, ဒီးလၢပှၤလၢအသးဟ့နၤ, လၢအမၤအၢမၤသီနၤအလိၤလီၤ."}
+{"ref": "Deuteronomy 30:9", "kind": "meaning", "severity": "medium", "note": "fruit of womb became hand; livestock became household", "fix": "ဒီးယွၤကမၤအါထီၣ်နၤလၢကယဲၢ်နမၤတၢ်လၢနစု, လၢနဒၢလီၢ်အတၤသၣ်ဒီး, ဒီးလၢနဆၣ်ဖိကီၢ်ဖိအတၤသၣ်, ဒီးလၢနဟီၣ်ခိၣ်အတၤသၣ်လၢတၢ်ဂ့ၤအဂီၢ်လီၤ. အဂ့ၢ်ဒ်အံၤ, ယွၤကသးခုကဒီးလၢနဖီခိၣ်, ဒ်အသးခုလၢနပၢ်တဖၣ်အဖီခိၣ်အသိးန့ၣ်လီၤ."}
+{"ref": "Deuteronomy 30:10", "kind": "meaning", "severity": "low", "note": "commandments and book of the law rendered testimony", "fix": "ဒီးနမ့ၢ်ဒိကနၣ်ယွၤနကစၢ်အကလုၢ်အကထါဒ်သိးနကတိၢ်န့ၢ်အတၢ်မၤလိာ်, ဒီးအတၢ်သိၣ်တၢ်သီလၢအကွဲးအသးလၢလံာ်တၢ်သိၣ်တၢ်သီအံၤအပူၤ, ဒီးနမ့ၢ်ဃၣ်လိၤနသးဆူယွၤနကစၢ်အအိၣ်လၢနသူၣ်ကံၢ်သးလဲန့ၣ်ဒီး, တၢ်ကမၤအသးဒ်န့ၣ်လီၤ."}
+{"ref": "Deuteronomy 30:11", "kind": "loop", "severity": "medium", "note": "clause repeated; 'not too difficult, not distant' garbled", "fix": "အဂ့ၢ်ဒ်အံၤ, တၢ်မၤလိာ်အံၤလၢယမၤလိာ်နၤလၢမုၢ်မဆါတနံၤအံၤတအိၣ်သဒၢဘၣ်ဒီးနၤဘၣ်, ဒီးတအိၣ်လၢအယံၤဘၣ်."}
+{"ref": "Deuteronomy 30:12", "kind": "meaning", "severity": "high", "note": "heaven became earth; 'let us hear and do it' negated", "fix": "တအိၣ်ဘၣ်လၢမူခိၣ်လၢနကစံး, မ့ၢ်မတၤကလဲၤထီၣ်ဆူမူခိၣ်, ဒီးဟဲစိာ်အီၤဆူပအိၣ်, ဒ်သိးပကနၢ်ဟူ, ဒီးတိၢ်န့ၢ်အီၤတဂၤလဲၣ်န့ၣ်ဘၣ်."}
+{"ref": "Deuteronomy 30:13", "kind": "name", "severity": "high", "note": "sea became an Israel-like name (ပံၣ်စရ့လး)", "fix": "ဒီးတအိၣ်ဘၣ်လၢပီၣ်လဲၣ်ဝၢ်ဘးခီလၢနကစံး, မ့ၢ်မတၤကလဲၤခီဂာ်ပီၣ်လဲၣ်လၢပဂီၢ်, ဒီးဟဲစိာ်အီၤဆူပအိၣ်, ဒ်သိးပကနၢ်ဟူ, ဒီးတိၢ်န့ၢ်တဂၤလဲၣ်န့ၣ်ဘၣ်."}
+{"ref": "Deuteronomy 30:14", "kind": "meaning", "severity": "low", "note": "mouth became neck", "fix": "မ့မ့ၢ်တၢ်ကတိၤန့ၣ်အိၣ်ဘူးဒီးနၤ, ဖဲနထးခိၣ်, ဒီးလၢနသးကံၢ်ပူၤ, ဒ်သိးနကတိၢ်န့ၢ်အီၤလီၤ."}
+{"ref": "Deuteronomy 30:17", "kind": "meaning", "severity": "high", "note": "'bow down to other gods' became 'seize priests'", "fix": "မ့မ့ၢ်နသးမ့ၢ်ဃၣ်ကွံာ်, ဒီးနမ့ၢ်တဒိကနၣ်ဘၣ်, ဒီးတၢ်မ့ၢ်ကလံာ်န့ၢ်နၤ, ဒီးနဘါထီၣ်ကစၢ်အဂၤတဖၣ်, ဒီးမၤအတၢ်ဒီး,"}
+{"ref": "Deuteronomy 30:18", "kind": "meaning", "severity": "medium", "note": "'I declare' became 'I know'; Jordan misspelled; cross became return", "fix": "ယဒုးနဲၣ်သုလၢမုၢ်မဆါတနံၤအံၤ, လၢသုကဟးဂီၤသပှၢ်တၢၢ်, သုတအိၣ်ကၢအိၣ်ခိးဘၣ်လၢကီၢ်ပူၤဖဲနလဲၤခီဂာ်ယၢ်ဒ့ၣ်ဒ်သိးနကမၤန့ၢ်အီၤဘၣ်."}
+{"ref": "Deuteronomy 30:19", "kind": "meaning", "severity": "high", "note": "'heaven and earth as witnesses' became 'heaven and today'; curse became death", "fix": "တၢ်လၢမုၢ်မဆါတနံၤအံၤယပာ်မူခိၣ်ဒီးဟီၣ်ခိၣ်လၢတၢ်အုၣ်အသးလၢသုဂ့ၢ်လီၤ. ယပာ်လီၤလံတၢ်မူဒီးတၢ်သံ, တၢ်ဆိၣ်ဂ့ၤဒီးတၢ်ဆိၣ်အၢ, လၢသုမဲာ်ညါလံ. ဒီးဃုထၢတၢ်မူ, ဒ်သိးနဲဒၣ်ဒီးနချံနသၣ်ကမူ,"}
+{"ref": "Deuteronomy 30:20", "kind": "meaning", "severity": "medium", "note": "'listening to his voice' became 'hot image'; length of days became today", "fix": "ဒ်သိးနကအဲၣ်ယွၤနကစၢ်, ဒ်သိးနကဒိကနၣ်အကလုၢ်, ဒ်သိးနကစဲဘူးဒီးအီၤ, အဂ့ၢ်ဒ်အံၤ, အဝဲဒၣ်မ့ၢ်နတၢ်မူ, ဒီးနသူၣ်ကၢသးခိးလီၤ, ဒ်သိးနကအိၣ်လၢကီၢ်ပူၤလၢယွၤဆိၣ်တၢ်ဒီးနပၢ်တဖၣ်, ဒီးစီၤအၤဘြၤဟၣ်, စီၤအံၤစဲး, ဒီးစီၤယၤကိာ်လၢအကဟ့ၣ်လီၤဝဲလၢအီၤန့ၣ်တက့ၢ်လီၤ."}
+{"done": "Deuteronomy 30", "verses": 20, "flagged": 16}
+{"ref": "Deuteronomy 31:2", "kind": "meaning", "severity": "medium", "note": "'no longer able to go out and come in' became 'I will return and return'; Jordan misspelled", "fix": "ဒီးစံးဘၣ်အီၤ, တၢ်လၢမုၢ်မဆါတနံၤအံၤယသးအိၣ်အနံၣ်တကယၤခံဆံလီၤ. ယလဲၤထီၣ်ဒီးဟဲနုာ်တကဲလၢၤဘၣ်. ဒီးယွၤစံးဘၣ်ယၤစ့ၢ်ကီး, နတဘၣ်ခီဂာ်ထံကျိယၢ်ဒ့ၣ်အံၤန့ၣ်ဘၣ်."}
+{"ref": "Deuteronomy 31:3", "kind": "name", "severity": "medium", "note": "Joshua misspelled; possess became 'cast away'", "fix": "ယွၤနကစၢ်ကလဲၤခီဂာ်လၢနမဲာ်ညါလီၤ. အဝဲဒၣ်ကမၤဟးဂီၤကွံာ်ပှၤကလုာ်တဖၣ်န့ၣ်လၢနမဲာ်ညါ, ဒီးနကမၤန့ၢ်အီၤလီၤ. စီၤယိၤရှူန့ၣ်အဝဲဒၣ်ကခီဂာ်တၢ်လၢနမဲာ်ညါ, ဒ်ယွၤကတိၤတၢ်အသိးန့ၣ်လီၤ."}
+{"ref": "Deuteronomy 31:4", "kind": "name", "severity": "high", "note": "inserted 'Jacob said'; Amorites, Sihon, Og misspelled", "fix": "ဒီးယွၤကမၤအီၤဒ်အမၤပှၤအမိၢ်ဖိအစီၤပၤတဖၣ်, စီၤစံဃိၣ်, ဒီးစီၤဧိာ်, ဒီးအထံအကီၢ်လၢအမၤသယုၢ်အီၤအသိးန့ၣ်လီၤ."}
+{"ref": "Deuteronomy 31:6", "kind": "meaning", "severity": "high", "note": "'be strong and courageous' became 'be good and holy'; 'do not fear' lost its negation; 'not let you down' became 'no one kills you'", "fix": "ပာ်ဆူၣ်နသး, ဒီးတံးတဟီၣ်တက့ၢ်. ဘၣ်ယိၣ်တၢ်တဂ့ၤ, ဒီးပျံၤအီၤတဂ့ၤ. အဂ့ၢ်ဒ်အံၤ, ယွၤနကစၢ်မ့ၢ်ပှၤလၢအလဲၤတၢ်ဒီးနၤလီၤ. တညိကွံာ်ဘၣ်နၤဘၣ်, ဒီးတလဲၤသဒၣ်ဘၣ်နၤဘၣ်."}
+{"ref": "Deuteronomy 31:7", "kind": "name", "severity": "medium", "note": "Joshua misspelled; 'in the sight of' became 'in the anger of'", "fix": "ဒီးစီၤမိၤရှ့ကိးန့ၢ်စီၤယိၤရှူ, ဒီးစံးဘၣ်အီၤလၢအံၣ်စရ့လးခဲလၢာ်အမဲာ်ညါ, ပာ်ဆူၣ်နသး, ဒီးတံးတဟီၣ်တက့ၢ်. အဂ့ၢ်ဒ်အံၤ, နဘၣ်လဲၤဒီးပှၤဂီၢ်မုၢ်အံၤဆူထံဧိၤကီၢ်ဧိၤလၢယွၤဆိၣ်တၢ်ဒီးအပၢ်တဖၣ်လၢအဟ့ၣ်လီၤအီၤလီၤ. ဒီးနဘၣ်ဒုးမၤန့ၢ်အဝဲသ့ၣ်လၢအီၤလီၤ."}
+{"ref": "Deuteronomy 31:8", "kind": "meaning", "severity": "high", "note": "'not let you down, not abandon' became 'not kill you'; 'do not fear' lost its negation", "fix": "ဒီးယွၤမ့ၢ်ပှၤလၢအလဲၤတၢ်လၢနမဲာ်ညါလီၤ. အဝဲဒၣ်ကအိၣ်ဒီးနၤလီၤ. တညိကွံာ်ဘၣ်နၤဘၣ်, ဒီးတလဲၤသဒၣ်ဘၣ်နၤဘၣ်. ပျံၤတၢ်တဂ့ၤ, ဒီးဘၣ်ယိၣ်တၢ်တဂ့ၤ."}
+{"ref": "Deuteronomy 31:9", "kind": "meaning", "severity": "medium", "note": "wrote became said; ark garbled", "fix": "ဒီးစီၤမိၤရှ့ကွဲးတၢ်သိၣ်တၢ်သီအံၤ, ဒီးဟ့ၣ်လီၤအီၤလၢပှၤလုၢ်တၢ်အဒိၣ်စီၤလ့ၤဝံအဖိခွါလၢအစိာ်ယွၤအတၢ်အၢၣ်လီၤအီလီၤအတလါ, ဒီးလၢအံၣ်စရ့လးအပှၤသူၣ်က့သးပှၢ်ခဲလၢာ်လီၤ."}
+{"ref": "Deuteronomy 31:10", "kind": "meaning", "severity": "high", "note": "year of remission and festival of booths lost; 'today' repeated", "fix": "ဒီးစီၤမိၤရှ့မၤလိာ်အီၤ, ဒီးစံးဝဲဒၣ်, နွံနံၣ်အကတၢၢ်, လၢတၢ်ပျၢ်အနံၣ်အတၢ်အိၣ်ဖှိၣ်အပူၤ, လၢဘူၣ်ဒဲအပူၤန့ၣ်,"}
+{"ref": "Deuteronomy 31:11", "kind": "meaning", "severity": "medium", "note": "'see the face of the LORD' became 'return'; read became know", "fix": "တုၤအံၣ်စရ့လးခဲလၢာ်ဟဲဒုးနဲၣ်အသးလၢယွၤနကစၢ်အမဲာ်ညါဖဲအလီၢ်လၢအကဃုထၢအီၤဒီး, နဘၣ်ဖးတၢ်သိၣ်တၢ်သီအံၤလၢအံၣ်စရ့လးခဲလၢာ်အမဲာ်ညါလၢအနၢ်ပူၤန့ၣ်လီၤ."}
+{"ref": "Deuteronomy 31:12", "kind": "meaning", "severity": "medium", "note": "men, women, children became 'people, fathers, sons'", "fix": "ဒုးအိၣ်ဖှိၣ်ရိဖှိၣ်ပှၤဂီၢ်မုၢ်, ပိာ်ခွါဒီးပိာ်မုၣ်, ဒီးဖိဒံဖိသၣ်, ဒီးပှၤတခီဘီမုၢ်ဖိလၢအအိၣ်လၢနပဲတရီအပူၤ, ဒ်သိးအကနၢ်ဟူ, ဒီးကမၤလိတၢ်, ဒီးပျံၤယွၤသုကစၢ်, ဒီးပလီၢ်နသးလၢအကမၤတၢ်သိၣ်တၢ်သီအံၤအတၢ်ကတိၤခဲလၢာ်,"}
+{"ref": "Deuteronomy 31:13", "kind": "meaning", "severity": "low", "note": "fear became 'look at face'; Jordan misspelled", "fix": "ဒီးဒ်သိးအဖိလၢအတသ့ၣ်ညါတၢ်တဖၣ်န့ၣ်ကနၢ်ဟူ, ဒီးမၤလိတၢ်ပျံၤယွၤသုကစၢ်ကိးမုၢ်နံၤမုၢ်နၤလၢသုမူလၢထံဧိၤကီၢ်ဧိၤအပူၤဖဲသုလဲၤခီဂာ်ယၢ်ဒ့ၣ်ဒ်သိးသုကမၤန့ၢ်အီၤလီၤ."}
+{"ref": "Deuteronomy 31:14", "kind": "name", "severity": "high", "note": "speaker 'the LORD' replaced by Joshua (misspelled)", "fix": "ဒီးယွၤစံးဘၣ်စီၤမိၤရှ့, ကွၢ်ကွၢ်, နမုၢ်နံၤလၢနဘၣ်သံန့ၣ်သုးဘူးအသးလီၤ. ကိးန့ၢ်စီၤယိၤရှူ, ဒီးဆၢထၢၣ်လၢတၢ်အိၣ်ဖှိၣ်အဒဲပူၤ, ဒ်သိးယကမၤလိာ်အီၤန့ၣ်တက့ၢ်. ဒီးစီၤမိၤရှ့ဒီးစီၤယိၤရှူလဲၤတၢ်, ဒီးဆၢထၢၣ်လၢတၢ်အိၣ်ဖှိၣ်အဒဲပူၤလီၤ."}
+{"ref": "Deuteronomy 31:15", "kind": "name", "severity": "high", "note": "inserted 'Jacob said'; pillar of cloud lost", "fix": "ဒီးယွၤအိၣ်ဖျါထီၣ်လၢဒဲပူၤလၢတၢ်အၢၣ်အထူၣ်, ဒီးတၢ်အၢၣ်အထူၣ်ဆၢထၢၣ်လၢဒဲအကျဲစၢၤအဖီခိၣ်လီၤ."}
+{"ref": "Deuteronomy 31:16", "kind": "name", "severity": "high", "note": "'The LORD said to Moses' became 'Jacob said'", "fix": "ဒီးယွၤစံးဘၣ်စီၤမိၤရှ့, ကွၢ်ကွၢ်, နဘၣ်မံဒီးနပၢ်တဖၣ်လီၤ. ဒီးပှၤဂီၢ်မုၢ်အံၤကဂဲၤဆၢထၢၣ်, ဒီးလဲၤမၤကမၣ်ထွဲပှၤတခီဘီမုၢ်ဖိလၢထံဧိၤကီၢ်ဧိၤအပူၤဖဲအလဲၤအိၣ်လၢအကျါအကစၢ်တဖၣ်အခံ, ဒီးကလဲၤသဒၣ်ယၤ, ဒီးမၤဟးဂီၤယတၢ်အၢၣ်လီၤအီလီၤလၢယမၤဒီးအီၤလီၤ."}
+{"ref": "Deuteronomy 31:17", "kind": "meaning", "severity": "medium", "note": "'hide My face' became 'hide My heart'; bitter things became 'hot image'", "fix": "ဒီးလၢမုၢ်တနံၤန့ၣ်ယသးထီၣ်ကကဲၤထီၣ်ဘၣ်အီၤဒီးယကလဲၤသဒၣ်အီၤ, ဒီးယကပာ်သဒၢယမဲာ်လၢအီၤ, ဒီးတၢ်ကအီၣ်ကွံာ်အီၤ, ဒီးတၢ်အၢတၢ်သီ, ဒီးတၢ်ကိၢ်တၢ်ဂီၤအါမံၤကဘၣ်အီၤလီၤ. ဒီးလၢမုၢ်တနံၤန့ၣ်ကစံးဝဲ, တၢ်အၢတၢ်သီအံၤဘၣ်ပှၤလၢပကစၢ်တအိၣ်ဘၣ်လၢပကျါအဃိန့ၣ်, တမ့ၢ်ဘၣ်ဧါ."}
+{"ref": "Deuteronomy 31:18", "kind": "meaning", "severity": "low", "note": "'hide My face' became 'hide My heart'", "fix": "ဒီးယကပာ်သဒၢယမဲာ်လၢမုၢ်တနံၤန့ၣ်သပှၢ်တၢၢ်လၢတၢ်အၢတၢ်သီခဲလၢာ်လၢအမၤတ့ၢ်ဝဲအဃိလီၤ. အဂ့ၢ်ဒ်အံၤ, ဃၣ်အသးဆူကစၢ်အဂၤတဖၣ်အအိၣ်လီၤ."}
+{"ref": "Deuteronomy 31:19", "kind": "meaning", "severity": "medium", "note": "song became testimony; teach became know; mouths became 'plain'", "fix": "ဒီးခဲကနံၣ်အံၤကွဲးတၢ်သးဝံၣ်အံၤလၢသုဂီၢ်, ဒီးသိၣ်လိပှၤအံၣ်စရ့လးဖိလၢအီၤတက့ၢ်. ပာ်ဝဲလၢအကိာ်ပူၤ, ဒ်သိးတၢ်သးဝံၣ်အံၤကကဲထီၣ်တၢ်အုၣ်အသးလၢယဂီၢ်ထီဒါပှၤအံၣ်စရ့လးဖိန့ၣ်တက့ၢ်."}
+{"ref": "Deuteronomy 31:20", "kind": "meaning", "severity": "medium", "note": "milk and honey garbled; satisfied and fat became repeated 'pledge'", "fix": "အဂ့ၢ်ဒ်အံၤ, တုၤယဒုးလဲၤနုာ်အီၤဆူထံဧိၤကီၢ်ဧိၤအပူၤလၢယဆိၣ်တၢ်လၢအပၢ်တဖၣ်, လၢအယွၤဝဲဒီးတၢ်နုၢ်ထံဒီးကနဲစီ, အဝဲသ့ၣ်အီၣ်ဝဲဒီးဘျဲးအီၣ်, ဒီးဘီၣ်ထီၣ်ဒီး, ကဃၣ်အသးဆူကစၢ်အဂၤတဖၣ်အအိၣ်, ဒီးမၤအတၢ်, ဒီးမၤသးထီၣ်ယၤ, ဒီးမၤဟးဂီၤယတၢ်အၢၣ်လီၤအီလီၤလီၤ."}
+{"ref": "Deuteronomy 31:21", "kind": "meaning", "severity": "medium", "note": "song became testimony; descendants' mouths garbled", "fix": "ဒီးတုၤအဘၣ်တၢ်အၢတၢ်သီ, တၢ်ကိၢ်တၢ်ဂီၤအါမံၤဒီး, တၢ်ကမၤအသးလၢတၢ်သးဝံၣ်အံၤကအုၣ်အသးထီဒါအီၤ, ဒ်ပှၤအုၣ်အသးအသိးန့ၣ်လီၤ. အဂ့ၢ်ဒ်အံၤ, တဘၣ်ဘၣ်တၢ်သးပ့ၤနီၣ်အီၤလၢအချံအသၣ်အထးခိၣ်ဘၣ်. အဂ့ၢ်ဒ်အံၤ, ယသ့ၣ်ညါအတၢ်ဆိကမိၣ်လၢအဆိကမိၣ်ခဲကနံၣ်အံၤဒၣ်လဲာ်လၢယတချုးဒုးလဲၤနုာ်ဒံးဘၣ်အီၤဆူကီၢ်ပူၤလၢယဆိၣ်တၢ်လၢအဂ့ၢ်လီၤ."}
+{"ref": "Deuteronomy 31:22", "kind": "meaning", "severity": "low", "note": "song became 'law'; taught became 'made known'", "fix": "ဒီးစီၤမိၤရှ့ကွဲးတၢ်သးဝံၣ်အံၤလၢမုၢ်တနံၤဃီန့ၣ်, ဒီးသိၣ်လိပှၤအံၣ်စရ့လးဖိလၢအီၤလီၤ."}
+{"ref": "Deuteronomy 31:23", "kind": "name", "severity": "high", "note": "Nun became invented 'Mr Nia'; Joshua misspelled", "fix": "ဒီးမၤလိာ်စီၤနိၣ်အဖိခွါစီၤယိၤရှူ, ဒီးစံးဝဲဒၣ်, ပာ်ဆူၣ်နသး, ဒီးတံးတဟီၣ်တက့ၢ်. အဂ့ၢ်ဒ်အံၤ, နကဒုးလဲၤနုာ်ပှၤအံၣ်စရ့လးဖိဆူကီၢ်တဘ့ၣ်အပူၤလၢယဆိၣ်တၢ်လၢအဂ့ၢ်ဒီးအီၤ, ဒီးယကအိၣ်ဒီးနၤလီၤ."}
+{"ref": "Deuteronomy 31:24", "kind": "meaning", "severity": "low", "note": "'finished writing' became 'said, wrote'", "fix": "ဒီးတုၤစီၤမိၤရှ့ကွဲးတၢ်သိၣ်တၢ်သီအံၤအတၢ်ကတိၤလၢလံာ်ပူၤဝံၤတုၤအလၢာ်ဒီး,"}
+{"ref": "Deuteronomy 31:25", "kind": "name", "severity": "high", "note": "invented 'Mr Silu' and Aaron inserted as speakers", "fix": "တၢ်မၤအသးလၢစီၤမိၤရှ့မၤလိာ်ပှၤလ့ၤဝံဖိလၢအကစိာ်ယွၤအတၢ်အၢၣ်လီၤအီလီၤအတလါ, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Deuteronomy 31:26", "kind": "meaning", "severity": "medium", "note": "book of the law became testimony; 'beside the ark' became 'head'", "fix": "ဟံးန့ၢ်လံာ်တၢ်သိၣ်တၢ်သီအံၤ, ဒီးပာ်အီၤလၢယွၤသုကစၢ်အတၢ်အၢၣ်လီၤအီလီၤအတလါအကပၤန့ၣ်, ဒ်သိးအကအိၣ်ဖျဲၣ်ဖဲန့ၣ်လၢတၢ်အုၣ်အသးထီဒါနၤအဂီၢ်န့ၣ်တက့ၢ်."}
+{"ref": "Deuteronomy 31:27", "kind": "meaning", "severity": "high", "note": "inserted 'the LORD said'; rebellion became righteousness", "fix": "အဂ့ၢ်ဒ်အံၤ, ယသ့ၣ်ညါနပူထီၣ်တၢ်, ဒီးနကိာ်ဆူၣ်လီၤ. ကွၢ်ကွၢ်, လၢယမူဒံးဒီးသုအဖၢမုၢ်န့ၣ်လၢမုၢ်မဆါတနံၤအံၤ, သုပူထီၣ်ယွၤလီၤ. ဒီးယသံအလီၢ်ခံန့ၣ်အါန့ၢ်အန့ၣ်တက့ၢ်ဆံးဒိၣ်လဲၣ်."}
+{"ref": "Deuteronomy 31:28", "kind": "meaning", "severity": "medium", "note": "officials became witnesses; hearing became anger", "fix": "ဒုးအိၣ်ဖှိၣ်သုဒူၣ်တဖၣ်အသူၣ်က့အသးပှၢ်ခဲလၢာ်, ဒီးသုပှၤကွဲးလံာ်တဖၣ်ဆူယအိၣ်, ဒ်သိးယကကတိၤတၢ်ကတိၤအံၤလၢအနၢ်ပူၤ, ဒီးပာ်မူခိၣ်ဒီးဟီၣ်ခိၣ်လၢတၢ်အုၣ်အသးထီဒါအီၤလီၤ."}
+{"ref": "Deuteronomy 31:29", "kind": "extra", "severity": "medium", "note": "inserted 'the LORD said' in Moses' speech", "fix": "အဂ့ၢ်ဒ်အံၤ, ယသ့ၣ်ညါလၢယသံအလီၢ်ခံန့ၣ်, သုကမၤဘၣ်အၢသုသး, ဒီးဃၣ်ကပၤလၢကျဲပူၤလၢယမၤလိာ်သုဒီးတၢ်အၢကဘၣ်သုလၢမုၢ်နံၤအလီၢ်ခံတဖၣ်န့ၣ်လီၤ. အဂ့ၢ်ဒ်အံၤ, သုကမၤတၢ်အၢလၢယွၤအမဲာ်ညါလၢအကဒုးသးထီၣ်အီၤလၢသုမၤတၢ်လၢသုစုအဃိလီၤ."}
+{"done": "Deuteronomy 31", "verses": 30, "flagged": 27}
+{"ref": "Deuteronomy 32:1", "kind": "meaning", "severity": "medium", "note": "'give ear' became 'be glad'; mouth became neck", "fix": "ကနၣ်, မူခိၣ်ဧၢ, ဒီးယကကတိၤတၢ်, ဒိကနၣ်, ဟီၣ်ခိၣ်ဧၢ, ယထးခိၣ်အတၢ်ကတိၤ,"}
+{"ref": "Deuteronomy 32:2", "kind": "meaning", "severity": "high", "note": "rain became fire; teaching became testimony; grass became the oil/sheep word", "fix": "ယတၢ်သိၣ်တၢ်သီကဟဲလီၤဒ်တၢ်ဟဲစူၤအသိး, ယကလုၢ်ကလီၤဒ်ပစီၤထံအသိး, ဒ်တၢ်သဖှံာ်လၢတၢ်မဲထီၣ်သီအဖီခိၣ်အသိး, ဒီးဒ်ပစီၤထံအဖျၢၣ်လၢနီၣ်ဧိၤမံၤဧိၤအဖီခိၣ်အသိး,"}
+{"ref": "Deuteronomy 32:3", "kind": "meaning", "severity": "low", "note": "name became voice", "fix": "အဂ့ၢ်ဒ်အံၤ, ယဒုးဟူထီၣ်ယွၤအမံၤန့ၣ်လီၤ. ပာ်တၢ်ဒိၣ်လၢပကစၢ်တက့ၢ်."}
+{"ref": "Deuteronomy 32:4", "kind": "meaning", "severity": "high", "note": "'his works are perfect' became 'his work is in vain'", "fix": "မ့ၢ်ဝဲလၢလၢၢ်တဖျၢၣ်, အတၢ်မၤလၢဝဲပှဲၤဝဲ, အဂ့ၢ်ဒ်အံၤ, အကျဲခဲလၢာ်မ့ၢ်တၢ်စံၣ်ညီၣ်လီၤ. မ့ၢ်တၢ်မ့ၢ်တၢ်တီအကစၢ်, ဒီးတၢ်အၢတအိၣ်လၢအီၤ, တၢ်တီဒီးတၢ်လိၤမ့ၢ်အဝဲဒၣ်လီၤ."}
+{"ref": "Deuteronomy 32:5", "kind": "meaning", "severity": "high", "note": "inverted: 'the fathers did not do wrong to him'", "fix": "အဝဲသ့ၣ်အိၣ်ဒီးတၢ်သးဘၣ်အၢ, တမ့ၢ်ဘၣ်အဖိ, မ့ၢ်တၢ်အမဲၣ်, မ့ၢ်ပှၤတစိၤလၢအသးက့ၣ်ဒီးလီတၢ်လီၤ."}
+{"ref": "Deuteronomy 32:6", "kind": "meaning", "severity": "high", "note": "'foolish and unwise people' became 'righteous people'; bought and formed garbled", "fix": "သုမၤက့ၤယွၤလၢတၢ်န့ၣ်ဧါ. ပှၤဟးဂီၤဖိ, ဒီးကူၣ်တၢ်တသ့ဘၣ်ပှၤဂီၢ်မုၢ်ဧၢ, မ့ၢ်နပၢ်, ပှၤလၢအပှ့ၤနၤ, တမ့ၢ်ဘၣ်ဧါ. အဝဲဒၣ်တ့နၤ, ဒီးဒုးအိၣ်ကျၢၤနၤ, တမ့ၢ်ဘၣ်ဧါ."}
+{"ref": "Deuteronomy 32:7", "kind": "meaning", "severity": "medium", "note": "remember became know; 'ask your father' became 'answer your father'; elders lost", "fix": "သ့ၣ်နီၣ်ထီၣ်က့ၤမုၢ်နံၤတဖၣ်လၢပျၢၤ, ဆိကမိၣ်အါစိၤအါဃၣ်အနံၣ်တဖၣ်တက့ၢ်. သံကွၢ်နပၢ်, ဒီးကဒုးနဲၣ်နၤ, နပှၤသူၣ်က့သးပှၢ်, ဒီးကစံးဘၣ်နၤ,"}
+{"ref": "Deuteronomy 32:8", "kind": "meaning", "severity": "medium", "note": "Most High became 'the one above'; divided/set boundaries all 'scatter'", "fix": "ဖဲတၢ်ထီကတၢၢ်နီၤဖးပှၤကလုာ်အတၢ်န့ၢ်သါအဆၢ, ဖဲအမၤလီၤမုၢ်လီၤဖးပှၤကညီဖိဒီး, ပာ်ပှၤဂီၢ်မုၢ်အဃၢၤတဖၣ်, ဒ်ပှၤအံၣ်စရ့လးဖိအတၢ်ဂံၢ်အသိးလီၤ."}
+{"ref": "Deuteronomy 32:9", "kind": "meaning", "severity": "low", "note": "portion became heart", "fix": "အဂ့ၢ်ဒ်အံၤ, ယွၤအဂီၢ်န့ၣ်မ့ၢ်အပှၤဂီၢ်မုၢ်, ဒီးအန့ၢ်ဘၣ်သါအဂီၢ်န့ၣ်မ့ၢ်စီၤယၤကိာ်လီၤ."}
+{"ref": "Deuteronomy 32:10", "kind": "meaning", "severity": "high", "note": "desert and wasteland garbled; instructed became testified; 'apple of his eye' lost", "fix": "ထံၣ်န့ၢ်အီၤလၢကီၢ်မုၢ်ကနၢတဘ့ၣ်အပူၤ, ဒီးလၢပှၢ်မုၢ်ကနၢအိၣ်သယုၢ်အိၣ်ဒီးတၢ်သီၣ်အပူၤ, ဆှၢဝ့ၤဝီၤအီၤ, သိၣ်က့ၤသီက့ၤအီၤ, ကွၢ်က့ၤအီၤ, ဒ်အမဲာ်ပှၤဖိအသိး,"}
+{"ref": "Deuteronomy 32:11", "kind": "meaning", "severity": "high", "note": "eagle became fire; wings became hand", "fix": "ဒ်လံာ်ကြီကြာ်ထိၣ်ဂဲၤအသွံ, ဟုအဖိ, ယၤထီၣ်အဒံးဆ့, ဟံးန့ၢ်အီၤ, စိာ်ထီၣ်အီၤလၢအဒံးဆ့အဖီခိၣ်အသိး,"}
+{"ref": "Deuteronomy 32:12", "kind": "extra", "severity": "high", "note": "'no foreign god' became 'no Christ (ခရံာ်) of the earth'", "fix": "ယွၤဆှၢအီၤတဂၤဃီ, ဒီးတခီဘီမုၢ်ဖိအကစၢ်တအိၣ်ဘၣ်ဒီးအီၤဘၣ်."}
+{"ref": "Deuteronomy 32:13", "kind": "meaning", "severity": "high", "note": "honey from the rock became water; oil from flint became chicken/fat; produce lost", "fix": "ဒုးဒိးအီၤလၢဟီၣ်ခိၣ်အလီၢ်ထီၣ်ထီတဖၣ်, ဒ်သိးအကအီၣ်စံာ်ဧိၤပှဲၤဧိၤအတၢ်အါထီၣ်, ဒီးဒုးစူၢ်အီၤလၢကနဲစီလၢလၢၢ်ပူၤ, ဒီးသိလၢလၢၢ်မ့ၣ်ပူၤ,"}
+{"ref": "Deuteronomy 32:14", "kind": "meaning", "severity": "high", "note": "curds, milk, fat of lambs garbled; wheat became blood", "fix": "ဂီၤဖံးအနုၢ်ထံလီၤသကၤ, ဒီးသိအနုၢ်ထံ, အိၣ်ဒီးသိဖိအသိ, ဒီးဘၤၡၣ်အသိဖါ, ဒီးမဲာ်တဲးလဲး, အိၣ်ဒီးဘုကၠူၣ်အကလ့ၢ်အသိ, ဒီးနအီစပံးသၣ်အသွံၣ်စပံးထံလီၤ."}
+{"ref": "Deuteronomy 32:15", "kind": "name", "severity": "high", "note": "Jeshurun misspelled; 'grew fat and kicked' became 'hot image'; Rock of salvation lost", "fix": "ဒီးယရှူရိၣ်ဘီၣ်ထီၣ်, ဒီးတကျာ်ထီၣ်, နဘီၣ်ထီၣ်လံ, နဘီၣ်လုၤကုၤ, နဘီၣ်ဖျၢၣ်ကလာ်လၢသိဒီဂၤညါလံ. တုၤနုၤတစုလဲၤသဒၣ်ယွၤလၢအတ့အီၤ, ဒီးမၤတရီတပါအတၢ်အုၣ်က့ၤခီၣ်က့ၤအီၤအလၢၢ်တတဖျၢၣ်လီၤ."}
+{"ref": "Deuteronomy 32:16", "kind": "meaning", "severity": "medium", "note": "jealousy and abominations garbled; 'foreign' lost", "fix": "အဝဲသ့ၣ်ဒုးက့ၣ်အသးလၢပှၤတခီဘီမုၢ်ဖိအတၢ်, မၤသးထီၣ်အီၤလၢတၢ်သးဘၣ်အၢ,"}
+{"ref": "Deuteronomy 32:17", "kind": "meaning", "severity": "high", "note": "sacrificed became 'gave testimony'; king inserted; 'did not fear' garbled", "fix": "လုၢ်တၢ်လၢတၢ်ဂီၤ, တမ့ၢ်ဘၣ်ယွၤဘၣ်. ကစၢ်တဖၣ်လၢအတသ့ၣ်ညါဘၣ်, လၢအသီ, လၢအဟဲလၢတၢ်အဃၢၤ, လၢသုပၢ်တဖၣ်တပျံၤဘၣ်အီၤဘၣ်."}
+{"ref": "Deuteronomy 32:18", "kind": "meaning", "severity": "medium", "note": "Rock became stone; 'begot you' and 'gave you birth' both 'sowed you'", "fix": "လၢၢ်လၢအထီၣ်ဖိနၤတဖျၢၣ်န့ၣ်နတပးကဲဘၣ်, ဒီးနသးပ့ၤနီၣ်လံယွၤလၢအတ့လီၤနၤလီၤ."}
+{"ref": "Deuteronomy 32:20", "kind": "meaning", "severity": "medium", "note": "'hide my face' became 'hide my heart'; 'no faith' garbled", "fix": "ဒီးစံးဝဲဒၣ်, ယကပာ်သဒၢယမဲာ်လၢအီၤ, ဒီးအကတၢၢ်ကမၤအသးဒ်လဲၣ်ဒ်လဲၣ်န့ၣ်ယကကွၢ်, အဂ့ၢ်ဒ်အံၤ, မ့ၢ်ပှၤတစိၤလၢအမၤက့ၣ်အသး, ဖိသၣ်လၢအတၢ်မ့ၢ်တၢ်တီတအိၣ်,"}
+{"ref": "Deuteronomy 32:21", "kind": "meaning", "severity": "medium", "note": "'what is not a god' lost the negation; foolish nation garbled", "fix": "ဒုးက့ၣ်ယသးလၢတၢ်လၢအတမ့ၢ်ဘၣ်ကစၢ်, မၤသးထီၣ်ယၤလၢအတၢ်ကလီကလီလီၤ. ယကဒုးသးက့ၣ်အီၤလၢတၢ်အတမ့ၢ်ဘၣ်ပှၤကလုာ်, ယကမၤသးထီၣ်အီၤလၢပှၤဟးဂီၤဖိတကလုာ်,"}
+{"ref": "Deuteronomy 32:22", "kind": "name", "severity": "high", "note": "inserted 'the LORD said'; Sheol became Syria", "fix": "အဂ့ၢ်ဒ်အံၤ, မ့ၣ်အူဆိၣ်ကဲၤထီၣ်အသးလၢယသးထီၣ်, လၢအကအီၣ်တၢ်ပၢၢ်လၢပျုၤပူၤအခံဒး, ဒီးကအီၣ်ကွံာ်ဟီၣ်ခိၣ်ဒီးအတၢ်အါထီၣ်, ဒီးကဆူးထီၣ်ကွံာ်ကစၢၢ်ကလိအခီၣ်ထံးတဖၣ်လီၤ."}
+{"ref": "Deuteronomy 32:23", "kind": "meaning", "severity": "medium", "note": "arrows became 'my neck'", "fix": "ယကပာ်ဖှိၣ်တၢ်အၢတဖၣ်လၢအဖီခိၣ်, ယကမၤလၢာ်ယပျၢ်လၢအလိၤလီၤ."}
+{"ref": "Deuteronomy 32:24", "kind": "name", "severity": "high", "note": "hunger, heat, disease, beasts garbled; venom became 'Pyin-Israel's blood'", "fix": "ကလၢာ်ဝဲလၢတၢ်သၣ်ဝံၤလီၤဒိ, ဒီးလၢတၢ်သံသတြိာ်မ့ၣ်အူ, ဒီးတၢ်မၤဟးဂီၤနးနးကလဲာ်, ဒီးယကမၢလီၤဆၣ်ဖိကီၢ်ဖိအမဲဧိၤခီဧိၤဆူအအိၣ်, ဒီးတၢ်စွါလၢဟီၣ်ခိၣ်အကမူၣ်ကျါတဖၣ်အစုၣ်,"}
+{"ref": "Deuteronomy 32:25", "kind": "loop", "severity": "high", "note": "syllable loop; terror lost; young man, maiden, infant, old man garbled", "fix": "နးဧိၤဘီဧိၤလၢခိ, ဒီးတၢ်ပျံၤတၢ်ဖုးလၢဒၢးပူၤ, ကမၤဟးဂီၤပှၤဖိၣ်သၣ်ခွါ, ဒီးပှၤမုၣ်လိၣ်ဘိ, ဖိသၣ်အီနုၢ်, ဒီးပှၤခိၣ်ဝါ."}
+{"ref": "Deuteronomy 32:26", "kind": "meaning", "severity": "low", "note": "memory became word", "fix": "ယစံးယကအူပြံပြါအီၤ, ယကဒုးတုာ်တၢ်သ့ၣ်နီၣ်ထီၣ်က့ၤအီၤလၢပှၤကညီအကျါလီၤ."}
+{"ref": "Deuteronomy 32:27", "kind": "meaning", "severity": "medium", "note": "feared became 'look at face'; 'our hand is high' garbled", "fix": "မ့တမ့ၢ်ဘၣ်ယဘၣ်ယိၣ်တၢ်လၢတၢ်အဒုၣ်အဒါကပာ်အသးထီၣ်ထီဒီး, ယကမၤတ့ၢ်လီၤ. ပှၤထီဒါအီၤတဖၣ်ကမၤလီၤလးဘၣ်ဖုးအသး, ကစံးဘၣ်ဖုး, ပစုအိၣ်ထီၣ်ထီ, ဒီးယွၤတမၤဘၣ်တၢ်ခဲလၢာ်အံၤဘၣ်."}
+{"ref": "Deuteronomy 32:28", "kind": "extra", "severity": "medium", "note": "inserted 'the LORD said'; nation became earth", "fix": "မ့ၢ်ပှၤတကလုာ်လၢတၢ်ကူၣ်လိာ်တအိၣ်, ဒီးတၢ်သူၣ်ဆးသးဆးတအိၣ်လၢအပူၤဘၣ်."}
+{"ref": "Deuteronomy 32:29", "kind": "meaning", "severity": "medium", "note": "'if only they were wise' became 'if they know'; future became today", "fix": "မ်အကူၣ်တၢ်သ့တက့ၢ်. မ်အနၢ်ကပၢၢ်တၢ်အံၤ, ဒီးဆိကမိၣ်တၢ်လၢအလီၢ်ခံန့ၣ်တက့ၢ်."}
+{"ref": "Deuteronomy 32:30", "kind": "meaning", "severity": "high", "note": "thousand and ten thousand garbled; 'their Rock had sold them' became 'their stone did not cast them away'", "fix": "အလၢၢ်တဖျၢၣ်မ့ၢ်တဆါကွံာ်အီၤ, ဒီးယွၤမ့ၢ်တကးတံာ်ဃာ်အခံဘၣ်ဒီး, ပှၤတဂၤကလဲၤဟီထီၣ်ကွံာ်ပှၤတကထိ, ဒီးခံဂၤကဒုးဃ့ၢ်ထီၣ်ကွံာ်ပှၤတကလးဒ်လဲၣ်."}
+{"ref": "Deuteronomy 32:32", "kind": "name", "severity": "medium", "note": "Sodom and Gomorrah misspelled; bitter clusters became chariot word", "fix": "အဂ့ၢ်ဒ်အံၤ, အစပံးမုၢ်မ့ၢ်စဒိၣ်အစပံးမုၢ်, ဒီးလၢဂမိရၤအစပံးမုၢ်အလီၢ်လီၤ. အစပံးသၣ်မ့ၢ်စပံးသၣ်အစုၣ်, အကူၤတဖၣ်ခၣ်ဝဲလီၤ."}
+{"ref": "Deuteronomy 32:33", "kind": "loop", "severity": "high", "note": "poison of serpents became 'sheep meat', repeated", "fix": "အစပံးထံမ့ၢ်ပယိၤအစုၣ်, ဒီးဂုၢ်သီအစုၣ်အၢလီၤ. တၢ်အံၤအိၣ်ပာ်ဖှိၣ်ဒီးယၤ,"}
+{"ref": "Deuteronomy 32:34", "kind": "meaning", "severity": "low", "note": "treasures became testimony", "fix": "ဘၣ်တၢ်စဲဃၣ်ပနီၣ်လၢယတၢ်လုၢ်ဒိၣ်ပှ့ၤဒိၣ်အပူၤ, တမ့ၢ်ဘၣ်ဧါ."}
+{"ref": "Deuteronomy 32:35", "kind": "meaning", "severity": "high", "note": "vengeance and retribution became 'hot image'; day of doom garbled", "fix": "တၢ်မၤဆၢတၢ်အၢအိၣ်ဒီးယၤ, ဒီးတၢ်ကမၤဆၢတၢ်, လၢအကတီၢ်ဖဲအခီၣ်ကတလံာ်လီၤ. အဂ့ၢ်ဒ်အံၤ, အတၢ်နးတၢ်ဖှီၣ်အမုၢ်တနံၤဘူးထီၣ်လံ, ဒီးတၢ်လၢအကတဲာ်ကတီၤအသးလၢအဂီၢ်န့ၣ်ဟဲချ့,"}
+{"ref": "Deuteronomy 32:36", "kind": "meaning", "severity": "high", "note": "'judge his people' became 'do wrong to his people'; compassion became 'make nothing'", "fix": "ဘၣ်ဆၣ်ဒီးတုၤအထံၣ်လၢအစုတအိၣ်လၢၤဘၣ်ဒီး, ဒီးတၢ်အိၣ်ကးတံာ်ဃာ်အခံမ့ၢ်ဂ့ၤ, တၢ်အိၣ်လီၤတဲာ်သဘျ့မ့ၢ်ဂ့ၤတအိၣ်ဘၣ်ဒီး, ယွၤကစံၣ်ညီၣ်အပှၤဂီၢ်မုၢ်, ဒီးသ့ၣ်နီၣ်ပီၢ်ယၢ်လီၤက့ၤအသးလၢအခ့အပှၤအဃိ,"}
+{"ref": "Deuteronomy 32:37", "kind": "meaning", "severity": "medium", "note": "trusted became 'hot image'", "fix": "ဒီးကစံး, အဝဲသ့ၣ်အကစၢ်တဖၣ်အိၣ်ဖဲလဲၣ်, လၢၢ်တဖျၢၣ်လၢအတန့ၤအသးလၢအီၤ,"}
+{"ref": "Deuteronomy 32:38", "kind": "meaning", "severity": "medium", "note": "wine of offerings became gladness; protection became 'behind'", "fix": "လၢအအီၣ်အတၢ်လုၢ်အသိ, လၢအအီအတၢ်လုၢ်အီအစပံးထံန့ၣ်အိၣ်ဖဲလဲၣ်. ကဂဲၤဆၢထၢၣ်ဒၣ်ဝဲ, ဒီးမၤစၢၤသုတက့ၢ်. ကကဲထီၣ်ဒၣ်ဝဲလၢတၢ်ကွၢ်က့ၤသုတက့ၢ်."}
+{"ref": "Deuteronomy 32:39", "kind": "meaning", "severity": "high", "note": "'no god besides me' became 'I must not be God'; heal became 'hot image'", "fix": "ကွၢ်ခဲကနံၣ်အံၤ, ယဲ, မ့ၢ်ယၤလီၤ. ကစၢ်တအိၣ်ဘၣ်ဒီးယၤဘၣ်. ယမၤသံတၢ်ယဲ, ဒီးယမၤမူတၢ်ယဲ, ယမၤဆါတၢ်ယဲ, ဒီးယမၤဘျါတၢ်ယဲ, ဒီးတၢ်မၤပူၤဖျဲးလၢယစုပူၤတအိၣ်ဘၣ်."}
+{"ref": "Deuteronomy 32:40", "kind": "meaning", "severity": "medium", "note": "heaven became earth; 'O LORD' inserted", "fix": "အဂ့ၢ်ဒ်အံၤ, ယယူာ်ထီၣ်ယစုဆူမူခိၣ်, ဒီးယစံး, ယမူယဲလီၤထူလီၤယိာ်လီၤ."}
+{"ref": "Deuteronomy 32:41", "kind": "meaning", "severity": "high", "note": "judgment became testimony; 'those who hate me' became 'those who pity me'", "fix": "ယမ့ၢ်ကျ့ထီၣ်ယနးကပြုၢ်ကပြီၤတဘ့ၣ်, ဒီးယစုဟံးဃာ်တၢ်စံၣ်ညီၣ်ဒီး, ယကဟ့ၣ်ကၣ်ယဒုၣ်ယဒါလၢတၢ်မၤဆၢတၢ်အၢ, ဒီးယကမၤဆၢတၢ်လၢပှၤလၢအသးဟ့ယၤ,"}
+{"ref": "Deuteronomy 32:42", "kind": "meaning", "severity": "medium", "note": "arrows became oil/sheep word; leaders became kings", "fix": "ယကဒုးအီမူၤယပျၢ်လၢတၢ်သွံၣ်, ဒီးယနးကအီၣ်တၢ်ညၣ်, လၢပှၤဘၣ်တၢ်မၤသံ, ဒီးပှၤဘၣ်တၢ်ဖီၣ်န့ၢ်အီၤအသွံၣ်, လၢတၢ်အဒုၣ်အဒါအပဒိၣ်တဖၣ်အခိၣ်လီၤ."}
+{"ref": "Deuteronomy 32:43", "kind": "meaning", "severity": "high", "note": "avenge became 'hot image'; servants became fathers", "fix": "သူၣ်ဖှံသးညီ, ပှၤကလုာ်တဖၣ်အပှၤဂီၢ်မုၢ်ဧၢ, အဂ့ၢ်ဒ်အံၤ, ကမၤအၢဆၢလၢအခ့အပှၤအသွံၣ်အဃိ, ဒီးကဟ့ၣ်ကၣ်တၢ်မၤဆၢတၢ်အၢလၢပှၤလၢအထီဒါအီၤ, ဒီးကမၤပူၤဖျဲးတၢ်လၢအကီၢ်လၢအပှၤဂီၢ်မုၢ်အဂီၢ်လီၤ."}
+{"ref": "Deuteronomy 32:44", "kind": "name", "severity": "high", "note": "Joshua misspelled and repeated; Nun garbled; song became law", "fix": "ဒီးစီၤမိၤရှ့ဟဲ, ဒီးကတိၤတၢ်သးဝံၣ်အံၤအတၢ်ကတိၤခဲလၢာ်လၢပှၤဂီၢ်မုၢ်အနၢ်ပူၤ, အဝဲဒၣ်, ဒီးစီၤနိၣ်အဖိခွါစီၤယိၤရှူလီၤ."}
+{"ref": "Deuteronomy 32:46", "kind": "meaning", "severity": "low", "note": "teach became know; 'your children' doubled", "fix": "ဒီးစံးဘၣ်အီၤ, ပာ်သုသးလၢကယဲၢ်တၢ်ကတိၤလၢယအုၣ်ယသးလၢသုကျါလၢမုၢ်မဆါတနံၤအံၤ, လၢသုကမၤလိာ်သုဖိသုလံၤလၢအကပလီၢ်အသး, ဒ်သိးအကတိၢ်န့ၢ်တၢ်သိၣ်တၢ်သီအံၤအတၢ်ကတိၤခဲလၢာ်န့ၣ်တက့ၢ်."}
+{"ref": "Deuteronomy 32:47", "kind": "extra", "severity": "high", "note": "inserted 'the LORD said'; 'not an empty thing' became 'your hearts are not righteous'; Jordan misspelled", "fix": "အဂ့ၢ်ဒ်အံၤ, တမ့ၢ်ဘၣ်တၢ်ကလီကလီလၢသုဂီၢ်ဘၣ်. မ့ၢ်သုတၢ်မူလီၤ, ဒီးသုကထုးထီထီၣ်သုနံၤသုသီလၢကီၢ်ပူၤဖဲသုလဲၤခီဂာ်ယၢ်ဒ့ၣ်ဒ်သိးသုကမၤန့ၢ်အီၤလၢတၢ်န့ၣ်အဃိလီၤ."}
+{"ref": "Deuteronomy 32:49", "kind": "name", "severity": "high", "note": "Abarim, Nebo, Moab misspelled; Jericho became Jerusalem-like; Canaan misspelled", "fix": "လဲၤထီၣ်ဘးကစၢၢ်ဧဘါရံၣ်အံၤ, ကစၢၢ်နဘိ, လၢအအိၣ်လၢမိၤအးအကီၢ်ပူၤသဃီၤဒီးယရံၤဃိ, ဒီးကွၢ်ကီၢ်ကနၤဧၣ်လၢယဟ့ၣ်လီၤပှၤအံၣ်စရ့လးဖိလၢတၢ်န့ၢ်သါအဂီၢ်န့ၣ်တက့ၢ်."}
+{"ref": "Deuteronomy 32:50", "kind": "meaning", "severity": "medium", "note": "'Aaron your brother' became 'your father Aaron'; Mount Hor truncated", "fix": "ဒီးသံလၢကစၢၢ်အလိၤဖဲနလဲၤထီၣ်န့ၣ်, ဒီးဘၣ်တၢ်ပာ်ဖှိၣ်နၤဒီးနပှၤဂီၢ်မုၢ်, ဒ်နဒီပုၢ်ဝဲၢ်စီၤအၤဟရိၣ်သံဝဲလၢကစၢၢ်ဃိၢ်အလိၤ, ဒီးဘၣ်တၢ်ပာ်ဖှိၣ်အီၤဒီးအပှၤဂီၢ်မုၢ်အသိးန့ၣ်တက့ၢ်."}
+{"ref": "Deuteronomy 32:51", "kind": "name", "severity": "medium", "note": "Meribah Kadesh and Zin misspelled", "fix": "အဂ့ၢ်ဒ်အံၤ, သုမၤကမၣ်ယၤလၢပှၤအံၣ်စရ့လးဖိအကျါဖဲထံမရံၤဘါကၤဒ့ၣ်လၢပှၢ်မုၢ်ကနၢစံၣ်န့ၣ်လီၤ. အဂ့ၢ်ဒ်အံၤ, သုတပာ်စီဆှံယၤလၢပှၤအံၣ်စရ့လးဖိအကျါဘၣ်."}
+{"ref": "Deuteronomy 32:52", "kind": "meaning", "severity": "low", "note": "'from a distance' became 'his husband'", "fix": "ဘၣ်ဆၣ်ဒီးနကထံၣ်ဘၣ်ထံဧိၤကီၢ်ဧိၤန့ၣ်လၢနမဲာ်ညါလီၤ. မ့ၢ်နာ်သက့ဒ်န့ၣ်ဒီးနတဘၣ်လဲၤနုာ်ဖဲန့ၣ်ဆူထံဧိၤကီၢ်ဧိၤလၢယဟ့ၣ်လီၤပှၤအံၣ်စရ့လးဖိဘၣ်."}
+{"done": "Deuteronomy 32", "verses": 52, "flagged": 48}

@@ -1,0 +1,1230 @@
+{"ref": "Matthew 3:1", "kind": "name", "severity": "high", "note": "John rendered as James; 'the Baptist' as 'ruler'; preaching as 'said'; wilderness lost"}
+{"ref": "Matthew 3:2", "kind": "meaning", "severity": "medium", "note": "inserts 'O God'; kingdom 'surrounds' rather than is near"}
+{"ref": "Matthew 3:3", "kind": "meaning", "severity": "high", "note": "'God said'; wilderness as 'on earth'; 'make his paths straight' garbled"}
+{"ref": "Matthew 3:4", "kind": "name", "severity": "high", "note": "John as James; camel hair/leather belt/locusts/honey replaced by nonsense about mountain and rejoicing"}
+{"ref": "Matthew 3:5", "kind": "name", "severity": "medium", "note": "Jerusalem misspelled; Jordan region garbled"}
+{"ref": "Matthew 3:6", "kind": "meaning", "severity": "high", "note": "wrong verb for baptize; Jordan garbled; 'confessing sins' lost (says 'their lord')"}
+{"ref": "Matthew 3:7", "kind": "meaning", "severity": "high", "note": "Pharisees/Sadducees misspelled; brood of vipers lost; 'flee wrath' becomes 'bring error'"}
+{"ref": "Matthew 3:8", "kind": "meaning", "severity": "medium", "note": "'bear fruit of repentance' garbled"}
+{"ref": "Matthew 3:9", "kind": "name", "severity": "high", "note": "Abraham rendered as Israel twice; 'raise up from stones' blurred"}
+{"ref": "Matthew 3:10", "kind": "meaning", "severity": "high", "note": "ax becomes mountain, tree becomes foot; fruit lost"}
+{"ref": "Matthew 3:11", "kind": "meaning", "severity": "high", "note": "repentance as 'know truth'; 'mightier than I' and sandals lost"}
+{"ref": "Matthew 3:12", "kind": "meaning", "severity": "high", "note": "winnowing fork/wheat/chaff all garbled as 'head'; gathers into fire"}
+{"ref": "Matthew 3:13", "kind": "name", "severity": "high", "note": "Jesus as God, John as James, Galilee as garbled Israel, Jordan garbled"}
+{"ref": "Matthew 3:14", "kind": "name", "severity": "high", "note": "John as James; 'I need to be baptized by you' inverted"}
+{"ref": "Matthew 3:15", "kind": "name", "severity": "high", "note": "Jesus as James; 'let it be so' becomes 'put it away'"}
+{"ref": "Matthew 3:16", "kind": "name", "severity": "high", "note": "Jesus as James; came down not up; Spirit of God as Christ's spirit; dove as angel"}
+{"ref": "Matthew 3:17", "kind": "meaning", "severity": "high", "note": "voice rendered as 'dead thing' and from 'earth' not heavens"}
+{"done": "Matthew 3", "verses": 17, "flagged": 17}
+{"ref": "Matthew 4:1", "kind": "name", "severity": "high", "note": "God leads James (for Spirit leads Jesus); temptation by devil lost"}
+{"ref": "Matthew 4:2", "kind": "missing", "severity": "low", "note": "forty nights rendered as forty days again"}
+{"ref": "Matthew 4:4", "kind": "name", "severity": "high", "note": "Jesus as James; 'every word from the mouth of God' blurred"}
+{"ref": "Matthew 4:5", "kind": "meaning", "severity": "medium", "note": "devil as 'liar'; parapet of temple as 'head of earth'"}
+{"ref": "Matthew 4:6", "kind": "meaning", "severity": "medium", "note": "'it is written' lost; foot against stone becomes 'kill your body'"}
+{"ref": "Matthew 4:7", "kind": "name", "severity": "high", "note": "Jesus as James; 'do not test God' becomes 'must not kill God'"}
+{"ref": "Matthew 4:8", "kind": "meaning", "severity": "medium", "note": "devil as 'flesh'; high mountain lost; kingdoms as kings; showed as gave"}
+{"ref": "Matthew 4:9", "kind": "meaning", "severity": "medium", "note": "'fall down and worship' rendered as fear"}
+{"ref": "Matthew 4:10", "kind": "name", "severity": "high", "note": "Jesus as James; 'it is written' lost; worship/serve blurred"}
+{"ref": "Matthew 4:11", "kind": "meaning", "severity": "high", "note": "devil 'took him' instead of left him"}
+{"ref": "Matthew 4:12", "kind": "meaning", "severity": "high", "note": "'when James killed him, God overcame to Israel'; John handed over lost"}
+{"ref": "Matthew 4:13", "kind": "name", "severity": "medium", "note": "Nazareth, Capernaum, Zebulun, Naphtali misspelled; 'returned from Nazareth'"}
+{"ref": "Matthew 4:15", "kind": "name", "severity": "high", "note": "Zebulun, Naphtali, Jordan misspelled; Galilee as garbled Israel"}
+{"ref": "Matthew 4:16", "kind": "meaning", "severity": "high", "note": "darkness as 'sick day'; light lost (great thing; repentance)"}
+{"ref": "Matthew 4:17", "kind": "name", "severity": "high", "note": "Jesus as James; 'kingdom' duplicated"}
+{"ref": "Matthew 4:18", "kind": "name", "severity": "high", "note": "Sea of Galilee as Israel; Simon/Andrew misspelled; 'Peter said'; casting net lost"}
+{"ref": "Matthew 4:19", "kind": "meaning", "severity": "medium", "note": "'fishers of humans' lost"}
+{"ref": "Matthew 4:20", "kind": "meaning", "severity": "low", "note": "nets rendered as 'head'"}
+{"ref": "Matthew 4:21", "kind": "name", "severity": "high", "note": "Zebedee garbled, John as James; nets as flesh; called as said"}
+{"ref": "Matthew 4:23", "kind": "name", "severity": "high", "note": "Jesus as God, Galilee as Israel; synagogue teaching and good news lost"}
+{"ref": "Matthew 4:24", "kind": "meaning", "severity": "high", "note": "Syria garbled; disease list garbled into killing"}
+{"ref": "Matthew 4:25", "kind": "name", "severity": "medium", "note": "Galilee as Israel; Decapolis, Jerusalem, Jordan misspelled"}
+{"done": "Matthew 4", "verses": 25, "flagged": 23}
+{"ref": "Matthew 5:1", "kind": "missing", "severity": "medium", "note": "seeing the crowds and 'sat down' lost"}
+{"ref": "Matthew 5:2", "kind": "meaning", "severity": "low", "note": "'taught' as 'knew'"}
+{"ref": "Matthew 5:3", "kind": "meaning", "severity": "high", "note": "inserts 'O God'; poor in spirit as 'sorrowful'; 'happy' as 'is true'; kingdom of earth not heaven"}
+{"ref": "Matthew 5:4", "kind": "meaning", "severity": "high", "note": "those who mourn rendered 'those who kill'"}
+{"ref": "Matthew 5:5", "kind": "meaning", "severity": "high", "note": "'inherit the earth' becomes 'make the earth suffer'"}
+{"ref": "Matthew 5:6", "kind": "meaning", "severity": "medium", "note": "hunger and thirst, and 'satisfied', lost"}
+{"ref": "Matthew 5:7", "kind": "meaning", "severity": "medium", "note": "compassionate rendered as repentance; 'happy' as 'is true'"}
+{"ref": "Matthew 5:8", "kind": "meaning", "severity": "high", "note": "clean of heart rendered 'sorrowful'"}
+{"ref": "Matthew 5:9", "kind": "meaning", "severity": "medium", "note": "peacemakers rendered 'compassionate'"}
+{"ref": "Matthew 5:10", "kind": "meaning", "severity": "medium", "note": "persecuted as killed; 'O God' inserted twice"}
+{"ref": "Matthew 5:11", "kind": "meaning", "severity": "high", "note": "ends 'you will sin' instead of 'happy are you'; insult as kill"}
+{"ref": "Matthew 5:12", "kind": "meaning", "severity": "high", "note": "reward 'on earth' not in heaven; prophets killed rather than persecuted"}
+{"ref": "Matthew 5:13", "kind": "meaning", "severity": "high", "note": "salt rendered with the word for fear; Mason uses a different word"}
+{"ref": "Matthew 5:14", "kind": "meaning", "severity": "high", "note": "light of the world as 'way of the earth'; city as house; 'cannot be hidden' as 'you do not hide'"}
+{"ref": "Matthew 5:15", "kind": "meaning", "severity": "high", "note": "lighting lamp as 'killing fire'; it 'kills everyone in the house'"}
+{"ref": "Matthew 5:16", "kind": "meaning", "severity": "high", "note": "light as repentance; Father on earth not in heaven"}
+{"ref": "Matthew 5:17", "kind": "meaning", "severity": "high", "note": "says he came to abolish and to destroy; 'fulfill' lost"}
+{"ref": "Matthew 5:18", "kind": "meaning", "severity": "medium", "note": "letter/stroke garbled; sense blurred"}
+{"ref": "Matthew 5:19", "kind": "meaning", "severity": "high", "note": "neglects as kills; least as 'one head'; kingdom of earth"}
+{"ref": "Matthew 5:20", "kind": "meaning", "severity": "medium", "note": "scribes as 'knowers'; kingdom of earth; 'enter' as return"}
+{"ref": "Matthew 5:21", "kind": "meaning", "severity": "medium", "note": "'must not kill many'; judgment as repentance"}
+{"ref": "Matthew 5:22", "kind": "meaning", "severity": "high", "note": "angry as sorrowful; council as 'on earth'; 'Fool' as 'fire'"}
+{"ref": "Matthew 5:23", "kind": "meaning", "severity": "high", "note": "altar as earth; offering as repentance; brother 'wronged you'"}
+{"ref": "Matthew 5:24", "kind": "meaning", "severity": "medium", "note": "altar and offering garbled as repentance"}
+{"ref": "Matthew 5:25", "kind": "meaning", "severity": "high", "note": "prison as mountain; judge/officer garbled"}
+{"ref": "Matthew 5:26", "kind": "meaning", "severity": "medium", "note": "'until you pay the last coin' blurred"}
+{"ref": "Matthew 5:27", "kind": "meaning", "severity": "high", "note": "adultery rendered as murder"}
+{"ref": "Matthew 5:28", "kind": "meaning", "severity": "high", "note": "desire as 'know'; adultery as sorrow"}
+{"ref": "Matthew 5:29", "kind": "meaning", "severity": "medium", "note": "right eye/stumble/members garbled"}
+{"ref": "Matthew 5:30", "kind": "meaning", "severity": "low", "note": "'cut off' and members slightly garbled"}
+{"ref": "Matthew 5:31", "kind": "meaning", "severity": "high", "note": "sends away wife as kills wife; certificate of divorce as 'way of killing'"}
+{"ref": "Matthew 5:32", "kind": "meaning", "severity": "high", "note": "divorce as killing; adultery as sorrow"}
+{"ref": "Matthew 5:33", "kind": "meaning", "severity": "medium", "note": "ancient ones as 'people of sick day'; swear falsely blurred"}
+{"ref": "Matthew 5:34", "kind": "meaning", "severity": "high", "note": "'not swear at all' lost (says swear by yourselves); throne as head"}
+{"ref": "Matthew 5:35", "kind": "meaning", "severity": "medium", "note": "footstool as head; Jerusalem misspelled; city as country"}
+{"ref": "Matthew 5:36", "kind": "meaning", "severity": "medium", "note": "'O God' inserted; hair white/black garbled"}
+{"ref": "Matthew 5:38", "kind": "meaning", "severity": "high", "note": "eye/tooth become heart/bone"}
+{"ref": "Matthew 5:39", "kind": "meaning", "severity": "medium", "note": "resist as kill; turning other cheek garbled"}
+{"ref": "Matthew 5:40", "kind": "meaning", "severity": "high", "note": "sue as kill; tunic/cloak as mouth"}
+{"ref": "Matthew 5:42", "kind": "meaning", "severity": "high", "note": "'one who asks' as 'one who gives you'; borrow line garbled"}
+{"ref": "Matthew 5:43", "kind": "meaning", "severity": "high", "note": "'hate your enemy' rendered as 'like your enemy'"}
+{"ref": "Matthew 5:44", "kind": "meaning", "severity": "medium", "note": "pray as 'look at faces'; persecute as kill"}
+{"ref": "Matthew 5:45", "kind": "meaning", "severity": "high", "note": "Father on earth; 'evil and good' as 'good and good'; righteous/unrighteous garbled"}
+{"ref": "Matthew 5:46", "kind": "meaning", "severity": "high", "note": "'God said' inserted; tax collectors as Jews; reward as repentance"}
+{"ref": "Matthew 5:47", "kind": "meaning", "severity": "medium", "note": "greet as bring; question about Gentiles inverted"}
+{"ref": "Matthew 5:48", "kind": "meaning", "severity": "medium", "note": "Father on earth; perfect as 'do good'"}
+{"done": "Matthew 5", "verses": 48, "flagged": 46}
+{"ref": "Matthew 6:1", "kind": "meaning", "severity": "high", "note": "warning inverted: 'you must do your righteousness on earth to be known'; Father on earth"}
+{"ref": "Matthew 6:2", "kind": "meaning", "severity": "high", "note": "acts of mercy as worship; trumpet lost; hypocrites as sinners; 'they put away their reward'"}
+{"ref": "Matthew 6:3", "kind": "meaning", "severity": "high", "note": "act of mercy rendered 'when you sin'"}
+{"ref": "Matthew 6:4", "kind": "meaning", "severity": "medium", "note": "'in secret' as 'in his heart'; mercy as counsel"}
+{"ref": "Matthew 6:5", "kind": "meaning", "severity": "high", "note": "pray as 'look'; hypocrites as killers; 'love to stand' as 'sin'"}
+{"ref": "Matthew 6:6", "kind": "meaning", "severity": "medium", "note": "pray as 'look'; closing door as opening mouth; repay as 'give yourself'"}
+{"ref": "Matthew 6:7", "kind": "meaning", "severity": "medium", "note": "pray as 'say'; 'will be heard' as 'will know'"}
+{"ref": "Matthew 6:8", "kind": "meaning", "severity": "medium", "note": "'before you ask him' becomes 'you do not know him'"}
+{"ref": "Matthew 6:9", "kind": "meaning", "severity": "high", "note": "pray as know; Father on earth; name as house"}
+{"ref": "Matthew 6:10", "kind": "meaning", "severity": "high", "note": "'as in heaven so on earth' becomes 'on earth as on earth'"}
+{"ref": "Matthew 6:11", "kind": "meaning", "severity": "low", "note": "'give me' for 'give us'"}
+{"ref": "Matthew 6:12", "kind": "missing", "severity": "medium", "note": "'as we forgive our debtors' becomes 'as we forgive our sins'"}
+{"ref": "Matthew 6:13", "kind": "meaning", "severity": "high", "note": "negation of 'do not lead' unclear; 'deliver from evil' as 'hide us on the earth'"}
+{"ref": "Matthew 6:14", "kind": "meaning", "severity": "high", "note": "'God said' inserted; Father on earth; promise of forgiveness reads as negated"}
+{"ref": "Matthew 6:15", "kind": "meaning", "severity": "medium", "note": "Father on earth not in heaven"}
+{"ref": "Matthew 6:16", "kind": "meaning", "severity": "high", "note": "fasting rendered as killing throughout"}
+{"ref": "Matthew 6:17", "kind": "meaning", "severity": "high", "note": "fasting rendered as killing"}
+{"ref": "Matthew 6:18", "kind": "meaning", "severity": "medium", "note": "'in secret' garbled; fasting lost"}
+{"ref": "Matthew 6:19", "kind": "meaning", "severity": "high", "note": "prohibition lost; rust as fire, moth as bird"}
+{"ref": "Matthew 6:20", "kind": "meaning", "severity": "high", "note": "treasure 'on earth' not in heaven; rust/moth as fire"}
+{"ref": "Matthew 6:22", "kind": "meaning", "severity": "high", "note": "lamp as glory; good eye as 'false'; full of light lost"}
+{"ref": "Matthew 6:23", "kind": "meaning", "severity": "high", "note": "eye as heart; darkness as flesh"}
+{"ref": "Matthew 6:24", "kind": "meaning", "severity": "high", "note": "masters lost; money rendered as fire"}
+{"ref": "Matthew 6:25", "kind": "loop", "severity": "medium", "note": "clause repeated; body and clothing lost"}
+{"ref": "Matthew 6:26", "kind": "meaning", "severity": "high", "note": "birds as sheep; 'feeds them' as 'heals them'; Father on earth"}
+{"ref": "Matthew 6:27", "kind": "meaning", "severity": "medium", "note": "'add an hour' as 'add ten years'; anxious lost"}
+{"ref": "Matthew 6:28", "kind": "meaning", "severity": "high", "note": "clothing as mouth; lilies as mountains"}
+{"ref": "Matthew 6:29", "kind": "name", "severity": "medium", "note": "Solomon misspelled against Mason"}
+{"ref": "Matthew 6:30", "kind": "meaning", "severity": "high", "note": "tomorrow as today; oven as sheep; 'little faith' as 'many who repent'"}
+{"ref": "Matthew 6:31", "kind": "meaning", "severity": "low", "note": "'what shall we wear' as 'sleep'"}
+{"ref": "Matthew 6:32", "kind": "meaning", "severity": "medium", "note": "'God said' inserted; seek as do; Father on earth"}
+{"ref": "Matthew 6:33", "kind": "meaning", "severity": "medium", "note": "seek first as 'look'; kingdom as 'king's country'"}
+{"ref": "Matthew 6:34", "kind": "meaning", "severity": "high", "note": "'do not be anxious' as 'do not rejoice'; rest garbled"}
+{"done": "Matthew 6", "verses": 34, "flagged": 33}
+{"ref": "Matthew 7:1", "kind": "meaning", "severity": "high", "note": "judge rendered as 'sin'"}
+{"ref": "Matthew 7:2", "kind": "meaning", "severity": "high", "note": "'God said' inserted; judgment and measure as 'know truth'"}
+{"ref": "Matthew 7:3", "kind": "meaning", "severity": "medium", "note": "speck and plank both as 'fear'; own eye as heart"}
+{"ref": "Matthew 7:4", "kind": "meaning", "severity": "high", "note": "garbled; speck and plank lost"}
+{"ref": "Matthew 7:5", "kind": "meaning", "severity": "high", "note": "'Hypocrite' rendered 'righteous person'; plank as head"}
+{"ref": "Matthew 7:6", "kind": "meaning", "severity": "high", "note": "dogs as birds, pigs as sheep, pearls as mouth; prohibition unclear"}
+{"ref": "Matthew 7:7", "kind": "meaning", "severity": "medium", "note": "seek as ask; find as know; knock as suffer"}
+{"ref": "Matthew 7:8", "kind": "meaning", "severity": "high", "note": "'everyone who asks receives' as 'gives'"}
+{"ref": "Matthew 7:10", "kind": "meaning", "severity": "high", "note": "fish and serpent lost (sheep)"}
+{"ref": "Matthew 7:11", "kind": "meaning", "severity": "medium", "note": "Father on earth not heaven"}
+{"ref": "Matthew 7:12", "kind": "meaning", "severity": "medium", "note": "the Law as repentance"}
+{"ref": "Matthew 7:13", "kind": "meaning", "severity": "high", "note": "narrow gate as 'gate of suffering'; wide/broad lost"}
+{"ref": "Matthew 7:14", "kind": "meaning", "severity": "high", "note": "'few find it' becomes 'many know it'; 'God said' inserted"}
+{"ref": "Matthew 7:15", "kind": "meaning", "severity": "medium", "note": "sheep's clothing as sheep's hand; ravenous wolves lost"}
+{"ref": "Matthew 7:16", "kind": "meaning", "severity": "high", "note": "fruits as 'new'; grapes/thorns/figs/thistles garbled"}
+{"ref": "Matthew 7:17", "kind": "meaning", "severity": "high", "note": "tree rendered as road"}
+{"ref": "Matthew 7:18", "kind": "meaning", "severity": "high", "note": "tree as road; 'good tree cannot bear bad fruit' becomes 'cannot bear good'"}
+{"ref": "Matthew 7:19", "kind": "meaning", "severity": "high", "note": "tree as road; fruit lost"}
+{"ref": "Matthew 7:20", "kind": "meaning", "severity": "medium", "note": "fruits rendered 'new'"}
+{"ref": "Matthew 7:21", "kind": "meaning", "severity": "high", "note": "kingdom of earth; Father on earth"}
+{"ref": "Matthew 7:22", "kind": "meaning", "severity": "medium", "note": "prophesy garbled; demons as lies"}
+{"ref": "Matthew 7:23", "kind": "meaning", "severity": "high", "note": "'go away from me' becomes 'come back to me'"}
+{"ref": "Matthew 7:24", "kind": "meaning", "severity": "medium", "note": "wise man as 'one who repents'"}
+{"ref": "Matthew 7:25", "kind": "meaning", "severity": "high", "note": "rain as fire; winds as sheep"}
+{"ref": "Matthew 7:26", "kind": "meaning", "severity": "high", "note": "foolish man rendered 'righteous man'; sand as field"}
+{"ref": "Matthew 7:27", "kind": "meaning", "severity": "high", "note": "rain and river as fire; winds as sheep"}
+{"ref": "Matthew 7:28", "kind": "name", "severity": "high", "note": "Jesus rendered as James; astonished as grieved"}
+{"ref": "Matthew 7:29", "kind": "meaning", "severity": "low", "note": "authority blurred; teaching as knowing"}
+{"done": "Matthew 7", "verses": 29, "flagged": 28}
+{"ref": "Matthew 8:2", "kind": "meaning", "severity": "high", "note": "leper as 'killer'; worshipped as 'threw away'; 'if you are willing' lost"}
+{"ref": "Matthew 8:3", "kind": "name", "severity": "high", "note": "Jesus as James; 'be cleansed' and leprosy lost"}
+{"ref": "Matthew 8:4", "kind": "name", "severity": "high", "note": "Jesus as James; priest and gift garbled as repentance"}
+{"ref": "Matthew 8:5", "kind": "name", "severity": "medium", "note": "Capernaum misspelled; centurion garbled; pleading lost"}
+{"ref": "Matthew 8:6", "kind": "meaning", "severity": "medium", "note": "'suffering greatly' rendered 'rejoicing greatly'"}
+{"ref": "Matthew 8:7", "kind": "meaning", "severity": "medium", "note": "heal rendered as 'remove'"}
+{"ref": "Matthew 8:8", "kind": "meaning", "severity": "high", "note": "'not worthy under my roof' as 'I will not sin'; servant as son"}
+{"ref": "Matthew 8:9", "kind": "meaning", "severity": "medium", "note": "'God said' inserted; 'go' rendered 'come'"}
+{"ref": "Matthew 8:10", "kind": "name", "severity": "high", "note": "Jesus as James; astonished as rejoiced; faith as repentance"}
+{"ref": "Matthew 8:11", "kind": "name", "severity": "high", "note": "Abraham, Isaac misspelled; west as east; kingdom of earth"}
+{"ref": "Matthew 8:12", "kind": "meaning", "severity": "high", "note": "children of kingdom as 'fathers of earth'; darkness as flesh; weeping as death"}
+{"ref": "Matthew 8:13", "kind": "name", "severity": "high", "note": "Jesus as James; servant healed rendered 'rejoiced'"}
+{"ref": "Matthew 8:14", "kind": "name", "severity": "high", "note": "'O Peter, God came'; mother-in-law as father's wife; fever as killing"}
+{"ref": "Matthew 8:15", "kind": "meaning", "severity": "medium", "note": "fever left becomes suffering came back"}
+{"ref": "Matthew 8:16", "kind": "meaning", "severity": "high", "note": "demon-possessed as killers; spirits as dead; healed as hid"}
+{"ref": "Matthew 8:17", "kind": "meaning", "severity": "medium", "note": "infirmities and diseases both as sins"}
+{"ref": "Matthew 8:18", "kind": "extra", "severity": "low", "note": "stray 'and he said'"}
+{"ref": "Matthew 8:19", "kind": "loop", "severity": "medium", "note": "scribe as 'knower'; Teacher as Father; clause repeated"}
+{"ref": "Matthew 8:20", "kind": "name", "severity": "high", "note": "Jesus as James; foxes/dens/nests garbled"}
+{"ref": "Matthew 8:21", "kind": "meaning", "severity": "high", "note": "'bury my father' becomes 'send my father back'"}
+{"ref": "Matthew 8:22", "kind": "name", "severity": "high", "note": "Jesus as James; burying lost"}
+{"ref": "Matthew 8:24", "kind": "meaning", "severity": "high", "note": "storm as mountain; Jesus sleeping lost"}
+{"ref": "Matthew 8:25", "kind": "meaning", "severity": "medium", "note": "save as gather; 'O God' inserted"}
+{"ref": "Matthew 8:26", "kind": "meaning", "severity": "high", "note": "little faith as 'many who repent'; rebuked as spoke; calm as suffering"}
+{"ref": "Matthew 8:27", "kind": "meaning", "severity": "medium", "note": "winds as fire; 'obey' lost"}
+{"ref": "Matthew 8:28", "kind": "meaning", "severity": "high", "note": "Gerasenes garbled; demon possession lost; tombs as blood; 'violent' inverted"}
+{"ref": "Matthew 8:29", "kind": "meaning", "severity": "medium", "note": "Son of God as 'God King'; 'before the time' as today"}
+{"ref": "Matthew 8:30", "kind": "meaning", "severity": "medium", "note": "herd of pigs as sheep"}
+{"ref": "Matthew 8:31", "kind": "meaning", "severity": "medium", "note": "pigs as sheep"}
+{"ref": "Matthew 8:32", "kind": "meaning", "severity": "medium", "note": "pigs as sheep; cliff garbled"}
+{"ref": "Matthew 8:33", "kind": "meaning", "severity": "medium", "note": "herdsmen as sufferers; demon-possessed as killers"}
+{"ref": "Matthew 8:34", "kind": "name", "severity": "high", "note": "Jesus as James; city as house; begged him to leave becomes go back to their region"}
+{"done": "Matthew 8", "verses": 34, "flagged": 32}
+{"ref": "Matthew 9:2", "kind": "meaning", "severity": "high", "note": "paralytic lost; 'son' as 'woman'; sins forgiven lost"}
+{"ref": "Matthew 9:3", "kind": "meaning", "severity": "medium", "note": "scribes as repenters; blaspheming as sinning"}
+{"ref": "Matthew 9:4", "kind": "name", "severity": "high", "note": "Jesus as James"}
+{"ref": "Matthew 9:5", "kind": "meaning", "severity": "medium", "note": "'God said' inserted; question garbled"}
+{"ref": "Matthew 9:6", "kind": "meaning", "severity": "medium", "note": "authority as hand; bed lost"}
+{"ref": "Matthew 9:7", "kind": "meaning", "severity": "low", "note": "bed rendered as head"}
+{"ref": "Matthew 9:8", "kind": "meaning", "severity": "low", "note": "afraid rendered grieved"}
+{"ref": "Matthew 9:9", "kind": "missing", "severity": "high", "note": "Jesus, Matthew and the tax office all missing"}
+{"ref": "Matthew 9:10", "kind": "meaning", "severity": "medium", "note": "tax collectors as Jews"}
+{"ref": "Matthew 9:11", "kind": "name", "severity": "medium", "note": "Pharisees misspelled; teacher as repenter; tax collectors as thieves"}
+{"ref": "Matthew 9:12", "kind": "name", "severity": "high", "note": "Jesus as James; healthy/doctor garbled"}
+{"ref": "Matthew 9:13", "kind": "meaning", "severity": "high", "note": "'mercy not sacrifice' garbled; 'God said' inserted"}
+{"ref": "Matthew 9:14", "kind": "name", "severity": "high", "note": "John as James; fasting as hiding"}
+{"ref": "Matthew 9:15", "kind": "name", "severity": "high", "note": "Jesus as James; bridegroom as fire; fast as kill"}
+{"ref": "Matthew 9:16", "kind": "meaning", "severity": "medium", "note": "unshrunk cloth as suffering; garment as mouth"}
+{"ref": "Matthew 9:17", "kind": "meaning", "severity": "high", "note": "'Syria' inserted for skins; parable garbled"}
+{"ref": "Matthew 9:18", "kind": "meaning", "severity": "high", "note": "knelt as 'threw his hand'; daughter as son"}
+{"ref": "Matthew 9:19", "kind": "name", "severity": "high", "note": "Jesus as James"}
+{"ref": "Matthew 9:20", "kind": "meaning", "severity": "high", "note": "woman rendered 'father'; flow of blood garbled"}
+{"ref": "Matthew 9:21", "kind": "meaning", "severity": "low", "note": "healed rendered rejoice"}
+{"ref": "Matthew 9:22", "kind": "name", "severity": "high", "note": "Jesus as James; daughter as son; faith as repentance"}
+{"ref": "Matthew 9:23", "kind": "name", "severity": "high", "note": "Jesus as James; ruler as king; mourning as fasting"}
+{"ref": "Matthew 9:24", "kind": "meaning", "severity": "medium", "note": "'O God' inserted; laughed garbled"}
+{"ref": "Matthew 9:25", "kind": "meaning", "severity": "medium", "note": "took her hand garbled; girl as son; rose as gathered"}
+{"ref": "Matthew 9:27", "kind": "meaning", "severity": "high", "note": "two blind men lost; 'have mercy' as 'suffer'"}
+{"ref": "Matthew 9:28", "kind": "name", "severity": "high", "note": "Jesus as God; believe as know"}
+{"ref": "Matthew 9:29", "kind": "meaning", "severity": "medium", "note": "faith as heart"}
+{"ref": "Matthew 9:30", "kind": "meaning", "severity": "high", "note": "eyes opened as 'heart suffered'; Jesus as God"}
+{"ref": "Matthew 9:31", "kind": "meaning", "severity": "low", "note": "news as repentance"}
+{"ref": "Matthew 9:32", "kind": "missing", "severity": "high", "note": "mute and demon-possessed man lost"}
+{"ref": "Matthew 9:33", "kind": "meaning", "severity": "medium", "note": "demon as lies; mute as dead"}
+{"ref": "Matthew 9:34", "kind": "name", "severity": "medium", "note": "Pharisees misspelled"}
+{"ref": "Matthew 9:35", "kind": "loop", "severity": "high", "note": "Jesus as God; synagogues and good news lost; 'hid' repeated"}
+{"ref": "Matthew 9:36", "kind": "meaning", "severity": "high", "note": "compassion as rejoice; sheep as fire"}
+{"ref": "Matthew 9:37", "kind": "meaning", "severity": "high", "note": "'laborers are few' becomes 'many'"}
+{"ref": "Matthew 9:38", "kind": "meaning", "severity": "medium", "note": "Lord of harvest garbled"}
+{"done": "Matthew 9", "verses": 38, "flagged": 36}
+{"ref": "Matthew 10:1", "kind": "meaning", "severity": "high", "note": "Jesus missing; authority over unclean spirits as 'counsel for the unrighteous'"}
+{"ref": "Matthew 10:2", "kind": "name", "severity": "high", "note": "Simon/Zebedee misspelled; John rendered 'James son of James'"}
+{"ref": "Matthew 10:3", "kind": "name", "severity": "medium", "note": "Philip, Bartholomew, Thomas, Matthew, Alphaeus, Thaddaeus misspelled; tax collector lost"}
+{"ref": "Matthew 10:4", "kind": "name", "severity": "high", "note": "Simon and Judas Iscariot garbled; betrayed as killed"}
+{"ref": "Matthew 10:5", "kind": "name", "severity": "high", "note": "Jesus as James; Samaritans misspelled"}
+{"ref": "Matthew 10:6", "kind": "meaning", "severity": "medium", "note": "lost sheep as 'heads who died'"}
+{"ref": "Matthew 10:7", "kind": "meaning", "severity": "medium", "note": "preach lost; 'kingdom' doubled; near as hidden"}
+{"ref": "Matthew 10:8", "kind": "meaning", "severity": "high", "note": "heal/raise/cleanse/cast out all garbled as 'vain'"}
+{"ref": "Matthew 10:9", "kind": "meaning", "severity": "medium", "note": "metals garbled; belts as mouth; prohibition lost"}
+{"ref": "Matthew 10:10", "kind": "meaning", "severity": "medium", "note": "bag as mountain, tunics as mouth, staff as bird"}
+{"ref": "Matthew 10:11", "kind": "meaning", "severity": "high", "note": "'who is worthy' becomes 'who sins'"}
+{"ref": "Matthew 10:12", "kind": "meaning", "severity": "low", "note": "greet as beg"}
+{"ref": "Matthew 10:13", "kind": "meaning", "severity": "medium", "note": "peace as repentance; worthy lost"}
+{"ref": "Matthew 10:14", "kind": "meaning", "severity": "medium", "note": "shaking dust off feet garbled"}
+{"ref": "Matthew 10:15", "kind": "name", "severity": "high", "note": "Sodom and Gomorrah misspelled; 'more tolerable' lost"}
+{"ref": "Matthew 10:16", "kind": "meaning", "severity": "high", "note": "lambs, wolves, serpents, doves all rendered 'sheep'"}
+{"ref": "Matthew 10:17", "kind": "meaning", "severity": "medium", "note": "councils and synagogues garbled"}
+{"ref": "Matthew 10:18", "kind": "meaning", "severity": "medium", "note": "testimony as 'know'"}
+{"ref": "Matthew 10:19", "kind": "meaning", "severity": "low", "note": "'in that hour' as today"}
+{"ref": "Matthew 10:20", "kind": "meaning", "severity": "medium", "note": "Spirit of your Father as 'your father's heart'"}
+{"ref": "Matthew 10:21", "kind": "meaning", "severity": "low", "note": "brother rendered son"}
+{"ref": "Matthew 10:22", "kind": "meaning", "severity": "high", "note": "hated as suffering; endures as 'sins'; saved as repentance"}
+{"ref": "Matthew 10:23", "kind": "meaning", "severity": "medium", "note": "flee to another as 'to this city'; coming of Son of Man garbled"}
+{"ref": "Matthew 10:24", "kind": "meaning", "severity": "high", "note": "negation lost: disciple 'greater than his father'"}
+{"ref": "Matthew 10:25", "kind": "name", "severity": "medium", "note": "Beelzebul misspelled against names table; teacher as father"}
+{"ref": "Matthew 10:26", "kind": "meaning", "severity": "high", "note": "'do not fear' lost; hidden-revealed inverted"}
+{"ref": "Matthew 10:27", "kind": "meaning", "severity": "high", "note": "dark as today; ear and rooftops as water"}
+{"ref": "Matthew 10:28", "kind": "meaning", "severity": "high", "note": "body and soul both 'heart'; fear-God clause garbled"}
+{"ref": "Matthew 10:29", "kind": "meaning", "severity": "high", "note": "sparrows rendered mountains"}
+{"ref": "Matthew 10:30", "kind": "meaning", "severity": "medium", "note": "hair as mouth; counted as shown"}
+{"ref": "Matthew 10:31", "kind": "meaning", "severity": "medium", "note": "'do not fear' negation unclear; sparrows lost"}
+{"ref": "Matthew 10:32", "kind": "meaning", "severity": "medium", "note": "before people as 'on earth'; Father on earth"}
+{"ref": "Matthew 10:33", "kind": "meaning", "severity": "high", "note": "deny rendered kill; 'I will kill myself'"}
+{"ref": "Matthew 10:34", "kind": "meaning", "severity": "high", "note": "peace as holy thing; sword lost"}
+{"ref": "Matthew 10:35", "kind": "meaning", "severity": "medium", "note": "'God said' inserted; daughter/mother as son/father"}
+{"ref": "Matthew 10:37", "kind": "meaning", "severity": "low", "note": "'father or mother' as 'father or father'"}
+{"ref": "Matthew 10:38", "kind": "meaning", "severity": "medium", "note": "cross rendered head"}
+{"ref": "Matthew 10:39", "kind": "meaning", "severity": "medium", "note": "find/lose as lift/kill"}
+{"ref": "Matthew 10:41", "kind": "meaning", "severity": "low", "note": "reward as greatness"}
+{"ref": "Matthew 10:42", "kind": "meaning", "severity": "high", "note": "little ones as many; cold water as hot; reward line garbled"}
+{"done": "Matthew 10", "verses": 42, "flagged": 40}
+{"ref": "Matthew 11:1", "kind": "name", "severity": "high", "note": "Jesus as James; cities as kings' countries"}
+{"ref": "Matthew 11:2", "kind": "name", "severity": "high", "note": "John as James; prison as suffering; Jesus as God"}
+{"ref": "Matthew 11:4", "kind": "name", "severity": "high", "note": "Jesus and John both rendered James"}
+{"ref": "Matthew 11:5", "kind": "meaning", "severity": "high", "note": "blind/lame/lepers/deaf all garbled as 'sufferers'"}
+{"ref": "Matthew 11:6", "kind": "meaning", "severity": "medium", "note": "blessed as repentance"}
+{"ref": "Matthew 11:7", "kind": "name", "severity": "high", "note": "Jesus as God, John as James; reed/wind as head/fire"}
+{"ref": "Matthew 11:8", "kind": "meaning", "severity": "low", "note": "soft clothes lost"}
+{"ref": "Matthew 11:10", "kind": "meaning", "severity": "low", "note": "'it is written' as 'people say'"}
+{"ref": "Matthew 11:11", "kind": "name", "severity": "high", "note": "John the Baptist garbled; least as many; kingdom of earth"}
+{"ref": "Matthew 11:12", "kind": "name", "severity": "high", "note": "John as James; kingdom of earth"}
+{"ref": "Matthew 11:13", "kind": "name", "severity": "high", "note": "John as James; law as repentance"}
+{"ref": "Matthew 11:14", "kind": "name", "severity": "medium", "note": "Elijah misspelled against Mason"}
+{"ref": "Matthew 11:15", "kind": "meaning", "severity": "medium", "note": "ears rendered as illness"}
+{"ref": "Matthew 11:16", "kind": "meaning", "severity": "low", "note": "marketplaces as house"}
+{"ref": "Matthew 11:17", "kind": "meaning", "severity": "medium", "note": "flute as mouth; dance/mourn garbled"}
+{"ref": "Matthew 11:18", "kind": "name", "severity": "high", "note": "John as James; 'has a demon' as 'secret heart'"}
+{"ref": "Matthew 11:19", "kind": "meaning", "severity": "medium", "note": "tax collectors as 'bread people'; sinners as liars"}
+{"ref": "Matthew 11:20", "kind": "meaning", "severity": "high", "note": "rebuke lost; 'not repented' as 'do not look'"}
+{"ref": "Matthew 11:21", "kind": "name", "severity": "high", "note": "Chorazin lost; Bethsaida, Tyre, Sidon misspelled; 'woe' as command to suffer"}
+{"ref": "Matthew 11:22", "kind": "meaning", "severity": "high", "note": "'more tolerable' becomes 'sin more than you'; Tyre/Sidon misspelled"}
+{"ref": "Matthew 11:23", "kind": "meaning", "severity": "high", "note": "heavens as earth; Hades as today; Capernaum and Sodom misspelled"}
+{"ref": "Matthew 11:24", "kind": "meaning", "severity": "high", "note": "'more tolerable' becomes 'sin more'"}
+{"ref": "Matthew 11:25", "kind": "name", "severity": "high", "note": "Jesus as God; thank as repent; wise as repenters"}
+{"ref": "Matthew 11:26", "kind": "meaning", "severity": "high", "note": "'Yes, Father' becomes 'No, Father'"}
+{"ref": "Matthew 11:27", "kind": "meaning", "severity": "high", "note": "'except the Father/Son' lost; reveal as perfect"}
+{"ref": "Matthew 11:28", "kind": "meaning", "severity": "high", "note": "weary and burdened as sinners"}
+{"ref": "Matthew 11:29", "kind": "meaning", "severity": "medium", "note": "gentle as righteous; find rest as walk"}
+{"ref": "Matthew 11:30", "kind": "meaning", "severity": "medium", "note": "'O God' inserted; easy/light as 'vain'"}
+{"done": "Matthew 11", "verses": 30, "flagged": 28}
+{"ref": "Matthew 12:1", "kind": "name", "severity": "high", "note": "Jesus as James; grainfields as bread; plucking grain lost"}
+{"ref": "Matthew 12:2", "kind": "name", "severity": "medium", "note": "Pharisees misspelled; disciples as prophets; Sabbath as today"}
+{"ref": "Matthew 12:3", "kind": "name", "severity": "high", "note": "David garbled into two names; hungry as rejoicing"}
+{"ref": "Matthew 12:4", "kind": "meaning", "severity": "high", "note": "bread of the Presence and priests lost; garbled"}
+{"ref": "Matthew 12:5", "kind": "meaning", "severity": "high", "note": "priests as repenters; temple as earth; 'kill the Sabbath'"}
+{"ref": "Matthew 12:6", "kind": "meaning", "severity": "high", "note": "'greater than the temple' as 'many people on earth'"}
+{"ref": "Matthew 12:7", "kind": "meaning", "severity": "high", "note": "'I desire mercy not sacrifice' as 'I need repentance and killing'"}
+{"ref": "Matthew 12:8", "kind": "meaning", "severity": "low", "note": "Lord of the Sabbath as 'God of the Sabbath'"}
+{"ref": "Matthew 12:10", "kind": "meaning", "severity": "medium", "note": "withered as suffering; accuse as kill"}
+{"ref": "Matthew 12:11", "kind": "meaning", "severity": "medium", "note": "pit as water; filler repeated"}
+{"ref": "Matthew 12:12", "kind": "missing", "severity": "medium", "note": "'how much more valuable than a sheep' lost"}
+{"ref": "Matthew 12:13", "kind": "meaning", "severity": "medium", "note": "'restored, healthy' as 'remained vain'"}
+{"ref": "Matthew 12:14", "kind": "name", "severity": "medium", "note": "Pharisees misspelled; conspired as sinned"}
+{"ref": "Matthew 12:15", "kind": "name", "severity": "high", "note": "Jesus as James"}
+{"ref": "Matthew 12:16", "kind": "meaning", "severity": "low", "note": "'not make him known' as 'you not know him'"}
+{"ref": "Matthew 12:17", "kind": "name", "severity": "low", "note": "Isaiah misspelled"}
+{"ref": "Matthew 12:18", "kind": "loop", "severity": "high", "note": "clause repeated; Spirit as 'my heart'; nations as earth; chosen/beloved lost"}
+{"ref": "Matthew 12:19", "kind": "meaning", "severity": "medium", "note": "quarrel as suffer; voice as 'death'"}
+{"ref": "Matthew 12:20", "kind": "meaning", "severity": "high", "note": "bruised reed and wick garbled"}
+{"ref": "Matthew 12:21", "kind": "meaning", "severity": "medium", "note": "'in his name' as 'in his heart'"}
+{"ref": "Matthew 12:22", "kind": "meaning", "severity": "high", "note": "mute and blind lost (sick and joyful); see as know"}
+{"ref": "Matthew 12:23", "kind": "meaning", "severity": "high", "note": "Son of David as 'father of David'"}
+{"ref": "Matthew 12:24", "kind": "name", "severity": "medium", "note": "Pharisees and Beelzebul misspelled; demons as lies"}
+{"ref": "Matthew 12:25", "kind": "meaning", "severity": "medium", "note": "'knowing their thoughts' as 'you do not know'"}
+{"ref": "Matthew 12:26", "kind": "name", "severity": "high", "note": "Satan rendered as a garbled personal name; casts out as kills"}
+{"ref": "Matthew 12:27", "kind": "name", "severity": "medium", "note": "Beelzebul misspelled; demons as lies"}
+{"ref": "Matthew 12:28", "kind": "meaning", "severity": "medium", "note": "demons as lies; Spirit of God as God's heart"}
+{"ref": "Matthew 12:29", "kind": "meaning", "severity": "high", "note": "strong man and binding garbled"}
+{"ref": "Matthew 12:30", "kind": "meaning", "severity": "medium", "note": "against/scatters as 'vain'"}
+{"ref": "Matthew 12:31", "kind": "meaning", "severity": "high", "note": "sins/blasphemies as joy/repentance; blasphemy against Spirit lost"}
+{"ref": "Matthew 12:32", "kind": "meaning", "severity": "high", "note": "forgiveness garbled; age to come as 'day of fire'"}
+{"ref": "Matthew 12:33", "kind": "meaning", "severity": "high", "note": "tree as straight thing; corrupt option lost; fruit as new"}
+{"ref": "Matthew 12:34", "kind": "meaning", "severity": "high", "note": "brood of vipers as 'mountain children'; heart overflow as sorrow"}
+{"ref": "Matthew 12:35", "kind": "meaning", "severity": "high", "note": "evil person clause lost; good repeated"}
+{"ref": "Matthew 12:36", "kind": "meaning", "severity": "medium", "note": "idle word as untrue; give account as speak"}
+{"ref": "Matthew 12:37", "kind": "meaning", "severity": "high", "note": "'condemned' becomes 'justified' too; 'O God' inserted"}
+{"ref": "Matthew 12:38", "kind": "meaning", "severity": "medium", "note": "scribes as counselors; Pharisees misspelled; sign lost"}
+{"ref": "Matthew 12:39", "kind": "meaning", "severity": "high", "note": "sign as repentance; Jonah misspelled"}
+{"ref": "Matthew 12:40", "kind": "meaning", "severity": "high", "note": "three days as three years; whale as sheep's mouth; Jonah misspelled"}
+{"ref": "Matthew 12:41", "kind": "name", "severity": "high", "note": "Nineveh, Jonah misspelled; repented as 'killed themselves'"}
+{"ref": "Matthew 12:42", "kind": "name", "severity": "high", "note": "queen of south as 'king of bird land'; Solomon replaced by garbled name"}
+{"ref": "Matthew 12:43", "kind": "meaning", "severity": "medium", "note": "unclean spirit as 'unrighteous thing'"}
+{"ref": "Matthew 12:44", "kind": "meaning", "severity": "low", "note": "empty as vain"}
+{"ref": "Matthew 12:45", "kind": "meaning", "severity": "medium", "note": "'more evil' as 'pleasing'; generation as earth"}
+{"ref": "Matthew 12:46", "kind": "name", "severity": "high", "note": "stray name ('David's wife'?) inserted; mother as father"}
+{"ref": "Matthew 12:47", "kind": "loop", "severity": "medium", "note": "mother as father; filler repeated"}
+{"ref": "Matthew 12:48", "kind": "meaning", "severity": "medium", "note": "mother and brothers as fathers"}
+{"ref": "Matthew 12:49", "kind": "meaning", "severity": "medium", "note": "mother as father"}
+{"ref": "Matthew 12:50", "kind": "meaning", "severity": "medium", "note": "'God said' inserted; Father on earth; mother as father"}
+{"done": "Matthew 12", "verses": 50, "flagged": 49}
+{"ref": "Matthew 13:1", "kind": "name", "severity": "high", "note": "Jesus as James; sat 'in' the sea"}
+{"ref": "Matthew 13:2", "kind": "meaning", "severity": "medium", "note": "sat as 'won'; shore as water"}
+{"ref": "Matthew 13:3", "kind": "meaning", "severity": "medium", "note": "parables as repentance; listen as look"}
+{"ref": "Matthew 13:4", "kind": "meaning", "severity": "low", "note": "seeds as 'new'"}
+{"ref": "Matthew 13:6", "kind": "meaning", "severity": "medium", "note": "scorched/withered as 'afraid'; root as heart"}
+{"ref": "Matthew 13:7", "kind": "meaning", "severity": "medium", "note": "thorns garbled; choked as touched"}
+{"ref": "Matthew 13:8", "kind": "meaning", "severity": "medium", "note": "'good' soil lost; yields garbled"}
+{"ref": "Matthew 13:9", "kind": "meaning", "severity": "medium", "note": "ears as suffering"}
+{"ref": "Matthew 13:10", "kind": "meaning", "severity": "medium", "note": "disciples as knowers; parables as repentance"}
+{"ref": "Matthew 13:11", "kind": "meaning", "severity": "medium", "note": "kingdom of earth; mysteries as repentance"}
+{"ref": "Matthew 13:12", "kind": "meaning", "severity": "high", "note": "'God said' inserted; abundance as vain; 'who does not have' inverted"}
+{"ref": "Matthew 13:13", "kind": "meaning", "severity": "medium", "note": "speak as know; parables as repentance"}
+{"ref": "Matthew 13:15", "kind": "meaning", "severity": "medium", "note": "'God said' inserted; dull heart as suffering; closed eyes garbled"}
+{"ref": "Matthew 13:16", "kind": "meaning", "severity": "medium", "note": "ears as fear; blessed as great"}
+{"ref": "Matthew 13:17", "kind": "name", "severity": "high", "note": "prophets rendered as 'Peters'"}
+{"ref": "Matthew 13:18", "kind": "meaning", "severity": "medium", "note": "parable as repentance"}
+{"ref": "Matthew 13:19", "kind": "meaning", "severity": "medium", "note": "word of the kingdom lost; evil one as liar"}
+{"ref": "Matthew 13:20", "kind": "meaning", "severity": "medium", "note": "word as repentance; joy lost"}
+{"ref": "Matthew 13:21", "kind": "meaning", "severity": "medium", "note": "no root as 'little'; temporary as one month; stumble as suffer"}
+{"ref": "Matthew 13:22", "kind": "meaning", "severity": "high", "note": "thorns as head; wealth lost; unfruitful as 'sin'"}
+{"ref": "Matthew 13:23", "kind": "meaning", "severity": "medium", "note": "good soil lost; yields as mountains"}
+{"ref": "Matthew 13:24", "kind": "meaning", "severity": "medium", "note": "kingdom of earth; field as country"}
+{"ref": "Matthew 13:25", "kind": "meaning", "severity": "medium", "note": "weeds as flesh; wheat as sheep; sleeping as strong"}
+{"ref": "Matthew 13:26", "kind": "meaning", "severity": "low", "note": "plants/grain garbled"}
+{"ref": "Matthew 13:27", "kind": "meaning", "severity": "medium", "note": "master as king; servants as angels; weeds as flesh"}
+{"ref": "Matthew 13:29", "kind": "meaning", "severity": "medium", "note": "wheat as sheep"}
+{"ref": "Matthew 13:30", "kind": "meaning", "severity": "medium", "note": "weeds as 'fire fruit'; barn as harvest"}
+{"ref": "Matthew 13:31", "kind": "meaning", "severity": "high", "note": "kingdom of earth; mustard seed as 'suffering mountain'"}
+{"ref": "Matthew 13:32", "kind": "meaning", "severity": "high", "note": "'smallest of seeds' becomes 'greater than all seeds'; tree and branches lost"}
+{"ref": "Matthew 13:33", "kind": "meaning", "severity": "high", "note": "yeast as suffering; woman as son; flour as sheep"}
+{"ref": "Matthew 13:34", "kind": "meaning", "severity": "medium", "note": "parables as repentance"}
+{"ref": "Matthew 13:35", "kind": "meaning", "severity": "medium", "note": "foundation of the world as 'on earth'"}
+{"ref": "Matthew 13:36", "kind": "meaning", "severity": "medium", "note": "weeds of the field as 'head in water'"}
+{"ref": "Matthew 13:38", "kind": "meaning", "severity": "high", "note": "field as water; good seed/weeds garbled; sons of kingdom as 'fathers of earth'"}
+{"ref": "Matthew 13:39", "kind": "meaning", "severity": "medium", "note": "devil as enemy; end of age as end of earth"}
+{"ref": "Matthew 13:40", "kind": "meaning", "severity": "low", "note": "weeds as flesh"}
+{"ref": "Matthew 13:41", "kind": "meaning", "severity": "medium", "note": "causes of sin as 'great things'"}
+{"ref": "Matthew 13:42", "kind": "meaning", "severity": "medium", "note": "weeping as death; teeth garbled"}
+{"ref": "Matthew 13:43", "kind": "meaning", "severity": "high", "note": "shine as 'vain'; ears as suffering"}
+{"ref": "Matthew 13:44", "kind": "meaning", "severity": "high", "note": "treasure as counsel; field as blood; joy as sorrow; sells/buys inverted"}
+{"ref": "Matthew 13:45", "kind": "meaning", "severity": "high", "note": "merchant and pearls lost"}
+{"ref": "Matthew 13:46", "kind": "meaning", "severity": "high", "note": "pearl as suffering; sold/bought as put away/ate"}
+{"ref": "Matthew 13:48", "kind": "meaning", "severity": "high", "note": "dragged into sea not shore; throws away the good"}
+{"ref": "Matthew 13:49", "kind": "meaning", "severity": "low", "note": "end of age as end of earth"}
+{"ref": "Matthew 13:50", "kind": "meaning", "severity": "medium", "note": "weeping as death; teeth garbled"}
+{"ref": "Matthew 13:52", "kind": "meaning", "severity": "medium", "note": "scribe as counselor; kingdom of earth; new and old garbled"}
+{"ref": "Matthew 13:53", "kind": "name", "severity": "high", "note": "Jesus as James; parables as counsel"}
+{"ref": "Matthew 13:54", "kind": "meaning", "severity": "medium", "note": "synagogue lost; astonished garbled"}
+{"ref": "Matthew 13:55", "kind": "name", "severity": "high", "note": "carpenter as 'eater'; 'his father is James'; Mary lost; Joseph misspelled"}
+{"ref": "Matthew 13:56", "kind": "meaning", "severity": "high", "note": "sisters rendered wives"}
+{"ref": "Matthew 13:57", "kind": "name", "severity": "high", "note": "'prophet' rendered Noah; scandalized as vain"}
+{"ref": "Matthew 13:58", "kind": "meaning", "severity": "low", "note": "unbelief as 'not know'"}
+{"done": "Matthew 13", "verses": 58, "flagged": 52}
+{"ref": "Matthew 14:1", "kind": "name", "severity": "high", "note": "Herod misspelled; Jesus as James; tetrarch as 'head of four'"}
+{"ref": "Matthew 14:2", "kind": "name", "severity": "high", "note": "John the Baptist as 'James the ruler'"}
+{"ref": "Matthew 14:3", "kind": "name", "severity": "high", "note": "Herod garbled; seized as killed; prison as suffering; Herodias as Herod; Philip misspelled"}
+{"ref": "Matthew 14:4", "kind": "name", "severity": "high", "note": "John as James; 'not lawful to have her' garbled"}
+{"ref": "Matthew 14:5", "kind": "name", "severity": "high", "note": "states Herod killed 'James'; feared as rejoiced"}
+{"ref": "Matthew 14:6", "kind": "name", "severity": "high", "note": "Herod/Herodias garbled; daughter as son"}
+{"ref": "Matthew 14:7", "kind": "loop", "severity": "medium", "note": "sentence repeated; oath lost"}
+{"ref": "Matthew 14:8", "kind": "name", "severity": "high", "note": "mother as father; John the Baptist as 'ruler James'; platter as mouth"}
+{"ref": "Matthew 14:10", "kind": "name", "severity": "high", "note": "John as James; beheading lost (head taken to mountain)"}
+{"ref": "Matthew 14:11", "kind": "meaning", "severity": "medium", "note": "platter as mouth; girl as son; mother as father"}
+{"ref": "Matthew 14:12", "kind": "meaning", "severity": "high", "note": "body as heart; buried as woke; Jesus as God"}
+{"ref": "Matthew 14:13", "kind": "name", "severity": "high", "note": "Jesus as James; deserted place and 'on foot' lost"}
+{"ref": "Matthew 14:15", "kind": "meaning", "severity": "medium", "note": "remote as surrounded; buy food lost"}
+{"ref": "Matthew 14:16", "kind": "name", "severity": "high", "note": "Jesus as James"}
+{"ref": "Matthew 14:17", "kind": "meaning", "severity": "high", "note": "five loaves becomes four; bread as suffering"}
+{"ref": "Matthew 14:19", "kind": "meaning", "severity": "high", "note": "five loaves as four; grass as blood; heaven as earth; blessed as repented"}
+{"ref": "Matthew 14:20", "kind": "meaning", "severity": "high", "note": "ate as fasted; fragments as suffering; baskets as boats"}
+{"ref": "Matthew 14:21", "kind": "meaning", "severity": "high", "note": "five thousand becomes 'four tens'; women as sons"}
+{"ref": "Matthew 14:22", "kind": "meaning", "severity": "medium", "note": "dismissed the crowds as brought them"}
+{"ref": "Matthew 14:23", "kind": "meaning", "severity": "medium", "note": "pray as look"}
+{"ref": "Matthew 14:24", "kind": "meaning", "severity": "high", "note": "boat as mountain; waves as mouths"}
+{"ref": "Matthew 14:25", "kind": "meaning", "severity": "medium", "note": "fourth watch as four years; walking on the sea as into the sea"}
+{"ref": "Matthew 14:26", "kind": "meaning", "severity": "medium", "note": "ghost as 'his death'; disciples as repenters"}
+{"ref": "Matthew 14:27", "kind": "meaning", "severity": "low", "note": "'do not be afraid' as 'rejoice'"}
+{"ref": "Matthew 14:29", "kind": "name", "severity": "high", "note": "Jesus as James"}
+{"ref": "Matthew 14:30", "kind": "meaning", "severity": "high", "note": "wind as mountain; afraid as rejoiced; save as hide"}
+{"ref": "Matthew 14:31", "kind": "meaning", "severity": "medium", "note": "catching hand lost; little faith as repenter"}
+{"ref": "Matthew 14:32", "kind": "meaning", "severity": "medium", "note": "wind rendered blood"}
+{"ref": "Matthew 14:33", "kind": "meaning", "severity": "medium", "note": "worshiped as 'threw away'"}
+{"ref": "Matthew 14:34", "kind": "name", "severity": "low", "note": "Gennesaret garbled"}
+{"ref": "Matthew 14:35", "kind": "meaning", "severity": "medium", "note": "the ill rendered as killers"}
+{"ref": "Matthew 14:36", "kind": "meaning", "severity": "low", "note": "healed as rejoiced"}
+{"done": "Matthew 14", "verses": 36, "flagged": 32}
+{"ref": "Matthew 15:1", "kind": "name", "severity": "medium", "note": "Pharisees misspelled; scribes as knowers; 'from Jerusalem' as 'to Jerusalem'"}
+{"ref": "Matthew 15:2", "kind": "loop", "severity": "medium", "note": "filler repeated; disciples as prophets; elders garbled"}
+{"ref": "Matthew 15:3", "kind": "meaning", "severity": "low", "note": "break commandment blurred"}
+{"ref": "Matthew 15:4", "kind": "meaning", "severity": "medium", "note": "mother lost (father twice); curses as kills"}
+{"ref": "Matthew 15:5", "kind": "meaning", "severity": "medium", "note": "mother lost; gift sense garbled"}
+{"ref": "Matthew 15:6", "kind": "meaning", "severity": "medium", "note": "gift to God garbled"}
+{"ref": "Matthew 15:7", "kind": "meaning", "severity": "high", "note": "hypocrites as killers; prophecy garbled"}
+{"ref": "Matthew 15:8", "kind": "meaning", "severity": "medium", "note": "honor as please; far as strong"}
+{"ref": "Matthew 15:9", "kind": "meaning", "severity": "high", "note": "worship in vain and human doctrines lost"}
+{"ref": "Matthew 15:10", "kind": "meaning", "severity": "low", "note": "hear as bring"}
+{"ref": "Matthew 15:11", "kind": "meaning", "severity": "medium", "note": "'what enters' as 'person who enters'; defiles as sins"}
+{"ref": "Matthew 15:12", "kind": "name", "severity": "medium", "note": "Pharisees misspelled; took offense as sinned"}
+{"ref": "Matthew 15:13", "kind": "meaning", "severity": "medium", "note": "plant as road; Father on earth"}
+{"ref": "Matthew 15:14", "kind": "meaning", "severity": "high", "note": "blind guides as killers; pit as water"}
+{"ref": "Matthew 15:15", "kind": "meaning", "severity": "low", "note": "parable as repentance"}
+{"ref": "Matthew 15:17", "kind": "meaning", "severity": "medium", "note": "stomach as mouth; expelled as water"}
+{"ref": "Matthew 15:18", "kind": "meaning", "severity": "low", "note": "defiles as 'makes vain'"}
+{"ref": "Matthew 15:19", "kind": "meaning", "severity": "high", "note": "'God said' inserted; list of sins garbled"}
+{"ref": "Matthew 15:21", "kind": "name", "severity": "high", "note": "Jesus as James; Tyre as Syria; Sidon garbled"}
+{"ref": "Matthew 15:22", "kind": "meaning", "severity": "high", "note": "'have mercy' as rejoice; daughter tormented as 'rejoices'"}
+{"ref": "Matthew 15:23", "kind": "loop", "severity": "high", "note": "clause repeated four times; 'did not answer' lost"}
+{"ref": "Matthew 15:24", "kind": "meaning", "severity": "high", "note": "lost sheep as enemies; sent garbled"}
+{"ref": "Matthew 15:25", "kind": "meaning", "severity": "medium", "note": "fell at his feet as struck him"}
+{"ref": "Matthew 15:26", "kind": "meaning", "severity": "medium", "note": "dogs rendered sheep"}
+{"ref": "Matthew 15:27", "kind": "meaning", "severity": "high", "note": "'Yes, Lord' as 'No'; dogs as mountain"}
+{"ref": "Matthew 15:28", "kind": "meaning", "severity": "high", "note": "Jesus as God; woman as son; daughter as son"}
+{"ref": "Matthew 15:29", "kind": "name", "severity": "high", "note": "Jesus as James; Galilee as Israel"}
+{"ref": "Matthew 15:30", "kind": "meaning", "severity": "high", "note": "deaf/blind/lame/mute garbled"}
+{"ref": "Matthew 15:31", "kind": "meaning", "severity": "medium", "note": "mute/lame/blind/deaf garbled; praised as sanctified"}
+{"ref": "Matthew 15:32", "kind": "meaning", "severity": "high", "note": "three days as years; 'send away hungry' as 'kill them'"}
+{"ref": "Matthew 15:33", "kind": "meaning", "severity": "medium", "note": "wilderness as earth; loaves as suffering"}
+{"ref": "Matthew 15:34", "kind": "meaning", "severity": "low", "note": "'a few small fish' as many fish"}
+{"ref": "Matthew 15:35", "kind": "meaning", "severity": "low", "note": "sit as win"}
+{"ref": "Matthew 15:36", "kind": "meaning", "severity": "medium", "note": "gave thanks as repented; broke as threw away"}
+{"ref": "Matthew 15:37", "kind": "meaning", "severity": "medium", "note": "ate/satisfied and baskets garbled"}
+{"ref": "Matthew 15:38", "kind": "meaning", "severity": "high", "note": "four thousand as 'four tens'; women lost"}
+{"done": "Matthew 15", "verses": 39, "flagged": 36}
+{"ref": "Matthew 16:1", "kind": "meaning", "severity": "high", "note": "Pharisees/Sadducees misspelled; test as look; sign from heaven as repentance on earth"}
+{"ref": "Matthew 16:2", "kind": "meaning", "severity": "medium", "note": "fair weather and red sky lost"}
+{"ref": "Matthew 16:3", "kind": "meaning", "severity": "medium", "note": "morning as evening; stormy/red sky garbled"}
+{"ref": "Matthew 16:4", "kind": "meaning", "severity": "high", "note": "wicked as 'great'; adulterous lost; sign of Jonah as 'Jonah's greatness'; Jonah misspelled"}
+{"ref": "Matthew 16:5", "kind": "meaning", "severity": "medium", "note": "forgot bread as 'let go of bread'"}
+{"ref": "Matthew 16:6", "kind": "name", "severity": "high", "note": "Jesus as James; yeast as suffering; Pharisees/Sadducees garbled"}
+{"ref": "Matthew 16:7", "kind": "meaning", "severity": "medium", "note": "negation lost: 'we brought bread'"}
+{"ref": "Matthew 16:8", "kind": "loop", "severity": "high", "note": "question repeated three times; little faith lost"}
+{"ref": "Matthew 16:9", "kind": "meaning", "severity": "high", "note": "five loaves/five thousand both as 'four tens'"}
+{"ref": "Matthew 16:10", "kind": "meaning", "severity": "high", "note": "four thousand as 'four tens'; baskets as bread"}
+{"ref": "Matthew 16:11", "kind": "meaning", "severity": "medium", "note": "yeast as 'bread fire'; Pharisees misspelled"}
+{"ref": "Matthew 16:12", "kind": "name", "severity": "medium", "note": "Pharisees/Sadducees garbled; yeast as 'bread fire'"}
+{"ref": "Matthew 16:13", "kind": "name", "severity": "high", "note": "Jesus as God; Caesarea Philippi garbled"}
+{"ref": "Matthew 16:14", "kind": "name", "severity": "high", "note": "John the Baptist as 'ruler James'; Elijah misspelled"}
+{"ref": "Matthew 16:16", "kind": "name", "severity": "high", "note": "Simon misspelled; 'Son of the living God' as 'father of the living God'"}
+{"ref": "Matthew 16:17", "kind": "meaning", "severity": "high", "note": "'Blessed are you' as 'you sinned'; Father on earth"}
+{"ref": "Matthew 16:18", "kind": "meaning", "severity": "medium", "note": "gates of Hades as gates of earth"}
+{"ref": "Matthew 16:19", "kind": "meaning", "severity": "high", "note": "keys as mountain; heaven as earth throughout"}
+{"ref": "Matthew 16:20", "kind": "loop", "severity": "medium", "note": "command repeated twice"}
+{"ref": "Matthew 16:21", "kind": "meaning", "severity": "high", "note": "Jesus as God; suffer as sin; elders/priests garbled; 'I will return'"}
+{"ref": "Matthew 16:22", "kind": "meaning", "severity": "low", "note": "rebuke and 'God forbid' lost"}
+{"ref": "Matthew 16:23", "kind": "meaning", "severity": "high", "note": "'Get behind me, Satan' as 'come back to me'; stumbling block as 'my body'"}
+{"ref": "Matthew 16:24", "kind": "name", "severity": "high", "note": "Jesus as James; deny self as kill self; cross as head"}
+{"ref": "Matthew 16:25", "kind": "meaning", "severity": "medium", "note": "save/lose as lift/kill"}
+{"ref": "Matthew 16:26", "kind": "meaning", "severity": "medium", "note": "gain the world and exchange garbled"}
+{"ref": "Matthew 16:27", "kind": "extra", "severity": "medium", "note": "'O God' inserted"}
+{"ref": "Matthew 16:28", "kind": "meaning", "severity": "medium", "note": "'taste death' as 'kill themselves'"}
+{"done": "Matthew 16", "verses": 28, "flagged": 27}
+{"ref": "Matthew 17:1", "kind": "loop", "severity": "high", "note": "six days as 'Sabbath two years'; John as 'James's father James'; names repeated"}
+{"ref": "Matthew 17:2", "kind": "meaning", "severity": "high", "note": "transfiguration garbled; face as mouth; white as light lost"}
+{"ref": "Matthew 17:3", "kind": "name", "severity": "medium", "note": "Elijah misspelled"}
+{"ref": "Matthew 17:4", "kind": "name", "severity": "high", "note": "Moses and Elijah replaced by garbled names; tents garbled"}
+{"ref": "Matthew 17:5", "kind": "meaning", "severity": "high", "note": "cloud as mountain; voice as death; 'Son who loves me'"}
+{"ref": "Matthew 17:6", "kind": "meaning", "severity": "medium", "note": "fell on faces lost; afraid as sorrow"}
+{"ref": "Matthew 17:7", "kind": "meaning", "severity": "medium", "note": "'do not be afraid' negation lost; rise as go"}
+{"ref": "Matthew 17:8", "kind": "name", "severity": "high", "note": "'no one but Jesus' becomes 'not James'"}
+{"ref": "Matthew 17:9", "kind": "name", "severity": "high", "note": "Jesus as James; raised from dead garbled"}
+{"ref": "Matthew 17:10", "kind": "name", "severity": "high", "note": "Elijah rendered as Israel; scribes as repenters"}
+{"ref": "Matthew 17:11", "kind": "name", "severity": "high", "note": "Elijah rendered as Israel"}
+{"ref": "Matthew 17:12", "kind": "name", "severity": "high", "note": "Elijah rendered as Israel"}
+{"ref": "Matthew 17:13", "kind": "name", "severity": "high", "note": "John the Baptist as 'James who baptizes me'"}
+{"ref": "Matthew 17:14", "kind": "meaning", "severity": "medium", "note": "crowd as earth; kneeling as raising hand"}
+{"ref": "Matthew 17:15", "kind": "meaning", "severity": "high", "note": "'have mercy' as 'make vain'; epilepsy garbled"}
+{"ref": "Matthew 17:16", "kind": "meaning", "severity": "low", "note": "disciples garbled"}
+{"ref": "Matthew 17:17", "kind": "meaning", "severity": "medium", "note": "faithless and twisted as 'great people'; 'how long' as 'where'"}
+{"ref": "Matthew 17:18", "kind": "name", "severity": "high", "note": "Jesus as James; demon goes into the child; healed as fell"}
+{"ref": "Matthew 17:19", "kind": "name", "severity": "high", "note": "Jesus as James; 'why could we not' as 'how do we'"}
+{"ref": "Matthew 17:20", "kind": "meaning", "severity": "high", "note": "little faith and mustard seed as 'vain'; final clause garbled"}
+{"ref": "Matthew 17:22", "kind": "name", "severity": "high", "note": "Galilee as Israel; Jesus as James"}
+{"ref": "Matthew 17:24", "kind": "name", "severity": "medium", "note": "Capernaum misspelled; temple tax lost; teacher as prophet"}
+{"ref": "Matthew 17:25", "kind": "meaning", "severity": "high", "note": "'Yes' becomes 'No'; Jesus as God; Simon misspelled; taxes garbled"}
+{"ref": "Matthew 17:26", "kind": "meaning", "severity": "high", "note": "strangers as 'many'; 'sons are free' lost"}
+{"ref": "Matthew 17:27", "kind": "meaning", "severity": "high", "note": "hook and fish as mountain; coin as sheep"}
+{"done": "Matthew 17", "verses": 26, "flagged": 25}
+{"ref": "Matthew 18:1", "kind": "name", "severity": "high", "note": "Jesus as God; greatest as 'many'; kingdom of earth"}
+{"ref": "Matthew 18:2", "kind": "meaning", "severity": "low", "note": "child as son"}
+{"ref": "Matthew 18:3", "kind": "meaning", "severity": "medium", "note": "kingdom of earth not heaven"}
+{"ref": "Matthew 18:4", "kind": "meaning", "severity": "high", "note": "humbles himself as 'destroys himself'; greatest as many"}
+{"ref": "Matthew 18:5", "kind": "meaning", "severity": "medium", "note": "'in my name' as 'in my house'"}
+{"ref": "Matthew 18:6", "kind": "meaning", "severity": "medium", "note": "millstone around neck as stone in hand; believe as know"}
+{"ref": "Matthew 18:7", "kind": "meaning", "severity": "high", "note": "both 'woe' clauses lost; reads 'it is fitting'"}
+{"ref": "Matthew 18:8", "kind": "meaning", "severity": "medium", "note": "foot as body; maimed/lame and eternal fire as 'vain'"}
+{"ref": "Matthew 18:9", "kind": "meaning", "severity": "high", "note": "eye as heart; kingdom as earth; Gehenna lost"}
+{"ref": "Matthew 18:10", "kind": "meaning", "severity": "high", "note": "little ones as 'great ones'; angels and Father on earth"}
+{"ref": "Matthew 18:12", "kind": "meaning", "severity": "high", "note": "sheep going astray as killed; ninety-nine garbled"}
+{"ref": "Matthew 18:13", "kind": "meaning", "severity": "medium", "note": "rejoicing comparison garbled"}
+{"ref": "Matthew 18:14", "kind": "meaning", "severity": "medium", "note": "Father on earth; 'be lost' lost"}
+{"ref": "Matthew 18:15", "kind": "meaning", "severity": "medium", "note": "brother as father; point out fault as 'look'"}
+{"ref": "Matthew 18:16", "kind": "meaning", "severity": "medium", "note": "witnesses as repentance; 'not three'"}
+{"ref": "Matthew 18:17", "kind": "meaning", "severity": "medium", "note": "assembly as 'great man'; tax collector as bread maker"}
+{"ref": "Matthew 18:18", "kind": "meaning", "severity": "high", "note": "bind/loose both 'lift up'; heaven as earth"}
+{"ref": "Matthew 18:19", "kind": "meaning", "severity": "medium", "note": "'agree about anything' garbled"}
+{"ref": "Matthew 18:20", "kind": "meaning", "severity": "medium", "note": "'in my name' as 'in my house'"}
+{"ref": "Matthew 18:21", "kind": "meaning", "severity": "medium", "note": "brother as father; seven times as seven years"}
+{"ref": "Matthew 18:22", "kind": "name", "severity": "high", "note": "Jesus as God; times as years"}
+{"ref": "Matthew 18:23", "kind": "name", "severity": "high", "note": "'settle accounts with servants' becomes 'like James'"}
+{"ref": "Matthew 18:24", "kind": "meaning", "severity": "medium", "note": "ten thousand talents garbled"}
+{"ref": "Matthew 18:25", "kind": "meaning", "severity": "medium", "note": "master as father; sold as given away"}
+{"ref": "Matthew 18:26", "kind": "meaning", "severity": "medium", "note": "servant as 'vain'; 'have patience' as 'seven years'"}
+{"ref": "Matthew 18:27", "kind": "meaning", "severity": "medium", "note": "master as father; forgave as hid"}
+{"ref": "Matthew 18:28", "kind": "meaning", "severity": "high", "note": "hundred coins and choking garbled"}
+{"ref": "Matthew 18:29", "kind": "meaning", "severity": "medium", "note": "'have patience' as 'seven days'"}
+{"ref": "Matthew 18:30", "kind": "meaning", "severity": "high", "note": "prison as mountain; refused lost"}
+{"ref": "Matthew 18:31", "kind": "meaning", "severity": "high", "note": "grieved as rejoiced"}
+{"ref": "Matthew 18:32", "kind": "meaning", "severity": "medium", "note": "wicked servant as 'vain'; forgave as hid"}
+{"ref": "Matthew 18:33", "kind": "meaning", "severity": "medium", "note": "mercy lost"}
+{"ref": "Matthew 18:34", "kind": "meaning", "severity": "medium", "note": "torturers as killers; master as father"}
+{"ref": "Matthew 18:35", "kind": "loop", "severity": "high", "note": "clause repeated; Father on earth"}
+{"done": "Matthew 18", "verses": 34, "flagged": 34}
+{"ref": "Matthew 19:1", "kind": "name", "severity": "high", "note": "Jesus as James; finished as sinned; Galilee as Israel; Jordan garbled"}
+{"ref": "Matthew 19:3", "kind": "meaning", "severity": "high", "note": "divorce as kill; testing lost; Pharisees misspelled"}
+{"ref": "Matthew 19:4", "kind": "meaning", "severity": "high", "note": "'male and female' as 'female and female'; beginning as today"}
+{"ref": "Matthew 19:5", "kind": "meaning", "severity": "medium", "note": "mother lost (father twice); one flesh as one blood"}
+{"ref": "Matthew 19:6", "kind": "meaning", "severity": "medium", "note": "one flesh as one hand"}
+{"ref": "Matthew 19:7", "kind": "meaning", "severity": "high", "note": "certificate of divorce as repentance; send away as kill"}
+{"ref": "Matthew 19:8", "kind": "meaning", "severity": "high", "note": "divorce as kill; hardness of heart as vain; beginning as today"}
+{"ref": "Matthew 19:9", "kind": "meaning", "severity": "high", "note": "divorce and adultery both as killing"}
+{"ref": "Matthew 19:10", "kind": "meaning", "severity": "medium", "note": "'better not to marry' garbled"}
+{"ref": "Matthew 19:11", "kind": "meaning", "severity": "low", "note": "accept as do"}
+{"ref": "Matthew 19:12", "kind": "meaning", "severity": "high", "note": "eunuchs lost; 'God said' inserted; mother's womb as father"}
+{"ref": "Matthew 19:13", "kind": "meaning", "severity": "medium", "note": "pray as look; rebuked as said"}
+{"ref": "Matthew 19:14", "kind": "name", "severity": "high", "note": "Jesus as James; hinder as wake; kingdom of earth"}
+{"ref": "Matthew 19:16", "kind": "meaning", "severity": "low", "note": "Teacher as 'great one'"}
+{"ref": "Matthew 19:17", "kind": "meaning", "severity": "high", "note": "'only one is good' becomes 'no one is good'"}
+{"ref": "Matthew 19:18", "kind": "meaning", "severity": "high", "note": "prohibitions lose their negation; adultery as 'be like another'"}
+{"ref": "Matthew 19:19", "kind": "meaning", "severity": "medium", "note": "honor as sanctify; neighbor as self"}
+{"ref": "Matthew 19:20", "kind": "meaning", "severity": "medium", "note": "kept as 'put down'; lack garbled"}
+{"ref": "Matthew 19:21", "kind": "name", "severity": "high", "note": "Jesus as James; sell as eat; poor as enemies; treasure on earth"}
+{"ref": "Matthew 19:22", "kind": "meaning", "severity": "medium", "note": "great possessions as compassion"}
+{"ref": "Matthew 19:23", "kind": "name", "severity": "high", "note": "Jesus as James; rich as 'great teacher'; kingdom of earth"}
+{"ref": "Matthew 19:24", "kind": "meaning", "severity": "high", "note": "camel as mountain; needle as sheep's head; rich as joyful"}
+{"ref": "Matthew 19:25", "kind": "meaning", "severity": "high", "note": "'who can be saved' as 'who must sin'"}
+{"ref": "Matthew 19:26", "kind": "meaning", "severity": "high", "note": "'with God all things are possible' becomes 'are not'"}
+{"ref": "Matthew 19:28", "kind": "name", "severity": "high", "note": "Jesus as James; renewal and thrones garbled; judging as sinning"}
+{"ref": "Matthew 19:29", "kind": "meaning", "severity": "high", "note": "family list garbled ('my father, me'); hundredfold as 'ten ten'"}
+{"ref": "Matthew 19:30", "kind": "meaning", "severity": "high", "note": "first/last reversal lost"}
+{"done": "Matthew 19", "verses": 30, "flagged": 27}
+{"ref": "Matthew 20:1", "kind": "meaning", "severity": "medium", "note": "vinedresser/vineyard as 'wine'; early morning as today; hire as rest"}
+{"ref": "Matthew 20:2", "kind": "meaning", "severity": "low", "note": "agreement lost; vineyard as wine"}
+{"ref": "Matthew 20:3", "kind": "meaning", "severity": "medium", "note": "third hour as 'eleventh year'; marketplace as evening; idle lost"}
+{"ref": "Matthew 20:5", "kind": "meaning", "severity": "medium", "note": "sixth/ninth hour garbled"}
+{"ref": "Matthew 20:6", "kind": "meaning", "severity": "low", "note": "eleventh hour garbled"}
+{"ref": "Matthew 20:7", "kind": "meaning", "severity": "low", "note": "hired as 'perfect'"}
+{"ref": "Matthew 20:8", "kind": "meaning", "severity": "medium", "note": "steward lost; wages as head; 'last to first' as 'today to today'"}
+{"ref": "Matthew 20:10", "kind": "meaning", "severity": "medium", "note": "'the first' as 'many'; expectation garbled"}
+{"ref": "Matthew 20:11", "kind": "meaning", "severity": "medium", "note": "grumbled as begged"}
+{"ref": "Matthew 20:12", "kind": "meaning", "severity": "medium", "note": "one hour as one year; heat lost"}
+{"ref": "Matthew 20:13", "kind": "script", "severity": "high", "note": "Burmese word for 'friend' used; 'did we not agree' becomes 'should we not do wrong'"}
+{"ref": "Matthew 20:15", "kind": "meaning", "severity": "medium", "note": "evil eye as 'look back'"}
+{"ref": "Matthew 20:17", "kind": "name", "severity": "high", "note": "Jesus as James; Jerusalem misspelled"}
+{"ref": "Matthew 20:18", "kind": "meaning", "severity": "medium", "note": "Jerusalem misspelled; chief priests garbled; condemn as kill"}
+{"ref": "Matthew 20:19", "kind": "meaning", "severity": "medium", "note": "mocked/flogged/crucified garbled; third day lost"}
+{"ref": "Matthew 20:20", "kind": "name", "severity": "high", "note": "Zebedee garbled; mother as father; kneeling as suffering"}
+{"ref": "Matthew 20:21", "kind": "name", "severity": "high", "note": "'in your kingdom' becomes 'in your Israel'"}
+{"ref": "Matthew 20:22", "kind": "name", "severity": "high", "note": "Jesus as James"}
+{"ref": "Matthew 20:23", "kind": "meaning", "severity": "high", "note": "cup as mouth; 'prepared by my Father' garbled"}
+{"ref": "Matthew 20:24", "kind": "meaning", "severity": "low", "note": "indignant as sorrowful"}
+{"ref": "Matthew 20:25", "kind": "meaning", "severity": "low", "note": "'lord it over' blurred"}
+{"ref": "Matthew 20:27", "kind": "meaning", "severity": "low", "note": "slave rendered vaguely"}
+{"ref": "Matthew 20:28", "kind": "meaning", "severity": "high", "note": "'but to serve' lost (repeats 'be served'); ransom as greatness"}
+{"ref": "Matthew 20:29", "kind": "name", "severity": "high", "note": "Jericho rendered Jerusalem; leaving as going to"}
+{"ref": "Matthew 20:30", "kind": "meaning", "severity": "high", "note": "blind as sufferers; Jesus as God; mercy as 'make vain'"}
+{"ref": "Matthew 20:31", "kind": "meaning", "severity": "high", "note": "'be quiet' as 'kill'; Son of David as 'David King'"}
+{"ref": "Matthew 20:32", "kind": "name", "severity": "high", "note": "Jesus as James; stopped as gathered"}
+{"ref": "Matthew 20:33", "kind": "meaning", "severity": "high", "note": "'let our eyes be opened' as 'let us be sorrowful'"}
+{"ref": "Matthew 20:34", "kind": "name", "severity": "high", "note": "Jesus as James"}
+{"done": "Matthew 20", "verses": 34, "flagged": 29}
+{"ref": "Matthew 21:1", "kind": "name", "severity": "high", "note": "Jesus as James; Jerusalem misspelled; Mount of Olives lost"}
+{"ref": "Matthew 21:2", "kind": "loop", "severity": "high", "note": "runaway repetition of 'child'; donkey and colt lost"}
+{"ref": "Matthew 21:3", "kind": "meaning", "severity": "medium", "note": "'immediately' as 'one year ten'"}
+{"ref": "Matthew 21:5", "kind": "meaning", "severity": "high", "note": "daughter as son; gentle lost; donkey/colt as sheep"}
+{"ref": "Matthew 21:6", "kind": "name", "severity": "high", "note": "Jesus as God; disciples garbled"}
+{"ref": "Matthew 21:7", "kind": "meaning", "severity": "high", "note": "donkey and colt as 'angel child'; cloaks as hands; Jesus sitting lost"}
+{"ref": "Matthew 21:8", "kind": "meaning", "severity": "medium", "note": "cutting branches from trees lost"}
+{"ref": "Matthew 21:9", "kind": "meaning", "severity": "high", "note": "Hosanna turned into a garbled name; 'in the highest' as 'on earth'"}
+{"ref": "Matthew 21:10", "kind": "meaning", "severity": "medium", "note": "Jerusalem misspelled; city as king's country; stirred as rejoiced"}
+{"ref": "Matthew 21:11", "kind": "name", "severity": "high", "note": "Jesus as James; Nazareth garbled; Galilee as Israel"}
+{"ref": "Matthew 21:12", "kind": "meaning", "severity": "high", "note": "Jesus as God; temple as 'chaff of earth'; buying/selling and tables garbled"}
+{"ref": "Matthew 21:13", "kind": "meaning", "severity": "high", "note": "house as country; prayer as repentance"}
+{"ref": "Matthew 21:14", "kind": "meaning", "severity": "high", "note": "blind and lame as killers and hiders; temple as earth"}
+{"ref": "Matthew 21:15", "kind": "meaning", "severity": "medium", "note": "chief priests and scribes as 'repenters'"}
+{"ref": "Matthew 21:16", "kind": "meaning", "severity": "medium", "note": "praise as repentance; 'never read' as 'not look'"}
+{"ref": "Matthew 21:17", "kind": "name", "severity": "medium", "note": "Bethany misspelled"}
+{"ref": "Matthew 21:18", "kind": "meaning", "severity": "medium", "note": "early morning as today; hungry as sorrowful"}
+{"ref": "Matthew 21:19", "kind": "meaning", "severity": "high", "note": "fig tree and leaves lost; curse garbled"}
+{"ref": "Matthew 21:20", "kind": "meaning", "severity": "high", "note": "fig tree as mountain"}
+{"ref": "Matthew 21:21", "kind": "name", "severity": "high", "note": "Jesus as James; 'you will do what was done to the fig tree' negated"}
+{"ref": "Matthew 21:22", "kind": "meaning", "severity": "medium", "note": "prayer as say; believe as know; receive lost"}
+{"ref": "Matthew 21:23", "kind": "meaning", "severity": "medium", "note": "temple as earth; chief priests as repenters"}
+{"ref": "Matthew 21:24", "kind": "name", "severity": "high", "note": "Jesus as God; ask as know"}
+{"ref": "Matthew 21:25", "kind": "name", "severity": "high", "note": "John as James; 'from heaven' as 'from earth' in second clause"}
+{"ref": "Matthew 21:26", "kind": "meaning", "severity": "high", "note": "fear as know; John as James"}
+{"ref": "Matthew 21:27", "kind": "meaning", "severity": "high", "note": "'we do not know' becomes 'we know'"}
+{"ref": "Matthew 21:28", "kind": "meaning", "severity": "low", "note": "vineyard as wine"}
+{"ref": "Matthew 21:29", "kind": "meaning", "severity": "high", "note": "'I will not' becomes 'I will come'"}
+{"ref": "Matthew 21:30", "kind": "meaning", "severity": "medium", "note": "'Yes, sir' as 'come, O God'"}
+{"ref": "Matthew 21:31", "kind": "meaning", "severity": "high", "note": "'the first' as 'the great one'; tax collectors as Jews; prostitutes as liars"}
+{"ref": "Matthew 21:32", "kind": "name", "severity": "high", "note": "John as James; 'God said' inserted; tax collectors as Jews"}
+{"ref": "Matthew 21:33", "kind": "meaning", "severity": "high", "note": "parable details garbled; watchtower as suffering"}
+{"ref": "Matthew 21:34", "kind": "meaning", "severity": "medium", "note": "harvest garbled; tenants as 'Pi'"}
+{"ref": "Matthew 21:35", "kind": "meaning", "severity": "medium", "note": "seized as lifted; stoning blurred"}
+{"ref": "Matthew 21:36", "kind": "meaning", "severity": "low", "note": "servants as angels"}
+{"ref": "Matthew 21:37", "kind": "meaning", "severity": "low", "note": "'finally' as today; respect as pity"}
+{"ref": "Matthew 21:38", "kind": "meaning", "severity": "high", "note": "heir as 'killer'; inheritance lost"}
+{"ref": "Matthew 21:39", "kind": "meaning", "severity": "medium", "note": "threw him out 'into' the vineyard"}
+{"ref": "Matthew 21:40", "kind": "meaning", "severity": "low", "note": "tenants garbled"}
+{"ref": "Matthew 21:41", "kind": "meaning", "severity": "low", "note": "produce as 'new'"}
+{"ref": "Matthew 21:42", "kind": "name", "severity": "high", "note": "Jesus as James; 'never read' as 'you know'; amazing as vain"}
+{"ref": "Matthew 21:43", "kind": "meaning", "severity": "low", "note": "fruit garbled"}
+{"ref": "Matthew 21:44", "kind": "meaning", "severity": "medium", "note": "broken/crush garbled; clauses identical"}
+{"ref": "Matthew 21:45", "kind": "meaning", "severity": "medium", "note": "chief priests garbled; Pharisees misspelled; parables lost"}
+{"ref": "Matthew 21:46", "kind": "meaning", "severity": "high", "note": "attempt to arrest lost; garbled"}
+{"done": "Matthew 21", "verses": 46, "flagged": 45}
+{"ref": "Matthew 22:1", "kind": "missing", "severity": "high", "note": "only 'and he said'; Jesus and parable lost"}
+{"ref": "Matthew 22:2", "kind": "meaning", "severity": "high", "note": "kingdom of earth; wedding garbled"}
+{"ref": "Matthew 22:3", "kind": "meaning", "severity": "medium", "note": "wedding as 'today'"}
+{"ref": "Matthew 22:4", "kind": "loop", "severity": "high", "note": "'my day' repeated; oxen rendered 'my prophets'; 'everything killed'"}
+{"ref": "Matthew 22:5", "kind": "meaning", "severity": "low", "note": "ignored as 'did not know'"}
+{"ref": "Matthew 22:6", "kind": "name", "severity": "high", "note": "king's servants rendered as a garbled personal name's 'fathers'"}
+{"ref": "Matthew 22:8", "kind": "meaning", "severity": "medium", "note": "wedding as head"}
+{"ref": "Matthew 22:9", "kind": "meaning", "severity": "low", "note": "wedding as 'surroundings'"}
+{"ref": "Matthew 22:10", "kind": "meaning", "severity": "medium", "note": "'bad and good' as 'good and good'; hall as 'suffering house'"}
+{"ref": "Matthew 22:11", "kind": "meaning", "severity": "medium", "note": "wedding garment lost"}
+{"ref": "Matthew 22:12", "kind": "script", "severity": "high", "note": "Burmese word for 'friend' used; speechless as 'secret heart'"}
+{"ref": "Matthew 22:13", "kind": "meaning", "severity": "medium", "note": "darkness as flesh; weeping as death"}
+{"ref": "Matthew 22:14", "kind": "meaning", "severity": "high", "note": "'few are chosen' becomes 'many are lifted up'"}
+{"ref": "Matthew 22:15", "kind": "meaning", "severity": "medium", "note": "plot to trap garbled"}
+{"ref": "Matthew 22:16", "kind": "name", "severity": "high", "note": "Herodians lost; Teacher rendered 'son of Herod'; teach as know"}
+{"ref": "Matthew 22:17", "kind": "meaning", "severity": "high", "note": "poll tax as bread; Caesar misspelled; question garbled"}
+{"ref": "Matthew 22:18", "kind": "name", "severity": "high", "note": "Jesus as God; hypocrites as sinners; test as sin"}
+{"ref": "Matthew 22:19", "kind": "meaning", "severity": "low", "note": "'water denarius'"}
+{"ref": "Matthew 22:20", "kind": "meaning", "severity": "high", "note": "image and inscription as repentance"}
+{"ref": "Matthew 22:21", "kind": "name", "severity": "medium", "note": "Caesar misspelled; 'people of Caesar', 'people God'"}
+{"ref": "Matthew 22:22", "kind": "meaning", "severity": "low", "note": "marveled as rejoiced"}
+{"ref": "Matthew 22:23", "kind": "name", "severity": "medium", "note": "Sadducees misspelled; resurrection blurred"}
+{"ref": "Matthew 22:24", "kind": "meaning", "severity": "medium", "note": "Teacher as father; brother as father"}
+{"ref": "Matthew 22:25", "kind": "meaning", "severity": "medium", "note": "brothers lost; 'no children' negation lost"}
+{"ref": "Matthew 22:27", "kind": "meaning", "severity": "low", "note": "woman as 'person'"}
+{"ref": "Matthew 22:28", "kind": "meaning", "severity": "medium", "note": "'God said' inserted; wife lost"}
+{"ref": "Matthew 22:29", "kind": "name", "severity": "high", "note": "Jesus as James"}
+{"ref": "Matthew 22:30", "kind": "meaning", "severity": "medium", "note": "'God said' inserted; angels on earth not heaven"}
+{"ref": "Matthew 22:31", "kind": "missing", "severity": "medium", "note": "'have you not read' lost"}
+{"ref": "Matthew 22:32", "kind": "name", "severity": "high", "note": "Abraham rendered Israel; Isaac garbled"}
+{"ref": "Matthew 22:33", "kind": "meaning", "severity": "low", "note": "astonished as rejoiced"}
+{"ref": "Matthew 22:34", "kind": "meaning", "severity": "high", "note": "silenced as killed; Pharisees/Sadducees misspelled"}
+{"ref": "Matthew 22:35", "kind": "meaning", "severity": "medium", "note": "lawyer as repenter; testing as pleasing"}
+{"ref": "Matthew 22:36", "kind": "meaning", "severity": "medium", "note": "commandment as repentance; law lost"}
+{"ref": "Matthew 22:37", "kind": "meaning", "severity": "low", "note": "heart/soul/mind all 'heart'"}
+{"ref": "Matthew 22:39", "kind": "meaning", "severity": "high", "note": "'love your neighbor' becomes 'know yourself'"}
+{"ref": "Matthew 22:40", "kind": "meaning", "severity": "low", "note": "commandments as repentance"}
+{"ref": "Matthew 22:41", "kind": "name", "severity": "high", "note": "Jesus as God"}
+{"ref": "Matthew 22:43", "kind": "missing", "severity": "medium", "note": "'in spirit call him Lord' garbled"}
+{"ref": "Matthew 22:44", "kind": "meaning", "severity": "medium", "note": "'sit at my right hand' lost"}
+{"ref": "Matthew 22:45", "kind": "meaning", "severity": "high", "note": "'David's son' becomes 'David's father'"}
+{"ref": "Matthew 22:46", "kind": "meaning", "severity": "low", "note": "'from that day' as today"}
+{"done": "Matthew 22", "verses": 46, "flagged": 42}
+{"ref": "Matthew 23:1", "kind": "name", "severity": "high", "note": "Jesus as James; crowds and disciples lost"}
+{"ref": "Matthew 23:2", "kind": "name", "severity": "high", "note": "Moses rendered James; seat as way"}
+{"ref": "Matthew 23:4", "kind": "meaning", "severity": "high", "note": "burdens as suffering; shoulders as mouth; finger lost"}
+{"ref": "Matthew 23:5", "kind": "meaning", "severity": "medium", "note": "phylacteries and tassels as 'head'"}
+{"ref": "Matthew 23:6", "kind": "meaning", "severity": "high", "note": "best seats garbled; synagogues as earth"}
+{"ref": "Matthew 23:7", "kind": "meaning", "severity": "medium", "note": "greetings as repentance"}
+{"ref": "Matthew 23:8", "kind": "meaning", "severity": "medium", "note": "teacher garbled; brothers as fathers"}
+{"ref": "Matthew 23:9", "kind": "meaning", "severity": "high", "note": "'one Father in heaven' becomes 'on earth'"}
+{"ref": "Matthew 23:10", "kind": "meaning", "severity": "high", "note": "leaders as sorrow; Messiah as God"}
+{"ref": "Matthew 23:11", "kind": "meaning", "severity": "low", "note": "greatest as many"}
+{"ref": "Matthew 23:12", "kind": "meaning", "severity": "high", "note": "'humbles himself will be exalted' becomes 'humbled'"}
+{"ref": "Matthew 23:13", "kind": "meaning", "severity": "high", "note": "woe and hypocrites lost; kingdom of earth"}
+{"ref": "Matthew 23:15", "kind": "meaning", "severity": "medium", "note": "proselyte as repenter; 'child of Gehenna' garbled"}
+{"ref": "Matthew 23:16", "kind": "meaning", "severity": "high", "note": "blind guides as killers; temple as earth; 'obligated' as 'nothing'"}
+{"ref": "Matthew 23:17", "kind": "meaning", "severity": "high", "note": "'fools and blind' as 'righteous and joyful'"}
+{"ref": "Matthew 23:18", "kind": "meaning", "severity": "high", "note": "altar as repentance; 'obligated' lost"}
+{"ref": "Matthew 23:19", "kind": "meaning", "severity": "medium", "note": "offering/altar garbled"}
+{"ref": "Matthew 23:20", "kind": "meaning", "severity": "medium", "note": "swears as carries"}
+{"ref": "Matthew 23:22", "kind": "meaning", "severity": "medium", "note": "throne as mouth"}
+{"ref": "Matthew 23:23", "kind": "meaning", "severity": "high", "note": "woe and hypocrites lost; herbs garbled; 'without neglecting' garbled"}
+{"ref": "Matthew 23:24", "kind": "meaning", "severity": "high", "note": "blind guides as 'great people'; gnat as fire; camel as sheep"}
+{"ref": "Matthew 23:25", "kind": "meaning", "severity": "high", "note": "cup and dish as boat and mountain; greed as fear"}
+{"ref": "Matthew 23:26", "kind": "meaning", "severity": "medium", "note": "inside/outside cleaning garbled"}
+{"ref": "Matthew 23:27", "kind": "meaning", "severity": "high", "note": "whitewashed tombs as 'water blood'; uncleanness as 'good things'"}
+{"ref": "Matthew 23:28", "kind": "meaning", "severity": "high", "note": "'full of hypocrisy' becomes 'full of righteousness'"}
+{"ref": "Matthew 23:29", "kind": "meaning", "severity": "high", "note": "tombs as head; woe lost"}
+{"ref": "Matthew 23:30", "kind": "meaning", "severity": "low", "note": "ancestors as fathers"}
+{"ref": "Matthew 23:31", "kind": "meaning", "severity": "medium", "note": "offspring as fathers"}
+{"ref": "Matthew 23:32", "kind": "meaning", "severity": "medium", "note": "measure as mouth"}
+{"ref": "Matthew 23:33", "kind": "meaning", "severity": "high", "note": "brood of vipers as 'mountain children'; escape as return"}
+{"ref": "Matthew 23:34", "kind": "meaning", "severity": "medium", "note": "crucify as lift up; synagogues lost; pursue as kill"}
+{"ref": "Matthew 23:35", "kind": "name", "severity": "medium", "note": "Abel garbled; Barachiah and Zechariah order reversed"}
+{"ref": "Matthew 23:37", "kind": "meaning", "severity": "high", "note": "Jerusalem misspelled; hen as fire; wings as hand"}
+{"ref": "Matthew 23:38", "kind": "loop", "severity": "low", "note": "filler doubled; desolate as vain"}
+{"ref": "Matthew 23:39", "kind": "meaning", "severity": "medium", "note": "'until you say' structure garbled"}
+{"done": "Matthew 23", "verses": 38, "flagged": 35}
+{"ref": "Matthew 24:1", "kind": "name", "severity": "high", "note": "Jesus as James; temple as earth; buildings lost"}
+{"ref": "Matthew 24:2", "kind": "meaning", "severity": "medium", "note": "see as know; 'stone upon stone' garbled"}
+{"ref": "Matthew 24:3", "kind": "meaning", "severity": "medium", "note": "Mount of Olives lost; sign as repentance; end of age as end of earth"}
+{"ref": "Matthew 24:4", "kind": "name", "severity": "high", "note": "Jesus as James; lead astray as kill"}
+{"ref": "Matthew 24:5", "kind": "meaning", "severity": "high", "note": "'God said' inserted; 'in my name' as 'in my house'; 'I am the Messiah' as 'I am God'"}
+{"ref": "Matthew 24:6", "kind": "meaning", "severity": "low", "note": "alarmed as 'look'"}
+{"ref": "Matthew 24:7", "kind": "meaning", "severity": "medium", "note": "'God said' inserted; famines and earthquakes lost"}
+{"ref": "Matthew 24:8", "kind": "meaning", "severity": "high", "note": "'beginning of labor pains' becomes 'end of suffering'"}
+{"ref": "Matthew 24:9", "kind": "meaning", "severity": "low", "note": "'because of my name' as 'because I speak'"}
+{"ref": "Matthew 24:10", "kind": "meaning", "severity": "medium", "note": "offended as fall; hate as mountain"}
+{"ref": "Matthew 24:11", "kind": "meaning", "severity": "medium", "note": "lead astray as kill"}
+{"ref": "Matthew 24:12", "kind": "meaning", "severity": "low", "note": "'grow cold' as 'fall down'"}
+{"ref": "Matthew 24:13", "kind": "meaning", "severity": "medium", "note": "endures as gathers; saved as repentance"}
+{"ref": "Matthew 24:14", "kind": "name", "severity": "high", "note": "'good news of the kingdom' rendered 'Israel's repentance'"}
+{"ref": "Matthew 24:15", "kind": "meaning", "severity": "medium", "note": "Daniel misspelled; holy place as earth"}
+{"ref": "Matthew 24:16", "kind": "meaning", "severity": "low", "note": "flee as return"}
+{"ref": "Matthew 24:17", "kind": "meaning", "severity": "medium", "note": "'on the roof' as 'in the house'"}
+{"ref": "Matthew 24:19", "kind": "meaning", "severity": "high", "note": "woe as 'sin'; pregnant and nursing lost"}
+{"ref": "Matthew 24:20", "kind": "meaning", "severity": "high", "note": "pray as 'kill yourselves'; winter as evening"}
+{"ref": "Matthew 24:21", "kind": "meaning", "severity": "medium", "note": "beginning of the world as today"}
+{"ref": "Matthew 24:22", "kind": "meaning", "severity": "high", "note": "shortened as hidden; saved as sinned; elect as 'great people'"}
+{"ref": "Matthew 24:23", "kind": "meaning", "severity": "medium", "note": "Messiah as God; believe as know"}
+{"ref": "Matthew 24:24", "kind": "meaning", "severity": "high", "note": "'God said' inserted; false messiahs as 'false glory of God'; elect as great"}
+{"ref": "Matthew 24:25", "kind": "missing", "severity": "low", "note": "'before' lost"}
+{"ref": "Matthew 24:26", "kind": "meaning", "severity": "low", "note": "'do not go out' garbled"}
+{"ref": "Matthew 24:27", "kind": "meaning", "severity": "high", "note": "lightning as fire; west as east"}
+{"ref": "Matthew 24:28", "kind": "meaning", "severity": "high", "note": "vultures rendered 'heads'"}
+{"ref": "Matthew 24:29", "kind": "meaning", "severity": "high", "note": "sun as moon; stars as stones; heavens as earth"}
+{"ref": "Matthew 24:30", "kind": "meaning", "severity": "high", "note": "sign as power; mourn as kill; clouds as 'surroundings of earth'"}
+{"ref": "Matthew 24:31", "kind": "meaning", "severity": "medium", "note": "trumpet as mouth; four winds as four days; elect as great"}
+{"ref": "Matthew 24:32", "kind": "meaning", "severity": "high", "note": "fig tree as sheep; summer as evening"}
+{"ref": "Matthew 24:33", "kind": "meaning", "severity": "low", "note": "door as mouth"}
+{"ref": "Matthew 24:35", "kind": "meaning", "severity": "low", "note": "'pass away' as 'come down'"}
+{"ref": "Matthew 24:36", "kind": "meaning", "severity": "high", "note": "'only the Father' becomes 'not the Father'; angels on earth"}
+{"ref": "Matthew 24:38", "kind": "meaning", "severity": "medium", "note": "'God said' inserted; flood lost"}
+{"ref": "Matthew 24:39", "kind": "meaning", "severity": "medium", "note": "flood as 'surroundings'"}
+{"ref": "Matthew 24:41", "kind": "meaning", "severity": "low", "note": "women as people; mill as water"}
+{"ref": "Matthew 24:42", "kind": "meaning", "severity": "high", "note": "'stay awake' becomes 'rejoice'"}
+{"ref": "Matthew 24:43", "kind": "meaning", "severity": "medium", "note": "'know this' as 'do not know'; hour as day"}
+{"ref": "Matthew 24:44", "kind": "meaning", "severity": "low", "note": "ready as perfect"}
+{"ref": "Matthew 24:45", "kind": "meaning", "severity": "high", "note": "faithful servant as sinner; food as strength"}
+{"ref": "Matthew 24:46", "kind": "meaning", "severity": "low", "note": "blessed as rejoices"}
+{"ref": "Matthew 24:48", "kind": "meaning", "severity": "low", "note": "delayed as hidden"}
+{"ref": "Matthew 24:49", "kind": "meaning", "severity": "medium", "note": "beat as kill; drunkards garbled"}
+{"ref": "Matthew 24:51", "kind": "meaning", "severity": "medium", "note": "hypocrites as sinners; weeping as death"}
+{"done": "Matthew 24", "verses": 51, "flagged": 45}
+{"ref": "Matthew 25:1", "kind": "meaning", "severity": "high", "note": "ten virgins as ten sons; lamps as wives; bridegroom lost"}
+{"ref": "Matthew 25:2", "kind": "meaning", "severity": "high", "note": "five foolish/five wise become 'one ... righteous' twice"}
+{"ref": "Matthew 25:3", "kind": "meaning", "severity": "high", "note": "'God said' inserted; oil as sheep"}
+{"ref": "Matthew 25:4", "kind": "meaning", "severity": "medium", "note": "oil as sheep; jars as water"}
+{"ref": "Matthew 25:5", "kind": "meaning", "severity": "medium", "note": "bridegroom as fire; delay lost"}
+{"ref": "Matthew 25:6", "kind": "meaning", "severity": "medium", "note": "midnight as evening; bridegroom garbled"}
+{"ref": "Matthew 25:7", "kind": "meaning", "severity": "high", "note": "virgins as sufferers; trimmed lamps as 'lifted up wives'"}
+{"ref": "Matthew 25:8", "kind": "meaning", "severity": "high", "note": "foolish as righteous; oil as sheep; lamps as mouth"}
+{"ref": "Matthew 25:9", "kind": "meaning", "severity": "medium", "note": "'not enough' garbled; buy as 'put yourselves'"}
+{"ref": "Matthew 25:10", "kind": "meaning", "severity": "high", "note": "bridegroom as 'hair'; wedding as today; door shut lost"}
+{"ref": "Matthew 25:11", "kind": "meaning", "severity": "low", "note": "'open to us' as 'bring us back'"}
+{"ref": "Matthew 25:13", "kind": "meaning", "severity": "high", "note": "'stay awake' becomes 'rejoice'"}
+{"ref": "Matthew 25:14", "kind": "meaning", "severity": "low", "note": "'traveling abroad' lost"}
+{"ref": "Matthew 25:15", "kind": "meaning", "severity": "high", "note": "five talents becomes two"}
+{"ref": "Matthew 25:16", "kind": "meaning", "severity": "high", "note": "five talents as 'bones'; traded as stole"}
+{"ref": "Matthew 25:17", "kind": "meaning", "severity": "low", "note": "gained garbled"}
+{"ref": "Matthew 25:18", "kind": "meaning", "severity": "medium", "note": "dug as sow; silver as sheep"}
+{"ref": "Matthew 25:19", "kind": "meaning", "severity": "medium", "note": "'after a long time' lost; settle accounts as show"}
+{"ref": "Matthew 25:20", "kind": "loop", "severity": "high", "note": "talents as 'bones'; filler repeated"}
+{"ref": "Matthew 25:21", "kind": "meaning", "severity": "high", "note": "'good and faithful servant' becomes 'sufferer, you sinned'"}
+{"ref": "Matthew 25:22", "kind": "loop", "severity": "low", "note": "filler repeated; 'gained' lost"}
+{"ref": "Matthew 25:23", "kind": "meaning", "severity": "medium", "note": "'faithful with a little' as 'faithful in much'"}
+{"ref": "Matthew 25:24", "kind": "meaning", "severity": "medium", "note": "harsh as vain"}
+{"ref": "Matthew 25:25", "kind": "meaning", "severity": "medium", "note": "afraid as look; hid as brought"}
+{"ref": "Matthew 25:26", "kind": "meaning", "severity": "medium", "note": "wicked and lazy as unrighteous and sorrowful; reap as suffer"}
+{"ref": "Matthew 25:27", "kind": "meaning", "severity": "medium", "note": "bankers and interest lost"}
+{"ref": "Matthew 25:29", "kind": "meaning", "severity": "high", "note": "'God said' inserted; 'to everyone who has' garbled"}
+{"ref": "Matthew 25:30", "kind": "meaning", "severity": "medium", "note": "outer darkness as 'flesh of earth'; weep as die"}
+{"ref": "Matthew 25:31", "kind": "meaning", "severity": "low", "note": "throne as head"}
+{"ref": "Matthew 25:32", "kind": "meaning", "severity": "high", "note": "shepherd and separation as hiding; goats as birds"}
+{"ref": "Matthew 25:33", "kind": "meaning", "severity": "medium", "note": "goats as lambs; left hand garbled"}
+{"ref": "Matthew 25:34", "kind": "meaning", "severity": "high", "note": "blessed as repentance; inherit as suffer; foundation of world as 'on earth'"}
+{"ref": "Matthew 25:35", "kind": "meaning", "severity": "medium", "note": "hungry/thirsty both 'secret heart'; stranger as hidden one"}
+{"ref": "Matthew 25:36", "kind": "meaning", "severity": "high", "note": "naked, sick, in prison all rendered 'vain'"}
+{"ref": "Matthew 25:37", "kind": "meaning", "severity": "medium", "note": "hungry/thirsty garbled"}
+{"ref": "Matthew 25:38", "kind": "meaning", "severity": "medium", "note": "naked as suffering; clothe as 'make suffer'"}
+{"ref": "Matthew 25:39", "kind": "meaning", "severity": "medium", "note": "sick as secret heart; prison lost"}
+{"ref": "Matthew 25:40", "kind": "meaning", "severity": "high", "note": "'least of these' becomes 'greatest'; brothers as fathers"}
+{"ref": "Matthew 25:41", "kind": "meaning", "severity": "high", "note": "cursed as killers; 'depart from me' as 'come back to me'"}
+{"ref": "Matthew 25:42", "kind": "meaning", "severity": "low", "note": "drink lost"}
+{"ref": "Matthew 25:43", "kind": "meaning", "severity": "low", "note": "naked/sick/prison garbled"}
+{"ref": "Matthew 25:44", "kind": "loop", "severity": "medium", "note": "list garbled and repeated"}
+{"ref": "Matthew 25:45", "kind": "meaning", "severity": "high", "note": "'least of these' becomes 'greatest'"}
+{"ref": "Matthew 25:46", "kind": "meaning", "severity": "medium", "note": "eternal punishment as repentance"}
+{"done": "Matthew 25", "verses": 46, "flagged": 44}
+{"ref": "Matthew 26:1", "kind": "name", "severity": "high", "note": "Jesus as James (twice)"}
+{"ref": "Matthew 26:2", "kind": "meaning", "severity": "high", "note": "two days as two years; Passover as 'great thing'; crucified as 'lifted in secret'"}
+{"ref": "Matthew 26:3", "kind": "meaning", "severity": "low", "note": "chief priests as 'great teachers'"}
+{"ref": "Matthew 26:4", "kind": "name", "severity": "high", "note": "Jesus as James"}
+{"ref": "Matthew 26:5", "kind": "meaning", "severity": "high", "note": "festival as today; disturbance as killing"}
+{"ref": "Matthew 26:6", "kind": "name", "severity": "high", "note": "Jesus as God; Bethany and Simon misspelled; leper as sufferer"}
+{"ref": "Matthew 26:7", "kind": "meaning", "severity": "high", "note": "woman as father; alabaster jar and perfume lost"}
+{"ref": "Matthew 26:8", "kind": "meaning", "severity": "low", "note": "waste as 'wicked thing'"}
+{"ref": "Matthew 26:9", "kind": "meaning", "severity": "high", "note": "sold as lifted; large sum as day; poor as enemies"}
+{"ref": "Matthew 26:10", "kind": "name", "severity": "high", "note": "Jesus as James; trouble as sin"}
+{"ref": "Matthew 26:11", "kind": "meaning", "severity": "medium", "note": "'God said' inserted; poor as enemies"}
+{"ref": "Matthew 26:12", "kind": "meaning", "severity": "high", "note": "burial as 'kill me'; perfume as 'mouth oil'"}
+{"ref": "Matthew 26:13", "kind": "meaning", "severity": "medium", "note": "gospel as repentance"}
+{"ref": "Matthew 26:14", "kind": "name", "severity": "medium", "note": "Judas Iscariot garbled; chief priests as 'great people'"}
+{"ref": "Matthew 26:15", "kind": "meaning", "severity": "high", "note": "thirty pieces of silver as 'ten ten things'"}
+{"ref": "Matthew 26:16", "kind": "meaning", "severity": "medium", "note": "seeking opportunity lost"}
+{"ref": "Matthew 26:17", "kind": "name", "severity": "high", "note": "Jesus as James; Unleavened Bread garbled; Passover as suffering"}
+{"ref": "Matthew 26:18", "kind": "meaning", "severity": "medium", "note": "Teacher as repenter; 'my time is near' as 'my today'"}
+{"ref": "Matthew 26:19", "kind": "name", "severity": "high", "note": "Jesus as God; Passover as repentance"}
+{"ref": "Matthew 26:20", "kind": "meaning", "severity": "low", "note": "reclined garbled"}
+{"ref": "Matthew 26:21", "kind": "meaning", "severity": "high", "note": "'hand me over' becomes 'kill me'"}
+{"ref": "Matthew 26:23", "kind": "meaning", "severity": "medium", "note": "dish as mouth; hand over as kill"}
+{"ref": "Matthew 26:24", "kind": "meaning", "severity": "high", "note": "woe as sorrow; 'better not born' becomes 'not died'"}
+{"ref": "Matthew 26:25", "kind": "name", "severity": "medium", "note": "Judas spelled as Judah; handing over as killing"}
+{"ref": "Matthew 26:26", "kind": "meaning", "severity": "high", "note": "Jesus as God; broke as rested; eat as drink; body as heart"}
+{"ref": "Matthew 26:27", "kind": "meaning", "severity": "high", "note": "cup as boat; gave thanks as repented"}
+{"ref": "Matthew 26:28", "kind": "meaning", "severity": "high", "note": "covenant as repentance; poured out as killed"}
+{"ref": "Matthew 26:29", "kind": "meaning", "severity": "medium", "note": "'until that day' structure garbled"}
+{"ref": "Matthew 26:30", "kind": "missing", "severity": "medium", "note": "hymn lost; Mount of Olives as 'mountain'"}
+{"ref": "Matthew 26:31", "kind": "meaning", "severity": "high", "note": "stumble as 'kill yourselves'; shepherd as 'great man'; scattered as hidden"}
+{"ref": "Matthew 26:32", "kind": "name", "severity": "high", "note": "Galilee as Israel"}
+{"ref": "Matthew 26:33", "kind": "meaning", "severity": "high", "note": "'I will never stumble' becomes 'I will be pleased'; filler repeated"}
+{"ref": "Matthew 26:34", "kind": "name", "severity": "high", "note": "Jesus as James; cock as mountain; deny as kill; times as years"}
+{"ref": "Matthew 26:35", "kind": "meaning", "severity": "high", "note": "'costs me my life' as 'I suffer'; deny as forgive"}
+{"ref": "Matthew 26:36", "kind": "name", "severity": "high", "note": "Jesus as James; Gethsemane garbled; pray as look"}
+{"ref": "Matthew 26:37", "kind": "meaning", "severity": "high", "note": "Zebedee garbled; sorrowful as rejoicing"}
+{"ref": "Matthew 26:38", "kind": "meaning", "severity": "low", "note": "keep watch as look"}
+{"ref": "Matthew 26:39", "kind": "meaning", "severity": "high", "note": "cup as boat; 'not as I will' garbled"}
+{"ref": "Matthew 26:40", "kind": "meaning", "severity": "medium", "note": "sleeping as strong; one hour as one month"}
+{"ref": "Matthew 26:41", "kind": "meaning", "severity": "high", "note": "watch as rejoice; 'spirit is willing' as 'heart sins'"}
+{"ref": "Matthew 26:42", "kind": "meaning", "severity": "medium", "note": "cup lost; condition garbled"}
+{"ref": "Matthew 26:43", "kind": "meaning", "severity": "medium", "note": "sleeping lost; eyes heavy as sorrow"}
+{"ref": "Matthew 26:44", "kind": "meaning", "severity": "low", "note": "third time as three years"}
+{"ref": "Matthew 26:45", "kind": "meaning", "severity": "medium", "note": "sleep/rest as 'raise yourselves'; hour as day"}
+{"ref": "Matthew 26:46", "kind": "meaning", "severity": "medium", "note": "handing over as killing"}
+{"ref": "Matthew 26:47", "kind": "meaning", "severity": "medium", "note": "Judas as Judah; swords and clubs garbled"}
+{"ref": "Matthew 26:48", "kind": "meaning", "severity": "medium", "note": "handing over as killing; sign as repentance"}
+{"ref": "Matthew 26:49", "kind": "name", "severity": "high", "note": "Jesus as God; 'Rabbi' as 'O God'"}
+{"ref": "Matthew 26:50", "kind": "script", "severity": "high", "note": "Burmese word for friend; Jesus as James"}
+{"ref": "Matthew 26:51", "kind": "name", "severity": "high", "note": "Jesus as James; ear as water"}
+{"ref": "Matthew 26:52", "kind": "name", "severity": "high", "note": "Jesus as God"}
+{"ref": "Matthew 26:53", "kind": "meaning", "severity": "medium", "note": "legions as hands; question garbled"}
+{"ref": "Matthew 26:54", "kind": "meaning", "severity": "medium", "note": "scriptures as repentance"}
+{"ref": "Matthew 26:55", "kind": "meaning", "severity": "high", "note": "Jesus as God; seize as kill; temple as earth"}
+{"ref": "Matthew 26:56", "kind": "meaning", "severity": "low", "note": "fled as returned"}
+{"ref": "Matthew 26:57", "kind": "name", "severity": "high", "note": "Jesus as James; seized as killed"}
+{"ref": "Matthew 26:58", "kind": "meaning", "severity": "low", "note": "attendants garbled"}
+{"ref": "Matthew 26:59", "kind": "name", "severity": "high", "note": "Jesus as James; council lost"}
+{"ref": "Matthew 26:60", "kind": "meaning", "severity": "medium", "note": "'did not find anything' as 'you do not know'"}
+{"ref": "Matthew 26:61", "kind": "meaning", "severity": "medium", "note": "destroy as kill; three days as three years"}
+{"ref": "Matthew 26:62", "kind": "meaning", "severity": "medium", "note": "high priest as repenter; stood up as went down"}
+{"ref": "Matthew 26:63", "kind": "meaning", "severity": "high", "note": "'Jesus was silent' as 'James did not die'; oath as 'I kill you'; Son of God as Christ's father"}
+{"ref": "Matthew 26:64", "kind": "name", "severity": "high", "note": "Jesus as James; right hand of power and clouds of heaven garbled"}
+{"ref": "Matthew 26:65", "kind": "meaning", "severity": "high", "note": "tore robes lost; blasphemy as lies; witnesses as repentance"}
+{"ref": "Matthew 26:66", "kind": "meaning", "severity": "high", "note": "'guilty of death' becomes 'not death'"}
+{"ref": "Matthew 26:67", "kind": "meaning", "severity": "medium", "note": "spitting garbled"}
+{"ref": "Matthew 26:68", "kind": "meaning", "severity": "medium", "note": "Christ as 'O God'; prophesy garbled"}
+{"ref": "Matthew 26:69", "kind": "name", "severity": "high", "note": "'Jesus the Galilean' as 'James the Israelite'"}
+{"ref": "Matthew 26:70", "kind": "meaning", "severity": "high", "note": "denial negation lost: 'I will know'"}
+{"ref": "Matthew 26:71", "kind": "name", "severity": "high", "note": "'Jesus the Nazorean' as 'James the Syrian'"}
+{"ref": "Matthew 26:73", "kind": "meaning", "severity": "low", "note": "'your speech marks you' garbled"}
+{"ref": "Matthew 26:74", "kind": "meaning", "severity": "high", "note": "curse/swear lost; 'cock crowed' as 'mountain died'"}
+{"ref": "Matthew 26:75", "kind": "meaning", "severity": "high", "note": "remembered as looked; cock as fear; wept bitterly as 'died lie'"}
+{"done": "Matthew 26", "verses": 75, "flagged": 73}
+{"ref": "Matthew 27:1", "kind": "name", "severity": "high", "note": "Jesus as James"}
+{"ref": "Matthew 27:2", "kind": "name", "severity": "high", "note": "Pilate the governor as 'King Peter'"}
+{"ref": "Matthew 27:3", "kind": "meaning", "severity": "high", "note": "betrayed as killed; condemned clause lost; thirty silver as 'ten ten'"}
+{"ref": "Matthew 27:4", "kind": "meaning", "severity": "medium", "note": "innocent blood as 'unrighteous blood'"}
+{"ref": "Matthew 27:5", "kind": "meaning", "severity": "high", "note": "temple lost; 'hanged himself' as suffering"}
+{"ref": "Matthew 27:6", "kind": "meaning", "severity": "medium", "note": "silver coins as 'ten sheep'; treasury as 'great things'"}
+{"ref": "Matthew 27:7", "kind": "meaning", "severity": "high", "note": "buy as give; burial for strangers as 'to kill those who rest'"}
+{"ref": "Matthew 27:8", "kind": "missing", "severity": "low", "note": "field lost"}
+{"ref": "Matthew 27:9", "kind": "name", "severity": "medium", "note": "Jeremiah garbled"}
+{"ref": "Matthew 27:10", "kind": "meaning", "severity": "medium", "note": "silver garbled with Israel; Potter's Field as 'sufferer's blood'"}
+{"ref": "Matthew 27:11", "kind": "name", "severity": "high", "note": "Pilate as Peter; Jesus and governor lost"}
+{"ref": "Matthew 27:12", "kind": "meaning", "severity": "low", "note": "accused as 'said'"}
+{"ref": "Matthew 27:13", "kind": "name", "severity": "high", "note": "Pilate as Peter; accuse as 'kill you'"}
+{"ref": "Matthew 27:14", "kind": "meaning", "severity": "medium", "note": "governor amazed as 'killed himself much'"}
+{"ref": "Matthew 27:15", "kind": "meaning", "severity": "medium", "note": "festival custom as 'today'"}
+{"ref": "Matthew 27:16", "kind": "meaning", "severity": "medium", "note": "prisoner as sufferer; Jesus Barabbas lacks Jesus"}
+{"ref": "Matthew 27:17", "kind": "name", "severity": "high", "note": "Pilate as Peter; 'Jesus called Christ' garbled"}
+{"ref": "Matthew 27:18", "kind": "meaning", "severity": "low", "note": "envy as suffering"}
+{"ref": "Matthew 27:19", "kind": "meaning", "severity": "medium", "note": "judgment seat as skull; dreams lost"}
+{"ref": "Matthew 27:20", "kind": "name", "severity": "high", "note": "Jesus as James; elders as 'earth heads'; persuaded as 'in vain'"}
+{"ref": "Matthew 27:22", "kind": "name", "severity": "high", "note": "Pilate as Peter; Jesus as James; Christ as God"}
+{"ref": "Matthew 27:23", "kind": "name", "severity": "high", "note": "Pilate as Peter"}
+{"ref": "Matthew 27:24", "kind": "name", "severity": "high", "note": "Pilate as Peter; washed hands as 'sat on earth'; innocent garbled"}
+{"ref": "Matthew 27:26", "kind": "name", "severity": "high", "note": "Pilate as Peter; Jesus as James; flogging garbled"}
+{"ref": "Matthew 27:27", "kind": "name", "severity": "high", "note": "Jesus as James"}
+{"ref": "Matthew 27:28", "kind": "meaning", "severity": "medium", "note": "scarlet robe lost"}
+{"ref": "Matthew 27:29", "kind": "meaning", "severity": "medium", "note": "crown of thorns as 'of flesh'; reed lost; mocked as worshipped"}
+{"ref": "Matthew 27:30", "kind": "meaning", "severity": "high", "note": "spat garbled; struck as killed; dangling 'saying'"}
+{"ref": "Matthew 27:31", "kind": "meaning", "severity": "medium", "note": "mocked as suffering; robe garbled"}
+{"ref": "Matthew 27:32", "kind": "meaning", "severity": "high", "note": "carry the cross as 'come to the mountain'; Simon misspelled"}
+{"ref": "Matthew 27:34", "kind": "meaning", "severity": "low", "note": "gall as suffering"}
+{"ref": "Matthew 27:35", "kind": "missing", "severity": "medium", "note": "casting lots lost"}
+{"ref": "Matthew 27:37", "kind": "name", "severity": "high", "note": "Jesus as James; accusation as repentance"}
+{"ref": "Matthew 27:38", "kind": "meaning", "severity": "medium", "note": "robbers as killers; crucified garbled"}
+{"ref": "Matthew 27:39", "kind": "meaning", "severity": "low", "note": "insulted as 'in vain'"}
+{"ref": "Matthew 27:40", "kind": "meaning", "severity": "high", "note": "'O God' inserted; destroy as kill; three days as years; save as 'put down'"}
+{"ref": "Matthew 27:41", "kind": "meaning", "severity": "medium", "note": "scribes as repenters; mocked as 'pleased'"}
+{"ref": "Matthew 27:42", "kind": "missing", "severity": "medium", "note": "'saved others, cannot save himself' lost; cross as skull"}
+{"ref": "Matthew 27:43", "kind": "meaning", "severity": "low", "note": "trust as 'pleased'"}
+{"ref": "Matthew 27:44", "kind": "meaning", "severity": "medium", "note": "robbers as killers; taunting lost"}
+{"ref": "Matthew 27:45", "kind": "meaning", "severity": "medium", "note": "sixth/ninth hour as garbled 'year'"}
+{"ref": "Matthew 27:46", "kind": "name", "severity": "high", "note": "Jesus as James; 'Eli, Eli' as 'Israel, Israel'"}
+{"ref": "Matthew 27:47", "kind": "name", "severity": "medium", "note": "Elijah garbled"}
+{"ref": "Matthew 27:48", "kind": "meaning", "severity": "low", "note": "reed as sheep"}
+{"ref": "Matthew 27:50", "kind": "name", "severity": "high", "note": "Jesus as James; 'gave up spirit' as 'killed himself'"}
+{"ref": "Matthew 27:51", "kind": "meaning", "severity": "medium", "note": "temple curtain garbled with skull loops"}
+{"ref": "Matthew 27:52", "kind": "meaning", "severity": "medium", "note": "tombs as mountain; bodies as hands"}
+{"ref": "Matthew 27:53", "kind": "meaning", "severity": "low", "note": "tombs as mountain; appeared as 'came'"}
+{"ref": "Matthew 27:54", "kind": "name", "severity": "high", "note": "Jesus as James; earthquake lost; fear as suffering"}
+{"ref": "Matthew 27:55", "kind": "name", "severity": "high", "note": "Jesus as James; Galilee as Israel; women as sons"}
+{"ref": "Matthew 27:56", "kind": "name", "severity": "high", "note": "Mary given male title; mother as father; Zebedee garbled"}
+{"ref": "Matthew 27:57", "kind": "meaning", "severity": "medium", "note": "rich man as 'great man'; Joseph garbled; disciple as 'Jacob's clan'"}
+{"ref": "Matthew 27:58", "kind": "name", "severity": "high", "note": "Joseph as Pilate/Peter going to himself; body lost"}
+{"ref": "Matthew 27:59", "kind": "meaning", "severity": "medium", "note": "linen as 'sheep'"}
+{"ref": "Matthew 27:60", "kind": "meaning", "severity": "medium", "note": "tomb as skull; new lost; great stone as 'many stones'"}
+{"ref": "Matthew 27:61", "kind": "meaning", "severity": "medium", "note": "Mary given male title; opposite tomb as 'in water'"}
+{"ref": "Matthew 27:62", "kind": "name", "severity": "high", "note": "Pilate as Peter; Preparation Day garbled"}
+{"ref": "Matthew 27:63", "kind": "meaning", "severity": "high", "note": "'O God' inserted; deceiver as killer; three days as years"}
+{"ref": "Matthew 27:64", "kind": "loop", "severity": "high", "note": "filler repeated thrice; tomb as blood; disciples lost; deception as 'good'"}
+{"ref": "Matthew 27:65", "kind": "name", "severity": "high", "note": "Pilate as Peter; 'you have a guard' as 'you are a guard'"}
+{"ref": "Matthew 27:66", "kind": "name", "severity": "high", "note": "guard as 'suffering in Israel's hand'; stone garbled"}
+{"done": "Matthew 27", "verses": 66, "flagged": 62}
+{"ref": "Matthew 28:1", "kind": "name", "severity": "high", "note": "Mary Magdalene and the other Mary garbled with male title; tomb as blood", "fix": "ဒီးအိၣ်ဘှံးအနံၤအလီၢ်ခံ, လၢမုၢ်ခီၣ်ထံးတနံၤ, မုၢ်ဆ့ၣ်ထီၣ်သီန့ၣ်, နီၢ်မၤရံမၤကဒၤလ့ၣ်, ဒီးနီၢ်မၤရံအဂၤတဂၤန့ၣ်, ဟဲကွၢ်တၢ်သွၣ်ခိၣ်န့ၣ်လီၤ."}
+{"ref": "Matthew 28:2", "kind": "meaning", "severity": "medium", "note": "earthquake as 'earth in vain'; heaven as earth", "fix": "ဒီးကွၢ်ကွၢ်, ဟီၣ်ခိၣ်ဟူးဝးဒိၣ်မး, အဂ့ၢ်ဒ်အံၤ, ယွၤအကလူးတဂၤဟဲလီၤလၢမူခိၣ်, ဒီးတလ့ၣ်ကွံာ်လၢၢ်, ဒီးဆ့ၣ်နီၤလၢအဖီခိၣ်လီၤ."}
+{"ref": "Matthew 28:3", "kind": "meaning", "severity": "medium", "note": "lightning and snow both as fire", "fix": "ဒီးအက့ၢ်အဂီၤမၤသးဒ်လီဝၢ်ဒံးအသိး, ဒီးအကူအသိးဝါဒ်မူခိၣ်ဖီအသိးလီၤ."}
+{"ref": "Matthew 28:4", "kind": "loop", "severity": "medium", "note": "'frightened' lost; 'like dead men' repeated", "fix": "ဒီးပှၤပၢၤတၢ်ဖိတဖၣ်ပျံၤအီၤဒီး, ကနိးကစုာ်, ဒီးကဲထီၣ်ဒ်ပှၤသံအသိးလီၤ."}
+{"ref": "Matthew 28:5", "kind": "name", "severity": "high", "note": "Jesus as James; women lost", "fix": "ဒီးကလူးတဂၤန့ၣ်ကတိၤဆၢတၢ်ဒီးစံးဘၣ်ပိာ်မုၣ်တဖၣ်န့ၣ်, ပျံၤတၢ်တဂ့ၤ, အဂ့ၢ်ဒ်အံၤ, ယသ့ၣ်ညါလၢသုဃုယ့ၣ်ရှူးလၢပှၤပျၤထီတ့ၢ်အီၤလၢထူၣ်စုညါအလိၤန့ၣ်လီၤ."}
+{"ref": "Matthew 28:6", "kind": "meaning", "severity": "low", "note": "'place where he lay' garbled", "fix": "တအိၣ်ဘၣ်ဖဲအံၤဘၣ်. အဂ့ၢ်ဒ်အံၤ, ဂဲၤဆၢထၢၣ်ဒ်အစံးပာ်ဝဲအသိးန့ၣ်လီၤ. ဟဲကွၢ်အလီၢ်ဖဲကစၢ်မံလီၤတ့ၢ်ဝဲန့ၣ်တက့ၢ်."}
+{"ref": "Matthew 28:7", "kind": "name", "severity": "high", "note": "Galilee as Israel; disciples and 'risen' lost; repeated 'return'", "fix": "ဒီးက့ၤချ့ချ့, ဒီးစံးဘၣ်တဲဘၣ်အပျဲၢ်အဘီၣ်လၢအဂဲၤဆၢထၢၣ်က့ၤလၢတၢ်သံလံန့ၣ်တက့ၢ်. ဒီးကွၢ်ကွၢ်, လဲၤပာ်ဝဲလၢသုမဲာ်ညါဆူကၤလံၤလါလီၤ. သုကထံၣ်ဘၣ်အီၤဖဲန့ၣ်လီၤ. ကွၢ်ကွၢ်, ယစံးဘၣ်တဲဘၣ်သုလံ."}
+{"ref": "Matthew 28:8", "kind": "meaning", "severity": "medium", "note": "tomb as mountain; ran and great joy blurred", "fix": "ဒီးအဝဲသ့ၣ်သူၣ်ပျံၤသးဖုး, ဒီးသူၣ်ခုသးခုဒိၣ်မး, ဒီးဟးထီၣ်ကွံာ်ချ့သဒံးလၢတၢ်သွၣ်ခိၣ်အလီၢ်, ဒီးက့ၤဃ့ၢ်ဝဲဒ်သိးအကစံးဘၣ်တဲဘၣ်အပျဲၢ်အဘီၣ်လီၤ."}
+{"ref": "Matthew 28:9", "kind": "name", "severity": "high", "note": "Jesus as James; worshiped as 'threw away'", "fix": "ဒီးကွၢ်ကွၢ်, ယ့ၣ်ရှူးဟဲသဂရၢၢ်အီၤ, ဒီးစံးဝဲဒၣ်, မ်သုဘၣ်တၢ်အမုာ်တက့ၢ်. ဒီးပိာ်မုၣ်တဖၣ်လဲၤဃီၤဟံးဃာ်အခီၣ်ဒီးဘူၣ်ထီၣ်ဘါထီၣ်အီၤလီၤ."}
+{"ref": "Matthew 28:10", "kind": "name", "severity": "high", "note": "Jesus as God; 'do not fear' as 'rejoice'; brothers as fathers; Galilee as Israel", "fix": "တုၤနုၤတစု, ယ့ၣ်ရှူးစံးဘၣ်အီၤ, သူၣ်ပျံၤသးဖုးတဂ့ၤ. လဲၤစံးဘၣ်တဲဘၣ်ယဒီပုၢ်ဝဲၢ်သ့ၣ်တဖၣ်, ဒ်သိးအကလဲၤဆူကၤလံၤလါတက့ၢ်. ဒီးကထံၣ်ဘၣ်ယၤဖဲန့ၣ်လီၤ."}
+{"ref": "Matthew 28:11", "kind": "meaning", "severity": "low", "note": "some guards as one; chief priests as elders", "fix": "ဒီးအဝဲသ့ၣ်က့ၤက့ၤအဖၢမုၢ်ဒီး, ကွၢ်ကွၢ်, ပှၤပၢၤတၢ်ဖိတနီၤနီၤက့ၤဝဲဆူဝ့ၢ်ပူၤ, ဒီးစံးဘၣ်တဲဘၣ်ပှၤလုၢ်တၢ်အခိၣ်လၢကယဲၢ်တၢ်မၤအသးခဲလၢာ်လီၤ."}
+{"ref": "Matthew 28:12", "kind": "meaning", "severity": "medium", "note": "counsel as 'knew'; money lost", "fix": "ဒီးအဝဲသ့ၣ်အိၣ်ဖှိၣ်ရိဖှိၣ်ဒီးပှၤသူၣ်က့သးပှၢ်ဒီးကူၣ်လိာ်အသးဝံၤဒီး, ဟ့ၣ်ပှၤသုးဖိတဖၣ်လၢစ့အါအါကလဲာ်,"}
+{"ref": "Matthew 28:13", "kind": "meaning", "severity": "low", "note": "'while we were asleep' broken off", "fix": "ဒီးစံးဝဲဒၣ်, စံးသုဝဲလၢအပျဲၢ်အဘီၣ်ဟဲလၢမုၢ်နၤ, ဒီးဟုၣ်န့ၢ်အီၤဖဲပမံသပ့ၤအဖၢမုၢ်န့ၣ်တက့ၢ်."}
+{"ref": "Matthew 28:14", "kind": "meaning", "severity": "medium", "note": "'satisfy him' as 'in vain'; governor as king", "fix": "ဒီးပဒိၣ်ဖးဒိၣ်မ့ၢ်နၢ်ဟူတၢ်ဒီး, ပကလွဲန့ၢ်အီၤ, ဒီးမၤပူၤမၤဖျဲးသုလီၤ."}
+{"ref": "Matthew 28:15", "kind": "meaning", "severity": "medium", "note": "soldiers as 'men's sons'; money lost", "fix": "ဒီးအဝဲသ့ၣ်တဖၣ်န့ၣ်ဟံးန့ၢ်စ့, ဒီးမၤဝဲဒ်တၢ်သိၣ်လိအီၤအသိးန့ၣ်လီၤ. ဒီးတၢ်ကတိၤတထံၣ်န့ၣ်, ဟူထီသါလီၤလၢပှၤယူဒၤဖိအကျါ, တုၤမုၢ်မဆါတနံၤအံၤလီၤ."}
+{"ref": "Matthew 28:16", "kind": "name", "severity": "high", "note": "eleven disciples as 'prophet ten ten'; Galilee as Israel; Jesus as God", "fix": "အပျဲၢ်အဘီၣ်တဆံတဂၤလဲၤဆူကၤလံၤလါ, ဆူကစၢၢ်တဖျၢၣ်လၢယ့ၣ်ရှူးသ့ၣ်ဖးဒီးအီၤလီၤ."}
+{"ref": "Matthew 28:17", "kind": "meaning", "severity": "high", "note": "worshiped as hid; 'some doubted' as 'many killed him'", "fix": "ဒီးထံၣ်ဘၣ်အီၤ, ဒီးဘူၣ်ထီၣ်ဘါထီၣ်အီၤလီၤ. ဘၣ်ဆၣ်ဒီးတနီၤနီၤအသးဒ့ဒီဝဲလီၤ."}
+{"ref": "Matthew 28:18", "kind": "name", "severity": "high", "note": "Jesus as James; heaven as earth; authority lost", "fix": "ဒီးယ့ၣ်ရှူးဟဲဃီၤ, ဒီးကတိၤတၢ်ဒီးအီၤ, ဒီးစံးဝဲဒၣ်, တၢ်ဟ့ၣ်လီၤလံယၤလၢကယဲၢ်တၢ်စိတၢ်ကမီၤလၢမူခိၣ်, ဒီးလၢဟီၣ်ခိၣ်ချၢလီၤ."}
+{"ref": "Matthew 28:19", "kind": "meaning", "severity": "high", "note": "make disciples lost; Son and Holy Spirit garbled", "fix": "မၤသးဒ်န့ၣ်ဒီး, လဲၤဒုးကဲထီၣ်ပှၤကလုာ်တဖၣ်ခဲလၢာ်လၢယပျဲၢ်ယဘီၣ်တက့ၢ်. ဒီးဘျၢအီၤလၢပၢ်, ဒီးဖိ, ဒီးသးစီဆှံအမံၤအပူၤတက့ၢ်."}
+{"ref": "Matthew 28:20", "kind": "loop", "severity": "medium", "note": "teaching as knowing; 'end of the age' as repeated 'today'", "fix": "ဒီးသိၣ်လိသီလိအီၤ, ဒ်သိးအကတိၢ်န့ၢ်ကယဲၢ်တၢ်လၢယမၤလိာ်တ့ၢ်သုခဲလၢာ်တက့ၢ်. ဒီးကွၢ်ကွၢ်, ယအိၣ်ဒီးသုကိးမုၢ်နံၤမုၢ်နၤဒဲးတုၤတၢ်အစိၤကတၢၢ်လီၤ."}
+{"done": "Matthew 28", "verses": 20, "flagged": 20}
+{"ref": "Mark 1:1", "kind": "meaning", "severity": "high", "note": "Jesus Messiah as 'God Christ'; good news as repentance", "fix": "ယ့ၣ်ရှူးခရံာ်အတၢ်သးခုကစီၣ်အခီၣ်ထံးန့ၣ်လီၤ."}
+{"ref": "Mark 1:2", "kind": "loop", "severity": "medium", "note": "filler repeated; 'ahead of you' as 'for you'", "fix": "ဒ်တၢ်ကွဲးအသးလၢဝံယရှါယၤအပူၤအသိးန့ၣ်, ကွၢ်ကွၢ်, ယမၢလီၤယကလူးတဂၤလၢနမဲာ်ညါ, လၢအကမၤက့ၤနကျဲန့ၣ်လီၤ."}
+{"ref": "Mark 1:3", "kind": "meaning", "severity": "medium", "note": "voice crying lost; wilderness as earth", "fix": "တၢ်အကလုၢ်သီၣ်ထီၣ်လၢပှၢ်မုၢ်ကနၢ, ကတဲာ်ကတီၤယွၤအကျဲ, မၤလိၤအကျဲမုၢ်တဖၣ်န့ၣ်တက့ၢ်."}
+{"ref": "Mark 1:4", "kind": "name", "severity": "high", "note": "John as James; baptism of repentance garbled; wilderness as earth", "fix": "စီၤယိၤဟၣ်အိၣ်ထီၣ်ဒီးဘျၢတၢ်လၢပှၢ်မုၢ်ကနၢ, ဒီးစံၣ်တဲၤတဲလီၤတၢ်ဒိးဘျၢဘၣ်ဃးဒီးတၢ်ပီၢ်ယၢ်လီၤက့ၤအသးလၢတၢ်ပျၢ်တၢ်ဒဲးဘးအဂ့ၢ်လီၤ."}
+{"ref": "Mark 1:5", "kind": "meaning", "severity": "medium", "note": "confessing sins as 'their lord'; baptized garbled", "fix": "ဒီးကီၢ်ယူဒၤဒီကီၢ်ညါ, ဒီးပှၤယရူၤရှလ့ၣ်ဖိခဲလၢာ်န့ၣ်, လဲၤဆူအအိၣ်, ဒီးတဲလီၤကျဲၤလီၤအတၢ်ဒဲးဘး, ဒီးဒိးဘျၢအသးလၢအစုပူၤ, လၢထံမိၢ်ပှၢ်ယၢ်ဒ့ၣ်အပူၤလီၤ."}
+{"ref": "Mark 1:6", "kind": "loop", "severity": "high", "note": "John as James; runaway repetition of 'vain'", "fix": "ဒီးစီၤယိၤဟၣ်န့ၣ်ကူသိးဝဲလၢကီၤလၢအူးအဆူၣ်, ဒီးကံၢ်တူာ်အယီၢ်ဒ့လၢယီၢ်တကိးတၢ်ဖံး, ဒီးအီၣ်ဒွဲၣ်ဧိၤတြၤဧိၤ, ဒီးကနဲမံၤအစီလီၤ."}
+{"ref": "Mark 1:7", "kind": "meaning", "severity": "high", "note": "'stronger than I' as 'compassionate'; sandal strap as skull", "fix": "ဒီးစံၣ်တဲၤတဲလီၤတၢ်ဒီးစံးဝဲဒၣ်, ပှၤဟဲလၢယလီၢ်ခံတဂၤန့ၣ်, သ့န့ၢ်ယၤတက့ၢ်လီၤ. အဝဲဒၣ်န့ၣ်ယသကူးလီၤယသးဒီးဃ့ၣ်လီၤကွံာ်အခီၣ်ဖံးအပျံၤန့ၣ်, ယတဂ့ၤတဘၣ်ဘၣ်."}
+{"ref": "Mark 1:8", "kind": "meaning", "severity": "medium", "note": "'I baptized... but he will' merged into one subject", "fix": "ယဲဒၣ်အံၤယဘျၢသုလၢထံကျါလီၤ. မ့မ့ၢ်အဝဲဒၣ်န့ၣ်ကဘျၢသုလၢသးစီဆှံအပူၤလီၤ."}
+{"ref": "Mark 1:9", "kind": "name", "severity": "high", "note": "Jesus as God; John as James; Galilee as Israel; Nazareth garbled", "fix": "ဒီးလၢမုၢ်နံၤတဖၣ်န့ၣ်, တၢ်မၤအသးလၢယ့ၣ်ရှူးဟဲလၢနစၤရ့းဘၣ်ဃးဒီးကီၢ်ကၤလံၤလါ, ဒီးဒိးဘျၢအသးလၢစီၤယိၤဟၣ်အစုပူၤ, လၢယၢ်ဒ့ၣ်အပူၤလီၤ."}
+{"ref": "Mark 1:10", "kind": "meaning", "severity": "medium", "note": "came up as came down; dove as angel", "fix": "ဒီးဟဲက့ၤထီၣ်လၢထံကျါတကီၢ်ခါ, ဒီးထံၣ်ဝဲလၢမူခိၣ်သ့ၣ်ဖးအသး, ဒီးသးန့ၣ်, မၤသးဒ်ထိၣ်လွံၢ်အသိး, ဟဲလီၤလၢအလိၤလီၤ."}
+{"ref": "Mark 1:11", "kind": "meaning", "severity": "medium", "note": "voice from heaven lost; 'beloved' as 'who loves me'", "fix": "ဒီးတၢ်ကလုၢ်သီၣ်လီၤလၢမူခိၣ်ဒီးစံးဝဲဒၣ်, နဲဒၣ်အံၤနမ့ၢ်ယဖိခွါလၢယအဲၣ်, ဘၣ်ယသးလၢနၤလီၤ."}
+{"ref": "Mark 1:12", "kind": "meaning", "severity": "low", "note": "wilderness as earth", "fix": "ဒီးသးန့ၣ်မၢဆူၣ်အီၤဆူပှၢ်မုၢ်ကနၢတကီၢ်ခါလီၤ."}
+{"ref": "Mark 1:13", "kind": "meaning", "severity": "high", "note": "forty days as years; Satan as 'Syrians'; wild beasts as angels", "fix": "ဒီးအိၣ်ဝဲလၢပှၢ်မုၢ်ကနၢန့ၣ်အသီလွံၢ်ဆံ, ဒီးဘၣ်တၢ်လ့ပစီလၢမုၣ်ကီၤလံၢ်, ဒီးအိၣ်ဝဲဒီးဆၣ်ဖိကီၢ်ဖိအမံၤ, ဒီးကလူးသ့ၣ်တဖၣ်ဟဲမၤအခ့အပှၤအတၢ်မၤလၢအဂီၢ်လီၤ."}
+{"ref": "Mark 1:14", "kind": "name", "severity": "high", "note": "John as James; arrested as killed; Jesus as James; Galilee as Israel", "fix": "ဒ်စီၤယိၤဟၣ်ဘၣ်တၢ်ဟ့ၣ်လီၤကွံာ်အီၤအလီၢ်ခံန့ၣ်, ယ့ၣ်ရှူးဟဲဆူကၤလံၤလါ, ဒီးစံၣ်တဲၤတဲလီၤယွၤအဘီအမုၢ်အတၢ်သးခုအကစီၣ်,"}
+{"ref": "Mark 1:15", "kind": "meaning", "severity": "medium", "note": "believe as know; good news as repentance", "fix": "ဒီးစံးဝဲဒၣ်, အဆၢကတီၢ်လၢထီၣ်ပှဲၤထီၣ်လံ, ဒီးယွၤအဘီအမုၢ်ဘူးထီၣ်လံ, ပီၢ်ယၢ်လီၤက့ၤသုသး, ဒီးစူၢ်က့ၤနာ်က့ၤတၢ်သးခုကစီၣ်တက့ၢ်."}
+{"ref": "Mark 1:16", "kind": "name", "severity": "high", "note": "Galilee as Israel; Simon misspelled; fishermen as sufferers", "fix": "ဒီးလဲၤဟးဝဲလၢပီၣ်လဲၣ်ကၤလံၤလါအနံၤ, ဒီးထံၣ်စီၤရှံမိၣ်, ဒီးအဒီပုၢ်ဝဲၢ်စီၤအၣ်ဒရ့း, တ့ၢ်လီၤစၤလၢပီၣ်လဲၣ်ပူၤလီၤ. အဂ့ၢ်ဒ်အံၤ, မ့ၢ်ပှၤမၤညၣ်ဖိလီၤ."}
+{"ref": "Mark 1:17", "kind": "name", "severity": "medium", "note": "Jesus as Christ; 'fishers of people' as 'tellers'", "fix": "ဒီးယ့ၣ်ရှူးစံးဘၣ်အဝဲသ့ၣ်, ပိာ်ယခံတက့ၢ်. ဒီးယကဒုးကဲထီၣ်သုလၢပှၤမၤညၣ်ပှၤကညီဖိလီၤ."}
+{"ref": "Mark 1:18", "kind": "meaning", "severity": "medium", "note": "nets as skull; followed as carried", "fix": "ဒီးအဝဲသ့ၣ်ဟးသဒၣ်အစၤတဖၣ်တကီၢ်ခါ, ဒီးပိာ်ထီၣ်အခံလီၤ."}
+{"ref": "Mark 1:19", "kind": "name", "severity": "high", "note": "John as James; mending nets lost", "fix": "ဒီးလဲၤပူၤကွံာ်ဝဲဖဲန့ၣ်တစဲးဖိ, ဒီးထံၣ်စီၤစ့းဘ့းဒဲအဖိခွါစီၤယၤကိာ်, ဒီးအဒီပုၢ်ဝဲၢ်စီၤယိၤဟၣ်, ဒီးအဝဲသ့ၣ်အိၣ်ဆးက့ၤအစၤတဖၣ်လၢကဘီပူၤလီၤ."}
+{"ref": "Mark 1:20", "kind": "meaning", "severity": "low", "note": "called as said; Zebedee misspelled", "fix": "ဒီးကိးန့ၢ်အီၤတကီၢ်ခါ, ဒီးအဝဲသ့ၣ်ဟးသဒၣ်အပၢ်စီၤစ့းဘ့းဒဲ, လၢကဘီပူၤ, အိၣ်ဒီးပှၤဒိးလဲအသးတဖၣ်, ဒီးပိာ်ထီၣ်အခံလီၤ."}
+{"ref": "Mark 1:21", "kind": "meaning", "severity": "medium", "note": "teaching as knowing; synagogue as house", "fix": "ဒီးလဲၤနုာ်ဆူကပ့းရနီၣ်အပူၤ, ဒီးလၢအိၣ်ဘှံးနံၤန့ၣ်လဲၤနုာ်ဝဲတကီၢ်ခါဆူဘူၣ်ဘျီၣ်ပူၤ, ဒီးသိၣ်က့ၤသီက့ၤတၢ်လီၤ."}
+{"ref": "Mark 1:22", "kind": "meaning", "severity": "medium", "note": "astonished lost; authority and scribes garbled", "fix": "ဒီးပှၤပာ်အသးကမၢကမၣ်လၢအသိၣ်တၢ်သီတၢ်အဃိလီၤ. အဂ့ၢ်ဒ်အံၤ, သိၣ်က့ၤသီက့ၤအီၤဒ်ပှၤအိၣ်ဒီးအစိအကမီၤအသိး, ဒီးတမ့ၢ်ဘၣ်ဒ်ပှၤကွဲးလံာ်တဖၣ်အသိးန့ၣ်လီၤ."}
+{"ref": "Mark 1:23", "kind": "meaning", "severity": "medium", "note": "synagogue lost; unclean spirit as unclean heart", "fix": "ဒီးပှၤလၢတၢ်နါအိၣ်လၢအလိၤ, အိၣ်ဝဲလၢဘူၣ်ဘျီၣ်ပူၤန့ၣ်တဂၤ, ဒီးကိးပသူထီၣ်ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Mark 1:24", "kind": "name", "severity": "high", "note": "Jesus as James; Holy One of God as 'of Christ'; destroy as kill", "fix": "ပှၤနစၤရ့းဖိယ့ၣ်ရှူးဧၢ, တၢ်ဘၣ်ဃးဒီးပှၤဒီးနၤမ့ၢ်မနုၤလဲၣ်, မ့ၢ်နဟဲမၤဟးဂီၤပှၤဧါ. နဲဒၣ်အံၤ, နမ့ၢ်မတၤမတၤယသ့ၣ်ညါ, နမ့ၢ်ယွၤအတၢ်စီဆှံတဂၤန့ၣ်လီၤ."}
+{"ref": "Mark 1:25", "kind": "name", "severity": "high", "note": "Jesus as James", "fix": "ဒီးယ့ၣ်ရှူးဒူအလိၤဒီးစံးဝဲဒၣ်, အိၣ်ဘှီၣ်ကလာ်, ဒီးဟးထီၣ်ကွံာ်လၢအလိၤတက့ၢ်."}
+{"ref": "Mark 1:26", "kind": "meaning", "severity": "medium", "note": "convulsed as ate; loud cry as suffering", "fix": "ဒီးတၢ်နါန့ၣ်မၤဒိၣ်ပျုၢ်အီၤ, ဒီးကိးပသူထီၣ်လၢအကလုၢ်ဖးဒိၣ်, ဒီးဟးထီၣ်ကွံာ်လၢအလိၤလီၤ."}
+{"ref": "Mark 1:27", "kind": "meaning", "severity": "high", "note": "astonished as suffering; new teaching and command lost; inserted negation", "fix": "ဒီးပှၤခဲလၢာ်ကမၢကမၣ်တုၤဒၣ်လဲာ်အသံကွၢ်လိာ်အသးဒီးစံးဝဲဒၣ်, တၢ်အံၤမ့ၢ်မနုၤလဲၣ်. တၢ်သိၣ်တၢ်သီအသီအံၤမးလဲၣ်. အဂ့ၢ်ဒ်အံၤ, မၤလိာ်တၢ်နါတဖၣ်လၢတၢ်အစိအကမီၤဒီးအတၢ်ဒိကနၣ်မးလဲၣ်."}
+{"ref": "Mark 1:28", "kind": "name", "severity": "high", "note": "Galilee as Israel; news as repentance", "fix": "ဒီးအကစီၣ်န့ၣ်ဟူထီၣ်သါလီၤတကီၢ်ခါလၢကၤလံၤလါဒီကီၢ်ညါလီၤ."}
+{"ref": "Mark 1:29", "kind": "name", "severity": "high", "note": "synagogue as repentance; John as James; Simon misspelled", "fix": "ဒီးအဝဲသ့ၣ်ဟးထီၣ်ကွံာ်လၢဘူၣ်ဘျီၣ်ပူၤန့ၣ်တကီၢ်ခါ, ဒီးအိၣ်ဒီးစီၤယၤကိာ်ဒီးစီၤယိၤဟၣ်န့ၣ်, လဲၤနုာ်ဝဲလၢစီၤရှံမိၣ်ဒီးစီၤအၣ်ဒရ့းအဟံၣ်ပူၤလီၤ."}
+{"ref": "Mark 1:30", "kind": "meaning", "severity": "high", "note": "mother-in-law as 'father's wife'; fever lost; Jesus lost", "fix": "စီၤရှံမိၣ်အမံၤပှၢ်ပိာ်မုၣ်တဂၤ, ဘၣ်တၢ်ညၣ်ဂိၢ်, ဒီးမံနီၤဝဲ, ဒီးအဝဲသ့ၣ်စံးဘၣ်တၢ်ဘၣ်အီၤတကီၢ်ခါလၢအဂ့ၢ်အကျိၤလီၤ."}
+{"ref": "Mark 1:31", "kind": "meaning", "severity": "medium", "note": "fever as suffering; serve garbled", "fix": "ဒီးလဲၤဟံးဃာ်အစု, ဒီးဝံၣ်ဆၢထၢၣ်အီၤ, ဒီးအညၣ်ဂိၢ်ဟးထီၣ်ကွံာ်လၢအလိၤတကီၢ်ခါလီၤ. ဒီးမၤအခ့အပှၤအတၢ်မၤလၢအဝဲသ့ၣ်အဂီၢ်လီၤ."}
+{"ref": "Mark 1:32", "kind": "meaning", "severity": "medium", "note": "sunset as sunrise; demon-possessed as silent", "fix": "ဒီးမုၢ်ဟါလီၤဖဲမုၢ်လီၤနုာ်န့ၣ်, ပှၤဟဲစိာ်ကယဲၢ်ပှၤလၢအမၤတကဲဘၣ်ခဲလၢာ်, ဒီးပှၤလၢတၢ်နါအိၣ်လၢအလိၤတဖၣ်ဆူအအိၣ်လီၤ."}
+{"ref": "Mark 1:33", "kind": "meaning", "severity": "low", "note": "city as house", "fix": "ဒီးပှၤဝ့ၢ်ဖိဒီဝ့ၢ်ညါဟဲအိၣ်ဖှိၣ်လၢဟံၣ်ကျဲအစၢၤန့ၣ်လီၤ."}
+{"ref": "Mark 1:34", "kind": "meaning", "severity": "medium", "note": "demons as 'vain things'", "fix": "ဒီးမၤဘျါက့ၤပှၤလၢအမၤတကဲဘၣ်, လၢတၢ်ဆူးတၢ်ဆါအကလုာ်ကလုာ်အါဂၤ, ဒီးဟီထီၣ်ကွံာ်တၢ်နါအါဒု, ဒီးမ့ၢ်တၢ်နါတဖၣ်သ့ၣ်ညါအီၤဒီး, တဒုးကတိၤဘၣ်အီၤဘၣ်လီၤ."}
+{"ref": "Mark 1:35", "kind": "loop", "severity": "high", "note": "'today' repeated; prayer lost; deserted place as suffering", "fix": "ဒီးမုၢ်ဆ့ၣ်ထီၣ်တၢ်ခံးဒံးဒီး, ဂဲၤဆၢထၢၣ်ဒီးဟးထီၣ်ဝဲ, ဒီးလဲၤဝဲဆူပှၢ်မုၢ်ကနၢအလီၢ်, ဒီးဘါထုကဖၣ်တၢ်ဖဲန့ၣ်လီၤ."}
+{"ref": "Mark 1:36", "kind": "meaning", "severity": "low", "note": "searched as carried; Simon misspelled", "fix": "ဒီးစီၤရှံမိၣ်, ဒီးပှၤအိၣ်ဒီးအီၤတဖၣ်လူၤပိာ်ထွဲအခံလီၤ."}
+{"ref": "Mark 1:37", "kind": "meaning", "severity": "medium", "note": "found and looking for as carried", "fix": "ဒီးတုၤအထံၣ်န့ၢ်အီၤဒီးစံးဘၣ်အီၤပှၤခဲလၢာ်ဃုနၤလီၤ."}
+{"ref": "Mark 1:38", "kind": "meaning", "severity": "medium", "note": "villages lost; 'God said' inserted", "fix": "ဒီးစံးဘၣ်အဝဲသ့ၣ်, မ်ပလဲၤဆူခူဧိၤဝ့ၢ်ဧိၤအဘူးတဖၣ်, ဒ်သိးယကစံၣ်တဲၤတဲလီၤတၢ်ဖဲန့ၣ်စ့ၢ်ကီးတက့ၢ်. အဂ့ၢ်ဒ်အံၤ, ယဟဲထီၣ်လၢတၢ်န့ၣ်အဂ့ၢ်လီၤ."}
+{"ref": "Mark 1:39", "kind": "name", "severity": "high", "note": "Galilee as Israel; demons as lies; synagogues as elders", "fix": "ဒီးလဲၤစံၣ်တဲၤတဲလီၤတၢ်လၢဘူၣ်ဘျီၣ်တဖၣ်အပူၤလၢကၤလံၤလါဒီကီၢ်ညါ, ဒီးဟီထီၣ်ကွံာ်တၢ်နါတဖၣ်လီၤ."}
+{"ref": "Mark 1:40", "kind": "meaning", "severity": "high", "note": "leper as sufferer; kneeling garbled; 'make me clean' as 'in vain'", "fix": "ဒီးပှၤဘၣ်တၢ်ဆါအၢတဂၤဟဲဆူအအိၣ်ဒီးဃ့ကညးအီၤ, ဒီးချံးလီၤအခီၣ်လၢအမဲာ်ညါ, ဒီးစံးဘၣ်အီၤ, နသးမ့ၢ်အိၣ်လၢနကမၤကဆှီထီၣ်က့ၤယၤဒီး, နမၤသ့လီၤ."}
+{"ref": "Mark 1:41", "kind": "missing", "severity": "high", "note": "compassion, stretched hand, touched lost; clean as 'heart sour'", "fix": "ဒီးယ့ၣ်ရှူးသးကညီၤအီၤ, ဒီးယူာ်ဃီၤအစု, ဒီးထိးဘၣ်အီၤ, ဒီးစံးဝဲဒၣ်ယသးအိၣ်, မ်နကဆှီထီၣ်က့ၤတက့ၢ်."}
+{"ref": "Mark 1:42", "kind": "meaning", "severity": "medium", "note": "leprosy as suffering; clean as vain", "fix": "ဒီးဖဲအကတိၤတၢ်န့ၣ်, အတၢ်ဆါအၢန့ၣ်ဟးထီၣ်ကွံာ်လၢအလိၤတကီၢ်ခါ, ဒီးကဆှီထီၣ်က့ၤဝဲလီၤ."}
+{"ref": "Mark 1:43", "kind": "meaning", "severity": "low", "note": "sternly warned lost", "fix": "ဒီးယ့ၣ်ရှူးမၤလိာ်အီၤဆူၣ်ဆူၣ်ကလဲာ်, ဒီးပျၢ်က့ၤအီၤတကီၢ်ခါ,"}
+{"ref": "Mark 1:44", "kind": "name", "severity": "high", "note": "Moses garbled; priest as repenters; sacrifices as repentance", "fix": "ဒီးစံးဘၣ်အီၤ, ပလီၢ်နသးဒ်သိးနတစံးဘၣ်တဲဘၣ်ပှၤနီတဂၤတဂ့ၤ, မ့မ့ၢ်လဲၤ, ဒုးနဲၣ်နသးလၢပှၤလုၢ်တၢ်အဒိၣ်, ဒီးမၤဘူၣ်တၢ်လၢနကဆှီထီၣ်က့ၤအဂ့ၢ်, ဒ်စီၤမိၤရှ့မၤလိာ်ဝဲအသိး, လၢတၢ်အုၣ်အသးလၢအဝဲသ့ၣ်အဂီၢ်တက့ၢ်."}
+{"ref": "Mark 1:45", "kind": "meaning", "severity": "high", "note": "'proclaim widely' and 'openly' as 'on earth'; Jesus lost; outside garbled", "fix": "ဒီးအဝဲဒၣ်ဟးထီၣ်ဒီးစံးဘၣ်တဲဘၣ်သီတၢ်အါအါကလဲာ်, ဒီးမၤဟူထီၣ်သါလီၤတၢ်န့ၣ်အဂ့ၢ်အကျိၤ, တုၤယ့ၣ်ရှူးလဲၤနုာ်အိၣ်ဖျါလၢဝ့ၢ်ပူၤတသ့လၢၤဘၣ်. မ့မ့ၢ်အိၣ်ဝဲလၢခိလၢပှၢ်မုၢ်ကနၢအလီၢ်တဖၣ်, ဒီးပှၤဟဲလၢကိးပူၤဒဲးဆူအအိၣ်လီၤ."}
+{"done": "Mark 1", "verses": 45, "flagged": 45}
+{"ref": "Mark 2:1", "kind": "meaning", "severity": "low", "note": "'word spread he was at home' garbled; days as today", "fix": "ဒီးမုၢ်နံၤတဖၣ်ပူၤကွံာ်ဒီးယ့ၣ်ရှူးလဲၤနုာ်ကဒီးဆူကပ့းရနီၣ်အပူၤ, ဒီးပှၤနၢ်ဟူလၢအအိၣ်လၢဟံၣ်ပူၤလီၤ."}
+{"ref": "Mark 2:2", "kind": "meaning", "severity": "medium", "note": "no room at the door garbled; word as 'said'", "fix": "ဒီးပှၤအိၣ်ဖှိၣ်ရိဖှိၣ်တကီၢ်ခါအါဂၤ, တုၤအလီၢ်တအိၣ်လၢၤဘၣ်, လၢကျဲစၢၤထံးဒၣ်လဲာ်န့ၣ်တအိၣ်လၢၤဘၣ်လီၤ. ဒီးစံၣ်တဲၤတဲလီၤအီၤလၢတၢ်အကလုၢ်ကထါလီၤ."}
+{"ref": "Mark 2:3", "kind": "meaning", "severity": "medium", "note": "paralyzed as sufferer; carriers confused", "fix": "ဒီးဟဲစိာ်ပှၤသံတခီပၤတဂၤ, လၢပှၤလွံၢ်ဂၤစိာ်ဝဲ, ဆူအအိၣ်လီၤ."}
+{"ref": "Mark 2:4", "kind": "name", "severity": "high", "note": "Jesus as James; roof as skull; water inserted", "fix": "ဒီးမ့ၢ်အလဲၤစိာ်ဝဲဆူအဂီၤထံးတသ့ဘၣ်လၢပှၤဂီၢ်မုၢ်အဃိဒီး, မၤဟးဂီၤဟံၣ်ခိၣ်, ဒီးဘၢၣ်ဖျိတၢ်လၢအအိၣ်ဝဲအလီၢ်အဖီခိၣ်, ဒီးစဲၤလီၤလီၢ်မံလၢပှၤသံတခီပၤတဂၤမံလီၤလၢအပူၤလီၤ."}
+{"ref": "Mark 2:5", "kind": "name", "severity": "high", "note": "Jesus as James; faith lost; child as father; sins forgiven as 'heart is through'", "fix": "ဒီးယ့ၣ်ရှူးထံၣ်အဝဲသ့ၣ်အတၢ်နာ်, ဒီးစံးဘၣ်ပှၤသံတခီပၤတဂၤန့ၣ်, ဖိဧၢ, နတၢ်ဒဲးဘးပျၢ်လံ."}
+{"ref": "Mark 2:6", "kind": "meaning", "severity": "low", "note": "thinking as saying", "fix": "ဒီးပှၤကွဲးလံာ်တနီၤနီၤဆ့ၣ်နီၤအိၣ်ဖဲန့ၣ်ဒီးကူၣ်တၢ်လၢအသးကံၢ်ပူၤ,"}
+{"ref": "Mark 2:7", "kind": "meaning", "severity": "high", "note": "blaspheming as 'hid God'; forgive sins lost", "fix": "တၢ်လၢပှၤတဂၤအံၤကတိၤကမၣ်ယွၤဒ်အံၤ, ဘၣ်မနုၤလဲၣ်. မ့တမ့ၢ်ဘၣ်တၢ်တဂၤယွၤတဂၤန့ၣ်ဒီး, မ့ၢ်မတၤပျၢ်တၢ်ဒဲးဘးသ့တဂၤလဲၣ်."}
+{"ref": "Mark 2:8", "kind": "loop", "severity": "medium", "note": "clause repeated; Jesus and perceiving lost", "fix": "ဒီးယ့ၣ်ရှူးသ့ၣ်ညါထံလၢအသးကံၢ်ပူၤတကီၢ်ခါ, လၢပှၤတဖၣ်န့ၣ်ကူၣ်တၢ်လၢအသးကံၢ်ပူၤဒ်န့ၣ်, ဒီးစံးဘၣ်အီၤ, ဘၣ်မနုၤလၢသုကူၣ်တၢ်န့ၣ်တဖၣ်လၢသုသးကံၢ်ပူၤလဲၣ်."}
+{"ref": "Mark 2:9", "kind": "meaning", "severity": "medium", "note": "question 'which is easier' lost; walk as come", "fix": "မ့ၢ်ပစံးဘၣ်ပှၤသံတခီပၤညီဖဲလဲၣ်တမံၤလဲၣ်. မ့ၢ်ပစံးလၢနတၢ်ဒဲးဘးပျၢ်လံန့ၣ်ညီတက့ၢ်ဧါ, မ့ၢ်ပစံး, ဂဲၤဆၢထၢၣ်ဟံးန့ၢ်နလီၢ်မံ, ဒီးဟးန့ၣ်ညီတက့ၢ်လဲၣ်."}
+{"ref": "Mark 2:10", "kind": "meaning", "severity": "low", "note": "authority as hand", "fix": "ဘၣ်ဆၣ်ဒီး, ဒ်သိးသုကသ့ၣ်ညါလၢပှၤကညီဖိခွါအံၤအိၣ်ဒီးအစိအကမီၤလၢဟီၣ်ခိၣ်ချၢ, လၢအကပျၢ်တၢ်ဒဲးဘးဒီး, (စံးဘၣ်ပှၤသံတခီပၤတဂၤန့ၣ်),"}
+{"ref": "Mark 2:11", "kind": "meaning", "severity": "medium", "note": "get up as go down", "fix": "ယစံးဘၣ်နၤ, ဂဲၤဆၢထၢၣ်, ဒီးစိာ်ထီၣ်နလီၢ်မံ, ဒီးက့ၤက့ၤဆူနဟံၣ်တက့ၢ်."}
+{"ref": "Mark 2:12", "kind": "meaning", "severity": "medium", "note": "got up as gathered; stretcher as skull; astounded as suffering", "fix": "ဒီးဂဲၤဆၢထၢၣ်တကီၢ်ခါ, ဒီးစိာ်ထီၣ်အလီၢ်မံ, ဒီးဟးထီၣ်ကွံာ်ဝဲလၢပှၤခဲလၢာ်အမဲာ်ညါလီၤ. တၢ်မၤအသးဒ်န့ၣ်ဒီး, ပှၤပာ်ထီၣ်အသးကမၢကမၣ်ခဲလၢာ်, ဒီးစံးထီၣ်ပတြၢၤယွၤ, ဒီးစံးဝဲဒၣ်, ပတထံၣ်ဘၣ်တၢ်ဒ်အံၤအသိးနီတခီၣ်ဘၣ်လီၤ."}
+{"ref": "Mark 2:13", "kind": "meaning", "severity": "low", "note": "teaching as knowing", "fix": "ဒီးဟးထီၣ်ကဒီးလၢပီၣ်လဲၣ်နံၤ, ဒီးပှၤဂီၢ်မုၢ်ခဲလၢာ်ဟဲဆူအအိၣ်, ဒီးအဝဲဒၣ်သိၣ်က့ၤသီက့ၤအီၤလီၤ."}
+{"ref": "Mark 2:14", "kind": "name", "severity": "medium", "note": "Levi and Alphaeus garbled; tax office as water", "fix": "ဒီးလဲၤတၢ်, ဒီးထံၣ်စီၤအၤလဖဲအဖိခွါ, စီၤလ့ၤဝံတဂၤ, ဆ့ၣ်နီၤလၢပှၤဃ့သွဲအလီၢ်, ဒီးစံးဘၣ်အီၤ, ပိာ်ယခံတက့ၢ်. ဒီးဂဲၤဆၢထၢၣ်ပိာ်ထီၣ်အခံလီၤ."}
+{"ref": "Mark 2:15", "kind": "name", "severity": "high", "note": "Jesus as God; tax collectors garbled", "fix": "ဒီးတၢ်မၤအသးလၢယ့ၣ်ရှူးဆ့ၣ်နီၤသန့ၤလၢအဝဲဒၣ်အဟံၣ်အဖၢမုၢ်ဒီး, ပှၤဃ့သွဲ, ဒီးပှၤတၢ်ဒဲးဘးဖိအါဂၤဆ့ၣ်နီၤသန့ၤဃုာ်ဒီးအီၤဒီးအပျဲၢ်အဘီၣ်လီၤ. အဂ့ၢ်ဒ်အံၤ, အိၣ်အါဂၤဒီးပိာ်အခံလီၤ."}
+{"ref": "Mark 2:16", "kind": "loop", "severity": "medium", "note": "tax collectors and sinners both as enemies, repeated", "fix": "ဒီးတုၤပှၤကွဲးလံာ်ဒီးပှၤဖၤရံၤရှဲသ့ၣ်တဖၣ်ထံၣ်လၢအအီၣ်တၢ်ဒီးပှၤဃ့သွဲဒီးပှၤတၢ်ဒဲးဘးဖိဒီး, စံးဘၣ်အပျဲၢ်အဘီၣ်, အဝဲဒၣ်အီၣ်တၢ်အီတၢ်ဒီးပှၤဃ့သွဲဒီးပှၤတၢ်ဒဲးဘးဖိန့ၣ်ဘၣ်မနုၤလဲၣ်."}
+{"ref": "Mark 2:17", "kind": "name", "severity": "high", "note": "Jesus as James; well/sick/doctor garbled; 'I did not come' garbled", "fix": "ဒီးယ့ၣ်ရှူးနၢ်ဟူဒီးစံးဘၣ်အီၤ, ပှၤလၢအအိၣ်ဆူၣ်အိၣ်ချ့တဖၣ်န့ၣ်မၤကသံၣ်သရၣ်အလီၢ်တအိၣ်ဘၣ်. မ့ၢ်ပှၤလၢအမၤတကဲဘၣ်တဖၣ်န့ၣ်လီၤ. တမ့ၢ်ဘၣ်ယဟဲကိးက့ၤပှၤအတီအလိၤဘၣ်မ့ၢ်ပှၤတၢ်ဒဲးဘးဖိလီၤ."}
+{"ref": "Mark 2:18", "kind": "name", "severity": "high", "note": "John as James; fasting as resting; Pharisees given male title", "fix": "ဒီးယိၤဟၣ်အပျဲၢ်အဘီၣ်ဒီးပှၤဖၤရံၤရှဲဒုၣ်တၢ်အီၣ်တၢ်အီအဖၢမုၢ်န့ၣ်ဒီးဟဲဆူအအိၣ်ဒီးစံးဝဲဒၣ်, ဘၣ်မနုၤလၢစီၤယိၤဟၣ်အပျဲၢ်အဘီၣ်, ဒီးပှၤဖၤရံၤရှဲအပျဲၢ်အဘီၣ်တဖၣ်ဒုၣ်တၢ်အီၣ်တၢ်အီ, ဒီးနပျဲၢ်နဘီၣ်တဖၣ်တဒုၣ်ဘၣ်တၢ်အီၣ်တၢ်အီလဲၣ်."}
+{"ref": "Mark 2:19", "kind": "name", "severity": "high", "note": "Jesus as James; bridegroom as fire; fast as drink", "fix": "ဒီးယ့ၣ်ရှူးစံးဘၣ်အီၤ, တၢ်လၢတလးမူးအပျဲၢ်အံၤ, လၢတလးမူးပိာ်ခွါအိၣ်ဒီးအီၤအဖၢမုၢ်ဒီးဒုၣ်တၢ်အီၣ်တၢ်အီဘၣ်ကသ့ဧါ. ဖဲအဆၢကတီၢ်လၢအအိၣ်ဒီးတလးမူးအပိာ်ခွါအဖၢမုၢ်ဒီးဒုၣ်တၢ်အီၣ်တၢ်အီတသ့ဘၣ်."}
+{"ref": "Mark 2:20", "kind": "loop", "severity": "high", "note": "'today' repeated; bridegroom and fast lost", "fix": "ဘၣ်ဆၣ်ဒီးအနံၤအသီကဘၣ်လၢတၢ်ကထုးဖးတလးမူးပိာ်ခွါလၢအီၤလီၤ. တုၤနုၤတစုကဒုၣ်တၢ်အီၣ်တၢ်အီလၢမုၢ်တနံၤန့ၣ်လီၤ."}
+{"ref": "Mark 2:21", "kind": "meaning", "severity": "high", "note": "cloth and garment as suffering and iron", "fix": "တၢ်ကူတၢ်သိးအလီၢ်လံၤန့ၣ်ပှၤတဆးကျးဘၣ်အီၤလၢတၢ်အသီနီတဂၤဘၣ်. ပှၤမ့ၢ်မၤဒ်န့ၣ်ဒီး, တၢ်အသီဖှီတၢ်အလီၢ်လံၤဒီးအယာ်အပူၤလီၢ်လဲၢ်ထီၣ်ဝဲလီၤ."}
+{"ref": "Mark 2:22", "kind": "meaning", "severity": "medium", "note": "wineskins garbled; 'O wine' inserted", "fix": "ဒီးတၢ်လၢထံဒၢတၢ်ဖံးအလီၢ်လံၤအပူၤန့ၣ်, ပှၤတဒၢနုာ်ဘၣ်စပံးထံအသီနီတဂၤဘၣ်. ပှၤမ့ၢ်မၤဒ်န့ၣ်ဒီး, စပံးထံအသီမၤပိၢ်ဖးထံဒၢတၢ်ဖံးန့ၣ်, ဒီးစပံးထံယွၤကွံာ်, ဒီးထံဒၢတၢ်ဖံးန့ၣ်ဟးဂီၤကွံာ်ဝဲလီၤ. မ့မ့ၢ်စပံးထံအသီန့ၣ်, ပှၤဘၣ်ဒၢနုာ်အီၤလၢထံဒၢတၢ်ဖံးအသီအပူၤလီၤ."}
+{"ref": "Mark 2:23", "kind": "name", "severity": "high", "note": "Jesus as James; Sabbath as sunrise; grain as sheep", "fix": "ဒီးတၢ်မၤအသးလၢအလဲၤခီတြူာ်စံာ်ဧိၤပှဲၤဧိၤလၢမုၢ်အိၣ်ဘှံးနံၤ, ဒီးအပျဲၢ်အဘီၣ်တဖၣ်လဲၤတၢ်အဖၢမုၢ်ဒီး, ဒဲးသီဘုအစဲၤလီၤ."}
+{"ref": "Mark 2:24", "kind": "meaning", "severity": "medium", "note": "Sabbath as today; question garbled", "fix": "ဒီးပှၤဖၤရံၤရှဲသ့ၣ်တဖၣ်စံးဘၣ်အီၤ, ကွၢ်ကွၢ်, အဝဲသ့ၣ်မၤတၢ်တဂ့ၤမၤဘၣ်လၢမုၢ်အိၣ်ဘှံးအနံၤန့ၣ်မ့ၢ်အဘၣ်မနုၤလဲၣ်."}
+{"ref": "Mark 2:25", "kind": "name", "severity": "high", "note": "David as two names; 'have you never read' as 'don't you know'", "fix": "ဒီးအဝဲဒၣ်စံးဘၣ်အီၤ, စီၤဒၤဝံးဒီးပှၤလၢအသိးတဖၣ်, တုၤအန့ၢ်ဘၣ်တၢ်အလီၢ်အိၣ်, ဒီးတၢ်သၣ်ဝံၤအသးဒီး, မ့ၢ်အမၤတၢ်ဒ်လဲၣ်ဒ်လဲၣ်န့ၣ်, သုတဖးဘၣ်နီတခီၣ်ဘၣ်ဧါ."}
+{"ref": "Mark 2:26", "kind": "meaning", "severity": "high", "note": "bread of Presence as suffering; Abiathar garbled", "fix": "မ့ၢ်အလဲၤနုာ်လၢယွၤအဟံၣ်ပူၤ, လၢပှၤလုၢ်တၢ်အခိၣ်စီၤအ့ဘယၤသၢ်အစိၤ, ဒီးအီၣ်တၢ်မဲာ်ညါအကိၣ်, လၢအတဂ့ၤအီၣ်ဘၣ်, ဂ့ၤအီၣ်ထဲပှၤလုၢ်တၢ်အဒိၣ်တဖၣ်ဧိၤလီၤ. ဒီးဟ့ၣ်စ့ၢ်ကီးဝဲလၢပှၤအိၣ်ဒီးအီၤတဖၣ်လီၤ."}
+{"ref": "Mark 2:27", "kind": "meaning", "severity": "low", "note": "Sabbath as sunrise", "fix": "ဒီးစံးဘၣ်အီၤ, တၢ်လၢမုၢ်အိၣ်ဘှံးအနံၤန့ၣ်, ကဲထီၣ်ဝဲလၢပှၤကညီအဂီၢ်လီၤ. တမ့ၢ်ဘၣ်ပှၤကညီလၢမုၢ်အိၣ်ဘှံးအနံၤအဂီၢ်ဘၣ်."}
+{"ref": "Mark 2:28", "kind": "meaning", "severity": "medium", "note": "Sabbath as today; lord as God", "fix": "မၤသးဒ်န့ၣ်ဒီးပှၤကညီဖိခွါအံၤမ့ၢ်မုၢ်အိၣ်ဘှံးအနံၤစ့ၢ်ကီးအကစၢ်လီၤ."}
+{"done": "Mark 2", "verses": 28, "flagged": 28}
+{"ref": "Mark 3:1", "kind": "meaning", "severity": "medium", "note": "synagogue as repentance; withered hand as suffering", "fix": "ဒီးလဲၤနုာ်ကဒီးဝဲဆူဘူၣ်ဘျီၣ်ပူၤ, ဒီးပှၤလၢအစုဃ့ထီတခီ, အိၣ်ဝဲဖဲန့ၣ်တဂၤလီၤ."}
+{"ref": "Mark 3:2", "kind": "meaning", "severity": "medium", "note": "watched as bound; accuse as kill; Sabbath as sunrise", "fix": "ဒီးလၢမုၢ်အိၣ်ဘှံးအနံၤန့ၣ်, မ့ၢ်အကမၤဘျါက့ၤတၢ်တမၤဘျါက့ၤတၢ်လဲၣ်န့ၣ်, ပှၤကွၢ်ဟုၣ်အီၤ, ဒ်သိးအကဆှိးအီၤလီၤ."}
+{"ref": "Mark 3:3", "kind": "meaning", "severity": "low", "note": "withered as suffering", "fix": "ဒီးစံးဘၣ်ပှၤလၢအစုဃ့ထီတခီန့ၣ်, ဂဲၤဆၢထၢၣ်လၢတၢ်သးကံၢ်ပူၤတက့ၢ်."}
+{"ref": "Mark 3:4", "kind": "loop", "severity": "high", "note": "whole question repeated; silent as 'suffered'", "fix": "ဒီးစံးဘၣ်ပှၤတဖၣ်န့ၣ်, တၢ်လၢမုၢ်အိၣ်ဘှံးအနံၤန့ၣ်, မ့ၢ်ပဂ့ၤမၤဂ့ၤတၢ်ဧါ, မ့ၢ်ပဂ့ၤမၤအၢတၢ်လဲၣ်. မ့ၢ်ပဂ့ၤအုၣ်က့ၤခီၣ်က့ၤပှၤအသးသမူဧါ, မ့ၢ်ပဂ့ၤမၤသံတၢ်လဲၣ်. ဒီးအဝဲသ့ၣ်အိၣ်ဘှီၣ်ကလာ်လီၤ."}
+{"ref": "Mark 3:5", "kind": "meaning", "severity": "medium", "note": "anger and hardness of heart lost", "fix": "ဒီးမ့ၢ်အသးအုးလၢအဝဲသ့ၣ်အသးကိၤဝဲအဃိဒီး, ကွၢ်တရံးအီၤလၢအသးထီၣ်, ဒီးစံးဘၣ်ပှၤကညီတဂၤန့ၣ်, ယူာ်ထီၣ်နစုတက့ၢ်. ဒီးယူာ်ထီၣ်ဝဲ, ဒီးအစုဘျါက့ၤလီၤ."}
+{"ref": "Mark 3:6", "kind": "meaning", "severity": "medium", "note": "council lost; Herodians garbled; destroy as kill", "fix": "ဒီးပှၤဖၤရံၤရှဲသ့ၣ်တဖၣ်န့ၣ်ဟးထီၣ်ကွံာ်တကီၢ်ခါ, ဒီးဒ်သိးအကမၤဟးဂီၤအီၤဒ်လဲၣ်ဒ်လဲၣ်န့ၣ်, ကူၣ်လိာ်အသးဒီးပှၤဟ့ၤရိာ်ဖိတဖၣ်ထီဒါအီၤလီၤ."}
+{"ref": "Mark 3:7", "kind": "name", "severity": "high", "note": "Jesus as James; Galilee as Israel; disciples lost", "fix": "ဒီးယ့ၣ်ရှူးဒီးအပျဲၢ်အဘီၣ်တဖၣ်, ဟးထီၣ်ကွံာ်ဝဲဆူပီၣ်လဲၣ်နံၤ, ဒီးပှၤဂီၢ်မုၢ်ဖးဒိၣ်လၢကၤလံၤလါပိာ်ထီၣ်အခံ, ဒီးပှၤလၢကီၢ်ယူဒၤ,"}
+{"ref": "Mark 3:8", "kind": "name", "severity": "medium", "note": "Jerusalem, Idumea, Tyre, Sidon garbled; Jordan lost", "fix": "ဒီးလၢယရူၤရှလ့ၣ်, ဒီးလၢကီၢ်အဒိၣ်, ဒီးလၢယၢ်ဒ့ၣ်ဝၢ်ဘးခီတဖၣ်, ဒီးပှၤအိၣ်ဝဲလၢစိၢ်ဒီးစံဒိၣ်အဃၢၤတဖၣ်, ပှၤဂီၢ်မုၢ်ဖးဒိၣ်တုၤအနၢ်ဟူအမၤတၢ်ဒ်လဲၣ်ဒ်လဲၣ်ဒီး, ဟဲဆူအအိၣ်လီၤ."}
+{"ref": "Mark 3:9", "kind": "meaning", "severity": "medium", "note": "crush as kill", "fix": "ဒီးစံးဘၣ်အပျဲၢ်အဘီၣ်ဒ်သိးချံတဘ့ၣ်ကပိာ်အခံလၢပှၤဂီၢ်မုၢ်အဃိ, ဒ်သိးအသုတဆီၣ်သနံးအီၤတဂ့ၤလီၤ."}
+{"ref": "Mark 3:10", "kind": "meaning", "severity": "medium", "note": "diseases as enemies; touch as bind", "fix": "အဂ့ၢ်ဒ်အံၤ, မၤဘျါက့ၤပှၤအါဂၤတုၤဒၣ်လဲာ်ဖဲဒၣ်ပှၤလၢတၢ်ဆါအီၤတဖၣ်, ဟဲသဖှိဆူအအိၣ်ဒ်သိးအကထိးဘၣ်အီၤလီၤ."}
+{"ref": "Mark 3:11", "kind": "meaning", "severity": "medium", "note": "unclean spirits as vain hearts; cried out as died", "fix": "ဒီးတၢ်နါတဖၣ်, တုၤအထံၣ်ဘၣ်အီၤဒီး, ထိၣ်လီၤပှီၤအသးလၢအခီၣ်ထံး, ဒီးကိးပသူထီၣ်ဒီးစံးဝဲဒၣ်, နဲဒၣ်အံၤနမ့ၢ်ယွၤအဖိခွါလီၤ."}
+{"ref": "Mark 3:12", "kind": "meaning", "severity": "low", "note": "rebuked lost; 'make him known' as 'know him'", "fix": "ဒီးမၤလိာ်အီၤအါမးဒ်သိးအသုတမၤဖျါထီၣ်အီၤတဂ့ၤလီၤ."}
+{"ref": "Mark 3:13", "kind": "meaning", "severity": "low", "note": "called as said", "fix": "ဒီးလဲၤထီၣ်ဝဲဆူကစၢၢ်တဖျၢၣ်အလိၤ, ဒီးဖဲဒၣ်အဘၣ်အသးကိးန့ၢ်ပှၤတဖၣ်, ဒီးအဝဲသ့ၣ်ဟဲဆူအအိၣ်လီၤ."}
+{"ref": "Mark 3:14", "kind": "meaning", "severity": "medium", "note": "preach as repentance", "fix": "ဒီးပာ်ထီၣ်ပှၤတဆံခံဂၤဒ်သိးအကအိၣ်ဒီးအီၤ, ဒီးဒ်သိးအကမၢအလဲၤစံၣ်တဲၤတဲလီၤတၢ်,"}
+{"ref": "Mark 3:15", "kind": "meaning", "severity": "medium", "note": "authority lost; demons as lies", "fix": "ဒီးဒ်သိးအကအိၣ်ဒီးအစိကမီၤလၢအကဟီထီၣ်ကွံာ်တၢ်နါတဖၣ်လီၤ."}
+{"ref": "Mark 3:16", "kind": "name", "severity": "low", "note": "Simon misspelled; renaming garbled", "fix": "ဒီးပာ်ထီၣ်ပှၤတဆံခံဂၤ, ဒီးကိးက့ၤစီၤရှံမိၣ်အမံၤသီလၢစီၤပ့းတရူး,"}
+{"ref": "Mark 3:17", "kind": "name", "severity": "high", "note": "John as James; brother as father; Sons of Thunder as fire", "fix": "ဒီးကိးက့ၤစီၤစ့းဘ့းဒဲအဖိခွါစီၤယၤကိာ်, ဒီးစီၤယၤကိာ်အဒီပုၢ်ဝဲၢ်စီၤယိၤဟၣ်အမံၤသီလၢဘအၤန့ၢ်က့း, ဒ်ပစံးတၢ်အသိး, လီသီၣ်အဖိခွါ,"}
+{"ref": "Mark 3:18", "kind": "name", "severity": "medium", "note": "Andrew, Philip, Bartholomew, Thomas, Thaddeus, Simon misspelled", "fix": "ဒီးစီၤအၣ်ဒရ့း, ဒီးစီၤဖံလံးပူး, ဒီးစီၤဘၢ်သလီမဲ, ဒီးစီၤမးသဲ, ဒီးစီၤသိၤမါ, ဒီးစီၤအၤလဖဲအဖိခွါစီၤယၤကိာ်, ဒီးစီၤသးဒဲ, ဒီးပှၤကနၤနံဖိစီၤရှံမိၣ်,"}
+{"ref": "Mark 3:19", "kind": "meaning", "severity": "medium", "note": "Iscariot garbled and repeated; betrayed as killed", "fix": "ဒီးစီၤယူဒၤအံၣ်စကၤရံၤအိာ်, လၢအဟ့ၣ်လီၤကွံာ်စ့ၢ်ကီးအီၤလီၤ."}
+{"ref": "Mark 3:20", "kind": "meaning", "severity": "low", "note": "'could not even eat' garbled", "fix": "ဒီးအဝဲသ့ၣ်တဖၣ်န့ၣ်လဲၤနုာ်ဝဲဆူဟံၣ်ပူၤ, ဒီးပှၤဂီၢ်မုၢ်အိၣ်ဖှိၣ်ရိဖှိၣ်ကဒီးတုၤအအီၣ်တၢ်ဒၣ်လဲာ်တသ့ဘၣ်လီၤ."}
+{"ref": "Mark 3:21", "kind": "meaning", "severity": "medium", "note": "seize as lift up; out of his mind as 'heart sour'", "fix": "ဒီးတုၤယ့ၣ်ရှူးအဘူးအတံၢ်နၢ်ဟူဒီး, လဲၤထီၣ်ဝဲဒ်သိးအကဟံးဃၣ်အီၤလီၤ. အဂ့ၢ်ဒ်အံၤ, စံးဝဲဒၣ်, မ့ၢ်အပျုၢ်လီၤ."}
+{"ref": "Mark 3:22", "kind": "meaning", "severity": "medium", "note": "scribes as repenters; ruler of demons as 'head of lies'", "fix": "ဒီးပှၤကွဲးလံာ်လၢအဟဲလီၤလၢယရူၤရှလ့ၣ်တဖၣ်စံးဝဲဒၣ်, လၢအအိၣ်ဒီးဘၤဧၤလစဘူာ်, ဒီးဟီထီၣ်ကွံာ်တၢ်နါလၢတၢ်နါအခိၣ်လီၤ."}
+{"ref": "Mark 3:23", "kind": "name", "severity": "high", "note": "Satan garbled; parables as repentance; cast out as kill", "fix": "ဒီးအဝဲဒၣ်ကိးန့ၢ်ပှၤတဖၣ်န့ၣ်, ဒီးကတိၤတၢ်ဒီးအီၤလၢတၢ်ကတိၤဒိ, မုၣ်ကီၤလံၢ်ဟီထီၣ်ကွံာ်မုၣ်ကီၤလံၢ်ကသ့ဒ်လဲၣ်."}
+{"ref": "Mark 3:24", "kind": "meaning", "severity": "medium", "note": "kingdom as king", "fix": "ဒီးတၢ်အဘီအမုၢ်မ့ၢ်မၤလီၤဖးလီၤအသးဒၣ်ဝဲဒီး, တၢ်အဘီအမုၢ်န့ၣ်အိၣ်ဂၢၢ်အိၣ်ကျၢၤတသ့ဘၣ်."}
+{"ref": "Mark 3:25", "kind": "loop", "severity": "high", "note": "filler repeated four times", "fix": "ဒီးဟံၣ်တဖျၢၣ်မ့ၢ်မၤလီၤဖးလီၤအသးဒၣ်ဝဲဒီး, ဟံၣ်ဝဲန့ၣ်အိၣ်ဂၢၢ်အိၣ်ကျၢၤတသ့ဘၣ်."}
+{"ref": "Mark 3:26", "kind": "name", "severity": "medium", "note": "Satan garbled", "fix": "ဒီးမုၣ်ကီၤလံၢ်မ့ၢ်ထီဒါလီၤအသးဒၣ်ဝဲဒီးမၤလီၤဖးလီၤအသးဒၣ်ဝဲဒီး, အိၣ်ဂၢၢ်အိၣ်ကျၢၤတသ့ဘၣ်. မ့ၢ်အအိၣ်ဒီးအကတၢၢ်လီၤ."}
+{"ref": "Mark 3:27", "kind": "meaning", "severity": "medium", "note": "strong man as 'great man'; bind as 'tie up' misplaced", "fix": "ပှၤလဲၤနုာ်ဆူပှၤဂံၢ်ဆူၣ်ဘါဆူၣ်အဟံၣ်ပူၤ, ဒီးဂုာ်န့ၢ်အတၢ်တသ့ဘၣ်နီတဂၤဘၣ်. မ့မ့ၢ်ဘၣ်စၢဃာ်ဆိပှၤဂံၢ်ဆူၣ်ဘါဆူၣ်ဝံၤဒီး, ကဂုာ်န့ၢ်အဟံၣ်န့ၣ်လီၤ."}
+{"ref": "Mark 3:28", "kind": "meaning", "severity": "high", "note": "forgiven as 'rejoicing'; blasphemies as repentance", "fix": "ယစံးဘၣ်တဲဘၣ်သုတီတီအံၤ, လၢကယဲၢ်တၢ်ဒဲးဘးခဲလၢာ်, ဒီးတၢ်ကတိၤအၢဖဲဒၣ်အကကတိၤအၢတဖၣ်န့ၣ်တၢ်ကမၤပူၤဖျဲးန့ၢ်ပှၤကညီဖိတဖၣ်လီၤ."}
+{"ref": "Mark 3:29", "kind": "meaning", "severity": "medium", "note": "blasphemes as sins", "fix": "မ့မ့ၢ်ဖဲဒၣ်ပှၤလၢအကတိၤအၢဘၣ်သးစီဆှံတဂၤဂၤန့ၣ်, တၢ်တပျၢ်ဘၣ်အတၢ်ဒဲးဘးနီတခီၣ်ဘၣ်. မ့ၢ်အဂ့ၤဘၣ်ဝဲတၢ်ဒဲးဘးအထူအယိာ်လီၤ."}
+{"ref": "Mark 3:30", "kind": "meaning", "severity": "low", "note": "unclean spirit as vain heart", "fix": "အဂ့ၢ်ဒ်အံၤ, အဝဲသ့ၣ်တဖၣ်န့ၣ်စံးဝဲဒၣ်, မ့ၢ်တၢ်နါအိၣ်လၢအလိၤလီၤ."}
+{"ref": "Mark 3:31", "kind": "meaning", "severity": "high", "note": "mother as father; brothers as fathers; outside as inside", "fix": "မၤသးဒ်န့ၣ်ဒီးအမိၢ်ဒီးအဒီပုၢ်ဝဲၢ်သ့ၣ်တဖၣ်ဟဲဆၢထၢၣ်လၢခိ, ဒီးမၢပှၤလဲၤကိးန့ၢ်အီၤလီၤ."}
+{"ref": "Mark 3:32", "kind": "meaning", "severity": "high", "note": "mother and brothers as fathers", "fix": "ဒီးပှၤဂီၢ်မုၢ်ဆ့ၣ်နီၤဝးတရံးအီၤ, ဒီးစံးဘၣ်အီၤ, ကွၢ်ကွၢ်, နမိၢ်ဒီးနဒီပုၢ်ဝဲၢ်သ့ၣ်တဖၣ်ဃုနၤလၢခိလီၤ."}
+{"ref": "Mark 3:33", "kind": "meaning", "severity": "high", "note": "mother as father; brothers as sons", "fix": "ဒီးစံးဆၢအီၤဒီးစံးဝဲဒၣ်, ယမိၢ်မ့ၢ်ဂ့ၤ, ယဒီပုၢ်ဝဲၢ်မ့ၢ်ဂ့ၤ, မ့ၢ်မတၤတဖၣ်လဲၣ်."}
+{"ref": "Mark 3:34", "kind": "loop", "severity": "high", "note": "filler repeated; mother as father; brothers as sons", "fix": "ဒီးကွၢ်တရံးပှၤဆ့ၣ်နီၤဝးတရံးအီၤတဖၣ်, ဒီးစံးဝဲဒၣ်, ကွၢ်ကွၢ်, ယမိၢ်ဒီးယဒီပုၢ်ဝဲၢ်တဖၣ်လီၤ."}
+{"ref": "Mark 3:35", "kind": "meaning", "severity": "high", "note": "brother/sister/mother as son/daughter/father", "fix": "အဂ့ၢ်ဒ်အံၤ, ဖဲဒၣ်ပှၤလၢအမၤတၢ်ဘၣ်ယွၤအသးတဂၤဂၤန့ၣ်, အဝဲဒၣ်မ့ၢ်ယဒီပုၢ်ဝဲၢ်မုၣ်, ဒီးယဒီပုၢ်ဝဲၢ်ခွါ, ဒီးယမိၢ်လီၤ."}
+{"done": "Mark 3", "verses": 35, "flagged": 35}
+{"ref": "Mark 4:1", "kind": "missing", "severity": "medium", "note": "teaching lost; crowd on shore as 'in the sea'", "fix": "ဒီးသိၣ်က့ၤသီက့ၤတၢ်လၢပီၣ်လဲၣ်နံၤ, ဒီးပှၤဂီၢ်မုၢ်ဖးဒိၣ်ဟဲအိၣ်ဖှိၣ်ရိဖှိၣ်လၢအအိၣ်သတးဒီး, အဝဲဒၣ်လဲၤထီၣ်လၢကဘီတဘ့ၣ်အပူၤ, ဒီးဆ့ၣ်နီၤဝဲလၢပီၣ်လဲၣ်ပူၤ, ဒီးပှၤဂီၢ်မုၢ်ခဲလၢာ်အိၣ်လၢပီၣ်လဲၣ်နံၤလၢခိလီၤ."}
+{"ref": "Mark 4:2", "kind": "meaning", "severity": "medium", "note": "teaching and parables as repentance", "fix": "ဒီးအဝဲဒၣ်သိၣ်က့ၤသီက့ၤအီၤလၢတၢ်အါမံၤလၢတၢ်ကတိၤဒိ, ဒီးစံးဘၣ်အီၤလၢအတၢ်သိၣ်တၢ်သီအပူၤ, ဒီးစံးဝဲဒၣ်."}
+{"ref": "Mark 4:3", "kind": "meaning", "severity": "low", "note": "'Listen' as filler", "fix": "ကနၣ်တက့ၢ်. ကွၢ်ကွၢ်, ပှၤလၢအဖှံတၢ်တဂၤ, လဲၤဖှံတၢ်လီၤ."}
+{"ref": "Mark 4:5", "kind": "meaning", "severity": "medium", "note": "'sprang up immediately' as 'did not open'", "fix": "ဒီးအဂၤတနီၤလီၤဘၣ်ဝဲလၢလၢၢ်ကျါဖဲဟီၣ်ခိၣ်တအါဘၣ်, ဒီးမ့ၢ်ဟီၣ်ခိၣ်တယိာ်ဘၣ်ဒီး, မဲထီၣ်ဝဲတကီၢ်ခါ,"}
+{"ref": "Mark 4:6", "kind": "meaning", "severity": "medium", "note": "scorched and withered as thrown away; root as heart", "fix": "ဒီးတုၤမုၢ်ဟဲထီၣ်ဒီးဆါဆဲးဘၣ်ဝဲဒီး, မ့ၢ်အဂံၢ်တအိၣ်ဘၣ်ဒီးဃ့ထီၣ်ကွံာ်ဝဲလီၤ."}
+{"ref": "Mark 4:7", "kind": "meaning", "severity": "medium", "note": "thorns as water; choked as hid", "fix": "ဒီးအဂၤတနီၤလီၤဘၣ်ဝဲလၢတၤဆှုၣ်တၤမဲအကျါဒီးတၤဆှုၣ်တၤမဲန့ၣ်မဲထီၣ်ဒီးခဲဘၢကွံာ်အီၤ, ဒီးတသၣ်ထီၣ်ဘၣ်ဝဲဘၣ်."}
+{"ref": "Mark 4:8", "kind": "loop", "severity": "high", "note": "thirty, sixty, hundredfold as 'ten ten' thrice; good soil lost", "fix": "ဒီးအဂၤတနီၤလီၤဘၣ်ဝဲလၢဟီၣ်ခိၣ်ဂ့ၤ, ဒီးသၣ်ထီၣ်, ဒီးအါထီၣ်ဝဲအါန့ၢ်အလီၢ်, တနီၤသၢဆံ, ဒီးတနီၤဃုဆံ, ဒီးတနီၤတကယၤလီၤ."}
+{"ref": "Mark 4:9", "kind": "meaning", "severity": "medium", "note": "ears as suffering", "fix": "ဒီးစံးဝဲဒၣ်, ပှၤအိၣ်ဒီးအနၢ်လၢအနၢ်ဟူတၢ်န့ၣ်, မ်အနၢ်ဟူတၢ်တက့ၢ်."}
+{"ref": "Mark 4:10", "kind": "meaning", "severity": "medium", "note": "asked as said; parables as repentance; evening for 'alone'", "fix": "ဒီးတုၤအအိၣ်တပူၤဒၣ်, တၢ်မၤအသးလၢပှၤအိၣ်တရံးအီၤ, ဒီးပှၤတဆံခံဂၤန့ၣ်, သံကွၢ်အီၤလၢတၢ်ကတိၤဒိအဂ့ၢ်အကျိၤလီၤ."}
+{"ref": "Mark 4:11", "kind": "meaning", "severity": "high", "note": "kingdom of God as Christ's; outside as 'truly'; parables as repentance", "fix": "ဒီးစံးဘၣ်တဲဘၣ်အီၤ, ယွၤအဘီအမုၢ်အတၢ်ခူသူၣ်န့ၣ်, တၢ်ဟ့ၣ်သ့ၣ်ညါသုလီၤ. မ့မ့ၢ်လၢပှၤအိၣ်လၢခိတဖၣ်န့ၣ်, တၢ်ခဲလၢာ်ကဲထီၣ်လၢတၢ်ကတိၤဒိလၢအမဲာ်ညါ,"}
+{"ref": "Mark 4:12", "kind": "meaning", "severity": "medium", "note": "'they' becomes 'you'; forgiven as 'through'", "fix": "ဒ်သိးကွၢ်တၢ်ဒီး, ကကွၢ်ဝဲ, ဒီးတထံၣ်ဘၣ်တၢ်ဘၣ်, ဒီးနၢ်ဟူတၢ်ဒီး, ကနၢ်ဟူဝဲ, ဒီးအနၢ်တပၢၢ်ဘၣ်, ဒ်သိးအသုတဃၣ်လိၤအသး, ဒီးတၢ်သုတပျၢ်အတၢ်ဒဲးဘးတဂ့ၤလီၤ."}
+{"ref": "Mark 4:13", "kind": "meaning", "severity": "low", "note": "parable as repentance", "fix": "ဒီးစံးဘၣ်အီၤ, တၢ်ကတိၤဒိအံၤ, မ့ၢ်သုနၢ်တပၢၢ်ဘၣ်ဧါ. မ့မ့ၢ်ဒ်န့ၣ်ဒီး, သုနၢ်ကပၢၢ်တၢ်ကတိၤဒိခဲလၢာ်ဒ်လဲၣ်."}
+{"ref": "Mark 4:14", "kind": "meaning", "severity": "low", "note": "word as prayer", "fix": "ပှၤလၢအဖှံတၢ်န့ၣ်, ဖှံတၢ်အကလုၢ်အကထါလီၤ."}
+{"ref": "Mark 4:15", "kind": "name", "severity": "high", "note": "Satan as Syrian; word as repentance", "fix": "အအံၤတဖၣ်မ့ၢ်ပှၤလၢအအိၣ်လၢကျဲအသရ့ၤ, ဖဲတၢ်အကလုၢ်ဖှံအသး, ဒီးတုၤအနၢ်ဟူတၢ်ဒီး, မုၣ်ကီၤလံၢ်ဟဲတကီၢ်ခါဒီးဟံးထီၣ်ကွံာ်တၢ်အကလုၢ်လၢအဖှံအသးလၢအသးကံၢ်ပူၤလီၤ."}
+{"ref": "Mark 4:16", "kind": "meaning", "severity": "medium", "note": "word as repentance; receive as lift up", "fix": "ဒီးဒ်န့ၣ်အသိး, အအံၤတဖၣ်မ့ၢ်ပှၤလၢအဖှံအသးလၢလၢၢ်ကျါ, အဝဲသ့ၣ်တုၤအနၢ်ဟူတၢ်အကလုၢ်ဒီး, ဒိးန့ၢ်လၢအသူၣ်ခုအသးခုတကီၢ်ခါလီၤ."}
+{"ref": "Mark 4:17", "kind": "meaning", "severity": "medium", "note": "root as heart; temporary as 'a year'; stumble as suffering", "fix": "ဒီးအဂံၢ်တအိၣ်ဘၣ်လၢအကစၢ်ဒၣ်ဝဲအပူၤ, ဘၣ်ဆၣ်ဒီးအိၣ်ဝဲတစိၢ်ဖိလီၤ. လၢခံက့ၤ, တုၤတၢ်နးတၢ်ဖှီၣ်မ့ၢ်ဂ့ၤ, တၢ်မၤအၢမၤနးမ့ၢ်ဂ့ၤ, အိၣ်ထီၣ်ဝဲလၢတၢ်အကလုၢ်အဃိဒီး, အသူၣ်ဟးဂူာ်ဟးဂီၤတကီၢ်ခါလီၤ."}
+{"ref": "Mark 4:18", "kind": "meaning", "severity": "medium", "note": "thorns as water; word as repentance", "fix": "ဒီးအဂၤတဖၣ်, မ့ၢ်ပှၤလၢအဖှံအသးလၢတၤဆှုၣ်တၤမဲအကျါ, ပှၤတဖၣ်အံၤမ့ၢ်ပှၤလၢအနၢ်ဟူတၢ်အကလုၢ်,"}
+{"ref": "Mark 4:19", "kind": "meaning", "severity": "high", "note": "cares, wealth, desires garbled; unfruitful becomes 'good'", "fix": "ဒီးတၢ်ဘၣ်ယိၣ်ဘၣ်ဃးဒီးအအံၤတဃၣ်, ဒီးတၢ်လီတၢ်ဝ့ၤဘၣ်ဃးဒီးတၢ်ထူးတၢ်တီၤ, ဒီးတၢ်သးကွံအဂုၤအဂၤတဖၣ်, ဟဲနုာ်ဝဲဒီးခဲဘၢကွံာ်တၢ်အကလုၢ်, ဒီးတသၣ်ထီၣ်ဘၣ်ဝဲဘၣ်."}
+{"ref": "Mark 4:20", "kind": "meaning", "severity": "high", "note": "accept as throw away; numbers as tens", "fix": "ဒီးအအံၤတဖၣ်မ့ၢ်ပှၤလၢအဘၣ်တၢ်ဖှံအသးလၢဟီၣ်ခိၣ်ဂ့ၤန့ၣ်, မ့ၢ်ပှၤလၢအနၢ်ဟူတၢ်အကလုၢ်, ဒီးဒိးန့ၢ်ဝဲ, ဒီးသၣ်ထီၣ်ဝဲတနီၤအါန့ၢ်အလီၢ်သၢဆံ, ဒီးတနီၤဃုဆံ, ဒီးတနီၤတကယၤလီၤ."}
+{"ref": "Mark 4:21", "kind": "meaning", "severity": "medium", "note": "basket as iron; bed as sea", "fix": "ဒီးစံးဘၣ်အဝဲသ့ၣ်တဖၣ်, ပှၤဟဲစိာ်မ့ၣ်အူဒၢဒ်သိးတၢ်ကပာ်အီၤလၢနာ်တဖျၢၣ်အဖီလာ်, မ့တမ့ၢ်ဘၣ်, လၢလီၢ်မံခးအဖီလာ်န့ၣ်ဧါ. မ့ၢ်ဒ်သိးတၢ်ကပာ်ထီၣ်အီၤလၢမ့ၣ်အူဒၢအလီၢ်အဖီခိၣ်, တမ့ၢ်ဘၣ်ဧါ,"}
+{"ref": "Mark 4:22", "kind": "meaning", "severity": "high", "note": "sense inverted: hidden things 'will not' be revealed", "fix": "အဂ့ၢ်ဒ်အံၤ, တၢ်ခူသူၣ်လၢတၢ်တပာ်ဖျါထီၣ်ဘၣ်အီၤန့ၣ်, တအိၣ်ဘၣ်နီတမံၤဘၣ်. ဒီးတၢ်ကဲခူသူၣ်လၢအတမ့ၢ်ဘၣ်လၢတၢ်အိၣ်ဖျါထီၣ်အဂီၢ်န့ၣ်, တအိၣ်ဘၣ်နီတမံၤဘၣ်."}
+{"ref": "Mark 4:23", "kind": "meaning", "severity": "medium", "note": "ears as suffering", "fix": "ပှၤအိၣ်ဒီးအနၢ်လၢအနၢ်ဟူတၢ်န့ၣ်, မ်အနၢ်ဟူတၢ်တက့ၢ်."}
+{"ref": "Mark 4:24", "kind": "meaning", "severity": "medium", "note": "measure as suffering", "fix": "ဒီးစံးဘၣ်အီၤ, သုနၢ်ဟူတၢ်မနုၤမနုၤလဲၣ်န့ၣ်, ပလီၢ်သုသးတက့ၢ်. သုကဘၣ်တၢ်ဃီၣ်န့ၢ်သုလၢတၢ်လၢသုဃီၣ်န့ၣ်လီၤ, ဒီးတၢ်ကဟ့ၣ်အါထီၣ်ဒံးတၢ်လၢသုလီၤ."}
+{"ref": "Mark 4:25", "kind": "meaning", "severity": "medium", "note": "'God said' inserted; 'does not have' as 'has'", "fix": "အဂ့ၢ်ဒ်အံၤ, ဖဲဒၣ်ပှၤလၢအတၢ်အိၣ်ဝဲတဂၤဂၤန့ၣ်, တၢ်ကဟ့ၣ်တၢ်လၢအီၤလီၤ. ဒီးပှၤလၢအတၢ်တအိၣ်ဘၣ်န့ၣ်, ဖဲအတၢ်အိၣ်န့ၣ်တၢ်ကထုးကွံာ်လၢအီၤလီၤ."}
+{"ref": "Mark 4:26", "kind": "meaning", "severity": "medium", "note": "seed as blood; ground as earth", "fix": "ဒီးစံးဝဲဒၣ်, ယွၤအဘီအမုၢ်အံၤမၤအသးဒ်အံၤ, မၤအသးဒ်ပှၤကညီဖှံလီၤတၢ်ချံလၢဟီၣ်ခိၣ်,"}
+{"ref": "Mark 4:27", "kind": "meaning", "severity": "medium", "note": "seed sprouts as suffering; 'he knows not' as 'you know not'", "fix": "ဒီးမံ, ဒီးဂဲၤဆၢထၢၣ်လၢမုၢ်နၤဒီးလၢမုၢ်ဆါ, ဒီးတၢ်ချံမဲထီၣ်, ဒီးဒိၣ်ထီၣ်ဒ်လဲၣ်ဒ်လဲၣ်န့ၣ်, တသ့ၣ်ညါဘၣ်ဝဲဘၣ်အသိးလီၤ."}
+{"ref": "Mark 4:28", "kind": "loop", "severity": "high", "note": "blade, head, grain lost; 'mountain' repeated", "fix": "အဂ့ၢ်ဒ်အံၤ, ဟီၣ်ခိၣ်ဒုးမဲထီၣ်ဒၣ်အတၤသၣ်, အခီၣ်ထံးန့ၣ်အလၣ်, လၢခံက့ၤအစဲၤ, လၢခံက့ၤဒီး, အသၣ်ပှဲၤထီၣ်လၢအစဲၤလိၤလီၤ."}
+{"ref": "Mark 4:29", "kind": "meaning", "severity": "high", "note": "sickle as skull; harvest lost", "fix": "ဒီးတုၤအသၣ်ဂီၤထီၣ်ဒီး, ပှၤကူးဝဲလၢထါဂဲၤတကီၢ်ခါလီၤ. အဂ့ၢ်ဒ်အံၤ, ကူးဘုအကတီၢ်ဘၣ်လံဝဲလံ."}
+{"ref": "Mark 4:30", "kind": "meaning", "severity": "high", "note": "kingdom of God as 'O God'; parable lost", "fix": "ဒီးစံးဝဲဒၣ်, မ့ၢ်ပကပာ်သတြီၤယွၤအဘီအမုၢ်ဒီးတၢ်မနုၤလဲၣ်. ပကဒိလီၤအီၤလၢတၢ်ကတိၤဒိမနုၤလဲၣ်."}
+{"ref": "Mark 4:31", "kind": "meaning", "severity": "high", "note": "mustard seed as fire; smallest as most", "fix": "မ့ၢ်အမၤအသးဒ်သဘၣ်အချံအသိးလီၤ. အဝဲန့ၣ်လၢအဖှံအသးလၢဟီၣ်ခိၣ်အဖီခိၣ်န့ၣ်, ပြံန့ၢ်ကယဲၢ်ချံလၢဟီၣ်ခိၣ်ချၢခဲလၢာ်တက့ၢ်လီၤ."}
+{"ref": "Mark 4:32", "kind": "meaning", "severity": "high", "note": "vegetables as water; birds as suffering", "fix": "ဒီးဖှံအသးဝံၤဒီး, မဲထီၣ်, ဒီးဒိၣ်ထီၣ်ဒိၣ်န့ၢ်နီၣ်ဧိၤမံၤဧိၤခဲလၢာ်, ဒီးအဒ့ထီၣ်ဝဲဒီးအဒ့ဖးဒိၣ်, တုၤထိၣ်ဖိလံာ်ဖိလၢတၢ်ဖးဖီန့ၣ်အိၣ်လၢအကဒုပူၤသ့လီၤ."}
+{"ref": "Mark 4:33", "kind": "meaning", "severity": "medium", "note": "parables as repentance", "fix": "ကတိၤဒိတၢ်ဒ်န့ၣ်အသိးအါမံၤ, ဒီးစံၣ်တဲၤတဲလီၤအီၤလၢတၢ်ကလုၢ်, ဒ်ပှၤဒိကနၣ်တၢ်သ့အသိးန့ၣ်လီၤ."}
+{"ref": "Mark 4:34", "kind": "meaning", "severity": "medium", "note": "privately as 'in their hand'; explained lost", "fix": "ဒီးတၢ်ကတိၤဒိတအိၣ်ဘၣ်ဒီး, တကတိၤဘၣ်တၢ်ဒီးအီၤဘၣ်. ဒီးအိၣ်ဝဲလၢတၢ်တဒၢဒီး, တဲဖျါထီၣ်တၢ်ခဲလၢာ်လၢအပျဲၢ်အဘီၣ်လီၤ."}
+{"ref": "Mark 4:35", "kind": "meaning", "severity": "low", "note": "other side as west country", "fix": "ဒီးလၢမုၢ်တနံၤန့ၣ်, တုၤမုၢ်ဟါလီၤဒီး, အဝဲဒၣ်စံးဘၣ်အဝဲသ့ၣ်, မ်ပခီဃီၤဆူဝၢ်ဘးခီတက့ၢ်."}
+{"ref": "Mark 4:36", "kind": "meaning", "severity": "low", "note": "filler; 'took him as he was' lost", "fix": "ဒီးအဝဲသ့ၣ်လဲၤသဒၣ်ပှၤဂီၢ်မုၢ်, ဒီးဟံးန့ၢ်အီၤဒ်အအိၣ်ဝဲအသိးလၢကဘီပူၤန့ၣ်, ဒီးကဘီလၢအဂၤတဖၣ်အိၣ်ဝဲဒီးအီၤလီၤ."}
+{"ref": "Mark 4:37", "kind": "meaning", "severity": "high", "note": "windstorm as mountain; waves as bird", "fix": "ဒီးကလံၤတပျုၢ်တပျီၤထီၣ်ဖးဒိၣ်, ဒီးလပီတဖၣ်ဟဲနုာ်ဆူကဘီပူၤတုၤအကပှဲၤတ့ၢ်ကဘီပူၤလီၤ."}
+{"ref": "Mark 4:38", "kind": "meaning", "severity": "medium", "note": "stern as head; cushion lost; Teacher as father", "fix": "ဒီးအဝဲဒၣ်မံလၢခိၣ်တခၢၣ်အလိၤလၢကဘီအခံ, ဒီးအဝဲသ့ၣ်ထိၣ်ဂဲၤအီၤ, ဒီးစံးဘၣ်အီၤ, သရၣ်ဧၢ, ပကဟးဂီၤန့ၣ်, မ့ၢ်နတပာ်ဘၣ်လၢတၢ်နီတမံၤဘၣ်ဧါ."}
+{"ref": "Mark 4:39", "kind": "loop", "severity": "high", "note": "wind rebuke lost; sea as Israel; repeated 'calm yourself'", "fix": "ဒီးအဝဲဒၣ်ဂဲၤဆၢထၢၣ်, ဒီးဒူကလံၤအလိၤ, ဒီးစံးဘၣ်ပီၣ်လဲၣ်, အိၣ်ဂၢၢ်တပၢၢ်, အိၣ်ဃိကလာ်တက့ၢ်, ဒီးကလံၤတုာ်ဝဲ, ဒီးပီၣ်လဲၣ်အိၣ်ဂၢၢ်တပၢၢ်ဒိၣ်မးလီၤ."}
+{"ref": "Mark 4:40", "kind": "meaning", "severity": "low", "note": "faith as 'know righteousness'", "fix": "ဒီးစံးဘၣ်အဝဲသ့ၣ်, ဘၣ်မနုၤလၢသုပျံၤတၢ်ဒ်န့ၣ်လဲၣ်. ဘၣ်မနုၤသုတၢ်နာ်တအိၣ်ဘၣ်လဲၣ်."}
+{"ref": "Mark 4:41", "kind": "meaning", "severity": "medium", "note": "great fear lost; wind as fire", "fix": "ဒီးအဝဲသ့ၣ်တဖၣ်ပျံၤတၢ်လၢအသူၣ်ပျံၤအသးဖုးဒိၣ်မး, ဒီးစံးလိာ်အသးသကိးသကိး, တၢ်အံၤဒီးပှၤတဂၤအံၤမ့ၢ်ပှၤဒ်လဲၣ်. ကလံၤ, ဒီးပီၣ်လဲၣ်ဒၣ်လဲာ်, ဒိကနၣ်မးအကလုၢ်လဲၣ်."}
+{"done": "Mark 4", "verses": 41, "flagged": 40}
+{"ref": "Mark 5:1", "kind": "meaning", "severity": "low", "note": "other side lost; Gerasenes misspelled", "fix": "ဒီးဟဲဝဲဆူပီၣ်လဲၣ်ဝၢ်ဘးခီ, ဆူပှၤကဒါရၤဖိအကီၢ်လီၤ."}
+{"ref": "Mark 5:2", "kind": "meaning", "severity": "medium", "note": "stepped out as went into; unclean spirit as 'not sick'; tombs as water", "fix": "ဒီးတုၤအဟးထီၣ်ကွံာ်လၢကဘီပူၤဒီး, ပှၤလၢတၢ်နါအိၣ်လၢအလိၤတဂၤ, ဟဲသဂၢၢ်အီၤတကီၢ်ခါ, လၢလိပူၤလီၤ."}
+{"ref": "Mark 5:3", "kind": "meaning", "severity": "medium", "note": "tombs as mountain; chains lost", "fix": "အဝဲန့ၣ်အိၣ်ဝဲဆိးဝဲလၢလိပူၤ, ဒီးပှၤစၢဃာ်အီၤလၢထးသွဲဒၣ်လဲာ်, တသ့ဘၣ်နီတဂၤဘၣ်."}
+{"ref": "Mark 5:4", "kind": "meaning", "severity": "medium", "note": "chains and shackles garbled; broken them lost", "fix": "အဂ့ၢ်ဒ်အံၤ, ပှၤသိးဃာ်တ့ၢ်အခီၣ်, ဒီးစၢဃာ်တ့ၢ်အီၤလၢထးသွဲတလီၢ်လီၢ်တလီၢ်လီၢ်, ဒီးထုးထီၣ်တဲာ်ထးသွဲ, ဒီးဘိးကၢ်ကွံာ်သိး, ဒီးပှၤမၤဘှါအီၤတသ့ဘၣ်နီတဂၤဘၣ်."}
+{"ref": "Mark 5:5", "kind": "meaning", "severity": "high", "note": "cutting himself as 'killed him'; repeated", "fix": "ဒီးအိၣ်လၢလိပူၤဒီးလၢကစၢၢ်ကလိလၢမုၢ်နံၤဒီးမုၢ်နၤထီဘိ, ဒီးကိးပသူထီၣ်ဒီးဂဲာ်လီၤအသးလၢလၢၢ်လီၤ."}
+{"ref": "Mark 5:6", "kind": "name", "severity": "high", "note": "Jesus as James", "fix": "ဒီးထံၣ်သကွ့ၤယ့ၣ်ရှူး, ဒီးလဲၤဃ့ၢ်ဝဲဆူအအိၣ်, ဒီးတီၤလီၤကဒွံကျိာ်,"}
+{"ref": "Mark 5:7", "kind": "name", "severity": "high", "note": "'Son of the Most High God' as 'father of'; Jesus garbled", "fix": "ဒီးကိးပသူထီၣ်လၢအကလုၢ်ဖးဒိၣ်, ဒီးစံးဝဲဒၣ်, တၢ်ထီကတၢၢ်ယွၤအဖိခွါယ့ၣ်ရှူးဧၢ, တၢ်ဘၣ်ဃးဒီးယၤဒီးနၤမ့ၢ်မနုၤလဲၣ်. ဒ်သိးနသုတမၤနးမၤဖှီၣ်ယၤတဂ့ၤဒီး, ယဃ့ကညးနၤလၢယွၤအမဲာ်ညါလီၤ."}
+{"ref": "Mark 5:8", "kind": "meaning", "severity": "low", "note": "unclean spirit as unrighteous heart", "fix": "အဂ့ၢ်ဒ်အံၤ, အဝဲဒၣ်စံးဘၣ်တ့ၢ်အီၤ, တၢ်နါဧၢ, ဟးထီၣ်လၢပှၤန့ၣ်အလိၤတက့ၢ်န့ၣ်လီၤ."}
+{"ref": "Mark 5:9", "kind": "meaning", "severity": "medium", "note": "name as father; Legion as soldiers", "fix": "ဒီးသံကွၢ်အီၤ, နမံၤမ့ၢ်ဒ်လဲၣ်. ဒီးစံးဘၣ်အီၤ, ယမံၤမ့ၢ်လ့းကူၣ်လီၤ. အဂ့ၢ်ဒ်အံၤပမ့ၢ်အါဒုလီၤ."}
+{"ref": "Mark 5:10", "kind": "meaning", "severity": "medium", "note": "'not send out of the country' as 'not bring into'", "fix": "ဒီးဃ့ကညးအီၤသပှၢ်ပှၢ်ဒ်သိးအသုတဟီထီၣ်ကွံာ်အီၤလၢကီၢ်န့ၣ်အပူၤတဂ့ၤလီၤ."}
+{"ref": "Mark 5:11", "kind": "meaning", "severity": "high", "note": "herd of pigs as Syrians' hand", "fix": "ဒီးထိးတဖုဖးဒိၣ်အီၣ်အဆၣ်လၢကစၢၢ်အလိၤဖဲန့ၣ်,"}
+{"ref": "Mark 5:12", "kind": "meaning", "severity": "high", "note": "pigs as sheep; speakers as sheep", "fix": "ဒီးတၢ်နါဃ့ကညးအီၤဒီးစံးဝဲဒၣ်, မၢပလဲၤဆူထိးတဖၣ်အအိၣ်, ဒ်သိးပကနုာ်လၢအပူၤတက့ၢ်."}
+{"ref": "Mark 5:13", "kind": "meaning", "severity": "high", "note": "pigs as sheep; permission lost; two thousand as 'two hands'", "fix": "ဒီးယ့ၣ်ရှူးဒုးလဲၤအီၤတကီၢ်ခါလီၤ. ဒီးတၢ်နါတဖၣ်ဟးထီၣ်ကွံာ်, ဒီးလဲၤနုာ်ဝဲလၢထိးတဖၣ်အပူၤ, ဒီးထိးတဖုန့ၣ်, ဃ့ၢ်လီၤလၢကၢၢ်ဖးထီအလိၤဆူပီၣ်လဲၣ်ပူၤ, ဒီးအိၣ်ဝဲခံကထိဃၣ်ဃၣ်, ဒီးလီၤအုးသံကွံာ်ဝဲလၢပီၣ်လဲၣ်ပူၤလီၤ."}
+{"ref": "Mark 5:14", "kind": "meaning", "severity": "high", "note": "herdsmen as 'a killer'; city as house", "fix": "ဒီးပှၤကွၢ်ထိးတဖၣ်န့ၣ်ဃ့ၢ်ထီၣ်ဝဲ, ဒီးစံးဘၣ်တဲဘၣ်တၢ်လၢဝ့ၢ်ပူၤ, ဒီးလၢပှၢ်လၢ်ကျါလီၤ. ဒီးတၢ်မၤအသးမ့ၢ်တၢ်ဒ်လဲၣ်ဒ်လဲၣ်န့ၣ်, ပှၤဟဲကွၢ်ဝဲလီၤ."}
+{"ref": "Mark 5:15", "kind": "name", "severity": "high", "note": "Jesus as James; clothed and right mind lost; afraid lost", "fix": "ဒီးဟဲဝဲဆူယ့ၣ်ရှူးအအိၣ်ဒီးထံၣ်ဘၣ်ပှၤလၢတၢ်နါလ့းကူၣ်အိၣ်တ့ၢ်လၢအလိၤတဂၤန့ၣ်, ဆ့ၣ်နီၤဒီးကူတၢ်သိးတၢ်ဒီးအသးဂ့ၤထီၣ်က့ၤ, ဒီးအသူၣ်ပျံၤအသးဖုးဝဲတကူၢ်သ့ၣ်လီၤ."}
+{"ref": "Mark 5:16", "kind": "meaning", "severity": "medium", "note": "tormented man and pigs as 'sinned'; pigs as sheep", "fix": "ဒီးတၢ်မၤအသးဘၣ်ဃးဒီးပှၤလၢတၢ်နါအိၣ်လၢအလိၤ, ဒီးထိးတဖၣ်အဂ့ၢ်အကျိၤန့ၣ်, ပှၤလၢအထံၣ်ဝဲတဖၣ်, စံၣ်တဲၤတဲလီၤပှၤတဖၣ်န့ၣ်လီၤ."}
+{"ref": "Mark 5:17", "kind": "meaning", "severity": "high", "note": "'leave our region' as 'return to his country'; Jesus lost", "fix": "ဒီးပှၤတဖၣ်န့ၣ်ဃ့ကညးယ့ၣ်ရှူးဒ်သိးအကဟးထီၣ်ကွံာ်လၢအထံအကီၢ်လီၤ."}
+{"ref": "Mark 5:18", "kind": "meaning", "severity": "medium", "note": "possessed as 'sinned'", "fix": "ဒီးတုၤအလဲၤနုာ်လၢကဘီပူၤဒီး, ပှၤလၢတၢ်နါအိၣ်တ့ၢ်လၢအလိၤတဂၤန့ၣ်, ဃ့ကညးအီၤဒ်သိးအကအိၣ်ဒီးအီၤလီၤ."}
+{"ref": "Mark 5:19", "kind": "meaning", "severity": "high", "note": "'did not allow' lost; mercy as repentance", "fix": "ဒီးတဒုးအိၣ်အီၤဘၣ်. မ့မ့ၢ်စံးဘၣ်အီၤ, က့ၤက့ၤဆူနဟံၣ်, ဆူနတံၤသကိး, ဒီးဖဲဒၣ်ကစၢ်မၤနၤဒီးသးကညီနၤန့ၣ်, စံးဘၣ်တဲဘၣ်အဝဲသ့ၣ်တက့ၢ်."}
+{"ref": "Mark 5:20", "kind": "name", "severity": "high", "note": "Jesus as God; astonished as suffering", "fix": "ဒီးက့ၤဝဲ, ဒီးဖဲဒၣ်ယ့ၣ်ရှူးမၤအီၤတဖၣ်န့ၣ်, စံးဘၣ်တဲဘၣ်ဝဲလၢဒ့းကၤပလံၣ်အပူၤ, ဒီးပှၤခဲလၢာ်ကမၢကမၣ်ဝဲလီၤ."}
+{"ref": "Mark 5:21", "kind": "meaning", "severity": "low", "note": "crossing to other side lost", "fix": "ဒီးတုၤယ့ၣ်ရှူးခီဃီၤက့ၤကဒီးလၢကဘီပူၤဆူဝၢ်ဘးခီဒီး, ပှၤဂီၢ်မုၢ်ဖးဒိၣ်ဟဲအိၣ်ဖှိၣ်ရိဖှိၣ်ဆူအအိၣ်, ဒီးအိၣ်ဝဲဘူးဒီးပီၣ်လဲၣ်လီၤ."}
+{"ref": "Mark 5:22", "kind": "name", "severity": "medium", "note": "Jairus misspelled; synagogue ruler as 'gathering head'", "fix": "ဒီးကွၢ်ကွၢ်, ပှၤဘူၣ်ဘျီၣ်အခိၣ်အကျါ, အမံၤစီၤယၤအ့ၤရူးတဂၤဟဲဝဲလီၤ. ဒီးထံၣ်အီၤဒီးထိၣ်လီၤပှီၤအသးလၢအခီၣ်ထံး,"}
+{"ref": "Mark 5:23", "kind": "meaning", "severity": "high", "note": "daughter as son; near death as dead; healed as sin", "fix": "ဒီးဃ့ကညးအီၤသပှၢ်ပှၢ်ဒီးစံးဝဲဒၣ်, ယဖိမုၣ်လၢအနီၢ်ဆံးတဂၤကသံတ့ၢ်လီၤ. ဟဲပာ်နစုလၢအခိၣ်လိၤဒ်သိးအကဘျါက့ၤဒီးမူဝဲတက့ၢ်."}
+{"ref": "Mark 5:25", "kind": "meaning", "severity": "high", "note": "woman as person; flow of blood garbled", "fix": "ဒီးပိာ်မုၣ်တဂၤလၢအအိၣ်ဒီးအဆါသွံၣ်လီၤတဆံခံနံၣ်,"}
+{"ref": "Mark 5:26", "kind": "meaning", "severity": "high", "note": "doctors as repenters; 'became worse' lost", "fix": "ဒီးဒိးတၢ်နးတၢ်ဖှီၣ်အါမံၤလၢကသံၣ်သရၣ်အါဂၤအစုပူၤ, ဒီးလၢာ်အစုလီၢ်အခီၣ်ခိၣ်ခဲလၢာ်ဒီးတဘျါဘၣ်အခိၣ်တလိၣ်နးထီၣ်တခီန့ၣ်,"}
+{"ref": "Mark 5:27", "kind": "name", "severity": "high", "note": "Jesus as James", "fix": "နၢ်ဟူဝဲလၢယ့ၣ်ရှူးအဂ့ၢ်အကျိၤ, ဒီးဟဲလၢပှၤဂီၢ်မုၢ်အကျါလၢအချၢဃံ, ဒီးထိးဘၣ်အကူအသိးလီၤ."}
+{"ref": "Mark 5:28", "kind": "meaning", "severity": "medium", "note": "healed as rejoice", "fix": "အဂ့ၢ်ဒ်အံၤ, စံးဝဲဒၣ်, ယမ့ၢ်ထိးဘၣ်ထဲအကူအသိးဧိၤဒီးယကဘျါက့ၤလီၤ."}
+{"ref": "Mark 5:29", "kind": "meaning", "severity": "medium", "note": "bleeding 'dried up' as silent; healed lost", "fix": "ဒီးအသွံၣ်လီၤန့ၣ်ဃ့ထီၣ်တကီၢ်ခါ, ဒီးသ့ၣ်ညါလၢအနီၢ်ခိလၢအတၢ်ဆါဘျါက့ၤဝဲလီၤ."}
+{"ref": "Mark 5:30", "kind": "name", "severity": "high", "note": "Jesus as James; power as wisdom; garment as iron", "fix": "ဒီးယ့ၣ်ရှူးသ့ၣ်ညါဒၣ်ဝဲတကီၢ်ခါလၢတၢ်စိတၢ်ကမီၤဟးထီၣ်လၢအလိၤန့ၣ်, ဒီးဃၣ်ဃီၤအသးလၢပှၤဂီၢ်မုၢ်အကျါ, ဒီးစံးဝဲဒၣ်, မ့ၢ်မတၤထိးဘၣ်ယကူယသိးတဂၤလဲၣ်."}
+{"ref": "Mark 5:33", "kind": "meaning", "severity": "medium", "note": "woman as person; fell down as returned behind", "fix": "ဒီးပိာ်မုၣ်န့ၣ်သ့ၣ်ညါတၢ်မၤအသးလၢအလိၤ, ဒီးပျံၤဝဲ, ဒီးကနိးဝဲ, ဒီးဟဲဃီၤဝဲ, ဒီးထိၣ်လီၤပှီၤအသးလၢအဂီၤထံး, ဒီးစံးဘၣ်တဲဘၣ်အီၤလၢတၢ်အမ့ၢ်အတီခဲလၢာ်လီၤ."}
+{"ref": "Mark 5:34", "kind": "meaning", "severity": "high", "note": "daughter as widow; 'faith healed you' as 'you suffer'; peace lost", "fix": "ဒီးအဝဲဒၣ်စံးဘၣ်အီၤ, ဖိမုၣ်ဧၢ, နတၢ်နာ်မၤဘျါက့ၤလံနၤလံ. က့ၤမုာ်မုာ်, ဒီးအိၣ်ဘျါက့ၤလၢနတၢ်ဆါတက့ၢ်."}
+{"ref": "Mark 5:35", "kind": "meaning", "severity": "high", "note": "daughter as son; teacher as repenter; synagogue ruler lost", "fix": "ကတိၤတၢ်အဖၢမုၢ်ဒီး, ပှၤတဖၣ်ဟဲလၢဘူၣ်ဘျီၣ်အခိၣ်တဂၤအဟံၣ်, ဒီးစံးဝဲဒၣ်, နဖိမုၣ်သံလံ. ဘၣ်မနုၤလၢနမၤတံာ်တာ်ဒံးသရၣ်လဲၣ်."}
+{"ref": "Mark 5:36", "kind": "name", "severity": "high", "note": "Jesus as James; 'do not fear, believe' as 'rejoice, know'", "fix": "ဒီးယ့ၣ်ရှူးနၢ်ဟူတကီၢ်ခါတၢ်ကတိၤလၢပှၤစံးဘၣ်တဲဘၣ်, ဒီးစံးဘၣ်ပှၤဘူၣ်ဘျီၣ်အခိၣ်တဂၤန့ၣ်, ပျံၤတၢ်တဂ့ၤ, ထဲနာ်တၢ်တက့ၢ်."}
+{"ref": "Mark 5:37", "kind": "name", "severity": "high", "note": "'except' inverted; John as James; brother as father", "fix": "ဒီးတဒုးပိာ်ဘၣ်ပှၤလၢအခံနီတဂၤဘၣ်. ဒုးပိာ်ထဲစီၤပ့းတရူး, ဒီးစီၤယၤကိာ်, ဒီးစီၤယၤကိာ်အဒီပုၢ်ဝဲၢ်စီၤယိၤဟၣ်တဖၣ်ဧိၤလီၤ."}
+{"ref": "Mark 5:38", "kind": "loop", "severity": "high", "note": "synagogue ruler as Syrian head; 'vain' repeated five times", "fix": "ဒီးလဲၤနုာ်ဆူပှၤဘူၣ်ဘျီၣ်အခိၣ်အဟံၣ်ပူၤ, ဒီးထံၣ်တၢ်ကလာ်အဲးအဲး, ဒီးပှၤဟီၣ်တၢ်ယၢၤတၢ်, ဒီးပှၤကဲးပသူကဲးပသီ,"}
+{"ref": "Mark 5:39", "kind": "meaning", "severity": "high", "note": "commotion as killing; girl as boy", "fix": "ဒီးလဲၤနုာ်ဝဲ, ဒီးစံးဘၣ်အီၤဘၣ်မနုၤလၢသုကလာ်အဲးအဲးဒီးဟီၣ်တၢ်ယၢၤတၢ်လဲၣ်. တမ့ၢ်ဘၣ်ပိာ်မုၣ်ဖိသၣ်သံဘၣ်, မ့ၢ်အမံသပ့ၤလီၤ."}
+{"ref": "Mark 5:40", "kind": "meaning", "severity": "high", "note": "laughed as made suffer; mother as father; girl as boy", "fix": "ဒီးအဝဲသ့ၣ်နံၤဘၣ်ဖၣ်လဲအီၤလီၤ. ဒီးအဝဲဒၣ်ဟီထီၣ်ကွံာ်အီၤခဲလၢာ်, ဒီးဟံးန့ၢ်ဖိသၣ်အမိၢ်ဒီးအပၢ်ဒီးပှၤအိၣ်ဒီးအသိးတဖၣ်, ဒီးလဲၤနုာ်ဆူဖိသၣ်အိၣ်ဝဲအလီၢ်လီၤ."}
+{"ref": "Mark 5:41", "kind": "meaning", "severity": "high", "note": "little girl as little boy; arise as go down", "fix": "ဒီးဟံးဖိသၣ်အစု, ဒီးစံးဘၣ်အီၤ, တၤလံၤသၤကူမံၤ, ဒ်ပစံးတၢ်အသိး, ပိာ်မုၣ်ဖိသၣ်ဧၢ, ယစံးဘၣ်နၤ, ဂဲၤဆၢထၢၣ်တက့ၢ်."}
+{"ref": "Mark 5:42", "kind": "meaning", "severity": "medium", "note": "stood up as gathered; amazement as suffering", "fix": "ဒီးပိာ်မုၣ်ဖိသၣ်န့ၣ်ဂဲၤဆၢထၢၣ်, ဒီးဟးဝဲတကီၢ်ခါလီၤ. အဂ့ၢ်ဒ်အံၤ, အနံၣ်အိၣ်တဆံခံနံၣ်လီၤ. ဒီးအဝဲသ့ၣ်တဖၣ်ပာ်အသးကမၢကမၣ်ဒိၣ်နီၢ်မးလီၤ."}
+{"done": "Mark 5", "verses": 43, "flagged": 39}
+{"ref": "Mark 6:2", "kind": "loop", "severity": "high", "note": "filler repeated; teaching and synagogue lost; mighty deeds as repentance", "fix": "ဒီးဘၣ်မုၢ်အိၣ်ဘှံးအနံၤ, ဒီးသိၣ်က့ၤသီက့ၤတၢ်လၢဘူၣ်ဘျီၣ်ပူၤလီၤ. ဒီးပှၤနၢ်ဟူတၢ်အါဂၤ, ဒီးပာ်အသးကမၢကမၣ်, ဒီးစံးဝဲဒၣ်, အဝဲတဂၤအံၤ, မ့ၢ်အန့ၢ်ဘၣ်တၢ်န့ၣ်တဖၣ်ဖဲလဲၣ်. ဒီးတၢ်ကူၣ်သ့ကူၣ်ဘၣ်လၢတၢ်ဟ့ၣ်လီၤအီၤန့ၣ်, မ့ၢ်ဒ်လဲၣ်. ဒီးတၢ်လီၤလးလၢအမၤအသးလၢအစုပူၤထဲထဲအံၤန့ၣ်ကဲထီၣ်ဒ်လဲၣ်."}
+{"ref": "Mark 6:3", "kind": "name", "severity": "high", "note": "Mary as Jerusalem; brother as father; sisters lost; carpenter as baker", "fix": "ပှၤအံၤမ့ၢ်ပှၤစုသ့နီၢ်မၤရံအဖိခွါ, တမ့ၢ်ဘၣ်ဧါ. မ့ၢ်စီၤယၤကိာ်, စီၤယိၤစ့, ဒီးစီၤယူဒၤ, ဒီးစီၤရှံမိၣ်အဒီပုၢ်ဝဲၢ်, တမ့ၢ်ဘၣ်ဧါ. ဒီးအဒီပုၢ်ဝဲၢ်မုၣ်တဖၣ်အိၣ်လၢပသိးဖဲအံၤ, တမ့ၢ်ဘၣ်ဧါ. ဒီးအသးဆါထီၣ်လၢအဃိလီၤ."}
+{"ref": "Mark 6:4", "kind": "name", "severity": "high", "note": "Jesus as James; prophet garbled; honor as 'heart sour'", "fix": "ဒီးယ့ၣ်ရှူးစံးဘၣ်အီၤ, တၢ်လၢဝံဧိၤမီၣ်ဧိၤ, တမ့ၢ်ဘၣ်အလၤအကပီၤတအိၣ်ဘၣ်န့ၣ်ဘၣ်. အလၤကပီၤတအိၣ်ဘၣ်ထဲလၢအထံအကီၢ်ဒၣ်ဝဲအပူၤ, ဒီးလၢအဘူးအတံၢ်အကျါ, ဒီးလၢအဟံၣ်ဒၣ်ဝဲအပူၤန့ၣ်ဧိၤလီၤ."}
+{"ref": "Mark 6:5", "kind": "meaning", "severity": "medium", "note": "few sick as many resting; healed as 'made heart easy'", "fix": "ဒီးမ့တမ့ၢ်ဘၣ်အပာ်လီၤအစုလၢပှၤတအိၣ်ဆူၣ်အိၣ်ချ့ဘၣ်စှၤဂၤအလိၤဒီးမၤဘျါက့ၤအီၤဘၣ်ဒီး, မၤတၢ်လီၤလးဖဲန့ၣ်တသ့ဘၣ်နီတမံၤဘၣ်."}
+{"ref": "Mark 6:6", "kind": "meaning", "severity": "medium", "note": "marveled as 'heart sour'; unbelief as 'not knowing'", "fix": "ဒီးကမၢကမၣ်ဝဲလၢပှၤတနာ်ဘၣ်တၢ်အဃိလီၤ. ဒီးဟးဝ့ၤဝီၤသိၣ်က့ၤသီက့ၤတၢ်လၢသဝီတဖၣ်အပူၤလီၤ."}
+{"ref": "Mark 6:7", "kind": "meaning", "severity": "medium", "note": "authority over unclean spirits as repentance", "fix": "ဒီးကိးန့ၢ်အပျဲၢ်အဘီၣ်တဆံခံဂၤန့ၣ်, ဒီးမၢအလဲၤတၢ်ခံဂၤခံဂၤန့ၣ်လီၤ. ဒီးဟ့ၣ်လီၤအီၤလၢတၢ်အစိအကမီၤလၢတၢ်နါတဖၣ်အဖီခိၣ်လီၤ."}
+{"ref": "Mark 6:8", "kind": "meaning", "severity": "medium", "note": "staff lost; satchel as stone; money as mountain", "fix": "ဒီးမၤလိာ်အီၤ, လၢမ့တမ့ၢ်နီၣ်ထိးဘိဘၣ်ဒီး, အသုတစိာ်တၢ်လၢကျဲအဂီၢ်, ထၢၣ်မ့ၢ်ဂ့ၤ, ကိၣ်မ့ၢ်ဂ့ၤ, တိၢ်လၢယီၢ်တကိးအပူၤမ့ၢ်ဂ့ၤန့ၣ်တဂ့ၤ."}
+{"ref": "Mark 6:9", "kind": "meaning", "severity": "medium", "note": "sandals and tunics as suffering", "fix": "မ့မ့ၢ်လၢအကသိးခီၣ်ဖံး, ဒီးသုတသိးဆ့ခံဘ့ၣ်တဂ့ၤလီၤ."}
+{"ref": "Mark 6:11", "kind": "meaning", "severity": "medium", "note": "dust as 'death'; testimony as knowing", "fix": "ဒီးဖဲဒၣ်ပှၤလၢအတတူၢ်လိာ်ဘၣ်သု, ဒီးတကနၣ်ဘၣ်သုကလုၢ်ဘၣ်န့ၣ်, တုၤသုဟးထီၣ်ကွံာ်ဖဲန့ၣ်ဒီး, ဒ်သိးအကကဲထီၣ်တၢ်အုၣ်အသးလၢအဂ့ၢ်ဒီး, တြုၤလီၤကွံာ်ဟီၣ်ခိၣ်အကမူၣ်လၢသုခီၣ်အဖီလာ်တက့ၢ်."}
+{"ref": "Mark 6:12", "kind": "meaning", "severity": "medium", "note": "preach repentance as 'look'", "fix": "ဒီးအဝဲသ့ၣ်တဖၣ်ဟးထီၣ်, ဒီးစံၣ်တဲၤတဲလီၤတၢ်လၢပှၤဘၣ်ပီၢ်ယၢ်လီၤက့ၤအသးလီၤ."}
+{"ref": "Mark 6:13", "kind": "meaning", "severity": "high", "note": "demons as lies; sick anointed as 'lies' with sheep", "fix": "ဒီးဟီထီၣ်ကွံာ်တၢ်နါအါဒု, ဒီးဖှူပှၤတအိၣ်ဆူၣ်အိၣ်ချ့ဘၣ်လၢသိအါဂၤ, ဒီးမၤဘျါက့ၤအီၤလီၤ."}
+{"ref": "Mark 6:14", "kind": "name", "severity": "high", "note": "John the Baptizer as James; name known as suffering", "fix": "ဒီးစီၤပၤဟ့ၤရိာ်နၢ်ဟူတၢ်, (အဂ့ၢ်ဒ်အံၤ, အမံၤဟူထီၣ်သါလီၤဝဲ)ဒီးစံးဝဲဒၣ်, ပှၤဘျၢတၢ်စီၤယိၤဟၣ်ဂဲၤဆၢထၢၣ်က့ၤလၢတၢ်သံလီၤ. မၤသးဒ်န့ၣ်ဒီး, တၢ်လီၤလးမၤအသးလၢအီၤလီၤ."}
+{"ref": "Mark 6:15", "kind": "name", "severity": "high", "note": "Elijah as Israel", "fix": "ဒီးအဂၤတနီၤနီၤစံးလၢအမ့ၢ်စီၤအ့ၤလံယၤလီၤ. ဒီးအဂၤတနီၤနီၤစံးလၢအမ့ၢ်ဝံဒ်လၢဝံအကျါတဂၤဂၤအသိးလီၤ."}
+{"ref": "Mark 6:16", "kind": "name", "severity": "high", "note": "Herod garbled; John as James; beheaded as killed", "fix": "မ့မ့ၢ်တုၤစီၤဟ့ၤရိာ်နၢ်ဟူဒီး, စံးဝဲဒၣ်, အအံၤမ့ၢ်စီၤယိၤဟၣ်လၢယဒီၣ်တဲာ်ကွံာ်အကိာ်တဂၤလီၤ. အဝဲဒၣ်ဂဲၤဆၢထၢၣ်က့ၤလၢတၢ်သံလံ."}
+{"ref": "Mark 6:17", "kind": "name", "severity": "high", "note": "'God said' inserted; Herod, Herodias, Philip garbled; John as James", "fix": "အဂ့ၢ်ဒ်အံၤ, မ့ၢ်အဒီပုၢ်ဝဲၢ်စီၤဖံလံးပူးအမါ, နီၢ်ဟ့ၤရိၤဒံ, လၢအန့ၢ်မါလၢအီၤအဃိဒီး, စီၤဟ့ၤရိာ်အကစၢ်ဒၣ်ဝဲမၢပှၤလဲၤဟံးဃာ်စီၤယိၤဟၣ်, ဒီးစၢဃာ်အီၤလၢဃိာ်ပူၤလီၤ."}
+{"ref": "Mark 6:18", "kind": "name", "severity": "high", "note": "John as James; brother as father; 'not lawful' as 'you must'", "fix": "အဂ့ၢ်ဒ်အံၤ, စီၤယိၤဟၣ်စံးဘၣ်စီၤဟ့ၤရိာ်နဟံးန့ၢ်နဒီပုၢ်ဝဲၢ်အမါန့ၣ်, တတီဘၣ်လီၤ."}
+{"ref": "Mark 6:19", "kind": "name", "severity": "medium", "note": "Herodias garbled; wanted to kill as killed", "fix": "ဒီးနီၢ်ဟ့ၤရိၤဒံပာ်သးအီၤ, ဒီးတၢ်မိၣ်မၤသံအသးလၢအီၤ, ဒီးမၤဝဲတသ့ဘၣ်လီၤ."}
+{"ref": "Mark 6:20", "kind": "name", "severity": "high", "note": "'O God' inserted; John as James; feared as rejoiced; repeated", "fix": "အဂ့ၢ်ဒ်အံၤ, စီၤဟ့ၤရိာ်သ့ၣ်ညါဝဲလၢစီၤယိၤဟၣ်မ့ၢ်ပှၤအတီအလိၤ, ဒီးပှၤအစီအဆှံသတးဒီး, ပျံၤအီၤ, ဒီးအံးက့ၤကွၢ်က့ၤအီၤ, ဒီးတုၤအနၢ်ဟူအကလုၢ်ဒီး, မၤဝဲအါမံၤ, ဒီးနၢ်ဟူအကလုၢ်လၢအသူၣ်ခုသးခုန့ၣ်လီၤ."}
+{"ref": "Mark 6:21", "kind": "name", "severity": "high", "note": "Herod as Jerusalem; feast lost; Galilee as Israel", "fix": "ဒီးတုၤအဆၢကတီၢ်ဂ့ၤအမုၢ်နံၤဘၣ်, လၢစီၤဟ့ၤရိာ်အိၣ်ဖျဲၣ်အမုၢ်တနံၤဆၢအလီၢ်ဒီး, ဒုးအီၣ်ဒုးအီအပဒိၣ်ပပှၢ်, ဒီးပှၤသုးဖိတကထိအခိၣ်တဖၣ်, ဒီးပှၤကဲအခိၣ်တဖၣ်လၢကၤလံၤလါလီၤ."}
+{"ref": "Mark 6:22", "kind": "meaning", "severity": "high", "note": "daughter as son; danced as suffered; 'ask me' as 'give me'", "fix": "ဒီးနီၢ်ဟ့ၤရိၤဒံအကစၢ်ဒၣ်ဝဲအဖိမုၣ်ဟဲနုာ်, ဒီးဂဲၤကလံၣ်, ဒီးဘၣ်စီၤဟ့ၤရိာ်အသးဒီးပှၤဆ့ၣ်နီၤသန့ၤဃုာ်ဒီးအီၤတဖၣ်အသး, ဒီးစီၤပၤစံးဘၣ်ဖိသၣ်ပိာ်မုၣ်န့ၣ်, ဖဲဒၣ်တၢ်ဘၣ်နသးန့ၣ်, ဃ့လၢယၤတက့ၢ်. ဒီးယကဟ့ၣ်နၤလီၤ."}
+{"ref": "Mark 6:23", "kind": "meaning", "severity": "high", "note": "swore as bound; 'half my kingdom' as 'Israel ten ten'; 'I will give' negated", "fix": "ဒီးဆိၣ်လီၤအသးလၢအီၤ, ဖဲဒၣ်တၢ်လၢနဃ့လၢယၤန့ၣ်, ယကဟ့ၣ်နၤတုၤဖးဖီယဘီယမုၢ်လီၤ,"}
+{"ref": "Mark 6:24", "kind": "name", "severity": "high", "note": "mother lost; John the Baptizer as James", "fix": "ဒီးဖိသၣ်ပိာ်မုၣ်န့ၣ်ဟးထီၣ်ဒီးစံးဘၣ်အမိၢ်, မ့ၢ်ယကဃ့မနုၤတမံၤလဲၣ်. ဒီးအဝဲဒၣ်စံးဘၣ်အီၤ, ပှၤဘျၢတၢ်စီၤယိၤဟၣ်အခိၣ်လီၤ."}
+{"ref": "Mark 6:25", "kind": "loop", "severity": "high", "note": "'brought' repeated; John as James; platter as iron", "fix": "ဒီးလဲၤတကီၢ်ခါချ့သဒံးဆူစီၤပၤအအိၣ်, ဒီးဃ့တၢ်ဒီးစံးဝဲဒၣ်, ယသးအိၣ်လၢနကဟ့ၣ်ယၤပှၤဘျၢတၢ်စီၤယိၤဟၣ်အခိၣ်လၢသီတ့ၤအပူၤ, ခဲအံၤလီၤ."}
+{"ref": "Mark 6:26", "kind": "meaning", "severity": "medium", "note": "oaths lost; 'did not want to disappoint' garbled", "fix": "ဒီးစီၤပၤအသူၣ်အုးသးအုးဒိၣ်မးဘၣ်ဆၣ်ဒီး, မ့ၢ်အတၢ်ဆိၣ်တဖၣ်, ဒီးပှၤလၢအဆ့ၣ်နီၤသန့ၤဃုာ်ဒီးအီၤတဖၣ်အဃိဒီး, ဂ့ၢ်လိာ်တၢ်ဒီးဖိသၣ်ပိာ်မုၣ်န့ၣ်အသးတအိၣ်ဘၣ်."}
+{"ref": "Mark 6:27", "kind": "meaning", "severity": "medium", "note": "prison as mountain; beheaded as bound", "fix": "ဒီးစီၤပၤမၢန့ၢ်တကီၢ်ခါပှၤပၢၤတၢ်တဂၤ, ဒီးမၤလိာ်လၢအကဟဲစိာ်အခိၣ်လီၤ."}
+{"ref": "Mark 6:28", "kind": "meaning", "severity": "high", "note": "girl as boy; mother as father; platter as iron", "fix": "ဒီးအဝဲဒၣ်လဲၤဒီၣ်တဲာ်အကိာ်လၢဃိာ်ပူၤ, ဒီးဟဲက့ၤစိာ်အခိၣ်လၢသီတ့ၤအပူၤ, ဒီးဟ့ၣ်ဖိသၣ်ပိာ်မုၣ်, ဒီးဖိသၣ်ပိာ်မုၣ်န့ၣ်ဟ့ၣ်လီၤလၢအမိၢ်လီၤ."}
+{"ref": "Mark 6:29", "kind": "meaning", "severity": "medium", "note": "body as hand; tomb as water", "fix": "ဒီးအပျဲၢ်အဘီၣ်နၢ်ဟူဝဲ, ဒီးဟဲဟံးက့ၤအစိာ်, ဒီးလဲၤခူၣ်လီၤဝဲလၢတၢ်သွၣ်ခိၣ်အပူၤလီၤ."}
+{"ref": "Mark 6:30", "kind": "name", "severity": "high", "note": "Jesus as James; apostles as repenters; taught as knew", "fix": "ဒီးပှၤတၢ်မၢဖိတဖၣ်ဟဲအိၣ်ဖှိၣ်လၢယ့ၣ်ရှူးအအိၣ်, ဒီးဖဲဒၣ်အမၤတၢ်တဖၣ်, ဒီးဖဲဒၣ်အသိၣ်က့ၤသီက့ၤတၢ်တဖၣ်န့ၣ်, စံးဘၣ်တဲဘၣ်အီၤခဲလၢာ်လီၤ."}
+{"ref": "Mark 6:31", "kind": "meaning", "severity": "medium", "note": "deserted place as earth; 'not even a chance to eat' lost negation", "fix": "ဒီးစံးဘၣ်အဝဲသ့ၣ်, ဟဲသုကစၢ်ဒၣ်သုဝဲဆူတၢ်တဒၢလၢပှၢ်မုၢ်ကနၢအလီၢ်, ဒီးအိၣ်ဘှံးတစိၢ်တလီၢ်တက့ၢ်. အဂ့ၢ်ဒ်အံၤ, ပှၤဟဲက့ၤက့ၤဝဲအါဂၤသတးဒီးအီၣ်တၢ်အဆၢကတီၢ်တအိၣ်ဘၣ်လီၤ."}
+{"ref": "Mark 6:32", "kind": "meaning", "severity": "low", "note": "deserted place as country", "fix": "ဒီးလဲၤလၢကဘီပူၤဆူပှၢ်မုၢ်ကနၢအလီၢ်ကစုဒုလီၤ."}
+{"ref": "Mark 6:33", "kind": "meaning", "severity": "low", "note": "ran on foot and got there first lost", "fix": "ဒီးပှၤအါဂၤထံၣ်လၢအဝဲသ့ၣ်ဟးထီၣ်ကစုဒု, ဒီးသ့ၣ်ညါဝဲဒီးဟးထီၣ်လၢကယဲၢ်ခူဧိၤဝ့ၢ်ဧိၤခဲလၢာ်န့ၣ်, ဒီးဃ့ၢ်လၢအခီၣ်ဖဲန့ၣ်, ဒီးလဲၤတုၤဆိလၢအဝဲသ့ၣ်အမဲာ်ညါလီၤ."}
+{"ref": "Mark 6:34", "kind": "name", "severity": "high", "note": "Jesus as James; shepherd lost; teach as know", "fix": "ဒီးယ့ၣ်ရှူးဟးထီၣ်ဒီးထံၣ်ပှၤဂီၢ်မုၢ်ဖးဒိၣ်, ဒီးအသးအိၣ်အီၤလီၤ. အဂ့ၢ်ဒ်အံၤ, မၤအသးဒ်သိလၢပှၤကွၢ်အီၤတအိၣ်ဘၣ်အသိး, ဒီးသိၣ်က့ၤသီက့ၤအီၤအါမံၤလီၤ."}
+{"ref": "Mark 6:35", "kind": "meaning", "severity": "low", "note": "deserted as 'silent'", "fix": "ဒီးတုၤအါနၣ်ရံၣ်ပူၤကွံာ်ဒီး, အပျဲၢ်အဘီၣ်ဟဲဃီၤဆူအအိၣ်ဒီးစံးဝဲဒၣ်, တၢ်ဖဲအံၤမ့ၢ်ပှၢ်မုၢ်ကနၢအလီၢ်, ဒီးခဲကနံၣ်အံၤဘၣ်လံအါနၣ်ရံၣ်လံ."}
+{"ref": "Mark 6:36", "kind": "meaning", "severity": "medium", "note": "buy food lost; villages garbled", "fix": "ဒ်သိးပှၤကလဲၤပှ့ၤန့ၢ်ကိၣ်လၢအဂီၢ်ဒၣ်ဝဲလၢပှၢ်လၢ်ကျါဝးတရံးဝဲ, ဒီးလၢသဝီတဖၣ်အပူၤဒီး, ပျၢ်ကွံာ်အီၤတက့ၢ်."}
+{"ref": "Mark 6:37", "kind": "meaning", "severity": "medium", "note": "'you give them to eat' lost; denarii lost", "fix": "ဒီးအဝဲဒၣ်စံးဆၢတၢ်ဒီးစံးဘၣ်အီၤ, သုဝဲသ့ၣ်အံၤ, ဟ့ၣ်အီၣ်အတၢ်တက့ၢ်. ဒီးအဝဲသ့ၣ်စံးဘၣ်အီၤ, မ့ၢ်ပဘၣ်လဲၤပှ့ၤကိၣ်လၢစ့ဒန့ၤရံၤခံကယၤ, ဒီးဟ့ၣ်အီၣ်အတၢ်န့ၣ်ဧါ."}
+{"ref": "Mark 6:38", "kind": "meaning", "severity": "high", "note": "five loaves as 'four sufferings'", "fix": "ဒီးအဝဲဒၣ်စံးဘၣ်အီၤ, သုကိၣ်အိၣ်ပှံၤဖျၢၣ်လဲၣ်. က့ၤကွၢ်တက့ၢ်. ဒီးတုၤအသ့ၣ်ညါဝဲဒီး, စံးဝဲဒၣ်, ယဲၢ်ဖျၢၣ်ဒီးညၣ်ခံဘ့ၣ်လီၤ."}
+{"ref": "Mark 6:39", "kind": "meaning", "severity": "medium", "note": "green grass as blood", "fix": "ဒီးမၤလိာ်ဝဲလၢအကဆ့ၣ်နီၤတကူၢ်သ့ၣ်ခဲလၢာ်လၢနီၣ်သံကစဲာ်အဖီခိၣ်တဖုတဖုလီၤ."}
+{"ref": "Mark 6:40", "kind": "meaning", "severity": "medium", "note": "fifty lost", "fix": "ဒီးဆ့ၣ်နီၤဝဲတဂ့ၢ်တဂ့ၢ်န့ၣ်တကယၤ, ဒီးတဂ့ၢ်တဂ့ၢ်န့ၣ်ယဲၢ်ဆံလီၤ."}
+{"ref": "Mark 6:41", "kind": "meaning", "severity": "high", "note": "five loaves as four sufferings; sky as earth; blessed as repented", "fix": "ဒီးဟံးန့ၢ်ကိၣ်ယဲၢ်ဖျၢၣ်ဒီးညၣ်ခံဘ့ၣ်န့ၣ်, ဒီးကွၢ်ထီၣ်တၢ်ဆူမူခိၣ်ဒီးဆိၣ်ဂ့ၤတၢ်, ဒီးစိၢ်ဘျဲးကိၣ်, ဒီးဟ့ၣ်လီၤအပျဲၢ်အဘီၣ်ဒ်သိးအကပာ်လီၤလၢအဝဲသ့ၣ်အမဲာ်ညါလီၤဒီးညၣ်ခံဘ့ၣ်န့ၣ်, ဟ့ၣ်နီၤပှၤခဲလၢာ်လီၤ."}
+{"ref": "Mark 6:42", "kind": "meaning", "severity": "medium", "note": "ate and satisfied as did and rejoiced", "fix": "ဒီးပှၤခဲလၢာ်အီၣ်ဝဲ, ဒီးဘျဲအီၣ်ဝဲလီၤ."}
+{"ref": "Mark 6:43", "kind": "loop", "severity": "high", "note": "baskets as boats; fish repeated syllables", "fix": "ဒီးပှၤထၢထီၣ်အဘျဲၣ်အစဲၣ်ပှဲၤကုတဆံခံဒု, ဒီးလၢညၣ်တနီၤန့ၣ်လီၤ."}
+{"ref": "Mark 6:44", "kind": "meaning", "severity": "high", "note": "five thousand as 'two thousand'; eaters as sufferers", "fix": "ဒီးပှၤပိာ်ခွါလၢအအီၣ်ကိၣ်တဖၣ်န့ၣ်အိၣ်ယဲၢ်ကထိဃၣ်ဃၣ်လီၤ."}
+{"ref": "Mark 6:45", "kind": "meaning", "severity": "medium", "note": "Bethsaida misspelled; other side lost", "fix": "ဒီးမၢဆူၣ်အပျဲၢ်အဘီၣ်လဲၤနုာ်လၢအကဘီပူၤတကီၢ်ခါ, ဒီးခီဂာ်ဆူဝၢ်ဘးခီဆူဘ့ၤသစဲဒၤ, ဖဲအကစၢ်ပှၢ်ပျၢ်ကွံာ်ပှၤဂီၢ်မုၢ်တဖၣ်အဖၢမုၢ်န့ၣ်လီၤ."}
+{"ref": "Mark 6:46", "kind": "meaning", "severity": "medium", "note": "farewell lost; pray as 'know God'; went up as down", "fix": "ဒီးတုၤအပျၢ်ကွံာ်အီၤဝံၤဒီး, လဲၤထီၣ်ဘါထုကဖၣ်တၢ်လၢကစၢၢ်တဖျၢၣ်အလိၤလီၤ."}
+{"ref": "Mark 6:48", "kind": "meaning", "severity": "high", "note": "rowing as suffering; wind as fire; walking on sea lost", "fix": "ဒီးထံၣ်အဝဲသ့ၣ်ကၢၢ်တၢ်, ဒီးမၤဘှံးအသးလီၤ. အဂ့ၢ်ဒ်အံၤ, ကလံၤတလိၤဘၣ်လၢအဂီၢ်ဘၣ်. ဒီးလၢတၢ်ပၢၤတၢ်လၢမုၢ်နၤလွံၢ်တီၤတတီၤဃၣ်ဃၣ်န့ၣ်, အဝဲဒၣ်ဟးလၢပီၣ်လဲၣ်အဖီခိၣ်ဒီးဟဲဆူအအိၣ်, ဒီးပာ်အသးဒ်အကလဲၤပူၤကွံာ်အီၤအသိးလီၤ."}
+{"ref": "Mark 6:49", "kind": "meaning", "severity": "high", "note": "ghost as fire; cried out as bound", "fix": "ဒီးတုၤအဝဲသ့ၣ်ထံၣ်ဘၣ်လၢအဟးလၢပီၣ်လဲၣ်အဖီခိၣ်ဒီး, ဆိကမိၣ်ဝဲလၢအမ့ၢ်ပှၤသဃၣ်, ဒီးကဲးကိးပသူထီၣ်ဝဲလီၤ."}
+{"ref": "Mark 6:50", "kind": "meaning", "severity": "high", "note": "'take heart' as 'keep righteousness'; 'do not be afraid' lost", "fix": "အဂ့ၢ်ဒ်အံၤ, ပှၤခဲလၢာ်ထံၣ်အီၤဒီးအသူၣ်ကိၢ်အသးဂီၤလီၤ. ဒီးအဝဲဒၣ်ကတိၤတၢ်ဒီးအီၤတကီၢ်ခါ, ဒီးစံးဘၣ်အီၤ, ပာ်သုသးခူတလ့ၢ်တက့ၢ်. မ့ၢ်ယၤလီၤပျံၤတၢ်တဂ့ၤ."}
+{"ref": "Mark 6:51", "kind": "meaning", "severity": "medium", "note": "wind as fire", "fix": "ဒီးလဲၤထီၣ်ဆူအအိၣ်လၢကဘီပူၤ, ဒီးကလံၤတုာ်ဝဲလီၤ. ဒီးတၢ်လီၤလးလၢအမဲာ်ဒိၣ်မး, ဒီးကမၢကမၣ်ဝဲတကူၢ်သ့ၣ်လီၤ."}
+{"ref": "Mark 6:52", "kind": "meaning", "severity": "low", "note": "hearts hardened blurred", "fix": "အဂ့ၢ်ဒ်အံၤ, မ့ၢ်အသးကီ, ဒီးတဆိကမိၣ်ဘၣ်လၢကိၣ်တဖၣ်အဂ့ၢ်အကျိၤဘၣ်လီၤ."}
+{"ref": "Mark 6:53", "kind": "meaning", "severity": "low", "note": "Gennesaret garbled", "fix": "ဒီးတုၤအခီဂာ်ဝဲဝံၤဒီး, ဟဲဝဲဆူကီၢ်ကံးန့ၤရ့သး, ဒီးထိးထီၣ်ကဘီဖဲန့ၣ်လီၤ."}
+{"ref": "Mark 6:54", "kind": "meaning", "severity": "low", "note": "went out as went into", "fix": "ဒီးတုၤအဟးထီၣ်လၢကဘီပူၤဒီး, ပှၤသ့ၣ်ညါနီၣ်အီၤတကီၢ်ခါ,"}
+{"ref": "Mark 6:55", "kind": "meaning", "severity": "medium", "note": "mats as suffering", "fix": "ဒီးလဲၤဃ့ၢ်ဝ့ၤဝီၤတၢ်လၢကီၢ်န့ၣ်ဒီဘ့ၣ်ညါ, ဒီးပှၤလဲၤစိာ်ဝ့ၤဝီၤပှၤမၤတကဲဘၣ်တဖၣ်လၢလီၢ်မံပူၤ, ဆူအလီၢ်ဖဲအနၢ်ဟူလၢအအိၣ်ဝဲန့ၣ်လီၤ."}
+{"ref": "Mark 6:56", "kind": "loop", "severity": "high", "note": "places repeated; marketplaces as road; healed as 'fall'", "fix": "ဒီးဖဲအလဲၤနုာ်ဝဲလၢသဝီပူၤမ့ၢ်ဂ့ၤ, လၢဝ့ၢ်ပူၤမ့ၢ်ဂ့ၤ, ပှၢ်လၢ်ကျါမ့ၢ်ဂ့ၤ, ပှၤပာ်လီၤပှၤဘၣ်ဆူးဘၣ်ဆါတဖၣ်လၢဖၠါတဖၣ်အပူၤ, ဒီးဃ့ကညးအီၤဒ်သိးအကထိး, မ့မ့ၢ်ထဲအကူအသိးအနွံဧိၤလီၤ. ဒီးဖဲဒၣ်ပှၤလၢအထိးဘၣ်အီၤတဖၣ်န့ၣ်, ဘျါက့ၤဝဲလီၤ."}
+{"done": "Mark 6", "verses": 56, "flagged": 53}

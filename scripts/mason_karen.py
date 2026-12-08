@@ -20,8 +20,9 @@ counts as verse 1 (or 1 and 2). A few verses one side divides and the other
 does not are joined (MERGE) or cut at a clause (CUT, by hand, because cutting
 Karen by length put a beast's horns in the wrong verse of Revelation).
 
-Our English has numbering slips of its own (its Exodus 8:1-4 repeat 7:26-29),
-and the Karen follows the source, not those slips. A chapter with a verse left
+Our English had numbering slips of its own (its Exodus 8:1-4 repeated 7:26-29
+until 2026-12-06), and the Karen follows the source, not such slips. These
+rules are also the check scripts/versify.py's King James map is held to. A chapter with a verse left
 empty is not written: the reader must never get a hollow chapter from here.
 """
 import argparse

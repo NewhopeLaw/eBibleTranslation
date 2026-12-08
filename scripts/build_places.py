@@ -28,6 +28,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 import manifest                                       # noqa: E402
 from books import BOOKS   # noqa: E402
+import versify            # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "sources" / "openbible"
@@ -81,7 +82,8 @@ def load_places():
             ch, v0 = int(m.group(2)), int(m.group(3))
             v1 = int(m.group(4)) if m.group(4) else v0
             for v in range(v0, min(v1, v0 + 30) + 1):
-                key = f"{book}|{ch}|{v}"
+                # the list numbers as the King James does, the page as the source does
+                key = "{}|{}|{}".format(book, *versify.from_kjv(book, ch, v))
                 if name not in verses[key]:
                     verses[key].append(name)
     # resolve "root" chains so every place shown has coordinates

@@ -1,0 +1,1 @@
+- Leviticus 21: runs 1-3 ahead; moved 2, mended [1, 4]; own 0.88 -> 0.96

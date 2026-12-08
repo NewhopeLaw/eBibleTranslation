@@ -653,6 +653,35 @@ everything go. From a keyboard the chapter's numbers are a single stop on the
 way through the page - arrows move between them, space or enter takes one -
 because a hundred and seventy-six tab stops in Psalm 119 would be no kindness.
 
+**Chapter and verse numbers are the King James ones**, which the NIV and
+nearly every printed Bible share, in every language. Someone holding a Bible
+looks for Joel 2:28, Malachi 4:5 and Psalm 51:1, and someone switching
+languages to compare expects every one to agree. The text itself is stored
+as its source numbers it - the Hebrew in the Old Testament (Joel 3:1, Malachi
+3:23, Psalm 51:3) and the Greek in the New - because that is what every
+script, recording, word tag and search index here is built on, and moving
+verses between files would break all of them. `scripts/versify.py` reads the
+map off STEPBible's word-by-word references (each Hebrew word carries its
+English reference beside it where the two differ) into
+`sources/versification/kjv.json`, and checks it against the rules
+`scripts/mason_karen.py` uses to set Mason's King James-numbered Karen; the
+reader draws each King James chapter from the source verses it is made of
+and labels them. A Psalm's title stands above the psalm unnumbered, as it is
+printed; where the Greek holds two King James verses in one, the number says
+so (Acts 19:40–41); verses the Greek text leaves out (Matthew 17:21) are
+numbers skipped, as in the NIV. Addresses, typed references, copied
+quotations, search hits and cross-references all use the King James numbers;
+`build_refs.py` and `build_places.py` turn OpenBible's King James references
+into source ones as they build. Translator's notes say "v. 26" in the
+source's numbering, and the build rewrites them where the two differ.
+
+The text has to sit under the right number for this to land anywhere: a run
+that followed the numbering of a Bible the model remembers puts every verse
+of a chapter one off and leaves every count right. `scripts/align.py` reads
+each language against the English by meaning, and English against the
+translations made from the Hebrew and Greek (`--english`), and reports
+`logs/align_<lang>.md`.
+
 ### Android app
 
 `android/` is a WebView around the reader (see `android/README.md`). There are

@@ -1,6 +1,6 @@
 # Psalms 127
 
-¹ A song of ascents. If the LORD does not build a house, in vain have its builders labored on it. If the LORD does not guard a city, in vain does the watchman keep vigil. ² In vain is it for you to rise early, to stay awake until late, for those who eat the bread of toil — the LORD gives sleep to those he loves. ³ Behold, the children are a heritage from the LORD, the reward of the womb. ⁴ Like arrows in the hand of a warrior, so are the children of one’s youth. ⁵ Happy is the man whose quiver is full of them — they will not be put to shame when they speak with their enemies at the gate.
+¹ A song of ascents. Of Solomon. If the LORD does not build a house, in vain have its builders labored on it. If the LORD does not guard a city, in vain does the watchman keep vigil. ² In vain is it for you to rise early, to stay awake until late, for those who eat the bread of toil — the LORD gives sleep to those he loves. ³ Behold, the children are a heritage from the LORD, the reward of the womb. ⁴ Like arrows in the hand of a warrior, so are the children of one’s youth. ⁵ Happy is the man whose quiver is full of them — they will not be put to shame when they speak with their enemies at the gate.
 
 ---
 

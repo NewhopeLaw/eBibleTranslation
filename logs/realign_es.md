@@ -1,0 +1,13 @@
+- Leviticus 21: runs 1-2 ahead; put back, read no better (0.92 -> 0.92)
+- 1 Samuel 13: runs 21-22 ahead; moved 1, mended [20, 21, 23]; own 0.91 -> 1.00
+- 2 Samuel 14: runs 4-6 ahead; moved 2, mended [3, 4, 7]; own 0.91 -> 1.00
+- 1 Kings 11: runs 2-3 behind; moved 1, mended [1, 3, 4]; own 0.95 -> 1.00
+- 1 Kings 22: runs 22-53 ahead; moved 31, mended [21, 22, 54]; own 0.43 -> 1.00
+- 2 Chronicles 25: runs 18-22 behind; moved 4, mended [17, 22, 23]; own 0.86 -> 1.00
+- Job 38: runs 23-35 ahead; moved 12, mended [22, 23, 36]; own 0.68 -> 1.00
+- Isaiah 10: runs 29-32 ahead; moved 3, mended [28, 29, 33]; own 0.91 -> 1.00
+- Daniel 6: runs 10-16 ahead, 20-22 ahead, 25-27 ahead; moved 10, mended [9, 10, 17, 19, 20, 23, 24, 25, 28]; own 0.59 -> 0.97
+- Matthew 23: runs 15-16 ahead, 20-30 ahead, 33-35 ahead; put back, verses [14] not written
+- Luke 3: runs 31-36 behind; moved 5, mended [30, 36, 37]; own 0.82 -> 1.00
+- Acts 13: runs 41-43 behind; moved 2, mended [40, 43, 44]; own 0.92 -> 0.98
+- Matthew 23: runs 15-16 ahead, 19-35 ahead; moved 17, mended [15, 17, 18, 19, 36]; own 0.50 -> 1.00
