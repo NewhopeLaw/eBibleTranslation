@@ -1,0 +1,4 @@
+127.0.0.1 - - [22/Nov/2026 23:18:37] "POST /work/start HTTP/1.1" 409 -
+127.0.0.1 - - [22/Nov/2026 23:18:45] "GET /work/status HTTP/1.1" 404 -
+127.0.0.1 - - [23/Nov/2026 01:46:17] "GET /work/progress HTTP/1.1" 404 -
+127.0.0.1 - - [23/Nov/2026 01:46:34] "GET /work/progress HTTP/1.1" 404 -

@@ -1,0 +1,3 @@
+jobs to keep running: taiwanese-voice
+live dashboard: http://localhost:8766  (model qwen3:32b, targets en, zh, es, ja, th, yue, nan, hak, vi, ko, tr, id, ms, tl, ja-easy, my, ksw, shn, Ctrl-C to quit)
+keeping the PC awake while jobs run
