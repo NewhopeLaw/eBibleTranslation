@@ -20,12 +20,10 @@ GROUPS = {"Chinese": {"native": "中文", "codes": ("zh", "yue", "nan", "hak")}}
 
 # The menus run roughly from the most speakers to the fewest, so the languages
 # most readers want are at the top rather than wherever they happened to be
-# taken on. Uyghur is the exception: it is set straight after the Chinese
-# group, because its readers are in China and look for it there. A language
-# not named here goes at the end, in TARGETS' order, until it is placed.
+# taken on. A language not named here goes at the end, in TARGETS' order,
+# until it is placed.
 MENU = ["en",                          # ~1.5 billion, first and second language
         "zh", "yue", "nan", "hak",     # Chinese, ~1.2 billion together
-        "ug",                          # beside the Chinese, not by number
         "es",                          # ~560 million
         "id",                          # ~250 million
         "ja", "ja-easy",               # ~125 million; Easy Japanese is for the same readers

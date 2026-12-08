@@ -454,7 +454,6 @@ described once in `TARGETS` in `scripts/books.py`:
 | `hak` | Hakka, Han-character prose (Sixian, MOE characters) | `prompts/targets/hak.txt` | `targets/hak/` | `output/hak/` |
 | `vi` | Vietnamese | `prompts/targets/vi.txt` | `targets/vi/` | `output/vi/` |
 | `ko` | Korean | `prompts/targets/ko.txt` | `targets/ko/` | `output/ko/` |
-| `ug` | Uyghur (Arabic script, right-to-left) | `prompts/targets/ug.txt` | `targets/ug/` | `output/ug/` |
 | `id` | Indonesian | `prompts/targets/id.txt` | `targets/id/` | `output/id/` |
 | `ms` | Malay | `prompts/targets/ms.txt` | `targets/ms/` | `output/ms/` |
 | `ja-easy` | やさしい日本語 (Easy Japanese: short sentences, furigana on all but the most basic kanji) | `prompts/targets/ja-easy.txt` | `targets/ja-easy/` | `output/ja-easy/` |
@@ -462,8 +461,7 @@ described once in `TARGETS` in `scripts/books.py`:
 | `my` | Burmese — machine-translated from our English by NLLB-200, see below | — | `targets/my/` | `output/my/` |
 
 Easy Japanese writes furigana as `{漢字|かんじ}`; the reader and dashboard
-render it as ruby text, the markdown output as 漢字（かんじ）. Uyghur is
-right-to-left: `"dir": "rtl"` in `TARGETS` sets the direction of its columns.
+render it as ruby text, the markdown output as 漢字（かんじ）.
 
 `prompts/system_prompt.txt` is the language-neutral core (the absolute rules,
 the notes format, the output shape); the per-target file supplies STYLE and
@@ -807,7 +805,7 @@ model, reading and building APKs do not.
   Numbers 17)
 - [ ] Cantonese — 156 of 1,189 chapters
 - [ ] Easy Japanese — one chapter, as a test of the rules
-- [ ] Korean, Uyghur, Indonesian, Malay — declared in `TARGETS`, nothing
+- [ ] Korean, Indonesian, Malay — declared in `TARGETS`, nothing
   translated
 - [ ] A verifier report over every chapter of every finished language.
   `logs/verify_<lang>.md` covers all 1,189 chapters for English, Spanish, Thai
