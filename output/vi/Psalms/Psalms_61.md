@@ -1,8 +1,8 @@
 # Psalms 61
 
-¹ Bài ca trưởng ban. Dành cho nhạc khí của Đa-vít. ² Hỡi Đức Chúa Trời, xin Ngài lắng nghe lời tôi ca ngợi, xin Ngài nhậm lời cầu nguyện của tôi. ³ Từ nơi xa xôi nhất của đất, tôi kêu cầu đến Ngài. Khi lòng tôi nặng trĩu ưu tư, Ngài dẫn tôi lên đá cao và nâng đỡ tôi. ⁴ Vì Ngài đã trở thành nơi an ủi cho tôi, thành lũy vững chắc trước mặt kẻ thù. ⁵ Tôi sẽ ở trong lều của Ngài đến muôn đời, được che đậy dưới cánh tay Ngài che chở. Sê-la. ⁶ Vì chính Ngài là Đức Chúa Trời, đã lắng nghe lời tôi nguyện cầu và ban cho kẻ kính sợ danh Ngài một phần di sản. ⁷ Ngài sẽ gia tăng những ngày tháng của vua, thêm tuổi thọ cho nhà vua như các thế hệ nối tiếp nhau. ⁸ Người công chính sẽ sống lâu dài trước mặt Đức Chúa Trời, và lòng yêu thương cùng sự trung tín sẽ được gìn giữ vững bền. ⁹ Tôi sẽ hát ca danh Ngài đến muôn đời, hằng ngày tôi sẽ thực hiện lời hứa của mình dâng lên Ngài.
+¹ Bài ca trưởng ban. Dành cho nhạc khí của Đa-vít. ² Hỡi Đức Chúa Trời, xin hãy nghe tiếng kêu của tôi, Lắng nghe lời cầu nguyện tôi. ³ Khi tôi cực lòng, tôi sẽ kêu cầu cùng Chúa từ nơi cực địa; Xin hãy dẫn tôi lên hòn đá cao hơn tôi. ⁴ Vì Chúa đã là nơi nương náu cho tôi, Một tháp vững bền để tránh khỏi kẻ thù nghịch. ⁵ Tôi sẽ ở trong trại Chúa mãi mãi, Nương náu mình dưới cánh của Chúa. ⁶ Hỡi Đức Chúa Trời, Chúa đã nghe lời hứa nguyện tôi, Đã ban cho tôi cơ nghiệp của những người kính sợ danh Chúa. ⁷ Chúa sẽ gia thêm ngày cho vua; Các năm người sẽ nên nhiều đời. ⁸ Người sẽ ở trước mặt Đức Chúa Trời mãi mãi; Oâi! Cầu xin Chúa dự bị sự nhân từ và sự thành thật, để các sự ấy gìn giữ người. ⁹ Như vậy, tôi sẽ hát ngợi khen danh Chúa đời đời, Và hằng ngày làm xong các sự hứa nguyện tôi.
 
 ---
 
 Notes
-- v. 5: "Sê-la" được giữ nguyên, vì đây là một thành tố âm nhạc hoặc biểu tượng thường thấy trong các thánh vịnh.
+- vv. 1: not in the Vietnamese Bible of 1923/1934 (Kinh Thánh); this project's translation

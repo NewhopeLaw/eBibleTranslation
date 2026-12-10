@@ -1,8 +1,3 @@
 # Psalms 110
 
-¹ Ca ngợi của Đa-vít. CHÚA phán với Đấng Chúa Trời rằng: “Ngồi bên hữu Ta cho đến khi Ta khiến kẻ thù của ngươi phục rạp dưới đôi chân ngươi.” ² Đức Chúa Trời sẽ sai gậy quyền năng của ngươi từ Si-ôn ra, và ngươi sẽ trị vì giữa các kẻ thù ngươi. ³ Ngày ngươi hùng mạnh, ngươi sẽ được cùng với những người được xưng là thánh, trước khi bình minh tỏa sáng, ngươi đã được sinh ra từ lòng mẹ. ⁴ CHÚA đã thề hứa, và sẽ không hề hối tiếc: “Ngươi là thầy tế lễ đời đời, theo mạng Mê-lê-khi-xê-đéc.” ⁵ CHÚA ở bên hữu ngươi, Ngài sẽ đánh bại các vua trong cơn giận dữ. ⁶ Ngài sẽ xét xử các dân tộc, Ngài sẽ làm cho kẻ thù đổ vỡ, và Ngài sẽ đánh gãy đầu trên đất rộng lớn. ⁷ Từ suối trên đường, ngươi sẽ uống, vì cớ đó ngươi sẽ nâng cao đầu.
-
----
-
-Notes
-- v. 4: "theo mạng Mê-lê-khi-xê-đéc" – dịch "dựng theo Mê-lê-khi-xê-đéc" thay vì "theo thứ tự" để giữ đúng ngữ nghĩa của "לְדִבְרָתִי" (theo lời), đồng thời "Mê-lê-khi-xê-đéc" được dịch theo tên riêng chuẩn.
+¹ Đức Giê-hô-va phán cùng Chúa tôi rằng: Hãy ngồi bên hữu ta, Cho đến chừng ta đặt kẻ thù nghịch ngươi làm bệ chân cho ngươi. ² Đức Giê-hô-va từ Si-ôn sẽ sai đến cây phủ việt về sự năng lực ngươi; Hãy cai trị giữa các thù nghịch ngươi. ³ Trong ngày quyền thế Chúa, dân Chúa tình nguyện lại đến; Những kẻ trẻ tuổi ngươi mặc trang sức thánh cũng đến cùng ngươi Như giọt sương bởi lòng rạng đông mà ra. ⁴ Đức Giê-hô-va đã thề, không hề đổi ý, rằng: Ngươi là thầy tế lễ đời đời, Tùy theo ban Mên-chi-xê-đéc. ⁵ Chúa ở bên hữu ngươi Sẽ chà nát các vua trong ngày Ngài nổi giận. ⁶ Ngài sẽ đoán xét các nước, làm khắp nơi đầy xác chết; Cũng sẽ chà nát kẻ làm đầu của nước lớn. ⁷ Ngài sẽ uống nước khe trong đường, Và nhân đó ngước đầu lên.

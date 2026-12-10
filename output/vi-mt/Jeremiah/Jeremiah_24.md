@@ -1,0 +1,9 @@
+# Jeremiah 24
+
+¹ Chúa cho tôi thấy hai giỏ nho, đặt trước đền thờ Chúa, sau khi vua Na-bu-cát-xa-đa của Ba-by-lôn đã bắt Giê-cô-nia, con trai của Giê-hô-gia-kim, vua Giu-đa, cùng với các quan chức, các thợ thủ công và người giữ cửa thành Giê-ru-sa-lem, và đưa họ về Ba-by-lôn. ² Một giỏ đầy những quả nho ngon tuyệt, như những quả nho đầu mùa; giỏ kia lại đầy những quả nho xấu bẩn, không thể ăn được vì sự hư nát của chúng. ³ Chúa hỏi tôi: “Này Giê-rê-mi, ngươi thấy gì?” Tôi đáp: “Tôi thấy những quả nho. Những quả ngon thì rất ngon; những quả xấu thì rất xấu, đến nỗi không thể ăn được vì sự hư nát của chúng.” ⁴ Chúa phán với tôi: ⁵ “CHÚA, Ðức Chúa Trời của Y-sơ-ra-ên, phán như vậy: Giống như những quả nho ngon kia, Ta sẽ nhận biết dân Giu-đa bị đem đi lưu đày, những người Ta đã sai đi khỏi nơi này đến xứ Canh-đê vì sự tốt lành. ⁶ Ta sẽ chăm sóc họ, và sẽ đưa họ trở lại xứ này, để họ được tốt lành. Ta sẽ xây lại họ, sẽ không phá đổ. Ta sẽ trồng lại họ, sẽ không nhổ bật. ⁷ Ta sẽ cho họ một tâm can để họ nhận biết Ta, là Ta là CHÚA. Họ sẽ trở thành dân của Ta, và Ta sẽ là Ðức Chúa Trời của họ, khi họ hoàn toàn quay về cùng Ta bằng tấm lòng chân thành. ⁸ “Còn như những quả nho xấu kia, không thể ăn được vì sự hư nát của chúng, CHÚA phán như vậy: Ta cũng sẽ xử như vậy với vua Sê-đê-kia của Giu-đa, cùng với các quan chức của ông ta, và những người còn sót lại ở Giê-ru-sa-lem, những người còn ở lại xứ này và những người đã di cư sang Ê-díp-tô. ⁹ Ta sẽ khiến họ bị khinh dể, xấu hổ, bị chê cười và nguyền rủa ở mọi nơi mà Ta sẽ ném họ đến. ¹⁰ Ta sẽ sai đói, bệnh dịch và gươm giáo đến với họ, cho đến khi họ hết sạch khỏi đất mà Ta đã ban cho họ và cho tổ tiên họ.”
+
+---
+
+Notes
+- v. 1: "Na-bu-cát-xa-đa" là phiên âm tiếng Việt của "Nebuchadnezzar", tên vua Ba-by-lôn.
+- v. 2: "xấu bẩn" và "hư nát" là dịch nghĩa của "רָעוֹת מְאֹד... מֵרֹֽעַ", nhấn mạnh sự hư hỏng đến mức không thể dùng được.

@@ -1,8 +1,8 @@
 # Psalms 47
 
-¹ Cho người giữ nhạc Cô-rê, con trai của Gia-cốp, một bài ca suy tư. ² Hỡi các dân tộc, hãy vỗ tay reo hò, hãy ca ngợi Đức Chúa Trời với tiếng reo vui. ³ Vì CHÚA là Vua cao cả đáng kính sợ, là Vua vĩ đại cai trị toàn cõi đất. ⁴ Ngài đã đặt các dân tộc dưới quyền chúng ta, và các quốc gia dưới bước chân chúng ta. ⁵ Ngài đã chọn cho chúng ta phần gia nghiệp, sự vinh hiển của Gia-cốp, là người Ngài yêu thương. Selah. ⁶ Đức Chúa Trời đã lên trời vinh quang, CHÚA đã cất tiếng kèn chiến trận. ⁷ Hãy ca ngợi Đức Chúa Trời, hãy ca ngợi, hãy ca ngợi Vua chúng ta, hãy ca ngợi. ⁸ Vì Ngài là Vua cai trị toàn cõi đất. Hãy ca ngợi, hồn ơi. Selah. ⁹ Đức Chúa Trời đã ngự trị trên các dân tộc, Ngài ngồi trên ngai thánh của Ngài. ¹⁰ Các lãnh chúa của các dân tộc đã tụ họp lại, cùng với Đức Chúa Trời của Áp-ra-ham, vì quyền năng của Ngài trên đất thật hùng vĩ.
+¹ Cho người giữ nhạc Cô-rê, con trai của Gia-cốp, một bài ca suy tư. ² Hỡi các dân, hãy vỗ tay; Hãy lấy tiếng thắng trận mà reo mừng cho Đức Chúa Trời. ³ Vì Đức Giê-hô-va Chí cao thật đáng kinh; Ngài là Vua lớn trên cả trái đất. ⁴ Ngài khiến các dân suy phục chúng tôi, Và là các nước phục dưới chân chúng tôi. ⁵ Ngài chọn cơ nghiệp cho chúng tôi, Là sự vinh hiển của Gia-cốp mà Ngài yêu mến. ⁶ Đức Chúa Trời ngự lên có tiếng reo mừng, Đức Giê-hô-va thăng lên có tiếng kèn thổi. ⁷ Hãy hát ngợi khen Đức Chúa Trời, khá hát đi; Hãy hát ngợi khen Vua chúng tôi, khá hát đi; ⁸ Vì Đức Chúa Trời là Vua của cả trái đất; Hãy hát ngợi khen cách thông hiểu. ⁹ Đức Chúa Trời cai trị các nước, Đức Chúa Trời ngự ngôi thánh Ngài. ¹⁰ Vua các dân đều nhóm nhau lại Đặng làm dân Đức Chúa Trời của Aùp-ra-ham; Vì các khiên của đất đều thuộc về Đức Chúa Trời; Ngài được tôn chí cao.
 
 ---
 
 Notes
-- v. 8: "Selah" được giữ nguyên như trong nguyên bản, không giải thích thành từ tiếng Việt vì đây là một dấu hiệu nhạc lý hoặc nghi lễ thường thấy trong các bài thánh vịnh.
+- vv. 1: not in the Vietnamese Bible of 1923/1934 (Kinh Thánh); this project's translation

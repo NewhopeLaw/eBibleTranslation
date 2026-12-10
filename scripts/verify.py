@@ -62,6 +62,8 @@ SCRIPTS = {"th": (r"฀-๿", "Thai"), "ja": (HAN + KANA, "Japanese"), "ja-easy"
            "zh": (HAN, "Han"), "yue": (HAN, "Han"), "nan": (HAN, "Han"), "hak": (HAN, "Han"),
            "ksw": (MYANMAR, "Myanmar"), "my": (MYANMAR, "Myanmar"), "shn": (MYANMAR, "Myanmar"),
            "lo": (r"຀-໿", "Lao"), "km": (r"ក-៿", "Khmer")}
+# Our own translation kept beside a published Bible is in its language's script.
+SCRIPTS.update({c: SCRIPTS[t["of"]] for c, t in TARGETS.items() if t.get("of") in SCRIPTS})
 OTHERS = r"฀-๿" + HAN + KANA + HANGUL + MYANMAR + r"Ѐ-ӿ؀-ۿऀ-ॿ"
 LATIN_WORD = re.compile(r"\b[A-Za-z]{4,}\b")
 CAP_TOKEN = re.compile(r"\b[A-ZÁÉÍÓÚÑ][a-záéíóúñ]{2,}\b")
@@ -147,6 +149,7 @@ WORDS = re.compile(r"[^\W\d_]{4,}", re.UNICODE)
 # signs and tone marks that \w does not count as letters, so a word comes apart
 # at every one of them and Burmese, Karen and Shan had no words to compare.
 UNSPACED = {"zh", "yue", "nan", "hak", "ja", "ja-easy", "th", "my", "ksw", "shn"}
+UNSPACED |= {c for c, t in TARGETS.items() if t.get("of") in UNSPACED}
 _refs = {}
 
 

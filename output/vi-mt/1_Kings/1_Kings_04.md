@@ -1,0 +1,10 @@
+# 1 Kings 4
+
+¹ Sa-lô-môn làm vua trị vì cả Y-sơ-ra-ên. ² Các quan chức dưới quyền vua gồm: A-za-ri, con trai Sa-đốc, thầy tế lễ; ³ Ê-li-hốp và A-хи-hi, con trai Si-xa, các thư ký; Y-hô-sa-phát, con trai A-хи-lu-đ, người ghi chép sự việc; ⁴ Bê-na-đa, con trai Giê-hô-ya-đê, chỉ huy quân đội; Sa-đốc và A-by-ta, các thầy tế lễ; ⁵ A-xa-ri, con trai Na-than, chỉ huy các quan chức; và Za-vu-đ, con trai Na-than, là bạn thân của vua; ⁶ A-хи-sa, quản lý cung đình; và A-đô-ni-ram, con trai A-vê-đa, quản lý các khoản thuế; ⁷ Sa-lô-môn có mười hai quan chức đứng đầu cả Y-sơ-ra-ên, mỗi người cung ứng thực phẩm và nhu yếu phẩm cho vua và cho cung đình, mỗi tháng mỗi người có trách nhiệm cung ứng. ⁸ Các tên của họ như sau: Ben-cu-r ở núi Ê-ph-ra-im; ⁹ Ben-đê-kê ở Ma-ghết, Sa-ên và Bết-xam, Ê-lôn, Bết-ha-nan; ¹⁰ Ben-hết-đê ở Ba-rơ-bốt, Si-cốt, và cả xứ Xe-phê; ¹¹ Ben-Áp-đa-na-đav, ở Náp-ta-li và Đan, người lấy con gái Sa-lô-môn là Ta-phát-ba làm vợ; ¹² Ba-ê-na, con trai A-хи-lu-đ, ở Ta-ên và Mê-ghi-đô, và cả xứ Xa-an, gần Sa-át-na, dưới Y-ta-rê-ên, từ Bết-xan đến A-vên-Mốt-lan, đến Ma-ên-gi-ma; ¹³ Ben-Ge-vê ở Ba-mốt-Gi-đê, người có lãnh địa Xa-mốt-Ya-ir, con trai Mê-na-sê, ở xứ Gi-đê, và lãnh địa A-rơ-gốt, ở Ba-san, gồm sáu mươi thành lớn có tường thành và cọc nhôm; ¹⁴ A-хи-na-đav, con trai Ê-đô, ở Ma-ha-na-im; ¹⁵ A-хи-ma-ết ở Nép-ta-li, người lấy con gái Sa-lô-môn là Ba-xemát làm vợ; ¹⁶ Ba-ê-na, con trai Hu-sai, ở A-se và Bê-ao-th; ¹⁷ Y-hô-sa-phát, con trai Pha-ru-ên, ở Y-sa-ca; ¹⁸ Si-mê, con trai Ê-la, ở Bên-gia-min; ¹⁹ Gê-vê, con trai Ú-ri, ở xứ Gi-đê, là xứ của Si-hôn, vua A-mô-rít, và của Êc, vua Ba-san, một quan chức trong vùng lãnh địa; ²⁰ Y-hu-đa và Y-sơ-ra-ên đông đúc như cát trên biển, ăn no, uống sảng, vui vẻ.
+
+---
+
+Notes
+- v. 11: "Ta-phát-ba" (תַּפְתְּחַ) có thể là "Ta-phát" hoặc "Ta-phát-ba", nhưng tên này theo truyền thống được dịch là "Ta-phát-ba".
+- v. 11: "Ben-Áp-đa-na-đav" là cách đọc của "בֶּן־אֲבִֽינָדָב", được dịch thành "Ben-Áp-đa-na-đav" theo tên riêng.
+- v. 19: "Gê-vê, con trai Ú-ri" dịch "גֶּבֶר בֶּן־אֻרִי", có thể hiểu là "người canh giữ", nhưng ở đây dịch theo tên riêng "Gê-vê".

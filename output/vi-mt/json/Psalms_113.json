@@ -1,0 +1,19 @@
+{
+ "book": "Psalms",
+ "chapter": 113,
+ "lang": "vi",
+ "verses": {
+  "1": "Hãy ca ngợi CHÚA! Hỡi những kẻ tôi tớ của CHÚA, hãy ca ngợi danh CHÚA.\n",
+  "2": "Danh CHÚA xin được chúc phước, từ nay cho đến muôn đời.\n",
+  "3": "Từ nơi mặt trời mọc đến nơi nó lặn, danh CHÚA được ngợi khen.\n",
+  "4": "CHÚA cao cả hơn hết thảy các dân tộc, vinh quang Ngài vượt trên trời cao.\n",
+  "5": "Ai như CHÚA, là Đức Chúa Trời chúng ta, Ngài ngự cao cả,\n",
+  "6": "lại nhìn xuống từ trời cao, để ngó xem trên trời dưới đất.\n",
+  "7": "Ngài dựng nên kẻ nghèo khó từ bụi bùn, Ngài nâng người yếu hèn lên khỏi phân bẩn,\n",
+  "8": "để họ được ngồi chung với các người quyền quý, chung với các lãnh tụ của dân Ngài.\n",
+  "9": "Ngài lập cho người không con trong nhà, trở nên mẹ vui tươi của những đứa con, hãy ca ngợi CHÚA!\n"
+ },
+ "notes": "Notes\n- v. 5: \"Mai-cơ\" dịch là \"người tôi tớ\" theo nghĩa phổ biến trong tiếng Việt, dù \"eved\" (עבד) có thể hiểu rộng hơn như \"kẻ phục vụ\". Chọn dùng \"kẻ tôi tớ\" để giữ tính tôn kính và phù hợp với bối cảnh tôn giáo.\n- v. 9: \"στεῖραν\" trong Septuagint là \"người không con\", bản dịch tiếng Việt chọn \"người không con trong nhà\" để rõ nghĩa hơn.",
+ "raw": "[1] Hãy ca ngợi CHÚA! Hỡi những kẻ tôi tớ của CHÚA, hãy ca ngợi danh CHÚA.\n\n[2] Danh CHÚA xin được chúc phước, từ nay cho đến muôn đời.\n\n[3] Từ nơi mặt trời mọc đến nơi nó lặn, danh CHÚA được ngợi khen.\n\n[4] CHÚA cao cả hơn hết thảy các dân tộc, vinh quang Ngài vượt trên trời cao.\n\n[5] Ai như CHÚA, là Đức Chúa Trời chúng ta, Ngài ngự cao cả,\n\n[6] lại nhìn xuống từ trời cao, để ngó xem trên trời dưới đất.\n\n[7] Ngài dựng nên kẻ nghèo khó từ bụi bùn, Ngài nâng người yếu hèn lên khỏi phân bẩn,\n\n[8] để họ được ngồi chung với các người quyền quý, chung với các lãnh tụ của dân Ngài.\n\n[9] Ngài lập cho người không con trong nhà, trở nên mẹ vui tươi của những đứa con, hãy ca ngợi CHÚA!\n\n---\nNotes\n- v. 5: \"Mai-cơ\" dịch là \"người tôi tớ\" theo nghĩa phổ biến trong tiếng Việt, dù \"eved\" (עבד) có thể hiểu rộng hơn như \"kẻ phục vụ\". Chọn dùng \"kẻ tôi tớ\" để giữ tính tôn kính và phù hợp với bối cảnh tôn giáo.\n- v. 9: \"στεῖραν\" trong Septuagint là \"người không con\", bản dịch tiếng Việt chọn \"người không con trong nhà\" để rõ nghĩa hơn.",
+ "engine": "qwen3:32b"
+}

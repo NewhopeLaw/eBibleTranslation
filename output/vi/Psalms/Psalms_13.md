@@ -1,10 +1,8 @@
 # Psalms 13
 
-¹ Cho người giữ binh. Thơ của Đa-vít. ² CHÚA ơi, Ngài sẽ quên con mãi mãi sao? Ngài sẽ giấu mặt khỏi con mãi mãi sao? ³ Con sẽ phải suy tư, lo buồn trong lòng suốt bao lâu? Bao lâu nữa kẻ thù của con cứ cao ngạo hơn con? ⁴ CHÚA ơi, xin Ngài nhìn đến con và nghe lời con kêu cầu. Xin Ngài soi sáng đôi mắt con, kẻo con chìm vào cõi chết. ⁵ Kẻ thù của con đừng nói rằng: “Nó đã bị đánh bại rồi!” Những kẻ bức bách con đừng vui mừng khi con bị ngã. ⁶ Nhưng chính con sẽ luôn tin cậy vào tình yêu thành tín của Ngài; lòng con sẽ vui mừng vì ơn cứu rỗi của Ngài. Con sẽ hát ca với CHÚA, vì Ngài đã ban ân huệ lớn lao cho con.
+¹ Cho người giữ binh. Thơ của Đa-vít. ² Đức Giê-hô-va ôi! Ngài sẽ hằng quên tôi cho đến chừng nào? Ngài ẩn mặt cùng tôi cho đến bao giờ? ³ Tôi phải lo lắng nơi linh hồn tôi, Hằng ngày buồn thảm nơi lòng tôi cho đến bao giờ? Kẻ thù nghịch tôi sẽ trổi hơn tôi cho đến chừng nào? ⁴ Hỡi Giê-hô-va, Đức Chúa Trời tôi, xin hãy xem xét, nhậm lời tôi, Và làm cho mắt tôi được sáng, Kẻo tôi phải ngủ chết chăng. ⁵ Kẻ thù nghịch nói rằng: Ta đã thắng hơn nó, Và kẻ cừu địch mừng rỡ khi tôi xiêu tó. ⁶ Nhưng tôi đã tin cậy nơi sự nhân từ Chúa; Lòng tôi khoái lạc về sự cứu rỗi của Chúa. Tôi sẽ hát ngợi khen Đức Giê-hô-va, vì Ngài đã làm ơn cho tôi.
 
 ---
 
-Notes  
-- v. 2: "níth-chách" (נֶצַח) được dịch là "mãi mãi" theo ý nghĩa thường gặp trong thơ ca thánh vịnh.  
-- v. 4: "phận-ai-xanh" (פֶּן־אִישַׁן) dịch theo nghĩa đen là "kẻo tôi ngủ", nhưng trong văn cảnh có nghĩa là "chìm vào cõi chết".  
-- v. 6: "gâm-ai-lơ" (גָּמַל) dịch là "ban ân huệ lớn lao", phù hợp với ngữ cảnh bày tỏ lòng biết ơn.
+Notes
+- vv. 1: not in the Vietnamese Bible of 1923/1934 (Kinh Thánh); this project's translation

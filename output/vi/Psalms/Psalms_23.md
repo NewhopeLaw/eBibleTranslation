@@ -1,11 +1,3 @@
 # Psalms 23
 
-¹ Đàn cho Đa-vít. CHÚA là mục tử chăn dắt con, con chẳng thiếu thốn gì. ² Ngài khiến con nghỉ ngơi trong đồng cỏ xanh, Ngài dẫn con đến suối nước trong mát. ³ Ngài phục hồi linh hồn con, Ngài dẫn con đi theo con đường công chính vì danh Ngài. ⁴ Dù con đi qua thung lũng tối tăm, con chẳng sợ gì vì Ngài ở cùng con; gậy và gậy gộc Ngài an ủi con. ⁵ Ngài dọn bàn trước mặt con, giữa những kẻ ghẻ lạnh con; Ngài xức dầu đầu con, chén con đầy tràn. ⁶ Sự tốt lành và lòng thành tín sẽ theo con suốt đời, và con sẽ ở lại trong nhà CHÚA đến muôn đời.
-
----
-
-Notes
-- v. 1: "מִזְמוֹר לְדָוִד" được dịch theo nghĩa tự nhiên là "Đàn cho Đa-vít", không thêm từ "bài ca" như một số bản dịch.
-- v. 3: "מַעְגְּלֵי־צֶדֶק" có nghĩa là "con đường công chính", được giữ nguyên theo nghĩa đen nhưng vẫn phù hợp với văn mạch.
-- v. 5: "דִּשַּׁנְתָּ בַשֶּׁמֶן" có thể hiểu là "xức dầu", được chọn để giữ hình ảnh biểu tượng trong lời ca.
-- v. 6: "לְאֹרֶךְ יָמִֽים" dịch là "đến muôn đời" để phù hợp với cách diễn đạt phổ biến của hình ảnh "muôn đời" trong tiếng Việt.
+¹ Đức Giê-hô-va là Đấng chăn giữ tôi: tôi sẽ chẳng thiếu thốn gì. ² Ngài khiến tôi an nghỉ nơi đồng cỏ xanh tươi, Dẫn tôi đến mé nước bình tịnh. ³ Ngài bổ lại linh hồn tôi, Dẫn tôi vào các lối công bình, vì cớ danh Ngài. ⁴ Dầu khi tôi đi trong trũng bóng chết, Tôi sẽ chẳng sợ tai họa nào; vì Chúa ở cùng tôi; Cây trượng và cây gậy của Chúa an ủi tôi. ⁵ Chúa dọn bàn cho tôi Trước mặt kẻ thù nghịch tôi; Chúa xức dầu cho đầu tôi, Chén tôi đầy tràn. ⁶ Quả thật, trọn đời tôi Phước hạnh và sự thương xót sẽ theo tôi; Tôi sẽ ở trong nhà Đức Giê-hô-va Cho đến lâu dài.

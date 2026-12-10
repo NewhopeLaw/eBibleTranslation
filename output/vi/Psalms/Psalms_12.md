@@ -1,9 +1,8 @@
 # Psalms 12
 
-¹ Cho người giữ binh, theo điệu nhạc thứ tám. Thơ của Đa-vít. ² Hỡi CHÚA, xin cứu giúp, vì người công chính đã hết sạch, vì sự trung thực đã biến mất khỏi con người. ³ Họ nói dối với nhau, mỗi người đều nói lời dối trá từ lòng mình, họ gian dối trong lòng và gian dối khi nói. ⁴ CHÚA ơi, xin cất đi mọi lời dối trá, xin diệt lời nói kiêu ngạo. ⁵ Những kẻ nói rằng: “Chúng ta sẽ lớn tiếng, chúng ta sẽ nói những điều lớn lao; ai có thể làm chủ chúng ta?” ⁶ Từ nỗi khổ của kẻ nghèo và tiếng kêu của những người nghèo túng, nay CHÚA sẽ đứng dậy, Ngài phán: “Ta sẽ đặt mình trong sự cứu rỗi, ta sẽ đến gần họ.” ⁷ Lời của CHÚA là lời trong sạch, như bạc đã được luyện trong lò, được tinh luyện bảy lần trên đất. ⁸ Hỡi CHÚA, xin Ngài gìn giữ chúng con, xin bảo vệ chúng con khỏi thế hệ này cho đến muôn đời. ⁹ Kẻ ác vây quanh, lòng người đã tham lam, lòng người đã trống rỗng như không.
+¹ Cho người giữ binh, theo điệu nhạc thứ tám. Thơ của Đa-vít. ² Đức Giê-hô-va ôi! xin cứu chúng tôi, vì người nhân đức không còn nữa, Và kẻ thành tín đã mất khỏi giữa con loài người. ³ Chúng đều dùng lời dối trá mà nói lẫn nhau, Lấy môi dua nịnh và hai lòng, Mà trò chuyện nhau. ⁴ Đức Giê-hô-va sẽ diệt hết thảy các môi dua nịnh, Và lưỡi hay nói cách kiêu ngạo; ⁵ Tức là kẻ nói rằng: Nhờ lưỡi mình chúng ta sẽ được thắng; Môi chúng ta thuộc về chúng ta: Ai là Chúa của chúng ta? ⁶ Nhân vì người khốn cùng bị hà hiếp, và kẻ thiếu thốn rên siếc, Đức Giê-hô-va phán: Bây giờ ta sẽ chỗi dậy, Đặt người tại nơi yên ổn, là nơi người mong muốn. ⁷ Các lời Đức Giê-hô-va là lời trong sạch, Dường như bạc đã thét trong nồi dót bằng gốm, Luyện đến bảy lần. ⁸ Hỡi Đức Giê-hô-va, Ngài sẽ gìn giữ các người khốn cùng, Hằng bảo tồn họ cho khỏi dòng dõi nầy. ⁹ Khi sự hèn mạt được đem cao lên giữa loài người, Thì kẻ ác đi dạo quanh tứ phía.
 
 ---
 
 Notes
-- v. 1: "theo điệu nhạc thứ tám" là dịch từ "עַל־הַשְּׁמִינִית", là tên một điệu nhạc trong truyền thống Do Thái.
-- v. 8: "cho đến muôn đời" dịch từ "לְעוֹלָֽם", có thể hiểu là vĩnh viễn, đời đời.
+- vv. 1: not in the Vietnamese Bible of 1923/1934 (Kinh Thánh); this project's translation

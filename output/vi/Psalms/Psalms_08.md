@@ -1,10 +1,8 @@
 # Psalms 8
 
-¹ Ca-tụng cho người chỉ huy, theo điệu nhạc đàn dây. Ca-tụng của Đa-vít. ² CHÚA là chủ chúng con, danh Ngài thật hùng vĩ trên khắp đất, vì vinh quang Ngài cao hơn trời. ³ Từ miệng trẻ con và trẻ bú mẹ, Ngài đã định ra sức mạnh để dẹp tan kẻ thù và trả mối thù. ⁴ Khi con ngắm nhìn trời cao, là công trình ngón tay Ngài, mặt trăng và các vì sao mà Ngài đã dựng nên, ⁵ con tự hỏi: "Con người là gì mà Ngài nhớ đến, và con trai loài người là gì mà Ngài chăm sóc?" ⁶ Ngài đã làm cho con người thấp hơn một chút so với các thiên thần, và trao cho con vinh quang và thể diện. ⁷ Ngài đặt con trên công việc tay Ngài làm; toàn thể tạo vật Ngài đã đặt dưới chân con. ⁸ Bao gồm bò, dê, và mọi loài súc vật đồng bằng, ⁹ chim trời, cá biển, và những sinh vật qua lại trên các đường biển. ¹⁰ CHÚA là chủ chúng con, danh Ngài thật hùng vĩ trên khắp đất.
+¹ Ca-tụng cho người chỉ huy, theo điệu nhạc đàn dây. Ca-tụng của Đa-vít. ² Hỡi Đức Giê-hô-va là Chúa chúng tôi, Danh Chúa được sang cả trên khắp trái đất biết bao; Sự oai nghi Chúa hiện ra trên các từng trời! ³ Nhân vì các cừu địch Chúa, Chúa do miệng trẻ thơ và những con đang bú, Mà lập nên năng lực Ngài, Đặng làm cho người thù nghịch và kẻ báo thù phải nín lặng. ⁴ Khi tôi nhìn xem các từng trời là công việc của ngón tay Chúa, Mặt trăng và các ngôi sao mà Chúa đã đặt, ⁵ Loài người là gì, mà Chúa nhớ đến? Con loài người là chi, mà Chúa thăm viếng nó? ⁶ Chúa làm người kém Đức Chúa Trời một chút, Đội cho người sự vinh hiển và sang trọng. ⁷ Chúa ban cho người quyền cai trị công việc tay Chúa làm, Khiến muôn vật phục dưới chân người: ⁸ Cả loài chiên, loài bò, Đến đỗi các thú rừng, ⁹ Chim trời và cá biển, Cùng phàm vật gì lội đi các lối biển. ¹⁰ Hỡi Đức Giê-hô-va là Chúa chúng tôi, Danh Chúa được sang cả trên khắp trái đất biết bao!
 
 ---
 
 Notes
-- v. 3: Cụm "mip'i ol'lim ve-yonkim" được hiểu là "từ miệng trẻ con và trẻ bú mẹ" theo nghĩa đen. Có thể có ý ẩn dụ về lời khen ngợi giản dị nhưng mạnh mẽ từ những người nhỏ bé.
-- v. 6: "Machat me'et me'elohim" có thể hiểu là "thấp hơn một chút so với các thiên thần". Một số bản dịch khác dịch là "thấp hơn thiên thần", nhưng cách dịch "thiên thần" phù hợp hơn với văn mạch và truyền thống dịch thuật Việt Nam.
-- v. 7: "Kol shatha tachat reglav" được hiểu là "toàn thể tạo vật Ngài đã đặt dưới chân con" để giữ trôi chảy và rõ nghĩa trong tiếng Việt.
+- vv. 1: not in the Vietnamese Bible of 1923/1934 (Kinh Thánh); this project's translation

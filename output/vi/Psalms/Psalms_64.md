@@ -1,10 +1,8 @@
 # Psalms 64
 
-¹ Bài ca của Đa-vít. ² Đức Chúa Trời ơi, xin nghe tiếng cầu khẩn của con. Khi con kêu cầu đến Ngài, xin cứu mạng con khỏi kẻ thù. ³ Xin Ngài che dấu con khỏi mưu kế của người gian ác, khỏi bão giông do tay kẻ làm điều dữ gây ra. ⁴ Họ đã dũa lưỡi như gươm, bắn những mũi tên đắng cay từ miệng mình. ⁵ Họ âm mưu bắn người ngay thẳng bất ngờ, không hề sợ sệt. ⁶ Họ tự an ủi nhau về điều ác, bàn tính ẩn giấu bẫy phục. Họ nói: "Ai sẽ thấy chúng ta?" ⁷ Họ tìm kiếm điều gian dối, âm thầm dò xét kỹ lưỡng. Có người đến, lòng sâu thẳm như vực. ⁸ Nhưng Đức Chúa Trời đã giương cao mũi tên, những nhát đánh của họ trở thành ngớ ngẩn. ⁹ Họ bị chính lưỡi mình phản bội. Ai thấy họ cũng đều kinh ngạc. ¹⁰ Mọi người đều kinh sợ, và thuật lại việc Đức Chúa Trời đã làm, họ hiểu rõ những điều Ngài đã làm. ¹¹ Người công chính sẽ vui mừng nhờ CHÚA, người ngay thẳng sẽ nương tựa nơi Ngài. Mọi người lòng ngay thẳng sẽ hớn hở reo vui.
+¹ Bài ca của Đa-vít. ² Hỡi Đức Chúa Trời, xin hãy nghe tiếng than thở tôi, Gìn giữ mạng sống tôi khỏi sợ kẻ thù nghịch. ³ Xin Chúa giấu tôi khỏi mưu nhiệm của kẻ dữ, Khỏi lũ ồn ào của những kẻ làm ác. ⁴ Chúng nó đã mài lưỡi mình như thanh gươm. Nhắm mũi tên mình, tức là lời cay đắng, ⁵ Đặng từ nơi kín giấu bắn vào kẻ trọn vẹn; Thình lình chúng nó bắn đại trên người, chẳng sợ gì. ⁶ Chúng nó tự vững lòng bền chí trong mưu ác, Bàn tính nhau để gài bẫy kín giấu, Mà rằng: Ai sẽ thấy được? ⁷ Chúng nó toan những điều ác; chúng nó nói rằng: Chúng tôi đã làm xong; mưu đã sắp sẵn. Tư tưởng bề trong và lòng của mỗi người thật là sâu sắc. ⁸ Nhưng Đức Chúa Trời sẽ bắn chúng nó: Thình lình chúng nó bị tên thương tích. ⁹ Như vậy chúng nó sẽ vấp ngã, lưỡi chúng nó nghịch lại chúng nó; Hết thảy ai thấy đến đều sẽ lắc đầu. ¹⁰ Cả loài người đều sẽ sợ; Họ sẽ rao truyền công việc của Đức Chúa Trời, Và hiểu biết điều Ngài đã làm. ¹¹ Người công bình sẽ vui vẻ nơi Đức Giê-hô-va, và nương náu mình nơi Ngài, còn những kẻ có lòng ngay thẳng đều sẽ khoe mình.
 
 ---
 
 Notes
-- v. 1: "לַמְנַצֵּחַ" được dịch là "Bài ca của Đa-vít" theo nghĩa "cho trưởng nhạc" – nhưng vì thiếu ngữ cảnh cụ thể, dịch theo hướng dễ hiểu là "Bài ca của Đa-vít".
-- v. 4: "לְשׁוֹנָם דָּרְכוּ חִצָּם דָּבָר מָֽר" – "lưỡi họ đã bắn mũi tên đắng cay", dịch theo cách tự nhiên trong tiếng Việt, không theo trật tự từ tiếng Hê-bơ-rơ.
-- v. 7: "יַֽחְפְּשׂוּ־עוֹלֹת תַּמְנוּ חֵפֶשׂ" – "họ tìm kiếm điều gian dối, âm thầm dò xét kỹ lưỡng", dịch theo nghĩa, không theo cấu trúc câu Hê-bơ-rơ.
+- vv. 1: not in the Vietnamese Bible of 1923/1934 (Kinh Thánh); this project's translation

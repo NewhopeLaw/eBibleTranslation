@@ -1,9 +1,8 @@
 # Psalms 67
 
-¹ Bài ca đàn trưởng. Thánh ca. ² Đức Chúa Trời ơi, xin thương xót và chúc phước cho chúng con, xin tỏa ánh vinh quang Ngài trên chúng con, SELAH. ³ Để các dân biết đường lối Ngài, khắp các nước biết sự cứu rỗi Ngài. ⁴ Các dân tộc sẽ cảm tạ Ngài, hỡi Đức Chúa Trời, các dân tộc sẽ cảm tạ Ngài hết thảy. ⁵ Các nước hãy vui vẻ và hớn hở, vì Ngài xét đoán các dân công minh, và dẫn dắt các nước nơi đất này, SELAH. ⁶ Các dân tộc sẽ cảm tạ Ngài, hỡi Đức Chúa Trời, các dân tộc sẽ cảm tạ Ngài hết thảy. ⁷ Đất đã trao trái của nó; xin Đức Chúa Trời chúng con chúc phước cho chúng con, ⁸ xin Đức Chúa Trời chúc phước cho chúng con, và mọi cõi trái đất hãy kính sợ Ngài.
+¹ Bài ca đàn trưởng. Thánh ca. ² Nguyện Đức Chúa Trời thương xót chúng tôi, và ban phước cho chúng tôi, Soi sáng mặt Ngài trên chúng tôi. ³ Để đường lối Chúa được biết trên đất, Và sự cứu rỗi của Chúa được biết giữa các nước. ⁴ Hỡi Đức Chúa Trời, nguyện các dân ngợi khen Chúa! Nguyện muôn dân ca tụng Chúa! ⁵ Các nước khá vui vẻ và hát mừng rỡ; Vì Chúa sẽ dùng sự ngay thẳng mà đoán xét các dân, Và cai trị các nước trên đất. ⁶ Hỡi Đức Chúa Trời, nguyện các dân ngợi khen Chúa! Nguyện muôn dân ca tụng Ngài! ⁷ Đất đã sanh hoa lợi nó, Đức Chúa Trời là Đức Chúa Trời chúng tôi, sẽ ban phước cho chúng tôi. ⁸ Đức Chúa Trời sẽ ban phước cho chúng tôi, Và các đầu cùng đất đều sẽ kính sợ Ngài.
 
 ---
 
 Notes
-- v. 2: "σελα" (SELAH) được giữ nguyên như một dấu hiệu Thánh Vịnh, thường dùng để chỉ điểm dừng trong ca hát hoặc suy niệm.
-- v. 5: "mishor" có thể hiểu là "công minh" hoặc "thẳng ngay", dịch theo nghĩa "công minh" vì phù hợp với bối cảnh xét đoán của Đức Chúa Trời.
+- vv. 1: not in the Vietnamese Bible of 1923/1934 (Kinh Thánh); this project's translation

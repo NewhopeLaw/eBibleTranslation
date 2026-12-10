@@ -1,9 +1,8 @@
 # Psalms 87
 
-¹ Bài ca của con trai Kô-rết: Đây là bài ca, nền tảng của nó được đặt trên những ngọn núi thánh. ² CHÚA yêu dấu các cổng thành Si-ôn hơn hết thảy các lều trại của Gia-cốp. ³ Những điều cao cả đã được nói về ngươi, hỡi thành của Đức Chúa Trời. Selah. ⁴ Tôi sẽ ghi nhớ Ra-háp và Ba-by-lôn cho những người biết tôi; xem nè, dân Phếc-li, Ty-rơ và Ê-thi-ô-bi đều sinh ra ở đó. ⁵ Và người ta sẽ nói về Si-ôn: “Người này và người kia được sinh ra trong đó, và chính Đấng Cao Cả đã đặt nền móng cho thành.” ⁶ CHÚA sẽ ghi chép các dân tộc, rằng: “Người này và người kia sinh ra ở đó.” Selah. ⁷ Các người hát ca vui vẻ như những dòng suối trong ngươi.
+¹ Bài ca của con trai Kô-rết: Đây là bài ca, nền tảng của nó được đặt trên những ngọn núi thánh. ² Đức Giê-hô-va chuộng các cửa Si-ôn Hơn những nơi ở của Gia-cốp. ³ ù thành của Đức Chúa Trời, Đã được nói những sự vinh hiển về ngươi. ⁴ Ta sẽ nói đến Ra-háp và Ba-by-lôn, là những người trong bọn quen biết ta; Kìa là Phi-li-tin, và Ty-rơ, với Ê-thi-ô-bi: Kẻ nầy đã sanh ra tại Si-ôn. ⁵ Phải, người ta sẽ nói về Si-ôn rằng: Kẻ nầy và kẻ kia đã sanh ra tại đó; Chính Đấng Chí cao sẽ vững lập Si-ôn. ⁶ Khi Đức Giê-hô-va biên các dân vào sổ, thì Ngài sẽ kể rằng: Kẻ nầy đã sanh tại Si-ôn. ⁷ Những kẻ hát xướng và những kẻ nhảy múa sẽ nói rằng: Các suối tôi đều ở trong Ngươi.
 
 ---
 
-Notes  
-- v. 4: “dân Phếc-li” là bản dịch tự do cho “פלשׁת” (Pleshet), tương đương với “dân Phếc-li” trong văn cảnh này.  
-- v. 6: “Người này và người kia sinh ra ở đó” là cách dịch tự nhiên hóa cho “זה ילד-שם”, giữ ý nghĩa nhưng điều chỉnh trật tự câu để phù hợp tiếng Việt.
+Notes
+- vv. 1: not in the Vietnamese Bible of 1923/1934 (Kinh Thánh); this project's translation

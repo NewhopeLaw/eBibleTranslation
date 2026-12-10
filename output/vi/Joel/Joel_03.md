@@ -1,8 +1,3 @@
 # Joel 3
 
-¹ Sau những ngày ấy, Ta sẽ đổ Thần Ta ra trên mọi người phàm, và con trai, con gái của các ngươi sẽ được truyền cảm hứng, các cụ già sẽ mơ mộng, và những chàng trai trẻ sẽ thấy những khải tượng. ² Trong những ngày ấy, Ta cũng sẽ đổ Thần Ta ra trên đầy tớ và đầy tớ gái của các ngươi. ³ Ta sẽ làm ra những điềm lạ trên trời và dưới đất: máu, lửa và khói mù. ⁴ Mặt trời sẽ trở nên tối tăm, và mặt trăng sẽ đổi thành máu, trước khi ngày của CHÚA, ngày lớn lao và đáng sợ, đến. ⁵ Và tất cả ai kêu cầu danh CHÚA sẽ được cứu thoát; bởi vì trên núi Si-ôn và ở Giê-ru-sa-lem sẽ có sự cứu rỗi, như CHÚA đã phán. Đó là nơi những người được chọn của CHÚA sẽ trú ẩn.
-
----
-
-Notes
-- v. 1-4: Các hiện tượng thiên nhiên như "máu, lửa và khói mù" được dịch theo nghĩa đen như trong văn bản Hebrew, không theo cách diễn giải biểu tượng thông thường.
+¹ Sau đó, ta sẽ đổ Thần ta trên cả loài xác thịt; con trai và con gái các ngươi sẽ nói tiên tri; những người già cả các ngươi sẽ thấy chiêm bao, những kẻ trai trẻ các ngươi sẽ xem sự hiện thấy. ² Trong những ngày đó, dầu những đầy tớ trai và đầy tớ gái, ta cũng đổ Thần ta lên. ³ Ta sẽ tỏ những sự lạ ra trong các từng trời và trên đất: tức là máu lửa, và những trụ khói. ⁴ Mặt trời sẽ đổi ra tối tăm, mặt trăng ra máu, trước khi ngày lớn và kinh khiếp của Đức Giê-hô-va chưa đến. ⁵ Bấy giờ ai cầu khẩn danh Đức Giê-hô-va thì sẽ được cứu; vì theo lời Đức Giê-hô-va, thì ở trên núi Si-ôn và trong Giê-ru-sa-lem, sẽ có những người trốn khỏi, và trong những người còn sống sót, sẽ có kẻ mà Đức Giê-hô-va kêu gọi.

@@ -616,10 +616,11 @@ p.ov { margin:0 0 .6em; }
 .cmp .row .txt { white-space:pre-wrap; }
 /* Each script keeps the leading it needs, but as a multiple of the reader's
    chosen line spacing rather than a fixed number, or the spacing control would
-   do nothing at all in Chinese, Thai, Korean or Burmese. */
-[lang="zh"], [lang="ja"] { font-family:Georgia, "Noto Serif CJK SC", "Noto Serif CJK JP", "Source Han Serif", "Yu Mincho", "MS Mincho", "SimSun", "Songti SC", serif; line-height:calc(var(--lh) * 1.134); }
-[lang="th"] { font-family:"Noto Serif Thai", "Leelawadee UI", "Tahoma", sans-serif; line-height:calc(var(--lh) * 1.163); }
-[lang="my"], [lang="ksw"], [lang="shn"] { font-family:"Noto Serif Myanmar", "Noto Sans Myanmar", "Padauk", "Myanmar Text", "Pyidaungsu", sans-serif; line-height:calc(var(--lh) * 1.25); }
+   do nothing at all in Chinese, Thai, Korean or Burmese. |= takes in our own
+   translation kept beside a published Bible (th-mt), which is the same script. */
+[lang|="zh"], [lang|="ja"] { font-family:Georgia, "Noto Serif CJK SC", "Noto Serif CJK JP", "Source Han Serif", "Yu Mincho", "MS Mincho", "SimSun", "Songti SC", serif; line-height:calc(var(--lh) * 1.134); }
+[lang|="th"] { font-family:"Noto Serif Thai", "Leelawadee UI", "Tahoma", sans-serif; line-height:calc(var(--lh) * 1.163); }
+[lang|="my"], [lang="ksw"], [lang="shn"] { font-family:"Noto Serif Myanmar", "Noto Sans Myanmar", "Padauk", "Myanmar Text", "Pyidaungsu", sans-serif; line-height:calc(var(--lh) * 1.25); }
 [lang="yue"], [lang="nan"], [lang="hak"] { font-family:Georgia, "Noto Serif CJK TC", "Source Han Serif TC", "PMingLiU", "Microsoft JhengHei", "Songti TC", serif; line-height:calc(var(--lh) * 1.134); }
 [lang="ja-easy"] { font-family:Georgia, "Noto Serif CJK JP", "Source Han Serif", "Yu Mincho", "MS Mincho", serif; line-height:calc(var(--lh) * 1.337); }
 ruby rt { font-size:.55em; color:var(--muted); letter-spacing:0; }
@@ -4908,6 +4909,11 @@ def ui_table(targets):
         return "{}"
     table = json.loads(UI_FILE.read_text(encoding="utf-8"))
     out = {c: v for c, v in table.items() if not c.startswith("_") and c in targets}
+    # Our own translation kept beside a published Bible (th-mt beside th) is
+    # in the same language, so it has the same interface.
+    for c, t in targets.items():
+        if t.get("of") and t["of"] in table and c not in out:
+            out[c] = table[t["of"]]
     return json.dumps(out, ensure_ascii=False, separators=(",", ":"))
 
 
@@ -5166,7 +5172,9 @@ def main():
                                                      "dir": targets[c].get("dir", "ltr"),
                                                      "engine": main_engine(made.get(c)),
                                                      # a second-hand, machine-only translation says so above its text
-                                                     "caveat": targets[c].get("note", "") if targets[c].get("mt") else "",
+                                                     # and so does our own, kept beside a published Bible (th-mt)
+                                                     "caveat": targets[c].get("note", "") if targets[c].get("mt") and not targets[c].get("published")
+                                                     else f"{targets[c]['note'][0].upper()}{targets[c]['note'][1:]}." if targets[c].get("kept") else "",
                                                      **lang_menu.extra(c)}
                                                  for c in lang_menu.order(targets)}, ensure_ascii=False))
             .replace("__LANGGROUPS__", json.dumps(lang_menu.headings(), ensure_ascii=False))

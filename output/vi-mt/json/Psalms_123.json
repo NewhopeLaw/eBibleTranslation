@@ -1,0 +1,14 @@
+{
+ "book": "Psalms",
+ "chapter": 123,
+ "lang": "vi",
+ "verses": {
+  "1": "Thơ ca dâng lên các bậc đi lên: Mắt tôi dâng lên Ngài, Đấng ngự trên trời cao.\n",
+  "2": "Này, mắt tôi nài xin như đôi mắt đầy tớ nhìn tay chủ, như đôi mắt đầy tớ gái nhìn tay bà chủ vậy. Cũng vậy, mắt chúng tôi hướng về CHÚA, Đức Chúa Trời chúng tôi, cho đến khi Ngài thương xót.\n",
+  "3": "CHÚA ơi, xin thương xót chúng tôi đi! Xin thương xót chúng tôi đi! Vì chúng tôi đã chịu đựng nhục nhã nhiều lắm rồi.\n",
+  "4": "Vâng, tâm linh chúng tôi đã chán ngán nặng nề: sự nhạo báng của những kẻ hùng hục, và sự khinh dể của những kẻ kiêu ngạo.\n"
+ },
+ "notes": "Notes  \n- v. 2: “Chúng tôi” trong tiếng Việt được dùng để dịch “עֵינֵינוּ” (mắt chúng tôi), thể hiện sự thống nhất giữa các nhân vật cầu nguyện.  \n- v. 3: “CHÚA ơi” được dùng để dịch “יְהוָה”, theo quy ước danh YHWH dịch thành “CHÚA” (viết hoa).",
+ "raw": "[1] Thơ ca dâng lên các bậc đi lên: Mắt tôi dâng lên Ngài, Đấng ngự trên trời cao.\n\n[2] Này, mắt tôi nài xin như đôi mắt đầy tớ nhìn tay chủ, như đôi mắt đầy tớ gái nhìn tay bà chủ vậy. Cũng vậy, mắt chúng tôi hướng về CHÚA, Đức Chúa Trời chúng tôi, cho đến khi Ngài thương xót.\n\n[3] CHÚA ơi, xin thương xót chúng tôi đi! Xin thương xót chúng tôi đi! Vì chúng tôi đã chịu đựng nhục nhã nhiều lắm rồi.\n\n[4] Vâng, tâm linh chúng tôi đã chán ngán nặng nề: sự nhạo báng của những kẻ hùng hục, và sự khinh dể của những kẻ kiêu ngạo.\n\n---  \nNotes  \n- v. 2: “Chúng tôi” trong tiếng Việt được dùng để dịch “עֵינֵינוּ” (mắt chúng tôi), thể hiện sự thống nhất giữa các nhân vật cầu nguyện.  \n- v. 3: “CHÚA ơi” được dùng để dịch “יְהוָה”, theo quy ước danh YHWH dịch thành “CHÚA” (viết hoa).",
+ "engine": "qwen3:32b"
+}

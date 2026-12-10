@@ -1,9 +1,3 @@
 # Esther 10
 
-¹ Vua A-suê-ru đặt một khoản thuế lên đất và các hòn đảo trên biển. ² Những sự việc, sức mạnh và vinh quang của vua, cùng với các sự kiện ghi chép về vinh dự dành cho Mạc-đô-chê, người đã được vua tôn vinh — không phải không được chép vào sách các sự kiện của các vua Ma-đi và Phe-rơ-sơ sao? ³ Vì Mạc-đô-chê, người Giu-đa, đã đứng thứ nhì với vua A-suê-ru, được người Giu-đa tôn trọng, và được nhiều anh em mình ưa chuộng, luôn tìm điều tốt cho dân của mình, luôn nói lời bình an cho toàn thể giống nòi mình.
-
----
-
-Notes
-- v. 2: "sách các sự kiện" là cách dịch sát nghĩa của "sefer divre hayyamim", thường được hiểu là "sách các sự việc theo ngày tháng".  
-- v. 3: "điều tốt" và "lời bình an" phản ánh hai khía cạnh của "dorash tov" và "daber shalom", dịch theo nghĩa hành động cụ thể hơn là từ ngữ mang tính trừu tượng.
+¹ Vua A-suê-ru bắt xứ và các cù lao của biển nộp thuế. ² Các công sự về quyền thế và năng lực người, cả sự cao trọng của Mạc-đô-chê, vua thăng chức người lên làm sao, thảy đều có chép vào sách sử ký các vua nước Mê-đi và Phe-rơ-sơ. ³ Vì Mạc-đô-chê, người Giu-đa, làm tể tướng của vua A-suê-ru; trong vòng dân Giu-đa người được tôn trọng, đẹp lòng các anh em mình, tìm việc tốt lành cho dân tộc mình, và nói sự hòa bình cho cả dòng dõi mình.

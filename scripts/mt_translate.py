@@ -163,7 +163,13 @@ def tidy(lang, text):
     space in eight characters; ordinary Burmese spaces only between phrases)
     is closed up and given back a space after each ၊ and ။; any verse loses the
     space NLLB sets before them and before the particles ၌ ၍ ၏, which are
-    written onto the word they follow."""
+    written onto the word they follow.
+
+    Shan from NLLB puts a hyphen after its ။ or ၊ in four verses of ten,
+    something it learnt from the text it was taught on; Shan writes no such
+    mark, and in the reader it reads as a stray dash."""
+    if lang == "shn":
+        return re.sub(r"(?<=[၊။])-", "", text).strip()
     if lang != "my":
         return text
     if text.count(" ") * 8 > len(text):
@@ -665,6 +671,9 @@ def main():
         raise SystemExit(f"{args.lang!r} is not a machine-translation target; TARGETS in scripts/books.py "
                          f"marks those with an \"mt\" code (known: "
                          f"{', '.join(c for c, t in TARGETS.items() if t.get('mt')) or 'none'})")
+    if target.get("kept"):
+        raise SystemExit(f"{target['name']} is kept as it was when a published Bible took its language's place; "
+                         f"nothing writes it further (see TARGETS in scripts/books.py)")
     if target.get("published"):
         raise SystemExit(f"{target['name']} is {target['published']}, set to our verse numbers; "
                          f"a model run here would write over it (see TARGETS in scripts/books.py)")

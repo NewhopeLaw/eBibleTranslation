@@ -1,0 +1,10 @@
+# Amos 8
+
+¹ CHÚA đã cho tôi thấy như sau: Này, một cái bình đựng mùa hè. ² Ngài hỏi: “Ê-mốt, ngươi thấy gì?” Tôi đáp: “Một cái bình đựng mùa hè.” CHÚA phán với tôi: “Mùa hè đã đến cho dân Ta Y-sơ-ra-ên, Ta sẽ không còn để nó qua lại nữa.” ³ Ngày ấy, các nhà hát trong đền sẽ khóc than. CHÚA Tối Cao phán: “Ở khắp nơi có nhiều người gục ngã, Ta sẽ ném sự thinh lặng.” ⁴ Nghe đây, các kẻ nuốt người nghèo vào buổi sáng, và áp bức những kẻ yếu thế trên đất, ⁵ mà nói: “Khi nào Rằm đến, chúng ta sẽ đóng kín cân? Khi nào đến ngày Sabbat, chúng ta sẽ mở kho để làm cân nhỏ, làm đinh cân nặng, và chế tạo cân gian dối? ⁶ Để mua người nghèo bằng tiền bạc, và người hèn mạt bằng đôi dép; và bán gạo bằng cách chặt nhỏ ra?” ⁷ CHÚA thề bằng vinh quang của Gia-cốp: “Ta sẽ không bao giờ quên hết mọi việc họ đã làm.” ⁸ Vì vậy, đất sẽ không lay động, và ai ở trên đất sẽ than khóc; mọi thứ sẽ tràn lên như dòng lũ, và tuôn trào như sông Ai Cập. ⁹ Ngày ấy, CHÚA Tối Cao phán: “Ta sẽ cho mặt trời lặn lúc giữa trưa, và làm tối đất giữa buổi sáng.” ¹⁰ Ta sẽ biến lễ hội của các ngươi thành tang tóc, mọi bài ca của các ngươi thành lời than khóc. Ta sẽ đặt túi vải trên mọi cái thắt lưng, và khăn tang trên mọi cái đầu. Ta sẽ khiến nó giống như tang phục của người thân yêu, và những người theo sau như ngày đau đớn.” ¹¹ Này, những ngày sẽ đến, CHÚA phán, Ta sẽ sai một cơn đói trên đất, nhưng không phải đói lương thực, cũng không phải khát nước, mà là đói nghe lời CHÚA. ¹² Họ sẽ chạy từ biển này qua biển kia, từ phía bắc đến phía đông, tìm kiếm lời CHÚA, nhưng sẽ không tìm được. ¹³ Ngày ấy, các thiếu nữ xinh đẹp và thanh niên sẽ kiệt sức vì khát. ¹⁴ Những kẻ thề theo giao ước của Sa-ma-ri, và nói: “Sống theo thần của ngươi, Đan, và sống theo thần của ngươi, Bê-e-Sê-ba,” sẽ ngã xuống và không bao giờ đứng dậy nữa.
+
+---
+
+Notes
+- v. 1: "cái bình đựng mùa hè" (כְּלוּב קָיִץ) – có thể hiểu như một biểu tượng cho mùa hè hoặc cho sự chín muồi của mùa vụ, dịch theo nghĩa biểu tượng.
+- v. 8: "thành trì" và "dòng lũ" – dịch theo nghĩa ẩn dụ cho sự sụp đổ và biến loạn.
+- v. 10: "túi vải trên mọi cái thắt lưng" – hình ảnh mang tính biểu tượng cho tang lễ.

@@ -1,10 +1,8 @@
 # Psalms 70
 
-¹ Thánh ca của Đa-vít để nhắc nhở. ² Hỡi Đức Chúa Trời, xin đến cứu giúp tôi. Hỡi CHÚA, xin mau đến giúp đỡ tôi. ³ Kẻ săn đuổi mạng tôi sẽ xấu hổ và bẽn lẽn; những người ao ước làm hại tôi sẽ phải lùi bước và bị sỉ nhục. ⁴ Những kẻ luôn nói với tôi rằng “Ha! Ha!” sẽ lập tức bị bẽ mặt và quay lui. ⁵ Hỡi những ai yêu mến Ngài, hãy vui vẻ và mừng rỡ vì Ngài; xin hãy luôn nói rằng: “CHÚA là lớn lao!” với những người yêu sự cứu rỗi của Ngài. ⁶ Còn tôi, tôi là người nghèo khổ và túng thiếu. Hỡi Đức Chúa Trời, xin hãy giúp tôi. Ngài là Đấng cứu giúp và là người giải cứu tôi, hỡi CHÚA, xin đừng chậm trễ.
+¹ Thánh ca của Đa-vít để nhắc nhở. ² Đức Chúa Trời ôi! xin mau mau giải cứu tôi; Đức Giê-hô-va ôi! xin mau mau giúp đỡ tôi. ³ Nguyện những kẻ tìm hại mạng sống tôi. Đều phải bị hổ thẹn và nhuốc nhơ; Nguyện những kẻ vui vẻ về sự thiệt hại tôi Phải thối lại sau, và bị mất cỡ. ⁴ Những kẻ nói rằng: Ha ha! ha ha! Nguyện chúng nó phải thối lại sau, vì cớ sự hổ thẹn chúng nó. ⁵ Nguyện hết thảy người nào tìm cầu Chúa, Được mừng rỡ vui vẻ nơi Chúa; Nguyện những kẻ yêu mến sự cứu rỗi của Chúa Hằng nói rằng: Đáng tôn Đức Chúa Trời oai nghi thay! ⁶ Còn tôi bị khốn cùng và thiếu thốn; Đức Chúa Trời ôi! xin hãy mau mau đến cùng tôi: Chúa là sự giúp đỡ tôi, Đấng giải cứu tôi; Đức Giê-hô-va ôi! chớ chậm trễ.
 
 ---
 
 Notes
-- v. 1: "לְהַזְכִּֽיר" được hiểu theo nghĩa "để nhắc nhở", phù hợp với văn mạch thánh ca.  
-- v. 4: "הֶאָח" lặp lại hai lần, dịch theo nghĩa trào phúng "Ha! Ha!" để truyền đạt sự chế nhạo.  
-- v. 5: "יִגְדַּל" được dịch là "là lớn lao" theo ngữ cảnh tôn giáo và ca ngợi.
+- vv. 1: not in the Vietnamese Bible of 1923/1934 (Kinh Thánh); this project's translation

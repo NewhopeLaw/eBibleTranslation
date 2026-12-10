@@ -3,14 +3,14 @@
  "chapter": 70,
  "lang": "vi",
  "verses": {
-  "1": "Thánh ca của Đa-vít để nhắc nhở.\n",
-  "2": "Hỡi Đức Chúa Trời, xin đến cứu giúp tôi. Hỡi CHÚA, xin mau đến giúp đỡ tôi.\n",
-  "3": "Kẻ săn đuổi mạng tôi sẽ xấu hổ và bẽn lẽn; những người ao ước làm hại tôi sẽ phải lùi bước và bị sỉ nhục.\n",
-  "4": "Những kẻ luôn nói với tôi rằng “Ha! Ha!” sẽ lập tức bị bẽ mặt và quay lui.\n",
-  "5": "Hỡi những ai yêu mến Ngài, hãy vui vẻ và mừng rỡ vì Ngài; xin hãy luôn nói rằng: “CHÚA là lớn lao!” với những người yêu sự cứu rỗi của Ngài.\n",
-  "6": "Còn tôi, tôi là người nghèo khổ và túng thiếu. Hỡi Đức Chúa Trời, xin hãy giúp tôi. Ngài là Đấng cứu giúp và là người giải cứu tôi, hỡi CHÚA, xin đừng chậm trễ.\n"
+  "1": "Thánh ca của Đa-vít để nhắc nhở.",
+  "2": "Đức Chúa Trời ôi! xin mau mau giải cứu tôi; Đức Giê-hô-va ôi! xin mau mau giúp đỡ tôi.",
+  "3": "Nguyện những kẻ tìm hại mạng sống tôi. Đều phải bị hổ thẹn và nhuốc nhơ; Nguyện những kẻ vui vẻ về sự thiệt hại tôi Phải thối lại sau, và bị mất cỡ.",
+  "4": "Những kẻ nói rằng: Ha ha! ha ha! Nguyện chúng nó phải thối lại sau, vì cớ sự hổ thẹn chúng nó.",
+  "5": "Nguyện hết thảy người nào tìm cầu Chúa, Được mừng rỡ vui vẻ nơi Chúa; Nguyện những kẻ yêu mến sự cứu rỗi của Chúa Hằng nói rằng: Đáng tôn Đức Chúa Trời oai nghi thay!",
+  "6": "Còn tôi bị khốn cùng và thiếu thốn; Đức Chúa Trời ôi! xin hãy mau mau đến cùng tôi: Chúa là sự giúp đỡ tôi, Đấng giải cứu tôi; Đức Giê-hô-va ôi! chớ chậm trễ."
  },
- "notes": "Notes\n- v. 1: \"לְהַזְכִּֽיר\" được hiểu theo nghĩa \"để nhắc nhở\", phù hợp với văn mạch thánh ca.  \n- v. 4: \"הֶאָח\" lặp lại hai lần, dịch theo nghĩa trào phúng \"Ha! Ha!\" để truyền đạt sự chế nhạo.  \n- v. 5: \"יִגְדַּל\" được dịch là \"là lớn lao\" theo ngữ cảnh tôn giáo và ca ngợi.",
- "raw": "[1] Thánh ca của Đa-vít để nhắc nhở.\n\n[2] Hỡi Đức Chúa Trời, xin đến cứu giúp tôi. Hỡi CHÚA, xin mau đến giúp đỡ tôi.\n\n[3] Kẻ săn đuổi mạng tôi sẽ xấu hổ và bẽn lẽn; những người ao ước làm hại tôi sẽ phải lùi bước và bị sỉ nhục.\n\n[4] Những kẻ luôn nói với tôi rằng “Ha! Ha!” sẽ lập tức bị bẽ mặt và quay lui.\n\n[5] Hỡi những ai yêu mến Ngài, hãy vui vẻ và mừng rỡ vì Ngài; xin hãy luôn nói rằng: “CHÚA là lớn lao!” với những người yêu sự cứu rỗi của Ngài.\n\n[6] Còn tôi, tôi là người nghèo khổ và túng thiếu. Hỡi Đức Chúa Trời, xin hãy giúp tôi. Ngài là Đấng cứu giúp và là người giải cứu tôi, hỡi CHÚA, xin đừng chậm trễ.\n\n---\nNotes\n- v. 1: \"לְהַזְכִּֽיר\" được hiểu theo nghĩa \"để nhắc nhở\", phù hợp với văn mạch thánh ca.  \n- v. 4: \"הֶאָח\" lặp lại hai lần, dịch theo nghĩa trào phúng \"Ha! Ha!\" để truyền đạt sự chế nhạo.  \n- v. 5: \"יִגְדַּל\" được dịch là \"là lớn lao\" theo ngữ cảnh tôn giáo và ca ngợi.",
- "engine": "qwen3:32b"
+ "notes": "- vv. 1: not in the Vietnamese Bible of 1923/1934 (Kinh Thánh); this project's translation",
+ "raw": "",
+ "engine": "The Vietnamese Bible of 1923/1934 (Kinh Thánh), set to our verse numbers (eBible vie1934)"
 }

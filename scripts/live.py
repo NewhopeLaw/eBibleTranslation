@@ -233,7 +233,8 @@ def worker(book, chapters, all_books, force, lang):
         # prompt (Sgaw Karen has none at all, and asking for its prompt killed
         # the whole run before a chapter was written), and a language still on
         # trial has no model chosen for it yet.
-        langs = [lg for lg in langs if not TARGETS[lg].get("mt") and not TARGETS[lg].get("trial")]
+        langs = [lg for lg in langs if not TARGETS[lg].get("mt") and not TARGETS[lg].get("trial")
+                 and not TARGETS[lg].get("published") and not TARGETS[lg].get("kept")]
     systems = {}
     final = "error"                              # what the dashboard shows if setup dies outright
     try:
@@ -1931,8 +1932,8 @@ p.ov { margin:0 0 .5em; white-space:normal; }
 .cmp .row { display:grid; grid-template-columns:5.5rem 1fr; gap:.6rem; padding:.12rem 0; align-items:baseline; }
 .cmp .row .lab { font:600 11px system-ui,sans-serif; color:var(--muted); text-transform:uppercase; letter-spacing:.05em; text-align:right; }
 .cmp .row .txt { white-space:pre-wrap; } .cmp .row .txt.active { background:var(--hl); border-radius:6px; }
-[lang="zh"], [lang="ja"] { font-family:Georgia, "Noto Serif CJK SC", "Noto Serif CJK JP", "Source Han Serif", "Yu Mincho", "MS Mincho", "SimSun", "Songti SC", serif; line-height:1.9; }
-[lang="th"] { font-family:"Noto Serif Thai", "Leelawadee UI", "Tahoma", sans-serif; line-height:2; }
+[lang|="zh"], [lang|="ja"] { font-family:Georgia, "Noto Serif CJK SC", "Noto Serif CJK JP", "Source Han Serif", "Yu Mincho", "MS Mincho", "SimSun", "Songti SC", serif; line-height:1.9; }
+[lang|="th"] { font-family:"Noto Serif Thai", "Leelawadee UI", "Tahoma", sans-serif; line-height:2; }
 [lang="yue"], [lang="nan"], [lang="hak"] { font-family:Georgia, "Noto Serif CJK TC", "Source Han Serif TC", "PMingLiU", "Microsoft JhengHei", "Songti TC", serif; line-height:1.95; }
 [lang="ja-easy"] { font-family:Georgia, "Noto Serif CJK JP", "Source Han Serif", "Yu Mincho", "MS Mincho", serif; line-height:2.3; }
 ruby rt { font-size:.55em; color:var(--muted); letter-spacing:0; }

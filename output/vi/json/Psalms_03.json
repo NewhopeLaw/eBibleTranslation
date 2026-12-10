@@ -3,17 +3,17 @@
  "chapter": 3,
  "lang": "vi",
  "verses": {
-  "1": "Mối mạc của Đa-vít khi Ngài trốn tránh A-vác-sa-lôm, con trai mình.\n",
-  "2": "CHÚA ơi, bao nhiêu kẻ vây quanh tôi, bao nhiêu người nổi dậy chống tôi!\n",
-  "3": "Nhiều người nói với tâm hồn tôi rằng: “Không có sự cứu rỗi nào cho người ấy, bởi vì không có Đức Chúa Trời của người ấy.” Selah.\n",
-  "4": "Còn Ngài, hỡi CHÚA, là nơi tôi nương náu, là vinh quang của tôi, là Đấng nâng đầu tôi lên.\n",
-  "5": "Tôi đã kêu cầu với tiếng tôi lên CHÚA, và Ngài đã đáp lại tôi từ núi thánh của Ngài. Selah.\n",
-  "6": "Tôi đã ngủ yên và tỉnh giấc, vì CHÚA đã nâng đỡ tôi.\n",
-  "7": "Tôi không sợ muôn ngàn dân, những người vây quanh tôi.\n",
-  "8": "Hỡi CHÚA, xin Ngài đứng dậy! Xin Ngài cứu tôi, Đức Chúa Trời của tôi! Vì Ngài đã đánh bại mọi kẻ thù của tôi, Ngài đã đập vỡ răng nanh của kẻ gian ác.\n",
-  "9": "Sự cứu rỗi thuộc về CHÚA, và sự chúc phước của Ngài đổ xuống dân Ngài. Selah.\n"
+  "1": "Mối mạc của Đa-vít khi Ngài trốn tránh A-vác-sa-lôm, con trai mình.",
+  "2": "Đức Giê-hô-va ôi! kẻ cừu địch tôi đã thêm nhiều dường bao! Lắm kẻ dấy lên cùng tôi thay!",
+  "3": "Biết bao kẻ nói về linh hồn tôi rằng: Nơi Đức Chúa Trời chẳng có sự cứu rỗi cho nó.",
+  "4": "Nhưng, hỡi Đức Giê-hô-va, Ngài là cái khiên chở che tôi; Ngài là sự vinh hiển tôi, và là Đấng làm cho tôi ngước đầu lên.",
+  "5": "Tôi lấy tiếng tôi mà kêu cầu Đức Giê-hô-va, Từ núi thánh Ngài đáp lời tôi.",
+  "6": "Tôi nằm xuống mà ngủ; Tôi tỉnh thức, vì Đức Giê-hô-va nâng đỡ tôi.",
+  "7": "Tôi sẽ không nao muôn người Vây tôi khắp bốn bên.",
+  "8": "Hỡi Đức Giê-hô-va, hãy chỗi dậy; Hỡi Đức Chúa Trời tôi, hãy cứu tôi! Vì Chúa đã vả má các kẻ thù nghịch tôi, Và bẻ gãy răng kẻ ác.",
+  "9": "Sự cứu rỗi thuộc về Đức Giê-hô-va. Nguyện phước Ngài giáng trên dân sự Ngài!"
  },
- "notes": "Notes\n- v. 3: “σωτηρία” trong Septuagint là “σωτηρία”, dịch là “sự cứu rỗi”; “διάψαλμα” là “Selah” — giữ nguyên như trong bản văn Hebrew.\n- v. 8: “לֶחִי שִׁנֵּי” dịch là “răng nanh” để giữ hình ảnh biểu tượng của lời kinh thánh.",
- "raw": "[1] Mối mạc của Đa-vít khi Ngài trốn tránh A-vác-sa-lôm, con trai mình.\n\n[2] CHÚA ơi, bao nhiêu kẻ vây quanh tôi, bao nhiêu người nổi dậy chống tôi!\n\n[3] Nhiều người nói với tâm hồn tôi rằng: “Không có sự cứu rỗi nào cho người ấy, bởi vì không có Đức Chúa Trời của người ấy.” Selah.\n\n[4] Còn Ngài, hỡi CHÚA, là nơi tôi nương náu, là vinh quang của tôi, là Đấng nâng đầu tôi lên.\n\n[5] Tôi đã kêu cầu với tiếng tôi lên CHÚA, và Ngài đã đáp lại tôi từ núi thánh của Ngài. Selah.\n\n[6] Tôi đã ngủ yên và tỉnh giấc, vì CHÚA đã nâng đỡ tôi.\n\n[7] Tôi không sợ muôn ngàn dân, những người vây quanh tôi.\n\n[8] Hỡi CHÚA, xin Ngài đứng dậy! Xin Ngài cứu tôi, Đức Chúa Trời của tôi! Vì Ngài đã đánh bại mọi kẻ thù của tôi, Ngài đã đập vỡ răng nanh của kẻ gian ác.\n\n[9] Sự cứu rỗi thuộc về CHÚA, và sự chúc phước của Ngài đổ xuống dân Ngài. Selah.\n\n---\nNotes\n- v. 3: “σωτηρία” trong Septuagint là “σωτηρία”, dịch là “sự cứu rỗi”; “διάψαλμα” là “Selah” — giữ nguyên như trong bản văn Hebrew.\n- v. 8: “לֶחִי שִׁנֵּי” dịch là “răng nanh” để giữ hình ảnh biểu tượng của lời kinh thánh.",
- "engine": "qwen3:32b"
+ "notes": "- vv. 1: not in the Vietnamese Bible of 1923/1934 (Kinh Thánh); this project's translation",
+ "raw": "",
+ "engine": "The Vietnamese Bible of 1923/1934 (Kinh Thánh), set to our verse numbers (eBible vie1934)"
 }

@@ -16,22 +16,22 @@ from books import TARGETS
 # Languages found under one heading. The heading is written in the language
 # itself and in English, as each row is, because a reader looking for it does
 # not know what it is called in the language on the screen.
-GROUPS = {"Chinese": {"native": "中文", "codes": ("zh", "yue", "nan", "hak")}}
+GROUPS = {"Chinese": {"native": "中文", "codes": ("zh", "zh-mt", "yue", "nan", "hak")}}
 
 # The menus run roughly from the most speakers to the fewest, so the languages
 # most readers want are at the top rather than wherever they happened to be
 # taken on. A language not named here goes at the end, in TARGETS' order,
 # until it is placed.
 MENU = ["en",                          # ~1.5 billion, first and second language
-        "zh", "yue", "nan", "hak",     # Chinese, ~1.2 billion together
+        "zh", "zh-mt", "yue", "nan", "hak",   # Chinese, ~1.2 billion together
         "es",                          # ~560 million
         "id",                          # ~250 million
-        "ja", "ja-easy",               # ~125 million; Easy Japanese is for the same readers
-        "vi",                          # ~86 million
+        "ja", "ja-mt", "ja-easy",      # ~125 million; Easy Japanese is for the same readers
+        "vi", "vi-mt",                 # ~86 million
         "ko",                          # ~81 million
         "tl",                          # ~80 million with second-language speakers
-        "th",                          # ~60 million
-        "my",                          # ~43 million
+        "th", "th-mt",                 # ~60 million
+        "my", "my-mt",                 # ~43 million
         "ms",                          # ~33 million in Malaysia
         "km",                          # ~17 million
         "lo",                          # ~7 million in Laos
@@ -41,7 +41,7 @@ MENU = ["en",                          # ~1.5 billion, first and second language
 # A row's English name where the heading over it already says the rest: under
 # "Chinese", zh is the Mandarin. TARGETS keeps "Chinese", which the prompts
 # and the job lines use.
-MENU_NAME = {"zh": "Mandarin"}
+MENU_NAME = {"zh": "Mandarin", "zh-mt": "Mandarin (AI translation)"}
 
 
 def group_of(code: str) -> str | None:

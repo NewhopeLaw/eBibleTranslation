@@ -1,0 +1,12 @@
+# Psalms 66
+
+¹ Bài ca đàn trưởng. Hỡi Đức Chúa Trời, toàn thể đất hãy reo vang. ² Hãy hát ca theo vinh quang của Ngài, hãy dâng lên Ngài lời ca tụng. ³ Hỡi Đức Chúa Trời, hãy nói rằng các việc Ngài làm thật kinh hồn, vì sức mạnh Ngài, kẻ thù sẽ sững sờ. ⁴ Toàn thể đất hãy quỳ lạy Ngài, hãy hát ca dâng Ngài, hãy hát ca theo danh Ngài, SELAH. ⁵ Hãy đến xem những kỳ công của Đức Chúa Trời, kinh kỳ huyền diệu trên con người. ⁶ Ngài lật biển thành khô, sông ngòi chảy qua, người ta đi bộ qua đó, và Ngài cho họ vui vẻ. ⁷ Ngài cai trị muôn đời bằng sức mạnh, mắt Ngài dõi theo các dân tộc; chớ để kẻ kiêu ngạo làm loạn, SELAH. ⁸ Hỡi các dân, hãy chúc phước cho Đức Chúa Trời chúng ta, hãy nghe tiếng ca ngợi Ngài. ⁹ Ngài đặt mạng sống chúng con trong sự sống, Ngài không để chân chúng con lung lay. ¹⁰ Vì Ngài đã tra khảo chúng con, Đức Chúa Trời, Ngài đã luyện chúng con như luyện bạc. ¹¹ Ngài dẫn chúng con vào bẫy, Ngài đặt gánh nặng lên lưng chúng con. ¹² Ngài đặt con người lên đầu chúng con, chúng con đi qua lửa và nước, nhưng Ngài đã đưa chúng con đến nơi thỏa lòng. ¹³ Con sẽ vào nhà Ngài dâng của lễ, con sẽ dâng lại những lời hứa con đã thề. ¹⁴ Những lời con đã nói khi khó khăn, miệng con đã giao ước. ¹⁵ Con sẽ dâng của lễ cháy béo ngậy cho Ngài, cùng với hương thơm của chiên đực, con sẽ dâng bò và dê béo, SELAH. ¹⁶ Hãy đến nghe và con sẽ thuật lại mọi sự, cho tất cả những ai kính sợ Đức Chúa Trời, những điều Ngài đã làm cho linh hồn con. ¹⁷ Con đã thưa cùng Ngài bằng miệng, và con đã dâng lời cầu nguyện lên Ngài từ nơi sâu thẳm. ¹⁸ Nếu lòng con có điều gian ác, thì Chúa sẽ chẳng nghe lời cầu nguyện của con. ¹⁹ Nhưng thật vậy, Đức Chúa Trời đã nghe, Ngài đã nghe tiếng cầu nguyện của con. ²⁰ Phước cho Đức Chúa Trời, Ngài đã không từ chối lời cầu nguyện của con, và sự yêu thương của Ngài đã không rời khỏi con.
+
+---
+
+Notes
+- v. 1: Từ "לַמְנַצֵּחַ" được hiểu theo nghĩa "bài ca cho người đàn trưởng", phù hợp với cách dịch hiện đại.
+- v. 7: "SELAH" được giữ nguyên theo quy ước, không giải nghĩa.
+- v. 15: "עֹלוֹת מֵחִים" được dịch theo nghĩa "của lễ cháy béo ngậy", phản ánh đúng ý nghĩa của từ "מֵחִים" trong bối cảnh tế lễ.
+- v. 17: "רוֹמַם תַּחַת לְשׁוֹנִי" được hiểu là "dâng lời cầu nguyện từ nơi sâu thẳm", diễn đạt tinh thần cầu nguyện chân thành.
+- v. 18: Câu "Nếu lòng con có điều gian ác, thì Chúa sẽ chẳng nghe lời cầu nguyện của con" phản ánh đúng cấu trúc nguyên văn và không bị hiểu sai theo nghĩa ngược.

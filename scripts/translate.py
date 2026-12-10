@@ -593,6 +593,14 @@ def main():
         raise SystemExit(f"{', '.join(by_mt)}: written by a translation model from the English, not by the chat model - "
                          f"python scripts/mt_translate.py --lang {by_mt[0]}")
     langs = [lang for lang in langs if lang not in by_mt]
+    # A published Bible stands in for the target (scripts/public_bibles.py),
+    # and our own translation kept beside it (th-mt) is not written further:
+    # named, either is an error; inside "all", neither is this driver's.
+    shut = [lang for lang in langs if TARGETS[lang].get("published") or TARGETS[lang].get("kept")]
+    if shut and args.lang != "all":
+        raise SystemExit(f"{', '.join(shut)}: a published Bible, or our translation kept beside one - "
+                         f"no model writes it (see TARGETS in scripts/books.py)")
+    langs = [lang for lang in langs if lang not in shut]
     # A language on trial (scripts/trial_lang.py) has no model chosen for it
     # yet, so "all" does not start writing its Bible; named, it is still done.
     if args.lang == "all":

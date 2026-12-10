@@ -1,9 +1,3 @@
 # Psalms 15
 
-¹ Thơ của Đa-vít. CHÚA ơi, ai được ở trong lều của Ngài? Ai được ngụ trên núi thánh Ngài? ² Đó là người bước đi ngay thẳng, làm điều công bình, nói lời thật trong lòng. ³ Không dẫm đạp bằng lưỡi, không làm hại người bạn mình, không nhục mạ người thân cận. ⁴ Người khinh dể kẻ gian ác trước mặt, tôn vinh những ai kính sợ CHÚA. Người giữ lời hứa với bạn bè, không thay đổi. ⁵ Tiền bạc người không cho vay nặng lãi, không nhận quà hối lộ từ người vô tội. Ai sống như vậy sẽ không bị lung lay đời đời.
-
----
-
-Notes  
-- v. 4: “nhiệm nghĩa” của từ נִבְזֶה được dịch theo hướng “khinh dể” để phù hợp với ngữ cảnh ca ngợi người công chính.  
-- v. 5: “nhiệm nghĩa” của נֶשֶׁךְ được dịch là “vay nặng lãi” theo truyền thống Kinh Thánh, thay vì “lãi vay” chung.
+¹ Hỡi Đức Giê-hô-va, ai sẽ ngụ trong đền tạm Ngài? Ai sẽ ở trên núi thánh Ngài? ² Aáy là kẻ đi theo sự ngay thẳng, làm điều công bình, Và nói chân thật trong lòng mình; ³ Kẻ nào có lưỡi không nói hành, Chẳng làm hại cho bạn hữu mình, Không gieo sỉ nhục cho kẻ lân cận mình; ⁴ Người nào khinh dể kẻ gian ác, Nhưng tôn trọng kẻ kính sợ Đức Giê-hô-va; Kẻ nào thề nguyện, dầu phải tổn hại cũng không đổi dời gì hết; ⁵ Người nào không cho vay tiền lấy lời, Chẳng lãnh hối lộ đặng hại người vô tội. Kẻ nào làm các điều ấy sẽ không hề rúng động.

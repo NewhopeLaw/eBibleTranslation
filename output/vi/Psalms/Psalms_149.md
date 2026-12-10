@@ -1,8 +1,3 @@
 # Psalms 149
 
-¹ Hỡi các ngươi, hãy ngợi khen CHÚA! Hãy hát bài ca mới cho CHÚA, lời ca ngợi Ngài trong hội các người trung tín. ² Y-sơ-ra-ên hãy vui mừng vì Đấng dựng nên nó, các con Si-ôn hãy hớn hở vì vua của mình. ³ Hãy ngợi khen danh Ngài trong vòng nhảy múa, với tiếng trống và cây cầm, hãy đàn ca dâng Ngài. ⁴ Vì CHÚA ưa thích dân Ngài, Ngài nâng cao những người khiêm nhường nhờ sự cứu rỗi. ⁵ Những người trung tín hãy vinh hiển trong vinh quang, hãy hát vang trên các giường của họ. ⁶ Họ lên tiếng ngợi khen Ðức Chúa Trời bằng tiếng hét, lưỡi gươm hai lưỡi ở trong tay họ, ⁷ để làm công lý cho các dân tộc, để khiển trách các nước. ⁸ Để trói các vua của chúng bằng xích sắt, các quan trưởng của chúng bằng xiềng sắt. ⁹ Để xử đoán chúng theo điều chép, đó là vinh quang dành cho mọi người trung tín Ngài. Hỡi các ngươi, hãy ngợi khen CHÚA!
-
----
-
-Notes
-- v. 6: "lưỡi gươm hai lưỡi" (פיפיות) được hiểu theo nghĩa "gươm sắc hai lưỡi" thay vì dịch theo nghĩa đen "miệng lưỡi", vì rõ ràng đây là hình ảnh vũ khí.
+¹ Ha-lê-lu-gia! Hãy hát xướng cho Đức Giê-hô-va một bài ca mới! Hãy hát ngợi khen Ngài trong hội các thánh Ngài. ² Nguyện Y-sơ-ra-ên mừng rỡ nơi Đấng đã dựng nên mình; Nguyện con cái Si-ôn vui vẻ nơi Vua mình. ³ Nguyện chúng nó nhảy múa mà ngợi khen danh Ngài, Dùng trống-cơn và đàn cầm mà hát ngợi khen Ngài! ⁴ Vì Đức Giê-hô-va đẹp lòng dân sự Ngài; Ngài lấy sự cứu rỗi trang sức cho người khiêm nhường. ⁵ Nguyện các thánh Ngài mừng rỡ về sự vinh hiển, Hát vui vẻ tại trên giường mình! ⁶ Sự ngợi khen Đức Chúa Trời ở trong miệng họ, Thanh gươm hai lưỡi bén ở trong tay họ, ⁷ Đặng báo thù các nước, Hành phạt các dân; ⁸ Đặng trói các vua chúng nó bằng xiềng, Và đóng trăng các tước vị chúng nó. ⁹ Để thi hành cho chúng nó sự án đã chép. Các thánh Ngài được vinh hiển ấy. Ha-lê-lu-gia!

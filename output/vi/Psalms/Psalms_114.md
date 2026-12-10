@@ -1,10 +1,3 @@
 # Psalms 114
 
-¹ Khi dân Y-sơ-ra-ên ra khỏi Ê-díp-tô, khi nhà Gia-cốp rời khỏi dân ngoại, ² Giu-đa trở thành nơi thánh của Ngài, Y-sơ-ra-ên trở thành vương quốc của Ngài. ³ Biển nhìn thấy và bỏ chạy, sông Giô-đanh quay ngược dòng lại. ⁴ Những ngọn núi nhảy nhót như dê đực, những đỉnh đồi nhảy nhót như chiên con. ⁵ Hỡi biển, vì sao ngươi bỏ chạy? Hỡi sông Giô-đanh, vì sao ngươi quay ngược dòng lại? ⁶ Hỡi núi, vì sao ngươi nhảy nhót như dê đực? Hỡi đồi, vì sao ngươi nhảy nhót như chiên con? ⁷ Trước mặt CHÚA, đất chấn động; trước mặt Đức Chúa Trời của Gia-cốp, ⁸ Ngài làm cho tảng đá trở thành hồ nước, khiến đá nhọn trở thành nguồn nước trong.
-
----
-
-Notes
-- v. 1: "mִמִּצְרָיִם" được hiểu theo nghĩa "từ Ê-díp-tô", không dịch theo nghĩa "vào Ê-díp-tô" như một số bản dịch khác.  
-- v. 5-6: Câu hỏi lặp lại giữa hai đoạn thơ nhằm nhấn mạnh sự kỳ diệu của sự kiện, được giữ nguyên trong cấu trúc tiếng Việt.  
-- v. 8: "צּוּר" và "חַלָּמִישׁ" được dịch theo nghĩa "tảng đá" và "đá nhọn", phản ánh hình ảnh tự nhiên trong văn cảnh.
+¹ Khi Y-sơ-ra-ên ra khỏi Ê-díp-tô, Nhà Gia-cốp lìa bỏ một dân nói tiếng lạ, ² Thì Giu-đa trở nên đền thánh Ngài, Và Y-sơ-ra-ên thành nước Ngài. ³ Biển thấy sự ấy, bèn chạy trốn; Sông Giô-đanh chảy trở lại sau; ⁴ Núi nhảy như chiên đực, Nổng nhảy khác nào chiên con. ⁵ ù biển, nhân sao ngươi chạy trốn? ù Giô-đanh, vì cớ gì mà ngươi chảy trở lại sau? ⁶ ù núi, nhân sao ngươi nhảy như chiên đực? ù nổng, vì cớ gì mà ngươi nhảy như chiên con? ⁷ Hỡi đất, hãy run rẩy trước mặt Chúa, Trước mặt Đức Chúa Trời của Gia-cốp, ⁸ Là Đấng biến hòn đá ra ao nước, Đổi đá cứng thành nguồn nước.

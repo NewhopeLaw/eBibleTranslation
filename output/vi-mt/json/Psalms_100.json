@@ -1,0 +1,15 @@
+{
+ "book": "Psalms",
+ "chapter": 100,
+ "lang": "vi",
+ "verses": {
+  "1": "Thơ ngợi khen. Hỡi toàn thể đất nước, hãy hoan hỉ ngợi khen CHÚA.\n",
+  "2": "Hãy phục vụ CHÚA với lòng vui sướng, đến trước mặt Ngài với tiếng reo hò.\n",
+  "3": "Hãy biết rằng CHÚA là Đấng duy nhất, là Đức Chúa Trời. Ngài đã tạo nên chúng ta, chúng ta là dân Ngài, là chiên trong đồng Ngài.\n",
+  "4": "Hãy vào cửa ngõ Ngài với lòng tạ ơn, vào các hành lang của Ngài với lời ca ngợi. Hãy tạ ơn Ngài, hãy chúc tụng danh Ngài.\n",
+  "5": "Vì CHÚA là tốt lành, tình yêu thành tín của Ngài kéo dài mãi mãi, sự trung thành Ngài tồn tại từ đời này qua đời khác.\n"
+ },
+ "notes": "Notes  \n- v. 1: \"Thơ ngợi khen\" là tiêu đề thể loại (maskil), giữ nguyên theo truyền thống dịch thuật.  \n- v. 3: “chúng ta là dân Ngài, là chiên trong đồng Ngài” – dịch trung thực từ “עַמּוֹ וְצֹאן מַרְעִיתוֹ” theo trật tự tự nhiên của tiếng Việt.  \n- v. 5: “tình yêu thành tín” và “sự trung thành” là dịch nghĩa của “חַסְדּוֹ” và “אֱמוּנָתוֹ” theo quy ước từ điển.",
+ "raw": "[1] Thơ ngợi khen. Hỡi toàn thể đất nước, hãy hoan hỉ ngợi khen CHÚA.\n\n[2] Hãy phục vụ CHÚA với lòng vui sướng, đến trước mặt Ngài với tiếng reo hò.\n\n[3] Hãy biết rằng CHÚA là Đấng duy nhất, là Đức Chúa Trời. Ngài đã tạo nên chúng ta, chúng ta là dân Ngài, là chiên trong đồng Ngài.\n\n[4] Hãy vào cửa ngõ Ngài với lòng tạ ơn, vào các hành lang của Ngài với lời ca ngợi. Hãy tạ ơn Ngài, hãy chúc tụng danh Ngài.\n\n[5] Vì CHÚA là tốt lành, tình yêu thành tín của Ngài kéo dài mãi mãi, sự trung thành Ngài tồn tại từ đời này qua đời khác.\n\n---\nNotes  \n- v. 1: \"Thơ ngợi khen\" là tiêu đề thể loại (maskil), giữ nguyên theo truyền thống dịch thuật.  \n- v. 3: “chúng ta là dân Ngài, là chiên trong đồng Ngài” – dịch trung thực từ “עַמּוֹ וְצֹאן מַרְעִיתוֹ” theo trật tự tự nhiên của tiếng Việt.  \n- v. 5: “tình yêu thành tín” và “sự trung thành” là dịch nghĩa của “חַסְדּוֹ” và “אֱמוּנָתוֹ” theo quy ước từ điển.",
+ "engine": "qwen3:32b"
+}

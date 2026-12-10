@@ -3,16 +3,16 @@
  "chapter": 67,
  "lang": "vi",
  "verses": {
-  "1": "Bài ca đàn trưởng. Thánh ca.\n",
-  "2": "Đức Chúa Trời ơi, xin thương xót và chúc phước cho chúng con, xin tỏa ánh vinh quang Ngài trên chúng con, SELAH.\n",
-  "3": "Để các dân biết đường lối Ngài, khắp các nước biết sự cứu rỗi Ngài.\n",
-  "4": "Các dân tộc sẽ cảm tạ Ngài, hỡi Đức Chúa Trời, các dân tộc sẽ cảm tạ Ngài hết thảy.\n",
-  "5": "Các nước hãy vui vẻ và hớn hở, vì Ngài xét đoán các dân công minh, và dẫn dắt các nước nơi đất này, SELAH.\n",
-  "6": "Các dân tộc sẽ cảm tạ Ngài, hỡi Đức Chúa Trời, các dân tộc sẽ cảm tạ Ngài hết thảy.\n",
-  "7": "Đất đã trao trái của nó; xin Đức Chúa Trời chúng con chúc phước cho chúng con,\n",
-  "8": "xin Đức Chúa Trời chúc phước cho chúng con, và mọi cõi trái đất hãy kính sợ Ngài.\n"
+  "1": "Bài ca đàn trưởng. Thánh ca.",
+  "2": "Nguyện Đức Chúa Trời thương xót chúng tôi, và ban phước cho chúng tôi, Soi sáng mặt Ngài trên chúng tôi.",
+  "3": "Để đường lối Chúa được biết trên đất, Và sự cứu rỗi của Chúa được biết giữa các nước.",
+  "4": "Hỡi Đức Chúa Trời, nguyện các dân ngợi khen Chúa! Nguyện muôn dân ca tụng Chúa!",
+  "5": "Các nước khá vui vẻ và hát mừng rỡ; Vì Chúa sẽ dùng sự ngay thẳng mà đoán xét các dân, Và cai trị các nước trên đất.",
+  "6": "Hỡi Đức Chúa Trời, nguyện các dân ngợi khen Chúa! Nguyện muôn dân ca tụng Ngài!",
+  "7": "Đất đã sanh hoa lợi nó, Đức Chúa Trời là Đức Chúa Trời chúng tôi, sẽ ban phước cho chúng tôi.",
+  "8": "Đức Chúa Trời sẽ ban phước cho chúng tôi, Và các đầu cùng đất đều sẽ kính sợ Ngài."
  },
- "notes": "Notes\n- v. 2: \"σελα\" (SELAH) được giữ nguyên như một dấu hiệu Thánh Vịnh, thường dùng để chỉ điểm dừng trong ca hát hoặc suy niệm.\n- v. 5: \"mishor\" có thể hiểu là \"công minh\" hoặc \"thẳng ngay\", dịch theo nghĩa \"công minh\" vì phù hợp với bối cảnh xét đoán của Đức Chúa Trời.",
- "raw": "[1] Bài ca đàn trưởng. Thánh ca.\n\n[2] Đức Chúa Trời ơi, xin thương xót và chúc phước cho chúng con, xin tỏa ánh vinh quang Ngài trên chúng con, SELAH.\n\n[3] Để các dân biết đường lối Ngài, khắp các nước biết sự cứu rỗi Ngài.\n\n[4] Các dân tộc sẽ cảm tạ Ngài, hỡi Đức Chúa Trời, các dân tộc sẽ cảm tạ Ngài hết thảy.\n\n[5] Các nước hãy vui vẻ và hớn hở, vì Ngài xét đoán các dân công minh, và dẫn dắt các nước nơi đất này, SELAH.\n\n[6] Các dân tộc sẽ cảm tạ Ngài, hỡi Đức Chúa Trời, các dân tộc sẽ cảm tạ Ngài hết thảy.\n\n[7] Đất đã trao trái của nó; xin Đức Chúa Trời chúng con chúc phước cho chúng con,\n\n[8] xin Đức Chúa Trời chúc phước cho chúng con, và mọi cõi trái đất hãy kính sợ Ngài.\n\n---\nNotes\n- v. 2: \"σελα\" (SELAH) được giữ nguyên như một dấu hiệu Thánh Vịnh, thường dùng để chỉ điểm dừng trong ca hát hoặc suy niệm.\n- v. 5: \"mishor\" có thể hiểu là \"công minh\" hoặc \"thẳng ngay\", dịch theo nghĩa \"công minh\" vì phù hợp với bối cảnh xét đoán của Đức Chúa Trời.",
- "engine": "qwen3:32b"
+ "notes": "- vv. 1: not in the Vietnamese Bible of 1923/1934 (Kinh Thánh); this project's translation",
+ "raw": "",
+ "engine": "The Vietnamese Bible of 1923/1934 (Kinh Thánh), set to our verse numbers (eBible vie1934)"
 }

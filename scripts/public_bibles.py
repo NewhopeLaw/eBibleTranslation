@@ -1,0 +1,359 @@
+#!/usr/bin/env python3
+"""Put a public-domain Bible in place of this project's translation, set to our verse numbers.
+
+    python scripts/public_bibles.py --lang th          # one language
+    python scripts/public_bibles.py --lang all --dry   # say what would be written, write nothing
+
+Why
+---
+On 2026-12-08 our Thai, Japanese, Chinese, Burmese and Vietnamese were
+set beside the public-domain Bible of each language and both measured,
+by meaning, against an English neither was made from (the Berean Standard
+Bible). The published Bibles were as near or nearer, and read side by side
+they did not make the slips ours did - Saul spelt as Paul in Japanese, Psalm
+77's clouds turned to talking waves in Thai, Burmese that is our English put
+through NLLB. A Bible its readers already know, checked by generations of
+them, is worth more than one a model wrote last month. (Korean was tried too;
+see EDITIONS for why it is not here.) So, as Mason's Bible
+did for Karen (scripts/mason_karen.py), each of these is now the text under
+its language's own code, and "published" in TARGETS keeps every model off it.
+
+Our own translation is not thrown away: it moved to <code>-mt (th-mt, ...),
+as far as it had got, and the reader offers it beside the published one.
+
+Numbering
+---------
+These Bibles number verses as the King James does; ours follows the Hebrew
+and the Greek. scripts/versify.py's map says which King James verse each of
+ours is. Where one of ours is two of theirs (Acts 19:40-41) they are joined;
+where two of ours share one of theirs (Numbers 25:19 / 26:1), or a Psalm
+title Hebrew counts as two verses (51, 52, 54, 60), the text is cut at the
+punctuation that best divides it in the proportion our English does. Some
+editions also print two verses as one (the Union Version's "29-30"); those
+are cut the same way. A Psalm title is taken from the edition's heading.
+
+A verse the edition does not have - the Vietnamese prints no Psalm titles -
+is taken from our own translation where there is one, and the chapter's
+notes say so. A chapter that would still have an empty verse is not written,
+so the reader never gets a hollow chapter from here (scripts/finished.py
+counts them).
+
+The editions are fetched from eBible.org into sources/references/ (gitignored),
+where scripts/get_references.py keeps its downloads too.
+"""
+import argparse
+import io
+import json
+import re
+import shutil
+import sys
+import zipfile
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent))
+import get_references as G                              # noqa: E402
+import translate as T                                   # noqa: E402
+import versify                                          # noqa: E402
+from books import BOOKS, slug                           # noqa: E402
+
+ROOT = Path(__file__).resolve().parent.parent
+REFS = ROOT / "sources" / "references"
+
+# our code: (eBible id, what the reader and the engine line call it)
+EDITIONS = {
+    "zh": ("cmn-cu89s", "the Chinese Union Version (1919), 新标点和合本"),
+    "ja": ("jpnm", "the Japanese Freedom Bible (フリーダム・バイブル), public domain"),
+    "th": ("thafb", "the Thai Freedom Bible (พระคัมภีร์แห่งเสรีภาพ), public domain"),
+    "my": ("myajvb", "Judson's Burmese Bible (1840)"),
+    "vi": ("vie1934", "the Vietnamese Bible of 1923/1934 (Kinh Thánh)"),
+}
+# Korean is not here. eBible's public-domain Korean ("kor", 1910) was tried on
+# 2026-12-08 and is damaged as packaged: whole runs sit one verse late (its
+# Deuteronomy 4:18 and 4:19 are the same verse), others are folded into their
+# neighbour behind a bracketed English reference, "[ (Psalms 15:6)", and many
+# chapters lose their last verse. Our own Korean stays until a sound text is found.
+# Where the edition's last verse of a chapter may hold our last two. Revelation
+# 12:18 is only cut where the edition marks it inline (the Vietnamese,
+# "(12-18)"); the others print it as the start of 13:1, "I stood", and ours
+# keeps its own.
+SPLIT = [("3 John", 1, 15), ("Revelation", 12, 18)]
+CJK = "\u3040-\u30ff\u3400-\u9fff\uf900-\ufaff\uff00-\uffef"
+# Where a verse may be cut, per script: after these marks.
+CUT_AT = {"zh": "，。；：！？、」）", "ja": "、。；：！？」）", "th": " ", "my": "၊။", "vi": ",.;:!? "}
+
+
+def edition(eid):
+    """{book: {"c:v" | "c:title": text}} from the eBible USFM, titles kept."""
+    z = REFS / f"{eid}_usfm.zip"
+    if not z.exists():
+        REFS.mkdir(parents=True, exist_ok=True)
+        z.write_bytes(G.fetch(G.DOWNLOAD.format(id=eid)))
+    out = {}
+    with zipfile.ZipFile(io.BytesIO(z.read_bytes())) as zf:
+        for name in zf.namelist():
+            if not name.lower().endswith(".usfm"):
+                continue
+            text = zf.read(name).decode("utf-8", "replace")
+            m = re.search(r"\\id\s+(\w+)", text)
+            book = G.USFM.get(m.group(1).upper()) if m else None
+            if not book:
+                continue
+            text = G.ATTRS.sub("", G.FOOTNOTE.sub("", text))
+            seq, ch, key, buf = out.setdefault(book, {}), None, None, []
+
+            def flush():
+                if ch is not None and key:
+                    t = re.sub(r"\s+", " ", G.MARKUP.sub(" ", " ".join(buf))).strip()
+                    if t:
+                        seq[f"{ch}:{key}"] = t
+            for line in text.splitlines():
+                line = line.strip()
+                mc = re.match(r"\\c\s+(\d+)", line)
+                md = re.match(r"\\d\s+(.*)", line)
+                mv = re.match(r"\\v\s+(\d+(?:-\d+)?)\s*(.*)", line)
+                if mc:
+                    flush(); ch, key, buf = int(mc.group(1)), None, []
+                elif md and book == "Psalms":
+                    flush(); key, buf = "title", [md.group(1)]
+                elif mv:
+                    flush(); key, buf = mv.group(1), [mv.group(2)]
+                elif key and line and not re.match(r"\\(id|h|toc|mt|s|ms|r)\d*\b", line):
+                    buf.append(line)
+            flush()
+    return out
+
+
+def tidy(lang, t):
+    t = t.replace("\u200b", "").replace("\u3000", " ")
+    if lang in ("zh", "ja"):
+        # The Union Version spaces a proper name off (it was underlined in
+        # print) and sets a space before 神; neither belongs in the text.
+        t = re.sub(f"(?<=[{CJK}]) +(?=[{CJK}])", "", t)
+        t = re.sub(f" +(?=[{CJK}])|(?<=[{CJK}]) +", "", t)
+    if lang == "my":
+        # Judson as eBible has it spaces a word off its particle where its
+        # Strong's tags were; Burmese writes them together.
+        t = re.sub(r" +([၊။])", r"\1", t)
+    if lang == "vi":
+        # The 1934 Bible notes the Hebrew number where the two differ, at the
+        # head of a verse, "(022-44)", or inside one, "20-43"; ours is the
+        # Hebrew number already. (A note that marks our next verse inside this
+        # one is read before this, by SPLIT.)
+        t = re.sub(r"^\(?\d{1,3}[-:]\d{1,3}\)?\s+", "", t)
+    return t.strip()
+
+
+def unmark(t):
+    """What is left of the Vietnamese number notes once the verses are cut."""
+    return re.sub(r"\s*\(?\b\d{1,3}-\d{1,3}\)?(?=\s|$)", "", t).strip()
+
+
+def units(ed, book, kc, kv):
+    """The edition's text for King James (kc, kv), and how many verses it covers."""
+    t = ed.get(f"{kc}:{kv}")
+    if t:
+        return t, 1
+    for k, x in ed.items():                     # inside a printed range, "29-30"
+        c, _, r = k.partition(":")
+        if c == str(kc) and "-" in r:
+            a, b = map(int, r.split("-"))
+            if a <= kv <= b:
+                return x, (a, b)
+    return None, 0
+
+
+def cut(lang, text, weights):
+    """Cut text into len(weights) pieces, each at a mark, sized as the weights are."""
+    marks = CUT_AT[lang]
+    spots = [i + 1 for i, c in enumerate(text) if c in marks and 0 < i < len(text) - 1]
+    pieces, start, total, run = [], 0, sum(weights), 0
+    for w in weights[:-1]:
+        run += w
+        aim = len(text) * run / total
+        # The end of a sentence or a quotation is the likelier verse end, so a
+        # mark after one counts as nearer than it is.
+        best = min((s for s in spots if s > start), default=None,
+                   key=lambda s: abs(s - aim) - (len(text) * 0.15 if text[s - 2:s].strip()[-1:] in ENDS + CLOSE else 0))
+        if best is None:
+            return None
+        while best < len(text) and text[best] in CLOSE:      # a closing quote stays with its words
+            best += 1
+        pieces.append(text[start:best].strip()); start = best
+    pieces.append(text[start:].strip())
+    pieces = [pieces[0]] + [p.lstrip("，、；：,;: ") for p in pieces[1:]]
+    return pieces if all(pieces) else None
+
+
+CLOSE = "」』”’）)\"'"
+ENDS = "。！？.!?။"
+ALL = versify.source_verses()
+_EN = {}
+
+
+def en_verse(book, c, v):
+    if (book, c) not in _EN:
+        _EN[(book, c)] = json.loads((ROOT / "output" / "en" / "json" / f"{slug(book)}_{c:02d}.json")
+                                    .read_text(encoding="utf-8"))["verses"]
+    return _EN[(book, c)].get(str(v), "x")
+
+
+def chapter(lang, ed, english, book, ch, ours):
+    """{verse: text} for our chapter, and the verses cut or taken from elsewhere."""
+    new, how = {}, {}
+    groups = {}                                  # one edition verse shared by several of ours
+    for v in ours:
+        kc, kv, lab = versify.to_kjv(book, ch, v)
+        if lab == "title":
+            groups.setdefault((kc, "title"), []).append(v)
+            continue
+        nums = [int(n) for n in re.findall(r"\d+", lab)] or [kv]
+        if re.search(r"\d[–-]\d", lab):          # one of ours, two of theirs
+            parts = [units(ed, book, kc, n)[0] for n in range(nums[0], nums[-1] + 1)]
+            if all(parts):
+                new[v] = " ".join(parts) if lang not in ("zh", "ja") else "".join(parts)
+            continue
+        text, span = units(ed, book, kc, nums[0])
+        if text is None:
+            continue
+        if lab[-1] in "ab":
+            # Two of ours share this one of theirs, and the other may be in the
+            # next or last chapter (Numbers 25:19 is the start of their 26:1).
+            other = [(c, x) for c, x in ALL[book] if (c, x) != (ch, v)
+                     and versify.to_kjv(book, c, x)[:2] == (kc, kv)]
+            pair = sorted([(ch, v)] + other[:1])
+            pieces = cut(lang, text, [len(en_verse(book, c, x)) for c, x in pair]) if len(pair) == 2 else None
+            if pieces:
+                new[v] = pieces[pair.index((ch, v))]; how[v] = "cut"
+            continue
+        key = (kc, nums[0]) if span == 1 else (kc, span)
+        groups.setdefault(key, []).append(v)
+        groups.setdefault(("_text", key), text)
+    for key, vs in list(groups.items()):
+        if key[0] == "_text":
+            continue
+        text = ed.get(f"{key[0]}:title") if key[1] == "title" else groups[("_text", key)]
+        if not text:
+            continue
+        if isinstance(key[1], tuple):            # a printed range: cut it among its verses
+            a, b = key[1]
+            here = [v for v in vs]
+            every = [v for v in ours if versify.to_kjv(book, ch, v)[0] == key[0]
+                     and a <= versify.to_kjv(book, ch, v)[1] <= b]
+            if len(every) == 1:
+                new[every[0]] = text
+                continue
+            pieces = cut(lang, text, [len(english.get(v, "x")) for v in every])
+            if pieces:
+                for v, p in zip(every, pieces):
+                    new[v] = p; how[v] = "cut"
+            continue
+        if len(vs) == 1:
+            new[vs[0]] = text
+        else:
+            pieces = cut(lang, text, [len(english.get(v, "x")) for v in vs])
+            if pieces:
+                for v, p in zip(vs, pieces):
+                    new[v] = p; how[v] = "cut"
+    # A short title Hebrew keeps inside verse 1 ("Of David.") goes in front of it.
+    if book == "Psalms" and ed.get(f"{ch}:title") and 1 in ours and versify.to_kjv(book, ch, 1)[2] != "title" and 1 in new:
+        new[1] = ed[f"{ch}:title"] + " " + new[1]
+    return new, how
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    ap.add_argument("--lang", required=True, help="a code in EDITIONS, or all")
+    ap.add_argument("--dry", action="store_true")
+    a = ap.parse_args()
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    langs = list(EDITIONS) if a.lang == "all" else [a.lang]
+    src = versify.source_verses()
+    for lang in langs:
+        eid, title = EDITIONS[lang]
+        ed_all = edition(eid)
+        mt = ROOT / "output" / f"{lang}-mt" / "json"
+        if not mt.exists() and (ROOT / "output" / lang / "json").exists():
+            if a.dry:
+                mt = ROOT / "output" / lang / "json"
+            else:
+                # Our own translation is kept, under its own code, before anything is written.
+                shutil.move(str(ROOT / "output" / lang), str(ROOT / "output" / f"{lang}-mt"))
+        hp = ROOT / "targets" / lang / "hand.json"
+        hand = json.loads(hp.read_text(encoding="utf-8")) if hp.exists() else {}
+        written, hollow, borrowed, cuts = 0, [], 0, 0
+        for meta in sorted(BOOKS.values(), key=lambda m: m["num"]):
+            book = meta["name"]
+            ed = {k: tidy(lang, t) for k, t in ed_all.get(book, {}).items()}
+            chs = {}
+            for c, v in src[book]:
+                chs.setdefault(c, []).append(v)
+            for ch, ours in chs.items():
+                en = json.loads((ROOT / "output" / "en" / "json" / f"{slug(book)}_{ch:02d}.json")
+                                .read_text(encoding="utf-8"))["verses"]
+                english = {int(k): x for k, x in en.items()}
+                new, how = chapter(lang, ed, english, book, ch, ours)
+                mtp = mt / f"{slug(book)}_{ch:02d}.json"
+                mine = json.loads(mtp.read_text(encoding="utf-8"))["verses"] if mtp.exists() else {}
+                notes = []
+                for b, c, v in SPLIT:
+                    # The edition's last verse holds our last two (3 John 14 and 15).
+                    if (b, c) == (book, ch) and not new.get(v) and new.get(v - 1) and v - 1 not in how:
+                        # The Vietnamese marks it inline, "1: 15" or "(12-18)".
+                        m = re.search(rf"\s*\(?\b0*{c}[:-] ?{v}\)?\s+", new[v - 1])
+                        if m:
+                            new[v - 1], new[v] = new[v - 1][:m.start()].strip(), new[v - 1][m.end():].strip()
+                            how[v - 1] = how[v] = "cut"
+                            continue
+                        if b == "Revelation":
+                            continue
+                        pieces = cut(lang, new[v - 1], [len(english.get(v - 1, "x")), len(english.get(v, "x"))])
+                        if pieces:
+                            new[v - 1], new[v] = pieces; how[v - 1] = how[v] = "cut"
+                gone = [v for v in ours if not new.get(v)]
+                took = [v for v in gone if mine.get(str(v), "").strip()]
+                for v in took:
+                    new[v] = mine[str(v)]
+                if took:
+                    borrowed += len(took)
+                    notes.append(f"- vv. {', '.join(map(str, took))}: not in {title}; this project's translation")
+                # Neither the edition nor our translation has it: written by hand
+                # (Claude), in targets/<code>/hand.json, and said so.
+                set_ = [v for v in gone if v not in took and hand.get(f"{book} {ch}:{v}")]
+                for v in set_:
+                    new[v] = hand[f"{book} {ch}:{v}"]
+                if set_:
+                    notes.append(f"- vv. {', '.join(map(str, set_))}: not in {title}, nor yet translated here; "
+                                 f"written by hand (Claude)")
+                cut_here = sorted(v for v in how if how[v] == "cut")
+                if cut_here:
+                    cuts += len(cut_here)
+                    notes.append(f"- vv. {', '.join(map(str, cut_here))}: one verse of {title}, divided "
+                                 f"where our numbering divides it")
+                if lang == "vi":
+                    new = {k: unmark(t) for k, t in new.items()}
+                empty = [v for v in ours if not new.get(v)]
+                if empty:
+                    hollow.append(f"{book} {ch}: {', '.join(map(str, empty))}")
+                    continue
+                written += 1
+                if a.dry:
+                    continue
+                rec = {"book": book, "chapter": ch, "lang": lang, "verses": {str(v): new[v] for v in ours},
+                       "notes": "\n".join(notes), "raw": "",
+                       "engine": f"{title[0].upper() + title[1:]}, set to our verse numbers (eBible {eid})"}
+                jp = ROOT / "output" / lang / "json" / f"{slug(book)}_{ch:02d}.json"
+                jp.parent.mkdir(parents=True, exist_ok=True)
+                jp.write_text(json.dumps(rec, ensure_ascii=False, indent=1), encoding="utf-8")
+                mp = ROOT / "output" / lang / slug(book) / f"{slug(book)}_{ch:02d}.md"
+                mp.parent.mkdir(parents=True, exist_ok=True)
+                mp.write_text(T.render_md(meta, ch, {v: new[v] for v in ours}, rec["notes"]), encoding="utf-8")
+        print(f"{lang}: {'would write' if a.dry else 'wrote'} {written} chapters of {title}; "
+              f"{cuts} verses cut, {borrowed} taken from our own translation")
+        for h in hollow[:30]:
+            print("   left out, verse missing:", h)
+        if len(hollow) > 30:
+            print(f"   ... and {len(hollow) - 30} more chapters")
+
+
+if __name__ == "__main__":
+    main()

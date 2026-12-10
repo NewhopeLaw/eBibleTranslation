@@ -1,10 +1,3 @@
 # Ezekiel 15
 
-¹ Lời Chúa giáng xuống tôi rằng: ² Hỡi con người, cây nho có khác gì các cây khác trong rừng? ³ Có lấy gỗ của nó để làm công việc gì không? Có lấy gai của nó để treo đồ vật nào lên không? ⁴ Nào! Nó được ném vào lửa, lửa ăn hai đầu nó, giữa nó cháy rụi, nó có thể dùng được để làm việc gì không? ⁵ Khi nó còn nguyên vẹn, nó cũng không làm được điều gì; huống chi nay lửa đã đốt cháy nó, nó còn có thể dùng làm việc gì được nữa không? ⁶ Vì vậy, CHÚA Tối Cao phán như vầy: Giống như cây nho trong rừng, Ta đã ném nó vào lửa để đốt cháy, cũng như vậy, Ta sẽ ném người ở Giê-ru-sa-lem vào lửa. ⁷ Ta sẽ quay mặt lại với họ, họ sẽ đi ra khỏi lửa, nhưng lửa sẽ nuốt họ. Khi ấy, các ngươi sẽ biết rằng Ta là CHÚA, khi Ta quay mặt lại với họ. ⁸ Ta sẽ khiến đất trở nên hoang vu, vì chúng đã phạm tội nặng nề — CHÚA Tối Cao phán.
-
----
-
-Notes
-- v. 4: "שְׁנֵי קְצוֹתָיו" được hiểu là "hai đầu" của cây nho, một cách diễn tả ẩn dụ phổ biến trong Kinh Thánh, không phải là "hai phía" theo nghĩa vật lý.
-- v. 6: "נָתַתִּי אֶת־יֹשְׁבֵי יְרוּשָׁלִָֽם" được dịch theo nghĩa "người ở Giê-ru-sa-lem" thay vì "người dân của Giê-ru-sa-lem", để giữ tính trực quan và tự nhiên trong tiếng Việt.
-- v. 8: "שְׁמָמָה" dịch là "hoang vu" thay vì "trống rỗng", vì "hoang vu" phù hợp với văn cảnh bị bỏ hoang và hủy diệt.
+¹ Có lời Đức Giê-hô-va phán cùng ta rằng: ² Hỡi con người, cây nho ở trong các cây khác, và nhánh nho ở trong cây rừng, thì có hơn gì không? ³ Người ta có thể lấy gỗ bởi nó để làm việc gì? Có dùng làm đinh để treo vật gì được chăng? ⁴ Nầy, nó bị ném vào lửa để làm củi, khi lửa đã thiêu hai đầu, và khúc giữa cũng cháy, thì còn dùng được việc gì? ⁵ Nầy, khi nó còn nguyên, chẳng dùng làm gì được; huống nữa là, khi lửa đã thiêu nuốt và nó đã bị đốt cháy, thì còn dùng làm trò chi được ư! ⁶ Vậy nên, Chúa Giê-hô-va phán như vầy: Như cây nho trong các cây rừng mà ta lấy làm củi, ném vào trong lửa, thì ta cũng sẽ phó dân cư Giê-ru-sa-lem như vậy. ⁷ Ta sẽ để mặt ta nghịch cùng chúng nó. Chúng nó sẽ ra khỏi lửa, nhưng lửa sẽ thiêu đốt chúng nó đi; và khi ta để mặt nghịch cùng chúng nó, các ngươi sẽ biết ta là Đức Giê-hô-va. ⁸ Ta sẽ làm đất nầy ra hoang vu, vì chúng nó đã phạm tội, Chúa Giê-hô-va phán vậy.

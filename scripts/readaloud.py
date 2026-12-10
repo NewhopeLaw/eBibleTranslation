@@ -35,6 +35,7 @@ if ('speechSynthesis' in window) { ttsVoices = speechSynthesis.getVoices(); spee
    Mandarin anything Chinese but that, and Taiwanese and Hakka a voice of their
    own, which no phone or computer has yet; elsewhere the language is enough. */
 function ttsSpeaks(code, tag){
+  code = String(code).replace(/-mt$/, '');                 // our own translation kept beside a published one: same language
   tag = String(tag || '').replace(/_/g, '-').toLowerCase();
   const base = tag.split('-')[0], canto = base === 'yue' || /-(hk|mo)(-|$)/.test(tag) || /yue/.test(tag);
   if (code === 'yue') return canto && (base === 'yue' || base === 'zh');
@@ -43,6 +44,7 @@ function ttsSpeaks(code, tag){
   return !!want && base === want.split('-')[0].toLowerCase();
 }
 function ttsVoiceFor(code){                                 // -> the best voice that truly reads this language, or null
+  code = String(code).replace(/-mt$/, '');
   const want = (TTS_LANG[code] || '').toLowerCase(), norm = v => v.lang.replace(/_/g, '-').toLowerCase();
   const c = ttsVoices.filter(v => ttsSpeaks(code, v.lang)); if (!c.length) return null;
   const exact = c.filter(v => norm(v) === want), pool = exact.length ? exact : c;

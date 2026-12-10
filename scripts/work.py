@@ -280,8 +280,8 @@ def jobs():
             out.append((f"trial-{code}", f"try the candidate models on a few {t['name']} chapters and score them",
                         done, total, [sys.executable, str(S / "trial_lang.py"), "--lang", code]))
     for code in TARGETS:
-        if code == "en" or TARGETS[code].get("mt") or TARGETS[code].get("trial"):
-            continue                                        # mt: the chat model does not write it (README)
+        if code == "en" or TARGETS[code].get("mt") or TARGETS[code].get("trial") or TARGETS[code].get("kept"):
+            continue                                        # mt: the chat model does not write it (README); kept: its language has one
         out.append((f"lexicon-{code}", f"translate the lexicon into {TARGETS[code]['name']}",
                     count_lines(LEX / f"{code}.jsonl"), count_lines(LEX / "entries.jsonl"),
                     [sys.executable, str(S / "translate_lexicon.py"), "--lang", code]))

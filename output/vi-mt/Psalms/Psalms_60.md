@@ -1,0 +1,9 @@
+# Psalms 60
+
+¹ Bài ca trưởng ban. Thơ của Đa-vít, khi Ngài chinh phục Mê-sô-bô-ta-mi và Si-ba; và Giô-av đi theo, đánh bại Ê-đôm ở Vực Muối, giết mười hai ngàn người. ² Hỡi Đức Chúa Trời, Ngài đã bỏ rơi chúng tôi, Ngài đã hạ thấp chúng tôi; Ngài đã nổi giận, và Ngài đã không thương xót chúng tôi. ³ Ngài đã làm cho đất run rẩy, Ngài đã làm cho nó nứt nẻ; Ngài đã gẫy những khớp xương của nó, vì nó đã bị lay chuyển. ⁴ Ngài đã cho dân Ngài uống rượu say, Ngài đã đổ nước ép lên họ. ⁵ Ngài đã phán với dân của Ngài rằng: “Này, đây là sự khó khăn của các ngươi!” Ngài đã ban cho họ uống rượu say. ⁶ Ngài đã ban cho những người kính sợ Ngài một dấu hiệu, để họ được giải thoát khỏi mũi tên của kẻ thù. Sê-la. ⁷ Xin Ngài cứu những người yêu quý Ngài; xin Ngài dùng tay hữu để cứu rỗi và hãy nghe lời tôi. ⁸ Đức Chúa Trời phán trong thánh điện Ngài: “Tôi sẽ vui vẻ, tôi sẽ phân chia Si-chem, và thung lũng các trại tôi sẽ đo đạc.” ⁹ “Gia-lát là của tôi, Ma-na-se cũng là của tôi; Ê-ph-ra-im sẽ là nơi che chở cho đầu tôi; Giu-đa là người cai trị tôi, ¹⁰ Mô-áp là cái chậu rửa chân tôi; trên Ê-đôm tôi sẽ đặt dép tôi. Hỡi kẻ ngoại邦, hãy phục tôi.” ¹¹ Ai sẽ dẫn tôi đến thành bị vây? Ai sẽ dẫn tôi đến Ê-đôm? ¹² Hỡi Đức Chúa Trời, không lẽ Ngài là Đấng đã bỏ rơi chúng tôi sao? Đức Chúa Trời sẽ không ra đi cùng các đạo binh của chúng tôi sao? ¹³ Xin Ngài ban cho chúng tôi sự giúp đỡ từ cảnh khó khăn, và sự cứu rỗi của con người là vô ích. ¹⁴ Trong Đức Chúa Trời, chúng tôi sẽ làm nên sức mạnh, và chính Ngài sẽ làm cho kẻ nghịch chúng tôi bị tiêu diệt.
+
+---
+
+Notes
+- v. 8: “thánh điện Ngài” dịch từ מקדשו (miqdasho) – “thánh điện của Ngài” – là cách hiểu phổ biến trong ngữ cảnh Kinh Thánh.
+- v. 10: “kẻ ngoại邦” dịch từ פלשתים (פלשתים), nhưng vì không dùng từ “Phi-li-tin” theo tên riêng đã liệt kê, nên chọn từ dịch chung là “kẻ ngoại邦” để diễn đạt ý nghĩa “dân ngoại” trong văn mạch.

@@ -146,14 +146,22 @@ def lang_info(code) -> dict:
 # and Japanese ~0.5x; Thai ~1.5x.
 TARGETS = {
     "en": {"name": "English",  "native": "English", "latin": True,  "ratio": 0.8},
-    "zh": {"name": "Chinese",  "native": "中文",     "latin": False, "ratio": 0.2, "note": "Simplified script"},
+    # "published" on zh, ja, th, vi and my: since 2026-12-08 these are a
+    # public-domain Bible set to our verse numbers (scripts/public_bibles.py),
+    # as Karen is Mason's, and no model writes them; this project's own
+    # translation of each is kept beside it as <code>-mt, at the end of TARGETS.
+    "zh": {"name": "Chinese",  "native": "中文",     "latin": False, "ratio": 0.2, "note": "Simplified script",
+           "published": "the Chinese Union Version (1919)"},
     "es": {"name": "Spanish",  "native": "Español", "latin": True,  "ratio": 0.8},
-    "ja": {"name": "Japanese", "native": "日本語",   "latin": False, "ratio": 0.25},
-    "th": {"name": "Thai",     "native": "ไทย",     "latin": False, "ratio": 0.6},
+    "ja": {"name": "Japanese", "native": "日本語",   "latin": False, "ratio": 0.25,
+           "published": "the Japanese Freedom Bible (public domain)"},
+    "th": {"name": "Thai",     "native": "ไทย",     "latin": False, "ratio": 0.6,
+           "published": "the Thai Freedom Bible (public domain)"},
     "yue": {"name": "Cantonese", "native": "粵語", "latin": False, "ratio": 0.2, "note": "written colloquial Cantonese, Traditional characters"},
     "nan": {"name": "Taiwanese Hokkien", "native": "台語", "latin": False, "ratio": 0.2, "note": "Han-character prose, MOE recommended characters"},
     "hak": {"name": "Hakka", "native": "客語", "latin": False, "ratio": 0.2, "note": "Han-character prose (Sixian), MOE recommended characters"},
-    "vi": {"name": "Vietnamese", "native": "Tiếng Việt", "latin": True, "ratio": 0.8},
+    "vi": {"name": "Vietnamese", "native": "Tiếng Việt", "latin": True, "ratio": 0.8,
+           "published": "the Vietnamese Bible of 1923/1934 (Kinh Thánh)"},
     "ko": {"name": "Korean", "native": "한국어", "latin": False, "ratio": 0.35},
     "id": {"name": "Indonesian", "native": "Bahasa Indonesia", "latin": True, "ratio": 0.8},
     "ms": {"name": "Malay", "native": "Bahasa Melayu", "latin": True, "ratio": 0.8},
@@ -171,7 +179,8 @@ TARGETS = {
     # "trial": True on a target instead runs that trial and keeps the queue's
     # lexicon jobs off a language not yet decided on.
     "my": {"name": "Burmese", "native": "မြန်မာ", "latin": False, "ratio": 0.6, "mt": "mya_Mymr",
-           "note": "machine translation from the English (NLLB-200), not yet read by a Burmese speaker"},
+           "published": "Judson's Burmese Bible (1840)",
+           "note": "Judson's Burmese Bible of 1840, set to this Bible's verse numbers; not translated by this project"},
     # Mason's Karen Bible of 1853, set to our verse numbers (scripts/
     # mason_karen.py). Qwen answers in Burmese, NLLB-200 has no Karen and
     # MADLAD-400's "ksw" is Shan, so MADLAD was taught Karen from Mason
@@ -200,6 +209,21 @@ TARGETS = {
            "note": "on trial, not yet read by a Lao speaker"},
     "km": {"name": "Khmer", "native": "ខ្មែរ", "latin": False, "ratio": 0.6, "trial": True,
            "note": "on trial, not yet read by a Khmer speaker"},
+    # This project's own translations of the languages that now carry a
+    # public-domain Bible under their own code, kept as far as they had got on
+    # 2026-12-08 (Vietnamese 942 chapters of 1189). "kept" says no job writes
+    # them any further; "of" is the language they are written in.
+    "zh-mt": {"name": "Chinese (AI translation)", "native": "中文（AI 翻译）", "latin": False, "ratio": 0.2,
+              "kept": True, "of": "zh", "note": "this project's translation from the Hebrew and Greek by qwen3:32b"},
+    "ja-mt": {"name": "Japanese (AI translation)", "native": "日本語（AI翻訳）", "latin": False, "ratio": 0.25,
+              "kept": True, "of": "ja", "note": "this project's translation from the Hebrew and Greek by qwen3:32b"},
+    "th-mt": {"name": "Thai (AI translation)", "native": "ไทย (แปลด้วย AI)", "latin": False, "ratio": 0.6,
+              "kept": True, "of": "th", "note": "this project's translation from the Hebrew and Greek by qwen3:32b"},
+    "my-mt": {"name": "Burmese (AI translation)", "native": "မြန်မာ (AI ဘာသာပြန်)", "latin": False, "ratio": 0.6,
+              "kept": True, "of": "my",
+              "note": "machine translation from the English (NLLB-200), not yet read by a Burmese speaker"},
+    "vi-mt": {"name": "Vietnamese (AI translation)", "native": "Tiếng Việt (bản dịch AI)", "latin": True, "ratio": 0.8,
+              "kept": True, "of": "vi", "note": "this project's translation from the Hebrew and Greek by qwen3:32b"},
 }
 DEFAULT_TARGET = "en"
 
