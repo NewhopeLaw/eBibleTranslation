@@ -28,7 +28,7 @@ MENU = ["en",                          # ~1.5 billion, first and second language
         "id",                          # ~250 million
         "ja", "ja-mt", "ja-easy",      # ~125 million; Easy Japanese is for the same readers
         "vi", "vi-mt",                 # ~86 million
-        "ko",                          # ~81 million
+        "ko", "ko-mt",                 # ~81 million
         "tl",                          # ~80 million with second-language speakers
         "th", "th-mt",                 # ~60 million
         "my", "my-mt",                 # ~43 million

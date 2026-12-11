@@ -453,13 +453,13 @@ described once in `TARGETS` in `scripts/books.py`:
 | `nan` | Taiwanese Hokkien, Han-character prose (MOE characters) | `prompts/targets/nan.txt` | `targets/nan/` | `output/nan/` |
 | `hak` | Hakka, Han-character prose (Sixian, MOE characters) | `prompts/targets/hak.txt` | `targets/hak/` | `output/hak/` |
 | `vi` | Vietnamese — Kinh Thánh of 1923/1934, see below; ours is `vi-mt` | `prompts/targets/vi.txt` | `targets/vi/` | `output/vi/` |
-| `ko` | Korean | `prompts/targets/ko.txt` | `targets/ko/` | `output/ko/` |
+| `ko` | Korean — the Korean Revised Version (1952/1961), see below; ours is `ko-mt` | `prompts/targets/ko.txt` | `targets/ko/` | `output/ko/` |
 | `id` | Indonesian | `prompts/targets/id.txt` | `targets/id/` | `output/id/` |
 | `ms` | Malay | `prompts/targets/ms.txt` | `targets/ms/` | `output/ms/` |
 | `ja-easy` | やさしい日本語 (Easy Japanese: short sentences, furigana on all but the most basic kanji) | `prompts/targets/ja-easy.txt` | `targets/ja-easy/` | `output/ja-easy/` |
 | `ksw` | Sgaw Karen — Mason's Karen Bible of 1853, set to our verse numbers, see below | — | `targets/ksw/` (names only) | `output/ksw/` |
 | `my` | Burmese — Judson's Bible of 1840, see below; ours (NLLB-200 from our English) is `my-mt` | — | `targets/my/` | `output/my/` |
-| `zh-mt` `ja-mt` `th-mt` `my-mt` `vi-mt` | this project's own translations of those five, kept as far as they had got | — | — | `output/<code>-mt/` |
+| `zh-mt` `ja-mt` `th-mt` `my-mt` `vi-mt` `ko-mt` | this project's own translations of those six, kept as far as they had got | — | — | `output/<code>-mt/` |
 
 Easy Japanese writes furigana as `{漢字|かんじ}`; the reader and dashboard
 render it as ruby text, the markdown output as 漢字（かんじ）.
@@ -519,7 +519,7 @@ two published Burmese Bibles, so `my` is an `mt` target too, written from our
 English by `mt_translate.py`, which keeps it out of Zawgyi and closes up
 syllable spacing. Like the Karen, it was never read by a speaker.
 
-### Public-domain Bibles in five languages' places
+### Public-domain Bibles in six languages' places
 
 On 2026-12-08 our Chinese, Japanese, Thai, Vietnamese and Burmese were each
 set beside the public-domain Bible of the language on eBible.org and both
@@ -544,9 +544,23 @@ Our own translations are kept beside them as `zh-mt`, `ja-mt`, `th-mt`,
 `my-mt` and `vi-mt` (`kept` in TARGETS: no job writes them further), and the
 reader offers each under its language, with a line saying whose it is.
 Vietnamese stopped at 942 chapters, so `vi-mt` is left out of a complete-only
-build. Korean was tried too, but eBible's 1910 Korean is damaged as packaged -
-whole runs a verse late, verses folded into their neighbours behind bracketed
-English references - so `ko` stays ours. Taiwanese and Hakka are made from
+build.
+
+Korean followed on 2026-12-10. eBible's Korean is damaged as packaged - whole
+runs a verse late, verses folded into their neighbours behind bracketed English
+references - so the text is CrossWire's SWORD module of the same Korean Revised
+Version (개역성경, 1952/1961), taken from Wikisource and public domain. It is
+laid out on the NRSV's verses, which part from the King James's in 3 John and 2
+Corinthians 13, and the importer puts those right. Where Korean word order runs
+two verses into one sentence, the Revised Version prints them joined; the
+importer divides them where the words allow (Isaiah 30:2 begins "그들이 바로의")
+and by length where they have been reordered, and the notes say which. Romans
+16:24 is "(없음)", not in the text, in the Revised Version; it is written by hand
+in the Revised Version's own wording of that blessing (2 Thessalonians 3:18),
+from `targets/ko/hand.json`. Read against our English, one run of verses in
+1,189 chapters leans to a neighbour, against 27 in eBible's copy and 13 in our
+own. Our 185 chapters are kept as `ko-mt`, left out of a complete-only build.
+Taiwanese and Hakka are made from
 `output/zh`, so a new run of either now starts from the Union Version.
 
 Shan (Tai Yai, `shn`) is on trial; the trial was run on 2026-11-22 and nothing
@@ -821,10 +835,11 @@ model, reading and building APKs do not.
   the one list the APK, the dashboard's language menu and its mobile preview
   all read):
   - English, Spanish — `qwen3:32b`, from the Hebrew and Greek
-  - Chinese, Japanese, Thai, Vietnamese, Burmese — public-domain Bibles set to
+  - Chinese, Japanese, Thai, Vietnamese, Burmese, Korean — public-domain Bibles set to
     our verse numbers (`scripts/public_bibles.py`); our own translations of
     the first four are kept beside them, finished (`zh-mt`, `ja-mt`, `th-mt`,
-    `my-mt`), and Vietnamese as far as it got (`vi-mt`, 942 chapters)
+    `my-mt`), and Vietnamese and Korean as far as they got (`vi-mt`, 942
+    chapters; `ko-mt`, 185)
   - Taiwanese, Hakka — from our Mandarin: word table, then `qwen3.5:35b-a3b`;
     both read aloud by voices made for them (`docs/taiwanese-student.md`,
     `docs/hakka-student.md`), on the PC and in the APK
@@ -835,7 +850,7 @@ model, reading and building APKs do not.
     Genesis to 2 Samuel 13 by Claude agents from the Hebrew
 - [ ] Cantonese — 156 of 1,189 chapters
 - [ ] Easy Japanese — one chapter, as a test of the rules
-- [ ] Korean, Indonesian, Malay — declared in `TARGETS`, nothing
+- [ ] Indonesian, Malay — declared in `TARGETS`, nothing
   translated
 - [ ] A verifier report over every chapter of every finished language.
   `logs/verify_<lang>.md` covers all 1,189 chapters for English, Spanish, Thai

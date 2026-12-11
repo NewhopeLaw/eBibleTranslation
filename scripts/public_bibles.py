@@ -13,8 +13,9 @@ Bible). The published Bibles were as near or nearer, and read side by side
 they did not make the slips ours did - Saul spelt as Paul in Japanese, Psalm
 77's clouds turned to talking waves in Thai, Burmese that is our English put
 through NLLB. A Bible its readers already know, checked by generations of
-them, is worth more than one a model wrote last month. (Korean was tried too;
-see EDITIONS for why it is not here.) So, as Mason's Bible
+them, is worth more than one a model wrote last month. (Korean followed on
+2026-12-10, from CrossWire rather than eBible; see EDITIONS for why.) So, as
+Mason's Bible
 did for Karen (scripts/mason_karen.py), each of these is now the text under
 its language's own code, and "published" in TARGETS keeps every model off it.
 
@@ -59,31 +60,103 @@ from books import BOOKS, slug                           # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 REFS = ROOT / "sources" / "references"
 
-# our code: (eBible id, what the reader and the engine line call it)
+# our code: (eBible id, or "sword:<module>" for a CrossWire module, and what
+# the reader and the engine line call it)
 EDITIONS = {
     "zh": ("cmn-cu89s", "the Chinese Union Version (1919), 新标点和合本"),
     "ja": ("jpnm", "the Japanese Freedom Bible (フリーダム・バイブル), public domain"),
     "th": ("thafb", "the Thai Freedom Bible (พระคัมภีร์แห่งเสรีภาพ), public domain"),
     "my": ("myajvb", "Judson's Burmese Bible (1840)"),
     "vi": ("vie1934", "the Vietnamese Bible of 1923/1934 (Kinh Thánh)"),
+    # Not eBible's public-domain Korean ("kor"), which was tried on 2026-12-08
+    # and is damaged as packaged: whole runs sit one verse late (its
+    # Deuteronomy 4:18 and 4:19 are the same verse), others are folded into
+    # their neighbour behind a bracketed English reference, "[ (Psalms 15:6)",
+    # and many chapters lose their last verse. CrossWire's module of the same
+    # Revised Version, taken from Wikisource, has none of that.
+    "ko": ("sword:korrv", "the Korean Revised Version (1952/1961), 개역성경"),
 }
-# Korean is not here. eBible's public-domain Korean ("kor", 1910) was tried on
-# 2026-12-08 and is damaged as packaged: whole runs sit one verse late (its
-# Deuteronomy 4:18 and 4:19 are the same verse), others are folded into their
-# neighbour behind a bracketed English reference, "[ (Psalms 15:6)", and many
-# chapters lose their last verse. Our own Korean stays until a sound text is found.
 # Where the edition's last verse of a chapter may hold our last two. Revelation
 # 12:18 is only cut where the edition marks it inline (the Vietnamese,
 # "(12-18)"); the others print it as the start of 13:1, "I stood", and ours
 # keeps its own.
 SPLIT = [("3 John", 1, 15), ("Revelation", 12, 18)]
+# Where Korean syntax runs two verses into one sentence, the Revised Version
+# prints them joined under the first number, and leaves the second empty.
+JOINED = {"ko": [("Psalms", 72, 20), ("Isaiah", 30, 2), ("Isaiah", 48, 2), ("Jeremiah", 21, 2),
+                 ("Ezekiel", 24, 5), ("Acts", 15, 26), ("Romans", 9, 2)]}
+# The words a verse of ours begins with, where an edition's text gives a clean
+# place to cut: the Korean ends Revelation 12:17 with the dragon standing on
+# the sand, and the doxology closing Psalm 72 stands apart from its prayer. Where
+# the joined words have been reordered there is no such place, and the cut is
+# made by length, as elsewhere.
+AT = {("ko", "Revelation", 12, 18): "바다 모래 위에 섰더라", ("ko", "Psalms", 72, 20): "이새의 아들",
+      ("ko", "Isaiah", 30, 2): "그들이 바로의", ("ko", "3 John", 1, 15): "평강이 네게",
+      ("ko", "Romans", 9, 2): "내게 큰 근심이", ("ko", "Psalms", 54, 2): "십 인이",
+      ("ko", "1 Kings", 22, 44): "산당은", ("ko", "1 Samuel", 21, 1): "다윗은 일어나",
+      ("ko", "Isaiah", 48, 2): "거룩한 성", ("ko", "Jeremiah", 21, 2): "바벨론 왕 느부갓네살이",
+      ("ko", "Ezekiel", 24, 5): "그 뼈를 위하여"}
+# The Revised Version is sparing with punctuation, so a Korean verse may be cut
+# at any space; a comma, where there is one, is the better place.
+SOFT = {"ko": ","}
 CJK = "\u3040-\u30ff\u3400-\u9fff\uf900-\ufaff\uff00-\uffef"
 # Where a verse may be cut, per script: after these marks.
-CUT_AT = {"zh": "，。；：！？、」）", "ja": "、。；：！？」）", "th": " ", "my": "၊။", "vi": ",.;:!? "}
+CUT_AT = {"zh": "，。；：！？、」）", "ja": "、。；：！？」）", "th": " ", "my": "၊။", "vi": ",.;:!? ", "ko": ",.;:!? "}
+
+
+def sword(module):
+    """{book: {"c:v" | "c:title": text}} from a CrossWire module in
+    sources/references/<module>/, a Psalm's title taken from its markup as
+    scripts/mason_karen.py takes Mason's."""
+    from pysword.modules import SwordModules
+    from karen_corpus import SWORD_NAMES
+    home = REFS / module
+    if not (home / "mods.d").exists():
+        home.mkdir(parents=True, exist_ok=True)
+        blob = G.fetch(f"https://www.crosswire.org/ftpmirror/pub/sword/packages/rawzip/{module}.zip")
+        zipfile.ZipFile(io.BytesIO(blob)).extractall(home)
+    mods = SwordModules(str(home))
+    bible = mods.get_bible_from_module(next(iter(mods.parse_modules())))
+    out = {}
+    for books in bible.get_structure().get_books().values():
+        for book in books:
+            ours = SWORD_NAMES.get(book.name, book.name)
+            if ours not in {m["name"] for m in BOOKS.values()}:
+                continue
+            seq = out.setdefault(ours, {})
+            for ch in range(1, book.num_chapters + 1):
+                for v in range(1, book.chapter_lengths[ch - 1] + 1):
+                    try:
+                        raw = bible.get(books=[book.name], chapters=[ch], verses=[v], clean=False) or ""
+                    except Exception:                    # noqa: BLE001 - a verse the module leaves empty
+                        raw = ""
+                    raw = re.sub(r"<note.*?</note>", "", raw, flags=re.S)
+                    t = re.search(r"<title[^>]*>(.*?)</title>", raw, re.S)
+                    if t and ours == "Psalms" and v == 1:
+                        seq[f"{ch}:title"] = re.sub(r"<[^>]+>", "", t.group(1)).strip()
+                    raw = re.sub(r"<title.*?</title>", "", raw, flags=re.S)
+                    text = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", raw)).strip()
+                    if text:
+                        seq[f"{ch}:{v}"] = text
+    if module == "korrv":
+        # The module is laid out on the NRSV's verses, not the King James's,
+        # and the two part in a few places the map in versify.py does not
+        # expect. 3 John's last verse is one in the King James, and 2
+        # Corinthians 13 runs to 14 there: its holy kiss, which the Korean
+        # puts at the end of verse 11, is verse 12.
+        j = out["3 John"]
+        j["1:14"] = j["1:14"] + " " + j.pop("1:15")
+        k = out["2 Corinthians"]
+        i = k["13:11"].index("거룩하게 입맞춤으로")
+        k["13:14"], k["13:13"] = k.pop("13:13"), k["13:12"]
+        k["13:11"], k["13:12"] = k["13:11"][:i].strip(), k["13:11"][i:].strip()
+    return out
 
 
 def edition(eid):
     """{book: {"c:v" | "c:title": text}} from the eBible USFM, titles kept."""
+    if eid.startswith("sword:"):
+        return sword(eid[6:])
     z = REFS / f"{eid}_usfm.zip"
     if not z.exists():
         REFS.mkdir(parents=True, exist_ok=True)
@@ -172,8 +245,11 @@ def cut(lang, text, weights):
         aim = len(text) * run / total
         # The end of a sentence or a quotation is the likelier verse end, so a
         # mark after one counts as nearer than it is.
-        best = min((s for s in spots if s > start), default=None,
-                   key=lambda s: abs(s - aim) - (len(text) * 0.15 if text[s - 2:s].strip()[-1:] in ENDS + CLOSE else 0))
+        def far(s):
+            before = text[s - 2:s].strip()[-1:]
+            return abs(s - aim) - (len(text) * 0.15 if before in ENDS + CLOSE else
+                                   len(text) * 0.1 if before and before in SOFT.get(lang, "") else 0)
+        best = min((s for s in spots if s > start), default=None, key=far)
         if best is None:
             return None
         while best < len(text) and text[best] in CLOSE:      # a closing quote stays with its words
@@ -222,6 +298,9 @@ def chapter(lang, ed, english, book, ch, ours):
                      and versify.to_kjv(book, c, x)[:2] == (kc, kv)]
             pair = sorted([(ch, v)] + other[:1])
             pieces = cut(lang, text, [len(en_verse(book, c, x)) for c, x in pair]) if len(pair) == 2 else None
+            at = AT.get((lang, book) + pair[-1]) if len(pair) == 2 else None
+            if at and text.find(at) > 0:
+                pieces = [text[:text.index(at)].strip(), text[text.index(at):].strip()]
             if pieces:
                 new[v] = pieces[pair.index((ch, v))]; how[v] = "cut"
             continue
@@ -295,7 +374,14 @@ def main():
                 mtp = mt / f"{slug(book)}_{ch:02d}.json"
                 mine = json.loads(mtp.read_text(encoding="utf-8"))["verses"] if mtp.exists() else {}
                 notes = []
-                for b, c, v in SPLIT:
+                # Where a cut by length fell near a clean place, it is moved there.
+                for (l, b, c, v), at in AT.items():
+                    if (l, b, c) == (lang, book, ch) and how.get(v) == "cut" and new.get(v - 1):
+                        whole = new[v - 1] + " " + new[v]
+                        if at in whole and whole.index(at) > 0:
+                            i = whole.index(at)
+                            new[v - 1], new[v] = whole[:i].strip(), whole[i:].strip()
+                for b, c, v in SPLIT + JOINED.get(lang, []):
                     # The edition's last verse holds our last two (3 John 14 and 15).
                     if (b, c) == (book, ch) and not new.get(v) and new.get(v - 1) and v - 1 not in how:
                         # The Vietnamese marks it inline, "1: 15" or "(12-18)".
@@ -304,7 +390,13 @@ def main():
                             new[v - 1], new[v] = new[v - 1][:m.start()].strip(), new[v - 1][m.end():].strip()
                             how[v - 1] = how[v] = "cut"
                             continue
-                        if b == "Revelation":
+                        at = AT.get((lang, b, c, v))
+                        if at and at in new[v - 1]:
+                            i = new[v - 1].index(at)
+                            new[v - 1], new[v] = new[v - 1][:i].strip(), new[v - 1][i:].strip()
+                            how[v - 1] = how[v] = "cut"
+                            continue
+                        if b == "Revelation" and (b, c, v) in SPLIT:
                             continue
                         pieces = cut(lang, new[v - 1], [len(english.get(v - 1, "x")), len(english.get(v, "x"))])
                         if pieces:

@@ -146,7 +146,7 @@ def lang_info(code) -> dict:
 # and Japanese ~0.5x; Thai ~1.5x.
 TARGETS = {
     "en": {"name": "English",  "native": "English", "latin": True,  "ratio": 0.8},
-    # "published" on zh, ja, th, vi and my: since 2026-12-08 these are a
+    # "published" on zh, ja, th, vi, ko and my: since 2026-12-08 these are a
     # public-domain Bible set to our verse numbers (scripts/public_bibles.py),
     # as Karen is Mason's, and no model writes them; this project's own
     # translation of each is kept beside it as <code>-mt, at the end of TARGETS.
@@ -162,7 +162,8 @@ TARGETS = {
     "hak": {"name": "Hakka", "native": "客語", "latin": False, "ratio": 0.2, "note": "Han-character prose (Sixian), MOE recommended characters"},
     "vi": {"name": "Vietnamese", "native": "Tiếng Việt", "latin": True, "ratio": 0.8,
            "published": "the Vietnamese Bible of 1923/1934 (Kinh Thánh)"},
-    "ko": {"name": "Korean", "native": "한국어", "latin": False, "ratio": 0.35},
+    "ko": {"name": "Korean", "native": "한국어", "latin": False, "ratio": 0.35,
+           "published": "the Korean Revised Version (1952/1961)"},
     "id": {"name": "Indonesian", "native": "Bahasa Indonesia", "latin": True, "ratio": 0.8},
     "ms": {"name": "Malay", "native": "Bahasa Melayu", "latin": True, "ratio": 0.8},
     # Written by Claude agents in a Claude Code session (scripts/session_chapter.py),
@@ -224,6 +225,8 @@ TARGETS = {
               "note": "machine translation from the English (NLLB-200), not yet read by a Burmese speaker"},
     "vi-mt": {"name": "Vietnamese (AI translation)", "native": "Tiếng Việt (bản dịch AI)", "latin": True, "ratio": 0.8,
               "kept": True, "of": "vi", "note": "this project's translation from the Hebrew and Greek by qwen3:32b"},
+    "ko-mt": {"name": "Korean (AI translation)", "native": "한국어 (AI 번역)", "latin": False, "ratio": 0.35,
+              "kept": True, "of": "ko", "note": "this project's translation from the Hebrew and Greek by qwen3:32b"},
 }
 DEFAULT_TARGET = "en"
 
