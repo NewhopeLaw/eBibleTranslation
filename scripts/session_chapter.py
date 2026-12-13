@@ -50,10 +50,39 @@ LOG_PATH = ROOT / "logs" / "session.jsonl"
 T.CONFIG["consult_lxx"] = False
 # A language that shares a Unicode block with another is told from it by its
 # letters (see trial_lang.py's Shan plan, which these are taken from).
-OWN = {"shn": "ၵ-ႊ"}
+OWN = {"shn": "ၵ-ႊ", "ja-easy": "ぁ-ゖ"}
 FOREIGN = {"shn": "ကခစဆညနဖဟအ"}
 LATIN = re.compile(r"[A-Za-z]{2,}")
 BY_NAME = {slug(m["name"]).lower(): c for c, m in BOOKS.items()}
+
+
+RUBY = re.compile(r"\{([^{}|]+)\|([^{}|]+)\}")
+KANJI = re.compile(r"[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff々]")
+
+
+def basic_kanji():
+    """The kanji Easy Japanese may write bare: the list in its rules file,
+    read from there so the rule and the check cannot part."""
+    rules = (ROOT / "prompts" / "targets" / "ja-easy.txt").read_text(encoding="utf-8")
+    listed = re.search(r"ごく基本の漢字（(.*?)）", rules).group(1).replace("一〜十", "一二三四五六七八九十")
+    return set(KANJI.findall(listed))
+
+
+def furigana_faults(text, basic):
+    """What is wrong with a verse's furigana: a reading over no kanji, a
+    reading not in kana, or a kanji outside the basic list left without one."""
+    faults = []
+    for base, reading in RUBY.findall(text):
+        if not KANJI.search(base):
+            faults.append(f"{{{base}|{reading}}} has no kanji")
+        if not re.fullmatch(r"[ぁ-ゖァ-ヺー・]+", reading):
+            faults.append(f"{{{base}|{reading}}} reading not in kana")
+    bare = sorted(set(KANJI.findall(RUBY.sub("", text))) - basic)
+    if bare:
+        faults.append("no furigana on " + "".join(bare))
+    if "{" in RUBY.sub("", text) or "}" in RUBY.sub("", text):
+        faults.append("a brace left open")
+    return faults
 
 
 def book_code(arg):
@@ -124,6 +153,11 @@ def save(lang, code, ch, draft, engine):
     loops = [n for n, t in parsed.items() if T.find_loop(t)]
     if loops:
         wrong.append(f"verses that loop {loops}")
+    if lang == "ja-easy":
+        basic = basic_kanji()
+        ruby = {n: f for n, t in parsed.items() if (f := furigana_faults(t, basic))}
+        if ruby:
+            wrong.append("furigana: " + "; ".join(f"v{n}: {', '.join(f)}" for n, f in sorted(ruby.items())))
     if wrong:
         print(f"NOT SAVED {meta['name']} {ch}: " + "; ".join(wrong))
         return 1

@@ -54,6 +54,9 @@ def clean(text):
     """Verse text alone: the module's footnotes and headings are markup pysword
     strips when asked, but a stray tag or doubled space still gets through."""
     text = re.sub(r"<[^>]+>", "", text or "")
+    # Three verses (Matthew 22:24 and 27:10, Hebrews 2:13) carry a footnote the
+    # module never marked up, left in the verse as raw USFM.
+    text = re.sub(r"\\f\b.*?\\f\*", "", text)
     # The module runs its clauses together after a comma or a full stop; the
     # printed Bible, and the pasted page it was checked against, put a space
     # there, and a model should learn to write what a reader is used to.

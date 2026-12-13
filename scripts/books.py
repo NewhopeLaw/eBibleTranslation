@@ -164,15 +164,20 @@ TARGETS = {
            "published": "the Vietnamese Bible of 1923/1934 (Kinh Thánh)"},
     "ko": {"name": "Korean", "native": "한국어", "latin": False, "ratio": 0.35,
            "published": "the Korean Revised Version (1952/1961)"},
-    "id": {"name": "Indonesian", "native": "Bahasa Indonesia", "latin": True, "ratio": 0.8},
-    "ms": {"name": "Malay", "native": "Bahasa Melayu", "latin": True, "ratio": 0.8},
+    # Indonesian, Malay, Lao and Khmer were set aside on 2026-12-10, before any
+    # of them had a chapter, so the work left could be finished first. Their
+    # entries are in git (041685ad) and their prompts, names and trial chapters
+    # stay under prompts/targets/, targets/ and trials/ for when they return.
     # Written by Claude agents in a Claude Code session (scripts/session_chapter.py),
     # not by the model on the GPU: the user asked for it to be done that way,
     # fifty agents at once, rather than wait weeks for qwen on one card.
     "tl": {"name": "Tagalog", "native": "Tagalog", "latin": True, "ratio": 0.9,
            "note": "written by Claude agents from the Hebrew and Greek, not yet read by a Tagalog speaker"},
+    # Written the same way, twenty agents at a time, on 2026-12-10: the user asked
+    # for it, and furigana on every kanji outside a short list is a rule a
+    # checker can hold an agent to (session_chapter.py, save).
     "ja-easy": {"name": "Easy Japanese", "native": "やさしい日本語", "latin": False, "ratio": 0.3,
-                "note": "yasashii nihongo: short sentences, common words, furigana as {漢字|かんじ}"},
+                "note": "yasashii nihongo: short sentences, common words, furigana as {漢字|かんじ}; written by Claude agents from the Hebrew and Greek"},
     # Written by NLLB-200 from our English (scripts/mt_translate.py). A trial
     # of four chapters (scripts/trial_lang.py, trials/my/report.md) put it
     # well ahead of both Qwens, which wrote fluent Burmese that at times said
@@ -203,13 +208,6 @@ TARGETS = {
     # chapter's engine line says which wrote it.
     "shn": {"name": "Shan", "native": "တႆး", "latin": False, "ratio": 0.6, "mt": "shn_Mymr",
             "note": "Tai Yai, in Shan script; machine translation, not yet read by a Shan speaker"},
-    # Lao and Khmer, on trial since 2026-12-06: Thai's two neighbours, and the
-    # two languages of the region NLLB-200 and MADLAD-400 both list that had
-    # no Bible here. Which model writes each is what the trial is for.
-    "lo": {"name": "Lao", "native": "ລາວ", "latin": False, "ratio": 0.6, "trial": True,
-           "note": "on trial, not yet read by a Lao speaker"},
-    "km": {"name": "Khmer", "native": "ខ្មែរ", "latin": False, "ratio": 0.6, "trial": True,
-           "note": "on trial, not yet read by a Khmer speaker"},
     # This project's own translations of the languages that now carry a
     # public-domain Bible under their own code, kept as far as they had got on
     # 2026-12-08 (Vietnamese 942 chapters of 1189). "kept" says no job writes

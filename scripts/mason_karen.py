@@ -33,6 +33,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 import translate as T                                   # noqa: E402
+import versify                                          # noqa: E402
 from books import BOOKS, slug                           # noqa: E402
 from karen_corpus import MODULE_DIR, SWORD_NAMES, clean  # noqa: E402
 
@@ -219,7 +220,7 @@ def main():
     args = ap.parse_args()
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     mason = read_mason()
-    written, hollow = 0, []
+    written, hollow, src = 0, [], versify.source_verses()
     for meta in BOOKS.values():
         book = meta["name"]
         ch = 1
@@ -228,7 +229,9 @@ def main():
             if not jpath.exists():
                 break
             rec = json.loads(jpath.read_text(encoding="utf-8"))
-            ours = sorted(rec["verses"], key=int)
+            # The source's verses, not the ones already in the file: a verse the
+            # source gains (Romans 16:25-27, 2026-12-12) would never be asked for.
+            ours = [str(v) for c, v in src[book] if c == ch]
             new = chapter(mason[book], book, ch, ours)
             empty = [k for k in ours if not new.get(k)]
             if empty:

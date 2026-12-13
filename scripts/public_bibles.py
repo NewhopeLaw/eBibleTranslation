@@ -153,6 +153,27 @@ def sword(module):
     return out
 
 
+# Words of the Union Version whose rare character eBible's file lost, leaving
+# a space where it stood; read against the printed text.
+UNION_WORDS = [("怨 ", "怨讟"), ("谤 ", "谤讟"), ("戴 与", "戴鵀与"), ("枪 刺", "枪鐏刺"),
+               ("茵 ", "茵陈")]
+
+
+def union_gaps(text):
+    """eBible's Union Version has lost a handful of characters, each now a
+    space: 仑 from every name that ends in it or holds it (Hebron is 希伯,
+    which is Eber's name too; Sharon is 沙, Aijalon 亚雅, Beth-horon 伯·和),
+    and a few rare ones from ordinary words (繸子 the tassel, 茵陈 wormwood,
+    谤讟 slander). Inside a name, marked \\pn, a space after a character is
+    never right, and is always 仑; a name that is short of its own, Eber,
+    has no space. The words are mended by what stands round the gap."""
+    text = re.sub(r"(\\pn )([^\\]*)(?=\\pn\*)",
+                  lambda m: m.group(1) + re.sub(f"(?<=[{CJK}]) (?=[{CJK}·]|$)", "仑", m.group(2)), text)
+    for gap, word in UNION_WORDS:
+        text = text.replace(gap, word)
+    return re.sub(f"(?<=[{CJK}]) 子", "繸子", text)
+
+
 def edition(eid):
     """{book: {"c:v" | "c:title": text}} from the eBible USFM, titles kept."""
     if eid.startswith("sword:"):
@@ -167,6 +188,8 @@ def edition(eid):
             if not name.lower().endswith(".usfm"):
                 continue
             text = zf.read(name).decode("utf-8", "replace")
+            if eid == "cmn-cu89s":
+                text = union_gaps(text)
             m = re.search(r"\\id\s+(\w+)", text)
             book = G.USFM.get(m.group(1).upper()) if m else None
             if not book:
@@ -198,6 +221,12 @@ def edition(eid):
 
 def tidy(lang, t):
     t = t.replace("\u200b", "").replace("\u3000", " ")
+    t = re.sub(r"\\\+?\w+\*?", " ", t)      # a nested name mark, \\+pn, that MARKUP does not know
+    if lang == "zh":
+        # The stump of Isaiah 6:13 and 44:19 (a rare character the modern
+        # printings write 墩) is a letter of another alphabet in eBible's file.
+        # (The characters it lost outright are put back in union_gaps.)
+        t = t.replace("\u2d8d", "墩")
     if lang in ("zh", "ja"):
         # The Union Version spaces a proper name off (it was underlined in
         # print) and sets a space before 神; neither belongs in the text.
@@ -339,6 +368,22 @@ def chapter(lang, ed, english, book, ch, ours):
     return new, how
 
 
+
+def romans_end(ed):
+    """The end of Romans, set to the verses it has here. The Freedom Bibles
+    print the doxology after 14:23, as some manuscripts do; the Chinese and
+    the Vietnamese give Erastus' greeting a verse of its own, 24, and have no
+    24 of the older kind, the grace, which then comes from hand.json."""
+    if ed.get("14:24") and not ed.get("16:25"):
+        for i in range(3):
+            ed[f"16:{25 + i}"] = ed[f"14:{24 + i}"]
+    if ERASTUS.search(ed.get("16:24") or ""):
+        ed["16:23"] = ed["16:23"] + " " * ed["16:23"][-1:].isascii() + ed.pop("16:24")
+
+
+ERASTUS = re.compile("以拉都|Ê-rát")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--lang", required=True, help="a code in EDITIONS, or all")
@@ -363,6 +408,8 @@ def main():
         for meta in sorted(BOOKS.values(), key=lambda m: m["num"]):
             book = meta["name"]
             ed = {k: tidy(lang, t) for k, t in ed_all.get(book, {}).items()}
+            if book == "Romans":
+                romans_end(ed)
             chs = {}
             for c, v in src[book]:
                 chs.setdefault(c, []).append(v)
