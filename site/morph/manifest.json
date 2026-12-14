@@ -35,11 +35,11 @@
   "built": 1790642722.9043539
  },
  "search-index": {
-  "count": 41008040,
+  "count": 41008215,
   "unit": "postings",
   "note": "24 texts indexed for search",
   "script": "build_index.py",
-  "built": 1797186079.9549942
+  "built": 1797191261.6626852
  },
  "morphology": {
   "count": 442835,
