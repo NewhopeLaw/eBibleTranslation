@@ -20,12 +20,11 @@ CSS = r"""
 JS = r"""
 /* ---------- read aloud: right-click a selection or a verse ---------- */
 const TTS_LANG = {en:'en-US', zh:'zh-CN', es:'es-ES', ja:'ja-JP', 'ja-easy':'ja-JP', th:'th-TH', yue:'zh-HK', nan:'nan-TW', hak:'hak-TW',
-                  vi:'vi-VN', ko:'ko-KR', ug:'ug-CN', id:'id-ID', ms:'ms-MY', my:'my-MM', ksw:'ksw-MM', hbo:'he-IL', arc:'he-IL', grc:'el-GR', lxx:'el-GR'};
+                  vi:'vi-VN', ko:'ko-KR', id:'id-ID', ms:'ms-MY', my:'my-MM', ksw:'ksw-MM', hbo:'he-IL', arc:'he-IL', grc:'el-GR', lxx:'el-GR'};
 const TTS_NOTE = {nan:'no phone or computer has a Taiwanese voice, and a Mandarin one would read it as Mandarin',
                   hak:'no phone or computer has a Hakka voice, and a Mandarin one would read it as Mandarin',
                   grc:'Modern Greek pronunciation', hbo:'Modern Hebrew pronunciation', arc:'Modern Hebrew pronunciation',
-                  ksw:'no phone or computer ships a Sgaw Karen voice yet; a Burmese voice would misread it',
-                  ug:'few phones or computers ship a Uyghur voice'};
+                  ksw:'no phone or computer ships a Sgaw Karen voice yet; a Burmese voice would misread it'};
 let ttsVoices = [];
 if ('speechSynthesis' in window) { ttsVoices = speechSynthesis.getVoices(); speechSynthesis.onvoiceschanged = () => { ttsVoices = speechSynthesis.getVoices(); }; }
 /* Whether a voice tagged so reads this language, rather than a neighbour of it.
@@ -36,6 +35,7 @@ if ('speechSynthesis' in window) { ttsVoices = speechSynthesis.getVoices(); spee
    Mandarin anything Chinese but that, and Taiwanese and Hakka a voice of their
    own, which no phone or computer has yet; elsewhere the language is enough. */
 function ttsSpeaks(code, tag){
+  code = String(code).replace(/-mt$/, '');                 // our own translation kept beside a published one: same language
   tag = String(tag || '').replace(/_/g, '-').toLowerCase();
   const base = tag.split('-')[0], canto = base === 'yue' || /-(hk|mo)(-|$)/.test(tag) || /yue/.test(tag);
   if (code === 'yue') return canto && (base === 'yue' || base === 'zh');
@@ -44,6 +44,7 @@ function ttsSpeaks(code, tag){
   return !!want && base === want.split('-')[0].toLowerCase();
 }
 function ttsVoiceFor(code){                                 // -> the best voice that truly reads this language, or null
+  code = String(code).replace(/-mt$/, '');
   const want = (TTS_LANG[code] || '').toLowerCase(), norm = v => v.lang.replace(/_/g, '-').toLowerCase();
   const c = ttsVoices.filter(v => ttsSpeaks(code, v.lang)); if (!c.length) return null;
   const exact = c.filter(v => norm(v) === want), pool = exact.length ? exact : c;

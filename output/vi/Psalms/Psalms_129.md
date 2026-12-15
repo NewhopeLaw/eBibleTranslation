@@ -1,0 +1,3 @@
+# Psalms 129
+
+¹ Từ khi tôi còn thơ ấu, chúng nó thường hà hiếp tôi, Y-sơ-ra-ên đáng nói, ² Từ khi tôi còn thơ ấu, chúng nó thường hà hiếp tôi, Nhưng không thắng hơn tôi được. ³ Các nông phu cày trên lưng tôi, Xẻ đường cày mình dài theo trên đó. ⁴ Đức Giê-hô-va là công bình; Ngài đã chặt những dây kẻ ác. ⁵ Nguyện những kẻ ghét Si-ôn Bị hổ thẹn và lui lại sau. ⁶ Nguyện chúng nó như cỏ nơi nóc nhà, Đã khô héo trước khi bị nhổ; ⁷ Ngươi gặt không nắm đầy tay mình, Kẻ bó không gom đầy ôm mình; ⁸ Những kẻ lại qua cũng không nói: Nguyện phước Đức Giê-hô-va giáng trên các ngươi! Chúng ta nhân danh Đức Giê-hô-va chúc phước cho các ngươi.

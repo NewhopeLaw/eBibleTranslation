@@ -1,0 +1,11 @@
+# Jonah 4
+
+¹ Giô-na cảm thấy buồn rầu nặng nề và vô cùng bực tức. ² Ông cầu nguyện với CHÚA, nói: “Lạy CHÚA, tôi đã từng nói đúng như lời Chúa, ngay khi còn ở trên đất của tôi, vì thế tôi mới vội vã trốn sang Ta-rê-si. Tôi biết rõ Chúa là Ðức Chúa Trời nhân từ và cảm thông, chậm giận, đầy lòng thương xót, và sẵn sàng thay đổi ý định trước những điều dữ.” ³ “Vậy nay, lạy CHÚA, xin lấy mạng tôi đi khỏi thân tôi, vì chết còn tốt hơn là sống.” ⁴ CHÚA phán với Giô-na: “Cậu có buồn rầu quá không?” ⁵ Rồi Giô-na ra khỏi thành, đến ngồi phía đông thành, và dựng một cái lều cho mình ngay đó, ngồi dưới cái lều ấy trong bóng râm, để xem sẽ xảy ra điều gì với thành. ⁶ CHÚA Ðức Chúa Trời sai một cây dưa hấu mọc lên che bóng cho Giô-na khỏi ánh nắng, để bảo vệ cậu khỏi nỗi khốn khó của mình. Giô-na liền rất vui mừng về cây dưa hấu đó. ⁷ Nhưng vào buổi sáng hôm sau, CHÚA lại sai một con sâu nhỏ bò ra, và nó phá hủy cây dưa hấu. Cây dưa hấu khô héo. ⁸ Khi mặt trời mọc, CHÚA sai một cơn gió nam nóng bỏng thổi lên, và mặt trời chiếu chói chang trên đầu Giô-na. Cậu liền bất lực và kêu van: “Tôi xin mạng tôi được chết, vì chết còn tốt hơn là sống.” ⁹ CHÚA phán với Giô-na: “Cậu có buồn rầu quá về cây dưa hấu không?” Giô-na đáp: “Cậu buồn rầu đến chết mất, lạy CHÚA ạ.” ¹⁰ CHÚA phán: “Cậu đã thương xót cây dưa hấu, thứ mà cậu không hề vất vả trồng nên, cũng chẳng nuôi dưỡng; nó mọc lên trong một đêm và cũng tiêu vong trong một đêm.” ¹¹ “Còn Ta, Ta sẽ không thương xót thành Ni-ni-ve lớn lao kia sao? Trong thành đó có đến hơn 120 ngàn người không biết phân biệt tay phải và tay trái, cùng với nhiều súc vật?”
+
+---
+
+Notes
+- v. 1: "vô cùng bực tức" dịch từ "וַיִּחַר לֽוֹ" (và lửa giận bốc lên trong lòng ông) – giữ đúng ý nghĩa nhưng diễn đạt tự nhiên bằng tiếng Việt hiện đại.
+- v. 2: "đến như lời Chúa" dịch từ "דְבָרִי עַד־הֱיוֹתִי עַל־אַדְמָתִי" – giữ nguyên thông điệp tự hào về lời tiên tri.
+- v. 6: "cây dưa hấu" dịch từ "קִיקָיוֹן" (kikayon) – từ này không có nghĩa rõ ràng trong tiếng Việt, nhưng "cây dưa hấu" là dịch giải hợp lý và phổ biến.
+- v. 11: "không biết phân biệt tay phải và tay trái" dịch từ "לֹֽא־יָדַע בֵּין־יְמִינוֹ לִשְׂמֹאלוֹ" – giữ nguyên hình ảnh biểu tượng cho sự ngây thơ và vô thức.

@@ -1,0 +1,3 @@
+# Psalms 82
+
+¹ Đức Chúa Trời đứng trong hội Đức Chúa Trời; Ngài đoán xét giữa các thần. ² Các ngươi sẽ đoán xét chẳng công bình, Và tây vị kẻ ác cho đến chừng nào? ³ Hãy đoán xét kẻ khốn cùng và người mồ côi; Hãy xử công bình cho người buồn rầu và kẻ túng ngặt. ⁴ Khá cứu vớt kẻ khốn cùng và người thiếu thốn, Giải họ khỏi tay kẻ ác. ⁵ Chúng nó không biết chi, cũng chẳng hiểu chi; Chúng nó đi qua đi lại trong sự tối tăm: Các nền trái đất đều rúng động. ⁶ Ta đã nói: Các ngươi là thần, Hết thảy đều là con trai của Đấng Chí cao. ⁷ Dầu vậy, các ngươi sẽ chết như loài người, sa ngã như một quan trưởng. ⁸ Hỡi Đức Chúa Trời, hãy chỗi dậy, đoán xét thế gian; Vì Chúa sẽ được muôn dân làm cơ nghiệp.

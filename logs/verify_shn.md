@@ -1,0 +1,835 @@
+# Verification report — Shan (shn)
+Chapters checked: 1189
+Flags: 831
+
+- Daniel 5:23: SHORT — 75 chars vs 199 source (possible truncation)
+- Mark 16:8: SHORT — 160 chars vs 327 source (possible truncation)
+- Matthew 27:9: SHORT — 44 chars vs 148 source (possible truncation)
+- 1 Chronicles 3: NAME — Salum is သျၢလ်ႇလုမ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 4: NAME — Heber is ႁေႇပႄႇရ် in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 4: NAME — Plishtim is ၵူၼ်းၽီႇလိတ်ႇသတိၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 4: NAME — Yared is ယႃႇရႅတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 6: NAME — Daberath is တႃႇပေႇရၢတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 6: NAME — Jericho is ယေႇရီႇၶူဝ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 6: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 7: NAME — Izhiah is ယိၸ်ႉၸီႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 7: NAME — Shilshah is သီႇလ်သႃႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 7: NAME — Uzziel is ဢုၸ်ႉၸီႇဢေႇလ် in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 9: NAME — Addiah is ဢၢတ်ႉတီႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 9: NAME — Berekhyah is ပေႇရေႇၶီႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 9: NAME — Imri is ဢိမ်ႇရီႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 9: NAME — Measai is မႃႇဢႃႇသၢႆႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 13: NAME — Edom is ဢေးတမ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 15: NAME — Edom is ဢေးတမ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 16: NAME — Edom is ဢေးတမ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 16: NAME — Yehiel is ယေႇႁီႇဢေႇလ် in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 18: NAME — Pelethites is ၵူၼ်းပေႇလေႇထီႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 27: NAME — Dodai is တူဝ်ႇတၢႆႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 27: NAME — Sharonite is ၵူၼ်းသႃႇရူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 27: NAME — Shertai is သေႇရ်တႆႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 1: NAME — Benaiah is ပေႇၼယႃႉ in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 1: NAME — Jonathan is ယူဝ်ႇၼႃႇထၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 1: NAME — Nathan is ၼႃႇတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 2: NAME — Shiloh is သျီႇလူဝ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 4: NAME — Abel-Meholah is ဢႃႇပေႇလ်မေႇၶူဝ်ႇလႃႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 4: NAME — Aviyatar is ဢႃႇပီႇယႃႇထႃႇရ် in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 4: NAME — Ben is ပဵၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 4: NAME — Deker is တေႇၵေႇရ် in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 4: NAME — Gileadites is ၵူၼ်းၷိလ်ႇဢၢတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 4: NAME — Hur is ႁုရႃႉ in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 4: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 4: NAME — Judah is ယုတႃႉ in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 4: NAME — Lebo is လေႇပူဝ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 4: NAME — Lebo-Hamath is လေႇပူဝ်ႇႁႃႇမၢတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 4: NAME — Maktesh is မၵ်ႉတႅတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 4: NAME — Nathan is ၼႃႇတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 4: NAME — Ramoth-Gilead is ရႃႇမူတ်ႉၵိလႃႇဢၢတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 5: NAME — Judah is ယုတႃႉ in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 5: NAME — Philistines is ၵူၼ်းၾီႇလိတ်ႉတီႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 5: NAME — Sidonians is ၵူၼ်းသီႇတူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 6: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 13: NAME — Alas is ဢူၺ်ႈ in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 14: NAME — Shiloh is သျီႇလူဝ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 15: NAME — Abel is ဢႃႇပေႇလႃႉ in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 15: NAME — Hezion is ႁႅၸ်ႉယူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 15: NAME — Tabrimon is တပ်ႉရိမ်ႇမူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 16: NAME — Shemer is သေႇမေႇရ် in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 21: NAME — Baasha is ပႃႇႁႃႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Peter 3: NAME — Jesus is ယေႇသု in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 1: NAME — Ramathaim-Zophim is ရႃႇမႃႇထႃႇယိမ်ႇၸူဝ်ႇၽိမ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 2: NAME — Belial is ပေႇလီႇဢႃႇလ် in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 4: NAME — Hebrews is ၵူၼ်းႁေႇပရေႃး in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 4: NAME — Israelite is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 4: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 4: NAME — Ithamar is ဢိသတႃႇရႃႉ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 4: NAME — Moreover is လိူဝ် သေ ၼၼ်ႉ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 4: NAME — Philistines is ၵူၼ်းၾီႇလိတ်ႉတီႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 5: NAME — Philistines is ၵူၼ်းၾီႇလိတ်ႉတီႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 6: NAME — Perizzites is ၵူၼ်းပေႇရိတ်ႉၸီႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 6: NAME — Philistines is ၵူၼ်းၾီႇလိတ်ႉတီႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 7: NAME — Philistines is ၵူၼ်းၾီႇလိတ်ႉတီႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 9: NAME — Philistines is ၵူၼ်းၾီႇလိတ်ႉတီႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 11: NAME — Ammonite is ၵူၼ်းဢမ်ႇမူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 11: NAME — Ammonites is ၵူၼ်းဢမ်ႇမူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 11: NAME — Judah is ယုတႃႉ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 12: NAME — Ammonites is ၵူၼ်းဢမ်ႇမူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 12: NAME — Jerubbaal is ယေႇရုပ်ႉပႃႇဢႃႇလ် in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 12: NAME — Philistines is ၵူၼ်းၾီႇလိတ်ႉတီႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 13: NAME — Ephraim is ဢႅပ်ႉၾရႃႇယိမ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 13: NAME — Hebrews is ၵူၼ်းႁေႇပရေႃး in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 13: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 13: NAME — Jonathan is ယူဝ်ႇၼႃႇထၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 13: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 13: NAME — Philistines is ၵူၼ်းၾီႇလိတ်ႉတီႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 14: NAME — Abner is ဢၢပ်ႉၼေႇရ် in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 14: NAME — Hebrews is ၵူၼ်းႁေႇပရေႃး in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 14: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 14: NAME — Jonathan is ယူဝ်ႇၼႃႇထၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 14: NAME — Michal is မီႇၶႃႇလ် in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 14: NAME — Philistines is ၵူၼ်းၾီႇလိတ်ႉတီႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 15: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 15: NAME — Judah is ယုတႃႉ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 17: NAME — Abner is ဢၢပ်ႉၼေႇရ် in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 17: NAME — Benjamite is ၵူၼ်းပိၼ်ႇယႃႇမိၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 17: NAME — Bethlehemite is ၵူၼ်းပႅတ်ႉလႄႁႅမ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 17: NAME — Israelite is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 17: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 17: NAME — Philistines is ၵူၼ်းၾီႇလိတ်ႉတီႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 18: NAME — Jonathan is ယူဝ်ႇၼႃႇထၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 18: NAME — Judah is ယုတႃႉ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 18: NAME — Michal is မီႇၶႃႇလ် in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 18: NAME — Philistines is ၵူၼ်းၾီႇလိတ်ႉတီႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 19: NAME — Jonathan is ယူဝ်ႇၼႃႇထၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 19: NAME — Michal is မီႇၶႃႇလ် in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 19: NAME — Philistines is ၵူၼ်းၾီႇလိတ်ႉတီႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 20: NAME — Abner is ဢၢပ်ႉၼေႇရ် in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 20: NAME — Jonathan is ယူဝ်ႇၼႃႇထၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 21: NAME — Almoni is ဢႃႇလ်မူဝ်ႇၼီႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 21: NAME — Edomite is ၵူၼ်းဢေႇတူမ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 21: NAME — Jonathan is ယူဝ်ႇၼႃႇထၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 22: NAME — Edomite is ၵူၼ်းဢေႇတူမ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 22: NAME — Ramah is ရႃႇမႃႉ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 23: NAME — Jeshimon is ယေႇသီႇမူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 23: NAME — Jonathan is ယူဝ်ႇၼႃႇထၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 23: NAME — Nachon is ၼႃႇၶူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 23: NAME — Philistines is ၵူၼ်းၾီႇလိတ်ႉတီႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 24: NAME — Philistines is ၵူၼ်းၾီႇလိတ်ႉတီႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 25: NAME — Calebite is ၵူၼ်းၵႃႇလႅပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 25: NAME — Michal is မီႇၶႃႇလ် in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 26: NAME — Abner is ဢၢပ်ႉၼေႇရ် in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 26: NAME — Chalil is ၶႃႇလီႇလ် in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 26: NAME — Jeshimon is ယေႇသီႇမူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 26: NAME — Nacon is ၼႃႇၶူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 27: NAME — Philistines is ၵူၼ်းၾီႇလိတ်ႉတီႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 27: NAME — Sharon is သႃႇရုၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 28: NAME — Philistines is ၵူၼ်းၾီႇလိတ်ႉတီႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 29: NAME — Hebrews is ၵူၼ်းႁေႇပရေႃး in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 29: NAME — Philistines is ၵူၼ်းၾီႇလိတ်ႉတီႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 30: NAME — Berach is ပေႇရႃႇၶႃႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 30: NAME — Egyptian is ၵူၼ်း မဵဝ်း ဢေးၵျိပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 30: NAME — Keilah is ၵေႇဢီႇလႃႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 30: NAME — Philistines is ၵူၼ်းၾီႇလိတ်ႉတီႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 31: NAME — Jonathan is ယူဝ်ႇၼႃႇထၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 31: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 31: NAME — Philistines is ၵူၼ်းၾီႇလိတ်ႉတီႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 1: NAME — Hittites is ၵူၼ်းႁိတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 3: NAME — Jebusite is ၵူၼ်းယေႇပုသ်ႉ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 8: NAME — Jebusites is ၵူၼ်းယေႇပုသ်ႉ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 16: NAME — Abel is ဢႃႇပေႇလႃႉ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 19: NAME — Moreover is လိူဝ် သေ ၼၼ်ႉ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 20: NAME — Hazazon is ႁႃႇၸႃႇၸူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 20: NAME — Hazazon-tamar is ႁႃႇၸႃႇၸူၼ်ႇထႃႇမၢရ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 20: NAME — Jehu is ယေႇႁူႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 22: NAME — Jehoshaphat is ယေႇႁူဝ်ႇသႃႇၽၢတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 22: NAME — Ramoth is ရႃႇမုတ်ႈ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 25: NAME — Benjamin is ပိၼ်ႇယႃႇမိၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 25: NAME — Yehu is ယေႇႁူႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 26: NAME — Carmel is ၵႃႇမေႇလ် in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 26: NAME — Jecoliah is ယေႇၶူဝ်ႇလိယႃႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 26: NAME — Shephelah is သေႇၾေႇလႃႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 28: NAME — Ben is ပဵၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 28: NAME — Moreover is လိူဝ် သေ ၼၼ်ႉ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 32: NAME — Moreover is လိူဝ် သေ ၼၼ်ႉ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 33: NAME — Ben is ပဵၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 33: NAME — Solomon is သေႇလူဝ်ႇမူဝ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 3: NAME — Alas is ဢူၺ်ႈ in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 8: NAME — Jehoshaphat is ယေႇႁူဝ်ႇသႃႇၽၢတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 8: NAME — Ramoth is ရႃႇမုတ်ႈ in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 9: NAME — Ramoth is ရႃႇမုတ်ႈ in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 10: NAME — Nabat is ၼပ်ႉဗတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 11: NAME — Jehoshabeath is ယေႇႁူဝ်ႇသၢပ်ႉဢၢတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 12: NAME — Shomer is သူဝ်ႇမေႇရ် in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 15: NAME — Abel is ဢႃႇပေႇလႃႉ in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 15: NAME — Ijon is ဢီႇယူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 15: NAME — Jecheliah is ယေႇၶေႇလိယႃႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 15: NAME — Jehu is ယေႇႁူႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 19: NAME — Carmel is ၵႃႇမေႇလ် in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 21: NAME — Solomon is သေႇလူဝ်ႇမူဝ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 23: NAME — Joshua is ယူဝ်ႇသူႇဝႃႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 23: NAME — Nathan is ၼႃႇတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 23: NAME — Solomon is သေႇလူဝ်ႇမူဝ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 24: NAME — Israel is ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 1: NAME — Israelite is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 1: NAME — Jonathan is ယူဝ်ႇၼႃႇထၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 1: NAME — Philistines is ၵူၼ်းၾီႇလိတ်ႉတီႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 2: NAME — Abner is ဢၢပ်ႉၼေႇရ် in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 2: NAME — Asahel is ဢႃႇသႃႇႁေႇလ် in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 2: NAME — Gibeah is ၷိပ်ႉဢႃႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 2: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 2: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 3: NAME — Abner is ဢၢပ်ႉၼေႇရ် in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 3: NAME — Asahel is ဢႃႇသႃႇႁေႇလ် in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 3: NAME — Michal is မီႇၶႃႇလ် in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 3: NAME — Philistines is ၵူၼ်းၾီႇလိတ်ႉတီႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 4: NAME — Abner is ဢၢပ်ႉၼေႇရ် in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 4: NAME — Jonathan is ယူဝ်ႇၼႃႇထၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 5: NAME — Baal-Perazim is ပႃႇဢႃႇလ်ပေႇရႃႇၸိမ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 5: NAME — Bealiah is ပေႇဢႃႇလီႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 5: NAME — Gibeon is ၷိပ်ႉဢူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 5: NAME — Napheg is ၼေႇၽႅၵ်ႉ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 5: NAME — Nathan is ၼႃႇတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 5: NAME — Philistines is ၵူၼ်းၾီႇလိတ်ႉတီႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 6: NAME — Gittite is ၵူၼ်းၷၢတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 6: NAME — Hebron is ႁေႇပြုၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 6: NAME — Michal is မီႇၶႃႇလ် in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 6: NAME — Obed-Edom is ဢူဝ်ႇပႅတ်ႉဢေႇတူမ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 7: NAME — Nathan is ၼႃႇတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 8: NAME — Ammonites is ၵူၼ်းဢမ်ႇမူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 8: NAME — Baara is ပႃႇဢႃႇရႃႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 8: NAME — Benaiah is ပေႇၼယႃႉ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 8: NAME — Mecca is မႅၵ်ႉၵႃႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 8: NAME — Philistines is ၵူၼ်းၾီႇလိတ်ႉတီႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 9: NAME — Jonathan is ယူဝ်ႇၼႃႇထၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 9: NAME — Micha is မီႇၶႃႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 10: NAME — Ammonites is ၵူၼ်းဢမ်ႇမူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 10: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 11: NAME — Jerubbaal is ယေႇရုပ်ႉပႃႇဢႃႇလ် in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 12: NAME — Ammonites is ၵူၼ်းဢမ်ႇမူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 12: NAME — Nathan is ၼႃႇတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 14: NAME — Ahithophel is ဢႃႇၶီႇတူဝ်ႇၽေႇလ် in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 15: NAME — Gittite is ၵူၼ်းၷၢတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 15: NAME — Gittites is ၵူၼ်းၷၢတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 15: NAME — Jonathan is ယူဝ်ႇၼႃႇထၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 15: NAME — Meron is မေႇရူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 17: NAME — Israelite is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 17: NAME — Jonathan is ယူဝ်ႇၼႃႇထၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 17: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 20: NAME — Benaiah is ပေႇၼယႃႉ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 20: NAME — Israelite is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 20: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 20: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 20: NAME — Judah is ယုတႃႉ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 21: NAME — Beth-lehemite is ၵူၼ်းပႅတ်ႉလႄႁႅမ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 21: NAME — Gittite is ၵူၼ်းၷၢတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 21: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 21: NAME — Jonathan is ယူဝ်ႇၼႃႇထၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 21: NAME — Maon is မႃႇဢူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 21: NAME — Michal is မီႇၶႃႇလ် in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 21: NAME — Philistines is ၵူၼ်းၾီႇလိတ်ႉတီႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 23: NAME — Ammonite is ၵူၼ်းဢမ်ႇမူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 23: NAME — Asahel is ဢႃႇသႃႇႁေႇလ် in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 23: NAME — Benaiah is ပေႇၼယႃႉ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 23: NAME — Egyptian is ၵူၼ်း မဵဝ်း ဢေးၵျိပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 23: NAME — Eliab is ဢေႇလီႇဢႅပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 23: NAME — Gai is ၵၢႆႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 23: NAME — Husham is ႁူႇသျၢမ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 23: NAME — Irad is ဢီႇရၢတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 23: NAME — Jonathan is ယူဝ်ႇၼႃႇထၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 23: NAME — Nathan is ၼႃႇတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 23: NAME — Philistines is ၵူၼ်းၾီႇလိတ်ႉတီႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 23: NAME — Shammoth is သႃႇမူတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 24: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- 2 Timothy 3: NAME — God-breathed is ဢၼ်ၽြႃးပဵၼ်ၸဝ်ႈႁၢႆၸႂ်သႂ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Acts 3: NAME — Samuel is သျေႇမူႇဢေႇလ် in the Bibles this language already reads; this chapter does not use it
+- Acts 4: NAME — Pontius is ပူၼ်ႇတီႇယူတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Acts 6: NAME — Greek is ၵူၼ်း မဵဝ်း ၵရိၵ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Acts 13: NAME — Seleucia is သေႇလူႇၵီႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- Acts 15: NAME — Barsabbas is ပႃႇရ်သႃႇပႃႇသ် in the Bibles this language already reads; this chapter does not use it
+- Acts 18: NAME — Titius is တီႇတီႇဢူႉ in the Bibles this language already reads; this chapter does not use it
+- Acts 24: NAME — Drusilla is တရူႇသိလ်ႇလႃႇ in the Bibles this language already reads; this chapter does not use it
+- Acts 27: NAME — Cilicia is ၵိလိၵိ in the Bibles this language already reads; this chapter does not use it
+- Amos 3: NAME — Ashdod is ဢၢသ်ႇတူတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Amos 3: NAME — Damascus is တမ်ႇမတ်ႉသၵတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Amos 5: NAME — Alas is ဢူၺ်ႈ in the Bibles this language already reads; this chapter does not use it
+- Amos 6: NAME — Ephraim is ဢႅပ်ႉၾရႃႇယိမ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Amos 6: NAME — Lebo is လေႇပူဝ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Colossians 4: NAME — Laodiceans is ၵူၼ်းလႃႇဢူဝ်ႇတိၵေႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- Daniel 1: NAME — Meshach is မေႇသၢၶ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 1: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 1: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 2: NAME — Ammonites is ၵူၼ်းဢမ်ႇမူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 2: NAME — Ezion is ဢႅတ်ႉၸီႇယူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 2: NAME — Ezion-geber is ဢႅတ်ႉၸီႇယူၼ်ႇၵႄႇပႄႇရ် in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 2: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 2: NAME — Moabites is ၵူၼ်းမူဝ်ႇဢႅပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 3: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 3: NAME — Perizzites is ၵူၼ်းပေႇရိတ်ႉၸီႇ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 3: NAME — Reubenites is ၵူၼ်းရေႇဢူႇပႅၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 3: NAME — Sidonians is ၵူၼ်းသီႇတူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 4: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 4: NAME — Reubenites is ၵူၼ်းရေႇဢူႇပႅၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 4: NAME — Torah is ပိင်းၺၢပ်ႈတြႃး in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 7: NAME — Egyptians is ၵူၼ်း မဵဝ်း ဢေးၵျိပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 9: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 9: NAME — Meribah is မေႇရီႇပႃႇ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 10: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 10: NAME — Levites is ၵူၼ်း မဵဝ်း လေႇဝိ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 10: NAME — Moserah is မူဝ်ႇသေႇရႃႇ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 11: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 12: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 13: NAME — Israelite is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 16: NAME — Asherah is ဢႃႇသႄႇရႃႇ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 18: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 21: NAME — Levitical is ၵူၼ်း မဵဝ်း လေႇဝိ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 23: NAME — Ammonite is ၵူၼ်းဢမ်ႇမူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 23: NAME — Edomite is ၵူၼ်းဢေႇတူမ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 23: NAME — Egyptian is ၵူၼ်း မဵဝ်း ဢေးၵျိပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 23: NAME — Moabite is ၵူၼ်းမူဝ်ႇဢႅပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 26: NAME — Egyptians is ၵူၼ်း မဵဝ်း ဢေးၵျိပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 27: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 29: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 29: NAME — Reubenites is ၵူၼ်းရေႇဢူႇပႅၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 30: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 31: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 32: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 33: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 33: NAME — Shur is သူႇရ် in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 34: NAME — Arboth is ဢၢရ်ႇပူတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 34: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Esther 2: NAME — Nebuchadnezzar is ၼေႇပျီႇတေႃႇ in the Bibles this language already reads; this chapter does not use it
+- Esther 2: NAME — Shaashgaz is သျႃႇဢတ်ႇသျၵၢတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Esther 5: NAME — Moreover is လိူဝ် သေ ၼၼ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Exodus 1: NAME — Egyptian is ၵူၼ်း မဵဝ်း ဢေးၵျိပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Exodus 1: NAME — Egyptians is ၵူၼ်း မဵဝ်း ဢေးၵျိပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Exodus 1: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Exodus 2: NAME — Egyptian is ၵူၼ်း မဵဝ်း ဢေးၵျိပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Exodus 2: NAME — Hebrews is ၵူၼ်းႁေႇပရေႃး in the Bibles this language already reads; this chapter does not use it
+- Exodus 2: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Exodus 2: NAME — Levite is ၵူၼ်း မဵဝ်း လေႇဝိ in the Bibles this language already reads; this chapter does not use it
+- Exodus 3: NAME — Egyptians is ၵူၼ်း မဵဝ်း ဢေးၵျိပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Exodus 3: NAME — Hebrews is ၵူၼ်းႁေႇပရေႃး in the Bibles this language already reads; this chapter does not use it
+- Exodus 3: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Exodus 5: NAME — Hebrews is ၵူၼ်းႁေႇပရေႃး in the Bibles this language already reads; this chapter does not use it
+- Exodus 5: NAME — Israelite is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Exodus 5: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Exodus 6: NAME — Egyptians is ၵူၼ်း မဵဝ်း ဢေးၵျိပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Exodus 6: NAME — Hezron is ႁႅၸ်ႉရူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Exodus 6: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Exodus 6: NAME — Korahites is ၵူၼ်းၵူဝ်ႇရႃႇ in the Bibles this language already reads; this chapter does not use it
+- Exodus 6: NAME — Mushi is မူႇသီႇ in the Bibles this language already reads; this chapter does not use it
+- Exodus 6: NAME — Uzziel is ဢုၸ်ႉၸီႇဢေႇလ် in the Bibles this language already reads; this chapter does not use it
+- Exodus 6: NAME — Zichri is ၸိၵ်ႉရီႇ in the Bibles this language already reads; this chapter does not use it
+- Exodus 7: NAME — Egyptian is ၵူၼ်း မဵဝ်း ဢေးၵျိပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Exodus 7: NAME — Egyptians is ၵူၼ်း မဵဝ်း ဢေးၵျိပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Exodus 7: NAME — Hebrews is ၵူၼ်းႁေႇပရေႃး in the Bibles this language already reads; this chapter does not use it
+- Exodus 7: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Exodus 8: NAME — Egyptian is ၵူၼ်း မဵဝ်း ဢေးၵျိပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Exodus 8: NAME — Egyptians is ၵူၼ်း မဵဝ်း ဢေးၵျိပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Exodus 9: NAME — Egyptian is ၵူၼ်း မဵဝ်း ဢေးၵျိပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Exodus 9: NAME — Egyptians is ၵူၼ်း မဵဝ်း ဢေးၵျိပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Exodus 9: NAME — Hebrews is ၵူၼ်းႁေႇပရေႃး in the Bibles this language already reads; this chapter does not use it
+- Exodus 9: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Exodus 10: NAME — Egyptians is ၵူၼ်း မဵဝ်း ဢေးၵျိပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Exodus 10: NAME — Hebrews is ၵူၼ်းႁေႇပရေႃး in the Bibles this language already reads; this chapter does not use it
+- Exodus 10: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Exodus 11: NAME — Egyptians is ၵူၼ်း မဵဝ်း ဢေးၵျိပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Exodus 11: NAME — Israelite is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Exodus 11: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Exodus 12: NAME — Egyptians is ၵူၼ်း မဵဝ်း ဢေးၵျိပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Exodus 12: NAME — Israelite is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Exodus 12: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Exodus 13: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Exodus 13: NAME — Philistines is ၵူၼ်းၾီႇလိတ်ႉတီႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- Exodus 14: NAME — Egyptian is ၵူၼ်း မဵဝ်း ဢေးၵျိပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Exodus 14: NAME — Egyptians is ၵူၼ်း မဵဝ်း ဢေးၵျိပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Exodus 14: NAME — Israelite is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Exodus 14: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Exodus 15: NAME — Egyptians is ၵူၼ်း မဵဝ်း ဢေးၵျိပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Exodus 15: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Exodus 16: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Exodus 17: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Exodus 18: NAME — Egyptians is ၵူၼ်း မဵဝ်း ဢေးၵျိပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Exodus 19: NAME — Egyptians is ၵူၼ်း မဵဝ်း ဢေးၵျိပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Exodus 19: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Exodus 23: NAME — Philistines is ၵူၼ်းၾီႇလိတ်ႉတီႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- Exodus 29: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Exodus 32: NAME — Egyptians is ၵူၼ်း မဵဝ်း ဢေးၵျိပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Exodus 32: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Exodus 34: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Exodus 35: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Exodus 36: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Exodus 38: NAME — Itamar is ဢီႇထႃႇမႃႇရ် in the Bibles this language already reads; this chapter does not use it
+- Exodus 39: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Exodus 40: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Ezekiel 1: NAME — Almighty is ၽူႈမီးဢႃႇၼႃႇတင်းသဵင်ႈ in the Bibles this language already reads; this chapter does not use it
+- Ezekiel 3: NAME — Tel is တႄႇလ် in the Bibles this language already reads; this chapter does not use it
+- Ezekiel 27: NAME — Bashan is ပႃႇသၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Ezekiel 27: NAME — Maaleh is မႃႇဢႃႇလေႇ in the Bibles this language already reads; this chapter does not use it
+- Ezekiel 38: NAME — Cush is ၵုတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Ezekiel 38: NAME — Rosh is ရူဝ်ႇသျ် in the Bibles this language already reads; this chapter does not use it
+- Ezekiel 39: NAME — Rosh is ရူဝ်ႇသျ် in the Bibles this language already reads; this chapter does not use it
+- Ezra 2: NAME — Melah is မေႇလၶ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Ezra 2: NAME — Moab is မေႃးဢပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Ezra 2: NAME — Zerubbabel is ၸရုပ်ႉပႃႇပႄး in the Bibles this language already reads; this chapter does not use it
+- Ezra 4: NAME — Apharsans is ၵူၼ်းဢႃႇၾၢရ်ႇသႃႇ in the Bibles this language already reads; this chapter does not use it
+- Ezra 8: NAME — Artaxerxes is ဢၢရ်ႇတၢၵ်ႉသၢတ်ႉတႃႇ in the Bibles this language already reads; this chapter does not use it
+- Ezra 8: NAME — Ben is ပဵၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Ezra 8: NAME — Enai is ဢေႇၼၢႆႇ in the Bibles this language already reads; this chapter does not use it
+- Ezra 8: NAME — Moab is မေႃးဢပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Ezra 10: NAME — Moab is မေႃးဢပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Genesis 10: NAME — Dedan is တေႇတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Genesis 10: NAME — Dodanim is ၵူၼ်းတူဝ်ႇတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Genesis 10: NAME — Joktan is ယူၵ်ႉတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Genesis 10: NAME — Philistines is ၵူၼ်းၾီႇလိတ်ႉတီႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- Genesis 12: NAME — Egyptians is ၵူၼ်း မဵဝ်း ဢေးၵျိပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Genesis 13: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Genesis 14: NAME — Anar is ဢႃႇၼႃႇရ် in the Bibles this language already reads; this chapter does not use it
+- Genesis 14: NAME — Hermon is ႁႄႇရ်မူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Genesis 16: NAME — Egyptian is ၵူၼ်း မဵဝ်း ဢေးၵျိပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Genesis 19: NAME — Ammonites is ၵူၼ်းဢမ်ႇမူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Genesis 19: NAME — Moabites is ၵူၼ်းမူဝ်ႇဢႅပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Genesis 21: NAME — Egyptian is ၵူၼ်း မဵဝ်း ဢေးၵျိပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Genesis 21: NAME — Philistines is ၵူၼ်းၾီႇလိတ်ႉတီႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- Genesis 23: NAME — Machpelah is မၵ်ႉပေႇလႃႇ in the Bibles this language already reads; this chapter does not use it
+- Genesis 25: NAME — Dedan is တေႇတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Genesis 25: NAME — Egyptian is ၵူၼ်း မဵဝ်း ဢေးၵျိပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Genesis 25: NAME — Machpelah is မၵ်ႉပေႇလႃႇ in the Bibles this language already reads; this chapter does not use it
+- Genesis 25: NAME — Medan is မေႇတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Genesis 25: NAME — Padan is ပႃႇတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Genesis 25: NAME — Padan-aram is ပႃႇတၢၼ်ႇဢႃႇရၢမ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Genesis 26: NAME — Philistines is ၵူၼ်းၾီႇလိတ်ႉတီႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- Genesis 28: NAME — Paddan is ပႃႇတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Genesis 28: NAME — Paddan-aram is ပႃႇတၢၼ်ႇဢႃႇရၢမ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Genesis 31: NAME — Padan is ပႃႇတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Genesis 32: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Genesis 32: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Genesis 33: NAME — Padan is ပႃႇတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Genesis 35: NAME — Paddan is ပႃႇတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Genesis 36: NAME — Baal-hanan is ပႃႇဢႃႇလ်ႁႃႇၼၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Genesis 36: NAME — Hemdan is ႁႅမ်ႇတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Genesis 36: NAME — Horim is ႁူဝ်ႇရိမ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Genesis 36: NAME — Korach is ၵူဝ်ႇရႃႇ in the Bibles this language already reads; this chapter does not use it
+- Genesis 36: NAME — Lotan is လူဝ်ႇတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Genesis 36: NAME — Temanites is ၵူၼ်းတေႇမၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Genesis 36: NAME — Tsibyon is ၸိပ်ႉယူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Genesis 37: NAME — Dotan is တူဝ်ႇတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Genesis 37: NAME — Egyptian is ၵူၼ်း မဵဝ်း ဢေးၵျိပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Genesis 37: NAME — Ishmaelites is ၵူၼ်းယိသျ်ႉမႃႇဢေႇလ် in the Bibles this language already reads; this chapter does not use it
+- Genesis 37: NAME — Midianite is ၵူၼ်းမိတ်ႉယၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Genesis 37: NAME — Midianites is ၵူၼ်းမိတ်ႉယၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Genesis 39: NAME — Egyptian is ၵူၼ်း မဵဝ်း ဢေးၵျိပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Genesis 39: NAME — Ishmaelites is ၵူၼ်းယိသျ်ႉမႃႇဢေႇလ် in the Bibles this language already reads; this chapter does not use it
+- Genesis 40: NAME — Hebrews is ၵူၼ်းႁေႇပရေႃး in the Bibles this language already reads; this chapter does not use it
+- Genesis 41: NAME — Egyptians is ၵူၼ်း မဵဝ်း ဢေးၵျိပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Genesis 42: NAME — Rachel is ရႃႇႁေႇလ် in the Bibles this language already reads; this chapter does not use it
+- Genesis 43: NAME — Egyptians is ၵူၼ်း မဵဝ်း ဢေးၵျိပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Genesis 43: NAME — Hebrews is ၵူၼ်းႁေႇပရေႃး in the Bibles this language already reads; this chapter does not use it
+- Genesis 43: NAME — Jacob is ယႃႇၵုပ်ႈ in the Bibles this language already reads; this chapter does not use it
+- Genesis 45: NAME — Egyptians is ၵူၼ်း မဵဝ်း ဢေးၵျိပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Genesis 46: NAME — Egyptians is ၵူၼ်း မဵဝ်း ဢေးၵျိပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Genesis 46: NAME — Hezron is ႁႅၸ်ႉရူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Genesis 46: NAME — Hupham is ႁူႇၾၢမ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Genesis 46: NAME — Padan is ပႃႇတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Genesis 46: NAME — Padan-aram is ပႃႇတၢၼ်ႇဢႃႇရၢမ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Genesis 47: NAME — Egyptians is ၵူၼ်း မဵဝ်း ဢေးၵျိပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Genesis 48: NAME — Paddan is ပႃႇတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Genesis 49: NAME — Machpelah is မၵ်ႉပေႇလႃႇ in the Bibles this language already reads; this chapter does not use it
+- Genesis 50: NAME — Abel-Mizraim is ဢႃႇပေႇလ်မီႇသ်ရႃႇယိမ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Genesis 50: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Genesis 50: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Genesis 50: NAME — Machpelah is မၵ်ႉပေႇလႃႇ in the Bibles this language already reads; this chapter does not use it
+- Isaiah 5: NAME — Sheol is မိူင်း မရၼႃႉ in the Bibles this language already reads; this chapter does not use it
+- Isaiah 9: NAME — Philistia is ၾီႇလိတ်ႉတီႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- Isaiah 25: NAME — Moab is မေႃးဢပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Isaiah 36: NAME — Moreover is လိူဝ် သေ ၼၼ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Isaiah 39: NAME — Moreover is လိူဝ် သေ ၼၼ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Isaiah 40: NAME — Israel is ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Isaiah 45: NAME — Alas is ဢူၺ်ႈ in the Bibles this language already reads; this chapter does not use it
+- Isaiah 47: NAME — Babylon is ပႃႇပုလုၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 1: NAME — Zedekiah is ၸေႇတုၵိ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 4: NAME — Alas is ဢူၺ်ႈ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 6: NAME — Benjamin is ပိၼ်ႇယႃႇမိၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 7: NAME — Jeremiah is ယေရမိ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 7: NAME — Shiloh is သျီႇလူဝ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 10: NAME — Aramaic is ၵႂၢမ်းဢႃႇရၢမ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 11: NAME — Jeremiah is ယေရမိ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 15: NAME — Alas is ဢူၺ်ႈ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 17: NAME — Asherim is ဢႃႇသရေႇမႃႉ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 22: NAME — Jehucam is ယေႇႁူႇၶမ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 26: NAME — Shiloh is သျီႇလူဝ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 30: NAME — Jeremiah is ယေရမိ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 32: NAME — Ben is ပဵၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 34: NAME — Alas is ဢူၺ်ႈ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 39: NAME — Sharezer is သႃႇရ်ဢေႇၸေႇရ် in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 40: NAME — Jonathan is ယူဝ်ႇၼႃႇထၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 40: NAME — Moreover is လိူဝ် သေ ၼၼ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 41: NAME — Israel is ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 43: NAME — Nebuchadnezzar is ၼေႇပျီႇတေႃႇ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 46: NAME — Jehoiakim is ယေႇႁူဝ်ႇယႃႇၵိမ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 51: NAME — Bel is ပေႇလ် in the Bibles this language already reads; this chapter does not use it
+- Job 11: NAME — Almighty is ၽူႈမီးဢႃႇၼႃႇတင်းသဵင်ႈ in the Bibles this language already reads; this chapter does not use it
+- Job 20: NAME — Almighty is ၽူႈမီးဢႃႇၼႃႇတင်းသဵင်ႈ in the Bibles this language already reads; this chapter does not use it
+- Job 33: NAME — Almighty is ၽူႈမီးဢႃႇၼႃႇတင်းသဵင်ႈ in the Bibles this language already reads; this chapter does not use it
+- Job 38: NAME — Job is ဢီႇယူပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Joel 1: NAME — Alas is ဢူၺ်ႈ in the Bibles this language already reads; this chapter does not use it
+- John 1: NAME — Isaiah is ဢိသႃႇယႃႉ in the Bibles this language already reads; this chapter does not use it
+- Joshua 1: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Joshua 1: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 1: NAME — Reubenites is ၵူၼ်းရေႇဢူႇပႅၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 2: NAME — Hebrew is ႁေႇပြႄး in the Bibles this language already reads; this chapter does not use it
+- Joshua 2: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 2: NAME — Notes is မၢႆတွင်း in the Bibles this language already reads; this chapter does not use it
+- Joshua 3: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Joshua 3: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 4: NAME — Egypt is ဢေးၵျိပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Joshua 4: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Joshua 4: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 5: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Joshua 5: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 6: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Joshua 7: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Joshua 7: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 8: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Joshua 8: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 9: NAME — Israelite is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Joshua 9: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Joshua 9: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 10: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Joshua 10: NAME — Lebo is လေႇပူဝ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 10: NAME — Lebo-hamath is လေႇပူဝ်ႇႁႃႇမၢတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Joshua 12: NAME — Acharon is ဢႃႇၶႃႇရူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 12: NAME — Armoth is ဢၢရ်ႇမူတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Joshua 12: NAME — Ashdod is ဢၢသ်ႇတူတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Joshua 12: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 12: NAME — Naphtali is ၼၢပ်ႉတႃႇလီႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 12: NAME — Reubenites is ၵူၼ်းရေႇဢူႇပႅၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 13: NAME — Asdoth is ဢႃႇသႄႇတူတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Joshua 13: NAME — Ekronite is ၵူၼ်းဢႅၵ်ႉရူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 13: NAME — Gileadites is ၵူၼ်းၷိလ်ႇဢၢတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Joshua 13: NAME — Gittite is ၵူၼ်းၷၢတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Joshua 13: NAME — Heshimoth is ႁေႇသျီႇမူတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Joshua 13: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Joshua 13: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 13: NAME — Philistines is ၵူၼ်းၾီႇလိတ်ႉတီႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 13: NAME — Rabba is ရၢပ်ႉပႃႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 13: NAME — Reubenites is ၵူၼ်းရေႇဢူႇပႅၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 13: NAME — Sidonians is ၵူၼ်းသီႇတူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 13: NAME — Teman is တေႇမၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 14: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Joshua 14: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Anakim is ၵူၼ်းဢႃႇၼၢၵ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Benjamin is ပိၼ်ႇယႃႇမိၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Benjaminites is ၵူၼ်းပိၼ်ႇယႃႇမိၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Esnan is ဢႅတ်ႉၼၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Ezek is ဢေႇသႅၵ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Gadad is ၵႃႇတၢတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Hagerah is ႁႃႇၷေႇရႃႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Hagganah is ႁၢၵ်ႉၷႃႇၼႃႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Hamatzpah is ႁၢမ်ႇမိတ်ႉၽႃႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Hara is ႁႃႇရႃႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Hazeroth is ႁႃႇၸေႇရူတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Maaleh is မႃႇဢႃႇလေႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Marea is မႃႇရေႇဢႃႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Nophoth is ၼူဝ်ႇၾူတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Sanah is သႃႇၼႃႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Shokah is သူဝ်ႇၶႃႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Zanoah is ၸႃႇၼူဝ်ႇဢႃႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Zanoch is ၸႃႇၼူၵ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Joshua 16: NAME — Janoah is ယႃႇၼူဝ်ႇဢႃႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 16: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 16: NAME — Michmash is မိၵ်ႉမၢသ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Joshua 17: NAME — Gath is ၵတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Joshua 17: NAME — Gath-rimmon is ၷၢတ်ႉရိမ်ႇမူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 17: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 17: NAME — Naphtali is ၼၢပ်ႉတႃႇလီႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 18: NAME — Achor is ဢႃႇၶူဝ်ႇရ် in the Bibles this language already reads; this chapter does not use it
+- Joshua 18: NAME — Avvim is ၵူၼ်းဢၢဝ်ႇဝိမ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 18: NAME — Beth-haccerem is ပႅတ်ႉႁႃႇၵေႇရဵမ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 18: NAME — Efrath is ဢႅပ်ႉရၢတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Joshua 18: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 18: NAME — Kiriath-baal is ၵီႇရ်ယၢတ်ႉပႃႇဢႃႇလ် in the Bibles this language already reads; this chapter does not use it
+- Joshua 19: NAME — Adam is ဢႃႇတမ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 19: NAME — Adam-neggeb is ဢႃႇတႃႇမီႇၼေႇၵႅပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Joshua 19: NAME — Baalah is ပႃႇဢႃႇလႃႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 19: NAME — Beer-ramath is ပေႇဢေႇရ်ရႃႇမတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Joshua 19: NAME — Beth-lechem is ပႅတ်ႉလႄႁႅမ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 19: NAME — Gat-rimon is ၷၢတ်ႉရိမ်ႇမူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 19: NAME — Hammat-rakkath is ႁၢမ်ႇမၢတ်ႉရၢၵ်ႉၵၢတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Joshua 19: NAME — Harsamah is ႁၢရ်ႇသႃႇမႃႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 19: NAME — Hazarsusah is ႁႃႇၸၢရ်ႇသူႇသႃႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 19: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Joshua 19: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 19: NAME — Mitzpeh is မိၸ်ႉပေႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 19: NAME — Mitzpeh-Tsur is မိၸ်ႉပေႇၸူႇရ် in the Bibles this language already reads; this chapter does not use it
+- Joshua 19: NAME — Sidonians is ၵူၼ်းသီႇတူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 20: NAME — Arba is ဢၢရ်ႇပႃႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 20: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Joshua 20: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 21: NAME — Anakites is ၵူၼ်းဢႃႇၼၢၵ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Joshua 21: NAME — Arba is ဢၢရ်ႇပႃႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 21: NAME — Gat-Ramoth is ၷၢတ်ႉရႃႇမူတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Joshua 21: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Joshua 21: NAME — Kartan is ၵၢရ်ႇတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 21: NAME — Merarites is ၵူၼ်းမေႇရႃႇရီႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 21: NAME — Yahweh is ယႃႇဝေႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 22: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 22: NAME — Phineas is ပီႇၼေႇႁၢတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Joshua 22: NAME — Reubenites is ၵူၼ်းရေႇဢူႇပႅၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 22: NAME — Shechem is သေႇၶႅမ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 23: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 24: NAME — Egyptians is ၵူၼ်း မဵဝ်း ဢေးၵျိပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Joshua 24: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Joshua 24: NAME — Pinehas is ပီႇၼေႇႁၢတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Judges 1: NAME — Horam is ႁူဝ်ႇရၢမ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Judges 1: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Judges 1: NAME — Maaleh is မႃႇဢႃႇလေႇ in the Bibles this language already reads; this chapter does not use it
+- Judges 1: NAME — Napheth is ၼႃႇၽႅတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Judges 2: NAME — Israelite is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Judges 2: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Judges 3: NAME — Asheroth is ဢႃႇသႄႇရႃႇ in the Bibles this language already reads; this chapter does not use it
+- Judges 3: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Judges 3: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Judges 3: NAME — Moabites is ၵူၼ်းမူဝ်ႇဢႅပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Judges 3: NAME — Philistines is ၵူၼ်းၾီႇလိတ်ႉတီႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- Judges 3: NAME — Sidonians is ၵူၼ်းသီႇတူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Judges 4: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Judges 5: NAME — Jabin is ယႃႇပိၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Judges 5: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Judges 6: NAME — Asherah is ဢႃႇသႄႇရႃႇ in the Bibles this language already reads; this chapter does not use it
+- Judges 6: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Judges 6: NAME — Jerubbaal is ယေႇရုပ်ႉပႃႇဢႃႇလ် in the Bibles this language already reads; this chapter does not use it
+- Judges 7: NAME — Abel-meholah is ဢႃႇပေႇလ်မေႇၶူဝ်ႇလႃႇ in the Bibles this language already reads; this chapter does not use it
+- Judges 7: NAME — En-hazor is ဢဵၼ်ႇႁႃႇၸူဝ်ႇရ် in the Bibles this language already reads; this chapter does not use it
+- Judges 7: NAME — Galilee is ၵႃႇလိလႄး in the Bibles this language already reads; this chapter does not use it
+- Judges 7: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Judges 7: NAME — Jerubbaal is ယေႇရုပ်ႉပႃႇဢႃႇလ် in the Bibles this language already reads; this chapter does not use it
+- Judges 7: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Judges 8: NAME — Ishmaelites is ၵူၼ်းယိသျ်ႉမႃႇဢေႇလ် in the Bibles this language already reads; this chapter does not use it
+- Judges 8: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Judges 8: NAME — Jerubbaal is ယေႇရုပ်ႉပႃႇဢႃႇလ် in the Bibles this language already reads; this chapter does not use it
+- Judges 8: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Judges 8: NAME — Zephath is ၸေႇၽၢတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Judges 9: NAME — Bethel is ပႅတ်ႇတိလႃႉ in the Bibles this language already reads; this chapter does not use it
+- Judges 9: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Judges 9: NAME — Jerubbaal is ယေႇရုပ်ႉပႃႇဢႃႇလ် in the Bibles this language already reads; this chapter does not use it
+- Judges 10: NAME — Ammonites is ၵူၼ်းဢမ်ႇမူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Judges 10: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Judges 10: NAME — Philistines is ၵူၼ်းၾီႇလိတ်ႉတီႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- Judges 10: NAME — Sidonians is ၵူၼ်းသီႇတူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Judges 11: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Judges 12: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Judges 12: NAME — Zephath is ၸေႇၽၢတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Judges 13: NAME — Danites is ၵူၼ်းတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Judges 13: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Judges 13: NAME — Manoah is မႃႇၼူဝ်ႇဢႃႇ in the Bibles this language already reads; this chapter does not use it
+- Judges 13: NAME — Philistines is ၵူၼ်းၾီႇလိတ်ႉတီႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- Judges 14: NAME — Philistines is ၵူၼ်းၾီႇလိတ်ႉတီႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- Judges 15: NAME — Philistines is ၵူၼ်းၾီႇလိတ်ႉတီႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- Judges 16: NAME — Manoah is မႃႇၼူဝ်ႇဢႃႇ in the Bibles this language already reads; this chapter does not use it
+- Judges 16: NAME — Philistines is ၵူၼ်းၾီႇလိတ်ႉတီႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- Judges 17: NAME — Micah is မီႇၶႃႇ in the Bibles this language already reads; this chapter does not use it
+- Judges 18: NAME — Jonathan is ယူဝ်ႇၼႃႇထၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Judges 18: NAME — Lebo is လေႇပူဝ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Judges 18: NAME — Lebo-hamath is လေႇပူဝ်ႇႁႃႇမၢတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Judges 18: NAME — Micah is မီႇၶႃႇ in the Bibles this language already reads; this chapter does not use it
+- Judges 18: NAME — Sidonians is ၵူၼ်းသီႇတူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Judges 20: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Judges 21: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Leviticus 10: NAME — Itamar is ဢီႇထႃႇမႃႇရ် in the Bibles this language already reads; this chapter does not use it
+- Leviticus 17: NAME — Israelite is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Leviticus 18: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Leviticus 19: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Leviticus 20: NAME — Israelite is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Leviticus 20: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Leviticus 23: NAME — Israelite is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Leviticus 24: NAME — Egyptian is ၵူၼ်း မဵဝ်း ဢေးၵျိပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Leviticus 24: NAME — Israelite is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Luke 3: NAME — Caesar is ၵေႇသႃႇ in the Bibles this language already reads; this chapter does not use it
+- Luke 10: NAME — Jerusalem is ယေႇရုသလႅမ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Luke 24: NAME — Magdalene is မႃႇၵတလႃႉ in the Bibles this language already reads; this chapter does not use it
+- Mark 1: NAME — Judea is ယုတႃႉ in the Bibles this language already reads; this chapter does not use it
+- Mark 15: NAME — Magdalene is မႃႇၵတလႃႉ in the Bibles this language already reads; this chapter does not use it
+- Matthew 27: NAME — Magdalene is မႃႇၵတလႃႉ in the Bibles this language already reads; this chapter does not use it
+- Matthew 28: NAME — Magdalene is မႃႇၵတလႃႉ in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 3: NAME — Shallum is သႃႇလုမ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 7: NAME — Hananiah is ႁႃႇၼၢၼ်ႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 7: NAME — Moab is မေႃးဢပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 9: NAME — Abraham is ဢႃႇပြႃႇႁၢမ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 10: NAME — Moab is မေႃးဢပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 13: NAME — Babylon is ပႃႇပုလုၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 13: NAME — Solomon is သေႇလူဝ်ႇမူဝ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 1: NAME — Abidan is ဢႃႇပီႇတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 1: NAME — Israelite is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Numbers 1: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Numbers 2: NAME — Abidan is ဢႃႇပီႇတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 2: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Numbers 3: NAME — Hebronites is ၵူၼ်းႁေႇပရူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 3: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Numbers 3: NAME — Itamar is ဢီႇထႃႇမႃႇရ် in the Bibles this language already reads; this chapter does not use it
+- Numbers 3: NAME — Mushi is မူႇသီႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 3: NAME — Uzziel is ဢုၸ်ႉၸီႇဢေႇလ် in the Bibles this language already reads; this chapter does not use it
+- Numbers 3: NAME — Uzzielites is ၵူၼ်းဢုၸ်ႉၸီႇဢေႇလ် in the Bibles this language already reads; this chapter does not use it
+- Numbers 4: NAME — Itamar is ဢီႇထႃႇမႃႇရ် in the Bibles this language already reads; this chapter does not use it
+- Numbers 5: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Numbers 6: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Numbers 7: NAME — Abiedan is ဢႃႇပီႇတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 7: NAME — Ahirai is ဢႃႇၶီႇရၢႆႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 7: NAME — Amisadai is ဢၢမ်ႇမီႇသၢတ်ႉတၢႆႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 7: NAME — Echran is ဢႅၵ်ႉရၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 7: NAME — Edisur is ဢေႇတီႇသူႇရ် in the Bibles this language already reads; this chapter does not use it
+- Numbers 7: NAME — Elisamai is ဢေႇလီႇသႃႇမၢႆႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 7: NAME — Itamar is ဢီႇထႃႇမႃႇရ် in the Bibles this language already reads; this chapter does not use it
+- Numbers 7: NAME — Nathaniel is ၼႃႇထႃႇၼႃႇဢေႇလ် in the Bibles this language already reads; this chapter does not use it
+- Numbers 7: NAME — Salamiel is သႃႇလႃႇမီႇဢေႇလ် in the Bibles this language already reads; this chapter does not use it
+- Numbers 7: NAME — Surisadai is ၸူႇရီႇသႃႇတႆႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 8: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Numbers 9: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Numbers 10: NAME — Abidan is ဢႃႇပီႇတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 10: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Numbers 10: NAME — Judah is ယုတႃႉ in the Bibles this language already reads; this chapter does not use it
+- Numbers 10: NAME — Midianite is ၵူၼ်းမိတ်ႉယၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 10: NAME — Nathananel is ၼႃႇထႃႇၼႃႇဢေႇလ် in the Bibles this language already reads; this chapter does not use it
+- Numbers 11: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Numbers 13: NAME — Anakites is ၵူၼ်းဢႃႇၼၢၵ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Numbers 13: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Numbers 13: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 13: NAME — Sinai is သိၼႃႉ in the Bibles this language already reads; this chapter does not use it
+- Numbers 14: NAME — Egyptians is ၵူၼ်း မဵဝ်း ဢေးၵျိပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Numbers 14: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Numbers 15: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Numbers 16: NAME — Israelite is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Numbers 16: NAME — Levites is ၵူၼ်း မဵဝ်း လေႇဝိ in the Bibles this language already reads; this chapter does not use it
+- Numbers 17: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Numbers 17: NAME — Merari is မေႇရႃႇရီႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 20: NAME — Egyptians is ၵူၼ်း မဵဝ်း ဢေးၵျိပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Numbers 20: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Numbers 21: NAME — Bnot is ပေႇၼူတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Numbers 21: NAME — Eglah is ဢႅၵ်ႉလႃႉ in the Bibles this language already reads; this chapter does not use it
+- Numbers 21: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Numbers 21: NAME — Nachal-Ohalab is ၼႃႇႁႃႇလ်ဢူဝ်ႇႁႃႇလၢပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Numbers 21: NAME — Naharaim is ၼႃႇႁႃႇရႃႇယိမ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 22: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Numbers 22: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 25: NAME — Israelite is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Numbers 25: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Numbers 25: NAME — Midianite is ၵူၼ်းမိတ်ႉယၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 25: NAME — Midianites is ၵူၼ်းမိတ်ႉယၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 26: NAME — Belaites is ၵူၼ်းပေႇလႃႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 26: NAME — Gun is ၷုၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 26: NAME — Hebronites is ၵူၼ်းႁေႇပရူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 26: NAME — Hezron is ႁႅၸ်ႉရူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 26: NAME — Hezronites is ၵူၼ်းႁႅၸ်ႉရူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 26: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 26: NAME — Machirites is ၵူၼ်းမႃႇၶီႇရ် in the Bibles this language already reads; this chapter does not use it
+- Numbers 26: NAME — Machli is မၵ်ႉလီႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 26: NAME — Machlites is ၵူၼ်းမၵ်ႉလီႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 26: NAME — Mushi is မူႇသီႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 26: NAME — Mushites is ၵူၼ်းမူႇသီႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 26: NAME — Reubenites is ၵူၼ်းရေႇဢူႇပႅၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 26: NAME — Saulites is ၵူၼ်းသျႃႇဢူႇလ် in the Bibles this language already reads; this chapter does not use it
+- Numbers 26: NAME — Zerahites is ၵူၼ်းၸေႇရႃႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 28: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Numbers 30: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Numbers 31: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Numbers 31: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 31: NAME — Midianites is ၵူၼ်းမိတ်ႉယၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 32: NAME — Baal-Meon is ပႃႇဢႃႇလ်မေႇဢူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 32: NAME — Chesbon is ၶႅတ်ႉပူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 32: NAME — Haran is ႁႃႇရၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 32: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 32: NAME — Reubenites is ၵူၼ်းရေႇဢူႇပႅၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 33: NAME — Abel-shittim is ဢႃႇပေႇလ်သိတ်ႉတိမ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 33: NAME — Avraham is ဢႃႇပြႃႇႁၢမ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 33: NAME — Baal-Zephon is ပႃႇဢႃႇလ်ၸေႇၽူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 33: NAME — Cheshbon-rah is ၶႅတ်ႉပူၼ်ႇရႃႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 33: NAME — Egyptians is ၵူၼ်း မဵဝ်း ဢေးၵျိပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Numbers 33: NAME — Ezion is ဢႅတ်ႉၸီႇယူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 33: NAME — Ezion-geber is ဢႅတ်ႉၸီႇယူၼ်ႇၵႄႇပႄႇရ် in the Bibles this language already reads; this chapter does not use it
+- Numbers 33: NAME — Hattaavah is ႁၢတ်ႉထႃႇဢႃႇဝႃႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 33: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Numbers 33: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 33: NAME — Lebo is လေႇပူဝ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 33: NAME — Lebo-hamath is လေႇပူဝ်ႇႁႃႇမၢတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Numbers 33: NAME — Mitzpeh is မိၸ်ႉပေႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 33: NAME — Moseroth is မူဝ်ႇသေႇရူတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Numbers 33: NAME — Reseph is ရေႇသျႅပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Numbers 34: NAME — Arad is ဢႃႇရၢတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Numbers 34: NAME — Canaanites is ၵူၼ်းၵႃႇၼႃႇဢၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 34: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Numbers 34: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 34: NAME — Shiphtan is သိပ်ႉတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 35: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Numbers 35: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 36: NAME — Israelites is ၵူၼ်း မဵဝ်း ဢိသရေး in the Bibles this language already reads; this chapter does not use it
+- Numbers 36: NAME — Jordan is ယေႃးတၢၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Numbers 36: NAME — Tirtzah is တိရ်ႇၸႃႇ in the Bibles this language already reads; this chapter does not use it
+- Obadiah 1: NAME — Sepharad is သေႇၽႃႇရၢတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Philippians 3: NAME — Hebrews is ၵူၼ်းႁေႇပရေႃး in the Bibles this language already reads; this chapter does not use it
+- Philippians 4: NAME — Epaphroditus is ဢေႇပႃႇၾရူဝ်ႇတီႇတုတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Philippians 4: NAME — Euodia is ယူႇဢူဝ်ႇတီႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- Philippians 4: NAME — Philippians is ၵူၼ်းၾီႇလိပ်ႉပီႇ in the Bibles this language already reads; this chapter does not use it
+- Philippians 4: NAME — Syntyche is သုၼ်ႇတူႇၶေႇ in the Bibles this language already reads; this chapter does not use it
+- Proverbs 9: NAME — Sheol is မိူင်း မရၼႃႉ in the Bibles this language already reads; this chapter does not use it
+- Proverbs 30: NAME — Sheol is မိူင်း မရၼႃႉ in the Bibles this language already reads; this chapter does not use it
+- Psalms 3: NAME — Selah is သေႇလႃႇ in the Bibles this language already reads; this chapter does not use it
+- Psalms 4: NAME — Selah is သေႇလႃႇ in the Bibles this language already reads; this chapter does not use it
+- Psalms 6: NAME — Sheol is မိူင်း မရၼႃႉ in the Bibles this language already reads; this chapter does not use it
+- Psalms 9: NAME — Selah is သေႇလႃႇ in the Bibles this language already reads; this chapter does not use it
+- Psalms 14: NAME — Zion is ၸိဢုၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Psalms 140: NAME — Selah is သေႇလႃႇ in the Bibles this language already reads; this chapter does not use it
+- Psalms 143: NAME — Selah is သေႇလႃႇ in the Bibles this language already reads; this chapter does not use it
+- Psalms 147: NAME — Zion is ၸိဢုၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Psalms 20: NAME — Selah is သေႇလႃႇ in the Bibles this language already reads; this chapter does not use it
+- Psalms 21: NAME — Selah is သေႇလႃႇ in the Bibles this language already reads; this chapter does not use it
+- Psalms 24: NAME — Selah is သေႇလႃႇ in the Bibles this language already reads; this chapter does not use it
+- Psalms 32: NAME — Selah is သေႇလႃႇ in the Bibles this language already reads; this chapter does not use it
+- Psalms 44: NAME — Selah is သေႇလႃႇ in the Bibles this language already reads; this chapter does not use it
+- Psalms 46: NAME — Selah is သေႇလႃႇ in the Bibles this language already reads; this chapter does not use it
+- Psalms 47: NAME — Selah is သေႇလႃႇ in the Bibles this language already reads; this chapter does not use it
+- Psalms 48: NAME — Selah is သေႇလႃႇ in the Bibles this language already reads; this chapter does not use it
+- Psalms 49: NAME — Selah is သေႇလႃႇ in the Bibles this language already reads; this chapter does not use it
+- Psalms 50: NAME — Selah is သေႇလႃႇ in the Bibles this language already reads; this chapter does not use it
+- Psalms 52: NAME — Doeg is တူဝ်ႇဢႅၵ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Psalms 52: NAME — Saul is သေႃးလု in the Bibles this language already reads; this chapter does not use it
+- Psalms 52: NAME — Selah is သေႇလႃႇ in the Bibles this language already reads; this chapter does not use it
+- Psalms 53: NAME — Zion is ၸိဢုၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Psalms 54: NAME — Selah is သေႇလႃႇ in the Bibles this language already reads; this chapter does not use it
+- Psalms 56: NAME — Far-off is ဢၼ်ယူႇၵႆ in the Bibles this language already reads; this chapter does not use it
+- Psalms 57: NAME — Saul is သေႃးလု in the Bibles this language already reads; this chapter does not use it
+- Psalms 57: NAME — Selah is သေႇလႃႇ in the Bibles this language already reads; this chapter does not use it
+- Psalms 59: NAME — Selah is သေႇလႃႇ in the Bibles this language already reads; this chapter does not use it
+- Psalms 60: NAME — Selah is သေႇလႃႇ in the Bibles this language already reads; this chapter does not use it
+- Psalms 61: NAME — Selah is သေႇလႃႇ in the Bibles this language already reads; this chapter does not use it
+- Psalms 62: NAME — Selah is သေႇလႃႇ in the Bibles this language already reads; this chapter does not use it
+- Psalms 66: NAME — Selah is သေႇလႃႇ in the Bibles this language already reads; this chapter does not use it
+- Psalms 67: NAME — Mizmor is မိၸ်ႉမူဝ်ႇရ် in the Bibles this language already reads; this chapter does not use it
+- Psalms 67: NAME — Selah is သေႇလႃႇ in the Bibles this language already reads; this chapter does not use it
+- Psalms 72: NAME — Cushites is ၵူၼ်း ၵူဝ်းသိ in the Bibles this language already reads; this chapter does not use it
+- Psalms 72: NAME — Solomon is သေႇလူဝ်ႇမူဝ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Psalms 75: NAME — Selah is သေႇလႃႇ in the Bibles this language already reads; this chapter does not use it
+- Psalms 76: NAME — Selah is သေႇလႃႇ in the Bibles this language already reads; this chapter does not use it
+- Psalms 78: NAME — Ham is ႁၢမ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Psalms 78: NAME — Shiloh is သျီႇလူဝ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Psalms 81: NAME — Selah is သေႇလႃႇ in the Bibles this language already reads; this chapter does not use it
+- Psalms 82: NAME — Selah is သေႇလႃႇ in the Bibles this language already reads; this chapter does not use it
+- Psalms 83: NAME — Selah is သေႇလႃႇ in the Bibles this language already reads; this chapter does not use it
+- Psalms 84: NAME — Selah is သေႇလႃႇ in the Bibles this language already reads; this chapter does not use it
+- Psalms 85: NAME — Selah is သေႇလႃႇ in the Bibles this language already reads; this chapter does not use it
+- Psalms 87: NAME — Selah is သေႇလႃႇ in the Bibles this language already reads; this chapter does not use it
+- Psalms 89: NAME — Selah is သေႇလႃႇ in the Bibles this language already reads; this chapter does not use it
+- Psalms 89: NAME — Sheol is မိူင်း မရၼႃႉ in the Bibles this language already reads; this chapter does not use it
+- Psalms 91: NAME — Almighty is ၽူႈမီးဢႃႇၼႃႇတင်းသဵင်ႈ in the Bibles this language already reads; this chapter does not use it
+- Revelation 4: NAME — Almighty is ၽူႈမီးဢႃႇၼႃႇတင်းသဵင်ႈ in the Bibles this language already reads; this chapter does not use it
+- Romans 9: NAME — Rebecca is ရိပ်ႉၵႃႇ in the Bibles this language already reads; this chapter does not use it
+- Romans 15: NAME — Jesse is ယီႇသႆႇ in the Bibles this language already reads; this chapter does not use it
+- Ruth 1: NAME — Moabite is ၵူၼ်းမူဝ်ႇဢႅပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Ruth 2: NAME — Moabite is ၵူၼ်းမူဝ်ႇဢႅပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Ruth 4: NAME — Hezron is ႁႅၸ်ႉရူၼ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Ruth 4: NAME — Moabite is ၵူၼ်းမူဝ်ႇဢႅပ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Zechariah 1: NAME — Shebat is သေႇပၢတ်ႉ in the Bibles this language already reads; this chapter does not use it
+- Zechariah 6: NAME — Joshua is ယူဝ်ႇသူႇဝႃႇ in the Bibles this language already reads; this chapter does not use it
+- Zechariah 10: NAME — Ephraim is ဢႅပ်ႉၾရႃႇယိမ်ႇ in the Bibles this language already reads; this chapter does not use it
+- Zechariah 14: NAME — Geba is ၷေႇဝႃႇ in the Bibles this language already reads; this chapter does not use it
+- Zephaniah 1: NAME — Josiah is ယူဝ်ႇသီႇယႃႇ in the Bibles this language already reads; this chapter does not use it
+- Zephaniah 2: NAME — Israel is ဢိသရေး in the Bibles this language already reads; this chapter does not use it

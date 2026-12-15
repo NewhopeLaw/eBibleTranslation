@@ -1,0 +1,18 @@
+{
+ "book": "Psalms",
+ "chapter": 130,
+ "lang": "vi",
+ "verses": {
+  "1": "Thơ ca dâng lên các bậc đi lên. Từ vực sâu, con đã kêu cầu Ngài, CHÚA ơi!\n",
+  "2": "Lạy CHÚA, Ngài có lắng nghe tiếng con không? Xin Ngài chăm chú lắng nghe tiếng con van xin.\n",
+  "3": "CHÚA ơi, nếu Ngài xét đoán tội lỗi, thì ai có thể đứng vững?\n",
+  "4": "Nhưng ở nơi Ngài có sự thứ tha, để Ngài được tôn vinh.\n",
+  "5": "CHÚA ơi, con mong đợi Ngài. Linh hồn con trông cậy vào lời Ngài.\n",
+  "6": "Linh hồn con chờ đợi CHÚA, hơn người canh gác chờ bình minh, hơn người canh gác chờ bình minh.\n",
+  "7": "Hỡi Y-sơ-ra-ên, hãy hy vọng vào CHÚA, vì nơi CHÚA có lòng yêu thương thành tín, và Ngài có nhiều sự cứu rỗi.\n",
+  "8": "Chính Ngài sẽ cứu Y-sơ-ra-ên khỏi mọi tội lỗi của họ.\n"
+ },
+ "notes": "Notes\n- v. 2: \"tai Ngài chăm chú\" dịch \"תִּהְיֶינָה אָזְנֶיךָ קַשֻּׁבוֹת\" theo nghĩa \"xin Ngài chăm chú lắng nghe\" để giữ mạch tự nhiên tiếng Việt.\n- v. 3-4: Dịch theo cách hiểu rằng sự thứ tha của CHÚA là điều khiến Ngài có thể được tôn vinh, không phải sự công chính của Ngài. Đây là cách hiểu phổ biến trong văn mạch thánh vịnh này.\n- v. 6: \"người canh gác chờ bình minh\" dịch \"שֹׁמְרִים לַבֹּקֶר\" theo nghĩa hình ảnh đợi đợi với sự khao khát.",
+ "raw": "[1] Thơ ca dâng lên các bậc đi lên. Từ vực sâu, con đã kêu cầu Ngài, CHÚA ơi!\n\n[2] Lạy CHÚA, Ngài có lắng nghe tiếng con không? Xin Ngài chăm chú lắng nghe tiếng con van xin.\n\n[3] CHÚA ơi, nếu Ngài xét đoán tội lỗi, thì ai có thể đứng vững?\n\n[4] Nhưng ở nơi Ngài có sự thứ tha, để Ngài được tôn vinh.\n\n[5] CHÚA ơi, con mong đợi Ngài. Linh hồn con trông cậy vào lời Ngài.\n\n[6] Linh hồn con chờ đợi CHÚA, hơn người canh gác chờ bình minh, hơn người canh gác chờ bình minh.\n\n[7] Hỡi Y-sơ-ra-ên, hãy hy vọng vào CHÚA, vì nơi CHÚA có lòng yêu thương thành tín, và Ngài có nhiều sự cứu rỗi.\n\n[8] Chính Ngài sẽ cứu Y-sơ-ra-ên khỏi mọi tội lỗi của họ.\n\n---\nNotes\n- v. 2: \"tai Ngài chăm chú\" dịch \"תִּהְיֶינָה אָזְנֶיךָ קַשֻּׁבוֹת\" theo nghĩa \"xin Ngài chăm chú lắng nghe\" để giữ mạch tự nhiên tiếng Việt.\n- v. 3-4: Dịch theo cách hiểu rằng sự thứ tha của CHÚA là điều khiến Ngài có thể được tôn vinh, không phải sự công chính của Ngài. Đây là cách hiểu phổ biến trong văn mạch thánh vịnh này.\n- v. 6: \"người canh gác chờ bình minh\" dịch \"שֹׁמְרִים לַבֹּקֶר\" theo nghĩa hình ảnh đợi đợi với sự khao khát.",
+ "engine": "qwen3:32b"
+}

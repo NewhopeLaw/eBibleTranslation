@@ -1,0 +1,903 @@
+{"ref": "Daniel 3:1", "kind": "meaning", "severity": "high", "note": "breadth six cubits given as sixty; Nebuchadnezzar garbled; Babylon rendered as an Israel-like word; 'plain of Dura' as 'road of Dara'"}
+{"ref": "Daniel 3:2", "kind": "meaning", "severity": "medium", "note": "Nebuchadnezzar garbled; 'dedication of the image' rendered as 'light'; adds 'wrongdoers' to the list of officials"}
+{"ref": "Daniel 3:3", "kind": "meaning", "severity": "high", "note": "garbled: image becomes something of the earth; Nebuchadnezzar spelled two wrong ways; 'stood before the image' lost"}
+{"ref": "Daniel 3:4", "kind": "meaning", "severity": "high", "note": "herald rendered as 'a killer'"}
+{"ref": "Daniel 3:5", "kind": "meaning", "severity": "high", "note": "'worship the image' rendered as 'do wrong to the image'; 'every kind of musical instrument' rendered as 'all killing'; Nebuchadnezzar garbled"}
+{"ref": "Daniel 3:6", "kind": "meaning", "severity": "medium", "note": "'fall down and worship' blurred to 'does not follow and does not do'"}
+{"ref": "Daniel 3:7", "kind": "meaning", "severity": "medium", "note": "musical instruments rendered as 'killing'; 'worshiped' as 'looked at the face'; Nebuchadnezzar garbled"}
+{"ref": "Daniel 3:8", "kind": "meaning", "severity": "high", "note": "'accused the Jews' rendered as 'killed the Jews'"}
+{"ref": "Daniel 3:9", "kind": "name", "severity": "medium", "note": "Nebuchadnezzar garbled"}
+{"ref": "Daniel 3:10", "kind": "meaning", "severity": "medium", "note": "instrument list garbled ('killing'); 'worship' blurred"}
+{"ref": "Daniel 3:11", "kind": "meaning", "severity": "medium", "note": "'furnace of blazing fire' garbled ('fire in vain'); 'worship' blurred"}
+{"ref": "Daniel 3:12", "kind": "name", "severity": "high", "note": "Babylon rendered as an Israel-like word; Abednego/Meshach misspelled; 'placed over the affairs' lost; 'not obeyed your decree' becomes 'not serve you'"}
+{"ref": "Daniel 3:13", "kind": "loop", "severity": "high", "note": "three names repeated in a loop, truncated; 'brought before the king' lost; Nebuchadnezzar garbled"}
+{"ref": "Daniel 3:14", "kind": "name", "severity": "high", "note": "Shadrach and Meshach garbled (Saadra, Masa); Nebuchadnezzar garbled; image becomes 'water pillar'"}
+{"ref": "Daniel 3:15", "kind": "meaning", "severity": "medium", "note": "'ready' rendered as 'gathered'; 'do not worship it' as 'do not do wrong to it'"}
+{"ref": "Daniel 3:16", "kind": "name", "severity": "high", "note": "Shadrach, Meshach, Abednego garbled"}
+{"ref": "Daniel 3:17", "kind": "meaning", "severity": "high", "note": "'God in heaven' rendered as 'God on earth'; 'furnace' garbled"}
+{"ref": "Daniel 3:19", "kind": "meaning", "severity": "high", "note": "'face distorted' rendered as 'gathered'; seven times becomes seven years; strongest soldiers become commanders; three names garbled"}
+{"ref": "Daniel 3:20", "kind": "meaning", "severity": "medium", "note": "'bound' rendered as 'gathered'"}
+{"ref": "Daniel 3:21", "kind": "meaning", "severity": "high", "note": "spurious name invented; urgency/heat of furnace lost, sense garbled"}
+{"ref": "Daniel 3:22", "kind": "name", "severity": "high", "note": "names garbled; 'fell into the furnace bound' becomes 'came up into the ... '"}
+{"ref": "Daniel 3:23", "kind": "meaning", "severity": "medium", "note": "'astonished' rendered as angry; 'rose quickly' as 'gathered'; advisors and 'bound' lost; name garbled"}
+{"ref": "Daniel 3:24", "kind": "meaning", "severity": "low", "note": "'Yes, O king' rendered as 'O king, I know'"}
+{"ref": "Daniel 3:25", "kind": "meaning", "severity": "medium", "note": "'unbound' and 'unharmed' blurred; fourth 'looks like a son of the gods' becomes 'his heart is like'; Nebuchadnezzar garbled"}
+{"ref": "Daniel 3:26", "kind": "name", "severity": "high", "note": "Shadrach, Meshach, Abednego and Nebuchadnezzar garbled"}
+{"ref": "Daniel 3:27", "kind": "meaning", "severity": "medium", "note": "'bindings had not touched them' / 'hair not singed' muddled"}
+{"ref": "Daniel 3:28", "kind": "meaning", "severity": "high", "note": "'blessed be' garbled; 'disobeyed the king and were willing to die' rendered as 'killed him, killed him'; names garbled"}
+{"ref": "Daniel 3:29", "kind": "meaning", "severity": "high", "note": "'speaks against' lost; 'no other god can rescue like this' becomes 'gods who must destroy like this are not'; names garbled"}
+{"ref": "Daniel 3:30", "kind": "name", "severity": "high", "note": "Babylon rendered as Israel-like word; names misspelled"}
+{"ref": "Daniel 3:31", "kind": "meaning", "severity": "medium", "note": "'languages' rendered as 'deaths'; Nebuchadnezzar garbled"}
+{"ref": "Daniel 3:32", "kind": "meaning", "severity": "medium", "note": "'done with your favor' muddled into 'I did as you did'"}
+{"done": "Daniel 3", "verses": 33, "flagged": 31}
+{"ref": "Daniel 4:1", "kind": "name", "severity": "medium", "note": "Nebuchadnezzar garbled; 'rest in my land' repeated, 'palace/prosperity' blurred"}
+{"ref": "Daniel 4:2", "kind": "meaning", "severity": "medium", "note": "'dream that frightened me' becomes 'saw a hard thing, I was angry'; visions 'destroyed me'"}
+{"ref": "Daniel 4:3", "kind": "meaning", "severity": "high", "note": "wise men rendered 'protectors'; Babylon rendered as Israel-like word; 'explain the dream' becomes 'know my anger'"}
+{"ref": "Daniel 4:4", "kind": "meaning", "severity": "high", "note": "diviners all one repeated word; 'told them my dream' becomes 'will say seven days'; none could explain lost"}
+{"ref": "Daniel 4:5", "kind": "name", "severity": "medium", "note": "Daniel truncated, Belteshazzar garbled; 'whose name is' lost"}
+{"ref": "Daniel 4:6", "kind": "meaning", "severity": "medium", "note": "Belteshazzar garbled; 'no mystery too difficult' and 'explain it to me' muddled"}
+{"ref": "Daniel 4:7", "kind": "meaning", "severity": "high", "note": "'great tree in the middle of the earth' becomes 'a big place, a person, under the earth'"}
+{"ref": "Daniel 4:8", "kind": "meaning", "severity": "high", "note": "tree rendered as water; 'reached the heavens' becomes 'earth'"}
+{"ref": "Daniel 4:9", "kind": "meaning", "severity": "medium", "note": "leaves become 'head'; birds become 'angels'; 'all flesh nourished' lost"}
+{"ref": "Daniel 4:10", "kind": "meaning", "severity": "high", "note": "watcher rendered 'angry one'; comes down 'from the earth' instead of heaven"}
+{"ref": "Daniel 4:11", "kind": "meaning", "severity": "high", "note": "tree becomes water; beasts become 'killers'; birds flying away becomes 'fire comes back'"}
+{"ref": "Daniel 4:12", "kind": "meaning", "severity": "high", "note": "band of iron and bronze garbled; beasts become 'killers'"}
+{"ref": "Daniel 4:13", "kind": "meaning", "severity": "medium", "note": "'heart of a beast' becomes 'heart of the earth'; seven times becomes seven years"}
+{"ref": "Daniel 4:14", "kind": "meaning", "severity": "medium", "note": "'the Most High rules' becomes 'a very great person becomes king'; lowly raised up muddled"}
+{"ref": "Daniel 4:15", "kind": "loop", "severity": "medium", "note": "repeated 'but you ... but' fragments; Belteshazzar garbled"}
+{"ref": "Daniel 4:16", "kind": "meaning", "severity": "high", "note": "'greatly troubled' rendered 'very happy'; 'those who hate you' becomes 'seven-seven people'; Belteshazzar garbled"}
+{"ref": "Daniel 4:17", "kind": "meaning", "severity": "high", "note": "tree rendered 'road'; heavens rendered earth"}
+{"ref": "Daniel 4:18", "kind": "meaning", "severity": "medium", "note": "leaves become head; beasts garbled"}
+{"ref": "Daniel 4:19", "kind": "extra", "severity": "high", "note": "'you have grown large and strong' lost; invents a name (Abraham-like) as 'your lord'"}
+{"ref": "Daniel 4:20", "kind": "meaning", "severity": "high", "note": "heaven rendered earth; 'destroy' rendered 'kill'; seven times become seven years; dew/grass garbled"}
+{"ref": "Daniel 4:21", "kind": "meaning", "severity": "medium", "note": "interpretation and judgment both rendered 'protection'"}
+{"ref": "Daniel 4:22", "kind": "meaning", "severity": "medium", "note": "dwelling with wild beasts and eating grass like an ox garbled; seven years"}
+{"ref": "Daniel 4:23", "kind": "meaning", "severity": "high", "note": "'leave the stump' garbled; 'power of the heavens' becomes 'head of the earth'"}
+{"ref": "Daniel 4:24", "kind": "meaning", "severity": "medium", "note": "'let my advice please you' and 'sins forgiven by mercy' muddled"}
+{"ref": "Daniel 4:25", "kind": "name", "severity": "low", "note": "Nebuchadnezzar garbled"}
+{"ref": "Daniel 4:26", "kind": "meaning", "severity": "high", "note": "twelve months becomes twelve years; Babylon rendered as Israel-like word"}
+{"ref": "Daniel 4:27", "kind": "name", "severity": "high", "note": "Babylon rendered as Israel-like word"}
+{"ref": "Daniel 4:28", "kind": "meaning", "severity": "high", "note": "voice from heaven becomes from earth; 'kingdom has passed from you' reversed to 'will return to you'; name garbled"}
+{"ref": "Daniel 4:29", "kind": "meaning", "severity": "medium", "note": "same garbling as 4:22 (beasts, ox, seven years)"}
+{"ref": "Daniel 4:30", "kind": "meaning", "severity": "high", "note": "'driven away' becomes 'killed'; hair like a lion's becomes like iron; nails like bird claws lost"}
+{"ref": "Daniel 4:31", "kind": "meaning", "severity": "high", "note": "'lifted my eyes to heaven' becomes 'put my heart to the earth'; ends in a repeated loop; name garbled"}
+{"ref": "Daniel 4:32", "kind": "meaning", "severity": "medium", "note": "'in the heavens and in the earth' both earth; 'none can resist his hand' lost"}
+{"ref": "Daniel 4:33", "kind": "meaning", "severity": "low", "note": "counselors and nobles become 'protectors and kings came back'; slightly blurred"}
+{"ref": "Daniel 4:34", "kind": "meaning", "severity": "high", "note": "'King of heaven' becomes 'king of the earth'; name garbled; pride/humble clause garbled"}
+{"done": "Daniel 4", "verses": 34, "flagged": 34}
+{"ref": "Daniel 5:1", "kind": "meaning", "severity": "high", "note": "'gave a great feast' rendered as 'made trouble'; Belshazzar misspelled"}
+{"ref": "Daniel 5:2", "kind": "meaning", "severity": "medium", "note": "temple becomes 'under the earth'; silver vessels lost; Jerusalem and Belshazzar misspelled; concubines lost (wives twice)"}
+{"ref": "Daniel 5:3", "kind": "meaning", "severity": "medium", "note": "silver vessels lost; Jerusalem misspelled; concubines lost"}
+{"ref": "Daniel 5:4", "kind": "meaning", "severity": "low", "note": "silver/bronze words wrong in the list of gods"}
+{"ref": "Daniel 5:5", "kind": "meaning", "severity": "medium", "note": "'plaster of the wall' becomes 'head of the house'; 'watched the hand as it wrote' becomes 'knew the hand and said,' (dangling)"}
+{"ref": "Daniel 5:6", "kind": "loop", "severity": "medium", "note": "two clauses each repeated; loins and knees lost"}
+{"ref": "Daniel 5:7", "kind": "meaning", "severity": "high", "note": "diviners become killers; Babylon as Israel-like word; purple becomes gold clothes, chain becomes ring in his hand; 'third in the kingdom' becomes 'three kings on earth'"}
+{"ref": "Daniel 5:8", "kind": "meaning", "severity": "medium", "note": "'none could read the writing' muddled"}
+{"ref": "Daniel 5:9", "kind": "name", "severity": "low", "note": "Belshazzar misspelled; 'face changed' lost"}
+{"ref": "Daniel 5:10", "kind": "name", "severity": "high", "note": "the queen replaced by an invented male name"}
+{"ref": "Daniel 5:11", "kind": "meaning", "severity": "medium", "note": "wisdom and insight both rendered 'protection'; Nebuchadnezzar garbled"}
+{"ref": "Daniel 5:12", "kind": "loop", "severity": "high", "note": "wisdom words repeated; 'his name is Daniel' becomes 'his father is Daniel'; Daniel and Belteshazzar misspelled"}
+{"ref": "Daniel 5:13", "kind": "name", "severity": "medium", "note": "Daniel repeated and misspelled; 'brought before the king' lost"}
+{"ref": "Daniel 5:15", "kind": "meaning", "severity": "high", "note": "'you, however, can' rendered as negative; purple becomes 'be troubled'; third ruler becomes 'three kings'"}
+{"ref": "Daniel 5:16", "kind": "meaning", "severity": "medium", "note": "gifts rendered 'protection'; 'explain to the king' becomes 'to Daniel'"}
+{"ref": "Daniel 5:17", "kind": "name", "severity": "low", "note": "Nebuchadnezzar garbled"}
+{"ref": "Daniel 5:18", "kind": "meaning", "severity": "medium", "note": "'trembled and feared' rendered 'were happy'; executed/struck/raised/lowered muddled into repeated killing"}
+{"ref": "Daniel 5:19", "kind": "meaning", "severity": "medium", "note": "'heart lifted up, spirit hardened' becomes 'got angry' three times"}
+{"ref": "Daniel 5:20", "kind": "meaning", "severity": "high", "note": "'until he knew' becomes 'so that he would not know'; Most High becomes 'God who is low'; oxen/grass garbled"}
+{"ref": "Daniel 5:21", "kind": "name", "severity": "low", "note": "Belshazzar misspelled"}
+{"ref": "Daniel 5:22", "kind": "extra", "severity": "high", "note": "nobles replaced by 'Israelites'; 'your wives' becomes 'my wives'"}
+{"ref": "Daniel 5:24", "kind": "name", "severity": "low", "note": "Mene/Tekel/Parsin spelled differently from Mason"}
+{"ref": "Daniel 5:25", "kind": "meaning", "severity": "high", "note": "'brought your kingdom to an end' reversed to 'exalted your kingship'"}
+{"ref": "Daniel 5:26", "kind": "meaning", "severity": "high", "note": "'weighed and found wanting' becomes 'you troubled yourself'"}
+{"ref": "Daniel 5:27", "kind": "meaning", "severity": "medium", "note": "Parsin becomes 'Persians'; 'divided' becomes 'fallen'; Medes/Persians misspelled against Mason"}
+{"ref": "Daniel 5:28", "kind": "meaning", "severity": "medium", "note": "purple garbled; chain put 'in his mouth'; third ruler becomes 'three kings on earth'; names misspelled"}
+{"ref": "Daniel 5:29", "kind": "meaning", "severity": "low", "note": "'that very night' becomes 'that day'; Belshazzar misspelled"}
+{"ref": "Daniel 5:30", "kind": "name", "severity": "low", "note": "Medes and Persians misspelled; 'kingdom' becomes 'kingdom of the earth'"}
+{"done": "Daniel 5", "verses": 30, "flagged": 28}
+{"ref": "Daniel 6:1", "kind": "name", "severity": "medium", "note": "Darius and Cyrus misspelled against Mason/names table"}
+{"ref": "Daniel 6:2", "kind": "name", "severity": "medium", "note": "Darius garbled; 120 satraps number unclear; 'made decrees' blurred"}
+{"ref": "Daniel 6:3", "kind": "missing", "severity": "low", "note": "'appointed to oversee the satraps' lost; Daniel misspelled (systematic)"}
+{"ref": "Daniel 6:4", "kind": "meaning", "severity": "high", "note": "satraps turned into an invented personal name; 'in charge of the entire kingdom' becomes 'under the earth'"}
+{"ref": "Daniel 6:5", "kind": "meaning", "severity": "high", "note": "'sought grounds for accusation' becomes 'knew good things'; sense of no fault found reversed/muddled"}
+{"ref": "Daniel 6:6", "kind": "meaning", "severity": "medium", "note": "'will not find grounds unless in his God's law' muddled"}
+{"ref": "Daniel 6:7", "kind": "meaning", "severity": "high", "note": "thirty days becomes twelve years; lions' den rendered as 'head of ox/iron'; Darius garbled"}
+{"ref": "Daniel 6:8", "kind": "meaning", "severity": "medium", "note": "'cannot be altered/revoked' muddled; Medes/Persians misspelled"}
+{"ref": "Daniel 6:9", "kind": "name", "severity": "low", "note": "Darius garbled (as vocative)"}
+{"ref": "Daniel 6:10", "kind": "meaning", "severity": "high", "note": "window toward Jerusalem garbled; 'three times a day knelt' becomes 'every year was angry'"}
+{"ref": "Daniel 6:11", "kind": "meaning", "severity": "high", "note": "'praying to his God' becomes 'doing like his God'"}
+{"ref": "Daniel 6:12", "kind": "meaning", "severity": "high", "note": "thirty days becomes ten; lions' den becomes 'water'; 'cannot be changed' becomes 'does not trouble'"}
+{"ref": "Daniel 6:13", "kind": "meaning", "severity": "high", "note": "'one of the exiles from Judah' becomes 'the Jews killed him'; 'prays three times a day' becomes 'sins three years'"}
+{"ref": "Daniel 6:14", "kind": "meaning", "severity": "high", "note": "'deeply distressed' becomes 'glad'; 'rescue Daniel from the lions' reversed to 'hand Daniel into their hands'"}
+{"ref": "Daniel 6:15", "kind": "meaning", "severity": "medium", "note": "'you must know' becomes 'you do not know'"}
+{"ref": "Daniel 6:16", "kind": "meaning", "severity": "high", "note": "speaker changed to Daniel; 'serve constantly' becomes 'serve unrighteously'; den becomes water"}
+{"ref": "Daniel 6:17", "kind": "meaning", "severity": "high", "note": "Daniel, not the king, seals the stone; mouth of the den garbled"}
+{"ref": "Daniel 6:18", "kind": "meaning", "severity": "medium", "note": "fasting becomes 'bowed down'; sleeplessness garbled"}
+{"ref": "Daniel 6:19", "kind": "meaning", "severity": "medium", "note": "dawn becomes night; 'got up in haste' becomes 'gathered'; den becomes water"}
+{"ref": "Daniel 6:20", "kind": "meaning", "severity": "medium", "note": "'servant of the living God' garbled; 'serve constantly' becomes 'unrighteously'; cry with loud voice lost"}
+{"ref": "Daniel 6:22", "kind": "meaning", "severity": "low", "note": "lions rendered with the word used for oxen; otherwise close"}
+{"ref": "Daniel 6:23", "kind": "loop", "severity": "medium", "note": "'king was glad and gave orders' lost; 'brought out' repeated; 'trusted in God' becomes 'knew God'"}
+{"ref": "Daniel 6:24", "kind": "meaning", "severity": "high", "note": "accusers become 'those who killed Daniel'; 'crushed all their bones' becomes 'troubled their heads'"}
+{"ref": "Daniel 6:25", "kind": "missing", "severity": "medium", "note": "'wrote to all peoples, nations and languages' lost; Darius garbled"}
+{"ref": "Daniel 6:26", "kind": "meaning", "severity": "high", "note": "'tremble and fear before God' becomes 'kill'; 'kingdom will not be destroyed... last to the end' becomes 'will fall'"}
+{"ref": "Daniel 6:27", "kind": "meaning", "severity": "high", "note": "'rescues' becomes 'puts down'; heaven becomes earth; 'rescued Daniel from the lions' becomes 'put Daniel into their hand'"}
+{"ref": "Daniel 6:28", "kind": "meaning", "severity": "high", "note": "'Daniel prospered' becomes 'Daniel sinned'; Darius, Cyrus garbled, 'Persian' made a name"}
+{"ref": "Daniel 6:29", "kind": "name", "severity": "medium", "note": "Cyrus, Darius, Mede misspelled"}
+{"done": "Daniel 6", "verses": 29, "flagged": 28}
+{"ref": "Daniel 7:1", "kind": "meaning", "severity": "high", "note": "first year becomes 'big year'; 'had a dream' becomes 'fell sick'; Babylon as Israel-like word; 'wrote down' lost"}
+{"ref": "Daniel 7:2", "kind": "meaning", "severity": "high", "note": "night becomes day; four winds become 'four waters'"}
+{"ref": "Daniel 7:3", "kind": "meaning", "severity": "medium", "note": "great beasts rendered with the word used for oxen; 'each different' garbled"}
+{"ref": "Daniel 7:4", "kind": "meaning", "severity": "medium", "note": "lion and eagle both the ox word; wings become hands"}
+{"ref": "Daniel 7:5", "kind": "meaning", "severity": "high", "note": "bear becomes 'a poor person like an ox'; 'raised on one side' becomes 'put into his hand'"}
+{"ref": "Daniel 7:6", "kind": "meaning", "severity": "high", "note": "leopard becomes 'like fire'; four wings become forty mouths; four heads become forty"}
+{"ref": "Daniel 7:7", "kind": "meaning", "severity": "high", "note": "fourth beast becomes 'four persons'; iron teeth lost; 'very strong' becomes 'happy'; ten horns become ten heads"}
+{"ref": "Daniel 7:8", "kind": "meaning", "severity": "high", "note": "three uprooted becomes two killed; human eyes become heart"}
+{"ref": "Daniel 7:9", "kind": "meaning", "severity": "high", "note": "white as snow becomes white as fire; hair like wool becomes fire; Ancient of Days becomes 'head of one day'; wheels become angels"}
+{"ref": "Daniel 7:10", "kind": "meaning", "severity": "medium", "note": "judgment rendered 'protection'; books 'gathered' not opened"}
+{"ref": "Daniel 7:11", "kind": "meaning", "severity": "high", "note": "horn's great words lost; 'beast was slain' becomes 'kill the poor'; body becomes hand"}
+{"ref": "Daniel 7:12", "kind": "meaning", "severity": "medium", "note": "beasts become 'nations of the earth'; 'time, times and half a time' becomes 'a day, a day, ten days'"}
+{"ref": "Daniel 7:13", "kind": "meaning", "severity": "high", "note": "clouds of heaven become earth; Ancient of Days becomes 'head of the earth'"}
+{"ref": "Daniel 7:14", "kind": "meaning", "severity": "medium", "note": "'will not pass away' and 'not be destroyed' blurred ('not come up', 'not killed')"}
+{"ref": "Daniel 7:15", "kind": "meaning", "severity": "medium", "note": "'visions of my head terrified me' becomes 'protection destroyed me'"}
+{"ref": "Daniel 7:17", "kind": "meaning", "severity": "medium", "note": "beasts become 'persons'"}
+{"ref": "Daniel 7:18", "kind": "meaning", "severity": "high", "note": "'holy ones of the Most High' become 'fathers of the great'; 'receive the kingdom' becomes 'gather the king and put him away'"}
+{"ref": "Daniel 7:19", "kind": "meaning", "severity": "high", "note": "fourth beast becomes 'four deaths'; iron teeth and bronze claws lost"}
+{"ref": "Daniel 7:20", "kind": "meaning", "severity": "medium", "note": "ten horns become ten heads; eyes become heart"}
+{"ref": "Daniel 7:22", "kind": "meaning", "severity": "high", "note": "'judgment given to the holy ones' becomes 'holy ones were wronged'; kingdom becomes 'the earth'; Ancient of Days garbled"}
+{"ref": "Daniel 7:23", "kind": "meaning", "severity": "medium", "note": "beast is the ox word; 'different from all kingdoms' garbled"}
+{"ref": "Daniel 7:24", "kind": "meaning", "severity": "medium", "note": "'different from the former ones' garbled"}
+{"ref": "Daniel 7:25", "kind": "meaning", "severity": "medium", "note": "holy ones become 'God's fathers'; 'time, times and half' becomes 'a day, a day, a big day'"}
+{"ref": "Daniel 7:27", "kind": "meaning", "severity": "medium", "note": "'under the whole heaven' becomes 'under the earth'; 'obey' becomes 'know'"}
+{"ref": "Daniel 7:28", "kind": "meaning", "severity": "low", "note": "'appearance changed' and 'kept in my heart' blurred"}
+{"done": "Daniel 7", "verses": 28, "flagged": 25}
+{"ref": "Daniel 8:1", "kind": "meaning", "severity": "low", "note": "'after the vision that first appeared' becomes 'because of the vision today'; Belshazzar misspelled"}
+{"ref": "Daniel 8:2", "kind": "name", "severity": "low", "note": "Elam spelled unlike Mason; 'capital' lost"}
+{"ref": "Daniel 8:3", "kind": "loop", "severity": "high", "note": "'two horns gathered' repeated four times; one taller than the other lost; ram unnamed"}
+{"ref": "Daniel 8:4", "kind": "meaning", "severity": "high", "note": "west, north and south all rendered 'east'; 'no one could rescue' becomes 'put up'"}
+{"ref": "Daniel 8:5", "kind": "meaning", "severity": "high", "note": "from the west becomes from the east; 'horn between its eyes' becomes 'a head in its heart'"}
+{"ref": "Daniel 8:6", "kind": "meaning", "severity": "high", "note": "'strength of its rage' becomes 'its happiness'; canal garbled"}
+{"ref": "Daniel 8:7", "kind": "meaning", "severity": "medium", "note": "fury lost; 'no strength in the ram to stand' garbled; 'threw to the ground' becomes 'set up on the earth'"}
+{"ref": "Daniel 8:8", "kind": "meaning", "severity": "high", "note": "goat becomes 'two birds'; 'became strong' becomes 'gathered'; four winds of heaven become four roads of the earth"}
+{"ref": "Daniel 8:10", "kind": "meaning", "severity": "high", "note": "host of heaven becomes 'land of the earth'; stars become stones"}
+{"ref": "Daniel 8:11", "kind": "meaning", "severity": "medium", "note": "daily sacrifice rendered 'daily protection'; abomination blurred"}
+{"ref": "Daniel 8:12", "kind": "meaning", "severity": "high", "note": "'cast truth to the ground' reversed to 'set up truth'; host given over to the horn lost"}
+{"ref": "Daniel 8:13", "kind": "meaning", "severity": "medium", "note": "daily sacrifice and sanctuary blurred ('protection', 'great thing')"}
+{"ref": "Daniel 8:14", "kind": "meaning", "severity": "low", "note": "'sanctuary will be cleansed' becomes 'the holy will become holy'"}
+{"ref": "Daniel 8:16", "kind": "name", "severity": "medium", "note": "Gabriel misspelled against Mason; Ulai banks garbled"}
+{"ref": "Daniel 8:17", "kind": "meaning", "severity": "medium", "note": "'startled and fell on my face' becomes 'troubled and rested'"}
+{"ref": "Daniel 8:18", "kind": "meaning", "severity": "medium", "note": "'touched me and helped me to my feet' becomes 'stepped on me and put me down'"}
+{"ref": "Daniel 8:19", "kind": "extra", "severity": "low", "note": "adds 'God said'"}
+{"ref": "Daniel 8:20", "kind": "name", "severity": "low", "note": "Media and Persia misspelled against Mason"}
+{"ref": "Daniel 8:21", "kind": "meaning", "severity": "high", "note": "goat becomes bird; Greece spelled unlike Mason; 'horn between its eyes' becomes 'mouth in its heart'; 'first king' becomes 'great king'"}
+{"ref": "Daniel 8:23", "kind": "meaning", "severity": "medium", "note": "'bold face' becomes 'heart in vain'"}
+{"ref": "Daniel 8:24", "kind": "meaning", "severity": "high", "note": "'do wonders and deceive many' becomes 'kill many'; 'strike down the mighty' garbled"}
+{"ref": "Daniel 8:25", "kind": "meaning", "severity": "high", "note": "'he will be crushed' reversed to 'he will kill him'; deceit becomes sin"}
+{"ref": "Daniel 8:26", "kind": "meaning", "severity": "medium", "note": "'until the time of the end' becomes 'time of sitting'"}
+{"ref": "Daniel 8:27", "kind": "meaning", "severity": "medium", "note": "'the king's work' becomes 'Daniel's work'; stunned/sick blurred"}
+{"done": "Daniel 8", "verses": 27, "flagged": 24}
+{"ref": "Daniel 9:1", "kind": "name", "severity": "medium", "note": "Ahasuerus and Darius garbled; 'first year' and 'son of' lost"}
+{"ref": "Daniel 9:2", "kind": "meaning", "severity": "medium", "note": "first year becomes 'big year'; desolation becomes 'great thing'; Jerusalem misspelled"}
+{"ref": "Daniel 9:3", "kind": "meaning", "severity": "high", "note": "prayer and entreaties become 'protection and wisdom'; fasting and sackcloth become 'killing and anger'"}
+{"ref": "Daniel 9:4", "kind": "meaning", "severity": "medium", "note": "'awesome' becomes 'angry'; 'confessed' becomes 'knew'"}
+{"ref": "Daniel 9:5", "kind": "meaning", "severity": "high", "note": "'been wicked' reversed to 'done good'"}
+{"ref": "Daniel 9:6", "kind": "meaning", "severity": "medium", "note": "'spoke in your name' becomes 'spoke to you'; officials lost (kings repeated)"}
+{"ref": "Daniel 9:7", "kind": "meaning", "severity": "high", "note": "'shame of face' rendered 'joy'; 'near and far' both 'around'"}
+{"ref": "Daniel 9:8", "kind": "meaning", "severity": "high", "note": "'shame of face' rendered 'joy'"}
+{"ref": "Daniel 9:9", "kind": "meaning", "severity": "high", "note": "mercy and forgiveness become 'protection'; 'rebelled against him' becomes 'killed him'"}
+{"ref": "Daniel 9:10", "kind": "meaning", "severity": "low", "note": "statement turned into a wish ('let us not hear'); teachings become 'protection'"}
+{"ref": "Daniel 9:11", "kind": "name", "severity": "high", "note": "Moses rendered as a Jacob-like name; 'sinned' becomes 'destroyed him'"}
+{"ref": "Daniel 9:12", "kind": "meaning", "severity": "high", "note": "'fulfilled his words' becomes 'did wrong'; great calamity becomes 'good thing'; heavens become earth"}
+{"ref": "Daniel 9:13", "kind": "name", "severity": "high", "note": "Moses rendered as a Jacob-like name"}
+{"ref": "Daniel 9:14", "kind": "meaning", "severity": "medium", "note": "'watched over the evil' garbled; 'listen to his voice' becomes 'look at his death'"}
+{"ref": "Daniel 9:15", "kind": "name", "severity": "high", "note": "out of Egypt becomes out of Israel; 'mighty hand' becomes 'fingertip'"}
+{"ref": "Daniel 9:16", "kind": "meaning", "severity": "medium", "note": "'anger turn away' muddled; 'because of our sins and fathers' sins' lost; Jerusalem misspelled"}
+{"ref": "Daniel 9:17", "kind": "meaning", "severity": "high", "note": "'let your face shine on your desolate sanctuary' becomes 'put your anger in your earth'"}
+{"ref": "Daniel 9:18", "kind": "meaning", "severity": "medium", "note": "'incline your ear / open your eyes' garbled; desolations become sins"}
+{"ref": "Daniel 9:19", "kind": "meaning", "severity": "high", "note": "'hear' becomes 'be angry'; 'forgive' becomes 'put in vain'; 'do not delay' garbled"}
+{"ref": "Daniel 9:20", "kind": "extra", "severity": "high", "note": "invents a person who speaks; confession and holy mountain lost; truncated"}
+{"ref": "Daniel 9:21", "kind": "name", "severity": "medium", "note": "Gabriel garbled; evening sacrifice becomes 'morning'; 'at the beginning' becomes 'today'"}
+{"ref": "Daniel 9:22", "kind": "name", "severity": "low", "note": "Daniel truncated"}
+{"ref": "Daniel 9:23", "kind": "meaning", "severity": "high", "note": "'you are greatly loved' becomes 'O God, you are a protector'"}
+{"ref": "Daniel 9:24", "kind": "meaning", "severity": "high", "note": "seventy weeks becomes 77 years; 'finish transgression' reversed to 'set up sin'; 'anoint the Most Holy' becomes 'heat a great one'"}
+{"ref": "Daniel 9:25", "kind": "meaning", "severity": "high", "note": "seven weeks becomes 7 years 7 months; 62 weeks garbled; Anointed Prince becomes 'the one who seizes it, the king'"}
+{"ref": "Daniel 9:26", "kind": "meaning", "severity": "medium", "note": "'no inheritance' garbled; city and sanctuary 'killed'; holy place becomes 'earth'"}
+{"ref": "Daniel 9:27", "kind": "meaning", "severity": "high", "note": "one week becomes ten years; middle of the week becomes twenty years; 'cause sacrifice to cease' becomes 'set up protection'"}
+{"done": "Daniel 9", "verses": 27, "flagged": 27}
+{"ref": "Daniel 10:1", "kind": "name", "severity": "high", "note": "Cyrus and Persia garbled (Persia as an Israel-like word); 'whose name was Belteshazzar' becomes 'Belteshazzar said'"}
+{"ref": "Daniel 10:2", "kind": "meaning", "severity": "medium", "note": "three weeks becomes 'three seven years'"}
+{"ref": "Daniel 10:3", "kind": "meaning", "severity": "medium", "note": "'did not eat choice food' becomes 'anger did not touch me'; weeks become years"}
+{"ref": "Daniel 10:4", "kind": "missing", "severity": "medium", "note": "first month and the Tigris lost; day becomes year"}
+{"ref": "Daniel 10:5", "kind": "meaning", "severity": "high", "note": "'a man clothed in linen' becomes 'a king was angry'; waist bound with gold becomes hand struck"}
+{"ref": "Daniel 10:6", "kind": "meaning", "severity": "medium", "note": "beryl, lightning, torches, bronze all collapsed into 'like fire'"}
+{"ref": "Daniel 10:7", "kind": "meaning", "severity": "high", "note": "'they fled in fear' becomes 'it killed them and they returned'"}
+{"ref": "Daniel 10:8", "kind": "meaning", "severity": "medium", "note": "'honor turned into horror' lost; clause repeated"}
+{"ref": "Daniel 10:10", "kind": "meaning", "severity": "medium", "note": "'lifted me up on my knees' garbled"}
+{"ref": "Daniel 10:11", "kind": "meaning", "severity": "medium", "note": "'man of desires' becomes 'man of protection'; 'stood trembling' lost"}
+{"ref": "Daniel 10:12", "kind": "meaning", "severity": "high", "note": "'do not fear' becomes 'do not be happy'; fast becomes 'kill'; 'your words were heard' lost"}
+{"ref": "Daniel 10:13", "kind": "name", "severity": "high", "note": "Michael rendered as Jacob-like name; Persia garbled; twenty-one days becomes years"}
+{"ref": "Daniel 10:14", "kind": "extra", "severity": "medium", "note": "adds 'God said'; 'end of the days' becomes 'today'"}
+{"ref": "Daniel 10:16", "kind": "meaning", "severity": "medium", "note": "'my lord' rendered 'my God'; 'I said' repeated"}
+{"ref": "Daniel 10:17", "kind": "meaning", "severity": "medium", "note": "'my lord' rendered 'my God' twice"}
+{"ref": "Daniel 10:18", "kind": "meaning", "severity": "low", "note": "'strengthened me' blurred"}
+{"ref": "Daniel 10:19", "kind": "loop", "severity": "high", "note": "'do not fear' becomes 'be happy' repeated; 'O God' repeated three times; 'strengthened me' becomes 'pitied me'"}
+{"ref": "Daniel 10:20", "kind": "name", "severity": "medium", "note": "Persia and Greece misspelled against Mason; 'I will go out' becomes 'return'"}
+{"ref": "Daniel 10:21", "kind": "name", "severity": "high", "note": "Michael rendered as Jacob-like name; 'none except Michael' muddled into a double negative"}
+{"done": "Daniel 10", "verses": 21, "flagged": 19}
+{"ref": "Daniel 11:1", "kind": "meaning", "severity": "medium", "note": "first year becomes last year; Cyrus and Persia misspelled; 'strength and might' becomes 'great thing'"}
+{"ref": "Daniel 11:2", "kind": "meaning", "severity": "high", "note": "'exceedingly rich' rendered 'deceitful'; Persia rendered with a garbled word"}
+{"ref": "Daniel 11:3", "kind": "meaning", "severity": "medium", "note": "'mighty king... great dominion' becomes 'a happy king'"}
+{"ref": "Daniel 11:4", "kind": "meaning", "severity": "low", "note": "posterity becomes 'fathers'"}
+{"ref": "Daniel 11:5", "kind": "meaning", "severity": "high", "note": "'will be strengthened' reversed to 'will become weak' (twice); compass word for South wrong"}
+{"ref": "Daniel 11:6", "kind": "meaning", "severity": "high", "note": "daughter becomes son; North and South given the same word"}
+{"ref": "Daniel 11:7", "kind": "meaning", "severity": "low", "note": "'stronghold' becomes 'behind'; 'strengthen himself' blurred"}
+{"ref": "Daniel 11:8", "kind": "name", "severity": "high", "note": "Egypt rendered as Israel; incense burners become 'troublers'; North becomes East"}
+{"ref": "Daniel 11:9", "kind": "meaning", "severity": "medium", "note": "South rendered with a wrong word"}
+{"ref": "Daniel 11:10", "kind": "meaning", "severity": "medium", "note": "sons become fathers; flooding/provoking garbled"}
+{"ref": "Daniel 11:11", "kind": "meaning", "severity": "medium", "note": "South and North rendered with wrong compass words"}
+{"ref": "Daniel 11:12", "kind": "meaning", "severity": "medium", "note": "'heart exalted' becomes 'heart weak'"}
+{"ref": "Daniel 11:13", "kind": "meaning", "severity": "medium", "note": "North becomes East; great riches become 'lies'"}
+{"ref": "Daniel 11:14", "kind": "meaning", "severity": "medium", "note": "'rise up against the king of the South' becomes 'gather for'; vision becomes protection"}
+{"ref": "Daniel 11:15", "kind": "meaning", "severity": "high", "note": "North becomes East; 'arms of the South' becomes arms of the East; dike becomes trouble"}
+{"ref": "Daniel 11:16", "kind": "meaning", "severity": "low", "note": "'completed in his hand' becomes 'set up'"}
+{"ref": "Daniel 11:17", "kind": "loop", "severity": "high", "note": "daughter becomes son; 'will kill him not' repeated"}
+{"ref": "Daniel 11:18", "kind": "meaning", "severity": "medium", "note": "islands become 'heads of lands'; 'seize many' becomes 'set up many'"}
+{"ref": "Daniel 11:19", "kind": "meaning", "severity": "low", "note": "'fall' and 'not found' blurred"}
+{"ref": "Daniel 11:21", "kind": "meaning", "severity": "medium", "note": "'despised' becomes 'a lie'; 'come in peace' becomes 'come in trouble'"}
+{"ref": "Daniel 11:22", "kind": "loop", "severity": "medium", "note": "'the one who floods' becomes 'a killer'; 'fall' repeated"}
+{"ref": "Daniel 11:23", "kind": "meaning", "severity": "medium", "note": "deceit becomes sin; 'overpower a few nations' garbled"}
+{"ref": "Daniel 11:24", "kind": "meaning", "severity": "medium", "note": "'in peace and abundance' lost; plunder/riches garbled"}
+{"ref": "Daniel 11:25", "kind": "loop", "severity": "medium", "note": "South rendered wrong; 'great host' repeated"}
+{"ref": "Daniel 11:26", "kind": "meaning", "severity": "medium", "note": "'eat the fine flour' becomes 'eat anger'"}
+{"ref": "Daniel 11:27", "kind": "extra", "severity": "medium", "note": "adds 'God said'; 'one table' garbled"}
+{"ref": "Daniel 11:29", "kind": "meaning", "severity": "low", "note": "South rendered wrong; 'not as before nor after' muddled"}
+{"ref": "Daniel 11:30", "kind": "meaning", "severity": "medium", "note": "'humbled' becomes 'sins'; 'those who abandon the covenant' become 'those who kill it'"}
+{"ref": "Daniel 11:31", "kind": "meaning", "severity": "medium", "note": "continual offering becomes 'protection'; abomination becomes 'killing sin'"}
+{"ref": "Daniel 11:33", "kind": "meaning", "severity": "medium", "note": "wise become 'protectors'; captivity and plunder garbled"}
+{"ref": "Daniel 11:34", "kind": "meaning", "severity": "high", "note": "'helped by a small number' becomes 'many'; 'added' becomes 'taken out of the land'"}
+{"ref": "Daniel 11:35", "kind": "meaning", "severity": "high", "note": "adds 'God said'; 'there is still a time' reversed to 'that day will not come'; refined/purified lost"}
+{"ref": "Daniel 11:36", "kind": "meaning", "severity": "medium", "note": "'prosper until wrath is completed' garbled"}
+{"ref": "Daniel 11:37", "kind": "meaning", "severity": "medium", "note": "'desire of women' becomes 'anyone's god' (repeated)"}
+{"ref": "Daniel 11:38", "kind": "meaning", "severity": "low", "note": "silver and precious stone wrong words"}
+{"ref": "Daniel 11:39", "kind": "meaning", "severity": "high", "note": "whole verse garbled: strongholds become 'those bowing under the earth'; honors/gifts lost"}
+{"ref": "Daniel 11:40", "kind": "meaning", "severity": "high", "note": "South and North same word; chariots and horsemen become ships"}
+{"ref": "Daniel 11:41", "kind": "name", "severity": "high", "note": "Edom, Moab, Ammon turned into persons with garbled names; 'escape' becomes 'return'"}
+{"ref": "Daniel 11:42", "kind": "name", "severity": "high", "note": "Egypt rendered as Israel"}
+{"ref": "Daniel 11:43", "kind": "name", "severity": "high", "note": "Egypt rendered as Israel; silver wrong; Libyans and Cushites misspelled"}
+{"ref": "Daniel 11:44", "kind": "meaning", "severity": "medium", "note": "north becomes east; reports and alarms become 'protection'"}
+{"ref": "Daniel 11:45", "kind": "name", "severity": "high", "note": "'islands of the sea' becomes an Israel-like name"}
+{"done": "Daniel 11", "verses": 45, "flagged": 42}
+{"ref": "Daniel 12:1", "kind": "name", "severity": "high", "note": "Michael rendered as Jacob-like name; 'your people will be saved' becomes 'your fathers' fathers will become protectors'"}
+{"ref": "Daniel 12:2", "kind": "meaning", "severity": "high", "note": "'sleep in the dust' becomes 'sick'; 'awaken' becomes 'be brought'; 'shame/disgrace' becomes 'sin'"}
+{"ref": "Daniel 12:3", "kind": "loop", "severity": "high", "note": "'shine like the firmament' becomes 'in vain like the earth'; stars become stones; 'against today' repeated for 'forever'"}
+{"ref": "Daniel 12:4", "kind": "meaning", "severity": "medium", "note": "'until the time of the end' becomes 'until a day'; 'go astray' and 'knowledge' garbled"}
+{"ref": "Daniel 12:5", "kind": "meaning", "severity": "medium", "note": "river banks garbled; Daniel vocative inserted mid-verse"}
+{"ref": "Daniel 12:6", "kind": "meaning", "severity": "medium", "note": "man clothed in linen becomes 'angry man'; wonders become 'protections'"}
+{"ref": "Daniel 12:7", "kind": "loop", "severity": "high", "note": "speaker becomes 'I'; heavens become earth; raising hands repeated three times; 'time, times, half' becomes 'now, now, ten'"}
+{"ref": "Daniel 12:8", "kind": "meaning", "severity": "medium", "note": "'I did not understand' becomes 'you did not know'; 'my lord' becomes 'my God'"}
+{"ref": "Daniel 12:9", "kind": "meaning", "severity": "low", "note": "'until the time of the end' becomes 'until a day'"}
+{"ref": "Daniel 12:10", "kind": "meaning", "severity": "high", "note": "'the wicked' rendered 'the righteous' (righteous made guilty, righteous will not understand)"}
+{"ref": "Daniel 12:11", "kind": "meaning", "severity": "high", "note": "1,290 days garbled into a different number; 'offering taken away' becomes 'will return'"}
+{"ref": "Daniel 12:12", "kind": "meaning", "severity": "high", "note": "1,335 days garbled into a different number/years; 'waits' becomes 'gathers'"}
+{"ref": "Daniel 12:13", "kind": "meaning", "severity": "medium", "note": "'your portion' becomes 'your protection'; 'go to the end' becomes 'go to today'"}
+{"done": "Daniel 12", "verses": 13, "flagged": 13}
+{"ref": "Hosea 1:1", "kind": "name", "severity": "high", "note": "Hosea, Beeri, Uzziah, Jotham, Jeroboam garbled; 'son of Joash' becomes 'son of Jerusalem'"}
+{"ref": "Hosea 1:2", "kind": "name", "severity": "high", "note": "Hosea rendered as a garbled name; harlotry rendered 'lies'; 'go take' becomes 'come, give you'"}
+{"ref": "Hosea 1:3", "kind": "name", "severity": "high", "note": "Gomer daughter of Diblaim becomes 'son of Mr Dablal, Mr Yama'; conceived garbled"}
+{"ref": "Hosea 1:4", "kind": "name", "severity": "high", "note": "Jezreel and Jehu misspelled against Mason; 'said' repeated; 'end the kingdom' becomes 'kill the king'"}
+{"ref": "Hosea 1:5", "kind": "meaning", "severity": "high", "note": "'break the bow of Israel in the valley of Jezreel' becomes 'kill Israel's ...' with Jezreel lost"}
+{"ref": "Hosea 1:6", "kind": "meaning", "severity": "high", "note": "Hosea (not Gomer) bows down; name No Mercy lost; 'no longer show mercy' and 'oppose them' garbled"}
+{"ref": "Hosea 1:7", "kind": "loop", "severity": "medium", "note": "bow, horses, horsemen collapsed into one repeated word"}
+{"ref": "Hosea 1:8", "kind": "meaning", "severity": "high", "note": "No Mercy made a 'Mr' name; bore a son becomes a daughter; weaned becomes 'happy'"}
+{"ref": "Hosea 1:9", "kind": "meaning", "severity": "medium", "note": "'name him Not My People' becomes 'bring a nation that is not mine'"}
+{"done": "Hosea 1", "verses": 9, "flagged": 9}
+{"ref": "Hosea 2:1", "kind": "meaning", "severity": "high", "note": "'you are not my people' loses its negative; 'children of the living God' becomes 'fathers of'"}
+{"ref": "Hosea 2:2", "kind": "name", "severity": "medium", "note": "day of Jezreel rendered with a garbled word"}
+{"ref": "Hosea 2:3", "kind": "meaning", "severity": "high", "note": "brothers become fathers, sisters become wives; 'you are shown mercy' becomes 'you wrong me'"}
+{"ref": "Hosea 2:4", "kind": "meaning", "severity": "high", "note": "'quarrel with your mother' becomes 'beg your father'; 'not my wife / not her husband' muddled; prostitution becomes anger"}
+{"ref": "Hosea 2:5", "kind": "loop", "severity": "high", "note": "'kill her like the earth' repeated; strip bare/wasteland/thirst lost"}
+{"ref": "Hosea 2:6", "kind": "extra", "severity": "low", "note": "adds 'God said'"}
+{"ref": "Hosea 2:7", "kind": "meaning", "severity": "high", "note": "mother becomes father; 'my lovers' becomes 'my anger'; wool and flax garbled"}
+{"ref": "Hosea 2:8", "kind": "meaning", "severity": "medium", "note": "thorns become 'head'; wall up enclosure lost"}
+{"ref": "Hosea 2:9", "kind": "meaning", "severity": "high", "note": "lovers become fathers; 'first husband' becomes 'my great wife'; better-then-than-now garbled"}
+{"ref": "Hosea 2:10", "kind": "meaning", "severity": "medium", "note": "'she does not know' becomes 'you do not know'; silver rendered with a wrong word"}
+{"ref": "Hosea 2:11", "kind": "loop", "severity": "medium", "note": "grain becomes 'my mouth'; wool and flax become repeated 'head' words"}
+{"ref": "Hosea 2:12", "kind": "meaning", "severity": "medium", "note": "lovers become 'those who pity her'; indecency becomes lies"}
+{"ref": "Hosea 2:13", "kind": "meaning", "severity": "medium", "note": "festivals, new moons, Sabbaths become 'today, today, sitting day'"}
+{"ref": "Hosea 2:14", "kind": "meaning", "severity": "high", "note": "vineyard becomes wine; fig trees become bull; forest becomes water; wild animals become 'sea people'"}
+{"ref": "Hosea 2:15", "kind": "meaning", "severity": "medium", "note": "lovers garbled; nose rings and ornaments repeated as one word; 'forgetting me' garbled"}
+{"ref": "Hosea 2:16", "kind": "meaning", "severity": "medium", "note": "desert becomes 'under the earth'"}
+{"ref": "Hosea 2:17", "kind": "name", "severity": "high", "note": "Egypt rendered as Israel; 'gate of hope' becomes 'door of protection'; youth becomes 'his son'"}
+{"ref": "Hosea 2:18", "kind": "meaning", "severity": "medium", "note": "'my husband' becomes 'my wife'"}
+{"ref": "Hosea 2:19", "kind": "meaning", "severity": "medium", "note": "names of the lovers become 'nations'"}
+{"ref": "Hosea 2:20", "kind": "meaning", "severity": "high", "note": "covenant with beasts becomes 'like beasts'; birds become oxen; 'lie in safety' becomes 'in fear'"}
+{"ref": "Hosea 2:21", "kind": "loop", "severity": "medium", "note": "justice, steadfast love, mercy all become repeated 'righteousness'"}
+{"ref": "Hosea 2:24", "kind": "meaning", "severity": "medium", "note": "grain becomes ox; Jezreel truncated"}
+{"ref": "Hosea 2:25", "kind": "meaning", "severity": "medium", "note": "'show mercy' becomes 'put in vain'"}
+{"done": "Hosea 2", "verses": 25, "flagged": 23}
+{"ref": "Hosea 3:1", "kind": "name", "severity": "high", "note": "'The LORD said to me' becomes 'Jacob said'; invents a second name; 'love a woman' becomes 'know'"}
+{"ref": "Hosea 3:2", "kind": "meaning", "severity": "medium", "note": "fifteen pieces of silver garbled; barley becomes ox"}
+{"ref": "Hosea 3:3", "kind": "meaning", "severity": "high", "note": "prostitute becomes killer; 'I will be to you as a husband' becomes 'your wife'"}
+{"ref": "Hosea 3:4", "kind": "meaning", "severity": "low", "note": "sacred pillar and teraphim become 'great thing'"}
+{"ref": "Hosea 3:5", "kind": "meaning", "severity": "high", "note": "'his goodness' becomes 'sin'; 'in the latter days' becomes 'today'"}
+{"done": "Hosea 3", "verses": 5, "flagged": 5}
+{"ref": "Hosea 4:1", "kind": "meaning", "severity": "high", "note": "'hear' becomes 'be troubled'; 'brings a lawsuit' becomes 'the LORD wrongs the inhabitants'; steadfast love becomes protection"}
+{"ref": "Hosea 4:2", "kind": "meaning", "severity": "medium", "note": "lying becomes death; adultery becomes anger; 'bloodshed follows bloodshed' becomes 'blood gathers'"}
+{"ref": "Hosea 4:3", "kind": "meaning", "severity": "medium", "note": "beasts become oxen; fish become birds"}
+{"ref": "Hosea 4:4", "kind": "meaning", "severity": "high", "note": "adds 'O God'; 'your people are like those who argue with a priest' becomes 'your king is like one who kills a priest'"}
+{"ref": "Hosea 4:5", "kind": "loop", "severity": "high", "note": "'stumble' becomes 'kill', repeated with 'today' three times; mother becomes father"}
+{"ref": "Hosea 4:6", "kind": "meaning", "severity": "medium", "note": "'rejected knowledge' becomes 'killed'; 'reject you from being my priest' becomes 'kill you'"}
+{"ref": "Hosea 4:9", "kind": "meaning", "severity": "low", "note": "schemes become 'protection'"}
+{"ref": "Hosea 4:10", "kind": "meaning", "severity": "medium", "note": "'not fruitful' becomes 'not fall'; 'abandoned the LORD' becomes 'scattered the LORD'"}
+{"ref": "Hosea 4:11", "kind": "meaning", "severity": "medium", "note": "whoredom becomes 'learning'"}
+{"ref": "Hosea 4:12", "kind": "meaning", "severity": "high", "note": "'my people consult wooden idols' becomes 'my king said, look, on their fathers'; staffs become heads"}
+{"ref": "Hosea 4:13", "kind": "loop", "severity": "medium", "note": "mountains, hills and three trees all one repeated word; daughters become sons; shade clause garbled"}
+{"ref": "Hosea 4:14", "kind": "meaning", "severity": "medium", "note": "daughters and brides become sons; temple prostitutes clause garbled and repeated"}
+{"ref": "Hosea 4:15", "kind": "name", "severity": "low", "note": "Gilgal and Beth-aven spelled unlike Mason"}
+{"ref": "Hosea 4:16", "kind": "meaning", "severity": "high", "note": "stubborn heifer becomes 'fire in vain'; lamb becomes fire; broad place becomes 'road road'"}
+{"ref": "Hosea 4:17", "kind": "name", "severity": "high", "note": "Ephraim made 'Mr' with garbled spelling (Mason has a different form); idols become priests"}
+{"ref": "Hosea 4:18", "kind": "meaning", "severity": "low", "note": "'strength used up' becomes 'rests'; shield garbled"}
+{"ref": "Hosea 4:19", "kind": "meaning", "severity": "medium", "note": "wind becomes 'people'"}
+{"done": "Hosea 4", "verses": 19, "flagged": 17}
+{"ref": "Hosea 5:1", "kind": "meaning", "severity": "medium", "note": "'hear/listen' become 'be troubled'; judgment becomes protection; adds 'O God'"}
+{"ref": "Hosea 5:2", "kind": "meaning", "severity": "medium", "note": "hunters become 'troublers'; discipline becomes protection"}
+{"ref": "Hosea 5:3", "kind": "name", "severity": "medium", "note": "Ephraim made 'Mr' with garbled spelling; 'unclean' blurred"}
+{"ref": "Hosea 5:4", "kind": "meaning", "severity": "medium", "note": "'spirit of prostitution' becomes 'spirit of a great thing'; schemes lost"}
+{"ref": "Hosea 5:5", "kind": "meaning", "severity": "medium", "note": "pride becomes joy; 'humiliated before its face' becomes 'fall behind'"}
+{"ref": "Hosea 5:6", "kind": "meaning", "severity": "medium", "note": "'not find him' becomes 'not know'; 'he has turned away' becomes 'they will return'"}
+{"ref": "Hosea 5:7", "kind": "meaning", "severity": "medium", "note": "'borne alien children' becomes 'sent sons under the earth'; new moon becomes today"}
+{"ref": "Hosea 5:8", "kind": "meaning", "severity": "medium", "note": "horn becomes mouth; Benjamin misspelled; 'gone astray' becomes 'returned'"}
+{"ref": "Hosea 5:9", "kind": "meaning", "severity": "low", "note": "'day of reckoning' becomes 'day of protection'; Ephraim as 'Mr'"}
+{"ref": "Hosea 5:10", "kind": "meaning", "severity": "medium", "note": "'boundary markers moved' becomes 'heads of the land'"}
+{"ref": "Hosea 5:11", "kind": "meaning", "severity": "low", "note": "'trampled justice' becomes 'hid justice'"}
+{"ref": "Hosea 5:12", "kind": "meaning", "severity": "medium", "note": "moth becomes fire; thorn garbled"}
+{"ref": "Hosea 5:13", "kind": "meaning", "severity": "high", "note": "'saw his sickness' becomes 'knew his happiness'; Judah made 'Mr Judah said'; Assyria misspelled"}
+{"ref": "Hosea 5:14", "kind": "meaning", "severity": "medium", "note": "jackal and lion both become 'small ox'; 'tear' becomes 'turn away'"}
+{"ref": "Hosea 5:15", "kind": "meaning", "severity": "medium", "note": "'put to shame' becomes 'sing/be happy'"}
+{"done": "Hosea 5", "verses": 15, "flagged": 15}
+{"ref": "Hosea 6:1", "kind": "meaning", "severity": "high", "note": "'tear and heal, strike and bind' become 'kill and hide' twice"}
+{"ref": "Hosea 6:2", "kind": "loop", "severity": "medium", "note": "'in a few days / on the third day' both become 'today', clause repeated"}
+{"ref": "Hosea 6:3", "kind": "meaning", "severity": "medium", "note": "early and late rain become 'water of night' twice; rain to the earth becomes 'under the earth'"}
+{"ref": "Hosea 6:4", "kind": "meaning", "severity": "medium", "note": "morning cloud becomes 'angel of night'; dew becomes 'vain'; Ephraim spelled unlike Mason (systematic)"}
+{"ref": "Hosea 6:5", "kind": "meaning", "severity": "medium", "note": "'judgment like light' becomes 'protection like protection'"}
+{"ref": "Hosea 6:6", "kind": "meaning", "severity": "medium", "note": "'steadfast love, not sacrifice' blurred; 'rather than burnt offerings' becomes 'with burnt offerings'; adds 'God said'"}
+{"ref": "Hosea 6:8", "kind": "name", "severity": "low", "note": "Gilgal misspelled"}
+{"ref": "Hosea 6:10", "kind": "meaning", "severity": "high", "note": "'terrible thing' becomes 'good thing'; Ephraim replaced by Israel; prostitution becomes anger"}
+{"ref": "Hosea 6:11", "kind": "meaning", "severity": "medium", "note": "'reap the harvest' becomes 'trouble'; 'return the captivity' becomes 'bring trouble'"}
+{"done": "Hosea 6", "verses": 11, "flagged": 9}
+{"ref": "Hosea 7:1", "kind": "name", "severity": "low", "note": "Samaria spelled unlike Mason"}
+{"ref": "Hosea 7:3", "kind": "meaning", "severity": "high", "note": "'rejoice the king' becomes 'make the king holy'; 'in their lies' reversed to 'in truth'"}
+{"ref": "Hosea 7:4", "kind": "meaning", "severity": "medium", "note": "adulterers become 'those bowing down'; baker/leaven garbled"}
+{"ref": "Hosea 7:5", "kind": "meaning", "severity": "medium", "note": "'became drunk' becomes 'bowed down'; violence becomes lies"}
+{"ref": "Hosea 7:6", "kind": "meaning", "severity": "high", "note": "'all night they rage' becomes 'happy at night'; baker becomes 'killer sick ten ten'"}
+{"ref": "Hosea 7:7", "kind": "meaning", "severity": "low", "note": "judges become kings"}
+{"ref": "Hosea 7:8", "kind": "meaning", "severity": "medium", "note": "'confused among the nations' becomes 'bowing under the earth'"}
+{"ref": "Hosea 7:9", "kind": "meaning", "severity": "medium", "note": "'strangers devoured his strength' becomes 'were angry'; old age becomes 'twenty years'"}
+{"ref": "Hosea 7:10", "kind": "meaning", "severity": "low", "note": "'humiliated' becomes 'fall'; 'seek' becomes 'know'"}
+{"ref": "Hosea 7:11", "kind": "name", "severity": "high", "note": "Egypt rendered as Israel; dove becomes ox-like word"}
+{"ref": "Hosea 7:12", "kind": "meaning", "severity": "medium", "note": "net garbled; bird of the heavens becomes 'angel under the earth'; punish becomes 'wrong'"}
+{"ref": "Hosea 7:13", "kind": "meaning", "severity": "high", "note": "'woe' garbled; 'I will redeem them' becomes 'I will wrong them'"}
+{"ref": "Hosea 7:14", "kind": "meaning", "severity": "medium", "note": "'cry to me' becomes 'bring me'; grain becomes blood"}
+{"ref": "Hosea 7:15", "kind": "meaning", "severity": "medium", "note": "'disciplined' becomes 'destroyed'; 'strengthened their arms' becomes 'put in vain'"}
+{"ref": "Hosea 7:16", "kind": "name", "severity": "high", "note": "Egypt rendered as Israel; bent bow becomes anger; disgrace becomes joy"}
+{"done": "Hosea 7", "verses": 16, "flagged": 15}
+{"ref": "Hosea 8:1", "kind": "meaning", "severity": "medium", "note": "eagle becomes 'fire head'; horn lost; 'broken' becomes 'killed'"}
+{"ref": "Hosea 8:3", "kind": "meaning", "severity": "medium", "note": "'abandoned good' becomes 'killed good'"}
+{"ref": "Hosea 8:4", "kind": "meaning", "severity": "high", "note": "'without my approval' reversed to 'with my approval' (twice); silver wrong word"}
+{"ref": "Hosea 8:5", "kind": "meaning", "severity": "high", "note": "calf becomes 'my son's head'; Samaria misspelled; cleansing garbled"}
+{"ref": "Hosea 8:6", "kind": "meaning", "severity": "medium", "note": "calf becomes 'smooth thing'; 'wandering idol' lost"}
+{"ref": "Hosea 8:7", "kind": "meaning", "severity": "medium", "note": "wind/whirlwind garbled; grain in the stalk becomes 'bread in blood'"}
+{"ref": "Hosea 8:8", "kind": "meaning", "severity": "medium", "note": "'consumed among the nations' becomes 'bowing under the earth'"}
+{"ref": "Hosea 8:9", "kind": "meaning", "severity": "medium", "note": "'a gift lifted Ephraim' becomes 'made Ephraim fall'; 'loved what is harmful' becomes 'angry'; Assyria misspelled"}
+{"ref": "Hosea 8:10", "kind": "meaning", "severity": "medium", "note": "'suffer from the burden of a king' becomes 'put away the king'"}
+{"ref": "Hosea 8:11", "kind": "meaning", "severity": "medium", "note": "altars become 'protections'; adds 'God said'"}
+{"ref": "Hosea 8:12", "kind": "meaning", "severity": "medium", "note": "'consider my teaching as foreign' becomes 'as many things'"}
+{"ref": "Hosea 8:13", "kind": "name", "severity": "high", "note": "Egypt rendered as Israel; meat becomes burnt offering; punish becomes wrong; Assyria misspelled"}
+{"ref": "Hosea 8:14", "kind": "meaning", "severity": "medium", "note": "palaces and foundations become 'heads'; fortified cities garbled"}
+{"done": "Hosea 8", "verses": 14, "flagged": 13}
+{"ref": "Hosea 9:1", "kind": "missing", "severity": "medium", "note": "'cherished gifts over every grain' lost; infidelity becomes 'unrighteous'"}
+{"ref": "Hosea 9:2", "kind": "meaning", "severity": "medium", "note": "grain becomes blood"}
+{"ref": "Hosea 9:3", "kind": "name", "severity": "high", "note": "Egypt and Assyria both rendered as Israel; Ephraim made 'Mr'"}
+{"ref": "Hosea 9:4", "kind": "meaning", "severity": "medium", "note": "'will be defiled' becomes 'will become meat'; bread of mourning garbled"}
+{"ref": "Hosea 9:5", "kind": "loop", "severity": "medium", "note": "question repeated three times; festival becomes 'great thing'"}
+{"ref": "Hosea 9:6", "kind": "name", "severity": "high", "note": "Egypt rendered as Israel; Memphis garbled; plunderers become killers; thorns become anger; adds 'God said'"}
+{"ref": "Hosea 9:7", "kind": "loop", "severity": "medium", "note": "'days of reckoning/repayment' become 'great thing' twice; deceit becomes 'vain' twice"}
+{"ref": "Hosea 9:8", "kind": "extra", "severity": "high", "note": "invents a person 'Mr Ni-Ama'; prophet's trap becomes 'ship'"}
+{"ref": "Hosea 9:9", "kind": "meaning", "severity": "medium", "note": "'punish their sins' becomes 'put themselves in vain'"}
+{"ref": "Hosea 9:10", "kind": "meaning", "severity": "high", "note": "first fig becomes ox; Baal-peor garbled; prostitute becomes killer"}
+{"ref": "Hosea 9:11", "kind": "meaning", "severity": "high", "note": "bird becomes sword; birth, womb and first cries all become 'east'"}
+{"ref": "Hosea 9:12", "kind": "meaning", "severity": "medium", "note": "'rear their children' becomes 'fly'; 'bereave' becomes 'kill'"}
+{"ref": "Hosea 9:13", "kind": "meaning", "severity": "medium", "note": "women of Tzor become 'a son of Ephraim'; vineyard becomes wine"}
+{"ref": "Hosea 9:14", "kind": "meaning", "severity": "medium", "note": "'barren womb and dry breasts' become 'head ... water'"}
+{"ref": "Hosea 9:15", "kind": "name", "severity": "low", "note": "Gilgal misspelled"}
+{"ref": "Hosea 9:16", "kind": "meaning", "severity": "medium", "note": "root, branches and womb become 'head'; fruit becomes 'good'"}
+{"ref": "Hosea 9:17", "kind": "meaning", "severity": "medium", "note": "'rejects them' becomes 'kills them'; 'wander among the nations' becomes 'go under the earth'"}
+{"done": "Hosea 9", "verses": 17, "flagged": 17}
+{"ref": "Hosea 10:1", "kind": "meaning", "severity": "medium", "note": "vine becomes wine; altars become 'anger'; pillars become heads"}
+{"ref": "Hosea 10:2", "kind": "meaning", "severity": "medium", "note": "'break their altars' becomes 'kill'; pillars garbled"}
+{"ref": "Hosea 10:3", "kind": "meaning", "severity": "medium", "note": "'we have no king' becomes 'we are not king'; feared becomes 'know'"}
+{"ref": "Hosea 10:4", "kind": "meaning", "severity": "low", "note": "weed becomes meat"}
+{"ref": "Hosea 10:5", "kind": "meaning", "severity": "medium", "note": "calves become heads; Aven/Samaria misspelled; flee becomes 'bring'"}
+{"ref": "Hosea 10:6", "kind": "name", "severity": "high", "note": "Assyria rendered as Israel; tribute becomes 'against the king'; ashamed becomes angry"}
+{"ref": "Hosea 10:7", "kind": "meaning", "severity": "medium", "note": "Samaria made 'Mr'; gourd becomes anger"}
+{"ref": "Hosea 10:8", "kind": "loop", "severity": "high", "note": "thorns and thistles become 'ox' repeated twice; high places of Aven lost; 'fall on us' becomes 'return to me'"}
+{"ref": "Hosea 10:9", "kind": "name", "severity": "low", "note": "Gibeah misspelled"}
+{"ref": "Hosea 10:10", "kind": "meaning", "severity": "low", "note": "'two transgressions' becomes 'two people'"}
+{"ref": "Hosea 10:11", "kind": "meaning", "severity": "medium", "note": "trained heifer becomes 'fire'; beauty of neck garbled"}
+{"ref": "Hosea 10:12", "kind": "meaning", "severity": "medium", "note": "steadfast love becomes righteousness; fresh furrow garbled"}
+{"ref": "Hosea 10:13", "kind": "meaning", "severity": "high", "note": "'sown iniquity, reaped injustice, falsehood' all reversed to 'righteousness'"}
+{"ref": "Hosea 10:14", "kind": "meaning", "severity": "high", "note": "'cry' becomes 'return'; 'mother dashed to pieces with her children' becomes 'fathers lifted up'"}
+{"ref": "Hosea 10:15", "kind": "meaning", "severity": "high", "note": "Bethel garbled; 'the evil of your evil' reversed to 'your goodness'"}
+{"done": "Hosea 10", "verses": 15, "flagged": 15}
+{"ref": "Hosea 11:1", "kind": "name", "severity": "high", "note": "'from Egypt I called him' becomes 'from Israel'"}
+{"ref": "Hosea 11:2", "kind": "meaning", "severity": "medium", "note": "'sacrificed to Baals' becomes 'sinned'; incense becomes bread"}
+{"ref": "Hosea 11:4", "kind": "meaning", "severity": "medium", "note": "'human ties, cords of love' become 'angry person, protection cord'; yoke garbled"}
+{"ref": "Hosea 11:5", "kind": "name", "severity": "high", "note": "Egypt rendered as Israel; Assyria misspelled"}
+{"ref": "Hosea 11:6", "kind": "meaning", "severity": "low", "note": "strongholds become heads; counsel becomes 'great'"}
+{"ref": "Hosea 11:7", "kind": "meaning", "severity": "medium", "note": "'bound for exile' becomes 'rest'"}
+{"ref": "Hosea 11:8", "kind": "name", "severity": "high", "note": "Ephraim dropped; Adamah and Zeboiim made 'Mr' persons; compassion becomes anger"}
+{"ref": "Hosea 11:9", "kind": "meaning", "severity": "high", "note": "'I am God and not a man' loses its negative ('I am a man'); Ephraim misspelled"}
+{"ref": "Hosea 11:10", "kind": "meaning", "severity": "high", "note": "lion roaring becomes a wrong word; 'roar' becomes 'die'"}
+{"ref": "Hosea 11:11", "kind": "name", "severity": "high", "note": "Egypt and Assyria both become Israel; bird becomes angel"}
+{"done": "Hosea 11", "verses": 11, "flagged": 10}
+{"ref": "Hosea 12:1", "kind": "meaning", "severity": "high", "note": "'entangled in deceit' reversed to 'in truth' (repeated); Ephraim replaced by Israel"}
+{"ref": "Hosea 12:2", "kind": "name", "severity": "high", "note": "Assyria made a person who lies; Egypt rendered as Israel; covenant lost"}
+{"ref": "Hosea 12:3", "kind": "meaning", "severity": "medium", "note": "'a dispute with Judah' becomes 'is like Judah'; 'call to account' becomes 'exalt'"}
+{"ref": "Hosea 12:4", "kind": "meaning", "severity": "high", "note": "'in the womb he struck his brother' becomes 'when happy he killed his father'; 'contended with God' becomes 'killed God'"}
+{"ref": "Hosea 12:5", "kind": "loop", "severity": "high", "note": "'like an angel' repeated; 'prevailed' becomes 'died'; Bethel misspelled"}
+{"ref": "Hosea 12:6", "kind": "meaning", "severity": "low", "note": "'will be his remembrance' becomes 'let him know him'"}
+{"ref": "Hosea 12:7", "kind": "meaning", "severity": "low", "note": "love and justice both become 'righteousness'"}
+{"ref": "Hosea 12:8", "kind": "meaning", "severity": "medium", "note": "false scales become 'ox in vain'"}
+{"ref": "Hosea 12:9", "kind": "meaning", "severity": "medium", "note": "'grown wealthy' becomes 'in vain'; 'not find innocence' garbled"}
+{"ref": "Hosea 12:10", "kind": "name", "severity": "high", "note": "Egypt rendered as Israel; festival becomes protection"}
+{"ref": "Hosea 12:11", "kind": "meaning", "severity": "medium", "note": "'multiplied visions' becomes 'put protection in vain'"}
+{"ref": "Hosea 12:12", "kind": "meaning", "severity": "medium", "note": "Gilgal misspelled; bulls become killers; altars become protection"}
+{"ref": "Hosea 12:13", "kind": "meaning", "severity": "medium", "note": "'served for a woman / guarded for a woman' becomes 'made a son / set up a son'"}
+{"ref": "Hosea 12:15", "kind": "meaning", "severity": "medium", "note": "'bitter wrath' becomes sin; repayment of disgrace garbled"}
+{"done": "Hosea 12", "verses": 15, "flagged": 14}
+{"ref": "Hosea 13:1", "kind": "name", "severity": "low", "note": "Baal misspelled"}
+{"ref": "Hosea 13:2", "kind": "meaning", "severity": "medium", "note": "graven image becomes protection; 'those who sacrifice a man' becomes 'killers kill'; rams become small oxen"}
+{"ref": "Hosea 13:3", "kind": "meaning", "severity": "high", "note": "morning cloud becomes fire; dew becomes ox; dust becomes blood; smoke from furnace lost"}
+{"ref": "Hosea 13:4", "kind": "meaning", "severity": "high", "note": "heavens become earth; stars become dust; Egypt rendered as Israel; 'no god but me' garbled into a double negative"}
+{"ref": "Hosea 13:6", "kind": "meaning", "severity": "medium", "note": "'satisfied / hearts grew full' becomes 'happy, deceitful'"}
+{"ref": "Hosea 13:7", "kind": "meaning", "severity": "medium", "note": "bear becomes fire; lion becomes ox; Assyria misspelled"}
+{"ref": "Hosea 13:8", "kind": "meaning", "severity": "medium", "note": "she-bear becomes fire; lion becomes ox"}
+{"ref": "Hosea 13:9", "kind": "meaning", "severity": "low", "note": "'ruined' becomes 'in vain'"}
+{"ref": "Hosea 13:10", "kind": "meaning", "severity": "low", "note": "'appoint for us a king' becomes 'appoint me as king'"}
+{"ref": "Hosea 13:13", "kind": "meaning", "severity": "medium", "note": "childbirth pangs garbled; 'cannot stand in the breaking' becomes 'killed sons'"}
+{"ref": "Hosea 13:14", "kind": "meaning", "severity": "medium", "note": "victory becomes protection; sting becomes meat; compassion becomes protection"}
+{"ref": "Hosea 13:15", "kind": "loop", "severity": "medium", "note": "fierce desert wind garbled; springs and wells both 'its water', repeated"}
+{"done": "Hosea 13", "verses": 15, "flagged": 12}
+{"ref": "Hosea 14:1", "kind": "meaning", "severity": "high", "note": "Samaria made 'Mr'; 'rebelled against her God' lost; 'tear open wombs' becomes 'scatter fathers' heads'"}
+{"ref": "Hosea 14:2", "kind": "meaning", "severity": "medium", "note": "'stumbled in your sins' becomes 'killed yourselves'"}
+{"ref": "Hosea 14:3", "kind": "meaning", "severity": "low", "note": "words become protection; 'fruit of our lips' becomes 'new mouth'"}
+{"ref": "Hosea 14:4", "kind": "meaning", "severity": "medium", "note": "warhorse becomes anger; 'the orphan finds compassion' becomes 'the angry person is like you'"}
+{"ref": "Hosea 14:5", "kind": "meaning", "severity": "high", "note": "'heal their brokenness' becomes 'hide their happiness'"}
+{"ref": "Hosea 14:6", "kind": "meaning", "severity": "medium", "note": "dew becomes fire; lily becomes fire head"}
+{"ref": "Hosea 14:7", "kind": "meaning", "severity": "low", "note": "fragrance lost; branches garbled"}
+{"ref": "Hosea 14:8", "kind": "meaning", "severity": "low", "note": "shade becomes sickness; grain becomes wine"}
+{"ref": "Hosea 14:9", "kind": "meaning", "severity": "medium", "note": "idols lost; mother bear becomes fire; fruit becomes head"}
+{"ref": "Hosea 14:10", "kind": "meaning", "severity": "high", "note": "'ways of the LORD are upright' reversed to 'not upright'; 'the wicked will stumble' becomes 'the righteous'"}
+{"done": "Hosea 14", "verses": 10, "flagged": 10}
+{"ref": "Joel 1:1", "kind": "name", "severity": "high", "note": "Joel and Pethuel garbled into two invented names; 'son of' lost"}
+{"ref": "Joel 1:2", "kind": "meaning", "severity": "medium", "note": "'Listen to this' becomes 'do so'; call to hear blurred"}
+{"ref": "Joel 1:3", "kind": "meaning", "severity": "medium", "note": "'next generation' becomes 'this day'"}
+{"ref": "Joel 1:4", "kind": "meaning", "severity": "high", "note": "locust, grasshopper, cankerworm all rendered as the hills/trees word; harvest becomes great offering"}
+{"ref": "Joel 1:5", "kind": "meaning", "severity": "medium", "note": "'joy torn from your mouths' becomes 'fear returns to your heads'"}
+{"ref": "Joel 1:6", "kind": "meaning", "severity": "high", "note": "nation becomes a king; invented 'God says'; lion/lioness become ox"}
+{"ref": "Joel 1:7", "kind": "meaning", "severity": "medium", "note": "vine becomes wine, fig tree becomes fire tree"}
+{"ref": "Joel 1:8", "kind": "meaning", "severity": "medium", "note": "bride in sackcloth lost; 'this day' inserted"}
+{"ref": "Joel 1:9", "kind": "meaning", "severity": "high", "note": "offerings become fire; priests become 'protectors'; 'mourn' becomes 'rejoice'"}
+{"ref": "Joel 1:10", "kind": "meaning", "severity": "high", "note": "every clause becomes 'kills'; stripped fields, mourning land, dried wine lost"}
+{"ref": "Joel 1:11", "kind": "meaning", "severity": "medium", "note": "wheat/barley become oil and rice; 'perished' as repeated 'die'"}
+{"ref": "Joel 1:12", "kind": "meaning", "severity": "medium", "note": "fig tree becomes hills, pomegranate becomes fire tree; joy becomes 'protection'"}
+{"ref": "Joel 1:13", "kind": "meaning", "severity": "medium", "note": "sackcloth lost (becomes 'return into the pot'); offerings become fire"}
+{"ref": "Joel 1:14", "kind": "meaning", "severity": "medium", "note": "'sanctify a fast' becomes 'set up fire'"}
+{"ref": "Joel 1:15", "kind": "meaning", "severity": "high", "note": "'is near' lost; destruction from the Almighty becomes protection from God"}
+{"ref": "Joel 1:16", "kind": "meaning", "severity": "medium", "note": "food, joy, gladness become offering and 'protection' twice"}
+{"ref": "Joel 1:17", "kind": "loop", "severity": "medium", "note": "same sentence twice; granaries/storehouses become branches withering"}
+{"ref": "Joel 1:18", "kind": "meaning", "severity": "low", "note": "sheep become ox word; 'no pasture' becomes 'no rest'"}
+{"ref": "Joel 1:19", "kind": "meaning", "severity": "low", "note": "flame scorched trees becomes burned the water"}
+{"ref": "Joel 1:20", "kind": "meaning", "severity": "medium", "note": "beasts of the field become 'ancestors of the earth'; wilderness becomes earth"}
+{"done": "Joel 1", "verses": 20, "flagged": 20}
+{"ref": "Joel 2:1", "kind": "meaning", "severity": "medium", "note": "'holy mountain' becomes hills; 'near' becomes 'gathered'"}
+{"ref": "Joel 2:2", "kind": "meaning", "severity": "medium", "note": "'like the morning' becomes 'this day'; 'for many generations' becomes 'on earth'"}
+{"ref": "Joel 2:3", "kind": "meaning", "severity": "medium", "note": "'land like Eden' becomes 'heaven like Adah'; 'no one escapes' becomes 'no one returns'"}
+{"ref": "Joel 2:4", "kind": "meaning", "severity": "low", "note": "chariots become horses' heads"}
+{"ref": "Joel 2:5", "kind": "loop", "severity": "medium", "note": "fire clause repeated; chariots become ox sound"}
+{"ref": "Joel 2:6", "kind": "meaning", "severity": "low", "note": "'before their face' becomes 'behind'; pot over fire becomes fire in fire"}
+{"ref": "Joel 2:7", "kind": "meaning", "severity": "low", "note": "climbing the wall lost; men of war become kings"}
+{"ref": "Joel 2:8", "kind": "meaning", "severity": "medium", "note": "'do not crush each other' becomes 'kill no one'; spear becomes ox"}
+{"ref": "Joel 2:9", "kind": "meaning", "severity": "low", "note": "wall and windows lost (enter through water)"}
+{"ref": "Joel 2:10", "kind": "meaning", "severity": "medium", "note": "earth 'rests' not quakes; heavens become earth; sun becomes year"}
+{"ref": "Joel 2:11", "kind": "meaning", "severity": "medium", "note": "'give his voice' becomes 'kill his voice'; 'who can endure' becomes 'who can fight'"}
+{"ref": "Joel 2:12", "kind": "meaning", "severity": "medium", "note": "fasting, weeping, mourning become 'turning', 'death', distress"}
+{"ref": "Joel 2:13", "kind": "meaning", "severity": "high", "note": "'tear your hearts not garments' garbled; gracious and merciful become distressed; slow to anger lost"}
+{"ref": "Joel 2:14", "kind": "meaning", "severity": "medium", "note": "blessing becomes 'protection'; grain offering becomes fire"}
+{"ref": "Joel 2:15", "kind": "meaning", "severity": "medium", "note": "consecrate a fast and solemn assembly lost"}
+{"ref": "Joel 2:16", "kind": "loop", "severity": "medium", "note": "bridegroom lost, bride clause twice; congregation becomes 'protection'"}
+{"ref": "Joel 2:17", "kind": "meaning", "severity": "medium", "note": "porch and altar lost; priests weep becomes die; heritage becomes 'protection'"}
+{"ref": "Joel 2:18", "kind": "extra", "severity": "high", "note": "invented speaker 'Mr Shisha said'; jealous becomes glad"}
+{"ref": "Joel 2:19", "kind": "meaning", "severity": "low", "note": "grain becomes oil; 'among the nations' becomes 'on earth'"}
+{"ref": "Joel 2:20", "kind": "meaning", "severity": "medium", "note": "northern invader becomes east; both seas east; stench lost"}
+{"ref": "Joel 2:21", "kind": "meaning", "severity": "high", "note": "negative lost: 'Do not fear' becomes 'fear'; 'O earth' becomes 'O LORD'"}
+{"ref": "Joel 2:22", "kind": "meaning", "severity": "medium", "note": "beasts become people; pastures/trees become hills; invented 'God says'"}
+{"ref": "Joel 2:23", "kind": "name", "severity": "medium", "note": "children of Zion become 'Mr Ziyon'; 'rejoice in the LORD' becomes 'pity the LORD'"}
+{"ref": "Joel 2:24", "kind": "meaning", "severity": "low", "note": "granaries become hills"}
+{"ref": "Joel 2:25", "kind": "meaning", "severity": "low", "note": "locust kinds garbled into hills and nonsense"}
+{"ref": "Joel 2:26", "kind": "meaning", "severity": "medium", "note": "'praise the name' becomes 'protect'; 'no longer put to shame' blurred"}
+{"ref": "Joel 2:27", "kind": "meaning", "severity": "medium", "note": "'there is none else' becomes 'I am not anyone'"}
+{"done": "Joel 2", "verses": 27, "flagged": 27}
+{"ref": "Joel 3:1", "kind": "meaning", "severity": "medium", "note": "'my Spirit' becomes 'my heart'; old men/young men become sons; 'dream dreams' becomes 'pray'"}
+{"ref": "Joel 3:2", "kind": "meaning", "severity": "medium", "note": "slaves become locusts; 'my Spirit' becomes 'my heart'"}
+{"ref": "Joel 3:3", "kind": "meaning", "severity": "high", "note": "heavens become earth (earth twice); wonders become 'protection'; pillars of smoke lost"}
+{"ref": "Joel 3:5", "kind": "missing", "severity": "high", "note": "'whoever calls on the name of the LORD will be rescued' lost; Mount Zion and survivors lost"}
+{"done": "Joel 3", "verses": 5, "flagged": 4}
+{"ref": "Joel 4:1", "kind": "meaning", "severity": "low", "note": "'restore the captivity' becomes 'bring the distressed people'; Jerusalem misspelled"}
+{"ref": "Joel 4:2", "kind": "meaning", "severity": "medium", "note": "'judge' becomes 'wrong them'; valley becomes hills; inheritance becomes great offering; Jehoshaphat given 'Mr'"}
+{"ref": "Joel 4:3", "kind": "meaning", "severity": "medium", "note": "cast lots becomes fought; harlot becomes killer; girl becomes son"}
+{"ref": "Joel 4:4", "kind": "name", "severity": "medium", "note": "Tyre, Sidon, Philistia garbled; 'repaying' becomes 'wronging'"}
+{"ref": "Joel 4:5", "kind": "meaning", "severity": "medium", "note": "silver rendered as Syria; treasures become 'protection'; temples become houses"}
+{"ref": "Joel 4:8", "kind": "meaning", "severity": "low", "note": "'distant captors' becomes killers in the north"}
+{"ref": "Joel 4:9", "kind": "meaning", "severity": "low", "note": "'consecrate war' and 'come up' lost; nations become earth"}
+{"ref": "Joel 4:10", "kind": "meaning", "severity": "medium", "note": "plowshares into swords lost; 'the weak' becomes 'the killer'; 'strong' becomes 'good'"}
+{"ref": "Joel 4:12", "kind": "extra", "severity": "medium", "note": "invented 'God says'; 'sit to judge' becomes 'gather to wrong'"}
+{"ref": "Joel 4:13", "kind": "loop", "severity": "medium", "note": "'the offering is ripe' repeated three times; sickle, granary, iniquity lost"}
+{"ref": "Joel 4:14", "kind": "meaning", "severity": "medium", "note": "valley of decision becomes hills of protection; 'near' becomes 'surrounds'"}
+{"ref": "Joel 4:15", "kind": "meaning", "severity": "low", "note": "moon becomes year"}
+{"ref": "Joel 4:16", "kind": "meaning", "severity": "high", "note": "'roar' and 'tremble' become 'turn away'; 'refuge' becomes 'withered'; Jerusalem garbled"}
+{"ref": "Joel 4:17", "kind": "meaning", "severity": "low", "note": "Zion misspelled; strangers become nations; 'pass through' becomes 'return'"}
+{"ref": "Joel 4:18", "kind": "meaning", "severity": "medium", "note": "sweet wine and milk lost; mountains/hills both the hills word; Acacias garbled"}
+{"ref": "Joel 4:21", "kind": "meaning", "severity": "medium", "note": "'cleanse' becomes 'wrong'; verse garbled"}
+{"done": "Joel 4", "verses": 21, "flagged": 16}
+{"ref": "Amos 1:1", "kind": "name", "severity": "high", "note": "Amos, Uzziah, Jeroboam, Joash garbled; Tekoa and shepherd lost; 'before the earthquake' becomes 'earth at rest two years'"}
+{"ref": "Amos 1:2", "kind": "meaning", "severity": "medium", "note": "'pastures of the shepherds mourned' becomes 'killers' lands kill'; Jerusalem misspelled"}
+{"ref": "Amos 1:3", "kind": "meaning", "severity": "medium", "note": "'I will not turn back' becomes 'I will not be distressed'; iron implements become ox"}
+{"ref": "Amos 1:4", "kind": "name", "severity": "low", "note": "Hazael and Ben-Hadad garbled with 'Mr'; devour becomes kill"}
+{"ref": "Amos 1:5", "kind": "meaning", "severity": "low", "note": "valley becomes hills; 'into exile' becomes 'into a circling place'"}
+{"ref": "Amos 1:6", "kind": "meaning", "severity": "medium", "note": "'deported whole groups for sale' becomes 'brought people'; 'not turn back' becomes 'not distressed'"}
+{"ref": "Amos 1:7", "kind": "meaning", "severity": "low", "note": "walls become land; fortifications become houses killed"}
+{"ref": "Amos 1:8", "kind": "name", "severity": "low", "note": "Ashdod garbled; rulers' line becomes 'kings' road'"}
+{"ref": "Amos 1:9", "kind": "meaning", "severity": "medium", "note": "'forgot the covenant of brothers' becomes 'hid the protection of fathers'"}
+{"ref": "Amos 1:10", "kind": "name", "severity": "medium", "note": "Tyre becomes a different name than in 1:9"}
+{"ref": "Amos 1:11", "kind": "meaning", "severity": "medium", "note": "brother becomes father; 'no mercy' becomes 'not pleased'; grudge becomes distress"}
+{"ref": "Amos 1:13", "kind": "meaning", "severity": "medium", "note": "ripping pregnant women lost; 'to enlarge territory' becomes 'so you do not burn the land'"}
+{"ref": "Amos 1:14", "kind": "meaning", "severity": "low", "note": "day of war becomes year; storm becomes fire"}
+{"ref": "Amos 1:15", "kind": "meaning", "severity": "low", "note": "'go into exile' becomes 'return to distress'; officials become kings"}
+{"done": "Amos 1", "verses": 15, "flagged": 14}
+{"ref": "Amos 2:1", "kind": "name", "severity": "high", "note": "Moab garbled; 'burned bones of the king of Edom' becomes 'killed the blood of the king of Israel'"}
+{"ref": "Amos 2:2", "kind": "name", "severity": "medium", "note": "Moab rendered as a different garbled name; foundations become heads"}
+{"ref": "Amos 2:3", "kind": "meaning", "severity": "low", "note": "judge becomes 'protector'"}
+{"ref": "Amos 2:4", "kind": "meaning", "severity": "medium", "note": "'led astray by worthless things' becomes the fathers' injustice brought them up"}
+{"ref": "Amos 2:5", "kind": "meaning", "severity": "low", "note": "foundations become 'head'; devour becomes kill"}
+{"ref": "Amos 2:6", "kind": "meaning", "severity": "medium", "note": "silver becomes ox; 'pair of sandals' becomes 'two sons'; sold becomes brought"}
+{"ref": "Amos 2:7", "kind": "meaning", "severity": "high", "note": "trample becomes distress; humble become joyful; girl becomes son; 'holy name' becomes 'house'"}
+{"ref": "Amos 2:8", "kind": "meaning", "severity": "medium", "note": "garments become distress; altar becomes 'protection'; bowls become hills"}
+{"ref": "Amos 2:9", "kind": "name", "severity": "high", "note": "Amorite becomes Israelites; cedar and oak become fire; 'I brought down' becomes future"}
+{"ref": "Amos 2:10", "kind": "name", "severity": "high", "note": "land of Egypt becomes land of Israel; Amorite becomes Israel; wilderness becomes earth"}
+{"ref": "Amos 2:13", "kind": "meaning", "severity": "medium", "note": "cart full of sheaves becomes son on an ox"}
+{"ref": "Amos 2:14", "kind": "meaning", "severity": "medium", "note": "swift becomes distressed; strong/warrior both 'great offering'"}
+{"ref": "Amos 2:15", "kind": "meaning", "severity": "medium", "note": "archer, swift of foot, horse rider all garbled"}
+{"ref": "Amos 2:16", "kind": "loop", "severity": "medium", "note": "clause repeated; brave becomes merciful; 'naked will flee' becomes 'return'"}
+{"done": "Amos 2", "verses": 16, "flagged": 14}
+{"ref": "Amos 3:1", "kind": "meaning", "severity": "medium", "note": "'Listen to this word' becomes 'do as the LORD said'; family becomes nations"}
+{"ref": "Amos 3:2", "kind": "meaning", "severity": "low", "note": "'hold you accountable' becomes 'bring you'"}
+{"ref": "Amos 3:4", "kind": "loop", "severity": "medium", "note": "each question repeats itself; 'roar in the forest/no prey' becomes 'come up from water'"}
+{"ref": "Amos 3:5", "kind": "meaning", "severity": "medium", "note": "bird, snare and trap lost; becomes hills and 'is it hot'"}
+{"ref": "Amos 3:6", "kind": "meaning", "severity": "low", "note": "trumpet blown becomes 'killers trumpet'; city becomes land"}
+{"ref": "Amos 3:7", "kind": "meaning", "severity": "high", "note": "'does not act without revealing his plan to the prophets' becomes 'does nothing and does not know his prophets'"}
+{"ref": "Amos 3:8", "kind": "meaning", "severity": "medium", "note": "lion roared becomes trembles; 'who would not fear/prophesy' loses the negative"}
+{"ref": "Amos 3:9", "kind": "name", "severity": "high", "note": "Egypt becomes Israel; strongholds and mountains both the hills word; Ashdod garbled"}
+{"ref": "Amos 3:10", "kind": "meaning", "severity": "low", "note": "'store up violence and plunder' becomes 'kill in the branches'"}
+{"ref": "Amos 3:11", "kind": "meaning", "severity": "medium", "note": "enemy surrounding becomes 'I surround'; strongholds captured becomes 'heads become a groan'"}
+{"ref": "Amos 3:12", "kind": "meaning", "severity": "medium", "note": "shepherd becomes distressed; lion becomes ox; 'rescued' becomes 'gathered'; bed corner lost"}
+{"ref": "Amos 3:14", "kind": "meaning", "severity": "medium", "note": "altars and horns of the altar become 'protection'; judgment becomes 'I do wrong'"}
+{"ref": "Amos 3:15", "kind": "meaning", "severity": "medium", "note": "winter/summer houses become wilderness/today; ivory lost"}
+{"done": "Amos 3", "verses": 15, "flagged": 13}
+{"ref": "Amos 4:1", "kind": "meaning", "severity": "medium", "note": "cows of Bashan become one Bashan person; Samaria lost; needy become joyful; masters become fathers"}
+{"ref": "Amos 4:2", "kind": "meaning", "severity": "low", "note": "fishing lines become ox horn"}
+{"ref": "Amos 4:3", "kind": "meaning", "severity": "low", "note": "Har-Moran garbled; 'driven out' becomes 'come down'"}
+{"ref": "Amos 4:4", "kind": "meaning", "severity": "medium", "note": "morning sacrifices become 'protection today to the earth'; 'every three days' becomes 'every ten years'"}
+{"ref": "Amos 4:5", "kind": "meaning", "severity": "medium", "note": "leavened bread, thank and freewill offerings become 'distress'"}
+{"ref": "Amos 4:6", "kind": "meaning", "severity": "medium", "note": "cleanness of teeth and lack of bread become distress; past made future"}
+{"ref": "Amos 4:7", "kind": "meaning", "severity": "medium", "note": "'withheld rain' becomes 'set up fire'; one city becomes a king; harvest months become distress"}
+{"ref": "Amos 4:8", "kind": "meaning", "severity": "medium", "note": "cities become kings; 'not satisfied' becomes 'not brought'"}
+{"ref": "Amos 4:9", "kind": "meaning", "severity": "medium", "note": "blight/mildew become darkness; gardens, figs, olives become wine and hills"}
+{"ref": "Amos 4:10", "kind": "name", "severity": "high", "note": "plague 'as in Egypt' becomes 'as in Israel'; horses become hills; camps become roads"}
+{"ref": "Amos 4:11", "kind": "loop", "severity": "medium", "note": "'return' repeated; brand plucked from the fire lost; Sodom/Gomorrah garbled"}
+{"ref": "Amos 4:12", "kind": "meaning", "severity": "low", "note": "'prepare to meet your God' becomes 'gather with your God'"}
+{"ref": "Amos 4:13", "kind": "meaning", "severity": "high", "note": "wind becomes blood; 'dawn out of darkness' lost; 'Lord of hosts is His name' becomes 'is his father'"}
+{"done": "Amos 4", "verses": 13, "flagged": 13}
+{"ref": "Amos 5:1", "kind": "meaning", "severity": "low", "note": "'lament' becomes distress; 'house of Israel' becomes 'Israel's father'"}
+{"ref": "Amos 5:2", "kind": "meaning", "severity": "medium", "note": "virgin daughter of Israel becomes 'a son of the king of Israel'; clause repeated"}
+{"ref": "Amos 5:3", "kind": "meaning", "severity": "medium", "note": "thousand/hundred/ten all become 'a thousand'; city becomes house"}
+{"ref": "Amos 5:5", "kind": "meaning", "severity": "high", "note": "negatives lost: 'do not seek Bethel / enter Gilgal / cross to Beer-sheba' become positive commands"}
+{"ref": "Amos 5:6", "kind": "name", "severity": "high", "note": "house of Joseph becomes a Syria-like name; 'no one to quench' becomes 'no one kills'"}
+{"ref": "Amos 5:7", "kind": "meaning", "severity": "low", "note": "bitterness becomes darkness; abandoned becomes kill"}
+{"ref": "Amos 5:8", "kind": "meaning", "severity": "medium", "note": "'day into night' becomes 'day into day'; 'His name is the LORD' becomes 'his father is the LORD'"}
+{"ref": "Amos 5:9", "kind": "meaning", "severity": "low", "note": "strong become great offering; fortress becomes hot place"}
+{"ref": "Amos 5:10", "kind": "meaning", "severity": "medium", "note": "'hate the one who reprimands' becomes 'the wrongdoer, turn him away'"}
+{"ref": "Amos 5:11", "kind": "meaning", "severity": "low", "note": "trample becomes kill; 'take a bribe' becomes 'feed them'"}
+{"ref": "Amos 5:12", "kind": "meaning", "severity": "high", "note": "'many transgressions' becomes 'many righteousness'; invented 'God says'; last clause repeated"}
+{"ref": "Amos 5:13", "kind": "meaning", "severity": "low", "note": "wise man becomes 'protector'"}
+{"ref": "Amos 5:14", "kind": "meaning", "severity": "medium", "note": "LORD of hosts becomes 'God of the earth'"}
+{"ref": "Amos 5:15", "kind": "name", "severity": "high", "note": "Joseph garbled with 'Mr'; 'have mercy on the remnant' becomes 'make the great offering empty'"}
+{"ref": "Amos 5:16", "kind": "meaning", "severity": "medium", "note": "farmer becomes rice workers and protectors; 'those who know lament' becomes 'so they do not know the end'"}
+{"ref": "Amos 5:17", "kind": "meaning", "severity": "low", "note": "vineyards become wine"}
+{"ref": "Amos 5:18", "kind": "meaning", "severity": "high", "note": "'long for the day' becomes 'kill the day'; 'darkness not light' becomes 'death, and I am not distressed'"}
+{"ref": "Amos 5:19", "kind": "meaning", "severity": "medium", "note": "lion becomes Syria; bear becomes hills; snake becomes trembling"}
+{"ref": "Amos 5:20", "kind": "meaning", "severity": "low", "note": "light becomes 'picture'"}
+{"ref": "Amos 5:21", "kind": "meaning", "severity": "medium", "note": "'hated, despised your festivals' becomes 'I am distressed, glad'; assemblies become 'protection'"}
+{"ref": "Amos 5:22", "kind": "meaning", "severity": "low", "note": "burnt and grain offerings both 'fire'; 'not accept' becomes 'not know'"}
+{"ref": "Amos 5:23", "kind": "meaning", "severity": "medium", "note": "'remove the noise of your songs' becomes 'bring your protection'; harps become ox sound"}
+{"ref": "Amos 5:25", "kind": "meaning", "severity": "low", "note": "sacrifices become 'protection'; wilderness becomes earth"}
+{"ref": "Amos 5:26", "kind": "meaning", "severity": "medium", "note": "shrine, figure and star of your gods all become 'branches'"}
+{"ref": "Amos 5:27", "kind": "meaning", "severity": "low", "note": "'beyond Damascus' becomes 'into Damascus' (misspelled); 'His name' becomes 'his voice'"}
+{"done": "Amos 5", "verses": 27, "flagged": 25}
+{"ref": "Amos 6:1", "kind": "name", "severity": "medium", "note": "Zion and Samaria garbled; 'take pride' becomes distress", "fix": "ပှၤလၢအသူၣ်မံသးမံဒၣ်တၢ်လၢစံယိၣ်အပူၤ, ဒီးသန့ၤအသးလၢၡၤမရံအကစၢၢ်လိၤ, ပှၤကလုာ်အဒိၣ်ကတၢၢ်အခိၣ်, လၢအံၣ်စရ့လးအပှၤဟံၣ်ဖိဟဲဆူအအိၣ်တဖၣ်န့ၣ်ဘၣ်အဖှီၣ်လီၤ."}
+{"ref": "Amos 6:2", "kind": "name", "severity": "low", "note": "Hamath becomes 'head'; Gath garbled; kingdoms become kings", "fix": "လဲၤတၢ်ဆူကၤလန့ၤ, ဒီးကွၢ်တက့ၢ်. လဲၤဖဲန့ၣ်ဆူဃမါသးဖးဒိၣ်, ဒီးလဲၤလီၤဆူကၤသးဘၣ်ဃးဒီးပှၤဖလ့ၡသးဖိတက့ၢ်. မ့ၢ်အဂ့ၤန့ၢ်ဘီဧိၤမုၢ်ဧိၤတဖၣ်အံၤတက့ၢ်ဧါ. အကီၢ်အဃၢၤတဖၣ်လဲၢ်န့ၢ်သုဝဲတက့ၢ်ဧါ."}
+{"ref": "Amos 6:3", "kind": "meaning", "severity": "medium", "note": "'wait for the day of disaster' becomes 'do wrong one day'; violence lost", "fix": "ပှၤလၢအပာ်ယံာ်တၢ်အၢအမုၢ်တနံၤ, ဒီးဒုးသုးဘူးတၢ်မၤအၢတၢ်အလီၢ်ဆ့ၣ်နီၤ,"}
+{"ref": "Amos 6:4", "kind": "loop", "severity": "medium", "note": "clauses repeated; beds of ivory and couches lost; lambs and calves become ox", "fix": "လၢအမံလၢလီၢ်မံကဆီမဲ, ဒီးစူၣ်ထီၣ်အသးလၢစီၢ်နီၤခိၣ်အဖီခိၣ်, ဒီးအီၣ်တၢ်အဖိလၢသိဒီးမဲာ်တဲးလဲးအကျါ, ဒီးဂီၤဖံးဖိလၢကရၢပူၤ,"}
+{"ref": "Amos 6:5", "kind": "name", "severity": "high", "note": "'sing to the lyre' becomes 'kill'; David misspelled", "fix": "လၢအသးဝံၣ်တၢ်ဒီးသီတူၢ်အသီၣ်, လၢအမၤနီၣ်သီၣ်တၢ်မုာ်လၢအဂီၢ်ဒၣ်ဝဲ, ဒ်စီၤဒၤဝံးအသိး,"}
+{"ref": "Amos 6:6", "kind": "name", "severity": "medium", "note": "Joseph garbled with 'Mr'; 'ruin of Joseph' becomes 'joy'", "fix": "လၢအအီစပံးထံလၢအသလၢပူၤ, ဒီးဖှူအသးလၢသိနၢမူအဂ့ၤကတၢၢ်, ဒီးတသးအုးဘၣ်လၢယိၤသးဟးဂီၤဝဲအဃိဘၣ်တဖၣ်န့ၣ်ဘၣ်အဖှီၣ်လီၤ."}
+{"ref": "Amos 6:7", "kind": "meaning", "severity": "low", "note": "luxury of the riders becomes hills", "fix": "မၤသးဒ်န့ၣ်ဒီးခဲကနံၣ်အံၤ, ကလဲၤကဲကုၢ်လၢပှၤလၢအလဲၤကဲကုၢ်အမဲာ်ညါ, ဒီးပှၤလၢအအိၣ်ဖှိၣ်အတၢ်ကိးထီၣ်လၢအသးခုန့ၣ်ကဘၣ်ဟါမၢ်ဝဲလီၤ."}
+{"ref": "Amos 6:8", "kind": "meaning", "severity": "medium", "note": "'hate the pride' becomes 'turn away the joy'; 'hand over the city' becomes 'set up the king'", "fix": "ကစၢ်ယွၤဆိၣ်တၢ်လၢအကစၢ်ဒၣ်ဝဲအမဲာ်ညါ, ယွၤတၢ်သုးမုၢ်ဂီၢ်မုၢ်အကစၢ်စံးဝဲဒၣ်, ယသးဘၣ်အၢယၤကိာ်အဃံအလၤန့ၣ်, ဒီးယသးဟ့အနူၢ်ဧိၤစီၤဧိၤတဖၣ်လီၤ. မၤသးဒ်န့ၣ်ဒီးယကဟ့ၣ်လီၤကွံာ်ခူဧိၤဝ့ၢ်ဧိၤ, ဒီးကယဲၢ်တၢ်လၢအအိၣ်ဝဲလၢအပူၤလီၤ."}
+{"ref": "Amos 6:10", "kind": "meaning", "severity": "medium", "note": "bones become branches; 'Hush' becomes 'turn'; 'name of the Lord' becomes 'voice'", "fix": "ဒီးပှၤတဂၤအဘူးအတံၢ်, ပှၤလၢအကုၢ်ဃိစီမံၤအီၤဒၣ်လဲာ်ကဟံးထီၣ်အီၤဒ်သိးကဟဲစိာ်ကွံာ်အဃံလၢဟံၣ်ပူၤ, ဒီးကစံးပှၤအိၣ်လၢဟံၣ်လၢညါခီ, ပှၤအိၣ်ဒံးဒီးနၤစ့ၢ်ကီးဧါ. ဒီးအဝဲဒၣ်ကစံး, တအိၣ်ဘၣ်. တုၤနုၤတစုကစံး, အိၣ်ဘှီၣ်ကလာ်တက့ၢ်, အဂ့ၢ်ဒ်အံၤ, တၢ်တဟ့ၣ်ပပှ့ၤဘၣ်ယွၤအမံၤဘၣ်."}
+{"ref": "Amos 6:11", "kind": "meaning", "severity": "medium", "note": "'commands' becomes 'does wrong'; shattering/tearing become kill", "fix": "အဂ့ၢ်ဒ်အံၤ, ကွၢ်ကွၢ်, ယွၤမၤလိာ်တၢ်, ဒီးကတီၢ်ဟံၣ်ဖးဒိၣ်လၢတၢ်ဘၢၣ်ဖျိတဖၣ်, ဒီးဟံၣ်ဖိလၢတၢ်သ့ၣ်ဖးတဖၣ်လီၤ."}
+{"ref": "Amos 6:12", "kind": "meaning", "severity": "medium", "note": "horses become hills; plow becomes burn; poison becomes darkness", "fix": "ကသ့ၣ်ကဃ့ၢ်လၢလၢၢ်လိၤစ့ၢ်ကီးဧါ. ပှၤကထဲၣ်ဝဲဖဲန့ၣ်လၢဂီၤဖံးစ့ၢ်ကီးဧါ. ဘၣ်ဆၣ်ဒီးသုလဲလိာ်တၢ်စံၣ်ညီၣ်လၢတၢ်အစုၣ်, ဒီးတၢ်တီတၢ်လိၤအတၤသၣ်လၢသဘူးအပၤစံၣ်တူးလီၤ."}
+{"ref": "Amos 6:13", "kind": "meaning", "severity": "low", "note": "rejoice becomes pity; 'taken horns' becomes 'returned'", "fix": "သုသးခုလၢတၢ်တမ့ၢ်ဘၣ်တၢ်ဘၣ်အပူၤ, သုစံး, ပဟံးန့ၢ်နၢၤတဖၣ်လၢပဂီၢ်လၢပဂံၢ်ပဘါဒၣ်ပဝဲ, တမ့ၢ်ဘၣ်ဧါ."}
+{"ref": "Amos 6:14", "kind": "name", "severity": "low", "note": "Lebo-Hamath and Wadi Arabah garbled", "fix": "ဘၣ်ဆၣ်ဒီးကွၢ်ကွၢ်, အံၣ်စရ့လးအပှၤဟံၣ်ဖိသ့ၣ်ဧၢ, ယကထိၣ်ဂဲၤပှၤတကလုာ်ထီဒါသု, ဒီးကမၤအၢသုလၢတၢ်လဲၤနုာ်ဃမါသးပၢၢ်လၢထံကျိလၢပှၢ်မုၢ်ကနၢလီၤ, ယွၤတၢ်သုးမုၢ်ဂီၢ်မုၢ်အကစၢ်စံးဝဲဒၣ်."}
+{"done": "Amos 6", "verses": 14, "flagged": 13}
+{"ref": "Amos 7:1", "kind": "extra", "severity": "high", "note": "invented 'Mr Jacob said'; locusts become hills; king's field becomes 'drank the king's land'", "fix": "ကစၢ်ယွၤဒုးနဲၣ်ယၤဒ်အံၤ, ဒီးကွၢ်ကွၢ်, လၢနီၣ်ဧိၤမံၤဧိၤမဲထီၣ်ဆိလၢစံာ်တဝဲအပူၤန့ၣ်တ့လီၤဒွဲၣ်ကိာ်လီၤ. ကွၢ်ကွၢ်, မ့ၢ်တၢ်မဲထီၣ်လၢစံာ်တဝဲအပူၤလၢစီၤပၤကူးတၢ်အလီၢ်ခံန့ၣ်လီၤ."}
+{"ref": "Amos 7:2", "kind": "meaning", "severity": "high", "note": "'please forgive' becomes 'do him wrong'; 'Jacob is small' becomes 'Jacob is a branch'", "fix": "ဒီးတၢ်မၤအသးတုၤအအီၣ်လၢာ်ကွံာ်ဟီၣ်ခိၣ်အနီၣ်ဧိၤမံၤဧိၤဒီး, ယစံး, ပျၢ်လၢ်တက့ၢ်, ကစၢ်ယွၤဧၢ. ယၤကိာ်ကဆၢထၢၣ်ဒ်လဲၣ်. အဂ့ၢ်ဒ်အံၤ, မ့ၢ်အဆံးလီၤ."}
+{"ref": "Amos 7:3", "kind": "meaning", "severity": "medium", "note": "'relented' becomes 'was distressed'", "fix": "ယွၤပီၢ်ယၢ်လီၤက့ၤအသးလၢအဝဲတမံၤန့ၣ်အဃိလီၤ. တၢ်န့ၣ်တမၤဘၣ်အသးဘၣ်, ယွၤစံးဝဲဒၣ်."}
+{"ref": "Amos 7:4", "kind": "meaning", "severity": "medium", "note": "judgment becomes 'protection'; great deep becomes fire", "fix": "ကစၢ်ယွၤဒုးနဲၣ်ယၤဒ်အံၤ, ဒီးကွၢ်ကွၢ်, ကစၢ်ယွၤကိးယၤဒ်သိးယကလိာ်ကွီၢ်လၢမ့ၣ်အူ, ဒီးမ့ၣ်အူအီၣ်ကွံာ်ထံယိာ်ဖးဒိၣ်, ဒီးအီၣ်ကွံာ်တၢ်အဂီၢ်လီၤ."}
+{"ref": "Amos 7:5", "kind": "meaning", "severity": "high", "note": "'cease' becomes 'set up'; 'Jacob is small' becomes 'is Jacob great'", "fix": "ဒီးယစံး, ကစၢ်ယွၤဧၢ, ဆိတ့ၢ်လၢ်တက့ၢ်. ယၤကိာ်ကဆၢထၢၣ်ဒ်လဲၣ်. အဂ့ၢ်ဒ်အံၤ, မ့ၢ်အဆံးလီၤ."}
+{"ref": "Amos 7:6", "kind": "meaning", "severity": "medium", "note": "'relented' becomes 'was distressed'", "fix": "ယွၤပီၢ်ယၢ်လီၤက့ၤအသးလၢအဝဲတမံၤန့ၣ်အဃိလီၤ. တၢ်န့ၣ်တမၤဘၣ်အသးစ့ၢ်ကီးဘၣ်, ကစၢ်ယွၤစံးဝဲဒၣ်."}
+{"ref": "Amos 7:7", "kind": "extra", "severity": "high", "note": "invented 'Mr Jacob said'; wall becomes land; plumb line becomes branch", "fix": "ဒုးနဲၣ်ယၤဒ်အံၤ, ဒီးကွၢ်ကွၢ်, ယွၤဆၢထၢၣ်လၢတၢ်အဒူၣ်အိၣ်ထူၣ်ကလာ်အဖီခိၣ်န့ၣ်အိၣ်ဝဲဒီးနီၣ်ထူၣ်ပျံၤတဘိလၢအစုပူၤလီၤ."}
+{"ref": "Amos 7:8", "kind": "meaning", "severity": "medium", "note": "plumb line becomes stick; 'not pass over them' becomes 'will bring him'", "fix": "ဒီးယွၤစံးဘၣ်ယၤ, စီၤဧၤမိၣ်ဧၢ, နထံၣ်တၢ်မနုၤတမံၤလဲၣ်. ဒီးယစံး, နီၣ်ထူၣ်ပျံၤတဘိလီၤ. ဒီးယွၤစံးဝဲဒၣ်, ကွၢ်ကွၢ်, ယကပာ်နီၣ်ထူၣ်ပျံၤတဘိလၢယပှၤဂီၢ်မုၢ်အံၣ်စရ့လးအကျါလီၤ. ယတလဲၤကပာ်လၢၤဘၣ်အီၤဘၣ်."}
+{"ref": "Amos 7:9", "kind": "meaning", "severity": "medium", "note": "high places become 'protection'; Jeroboam garbled", "fix": "ဒီးအံၤစဲးအလီၢ်ထီၣ်ထီတဖၣ်ကအိၣ်သယုၢ်, ဒီးတၢ်ကမၤလူၤအံၣ်စရ့လးအလီၢ်စီဆှံတဖၣ်, ဒီးယကဂဲၤဆၢထၢၣ်ထီဒါစီၤယၤရၤဘၣ်အပှၤဟံၣ်ဖိလၢနးဧိၤဘီဧိၤလီၤ."}
+{"ref": "Amos 7:10", "kind": "name", "severity": "high", "note": "Amaziah the priest becomes a king; Jeroboam and Amos garbled; 'conspiring' becomes 'turned back'", "fix": "ဒီးဘ့ၤသ့လးအပှၤလုၢ်တၢ်အဒိၣ်စီၤအမၤစယါမၢလီၤတၢ်ဆူအံၣ်စရ့လးအစီၤပၤစီၤယၤရၤဘၣ်အအိၣ်ဒီးစံးဝဲဒၣ်, စီၤဧၤမိၣ်ဒုးကူၣ်တၢ်ထီဒါနၤလၢအံၣ်စရ့လးအပှၤဟံၣ်ဖိအကျါလီၤ. ထံဧိၤကီၢ်ဧိၤအိၣ်ဒီးအတၢ်ကတိၤခဲလၢာ်န့ၣ်တတြီၢ်ဘၣ်."}
+{"ref": "Amos 7:11", "kind": "extra", "severity": "medium", "note": "invented 'God says'; Jeroboam garbled", "fix": "အဂ့ၢ်ဒ်အံၤ, စီၤဧၤမိၣ်စံးဒ်အံၤ, စီၤယၤရၤဘၣ်ကသံလၢနး, ဒီးတၢ်ကစိာ်ထီၣ်ကွံာ်အံၣ်စရ့လးလၢအကီၢ်ဒၣ်ဝဲအပူၤ, ဒီးကမၢကဲကုၢ်အီၤလီၤ."}
+{"ref": "Amos 7:12", "kind": "meaning", "severity": "low", "note": "'flee' becomes 'go in distress'; Amaziah garbled", "fix": "ဒီးစီၤအမၤစယါစံးလၢစီၤဧၤမိၣ်, ပှၤလၢအထံၣ်တၢ်လၢညါခီတဂၤဧၢ, ဃ့ၢ်ထီၣ်ကွံာ်ဆူကီၢ်ယူဒၤ, ဒီးအီၣ်ကိၣ်ဖဲန့ၣ်, ဒီးကတိၤတၢ်လၢဝံကျိာ်ဖဲန့ၣ်တက့ၢ်."}
+{"ref": "Amos 7:14", "kind": "meaning", "severity": "medium", "note": "shepherd becomes distressed; dresser of sycamores becomes bread maker", "fix": "ဒီးစီၤဧၤမိၣ်စံးဆၢတၢ်, ဒီးစံးလၢစီၤအမၤစယါ, ယတမ့ၢ်ဘၣ်ဝံဘၣ်, ယတမ့ၢ်ဘၣ်ဝံအဖိဘၣ်. ယမ့ၢ်ပှၤကွၢ်ဂီၤဖံး, ဒီးပှၤမၤသိးဝံာ်ဒၢအလီၢ်လီၤ."}
+{"ref": "Amos 7:15", "kind": "meaning", "severity": "low", "note": "'from after the flock' becomes 'from the ox'", "fix": "ဒီးလၢယပိာ်သိဒီးမဲာ်တဲးလဲးအခံန့ၣ်ယွၤဟံးန့ၢ်ယၤ, ဒီးယွၤစံးဘၣ်ယၤ, လဲၤကတိၤတၢ်လၢဝံကျိာ်ထီဒါယပှၤဂီၢ်မုၢ်အံၣ်စရ့လးတက့ၢ်."}
+{"ref": "Amos 7:16", "kind": "meaning", "severity": "medium", "note": "'hear' becomes 'know'; 'do not prophesy/speak' lose their negative", "fix": "ဒီးခဲကနံၣ်အံၤကနၣ်ယွၤအကလုၢ်တက့ၢ်. နစံး, ကတိၤတၢ်လၢဝံကျိာ်ထီဒါအံၣ်စရ့လး, ဒီးဒုးလီၤစီၤတၢ်လၢအံၤစဲးအဟံၣ်အဖီခိၣ်တဂ့ၤ."}
+{"ref": "Amos 7:17", "kind": "meaning", "severity": "medium", "note": "daughters become 'my sons'; 'divided by the line' becomes ox", "fix": "မၤသးဒ်န့ၣ်ဒီးယွၤစံးဒ်အံၤ, နမါကကဲဃဲသဲမုၣ်လၢဝ့ၢ်ပူၤ, ဒီးနဖိခွါဒီးနဖိမုၣ်တဖၣ်ကလီၤဃံၤလၢနး, ဒီးပှၤကနီၤဖးနထံနကီၢ်လၢတၢ်ဖး, ဒီးနကသံလၢကီၢ်တကဆှီဘၣ်တဘ့ၣ်အပူၤ, ဒီးတၢ်ကစိာ်ထီၣ်ကွံာ်အံၣ်စရ့လးလၢအကီၢ်ပူၤ, ဒီးတၢ်ကမၢကဲကုၢ်အီၤသပှၢ်တၢၢ်လီၤ."}
+{"done": "Amos 7", "verses": 17, "flagged": 16}
+{"ref": "Amos 8:1", "kind": "meaning", "severity": "medium", "note": "basket of summer fruit becomes 'a head of wilderness'", "fix": "ကစၢ်ယွၤဒုးနဲၣ်ယၤဒ်အံၤ, ဒီးကွၢ်ကွၢ်, တၤသၣ်မံတနာ်လီၤ."}
+{"ref": "Amos 8:2", "kind": "meaning", "severity": "medium", "note": "basket becomes hills; 'no longer pass over them' becomes 'I will not kill him'; Amos garbled", "fix": "ဒီးစံးဘၣ်ယၤ, စီၤဧၤမိၣ်ဧၢ, နထံၣ်တၢ်မနုၤတမံၤလဲၣ်. ဒီးယစံး, တၤသၣ်မံတနာ်လီၤ. ဒီးယွၤစံးယၤ, တၢ်အကတၢၢ်န့ၣ်ဘၣ်ယပှၤဂီၢ်မုၢ်အံၣ်စရ့လး, ဒီးယတလဲၤကပာ်လၢၤဘၣ်အီၤဘၣ်."}
+{"ref": "Amos 8:3", "kind": "meaning", "severity": "medium", "note": "temple songs wailing becomes 'the house kills'; 'silence' becomes 'kill all'", "fix": "ဒီးတၢ်လၢမုၢ်တနံၤန့ၣ်နူၢ်ဧိၤစီၤဧိၤအသးဝံၣ်တၢ်န့ၣ်ကကဲထီၣ်တၢ်ဟီၣ်ပသူထီၣ်လီၤ, ကစၢ်ယွၤစံးဝဲဒၣ်. ပှၤအစိၣ်ကအိၣ်ဂီၢ်မုၢ်, တၢ်ကကွံာ်တ့ၢ်ကွံာ်အီၤဖဲဒၣ်အလီၢ်တပူၤလၢ်လၢ်ဒီးအိၣ်ဘှီၣ်ကလာ်လီၤ."}
+{"ref": "Amos 8:4", "kind": "meaning", "severity": "low", "note": "'listen' becomes distress; trample becomes kill", "fix": "ကနၣ်တၢ်အံၤတက့ၢ်, ပှၤလၢအလူၤပှၤဘၣ်နးဘၣ်ဖှီၣ်ဒ်သိးအကမၤဟးဂီၤပှၤဖှီၣ်ဖိယာ်ဖိလၢကီၢ်ပူၤသ့ၣ်ဧၢ, ပှၤလၢအစံး,"}
+{"ref": "Amos 8:5", "kind": "meaning", "severity": "medium", "note": "new moon, selling grain, small measure and false scale garbled", "fix": "ဒ်သိးပကဆါဘုဧိၤဟုဧိၤဒီး, လါထီၣ်သီအနံၤဆံးယံာ်ကပူၤကွံာ်လဲၣ်, ဒ်သိးပကအိးထီၣ်ဘုဧိၤဟုဧိၤဒီး, အိၣ်ဘှံးနံၤန့ၣ်ဆံးယံာ်ကပူၤကွံာ်လဲၣ်, ပှၤလၢအမၤအ့ဖးလၢအဆံး, ဒီးၡက့လးလၢအဒိၣ်, ဒီးမၤစီၤပီၢ်တတီဘၣ်လၢအလီတၢ်န့ၣ်,"}
+{"ref": "Amos 8:6", "kind": "meaning", "severity": "medium", "note": "silver rendered as Syria; sandals become Syria's clothes; chaff becomes ox", "fix": "ဒ်သိးပကပှ့ၤပှၤဖှီၣ်ဖိလၢစ့, ဒီးပှၤဘၣ်ဖှီၣ်ဘၣ်ယာ်လၢခီၣ်ဖံးတဆိ, ဒီးဆါကွံာ်ဘုအအ့ၣ်လီၤ."}
+{"ref": "Amos 8:7", "kind": "meaning", "severity": "medium", "note": "'pride of Jacob' becomes Jacob's branches; 'never forget' becomes 'not keep'", "fix": "ယွၤဆိၣ်တၢ်လၢစီၤယၤကိာ်အဃံအလၤအမဲာ်ညါ, ယတသးပ့ၤနီၣ်ဘၣ်အမၤတၢ်လ့ၤတက့ၤနီတမံၤဘၣ်."}
+{"ref": "Amos 8:8", "kind": "name", "severity": "high", "note": "river of Egypt becomes Israel; mourn becomes kill (EN's own 'will not tremble' misreads a rhetorical question; fix follows Mason)", "fix": "ထံဧိၤကီၢ်ဧိၤကကဆှဲးကဆှိးဝဲလၢအဝဲန့ၣ်အဃိ, ဒီးပှၤလၢအအိၣ်အဆိးလၢအပူၤကသးအုးကိးဂၤဒဲးန့ၣ်တမ့ၢ်ဘၣ်ဧါ. ကထီၣ်ဝဲဒီဘ့ၣ်ညါဒ်ထံမိၢ်ပှၢ်အသိးတမ့ၢ်ဘၣ်ဧါ. ဒီးကစံၣ်စုး, ဒီးကလီၤသွီဝဲဒ်အဲၤကူပတူးအထံမိၢ်ပှၢ်အသိးန့ၣ်တမ့ၢ်ဘၣ်ဧါ."}
+{"ref": "Amos 8:9", "kind": "meaning", "severity": "medium", "note": "'sun set at noon' becomes 'sun rise on the Sabbath'; darken becomes distress", "fix": "ဒီးတၢ်ကမၤအသးလၢမုၢ်တနံၤန့ၣ်ကစၢ်ယွၤစံးဝဲဒၣ်, ယကမၢမုၢ်လီၤနုာ်လၢမုၢ်ထူၣ်, ဒီးယကဒုးခံးလီၤန့ၢ်ထံဧိၤကီၢ်ဧိၤလၢမုၢ်ဆါခီလီၤ."}
+{"ref": "Amos 8:10", "kind": "meaning", "severity": "medium", "note": "festivals and songs become 'protection'; sackcloth becomes hills; baldness lost", "fix": "ဒီးယကမၢသုမၤဘူၣ်အနံၤတဖၣ်ကဲထီၣ်တၢ်သူၣ်အုးသးအုး, ဒီးသုတၢ်သးဝံၣ်န့ၣ်လၢဟီၣ်တၢ်ယၢၤတၢ်, ဒီးယကဒုးအိၣ်ပှၤကိးဂၤဒဲးဒီးထၢၣ်အတၢ်ကံးညာ်လၢအယီၢ်ဒ့, ဒီးယကဒုးလူၤကယဲၢ်ပှၤအခိၣ်တဂၤလၢ်လၢ်, ဒီးယကပာ်အီၤဒ်ပှၤဟီၣ်ဝဲလၢအဖိခွါတဂၤဃီအဃိအသိးန့ၣ်, ဒီးတၢ်အကတၢၢ်န့ၣ်ဒ်မုၢ်တနံၤလၢအခၣ်ဝဲအသိးန့ၣ်လီၤ."}
+{"ref": "Amos 8:11", "kind": "meaning", "severity": "low", "note": "famine becomes distress", "fix": "ကွၢ်ကွၢ်, ယွၤစံးဝဲဒၣ်, မုၢ်နံၤတဖၣ်ကဟဲလၢယကမၢလီၤတၢ်သၣ်ဝံၤလီၤဒိလၢထံဧိၤကီၢ်ဧိၤအပူၤလီၤ. တၢ်သၣ်ဝံၤလီၤဒိလၢကိၣ်မ့ၢ်ဂ့ၤ, တၢ်သူအသးလၢထံမ့ၢ်ဂ့ၤ, တမ့ၢ်ဘၣ်. မ့ၢ်တၢ်သၣ်ဝံၤလီၤဒိလၢတၢ်နၢ်ဟူယွၤအကလုၢ်အကထါလီၤ."}
+{"ref": "Amos 8:12", "kind": "meaning", "severity": "low", "note": "north becomes east; 'not find' becomes 'not know'", "fix": "ဒီးပှၤကဟးဝ့ၤဝီၤလၢပီၣ်လဲၣ်တပူၤဆူပီၣ်လဲၣ်တပူၤဒၣ်, ဒီးကဃ့ၢ်ဝ့ၤဝီၤတၢ်လၢကလံၤစိးတခီဆူမုၢ်ထီၣ်တခီ, ဒ်သိးအကဃုယွၤအကလုၢ်လီၤ. ဘၣ်ဆၣ်ဒီးတထံၣ်န့ၢ်ဘၣ်ဝဲဘၣ်."}
+{"ref": "Amos 8:13", "kind": "meaning", "severity": "medium", "note": "maidens and young men garbled; 'faint from thirst' lost", "fix": "တၢ်လၢမုၢ်တနံၤန့ၣ်ပှၤမုၣ်လိၣ်ဘိအဃံအလၤ, ဒီးပှၤဖိၣ်သၣ်ခွါန့ၣ်ကလီၤဘှါလၢတၢ်သူအသးလၢထံအဃိလီၤ."}
+{"ref": "Amos 8:14", "kind": "name", "severity": "low", "note": "Samaria and Beer-sheba garbled", "fix": "ပှၤလၢအဆိၣ်တၢ်လၢၡၤမရံအတၢ်ဒဲးဘးအမဲာ်ညါဒီးစံး, ဒၣ်ဧၢ, နကစၢ်မူဝဲ, ဒီးဘ့ၢ်ၡဘၤအကျဲမူဝဲန့ၣ်ကလီၤဃံၤဝဲ, ဒီးတဂဲၤဆၢထၢၣ်လၢၤဘၣ်."}
+{"done": "Amos 8", "verses": 14, "flagged": 14}
+{"ref": "Amos 9:1", "kind": "meaning", "severity": "medium", "note": "'standing upon the altar' becomes 'gathered on earth'; thresholds become hills", "fix": "ယထံၣ်ဘၣ်ယွၤဆၢထၢၣ်လၢတၢ်လုၢ်လီၢ်အဃၢၤ, ဒီးစံးဝဲဒၣ်, တီၢ်အထူၣ်အခိၣ်ဒ်သိးကျဲစၢၤအကျိၤထံးကဟူးဝးဝဲတက့ၢ်. ဒီးမၤကၢ်လီၤကလဲအီၤလၢပှၤခဲလၢာ်အဖီခိၣ်တက့ၢ်. ဒီးယကမၤသံအအိၣ်လီၤတဲာ်လၢနးလီၤ. ပှၤလၢအဃ့ၢ်ဝဲလၢအကျါတဃ့ၢ်ထီၣ်ကွံာ်ဘၣ်, ဒီးပှၤလၢအသါကပူၤဖျဲးန့ၣ်တပူၤတဖျဲးဘၣ်နီတဂၤဘၣ်."}
+{"ref": "Amos 9:2", "kind": "missing", "severity": "high", "note": "Sheol and heaven both lost; verse becomes 'so they are not withered on earth'", "fix": "မ့ၢ်ခူၣ်လီၤဝဲဆူပျုၤပူၤဘၣ်ဆၣ်ဒီး, ယစုကမၤန့ၢ်အီၤဖဲန့ၣ်လီၤ. မ့ၢ်ထီၣ်ဘးမူခိၣ်ဘၣ်ဆၣ်ဒီး, ယစုကဟံးန့ၢ်အီၤဖဲန့ၣ်လီၤ."}
+{"ref": "Amos 9:3", "kind": "meaning", "severity": "medium", "note": "serpent becomes ox", "fix": "မ့ၢ်ပာ်ခူသူၣ်အသးလၢကၢ်မ့ၤလးအဒီခိၣ်ဘၣ်ဆၣ်ဒီး, ယကဃုန့ၢ်ဒီးဟံးထီၣ်န့ၢ်အီၤဖဲန့ၣ်, ဒီးမ့ၢ်ပာ်တဒၢအသးလၢယမဲာ်ညါလၢပီၣ်လဲၣ်ပူၤဘၣ်ဆၣ်ဒီး, ယကမၤလိာ်ဂုၢ်ဧိၤဒးဧိၤ, ဒီးကဖျးအီၤလီၤ."}
+{"ref": "Amos 9:4", "kind": "meaning", "severity": "low", "note": "enemies become distress", "fix": "မ့ၢ်လဲၤကဲကုၢ်လၢအဒုၣ်အဒါအမဲာ်ညါဘၣ်ဆၣ်ဒီး, ယကမၤလိာ်နးဖဲန့ၣ်ဒီးကမၤသံအီၤလီၤ. ဒီးယကဒိးယမဲာ်ဆူအလိၤလၢတၢ်အၢအဂီၢ်, ဒီးတမ့ၢ်ဘၣ်လၢတၢ်ဂ့ၤအဂီၢ်ဘၣ်."}
+{"ref": "Amos 9:5", "kind": "name", "severity": "high", "note": "river of Egypt becomes Israel's river; mourning becomes distress", "fix": "အဂ့ၢ်ဒ်အံၤ, မ့ၢ်ဝဲလၢယွၤတၢ်သုးမုၢ်ဂီၢ်မုၢ်အကစၢ်လၢအထိးဟီၣ်ခိၣ်န့ၣ်, ဒီးပှံၢ်ကွံာ်ဝဲ, ဒီးကယဲၢ်ပှၤအိၣ်ဝဲဆိးဝဲလၢအချၢခဲလၢာ်န့ၣ်ဟီၣ်ဝဲလီၤ. ဒီးကထီၣ်ဝဲဒီဘ့ၣ်ညါဒ်ထံမိၢ်ပှၢ်အသိး, ဒီးလီၤသွီဝဲဒ်အဲၤကူပတူးအထံမိၢ်ပှၢ်အသိးလီၤ."}
+{"ref": "Amos 9:6", "kind": "meaning", "severity": "high", "note": "vaults in the heavens become branches on the earth; 'His name' becomes 'his father'", "fix": "ပှၤလၢအတ့အဒၢးထီၣ်ထီလၢမူခိၣ်, ဒီးပာ်လီၤအမူထံးဟီၣ်ထံးလၢဟီၣ်ခိၣ်ချၢ, ပှၤလၢအကိးန့ၢ်ပီၣ်လဲၣ်ထံန့ၣ်, ဒီးလူလီၤအီၤလၢဟီၣ်ခိၣ်ချၢန့ၣ်အမံၤမ့ၢ်ယွၤလီၤ."}
+{"ref": "Amos 9:7", "kind": "name", "severity": "high", "note": "'up from the land of Egypt' becomes 'from the land of Israel'; Kir and Caphtor garbled", "fix": "သုမ့ၢ်ဒ်ပှၤကူၤၡးဖိအသိးလၢယဂီၢ်တမ့ၢ်ဘၣ်ဧါ, ပှၤအံၣ်စရ့လးဖိသ့ၣ်ဧၢ, ယွၤစံးဝဲဒၣ်, ယဒုးဟးထီၣ်အံၣ်စရ့လးလၢကီၢ်အဲၤကူပတူးအပူၤန့ၣ်, ဒီးပှၤဖလ့ၡသးဖိလၢကၤဖတိၢ်, ဒီးပှၤစူၤရံဖိလၢကံၢ်န့ၣ်တမ့ၢ်ဘၣ်ဧါ."}
+{"ref": "Amos 9:8", "kind": "meaning", "severity": "medium", "note": "eyes become heart; guilty kingdom becomes a king", "fix": "ကွၢ်ကွၢ်, ကစၢ်ယွၤဒိးအမဲာ်ဆူတၢ်ဒဲးဘးအဘီအမုၢ်အအိၣ်ဒီးစံးဝဲဒၣ်, ယကမၤဟးဂီၤကွံာ်အီၤလၢဟီၣ်ခိၣ်ချၢလီၤ. ဘၣ်ဆၣ်ဒီးယၤကိာ်အဟံၣ်န့ၣ်ယတမၤဟးဂီၤဘၣ်အီၤခဲလၢာ်ဘၣ်, ယွၤစံးဝဲဒၣ်."}
+{"ref": "Amos 9:9", "kind": "meaning", "severity": "low", "note": "grain becomes hills; sieve blurred", "fix": "အဂ့ၢ်ဒ်အံၤ, ကွၢ်ကွၢ်, ယကမၤလိာ်တၢ်, ဒီးဂုၤဃၤပှၤအံၣ်စရ့လးဖိလၢပှၤကိးကလုာ်ဒဲးအကျါ, ဒ်ပှၤဂုၤဃၤဘုဧိၤဟုဧိၤလၢကီၢ်လဲၢ်အပူၤအသိး, ဘၣ်ဆၣ်ဒီးဘုတဖျၢၣ်တလီၤတဲာ်ဘၣ်လၢဟီၣ်ခိၣ်အဖီခိၣ်ဘၣ်."}
+{"ref": "Amos 9:10", "kind": "meaning", "severity": "high", "note": "'the wicked of my people will die' becomes 'I will die... my father's king's fathers'", "fix": "မ့မ့ၢ်ကယဲၢ်ပှၤတၢ်ဒဲးဘးဖိလၢယပှၤဂီၢ်မုၢ်အကျါလၢအစံး, တၢ်အၢန့ၣ်တချုးန့ၢ်ဘၣ်ပှၤ, တလဲၤဘျီဘၣ်ပှၤခဲလၢာ်န့ၣ်, ကသံဝဲလၢနးလီၤ."}
+{"ref": "Amos 9:11", "kind": "meaning", "severity": "low", "note": "'as in the days of old' becomes 'as this day'", "fix": "တၢ်လၢမုၢ်တနံၤန့ၣ်ယကဝံၣ်ဆၢထၢၣ်စီၤဒၤဝံးအဒဲလၢအလီၤပှီၢ်, ဒီးယကမၤပှဲၤအတၢ်ဘၢၣ်ဖျိတဖၣ်, ဒီးယကမၤထီၣ်က့ၤအတၢ်လီၤပှီၢ်န့ၣ်, ဒီးယကတ့ထီၣ်က့ၤအီၤဒ်လၢမုၢ်နံၤလၢပျၢၤအသိးန့ၣ်,"}
+{"ref": "Amos 9:12", "kind": "name", "severity": "high", "note": "remnant of Edom becomes Israel; 'inherit' becomes 'put away'", "fix": "ဒ်သိးအကန့ၢ်သါတၢ်အိၣ်လီၤတဲာ်လၢအဒိၣ်, ဒီးကယဲၢ်ပှၤကလုာ်ခဲလၢာ်လၢတၢ်ယုၢ်အီၤလၢယမံၤ, ယွၤလၢအမၤတၢ်အံၤစံးဝဲဒၣ်လီၤ."}
+{"ref": "Amos 9:13", "kind": "meaning", "severity": "medium", "note": "plowman, reaper, treader garbled; hills become north wind", "fix": "ကွၢ်ကွၢ်, ယွၤစံးဝဲဒၣ်, မုၢ်နံၤတဖၣ်ကဟဲလၢပှၤထဲၣ်တၢ်ဖိကချုးန့ၢ်ပှၤကူးတၢ်ဖိ, ဒီးပှၤလၢအယီၢ်လီၤစပံးသၣ်, ပှၤလၢအဖှံတၢ်ချံ, ဒီးကစၢၢ်ကလိကဒုးလီၤစီၤစပံးထံအသီ, ဒီးတၢ်စိခိၣ်ခဲလၢာ်ကပှံၢ်လီၤကွံာ်ဝဲလီၤ."}
+{"ref": "Amos 9:14", "kind": "meaning", "severity": "low", "note": "'eat their fruit' becomes 'drink'", "fix": "ဒီးယကဒုးဟဲက့ၤယပှၤဂီၢ်မုၢ်အံၣ်စရ့လးလၢအလဲၤကဲကုၢ်, ဒီးကတ့က့ၤဝ့ၢ်အိၣ်သယုၢ်တဖၣ်, ဒီးကအိၣ်ဝဲဆိးဝဲလၢအပူၤ, ဒီးကသူၣ်လီၤစပံးအလီၢ်တဖၣ်, ဒီးကအီစပံးထံ, ဒီးကသူၣ်တၤသၣ်အလီၢ်တဖၣ်, ဒီးကအီၣ်အတၤသၣ်န့ၣ်လီၤ."}
+{"ref": "Amos 9:15", "kind": "meaning", "severity": "medium", "note": "'plant them' becomes 'put them away'", "fix": "အဂ့ၢ်ဒ်အံၤ, ယကသူၣ်အီၤလၢအကီၢ်ဒၣ်ဝဲအပူၤ, ဒီးတၢ်တထဲးကွံာ်လၢၤဘၣ်အီၤလၢအကီၢ်လၢယဟ့ၣ်လီၤအီၤအပူၤဘၣ်, ယွၤနကစၢ်စံးဝဲဒၣ်."}
+{"done": "Amos 9", "verses": 15, "flagged": 15}
+{"ref": "Obadiah 1:1", "kind": "missing", "severity": "high", "note": "'vision of Obadiah' lost; messenger becomes locust; 'rise up against her' becomes 'gather'", "fix": "စီၤဧိၤဘါဒယၤအထံၣ်တၢ်လၢညါခီ. ကစၢ်ယွၤစံးလၢအဒိၣ်အဂ့ၢ်အကျိၤဒ်အံၤ, ပနၢ်ဟူတၢ်အကစီၣ်လၢယွၤ, ဒီးတၢ်မၢလီၤကလူးတဂၤဆူပှၤကလုာ်တဖၣ်အကျါလီၤ. ဂဲၤဆၢထၢၣ်, ဂဲၤဆၢထၢၣ်သကိးထီဒါအီၤလၢဒုးသုးအပူၤတက့ၢ်."}
+{"ref": "Obadiah 1:2", "kind": "meaning", "severity": "medium", "note": "'made you small, greatly disgraced' becomes 'you wronged many'", "fix": "ကွၢ်ကွၢ်, ယပာ်နၤဆံးလၢပှၤကလုာ်တဖၣ်အကျါ, တၢ်မၤတရီတပါနၤဒိၣ်မးလီၤ."}
+{"ref": "Obadiah 1:3", "kind": "loop", "severity": "medium", "note": "clause repeated; arrogance becomes heat; clefts of the rock blurred", "fix": "နသးထီၣ်ထီန့ၣ်လီန့ၢ်နၤ, ပှၤလၢအအိၣ်ဝဲဆိးဝဲလၢလၢၢ်အိပူၤ, လၢအအိၣ်အလီၢ်န့ၣ်အိၣ်ဝဲလၢတၢ်ထီၣ်ထီ, လၢအစံးလၢအသးကံၢ်ပူၤ, မ့ၢ်မတၤကဒုးဟဲလီၤယၤဆူဟီၣ်ခိၣ်အဖီခိၣ်တဂၤလဲၣ်န့ၣ်တဂၤဧၢ."}
+{"ref": "Obadiah 1:4", "kind": "meaning", "severity": "medium", "note": "eagle becomes ox; stars become rocks", "fix": "နမ့ၢ်ယူၤထီၣ်ဒ်လံာ်ကြီကြာ်အသိး, ဒီးနမ့ၢ်ပာ်နသွံလၢဆၣ်ဧိၤဖီဧိၤအကျါဘၣ်ဆၣ်ဒီး, ယကဟံးလီၤစိာ်နၤဖဲန့ၣ်, ယွၤစံးဝဲဒၣ်,"}
+{"ref": "Obadiah 1:5", "kind": "meaning", "severity": "medium", "note": "plundered becomes killed; grape gatherers lost", "fix": "ပှၤဟုၣ်တၢ်မ့ၢ်ဟဲဆူနအိၣ်, တမျာ်မ့ၢ်ဟဲလၢမုၢ်နၤဒီး, (နဟးဂီၤဆံးဒိၣ်လဲၣ်)ကဟုၣ်တၢ်တုၤအဂီၢ်အါလံ, တမ့ၢ်ဘၣ်ဧါ. ပှၤထၢဖှိၣ်စပံးသၣ်တဖၣ်မ့ၢ်ဟဲဆူနအိၣ်ဒီး, ကပာ်လီၤတဲာ်တၤသၣ်အိၣ်ပြံပြါတနီၤတမ့ၢ်ဘၣ်ဧါ."}
+{"ref": "Obadiah 1:6", "kind": "meaning", "severity": "medium", "note": "'searched out / treasures uncovered' becomes 'how is his great offering'; Esau misspelled", "fix": "ဧ့ၡီၤအတၢ်ဘၣ်တၢ်ဃုကွၢ်အီၤဒ်လဲၣ်. အတၢ်အိၣ်ခူသူၣ်အလီၢ်န့ၣ်တၢ်ဃုန့ၢ်အီၤဒ်လဲၣ်."}
+{"ref": "Obadiah 1:7", "kind": "meaning", "severity": "medium", "note": "allies become 'those you pity'; trap and 'no wisdom' blurred", "fix": "ကယဲၢ်ပှၤကညီလၢနအၢၣ်လီၤအီလီၤတၢ်ဒီးအီၤန့ၣ်ဟီထီၣ်နၤဆူကီၢ်အဃၢၤ, ပှၤလၢအအိၣ်ဃူအိၣ်ဖိးဒီးနၤတဖၣ်န့ၣ်လီန့ၢ်နၤ, ဒီးမၤနၢၤနၤလီၤ. ပှၤလၢအအီၣ်နကိၣ်န့ၣ်ပာ်နီၣ်ဆဲးလၢနဖီလာ်လီၤ. တၢ်ကူၣ်တၢ်ဆးန့ၣ်တအိၣ်ဘၣ်လၢအပူၤဘၣ်."}
+{"ref": "Obadiah 1:9", "kind": "meaning", "severity": "high", "note": "'terrified' becomes 'rejoice'; Mount Esau becomes Israel's hills", "fix": "တ့ၤမၣ်ဧၢ, နပှၤအဆူၣ်တဖၣ်ကပျံၤတၢ်, ဒ်သိးကယဲၢ်ပှၤလၢဧ့ၡီၤအကစၢၢ်လိၤန့ၣ်ကဘၣ်တၢ်မၤသံအီၤလီၤ."}
+{"ref": "Obadiah 1:10", "kind": "meaning", "severity": "medium", "note": "brother Jacob becomes son; shame becomes distress", "fix": "လၢနမၤအၢနဒီပုၢ်ဝဲၢ်ယၤကိာ်အဃိန့ၣ်တၢ်မဲာ်ဆှးကကျၢၢ်ဘၢနၤ, ဒီးနကဘၣ်တၢ်ဒီၣ်တဲာ်ကွံာ်နၤလီၤထူလီၤယိာ်လီၤ."}
+{"ref": "Obadiah 1:11", "kind": "meaning", "severity": "medium", "note": "strangers capturing his might garbled; 'cast lots' becomes 'fought against'", "fix": "မုၢ်တနံၤလၢနဆၢထၢၣ်အိၣ်သဃီၤဒီးအီၤ, မုၢ်တနံၤလၢပှၤတခီဘီမုၢ်ဖိမၢကဲကုၢ်အပှၤသုးမုၢ်, ဒီးပှၤတခီဘီမုၢ်ဖိလဲၤနုာ်လၢအပဲတရီအပူၤ, ဒီးဖးတၢ်လၢယရူၤၡလ့ၣ်အဂီၢ်န့ၣ်နမ့ၢ်နဲဒၣ်လဲာ်ဒ်ပှၤတဂၤလၢအကျါအသိးန့ၣ်လီၤ."}
+{"ref": "Obadiah 1:12", "kind": "meaning", "severity": "high", "note": "prohibitions lose their negative ('do not look/rejoice' become positive); brother becomes father", "fix": "လၢနဒီပုၢ်ဝဲၢ်အမုၢ်တနံၤ, မုၢ်တနံၤလၢတၢ်ပာ်အီၤလၢပှၤတခီဘီမုၢ်ဖိန့ၣ်နတဂ့ၤကွၢ်ကီဘၣ်, ဒီးမုၢ်တနံၤလၢအတုၤလၢတၢ်ဟးဂီၤန့ၣ်နတဂ့ၤသးခုဘၣ်လၢယူဒၤအဖီခိၣ်ဘၣ်. ဒီးလၢတၢ်ကိၢ်တၢ်ဂီၤအမုၢ်တနံၤန့ၣ်နတဂ့ၤပာ်ဒိၣ်နထးခိၣ်ဘၣ်."}
+{"ref": "Obadiah 1:13", "kind": "meaning", "severity": "high", "note": "prohibitions lose their negative throughout", "fix": "လၢအတၢ်နးတၢ်ဖှီၣ်အမုၢ်တနံၤန့ၣ်နတဂ့ၤလဲၤနုာ်ဘၣ်လၢယပှၤဂီၢ်မုၢ်အပဲတရီအပူၤဘၣ်, ဒီးလၢအတၢ်နးတၢ်ဖှီၣ်အမုၢ်တနံၤန့ၣ်နတဂ့ၤကွၢ်ကီဘၣ်အတၢ်ဘၣ်ကိၢ်ဘၣ်ဂီၤဘၣ်, ဒီးလၢအတၢ်နးတၢ်ဖှီၣ်အမုၢ်တနံၤန့ၣ်နတဂ့ၤဟံးန့ၢ်ဘၣ်အစုလီၢ်အခီၣ်ခိၣ်ဘၣ်."}
+{"ref": "Obadiah 1:14", "kind": "meaning", "severity": "high", "note": "'do not stand at the crossroads' becomes 'gather at the crossroads'", "fix": "ဒီးနတဂ့ၤဆၢထၢၣ်ဘၣ်လၢကျဲဖးဒ့, ဒ်သိးနကဒီၣ်တဲာ်ကွံာ်ပှၤလၢအပူၤဖျဲးတၢ်ဘၣ်, ဒီးအပှၤလၢအအိၣ်လီၤတဲာ်လၢအတၢ်နးတၢ်ဖှီၣ်အမုၢ်တနံၤန့ၣ်နတဂ့ၤဟ့ၣ်လီၤကွံာ်ဘၣ်အီၤဘၣ်."}
+{"ref": "Obadiah 1:15", "kind": "meaning", "severity": "low", "note": "nations become earth; recompense becomes 'protection'", "fix": "အဂ့ၢ်ဒ်အံၤ, ယွၤအမုၢ်တနံၤအိၣ်ဘူးဒီးပှၤကလုာ်ခဲလၢာ်လီၤ. ဒ်နမၤတၢ်အသိးန့ၣ်တၢ်ကမၤနၤလီၤ. နမၤတၢ်န့ၣ်ကဘၣ်ကဒါက့ၤနခိၣ်ဒၣ်နဲလီၤ."}
+{"ref": "Obadiah 1:16", "kind": "meaning", "severity": "low", "note": "'swallow' becomes 'empty'", "fix": "အဂ့ၢ်ဒ်အံၤ, ဒ်သုအီတၢ်လၢယကစၢၢ်စီဆှံအလိၤအသိးန့ၣ်, ပှၤကိးကလုာ်ဒဲးကအီတၢ်တထံၣ်ဃီလီၤ. မ့ၢ်မးကအီတၢ်, ဒီးကယူၢ်လီၤဝဲ, ဒီးကအိၣ်ဒ်အတအိၣ်တ့ၢ်ဘၣ်အသိးန့ၣ်လီၤ."}
+{"ref": "Obadiah 1:17", "kind": "meaning", "severity": "high", "note": "'there will be an escape and it will be holy' becomes 'no one gathered, and it will fall'; Zion misspelled", "fix": "မ့မ့ၢ်ပှၤလၢအပူၤဖျဲးတၢ်ကအိၣ်လၢကစၢၢ်စံယိၣ်အလိၤ, ဒီးကကဲထီၣ်တၢ်အလီၢ်စီဆှံ, ဒီးယၤကိာ်အပှၤဟံၣ်ဖိကန့ၢ်ဘၣ်အတၢ်န့ၢ်သါလီၤ."}
+{"ref": "Obadiah 1:18", "kind": "name", "severity": "high", "note": "house of Joseph becomes Jacob; Esau becomes flame not stubble", "fix": "ယၤကိာ်အဟံၣ်ကကဲထီၣ်မ့ၣ်အူ, ဒီးယိၤသးအဟံၣ်ကကဲထီၣ်မ့ၣ်လၣ်, ဒီးဧ့ၡီၤအဟံၣ်ကကဲထီၣ်လီၢ်အကမူၣ်, အတၢ်ကဆိၣ်ကဲၤအီၤ, ဒီးအီၣ်ကွံာ်အီၤတုၤတၢ်တအိၣ်လီၤတဲာ်ဘၣ်လၢဧ့ၡီၤအဟံၣ်ပူၤနီတမံၤဘၣ်. အဂ့ၢ်ဒ်အံၤ, ယွၤကတိၤလံတၢ်လံ."}
+{"ref": "Obadiah 1:19", "kind": "meaning", "severity": "medium", "note": "Negev becomes bread land; 'possess' becomes 'put a hand'; Samaria garbled", "fix": "ဒီးပှၤလၢကလံၤထံးန့ၣ်ကမၤန့ၢ်ဧ့ၡီၤအကစၢၢ်, ဒီးပှၤပၢၤထံးခိၣ်ဖိန့ၣ်ပှၤဖလ့ၡသးဖိ, ဒီးကမၤန့ၢ်အ့ဖရဲၣ်အကီၢ်, ၡၤမရံအကီၢ်လီၤ. ဒီးဘံၣ်ယၤမံၣ်ကမၤန့ၢ်ကံးလဧး,"}
+{"ref": "Obadiah 1:20", "kind": "meaning", "severity": "medium", "note": "exiles possessing the cities of the Negev becomes gathering Canaanites", "fix": "ဒီးပှၤအံၣ်စရ့လးဖိအပှၤဂီၢ်မုၢ်လၢအကဲကုၢ်လၢပှၤကနၤဧၣ်ဖိအကျါပၢၢ်လၢစၤရဖၤသး, ဒီးပှၤယရူၤၡလ့ၣ်ဖိလၢအကဲကုၢ်လၢစဖၤရးအပူၤသ့ၣ်တဖၣ်န့ၣ်ကမၤန့ၢ်ဝ့ၢ်တဖၣ်လၢကလံၤထံးတခီလီၤ."}
+{"ref": "Obadiah 1:21", "kind": "meaning", "severity": "medium", "note": "saviors 'ascend' becomes 'come down'; 'judge' becomes 'do wrong'; Zion misspelled", "fix": "ဒီးပှၤအုၣ်က့ၤခီၣ်က့ၤတၢ်တဖၣ်ကဟဲထီၣ်လၢကစၢၢ်စံယိၣ်အလိၤ, ဒ်သိးအကစံၣ်ညီၣ်ဧ့ၡီၤအကစၢၢ်, ဒီးဘီဧိၤမုၢ်ဧိၤန့ၣ်ကကဲထီၣ်ယွၤအဝဲလီၤ."}
+{"done": "Obadiah 1", "verses": 21, "flagged": 20}
+{"ref": "Jonah 1:1", "kind": "name", "severity": "medium", "note": "Amittai garbled; 'son of' lost; Jonah misspelled", "fix": "ယွၤအကလုၢ်ဘၣ်စီၤအမံးတဲၤအဖိခွါစီၤယိၤနါဒီးစံးဝဲဒၣ်,"}
+{"ref": "Jonah 1:2", "kind": "name", "severity": "high", "note": "Nineveh becomes 'king Namah'; invented 'God says'", "fix": "ဂဲၤဆၢထၢၣ်လဲၤဆူနံၤနဝ့, ဝ့ၢ်ဖးဒိၣ်တဖျၢၣ်န့ၣ်, ဒီးကိးထီၣ်တၢ်ထီဒါအီၤတက့ၢ်. အဂ့ၢ်ဒ်အံၤ, အတၢ်ဒဲးဘးန့ၣ်ထီၣ်ဘးလၢယမဲာ်ညါလီၤ."}
+{"ref": "Jonah 1:3", "kind": "meaning", "severity": "high", "note": "'flee from the presence of the LORD' becomes 'go to the LORD'; Tarshish and Joppa garbled", "fix": "ဘၣ်ဆၣ်ဒီးစီၤယိၤနါဂဲၤဆၢထၢၣ်ဒ်သိးအကဃ့ၢ်တၢ်လၢယွၤအမဲာ်ညါဆူတၢ်ၡံၣ်, ဒီးလဲၤဝဲဆူယၤဖိၤအပူၤ, ဒီးထံၣ်န့ၢ်ကဘီတဘ့ၣ်လဲၤဆူတၢ်ၡံၣ်, ဒီးအဟ့ၣ်အဘူးအလဲ, ဒီးလဲၤလီၤလၢအပူၤဒ်သိးအကလဲၤတၢ်ဒီးပှၤတဖၣ်ဆူတၢ်ၡံၣ်လၢယွၤအမဲာ်ညါလီၤ."}
+{"ref": "Jonah 1:4", "kind": "meaning", "severity": "medium", "note": "great wind becomes locust", "fix": "ဒီးယွၤမၢလီၤကလံၤဖးဒိၣ်ဆူပီၣ်လဲၣ်, ဒီးကလံၤမုၢ်ထီၣ်လၢပီၣ်လဲၣ်ပူၤ, ဒီးကဘီဘူးဒီးအကဟးဂီၤလီၤ."}
+{"ref": "Jonah 1:5", "kind": "meaning", "severity": "medium", "note": "cargo becomes an Israel-like word; terrified sailors become 'pleased'", "fix": "ဒီးပှၤကဘီဖိပျံၤတၢ်, ဒီးကိးပသူထီၣ်ဝဲတဂၤဆူအကစၢ်အအိၣ်, တဂၤဆူအကစၢ်အအိၣ်, ဒီးတ့ၢ်လီၤကွံာ်တၢ်ဖိတၢ်လံၤလၢကဘီပူၤဆူပီၣ်လဲၣ်ပူၤ, ဒ်သိးအကဖှံထီၣ်ဝဲလီၤ. မ့မ့ၢ်စီၤယိၤနါလဲၤနုာ်တ့ၢ်ဆူကဘီအဒၢးပူၤဒီးမံဝဲဖဲန့ၣ်, ဒီးမံသပ့ၤဝဲလီၤ."}
+{"ref": "Jonah 1:6", "kind": "meaning", "severity": "high", "note": "'why are you sleeping' becomes a sword word; 'spare us' becomes 'destroy us'", "fix": "ဒီးပှၤကဘီအခိၣ်လဲၤဝဲဆူအအိၣ်, ဒီးစံးဝဲဒၣ်, နမံသပ့ၤမ့ၢ်အဘၣ်မနုၤလဲၣ်. ဂဲၤဆၢထၢၣ်ကိးထီၣ်နကစၢ်တက့ၢ်. ဘၣ်တဘၣ်ကစၢ်တဂၤန့ၣ်ကမၤတၢ်လၢပဂီၢ်ဒ်သိးပသုတတုၤလၢတၢ်ဟးဂီၤတဂ့ၤလီၤ."}
+{"ref": "Jonah 1:7", "kind": "meaning", "severity": "medium", "note": "'cast lots' becomes 'fight against'", "fix": "ဒီးပှၤတဖၣ်န့ၣ်စံးဝဲဒၣ်တဂၤဒီးတဂၤ, ဖးသကိးတၢ်ဒ်သိးပကသ့ၣ်ညါလၢတၢ်အၢအံၤဘၣ်ပှၤလၢမတၤမတၤတဂၤအဃိန့ၣ်တက့ၢ်. ဒီးဖးဝဲ, ဒီးဘၣ်စီၤယိၤနါလီၤ."}
+{"ref": "Jonah 1:9", "kind": "meaning", "severity": "low", "note": "'fear the LORD' becomes 'pity'; dry land becomes earth", "fix": "ဒီးစံးဝဲဒၣ်, ယမ့ၢ်ပှၤဧ့ၤဘြံၤဖိ, ဒီးယပျံၤယွၤ, မူခိၣ်အကစၢ်လၢအတ့လီၤပီၣ်လဲၣ်ဒီးခိလီၤ."}
+{"ref": "Jonah 1:10", "kind": "meaning", "severity": "medium", "note": "'fleeing from the presence' becomes 'returning from the LORD'", "fix": "ဒီးပှၤတဖၣ်န့ၣ်ပျံၤတၢ်နးနးကလဲာ်ဒီးစံးဝဲဒၣ်, နမၤတၢ်အံၤမ့ၢ်မနုၤတမံၤလဲၣ်. (အဂ့ၢ်ဒ်အံၤ, ပှၤတဖၣ်သ့ၣ်ညါဝဲလၢအဃ့ၢ်တၢ်လၢယွၤအမဲာ်ညါလီၤ. အဂ့ၢ်ဒ်အံၤ, အဝဲဒၣ်စံးဘၣ်တ့ၢ်အီၤလီၤ. )"}
+{"ref": "Jonah 1:11", "kind": "meaning", "severity": "medium", "note": "sea rendered as an Israel-like word", "fix": "ဒီးစံးလၢအီၤ, ဒ်သိးပီၣ်လဲၣ်ကအိၣ်ဂၢၢ်တပၢၢ်လၢပဂီၢ်ဒီး, ပဘၣ်မၤနၤလၢမနုၤတမံၤလဲၣ်. (အဂ့ၢ်ဒ်အံၤ, ပီၣ်လဲၣ်လပီစံၣ်စုးဝဲ, ဒီးကလံၤမုၢ်တွၤအိၣ်ဝဲလီၤ. )"}
+{"ref": "Jonah 1:12", "kind": "meaning", "severity": "low", "note": "great storm becomes ship", "fix": "ဒီးအဝဲဒၣ်စံးဘၣ်အီၤ, ဟံးထီၣ်ယၤ, ဒီးတ့ၢ်လီၤကွံာ်ယၤဆူပီၣ်လဲၣ်ပူၤတက့ၢ်. ဒီးပီၣ်လဲၣ်ကအိၣ်ဂၢၢ်တပၢၢ်လၢသုဂီၢ်လီၤ. အဂ့ၢ်ဒ်အံၤ, ယသ့ၣ်ညါလၢကလံၤမုၢ်တွၤအံၤဘၣ်သုလၢယဃိလီၤ."}
+{"ref": "Jonah 1:13", "kind": "meaning", "severity": "low", "note": "'tried to row to land' becomes 'brought back to land'", "fix": "ဘၣ်ဆၣ်ဒီးပှၤတဖၣ်န့ၣ်ကၢၢ်တၢ်ဆူၣ်ဆူၣ်ကလဲာ်ဒ်သိးအကထိးထီၣ်လၢခိလီၤ. ဒီးမ့ၢ်ပီၣ်လဲၣ်လပီစံၣ်စုးဒီးကလံၤမုၢ်တွၤအိၣ်ဝဲဒီး, မၤတသ့ဘၣ်,"}
+{"ref": "Jonah 1:14", "kind": "meaning", "severity": "low", "note": "'cried out to the LORD' lost", "fix": "ဒီးကိးထီၣ်ယွၤဒီးစံးဝဲဒၣ်, ပဃ့ကညးနၤယွၤဧၢ, ပဃ့ကညးနၤ, မ်ပသုတတုၤလၢတၢ်ဟးဂီၤလၢပှၤတဂၤအံၤအသးအဃိတဂ့ၤ. ဒီးပာ်တၢ်သွံၣ်လၢအတၢ်ဒဲးဘးတအိၣ်ဘၣ်လၢပလိၤတဂ့ၤ. အဂ့ၢ်ဒ်အံၤ, နဲဒၣ်ယွၤဧၢ, နမၤတၢ်လၢအဘၣ်နသးလီၤ."}
+{"ref": "Jonah 1:15", "kind": "meaning", "severity": "low", "note": "sea rendered as an Israel-like word", "fix": "ဒီးဟံးထီၣ်စီၤယိၤနါ, ဒီးတ့ၢ်လီၤကွံာ်အီၤဆူပီၣ်လဲၣ်ပူၤ, ဒီးပီၣ်လဲၣ်အိၣ်ဂၢၢ်တပၢၢ်လီၤ."}
+{"ref": "Jonah 1:16", "kind": "meaning", "severity": "medium", "note": "'feared the LORD' becomes 'looked at his face'; vows lost; verse trails off", "fix": "ဒီးပှၤကညီတဖၣ်န့ၣ်, ပျံၤယွၤဒိၣ်မးလီၤ. ဒီးလုၢ်ယွၤလၢတၢ်လုၢ်, ဒီးဆိၣ်လီၤအသးလၢအကမၤဘူၣ်တၢ်လီၤ."}
+{"done": "Jonah 1", "verses": 16, "flagged": 15}
+{"ref": "Jonah 2:1", "kind": "loop", "severity": "high", "note": "'Jonah stayed in the fish' repeated four times; 'LORD provided a fish to swallow' lost; days become years", "fix": "ဒီးယွၤကတဲာ်ကတီၤတ့ၢ်ညၣ်ဖးဒိၣ်တဘ့ၣ်ဒ်သိးအကယူၢ်လီၤကွံာ်စီၤယိၤနါလီၤ. ဒီးစီၤယိၤနါအိၣ်ဝဲလၢညၣ်ဖးဒိၣ်အဟၢဖၢပူၤန့ၣ်သၢနံၤဒီးသၢနၤလီၤ."}
+{"ref": "Jonah 2:2", "kind": "meaning", "severity": "medium", "note": "'from the belly of the fish' becomes 'on the heat'", "fix": "ဒီးစီၤယိၤနါဘါထုကဖၣ်ယွၤလၢညၣ်အဟၢဖၢပူၤ, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Jonah 2:3", "kind": "meaning", "severity": "medium", "note": "Sheol becomes earth; 'answered me' becomes 'put me'", "fix": "လၢယဘၣ်တၢ်နးတၢ်ဖှီၣ်န့ၣ်ယကိးထီၣ်ယွၤ, ဒီးစံးဆၢယၤလီၤ. လၢပျုၤပူၤအဟၢဖၢပူၤန့ၣ်ယကိးပသူထီၣ်လီၤ. နကနၢ်ဟူယကလုၢ်လီၤ."}
+{"ref": "Jonah 2:4", "kind": "meaning", "severity": "low", "note": "waves and breakers garbled", "fix": "ဒီးနတ့ၢ်လီၤကွံာ်ယၤလၢထံယိာ်ပူၤ, လၢပီၣ်လဲၣ်အသးကံၢ်ပူၤ, ဒီးထံကျိအိၣ်ဝးတရံးယၤ, ကယဲၢ်နလပီဝါခိၣ်, ဒီးနလပီမုၢ်ဟဲကျၢၢ်ဘၢယၤလီၤ."}
+{"ref": "Jonah 2:5", "kind": "meaning", "severity": "medium", "note": "'cut off from your sight' becomes 'I killed myself from your joy'; temple becomes land", "fix": "တုၤနုၤတဘျီ, ယစံး, တၢ်ဟီထီၣ်ကွံာ်ယၤလၢနမဲာ်ညါ, ဘၣ်ဆၣ်ဒီးယကကွၢ်ကဒီးဆူနနူၢ်စီဆှံအအိၣ်လီၤ."}
+{"ref": "Jonah 2:6", "kind": "meaning", "severity": "low", "note": "deep becomes 'water's head'; seaweed/light line becomes distress", "fix": "ထံလုၣ်ဘၢယၤ, ထံယိာ်ပူၤအိၣ်ဝးတရံးယၤ, ဆှဲန့ၣ်ဘိၣ်ထီၣ်ယခိၣ်,"}
+{"ref": "Jonah 2:7", "kind": "meaning", "severity": "medium", "note": "roots of the mountains become hilltop; pit becomes hills; 'earth barred me' becomes 'set me up'", "fix": "ယလဲၤလီၤဆူကစၢၢ်အခီၣ်ထံး, ဟီၣ်ခိၣ်အနီၣ်ဘိကးတံာ်ဃာ်ယၤလီၤထူလီၤယိာ်လီၤ. ဘၣ်ဆၣ်ဒီးနဒုးဟဲထီၣ်ယသးသမူလၢတၢ်ဟးဂီၤအပူၤ, ယွၤယကစၢ်ဧၢ."}
+{"ref": "Jonah 2:8", "kind": "meaning", "severity": "low", "note": "'remembered' becomes 'knew'; prayer becomes 'protection'", "fix": "တုၤတၢ်လုၣ်ဘၢယသးဒီး, ယသ့ၣ်နီၣ်ထီၣ်က့ၤယွၤလီၤ. ဒီးယဘါထုကဖၣ်တၢ်ဟဲနုာ်လၢနအိၣ်ဆူနနူၢ်စီဆှံအပူၤလီၤ."}
+{"ref": "Jonah 2:9", "kind": "meaning", "severity": "low", "note": "'cling to worthless things' becomes 'gather in injustice'", "fix": "ပှၤလၢအတိၢ်န့ၢ်လီတၢ်အတၢ်ကလီကလီန့ၣ်လဲၤသဒၣ်အတၢ်ဘျုးတၢ်ဖှိၣ်ဒၣ်ဝဲလီၤ."}
+{"ref": "Jonah 2:10", "kind": "loop", "severity": "high", "note": "'I will pay my vow' repeated until cut off; thanksgiving lost", "fix": "မ့မ့ၢ်ယဲဒၣ်အံၤယကလုၢ်နၤလၢတၢ်လုၢ်အိၣ်ဒီးတၢ်စံးထီၣ်ပတြၢၤအကလုၢ်လီၤ. တၢ်လၢယဆိၣ်တၢ်န့ၣ်ယကမၤလီၤ. တၢ်အုၣ်က့ၤခီၣ်က့ၤတၢ်န့ၣ်အိၣ်ဒီးယွၤလီၤ."}
+{"ref": "Jonah 2:11", "kind": "extra", "severity": "high", "note": "invented 'Mr Jonah said'; fish becomes heat; 'vomited' becomes 'trembled'; Jonah misspelled", "fix": "ဒီးယွၤမၤလိာ်ညၣ်တဘ့ၣ်န့ၣ်ဒီးအတၢ်ဘှိးထီၣ်ကွံာ်စီၤယိၤနါလၢခိလီၤ."}
+{"done": "Jonah 2", "verses": 11, "flagged": 11}
+{"ref": "Jonah 3:1", "kind": "extra", "severity": "medium", "note": "invented 'Mr Jonah said'; 'a second time' becomes 'two people'", "fix": "ဒီးယွၤအကလုၢ်ဘၣ်စီၤယိၤနါခံဘျီတဘျီဒီးစံးဝဲဒၣ်,"}
+{"ref": "Jonah 3:2", "kind": "name", "severity": "high", "note": "Nineveh becomes 'king Namah'; proclamation garbled", "fix": "ဂဲၤဆၢထၢၣ်လဲၤဆူနံၤနဝ့, ဝ့ၢ်ဖးဒိၣ်တဖျၢၣ်န့ၣ်, ဒီးကိးထီၣ်အီၤလၢတၢ်လၢယမၤလိာ်နၤတက့ၢ်."}
+{"ref": "Jonah 3:3", "kind": "name", "severity": "medium", "note": "Nineveh garbled; 'got up' becomes 'gathered'; three days become years", "fix": "ဒီးစီၤယိၤနါဂဲၤဆၢထၢၣ်, ဒီးလဲၤဝဲဆူနံၤနဝ့ဒ်ယွၤအကလုၢ်အသိးန့ၣ်လီၤ. ဒီးနံၤနဝ့မ့ၢ်ဝ့ၢ်ဖးဒိၣ်တဖျၢၣ်လၢကစၢ်အမဲာ်ညါ, သၢနံၤလဲၤကျဲလီၤ."}
+{"ref": "Jonah 3:4", "kind": "meaning", "severity": "medium", "note": "day's journey becomes a month; 'overturned' becomes 'return'; Nineveh garbled", "fix": "ဒီးစီၤယိၤနါလဲၤဆိတနံၤလဲၤကျဲဆူဝ့ၢ်ပူၤ, ဒီးကိးထီၣ်ဝဲဒီးစံးဝဲဒၣ်, အိၣ်ဒံးအနံၤလွံၢ်ဆံဒီးနံၤနဝ့ကဘၣ်တၢ်မၤဟးဂီၤကွံာ်အီၤလီၤ."}
+{"ref": "Jonah 3:5", "kind": "meaning", "severity": "medium", "note": "'believed' becomes 'knew'; fast becomes 'do not rest'; sackcloth and greatest-to-least lost", "fix": "ဒီးပှၤနံၤနဝ့ဖိန့ၣ်နာ်ယွၤ, ဒီးကိးထီၣ်တၢ်ဒုၣ်တၢ်အီၣ်, ဒီးသိးထီၣ်ထၢၣ်အတၢ်ကံးညာ်, လၢအဒိၣ်ပၢၢ်လၢအဆံးလီၤ."}
+{"ref": "Jonah 3:6", "kind": "meaning", "severity": "medium", "note": "throne, royal robe, sackcloth and ashes garbled (ox horns)", "fix": "ဒီးတၢ်ကတိၤတုၤဘၣ်နံၤနဝ့အစီၤပၤ, ဒီးအဝဲဒၣ်ဂဲၤဆၢထၢၣ်လၢအလီၢ်ပစိာ်အဖီခိၣ်, ဒီးဘ့ၣ်ကွံာ်စီၤပၤအကူအသိး, ဒီးကျၢၢ်ဘၢအသးလၢထၢၣ်အတၢ်ကံးညာ်, ဒီးဆ့ၣ်နီၤဝဲလၢဖၣ်ဆါအကျါ,"}
+{"ref": "Jonah 3:7", "kind": "meaning", "severity": "medium", "note": "beast becomes earth; flock becomes prophets; Nineveh garbled", "fix": "ဒီးစီၤပၤဒီးအပဒိၣ်ဖးဒိၣ်တဖၣ်မၤလိာ်တၢ်သတးဒီး, ပှၤကိးထီၣ်တၢ်လၢနံၤနဝ့ဒီဝ့ၢ်ညါအပူၤ, ဒီးစံးဝဲဒၣ်, ပှၤကညီမ့ၢ်ဂ့ၤ, ဆၣ်ဖိကီၢ်ဖိမ့ၢ်ဂ့ၤ, ဂီၤဘုၣ်ဂီၤဖံးမ့ၢ်ဂ့ၤ, သိဒီးမဲာ်တဲးလဲးမ့ၢ်ဂ့ၤ, မ်အသုတအီၣ်ကွၢ်တၢ်နီတမံၤတဂ့ၤ. မ်အသုတအီၣ်အဆၣ်, ဒီးအသုတအီထံတဂ့ၤ."}
+{"ref": "Jonah 3:8", "kind": "meaning", "severity": "high", "note": "'wear sackcloth' becomes 'take off clothes'; 'turn from his evil way' becomes 'from the good way'", "fix": "မ်ပှၤကညီဒီးဆၣ်ဖိကီၢ်ဖိအိၣ်ကျၢၢ်ဘၢအသးဒီးထၢၣ်အတၢ်ကံးညာ်, ဒီးမ်အကိးပသူထီၣ်ဆူယွၤတက့ၢ်, ဒီးမ်အဃၣ်ကွံာ်အသးလၢအကျဲအၢဒီးလၢအဂုာ်ဆူၣ်ပျီဆူၣ်တၢ်လၢအအိၣ်ဝဲလၢအစုပူၤန့ၣ်တက့ၢ်."}
+{"ref": "Jonah 3:10", "kind": "extra", "severity": "high", "note": "invented 'Mr Shisha said'; 'evil ways' becomes 'good way'; 'relented' becomes 'distressed'", "fix": "ဒီးယွၤထံၣ်ဘၣ်အမၤတၢ်တဖၣ်လၢအဃၣ်ကွံာ်အသးလၢအကျဲအၢလီၤ. ဒီးယွၤပီၢ်ယၢ်လီၤက့ၤအသးလၢတၢ်အၢလၢအစံးလၢသါကမၤအီၤ, ဒီးတမၤဘၣ်ဝဲဘၣ်."}
+{"done": "Jonah 3", "verses": 10, "flagged": 9}
+{"ref": "Jonah 4:2", "kind": "meaning", "severity": "high", "note": "'fled to Tarshish' becomes 'returned'; slow to anger becomes hard-hearted; 'relents from harm' becomes 'remembers wrong'", "fix": "ယွၤဧၢ, အဝဲအံၤမ့ၢ်ယကလုၢ်လၢယအိၣ်ဒံးလၢယကီၢ်ဒၣ်ယဲအပူၤ, တမ့ၢ်ဘၣ်ဧါ. မၤသးဒ်န့ၣ်ဒီးယဃ့ၢ်ဆိလၢနမဲာ်ညါဆူတၢ်ၡံၣ်လီၤ. အဂ့ၢ်ဒ်အံၤ, ယသ့ၣ်ညါလၢနမ့ၢ်ကစၢ်လၢအသးကညီၤတၢ်, ဒီးသးအိၣ်တၢ်, လၢအသးထီၣ်ကီ, ဒီးအဘျုးအဖှိၣ်အိၣ်အါ, ဒီးနပီၢ်ယၢ်ဒၣ်နသးလၢတၢ်အၢအဂ့ၢ်လီၤ."}
+{"ref": "Jonah 4:4", "kind": "name", "severity": "high", "note": "the LORD becomes 'Mr Jacob'", "fix": "ဒီးယွၤစံးဘၣ်အီၤ, နသးထီၣ်န့ၣ်ဂ့ၤစ့ၢ်ကီးဧါ."}
+{"ref": "Jonah 4:5", "kind": "meaning", "severity": "medium", "note": "'left the city' becomes 'went into the land'; east, booth and shade lost", "fix": "ဒီးစီၤယိၤနါဟးထီၣ်လၢဝ့ၢ်ပူၤဆူခိ, ဒီးဆ့ၣ်နီၤဝဲလၢဝ့ၢ်လၢမုၢ်ထီၣ်တခီ, ဒီးမၤထီၣ်ဒဲတဖျၢၣ်, ဒီးဆ့ၣ်နီၤဝဲလၢအပူၤလၢအကဒုပူၤတုၤအကထံၣ်ဘၣ်တၢ်လၢအကမၤအသးလၢဝ့ၢ်န့ၣ်လီၤ."}
+{"ref": "Jonah 4:6", "kind": "extra", "severity": "high", "note": "invented 'Mr Jonah said'; gourd lost; 'very glad' becomes 'pity'", "fix": "ဒီးယွၤကတဲာ်ကတီၤမာ်တိတထံး, ဒီးဒုးဒိးထီၣ်အီၤလၢစီၤယိၤနါအဖီခိၣ်, ဒ်သိးအကလီၤကဒုလၢအခိၣ်, ဒီးမၤပူၤဖျဲးအီၤဒီးတၢ်အၢလီၤ. ဒီးစီၤယိၤနါသးခုလၢမာ်တိအဃိဒိၣ်မးလီၤ."}
+{"ref": "Jonah 4:7", "kind": "meaning", "severity": "medium", "note": "worm and gourd lost; verse garbled", "fix": "ဒီးမုၢ်ဆ့ၣ်ထီၣ်တနံၤလၢဂီၤဂီၤန့ၣ်ယွၤကတဲာ်ကတီၤတၢ်ဖိဃၢ်တဘိ, ဒီးအတၢ်အီၣ်မာ်တိ, ဒီးအလၣ်လီၤဘဲဝဲလီၤ."}
+{"ref": "Jonah 4:8", "kind": "meaning", "severity": "medium", "note": "scorching east wind and beating sun lost; fainting lost", "fix": "ဒီးလၢမုၢ်ဟဲထီၣ်န့ၣ်တၢ်မၤအသးလၢယွၤကတဲာ်ကတီၤကလံၤကိၢ်လၢမုၢ်ထီၣ်တခီ, ဒီးမုၢ်ဆဲးဘၣ်စီၤယိၤနါအခိၣ်, ဒီးလီၤဘှါဝဲ, ဒီးဃ့ဝဲလၢအကသံလီၤ. ဒီးစံးဝဲဒၣ်, ယသံဂ့ၤန့ၢ်ယမူတက့ၢ်လီၤ."}
+{"ref": "Jonah 4:9", "kind": "meaning", "severity": "medium", "note": "gourd becomes heat", "fix": "ဒီးယွၤစံးလၢစီၤယိၤနါ, နသးထီၣ်လၢမာ်တိအဃိဂ့ၤစ့ၢ်ကီးဧါ. ဒီးစံးဝဲဒၣ်, ယသးထီၣ်တုၤယသံန့ၣ်ဂ့ၤလီၤ."}
+{"ref": "Jonah 4:10", "kind": "name", "severity": "high", "note": "the LORD becomes 'Mr Jacob'; gourd lost", "fix": "ဒီးယွၤစံးဝဲဒၣ်, နသးလီမာ်တိလၢနတမၤဘၣ်တၢ်လၢအဂီၢ်ဘၣ်, လၢနတဒုးဒိၣ်ထီၣ်ဘၣ်, လၢအမဲထီၣ်လၢမုၢ်တနၤဖိ, ဒီးဟးဂီၤလၢမုၢ်တနၤဖိလီၤ."}
+{"ref": "Jonah 4:11", "kind": "name", "severity": "high", "note": "Nineveh becomes a king; 'be concerned' becomes 'do wrong'; animals lost (EN's 'twelve thousand' should be 120,000; fix follows Mason)", "fix": "ဒီးနံၤနဝ့, ဝ့ၢ်ဖးဒိၣ်တဖျၢၣ်န့ၣ်, ဖဲပှၤလၢအတသ့ၣ်ညါအစုထွဲဒီးအစုစ့ၣ်အဆၢဘၣ်, အိၣ်ဝဲတကလးအဘျီတဆံခံဒီးအဘျဲၣ်, ဒီးဆၣ်ဖိကီၢ်ဖိအဒၢအါအါကလဲာ်န့ၣ်ယဲဒၣ်အံၤယတသးလီဘၣ်အီၤဘၣ်ဧါ."}
+{"done": "Jonah 4", "verses": 11, "flagged": 9}
+{"ref": "Micah 1:1", "kind": "name", "severity": "medium", "note": "Micah, Jotham, Ahaz, Hezekiah garbled; Jerusalem given 'Mr'", "fix": "ယွၤအကလုၢ်လၢအဘၣ်ပှၤမိရၤၡးဖိစီၤမံကၤလၢအထံၣ်ဝဲလၢၡၤမရံ, ဒီးယရူၤၡလ့ၣ်အဂ့ၢ်လၢယူဒၤအစီၤပၤယိၤသၣ်, စီၤအၤဃာ်, ဒီးစီၤဃံးစကံယၤအမုၢ်နံၤတဖၣ်န့ၣ်လီၤ."}
+{"ref": "Micah 1:2", "kind": "meaning", "severity": "medium", "note": "'listen' becomes distress; 'O earth' becomes 'O LORD'; 'bear witness' becomes 'speak'", "fix": "ကနၣ်တက့ၢ်, ပှၤဂီၢ်မုၢ်ခဲလၢာ်သ့ၣ်ဧၢ, ဒိကနၣ်တက့ၢ်, ဟီၣ်ခိၣ်ဒီးတၢ်မၤပှဲၤအီၤသ့ၣ်ဧၢ, ဒီးပျဲကစၢ်ယွၤအုၣ်အသးလၢသုမဲာ်ညါ, ယွၤလၢအနူၢ်စီဆှံပူၤတက့ၢ်."}
+{"ref": "Micah 1:3", "kind": "meaning", "severity": "low", "note": "high places of the earth lost", "fix": "အဂ့ၢ်ဒ်အံၤ, ကွၢ်ကွၢ်, ယွၤဟဲထီၣ်လၢအလီၢ်ပူၤ, ဒီးကဟဲလီၤဒီးယီၢ်လီၤဟီၣ်ခိၣ်အလီၢ်ထီၣ်ထီတဖၣ်န့ၣ်လီၤ."}
+{"ref": "Micah 1:4", "kind": "meaning", "severity": "low", "note": "mountains and valleys both the hills word; wax becomes heat", "fix": "ဒီးကစၢၢ်ကလိကပှံၢ်ကွံာ်ဝဲလၢအဖီလာ်, ဒီးကစၢၢ်ကဆူးကသ့ၣ်ဖးဒ်ဃိးလၢမ့ၣ်အူအမဲာ်ညါအသိး, ဒ်ထံလၢအလူလီၤအသးလၢတၢ်ဘံလိၤအသိးန့ၣ်လီၤ."}
+{"ref": "Micah 1:5", "kind": "name", "severity": "high", "note": "Samaria and Jerusalem turned into persons ('Mr')", "fix": "တၢ်အံၤတဖၣ်ခဲလၢာ်အိၣ်ဝဲလၢယၤကိာ်အတၢ်ကမၣ်အဃိ, ဒီးလၢအံၣ်စရ့လးအပှၤဟံၣ်ဖိအတၢ်ဒဲးဘးအဃိလီၤ. ယၤကိာ်အတၢ်ကမၣ်န့ၣ်မ့ၢ်မနုၤတမံၤလဲၣ်. မ့ၢ်ၡၤမရံန့ၣ်တမ့ၢ်ဘၣ်ဧါ. ဒီးယူဒၤအလီၢ်ထီၣ်ထီတဖၣ်န့ၣ်မ့ၢ်မနုၤတမံၤလဲၣ်. မ့ၢ်ယရူၤၡလ့ၣ်တမ့ၢ်ဘၣ်ဧါ."}
+{"ref": "Micah 1:6", "kind": "meaning", "severity": "medium", "note": "'heap in the field' lost; 'break its stones' becomes kill; foundations become roads", "fix": "ဒီးယကပာ်ၡၤမရံလၢတၢ်ပူလၢဟီၣ်ခိၣ်အကဝီၤပူၤ, စပံးအလီၢ်အတၢ်သူၣ်အသး, ဒီးယကတ့ၢ်လီၤကွံာ်အလၢၢ်တဖၣ်ဆူကစၢၢ်ကဆူးပူၤ, ဒီးယကလီၣ်ဖျါထီၣ်အခီၣ်ထံးတဖၣ်လီၤ."}
+{"ref": "Micah 1:7", "kind": "meaning", "severity": "medium", "note": "carved images and idols become great offering; harlot's wages become 'empty people'", "fix": "ဒီးအတၢ်ဂီၤတၢ်ဖီၣ်ခဲလၢာ်ကဘၣ်တၢ်တီၢ်လီၤကလဲအီၤ, ဒီးမ့ၣ်အူကအီၣ်ကွံာ်အဘူးအလဲခဲလၢာ်, ဒီးယကမၤသယုၢ်အတၢ်ဂီၤတၢ်ဖီၣ်ခဲလၢာ်လီၤ. အဂ့ၢ်ဒ်အံၤ, ပာ်ဖှိၣ်ဝဲလၢပှၤဃဲသဲမုၣ်အဘူးအလဲ, ဒီးကကဲထီၣ်က့ၤပှၤဃဲသဲမုၣ်အဘူးအလဲလီၤ."}
+{"ref": "Micah 1:8", "kind": "meaning", "severity": "high", "note": "'lament and wail' becomes 'kill myself' (three times); jackals become ox", "fix": "မၤသးဒ်န့ၣ်ဒီးယကဟီၣ်ဒီးဟီၣ်ပသူထီၣ်လီၤ. ယလဲၤတၢ်ဘ့ၣ်ဆ့, ဒီးအိၣ်ဘ့ၣ်ဆ့လီၤ. ယကကိးထီၣ်ဒ်ထွံၣ်ဟီၣ်ခိၣ်အိၣ်ယူၤအသိးန့ၣ်, ဒီးဟီၣ်ပသူထီၣ်ဒ်ထိၣ်ကီၤလၤအူးအသိးန့ၣ်လီၤ."}
+{"ref": "Micah 1:9", "kind": "extra", "severity": "medium", "note": "invented 'God says'; 'incurable' becomes 'not destroyed'; 'my people' becomes 'my king'", "fix": "အဂ့ၢ်ဒ်အံၤ, အပူၤလီၢ်ဘျါတသ့ဘၣ်. မ့ၢ်မးအဒုၣ်အဒါဟဲဝဲဆူယူဒၤ, ပၢၢ်လၢယပှၤဂီၢ်မုၢ်အပဲတရီ, ပၢၢ်လၢယရူၤၡလ့ၣ်လီၤ."}
+{"ref": "Micah 1:10", "kind": "meaning", "severity": "high", "note": "'do not rejoice / do not celebrate' become positive; Gath garbled", "fix": "စံးဘၣ်တဲဘၣ်တၢ်လၢကၤသးအပူၤတဂ့ၤ, ဟီၣ်လၢဧးကိၤအပူၤတဂ့ၤ, ကလိာ်နသးလၢဟီၣ်ခိၣ်အကမူၣ်ကျါဖဲဘ့ၤသဧၤဖြၤတက့ၢ်."}
+{"ref": "Micah 1:11", "kind": "name", "severity": "low", "note": "place names garbled ('living' becomes 'withered'); EN's own names here (Shepharam, Beth-horon) do not match the Hebrew; fix follows Mason", "fix": "ပှၤလၢအအိၣ်အဆိးလၢၡၤဖံၣ်ဧၢ, လဲၤပူၤကွံာ်တၢ်လၢနအိၣ်ဘ့ၣ်ဆ့ဒီးနမဲာ်ဆှးတက့ၢ်. ပှၤအိၣ်ဝဲဆိးဝဲလၢစၤနၣ်အပူၤန့ၣ်တလဲၤထီၣ်ဘၣ်. ဘ့ၤစသ့လးအဟီၣ်တၢ်န့ၣ်တဂၢၢ်တကျၢၤဘၣ်လၢသုဃိဘၣ်."}
+{"ref": "Micah 1:12", "kind": "loop", "severity": "high", "note": "one question repeated four times; disaster at the gate of Jerusalem lost", "fix": "မ့ၢ်မးပှၤအိၣ်ဝဲဆိးဝဲလၢမၤရိးအပူၤန့ၣ်သးလီအတၢ်ဂ့ၤတဖၣ်လီၤ. အဂ့ၢ်ဒ်အံၤ, တၢ်အၢဟဲလီၤလၢယွၤအအိၣ်ဆူယရူၤၡလ့ၣ်အပဲတရီန့ၣ်လီၤ."}
+{"ref": "Micah 1:13", "kind": "meaning", "severity": "medium", "note": "chariot becomes hills; daughter of Zion becomes son (EN's 'Laish' is Lachish in Hebrew; fix follows Mason)", "fix": "ပှၤအိၣ်ဝဲဆိးဝဲလၢလၤကံၣ်အပူၤဧၢ, စၢဃာ်လ့ၣ်ကဟၣ်ဒီးကသ့ၣ်ဃ့ၢ်သဖှိတက့ၢ်. မ့ၢ်တၢ်ဒဲးဘးအခီၣ်ထံးလၢစံယိၣ်အဖိမုၣ်အဂီၢ်လီၤ. မ့ၢ်မးအံၣ်စရ့လးအတၢ်မၤကမၣ်တဖၣ်အိၣ်ဝဲလၢနပူၤလီၤ."}
+{"ref": "Micah 1:14", "kind": "meaning", "severity": "medium", "note": "tribute becomes bread; 'a lie' becomes 'death'", "fix": "မၤသးဒ်န့ၣ်ဒီးနဘၣ်ဟ့ၣ်တၢ်လီၤဖးအတၢ်ဟ့ၣ်လၢမိၤရၡးကၤသးလီၤ. အၤကစံာ်အဟံၣ်တဖၣ်ကမၤအံၣ်စရ့လးအစီၤပၤတဖၣ်လၢတၢ်လီတၢ်ဝ့ၤလီၤ."}
+{"ref": "Micah 1:15", "kind": "meaning", "severity": "low", "note": "heir becomes 'your father's father'; place names garbled", "fix": "ပှၤအိၣ်ဝဲဆိးဝဲလၢမရ့ၡၤအပူၤဧၢ, ယကဒုးဟဲပှၤန့ၢ်သါတၢ်တဂၤဆူနအိၣ်, အံၣ်စရ့လးအလၤကပီၤကဟဲဝဲဆူဧဒူးလၣ်လီၤ."}
+{"ref": "Micah 1:16", "kind": "meaning", "severity": "medium", "note": "shave/cut hair become hills; vulture becomes ox", "fix": "မၤလ့ၤနခိၣ်, ဒီးလူၤအီၤလၢနဖိသးဘိအမဲာ်, မၤလဲၢ်ထီၣ်နခိၣ်လ့ၤအလီၢ်, ဒ်လံာ်ကြီကြာ်အသိးန့ၣ်တက့ၢ်. အဂ့ၢ်ဒ်အံၤ, အဝဲသ့ၣ်န့ၣ်လဲၤကဲကုၢ်ဝဲလၢနအိၣ်လီၤ."}
+{"done": "Micah 1", "verses": 16, "flagged": 16}
+{"ref": "Micah 2:1", "kind": "meaning", "severity": "medium", "note": "'on their beds' becomes branches; morning light becomes wilderness; strength becomes great offering", "fix": "ပှၤလၢအကူၣ်တၢ်အၢ, ဒီးကူၣ်မၤတၢ်အၢလၢအလီၢ်မံပူၤန့ၣ်ဘၣ်အဖှီၣ်လီၤ. တုၤမုၢ်ဆ့ၣ်ဝါထီၣ်ဒီး, မၤဝဲလီၤ. အဂ့ၢ်ဒ်အံၤ, အစိအကမီၤအိၣ်ဝဲလၢအစုပူၤလီၤ."}
+{"ref": "Micah 2:2", "kind": "meaning", "severity": "medium", "note": "'covet fields' becomes 'do things in the land'; inheritance becomes great offering", "fix": "ဒီးသးကွံဟီၣ်ခိၣ်အကဝီၤတဖၣ်, ဒီးမၤန့ၢ်ဆူၣ်အီၤ, ဒီးဟံၣ်တဖၣ်န့ၣ်, ဒီးဟံးထီၣ်ကွံာ်အီၤ, ဒီးမၤအၢပှၤကညီဒီးအပှၤဟံၣ်ဖိ, ပှၤကညီဒီးအတၢ်န့ၢ်သါဒၣ်လဲာ်လီၤ."}
+{"ref": "Micah 2:3", "kind": "meaning", "severity": "medium", "note": "'plan evil against this family' becomes 'set wrong in this land'; 'not escape' becomes 'not return'", "fix": "မၤသးဒ်န့ၣ်ဒီးယွၤစံးဒ်အံၤ, ကွၢ်ကွၢ်, ယကူၣ်တၢ်အၢထီဒါပှၤတဒူၣ်အံၤလၢသုတသုးကွံာ်သုကိာ်လၢအအိၣ်ဘၣ်, ဒီးသုတလဲၤဘၣ်ဒီးသုသးကဖိလိဘၣ်. အဂ့ၢ်ဒ်အံၤ, အဆၢအကတီၢ်အံၤမ့ၢ်အအၢလီၤ."}
+{"ref": "Micah 2:4", "kind": "meaning", "severity": "high", "note": "'we have been plundered/ruined' becomes 'we killed people'; rope becomes ox", "fix": "တၢ်လၢမုၢ်တနံၤန့ၣ်ပှၤကမၤထါလၢသုဂ့ၢ်, ဒီးမၤထါဟီၣ်တၢ်ယၢၤတၢ်နးမး, ဒီးစံး, တၢ်မၤဟးဂီၤပှၤလၢာ်လ့ၤတက့ၤလီၤ. အဝဲဒၣ်လဲလိာ်ယပှၤဂီၢ်မုၢ်အဂီၢ်လံ. သုးကွံာ်အီၤလၢယအိၣ်ဒ်လဲၣ်. ဟ့ၣ်နီၤဖးပဟီၣ်ခိၣ်အကဝီၤတဖၣ်လၢပှၤလၢအသးဟးဂီၤလံ."}
+{"ref": "Micah 2:5", "kind": "meaning", "severity": "medium", "note": "'cast a line in your inheritance' becomes 'set distress in your protection'", "fix": "မၤသးဒ်န့ၣ်ဒီးနတအိၣ်ဘၣ်ဒီးပှၤလၢအဖးတၢ်သတးဒီး, ကစၢၢ်ထီၣ်ပျံၤလၢယွၤအတၢ်အိၣ်ဖှိၣ်အပူၤနီတဂၤဘၣ်."}
+{"ref": "Micah 2:6", "kind": "meaning", "severity": "medium", "note": "'do not weep' loses its negative; rest garbled", "fix": "ပှၤကတိၤတၢ်လၢဝံကျိာ်ဒီးစံး, ကတိၤတၢ်လၢဝံကျိာ်တဂ့ၤ. တကတိၤဘၣ်လၢဝံကျိာ်လၢပှၤတဖၣ်အံၤဘၣ်. တၢ်မဲာ်ဆှးတဟးထီၣ်ကွံာ်ဘၣ်."}
+{"ref": "Micah 2:7", "kind": "meaning", "severity": "high", "note": "'his words are upright, his path straight' becomes 'his words empty, his path empty'", "fix": "ယၤကိာ်အပှၤဟံၣ်ဖိသ့ၣ်ဧၢ, တၢ်ကတိၤဒ်လဲၣ်. ယွၤအသးအံၣ်လီၤဧါ. တၢ်အံၤတဖၣ်မ့ၢ်အမၤဝဲဧါ. ယတၢ်ကတိၤမၤဂ့ၤပှၤလၢအလဲၤတၢ်တီတီန့ၣ်တမ့ၢ်ဘၣ်ဧါ."}
+{"ref": "Micah 2:8", "kind": "meaning", "severity": "medium", "note": "enemy becomes 'my father's distress'; captives become killers", "fix": "မဟါထါယပှၤဂီၢ်မုၢ်ထီဒါယၤလီၤ. သုထုးထီၣ်ကွံာ်ယၣ်လၢဆ့လၢပှၤလဲၤတြူာ်တၢ်ဒီးတပလီၢ်ဘၣ်အသးဒီးတအဲၣ်ဒိးတၢ်ဒုးတၢ်တဖၣ်အလိၤလီၤ."}
+{"ref": "Micah 2:9", "kind": "meaning", "severity": "medium", "note": "leaders 'driven out' becomes 'return'; houses of luxury become earth's houses", "fix": "သုဟီထီၣ်ကွံာ်ယပှၤဂီၢ်မုၢ်အပိာ်မုၣ်လၢအဟံၣ်မုာ်အပူၤ, သုဟံးထီၣ်ကွံာ်ယလၤကပီၤလၢအဖိအလံၤလီၤထူလီၤယိာ်လီၤ."}
+{"ref": "Micah 2:10", "kind": "meaning", "severity": "medium", "note": "'O LORD' inserted; 'arise and go' becomes 'gather and come down'", "fix": "ဂဲၤဆၢထၢၣ်, ဟးထီၣ်တက့ၢ်. အဂ့ၢ်ဒ်အံၤ, အဝဲတမ့ၢ်ဘၣ်သုတၢ်အိၣ်ဘှံးအလီၢ်ဘၣ်. အဂ့ၢ်ဒ်အံၤ, ဘၣ်အၢ, ဒီးမၤဟးဂီၤတၢ်, ဒီးမၤဟးဂီၤတၢ်နးမးလီၤ."}
+{"ref": "Micah 2:11", "kind": "meaning", "severity": "medium", "note": "'lies' becomes 'death'; strong drink becomes 'killing'", "fix": "ပှၤလၢအလဲၤတၢ်လၢကလံၤဒီးလီတၢ်န့ၣ်မ့ၢ်ကတိၤတၢ်ကဘျံးကဘျၣ်, ဒီးစံး, ယကကတိၤတၢ်လၢဝံအကျိာ်လၢစပံးထံဒီးသံးဧိၤမ့ၤဧိၤအဂ့ၢ်ဒီး, အဝဲဒၣ်န့ၣ်ကကဲထီၣ်ပှၤဂီၢ်မုၢ်အံၤအဝံလီၤ."}
+{"ref": "Micah 2:12", "kind": "meaning", "severity": "medium", "note": "fold becomes water; sheep become ox; 'safe from harm' becomes 'gathered because of wrongdoers'", "fix": "ယၤကိာ်ဧၢ, ယကထၢဖှိၣ်နၤခဲလၢာ်သပှၢ်တၢၢ်လီၤ. ယကပာ်ဖှိၣ်အံၣ်စရ့လးလၢအအိၣ်လီၤတဲာ်သပှၢ်တၢၢ်လီၤ. ယကပာ်အီၤတပူၤဃီဒ်ဘိးစရၤအသိအသိးန့ၣ်, ဒ်သိတဖုလၢအအီၣ်ဆၣ်အလီၢ်ပူၤအသိးန့ၣ်လီၤ. ကတၢထီၣ်တၢလီၤလၢပှၤကညီအဃိလီၤ."}
+{"ref": "Micah 2:13", "kind": "meaning", "severity": "medium", "note": "'the one who breaks through' becomes 'the killer'", "fix": "ပှၤဘၢၣ်ဖျိတၢ်လဲၤထီၣ်လၢအမဲာ်ညါလီၤ. အဝဲသ့ၣ်မၤဘၢၣ်ဖျိတၢ်, ဒီးလဲၤဆူပဲတရီအပူၤလီၤ. ဟးထီၣ်ကွံာ်လၢအပူၤ, ဒီးအစီၤပၤလဲၤလၢအမဲာ်ညါ, ယွၤဒၣ်လဲာ်အိၣ်ဝဲလၢအခိၣ်လီၤ."}
+{"done": "Micah 2", "verses": 13, "flagged": 13}
+{"ref": "Micah 3:1", "kind": "meaning", "severity": "low", "note": "'listen now' lost", "fix": "ဒီးယစံး, ယၤကိာ်အခိၣ်သ့ၣ်ဧၢ, ဒီးအံၣ်စရ့လးအပှၤစံၣ်ညီၣ်ကွီၢ်သ့ၣ်ဧၢ, ကနၣ်လၢ်တက့ၢ်. တၢ်သ့ၣ်ညါတၢ်စံၣ်ညီၣ်တီကြၢးအိၣ်ဒီးသုတမ့ၢ်ဘၣ်ဧါ."}
+{"ref": "Micah 3:2", "kind": "meaning", "severity": "high", "note": "'hate good, love evil' becomes 'distressed at good' twice; skin becomes hand", "fix": "မ့မ့ၢ်သုမ့ၢ်ပှၤသးဟ့တၢ်ဂ့ၤ, ဒီးအဲၣ်ဒိးတၢ်အၢလီၤ. ပှၤလၢအထုးထီၣ်ကွံာ်အဖံးလၢအလိၤ, ဒီးအညၣ်လၢအဃံလိၤ,"}
+{"ref": "Micah 3:3", "kind": "meaning", "severity": "low", "note": "pot and cauldron become water; bread inserted", "fix": "ဒီးအီၣ်ယပှၤဂီၢ်မုၢ်အညၣ်, ဒီးကုၣ်ကွံာ်အဖံးလၢအလိၤ, ဒီးမၤကၢ်အဃံ, ဒီးကူးတဲာ်အီၤတကူာ်တကူာ်ဒ်လၢသပၢၤပူၤအဂီၢ်, ဒီးဒ်လၢတၢ်ညၣ်လၢသပၢၤချီတၢ်အပူၤအသိးန့ၣ်လီၤ."}
+{"ref": "Micah 3:5", "kind": "meaning", "severity": "medium", "note": "'mislead' becomes 'kill'; 'bite with their teeth' becomes 'raise hands'", "fix": "ဝံတဖၣ်လၢအဒုးမၤကမၣ်ယပှၤဂီၢ်မုၢ်, လၢအအ့ၣ်တၢ်လၢအမဲ, ဒီးကိးထီၣ်တၢ်ဃူတၢ်ဖိး, မ့မ့ၢ်ပှၤလၢအတဒၢနုာ်တၢ်လၢအကိာ်ပူၤန့ၣ်ကတဲာ်ကတီၤဒုးသုးလၢအဂီၢ်န့ၣ်ယွၤစံးလၢအဂ့ၢ်ဒ်အံၤ,"}
+{"ref": "Micah 3:6", "kind": "meaning", "severity": "medium", "note": "night and darkness become wilderness/today; 'sun will set' becomes 'rise'", "fix": "မၤသးဒ်န့ၣ်ဒီးသုကအိၣ်ဒီးမုၢ်နၤ, လၢထံၣ်တၢ်လၢညါခီတအိၣ်ဘၣ်, သုကအိၣ်ဒီးတၢ်ခံးလၢဖးတၢ်တအိၣ်ဘၣ်, ဒီးမုၢ်ကလီၤနုာ်လၢဝံအဖီခိၣ်, ဒီးမုၢ်ဆါကခံးလီၤလၢအဖီခိၣ်လီၤ."}
+{"ref": "Micah 3:7", "kind": "meaning", "severity": "high", "note": "'put to shame / mocked' becomes 'pleased'; seers and diviners merged", "fix": "တုၤနုၤတဘျီပှၤထံၣ်တၢ်လၢညါခီအမဲာ်ကဆှး, ဒီးပှၤဖးတၢ်တဖၣ်န့ၣ်အသးကကတုၤလီၤ. ဒီးကကျၢၢ်ဘၢအခၣ်ဆူၣ်ခဲလၢာ်လီၤ. အဂ့ၢ်ဒ်အံၤ, တၢ်စံးဆၢလၢယွၤတအိၣ်ဘၣ်."}
+{"ref": "Micah 3:8", "kind": "meaning", "severity": "medium", "note": "strength and might become 'protection'; Spirit of the LORD becomes 'the LORD's heart'", "fix": "ဘၣ်ဆၣ်ဒီးယပှဲၤဒီးတၢ်အစိအကမီၤလၢယွၤအသးအဃိန့ၣ်, ဒီးတၢ်စံၣ်ညီၣ်, ဒီးတၢ်ဂံၢ်ဆူၣ်ဘါဆူၣ်ဒ်သိးယကဒုးနဲၣ်ယၤကိာ်လၢအတၢ်ကမၣ်, ဒီးအံၣ်စရ့လးလၢအတၢ်ဒဲးဘးလီၤ."}
+{"ref": "Micah 3:9", "kind": "meaning", "severity": "medium", "note": "'listen' and 'twist justice' both become distress", "fix": "ယၤကိာ်အဟံၣ်အခိၣ်သ့ၣ်ဧၢ, ဒီးအံၣ်စရ့လးအပှၤစံၣ်ညီၣ်ကွီၢ်သ့ၣ်ဧၢ, ပှၤလၢအသးဘၣ်အၢတၢ်စံၣ်ညီၣ်တီ, ဒီးမၤဒၢကူဒၢက့ၣ်တၢ်တီတၢ်လိၤ,"}
+{"ref": "Micah 3:10", "kind": "name", "severity": "low", "note": "Zion misspelled; Jerusalem misspelled", "fix": "ပှၤလၢအမၤထီၣ်စံယိၣ်လၢတၢ်သွံၣ်, ဒီးယရူၤၡလ့ၣ်လၢတၢ်မၤအၢလီၤ."}
+{"ref": "Micah 3:11", "kind": "meaning", "severity": "medium", "note": "bribe, price and silver become 'righteousness' and ox; 'is not the LORD among us' loses its negative", "fix": "အခိၣ်တဖၣ်န့ၣ်စံၣ်ညီၣ်တၢ်လၢခိၣ်ဖးအဂီၢ်, ဒီးပှၤလုၢ်တၢ်အဒိၣ်သိၣ်လိတၢ်လၢအဘူးအလဲအဂီၢ်, ဒီးအဝံတဖၣ်ဖးတၢ်လၢစ့အဂီၢ်လီၤ. ဘၣ်ဆၣ်ဒီးသန့ၤအသးလၢယွၤ, ဒီးစံးဝဲ, ယွၤအိၣ်ဝဲလၢပကျါတမ့ၢ်ဘၣ်ဧါ. တၢ်အၢတဘၣ်ဘၣ်ပှၤနီတမံၤဘၣ်."}
+{"ref": "Micah 3:12", "kind": "meaning", "severity": "medium", "note": "field becomes water; hill of the house becomes hills", "fix": "မၤသးဒ်န့ၣ်ဒီးပှၤကထဲၣ်စံယိၣ်လၢသုဃိဒ်စံာ်တလီၢ်အသိး, ဒီးယရူၤၡလ့ၣ်ကကဲထီၣ်တၢ်ပူတဖၣ်, ဒီးဟံၣ်အကစၢၢ်န့ၣ်တၢ်စိခိၣ်လၢပှၢ်လၢ်ကျါလီၤ."}
+{"done": "Micah 3", "verses": 12, "flagged": 11}
+{"ref": "Micah 4:1", "kind": "meaning", "severity": "low", "note": "'rise above the hills' becomes 'come up among the hills'; 'established at the head' blurred", "fix": "ဒီးလၢမုၢ်နံၤအလီၢ်ခံတဖၣ်န့ၣ်တၢ်ကမၤအသးလၢယွၤအဟံၣ်အကစၢၢ်န့ၣ်ကအိၣ်ဂၢၢ်ဆိးကျၢၤလၢကစၢၢ်ဒီခိၣ်, ဒီးကဘၣ်တၢ်ပာ်အီၤထီၣ်ထီန့ၢ်တၢ်စိခိၣ်တဖၣ်, ဒီးပှၤဂီၢ်မုၢ်ကယွၤလီၤဝဲဆူအအိၣ်လီၤ."}
+{"ref": "Micah 4:2", "kind": "meaning", "severity": "medium", "note": "'he may teach us his ways' becomes 'he will know people's ways'; law becomes 'word'", "fix": "ဒီးပှၤအါကလုာ်ကလဲၤဒီးစံးဝဲ, ဟဲ, လဲၤထီၣ်သကိးဆူယွၤအကစၢၢ်, ဆူစီၤယၤကိာ်အကစၢ်အဟံၣ်န့ၣ်တက့ၢ်. ဒီးကနဲၣ်လိပှၤလၢအကျဲတဖၣ်, ဒီးပကပိာ်အကျဲဧိၤကပူၤဧိၤလီၤ. အဂ့ၢ်ဒ်အံၤ, လၢစံယိၣ်အပူၤန့ၣ်တၢ်သိၣ်တၢ်သီကလဲၤထီၣ်, ဒီးယွၤအကလုၢ်ကထါလၢယရူၤၡလ့ၣ်အပူၤလီၤ."}
+{"ref": "Micah 4:3", "kind": "meaning", "severity": "high", "note": "'judge' becomes 'do wrong'; swords into plowshares becomes ox; pruning hooks become hills", "fix": "ဒီးကစံၣ်ညီၣ်ပှၤဂီၢ်မုၢ်တဖၣ်အကွီၢ်, ဒီးကသိၣ်ဃီၣ်ပှၤအါကလုာ်အိၣ်လၢအယံၤ, ဒီးအဝဲသ့ၣ်ကပိာ်က့ၤအနးလၢထဲၣ်အကနၣ်, ဒီးအဘီလၢဒီပဲာ်ဃိတၢ်လီၤ. ဒီးပှၤတကလုာ်တယၤထီၣ်လၢၤဘၣ်နးလၢပှၤတကလုာ်အဖီခိၣ်ဘၣ်, ဒီးတမၤလိဒုးသုးတၢ်လၢၤဘၣ်လီၤ."}
+{"ref": "Micah 4:4", "kind": "meaning", "severity": "high", "note": "vine and fig tree become wine and hills; 'mouth of the LORD of Hosts' becomes 'the earth's father's mouth'", "fix": "ဒီးပှၤကဆ့ၣ်နီၤလၢအစပံးမုၢ်အဖီလာ်, ဒီးအသ့ၣ်ချၢၣ်ဒၢအဖီလာ်စုာ်စုာ်, ဒီးတၢ်တမၤပျံၤဘၣ်အီၤနီတဂၤဘၣ်. အဂ့ၢ်ဒ်အံၤ, တၢ်သုးမုၢ်ဂီၢ်မုၢ်အယွၤအထးခိၣ်ကတိၤလံတၢ်လံ."}
+{"ref": "Micah 4:5", "kind": "extra", "severity": "medium", "note": "invented 'God says'; 'in the name of' becomes 'in the nation of'", "fix": "ပှၤဂီၢ်မုၢ်ခဲလၢာ်လဲၤတၢ်တဂၤလၢအကစၢ်အမံၤပူၤစုာ်စုာ်, ဒီးပကလဲၤတၢ်ပဝဲလၢယွၤပကစၢ်အမံၤပူၤလီၤထူလီၤယိာ်လီၤ."}
+{"ref": "Micah 4:6", "kind": "meaning", "severity": "low", "note": "the lame/broken become 'the distressed'", "fix": "ယွၤစံးဝဲဒၣ်, တၢ်လၢမုၢ်တနံၤန့ၣ်ယကဒုးအိၣ်ဖှိၣ်ပှၤလၢအလဲၤတၢ်တကျဲၢ်တကျဲၢ်, ဒီးယကထၢဖှိၣ်ပှၤလၢတၢ်ဟီထီၣ်ကွံာ်အီၤ, ဒီးပှၤလၢယမၤအၢအီၤလီၤ."}
+{"ref": "Micah 4:7", "kind": "meaning", "severity": "high", "note": "'make the broken a remnant and a strong nation' becomes 'set killers'; 'forever' becomes 'today'", "fix": "ဒီးပှၤလၢအလဲၤတကျဲၢ်တကျဲၢ်န့ၣ်ယကပာ်လၢတၢ်အိၣ်လီၤတဲာ်, ဒီးပှၤလၢတၢ်ဟီထီၣ်ကွံာ်အီၤလၢအယံၤန့ၣ်ယကပာ်လၢပှၤတကလုာ်ဆူၣ်, ဒီးယွၤကကဲစီၤပၤလၢအဖီခိၣ်လၢကစၢၢ်စံယိၣ်အလိၤတုၤအံၤဆူညါလီၤထူလီၤယိာ်လီၤ."}
+{"ref": "Micah 4:8", "kind": "meaning", "severity": "medium", "note": "tower of the flock becomes hills; daughter of Zion becomes son; former dominion becomes 'the great king'", "fix": "ဒီးနဲဒၣ်သိတဖုအတၢးထီ, စံယိၣ်အဖိမုၣ်အတၢ်စိခိၣ်ဧၢ, တၢ်ပၢတၢ်လၢအခီၣ်ထံးကဟဲဆူနအိၣ်, ယရူၤၡလ့ၣ်အဖိမုၣ်အဘီအမုၢ်န့ၣ်ကဟဲဝဲလီၤ."}
+{"ref": "Micah 4:9", "kind": "meaning", "severity": "low", "note": "counselor becomes 'protector'; daughter becomes son", "fix": "ခဲကနံၣ်အံၤနကိးပသူထီၣ်မ့ၢ်အဘၣ်မနုၤလဲၣ်. စီၤပၤတအိၣ်လၢနပူၤဘၣ်ဧါ. နပှၤကူၣ်လိာ်အသးတဖၣ်ဟါမၢ်လၢတၢ်ဆိးကဲးနၤဒ်ပိာ်မုၣ်လၢအဘၣ်ဟုးဆါအသိးန့ၣ်ဧါ."}
+{"ref": "Micah 4:10", "kind": "name", "severity": "high", "note": "Babylon becomes an Israel-like word; 'writhe and labor' becomes 'rejoice'", "fix": "ဘၣ်တၢ်ဆိးကဲး, ဒီးဆံးစၢ်တၢ်ဒ်ပိာ်မုၣ်လၢအဘၣ်ဟုးဆါအသိးန့ၣ်တက့ၢ်, စံယိၣ်အဖိမုၣ်ဧၢ. အဂ့ၢ်ဒ်အံၤ, ခဲကနံၣ်အံၤနဘၣ်ဟးထီၣ်လၢဝ့ၢ်ပူၤ, ဒီးဘၣ်အိၣ်လၢပှၢ်လၢ်ကျါ, ဒီးနဘၣ်လဲၤဆူဘၤဘူၤလိၣ်လီၤ. ဖဲန့ၣ်တၢ်ကမၤပူၤဖျဲးနၤလီၤ, ဖဲန့ၣ်ယွၤကပှ့ၤက့ၤနၤလၢဒုၣ်ဒါအစုပူၤလီၤ."}
+{"ref": "Micah 4:11", "kind": "meaning", "severity": "low", "note": "'disgrace her' becomes 'destroy'; 'look upon Zion' becomes distress", "fix": "ဒီးခဲကနံၣ်အံၤပှၤအါကလုာ်အိၣ်ဖှိၣ်ရိဖှိၣ်ထီဒါနၤ, လၢအစံး, မ်အဘၣ်တၢ်မၤတကဆှီဘၣ်အီၤ, မ်ပမဲာ်ကွၢ်စံယိၣ်တက့ၢ်."}
+{"ref": "Micah 4:12", "kind": "meaning", "severity": "medium", "note": "purpose becomes prayer; plan becomes covenant; sheaves on the threshing floor become distress", "fix": "ဘၣ်ဆၣ်ဒီးအဝဲသ့ၣ်တဖၣ်န့ၣ်တသ့ၣ်ညါဘၣ်ယွၤအကူၣ်တၢ်ဘၣ်, ဒီးတိာ်ဝဲဒ်လဲၣ်ဒ်လဲၣ်န့ၣ်အဝဲသ့ၣ်အနၢ်တပၢၢ်ဘၣ်. အဂ့ၢ်ဒ်အံၤ, ကထၢဖှိၣ်အီၤဒ်ဘုအကဒိၣ်တဖၣ်လၢယီၢ်ဘုအလီၢ်ပူၤအသိးန့ၣ်လီၤ."}
+{"ref": "Micah 4:13", "kind": "meaning", "severity": "medium", "note": "'arise and thresh' becomes 'return'; iron horn and bronze hooves garbled; wealth becomes hand", "fix": "ဂဲၤဆၢထၢၣ်ယီၢ်လီၤဘုတက့ၢ်, စံယိၣ်အဖိမုၣ်ဧၢ, အဂ့ၢ်ဒ်အံၤ, ယကပာ်နနၢၤလၢထး, ဒီးယကပာ်နခီၣ်မ့ၣ်လၢတိၢ်, ဒီးနကယီၢ်လီၤကလဲပှၤအါကလုာ်, ဒီးနကပာ်စီဆှံအစုလီၢ်အခီၣ်ခိၣ်လၢယွၤအဂီၢ်, ဒီးအတၢ်ဖိတၢ်လံၤလၢဟီၣ်ခိၣ်ဒီဘ့ၣ်ညါအကစၢ်အဂီၢ်လီၤ."}
+{"ref": "Micah 4:14", "kind": "meaning", "severity": "medium", "note": "'in labor/siege' becomes 'withered'; striking the ruler's cheek with a rod becomes horns (EN's 'in labor' differs from the Hebrew 'gather in troops'; fix follows Mason)", "fix": "ခဲကနံၣ်အံၤအိၣ်ဖှိၣ်ရိဖှိၣ်တဖုတဖုတက့ၢ်, ပှၤအဖုတဖၣ်အပိာ်မုၣ်သ့ၣ်ဧၢ, ပှၤကဝီၤဃာ်ပှၤလီၤ. တီၢ်လံအံၣ်စရ့လးအပှၤစံၣ်ညီၣ်ကွီၢ်တဂၤအဘိးလၢနီၣ်တီၢ်လံ."}
+{"done": "Micah 4", "verses": 14, "flagged": 14}
+{"ref": "Micah 5:1", "kind": "name", "severity": "high", "note": "Bethlehem becomes an Israel-like word; 'too small' becomes 'greater than'; 'origins from ancient days' becomes 'one day'", "fix": "ဒီးနဲဒၣ်ဘ့ၤသလ့ဃ့ၣ်အ့ဖရးသးဧၢ, နဆံးလၢယူဒၤအကထိတဖၣ်အကျါဘၣ်ဆၣ်ဒီး, ပှၤကဟဲထီၣ်လၢနပူၤဆူယအိၣ်လၢအကကဲထီၣ်ပှၤပၢတၢ်လၢအံၣ်စရ့လးအဖီခိၣ်လီၤ. ပှၤတဂၤန့ၣ်ဟဲဝဲလၢပျၢၤလံၤလံၤ, လၢမုၢ်နံၤလၢတၢ်လီၤထူလီၤယိာ်န့ၣ်လီၤ."}
+{"ref": "Micah 5:2", "kind": "meaning", "severity": "high", "note": "'she who is in labor has brought forth' becomes 'killers kill him'; brothers become fathers", "fix": "မၤသးဒ်န့ၣ်ဒီးယကဟ့ၣ်လီၤကွံာ်အီၤတုၤအကတီၢ်ဘၣ်လၢပှၤလၢအကဆံးစၢ်တဂၤန့ၣ်ကဆံးစၢ်တၢ်လီၤ. ဒီးအဒီပုၢ်ဝဲၢ်အတၢ်အိၣ်လီၤတဲာ်န့ၣ်ကဟဲက့ၤဆူပှၤအံၣ်စရ့လးဖိအအိၣ်လီၤ."}
+{"ref": "Micah 5:3", "kind": "meaning", "severity": "medium", "note": "'shepherd' becomes 'burn'; 'dwell securely / great to the ends of the earth' become 'gather'", "fix": "ဒီးကဆၢထၢၣ်ဒီးကွၢ်တၢ်လၢယွၤအစိအကမီၤ, ဒီးလၢယွၤအကစၢ်အမံၤအကဟုကညီၢ်, ဒီးအဝဲသ့ၣ်ကအိၣ်ကဆိးဝဲလီၤ. အဂ့ၢ်ဒ်အံၤ, ခဲကနံၣ်အံၤအဝဲဒၣ်ကဒိၣ်ဝဲပၢၢ်လၢဟီၣ်ခိၣ်အကတၢၢ်တဖၣ်လီၤ."}
+{"ref": "Micah 5:4", "kind": "name", "severity": "high", "note": "Assyria becomes Israel; shepherds become killers; eight rulers become seven", "fix": "ဒီးအဝဲဒၣ်ကမ့ၢ်ပတၢ်ဃူတၢ်ဖိးလီၤ. တုၤပှၤအၤရှူၢ်ဖိဟဲနုာ်လၢပကီၢ်ပူၤ, ဒီးယီၢ်လီၤပနူၢ်တဖၣ်ဒီး, ပကဒုးဂဲၤဆၢထၢၣ်ထီဒါအီၤလၢပှၤကွၢ်သိနွံဂၤ, ဒီးပှၤဒိးဖှူအသးဃိးဂၤလီၤ."}
+{"ref": "Micah 5:5", "kind": "name", "severity": "high", "note": "Assyria becomes Israel twice; Nimrod garbled; 'deliver' becomes 'set up'", "fix": "ဒီးအဝဲသ့ၣ်န့ၣ်ကမၤသယုၢ်ကီၢ်အၤရှူၢ်လၢနး, ဒီးကီၢ်နံးမရိးလၢအတၢ်လဲၤနုာ်တဖၣ်အပူၤလီၤ. တုၤအဟဲနုာ်လၢပကီၢ်ပူၤ, ဒီးယီၢ်လီၤပကီၢ်အဃၢၤဒီး, တၢ်ကမၤပူၤမၤဖျဲးတၢ်ဒီးပှၤအၤရှူၢ်ဖိန့ၣ်လီၤ."}
+{"ref": "Micah 5:6", "kind": "meaning", "severity": "medium", "note": "dew becomes darkness; showers on the grass become water", "fix": "ဒီးယၤကိာ်အတၢ်အိၣ်လီၤတဲာ်န့ၣ်ကအိၣ်ဝဲလၢပှၤဂီၢ်မုၢ်အါကလုာ်အကျါ, ဒ်ပစီၤထံလၢယွၤအအိၣ်အသိး, ဒ်တၢ်သဖှံၣ်လီၤလၢနီၣ်ဧိၤမံၤဧိၤအဖီခိၣ်အသိးလၢအတအိၣ်ခိးဘၣ်ပှၤကညီဘၣ်, ဒီးတဆူလၢ်ဟူဘၣ်ပှၤကညီဖိဘၣ်."}
+{"ref": "Micah 5:7", "kind": "meaning", "severity": "medium", "note": "lion becomes Syria; beasts of the forest become water; sheep become ox", "fix": "ဒီးယၤကိာ်အတၢ်အိၣ်လီၤတဲာ်ကအိၣ်လၢပှၤကလုာ်တဖၣ်အကျါ, လၢပှၤအါကလုာ်အကျါဒ်ခ့ယုၢ်လၢဆၣ်ဖိကီၢ်ဖိလၢပှၢ်လၢ်ကျါအသိး, ဒ်ခ့ယုၢ်ဖိလၢသိဒီးမဲာ်တဲးလဲးအကျါအသိးလီၤ. အဝဲဒၣ်မ့ၢ်လဲၤခီဂာ်တၢ်ဒီး, ယီၢ်လီၤတၢ်, ဒီးအ့ၣ်ဖှီကွံာ်တၢ်, ဒီးတၢ်မၤပူၤဖျဲးတၢ်တအိၣ်ဘၣ်."}
+{"ref": "Micah 5:8", "kind": "meaning", "severity": "low", "note": "'lift your hand against' becomes 'against your hand'", "fix": "နစုကအိၣ်ထီၣ်ထီလၢနဒုၣ်နဒါအဖီခိၣ်, ဒီးနဒုၣ်နဒါခဲလၢာ်ကဘၣ်တၢ်ဒီၣ်တဲာ်ကွံာ်အီၤလီၤ."}
+{"ref": "Micah 5:9", "kind": "meaning", "severity": "medium", "note": "horses and chariots both become hills", "fix": "ဒီးယွၤစံးဝဲဒၣ်, တၢ်ကမၤအသးလၢမုၢ်တနံၤန့ၣ်လၢယကဒီၣ်တဲာ်ကွံာ်နကသ့ၣ်တဖၣ်လၢနကျါ, ဒီးယကမၤဟးဂီၤကွံာ်နလ့ၣ်ကဟ့ၣ်,"}
+{"ref": "Micah 5:10", "kind": "meaning", "severity": "medium", "note": "cities become kings; strongholds become land's heads", "fix": "ဒီးယကမၤလူၤနကီၢ်အဝ့ၢ်တဖၣ်, ဒီးမၤလီၤပှီၢ်ကွံာ်နတိာ်ဧိၤတာ်ဧိၤခဲလၢာ်လီၤ."}
+{"ref": "Micah 5:11", "kind": "meaning", "severity": "medium", "note": "sorcerers and diviners become killers", "fix": "ဒီးယကဒီၣ်တဲာ်ကွံာ်တၢ်မၤကဒါပမဲာ်လၢနစုပူၤ, ဒီးနတအိၣ်လၢၤဘၣ်ဒီးပှၤမဲာ်ထံၣ်ဝံဘၣ်."}
+{"ref": "Micah 5:12", "kind": "meaning", "severity": "medium", "note": "idols and pillars become 'righteousness'; 'bow down' becomes 'turn'", "fix": "ဒီးယကဒီၣ်တဲာ်ကွံာ်နတၢ်ဂီၤစိးပျၤအသး, ဒီးနတၢ်ဂီၤထူၣ်ကလာ်လၢနကျါ, ဒီးနတဘူၣ်တဘါလၢၤဘၣ်နစုအတၢ်မၤဘၣ်."}
+{"ref": "Micah 5:13", "kind": "meaning", "severity": "low", "note": "'song' becomes 'protection' (EN's 'song' is the Asherah poles in Hebrew; fix follows Mason)", "fix": "ဒီးယကမၤကၢ်လီၤကွံာ်နတၢ်ဂီၤအရှ့ရၤတဖၣ်လၢနကျါ, ဒီးမၤဟးဂီၤကွံာ်နဝ့ၢ်တဖၣ်လီၤ."}
+{"ref": "Micah 5:14", "kind": "meaning", "severity": "medium", "note": "wrath and fury become fear; vengeance becomes distress", "fix": "ဒီးယကမၤဆၢတၢ်အၢလၢသးထီၣ်ဒီးသးကဲၤထီၣ်, လၢပှၤကလုာ်တဖၣ်လၢအတစူၢ်ဘၣ်ဝဲဘၣ်အလိၤလီၤ."}
+{"done": "Micah 5", "verses": 14, "flagged": 14}
+{"ref": "Micah 6:1", "kind": "meaning", "severity": "medium", "note": "'hear' becomes distress; 'plead your case' becomes 'show'", "fix": "ကနၣ်လၢ်တၢ်လၢယွၤစံးဝဲန့ၣ်တက့ၢ်. ဂဲၤဆၢထၢၣ်လိာ်ကွီၢ်လၢကစၢၢ်ကလိအမဲာ်ညါ, ဒီးဒုးနၢ်ဟူတၢ်စိခိၣ်လၢနကလုၢ်တက့ၢ်."}
+{"ref": "Micah 6:2", "kind": "meaning", "severity": "medium", "note": "the LORD's case becomes 'protection'; 'with his people' becomes 'with his king'", "fix": "ကစၢၢ်ကလိသ့ၣ်ဧၢ, ဒီးလၢၢ်ဧိၤလ့ဧိၤဟီၣ်ခိၣ်အခီၣ်ထံးသ့ၣ်ဧၢ, ကနၣ်ယွၤအလိာ်ကွီၢ်တက့ၢ်. အဂ့ၢ်ဒ်အံၤ, ယွၤအိၣ်ဝဲဒီးတၢ်လိာ်ကွီၢ်ဒီးအပှၤဂီၢ်မုၢ်, ဒီးကလိာ်ကွီၢ်ဒီးအံၣ်စရ့လးလီၤ."}
+{"ref": "Micah 6:3", "kind": "meaning", "severity": "low", "note": "'how have I wearied you' blurred", "fix": "ယပှၤဂီၢ်မုၢ်သ့ၣ်ဧၢ, ယမၤနၤလၢမနုၤတမံၤလဲၣ်. ယမၤဘှံးနသးလၢမနုၤတမံၤလဲၣ်. အုၣ်နသးထီဒါယၤတက့ၢ်."}
+{"ref": "Micah 6:4", "kind": "name", "severity": "high", "note": "land of Egypt becomes Israel; Miriam becomes a man; house of slavery becomes distress", "fix": "မ့ၢ်မးယဒုးဟးထီၣ်ကွံာ်နၤလၢကီၢ်အဲၤကူပတူးအပူၤ, ဒီးပှ့ၤက့ၤနၤလၢကုၢ်ဖိအဟံၣ်ပူၤ, ဒီးယမၢလီၤစီၤမိၤရှ့, ဒီးစီၤအၤဟရိၣ်, ဒီးနီၢ်မံးရယၣ်လၢနမဲာ်ညါလီၤ."}
+{"ref": "Micah 6:5", "kind": "name", "severity": "medium", "note": "Moab, Balak, Balaam, Beor garbled; 'remember' becomes 'look'", "fix": "ယပှၤဂီၢ်မုၢ်ဧၢ, သ့ၣ်နီၣ်ထီၣ်က့ၤလၢ်တၢ်လၢမိၤအးအစီၤပၤဘၤလးကူၣ်ဝဲ, ဒီးတၢ်လၢစီၤဘဧိၢ်အဖိခွါစီၤဘံးလၣ်စံးဆၢအီၤ, သ့ၣ်နီၣ်ထီၣ်က့ၤတၢ်မၤအသးလၢၡံးတံၣ်ပၢၢ်လၢကံးလကၤလး, ဒ်သိးသုကသ့ၣ်ညါယွၤအတၢ်တီတၢ်လိၤန့ၣ်တက့ၢ်."}
+{"ref": "Micah 6:6", "kind": "meaning", "severity": "low", "note": "calves a year old become 'ox one year ten'; 'bow' becomes 'clean'", "fix": "ယကဟဲဆူယွၤအမဲာ်ညါအိၣ်ဒီးမနုၤတမံၤလဲၣ်. ယကဆုးလီၤယခိၣ်လၢကစၢ်အထီကတၢၢ်အမဲာ်ညါအိၣ်ဒီးမနုၤတမံၤလဲၣ်. ယကဟဲဆူအအိၣ်ဒီးတၢ်လုၢ်မ့ၣ်အူဒီးဂီၤဖံးတနံၣ်ဖိတဖၣ်စ့ၢ်ကီးဧါ."}
+{"ref": "Micah 6:7", "kind": "meaning", "severity": "high", "note": "rams and oil become ox; 'fruit of my body' becomes 'my Israel'", "fix": "ဘၣ်ယွၤအသးလၢသိဖါအကထိတဖၣ်, သိဧိၤချါဧိၤအကျိအကလးတဖၣ်ဧါ. ယကဟ့ၣ်လီၤယဖိဝဲၢ်ကိလၢယတၢ်ဒဲးဘးအဃိ, ယနီၢ်ခိအတၤသၣ်လၢယသးအတၢ်ဒဲးဘးအဃိဧါ."}
+{"ref": "Micah 6:8", "kind": "meaning", "severity": "medium", "note": "'nothing but' becomes 'not'; steadfast love becomes righteousness; 'humbly' becomes 'straight'", "fix": "ပှၤကညီဧၢ, အဝဲဒၣ်ဒုးနဲၣ်တ့ၢ်နတၢ်လၢအဂ့ၤလီၤ. ဒီးမ့တမ့ၢ်ဘၣ်အမၢနမၤတၢ်တီတၢ်လိၤ, ဒီးအဲၣ်ဒိးတၢ်သးကညီၤ, ဒီးလဲၤတၢ်ဒိးနကစၢ်လၢနသးစူၤန့ၣ်ဘၣ်ဒီး, မ့ၢ်အမၢနၤလၢမနုၤလဲၣ်."}
+{"ref": "Micah 6:9", "kind": "meaning", "severity": "medium", "note": "'fears the name' becomes 'rejoices in the voice'", "fix": "ယွၤအကလုၢ်န့ၣ်ကိးထီၣ်ဆူဝ့ၢ်, ဒီးပှၤလၢအကူၣ်တၢ်သ့န့ၣ်ကကွၢ်မဲာ်နမံၤလီၤ. ကနၣ်နီၣ်တီၢ်, ဒီးပှၤလၢအပာ်အီၤတက့ၢ်."}
+{"ref": "Micah 6:10", "kind": "meaning", "severity": "low", "note": "bag becomes mouth", "fix": "တၢ်အၢအပာ်ဖှိၣ်တၢ်တဖၣ်, ဒီးနီၣ်ဃီၣ်တၢ်ဆံးကဲၣ်ဆိးလၢအဘၣ်ဆိၣ်အၢန့ၣ်အိၣ်ဒံးဝဲလၢပှၤအအၢအဟံၣ်ပူၤဧါ."}
+{"ref": "Micah 6:11", "kind": "meaning", "severity": "medium", "note": "dishonest scales and false weights become distress", "fix": "ယမ့ၢ်အိၣ်ဒီးစီၤပီၢ်တတီဘၣ်, ဒီးစီၤပီၢ်သၣ်လီတၢ်အထၢၣ်န့ၣ်ဒီး, ယကစီဆှံဧါ."}
+{"ref": "Micah 6:12", "kind": "meaning", "severity": "low", "note": "wealth becomes hand; tongue becomes mouth", "fix": "အဂ့ၢ်ဒ်အံၤ, အပှၤထူးပှၤတီၤတဖၣ်န့ၣ်ပှဲၤဝဲဒီးတၢ်မၤန့ၢ်ဆူၣ်, ဒီးအပှၤဝ့ၢ်ဖိတဖၣ်န့ၣ်ကတိၤတၢ်ကဘျံးကဘျၣ်, ဒီးအပျ့ၤလီတၢ်လၢအကိာ်ပူၤလီၤ."}
+{"ref": "Micah 6:13", "kind": "meaning", "severity": "low", "note": "'for your sins' becomes 'for your heart'", "fix": "မ့ၢ်မးယကကျီကွံာ်နၤဒီးနဘျါတသ့ဘၣ်, ယကမၤသယုၢ်နၤလၢနတၢ်ဒဲးဘးအဃိလီၤ."}
+{"ref": "Micah 6:14", "kind": "meaning", "severity": "medium", "note": "'not satisfied' becomes 'not glad'; hunger becomes distress; 'anxious' becomes 'rejoice'", "fix": "နကအီၣ်တၢ်, ဒီးတဘျဲးအီၣ်ဘၣ်. အဂ့ၢ်ဒ်အံၤ, နကအိၣ်တမုာ်ဘၣ်လၢနသအိပူၤလီၤ. ဒီးနကဟးဘၣ်ဆၣ်ဒီး, နတမၤပူၤမၤဖျဲးဘၣ်တၢ်ဘၣ်, ဒီးတၢ်လၢနမၤပူၤမၤဖျဲးန့ၣ်ယကဟ့ၣ်လီၤကွံာ်လၢနးလီၤ."}
+{"ref": "Micah 6:15", "kind": "meaning", "severity": "low", "note": "'not reap' and 'not anoint' blurred", "fix": "နကဖှံတၢ်ဘၣ်ဆၣ်ဒီး, နတကူးဘၣ်တၢ်ဘၣ်. နကယီၢ်သ့ၣ်စၤယံးအသၣ်ဘၣ်ဆၣ်ဒီး, နတဖှူဘၣ်နသးလၢသိဘၣ်, ဒီးစပံးထံအသီကအိၣ်ဘၣ်ဆၣ်ဒီး, နတအီဘၣ်စပံးထံဘၣ်."}
+{"ref": "Micah 6:16", "kind": "name", "severity": "high", "note": "Omri becomes a Samaria person; Ahab becomes Aaron; destruction becomes great offering", "fix": "ဒီးသုတိၢ်န့ၢ်ဧိၢ်ရံၤအလုၢ်အလၢ်, စီၤအၤဃာ်အပှၤဟံၣ်ဖိအတၢ်မၤခဲလၢာ်, ဒီးသုလဲၤတၢ်လၢအကူၣ်တၢ်အပူၤ, ဒ်သိးယကမၤသယုၢ်သု, ဒီးအပှၤအိၣ်ဝဲဆိးဝဲတဖၣ်လၢတၢ်ဒုၣ်ဒွဲၣ်အလီၢ်လီၤ. ဒီးသုကဘၣ်ယပှၤဂီၢ်မုၢ်အတၢ်ဒုၣ်ဒွဲၣ်လီၤ."}
+{"done": "Micah 6", "verses": 16, "flagged": 16}
+{"ref": "Micah 7:1", "kind": "meaning", "severity": "medium", "note": "'Alas for me' becomes 'O LORD'; summer fruit gatherers become ox; first fruits become branches", "fix": "ယဘၣ်အဖှီၣ်လီၤ. အဂ့ၢ်ဒ်အံၤ, ယမၤသးဒ်ပှၤတဂၤလၢအအိၣ်ဝဲဖဲပှၤထၢဖှိၣ်တ့ၢ်တၢ်ကိၢ်အကတီၢ်အတၤသၣ်, ဒီးထၢထီၣ်စပံးသၣ်လၢအအိၣ်ပြံပြါအသိးန့ၣ်လီၤ. တၤသၣ်တကူၤလၢအီၣ်တၢ်အဂီၢ်တအိၣ်ဘၣ်. ချၢၣ်ဒၢသၣ်အမံဆိလၢယသးဆၢန့ၢ်ဘၣ်န့ၣ်တအိၣ်ဘၣ်."}
+{"ref": "Micah 7:2", "kind": "meaning", "severity": "medium", "note": "'perished' becomes 'withered'; 'traps his brother' becomes 'kills his father'", "fix": "ပှၤအဂ့ၤအဝါဟါမၢ်လၢထံဧိၤကီၢ်ဧိၤအပူၤ, ဒီးပှၤအတီအလိၤတအိၣ်ဘၣ်လၢပှၤကညီအကျါဘၣ်, အိၣ်ခိးခူသူၣ်လၢတၢ်သွံၣ်အဂီၢ်ခဲလၢာ်, လူၤဟုးပှာ်တဂၤလၢတဂၤဒၣ်အဖီခိၣ်စုာ်စုာ်လီၤ."}
+{"ref": "Micah 7:3", "kind": "meaning", "severity": "high", "note": "the judge 'speaks falsehood' becomes 'speaks righteousness'; desires of deceit become righteousness (EN's 'hands out to do good' misreads the Hebrew 'do evil well'; fix follows Mason)", "fix": "ဒ်သိးအကမၤတၢ်အၢလၢစုခံခီလၢာ်သပှၢ်တၢၢ်ဒီး, ပဒိၣ်ဖးဒိၣ်ဒီးပှၤစံၣ်ညီၣ်ကွီၢ်ဃ့အခိၣ်ဖး, ဒီးပှၤအဒိၣ်အထးခိၣ်ထီၣ်ဖျဲးတၢ်လၢအဆၢန့ၢ်ဘၣ်လီၤ. အုၣ်လီၤတပူၤဃီဒ်သိးအကမၤတၢ်အၢလီၤ."}
+{"ref": "Micah 7:4", "kind": "meaning", "severity": "medium", "note": "briar/gourd becomes ox; 'ruin is at hand' becomes 'distress rests'", "fix": "အဂ့ၤကတၢၢ်မၤသးဒ်တၤဆှုၣ်အသိးန့ၣ်, အတီအလိၤကတၢၢ်အၢန့ၢ်ကရၢတၤဆှုၣ်တက့ၢ်လီၤ. နပှၤပၢၤတၢ်ဖိအမုၢ်တနံၤန့ၣ်ဒီးတၢ်အိၣ်သကိးနၤဟဲဝဲလီၤ. ခဲကနံၣ်အံၤ, ကမ့ၢ်တၢ်သးဒ့ဒီဝဲလီၤ."}
+{"ref": "Micah 7:5", "kind": "meaning", "severity": "high", "note": "negatives lost: 'do not trust a friend / commander' become 'put your heart in'", "fix": "နာ်နတံၤနသကိးတဂ့ၤ, သန့ၤနသးလၢနဂီၤမိၣ်တဂ့ၤ, ပၢၤနထးခိၣ်အကျဲစၢၤလၢနမါလၢအမံဝဲလၢနသးနါပှၢ်အပူၤအမဲာ်ညါတက့ၢ်."}
+{"ref": "Micah 7:6", "kind": "loop", "severity": "high", "note": "invented 'God says'; 'son dishonors father' repeated; daughter, mother and bride become son and father", "fix": "အဂ့ၢ်ဒ်အံၤ, ဖိခွါမၤတရီတပါအပၢ်, ဖိမုၣ်ထီဒါအမိၢ်, ဒဲၣ်ထီဒါအမံၤပှၢ်ပိာ်မုၣ်, ပှၤကညီအဒုၣ်အဒါမ့ၢ်အပှၤဟံၣ်ဖိဒၣ်ဝဲလီၤ."}
+{"ref": "Micah 7:7", "kind": "meaning", "severity": "low", "note": "'will hear me' becomes 'will know me'; 'wait' lost", "fix": "မ့မ့ၢ်ယဲဒၣ်အံၤယကကွၢ်လၢ်ယွၤအကျဲ, ယကမုၢ်လၢ်တၢ်လၢတၢ်အုၣ်က့ၤခီၣ်က့ၤယၤအကစၢ်လီၤ. ယကစၢ်န့ၣ်ကဒိကနၣ်ယကလုၢ်လီၤ."}
+{"ref": "Micah 7:8", "kind": "meaning", "severity": "high", "note": "'fallen' becomes 'rest'; 'I will rise' becomes 'I will come down'; 'a light for me' becomes 'protection'", "fix": "ယဒုၣ်ယဒါဧၢ, သးခုလၢယဖီခိၣ်တဂ့ၤ. ယမ့ၢ်လီၤဃံာ်နာ်သက့ဒီး, ယကဂဲၤဆၢထၢၣ်က့ၤလီၤ. ယမ့ၢ်ဆ့ၣ်နီၤလၢတၢ်ခံးကျါနာ်သက့ဒီး, ယွၤမ့ၢ်ယတၢ်ကပီၤလီၤ."}
+{"ref": "Micah 7:9", "kind": "meaning", "severity": "medium", "note": "'until he contends for me' lost; 'into the light' becomes 'into the dust'", "fix": "မ့ၢ်ယမၤကမၣ်ဘၣ်ယွၤဒီး, ယကဒိးဘၣ်အသးဒိၣ်တုၤအလိာ်န့ၣ်ယကွီၢ်, ဒီးမၤန့ၢ်ယတၢ်စံၣ်ညီၣ်လီၤ. ကဒုးဟဲထီၣ်ယၤဆူတၢ်ကပီၤအကျါလီၤ. ယကထံၣ်ဘၣ်အတၢ်တီတၢ်လိၤလီၤ."}
+{"ref": "Micah 7:10", "kind": "meaning", "severity": "medium", "note": "'put to shame' becomes 'distressed'; mud of the streets becomes branches (EN drops 'Where is' from 'Where is the LORD your God'; fix follows Mason)", "fix": "ဒီးယဒုၣ်ယဒါမုၣ်ကထံၣ်ဝဲ, ဒီးတၢ်မဲာ်ဆှးကကျၢၢ်ဘၢအီၤ, ပှၤလၢအစံးလၢယၤ, နကစၢ်အိၣ်ဖဲလဲၣ်တဂၤန့ၣ်လီၤ. ယမဲာ်ကထံၣ်ဘၣ်အီၤလီၤ. ခဲကနံၣ်အံၤတၢ်ကယီၢ်လီၤအီၤဒ်ကပံာ်လၢကျဲပူၤအသိးန့ၣ်လီၤ."}
+{"ref": "Micah 7:11", "kind": "meaning", "severity": "low", "note": "'rebuild your walls' becomes 'set your place'; decree becomes covenant", "fix": "မုၢ်တနံၤလၢပှၤကမၤထီၣ်က့ၤနခိၣ်ဒူ, တၢ်လၢမုၢ်တနံၤန့ၣ်တၢ်မၤလိာ်န့ၣ်ကလဲၤဆူအယံၤလီၤ."}
+{"ref": "Micah 7:12", "kind": "name", "severity": "high", "note": "Assyria becomes Israel; cities garbled (EN's 'Milo' stands for Egypt/the fortress in Hebrew; fix follows Mason)", "fix": "တၢ်လၢမုၢ်တနံၤန့ၣ်ပှၤကဟဲဆူနအိၣ်လၢအၤရှူၢ်ပၢၢ်လၢအဲၤကူပတူးအဝ့ၢ်ဒီးလၢအဲၤကူပတူးန့ၣ်ပၢၢ်လၢထံမိၢ်ပှၢ်, ဒီးလၢပီၣ်လဲၣ်တပူၤပၢၢ်လၢပီၣ်လဲၣ်တပူၤဒၣ်, ဒီးလၢကစၢၢ်တဖျၢၣ်ပၢၢ်လၢကစၢၢ်တဖျၢၣ်ဒၣ်လီၤ."}
+{"ref": "Micah 7:14", "kind": "meaning", "severity": "medium", "note": "'shepherd with your staff' becomes 'gather with your heart'; inheritance becomes 'protection'; 'days of old' becomes 'today'", "fix": "ကွၢ်နပှၤဂီၢ်မုၢ်လၢနနီၣ်ထိးဘိ, နန့ၢ်ဘၣ်သါအသိတဖုလၢအအိၣ်တဖုဃီလၢပှၢ်လၢ်ကျါလၢကၢ်မ့ၤလးအဒီခိၣ်န့ၣ်တက့ၢ်. မ်အအီၣ်အဆၣ်လၢဘၤၡၣ်, ဒီးလၢကံးလဧးအပူၤဒ်မုၢ်နံၤလၢပျၢၤအသိးန့ၣ်တက့ၢ်."}
+{"ref": "Micah 7:15", "kind": "name", "severity": "high", "note": "land of Egypt becomes Israel; wonders become distress", "fix": "ဒ်မုၢ်နံၤတဖၣ်လၢနဟဲထီၣ်လၢအဲၤကူပတူးအသိးန့ၣ်ယကဒုးနဲၣ်အီၤလၢတၢ်လီၤလးတဖၣ်လီၤ."}
+{"ref": "Micah 7:16", "kind": "meaning", "severity": "low", "note": "shamed becomes distressed; deaf ears become distress", "fix": "ပှၤကလုာ်တဖၣ်န့ၣ်ကထံၣ်ဝဲ, ဒီးအမဲာ်ကဆှးလၢအစိအကမီၤခဲလၢာ်အဃိလီၤ. ကပာ်အစုလၢအထးခိၣ်လိၤ, အနၢ်ကတအၢထီၣ်လီၤ."}
+{"ref": "Micah 7:17", "kind": "meaning", "severity": "medium", "note": "'lick the dust like a serpent' becomes 'empty blood like an ox'; fear becomes 'empty'", "fix": "ကလ့ၣ်ကွၢ်ဟီၣ်ခိၣ်အကမူၣ်ဒ်ဂုၢ်ဧိၤဒးဧိၤအသိး, ကဟးကနိးကစုာ်လၢအလီၢ်အိၣ်ခူသူၣ်အပူၤဒ်ဟီၣ်ခိၣ်အတၢ်စွါအသိးန့ၣ်လီၤ. ကဟဲပျံၤတၢ်ဆူယွၤပကစၢ်အအိၣ်, ကပျံၤတၢ်လၢနဃိလီၤ."}
+{"ref": "Micah 7:18", "kind": "meaning", "severity": "medium", "note": "'passes over transgression' becomes 'brings the great offering'; steadfast love becomes 'protection'", "fix": "ကစၢ်လၢအပျၢ်တၢ်ဒဲးဘး, ဒီးလဲၤကပာ်တၢ်သရူးတၢ်ကမၣ်ဘၣ်ဃးဒီးအတၢ်န့ၢ်သါအိၣ်လီၤတဲာ်, ဒ်နၤအသိးန့ၣ်မ့ၢ်မတၤတဂၤလဲၣ်. တဝံသးဒိၣ်ဘၣ်တထံၣ်ဃီဘၣ်. အဂ့ၢ်ဒ်အံၤ, ဘၣ်ဒၣ်အသးလၢတၢ်ဘျုးတၢ်ဖှိၣ်လီၤ."}
+{"ref": "Micah 7:19", "kind": "meaning", "severity": "high", "note": "'cast all our sins into the sea' becomes 'cast all our Lord into the sea'", "fix": "ကသူၣ်ကညီၤကသးကညီၤက့ၤကဒီးပှၤလီၤ. ကယီၢ်လီၤတံၢ်ပတၢ်သရူးကမၣ်လီၤ. ဒီးနကကွံာ်တ့ၢ်ကွံာ်အတၢ်ဒဲးဘးခဲလၢာ်ဆူပီၣ်လဲၣ်အယိာ်ပူၤလီၤ."}
+{"ref": "Micah 7:20", "kind": "name", "severity": "high", "note": "Abraham becomes Israel; steadfast love becomes righteousness; 'days of old' becomes 'today'", "fix": "နကဟ့ၣ်တၢ်မ့ၢ်တၢ်တီလၢယၤကိာ်, ဒီးတၢ်ဘျုးတၢ်ဖှိၣ်လၢအၤဘြၤဟၣ်လၢနဆိၣ်ဒီးပပၢ်တဖၣ်, လၢမုၢ်နံၤလၢပျၢၤလံၤလံၤ, လၢနကဟ့ၣ်လီၤ."}
+{"done": "Micah 7", "verses": 20, "flagged": 19}
+{"ref": "Nahum 1:1", "kind": "missing", "severity": "high", "note": "'a prophecy against Nineveh' lost; Nahum and Elkoshite garbled", "fix": "တၢ်အကလုၢ်လီၤလၢနံၤနဝ့အဂ့ၢ်. လံာ်ပှၤအ့လကိၤၡးဖိစီၤနၤဃူၣ်အထံၣ်တၢ်လၢညါခီ."}
+{"ref": "Nahum 1:2", "kind": "meaning", "severity": "medium", "note": "'jealous and avenging' becomes 'glad and distressing' (EN's 'guards those who oppose him' misreads 'keeps wrath for his enemies'; fix follows Mason)", "fix": "ယွၤအသးဆူၣ်, ဒီးမ့ၢ်ကစၢ်လၢအမၤဆၢတၢ်အၢလီၤ. ယွၤမၤဆၢတၢ်အၢ, ဒီးမ့ၢ်တၢ်သးထီၣ်အကစၢ်လီၤ. ယွၤမၤဆၢတၢ်အၢလၢအဒုၣ်အဒါ, ပာ်အသးထီၣ်လၢအဒုၣ်အဒါအလိၤလီၤ."}
+{"ref": "Nahum 1:3", "kind": "meaning", "severity": "high", "note": "'slow to anger' becomes 'angry'; power becomes holiness; storm and dust cloud become ship", "fix": "ယွၤသးထီၣ်ကီ, ဒီးအစိအကမီၤဒိၣ်, ဒီးတပာ်အီၤလၢအတၢ်ဒဲးဘးတအိၣ်ဘၣ်န့ၣ်ဘၣ်. ယွၤအကျဲအိၣ်ဝဲလၢကလံၤသဝံးအပူၤ, ဒီးလၢကလံၤမုၢ်တွၤအပူၤ, ဒီးတၢ်အၢၣ်တဖၣ်န့ၣ်မ့ၢ်တၢ်အကမူၣ်လၢအခီၣ်ထံးလီၤ."}
+{"ref": "Nahum 1:4", "kind": "meaning", "severity": "medium", "note": "rivers become fire; blossoms of Lebanon become blood", "fix": "သိၣ်ဃီၣ်ပီၣ်လဲၣ်, ဒီးဒုးလီၤသံးကွံာ်အီၤ, ဒီးဒုးလီၤသံးကွံာ်ထံမိၢ်ပှၢ်ခဲလၢာ်, ဘၤၡၣ်ဒီးကၢ်မ့ၤလးအလၣ်လီၤဘဲ, လဘၤနိၣ်အဖီလီၤညွံး,"}
+{"ref": "Nahum 1:5", "kind": "meaning", "severity": "medium", "note": "'the earth quakes' becomes 'heaven turns'; mountains and hills both hills", "fix": "ကစၢၢ်ကလိဟူးဝးလၢအဃိ, ဒီးတၢ်စိခိၣ်ပှံၢ်ထီၣ်ကွံာ်, ဒီးဟီၣ်ခိၣ်ကဆှဲးကဆှိးလၢအမဲာ်ညါ, ဟီၣ်ခိၣ်ဒီးကယဲၢ်ပှၤလၢအအိၣ်အဆိးဝဲလၢအချၢခဲလၢာ်လီၤ."}
+{"ref": "Nahum 1:6", "kind": "meaning", "severity": "medium", "note": "'who can stand before his anger' becomes 'who sets up his anger'; rocks 'shattered' becomes 'sit'", "fix": "မ့ၢ်မတၤဆၢထၢၣ်လၢအသးထီၣ်အမဲာ်ညါသ့တဂၤလဲၣ်. ဒီးမ့ၢ်မတၤအိၣ်လၢအသးကဲၤထီၣ်အပူၤကဲတဂၤလဲၣ်. အသးကဲၤထီၣ်လူလီၤအသးဒ်မ့ၣ်အူအသိးန့ၣ်, ဒီးလၢၢ်ဧိၤလ့ဧိၤကၢ်လီၤကလဲအီၤလီၤ."}
+{"ref": "Nahum 1:7", "kind": "meaning", "severity": "medium", "note": "'take refuge in him / trust in him' becomes 'command him'", "fix": "ယွၤန့ၣ်ဂ့ၤဝဲလီၤ. မ့ၢ်တိာ်ဧိၤတာ်ဧိၤလၢတၢ်ကိၢ်တၢ်ဂီၤအမုၢ်တနံၤလီၤ. ဒီးသ့ၣ်ညါပှၤလၢအသန့ၤအသးလၢအီၤလီၤ."}
+{"ref": "Nahum 1:8", "kind": "meaning", "severity": "low", "note": "'into darkness' becomes 'today'", "fix": "မ့မ့ၢ်လၢတၢ်လုၣ်ဘၢတၢ်အတၢ်လုာ်န့ၣ်, ကမၤလၢာ်ကွံာ်အလီၢ်, ဒီးတၢ်ခံးကလူၤအဒုၣ်အဒါလီၤ."}
+{"ref": "Nahum 1:9", "kind": "meaning", "severity": "low", "note": "'twice' becomes 'two persons'", "fix": "သုကူၣ်တၢ်ထီဒါယွၤလၢမနုၤတမံၤလဲၣ်. ကမၤတၢ်လၢာ်စီဖ့ကလ့ၤလီၤ. တၢ်နးတၢ်ဖှီၣ်တဂဲၤဆၢထၢၣ်ခံစုတစုဘၣ်."}
+{"ref": "Nahum 1:10", "kind": "loop", "severity": "medium", "note": "clause repeated; tangled thorns and dry stubble lost", "fix": "မ့ၢ်ထ့လိာ်အသး, ဒ်တၤဆှုၣ်အသိး, ဒီးမ့ၢ်အီတၢ်ဒ်ပှၤအီမူၤအသးအသိးဘၣ်ဆၣ်ဒီး, မ့ၣ်အူကအီၣ်ကွံာ်အီၤဒ်လီၢ်အကမူၣ်ဃ့စှိးမဃဲးအသိးန့ၣ်လီၤ."}
+{"ref": "Nahum 1:11", "kind": "meaning", "severity": "medium", "note": "'plot against the Lord' becomes 'protection of the LORD'", "fix": "ဟဲထီၣ်ဝဲလၢနပူၤ, ပှၤကူၣ်တၢ်အၢထီဒါယွၤ, ပှၤကူၣ်လိာ်အသးလၢတၢ်အၢလီၤ."}
+{"ref": "Nahum 1:14", "kind": "meaning", "severity": "medium", "note": "seed becomes son; idols become branches; grave becomes heart; invented 'the LORD says'", "fix": "ဒီးယွၤမၤလိာ်တၢ်ဘၣ်ဃးဒီးနၤ, လၢတၢ်တဖှံလၢၤဘၣ်နမံၤဘၣ်. လၢနကစၢ်တဖၣ်အဟံၣ်ပူၤန့ၣ်ယကဒီၣ်တဲာ်ကွံာ်တၢ်ဂီၤစိးပျၤအသး, ဒီးတၢ်ဂီၤသိအသးလီၤ. ယကမၤနတၢ်သွၣ်ခိၣ်ပူၤလီၤ. အဂ့ၢ်ဒ်အံၤ, နမ့ၢ်တၢ်သးဘၣ်အၢလီၤ."}
+{"done": "Nahum 1", "verses": 14, "flagged": 12}
+{"ref": "Nahum 2:1", "kind": "meaning", "severity": "high", "note": "messengers become locusts; peace becomes 'protection'; 'never again will the wicked pass through you' becomes 'the LORD will not come'", "fix": "ကွၢ်ကွၢ်, ပှၤအခီၣ်လၢအစံၣ်တဲၤတဲလီၤတၢ်သးခုအကစီၣ်, လၢအစံၣ်တဲၤတဲလီၤတၢ်ဃူတၢ်ဖိးန့ၣ်အိၣ်ဝဲလၢကစၢၢ်ကလိလီၤ. ယူဒၤဧၢ, တိၢ်န့ၢ်နတၢ်မၤဘူၣ်အနံၤတဖၣ်, မၤဘူၣ်တၢ်လၢနဆိၣ်လၢနကမၤဘူၣ်တက့ၢ်. အဂ့ၢ်ဒ်အံၤ, ပှၤအၢတခီဂာ်လၢၤဘၣ်နၤဘၣ်. ဘၣ်တၢ်ဒီၣ်တဲာ်ကွံာ်လၢာ်လ့ၤတက့ၤလီၤ."}
+{"ref": "Nahum 2:2", "kind": "loop", "severity": "medium", "note": "'set his branches' repeated; the shatterer and the guarded rampart lost", "fix": "ပှၤမၤပြံမၤပြါတၢ်တဂၤန့ၣ်ဟဲထီၣ်ဝဲဆူနမဲာ်ညါလီၤ. ပၢၤတိာ်ဧိၤတာ်ဧိၤ, ကွၢ်ကျဲဧိၤကပူၤဧိၤ, ပာ်ဆူၣ်ထီၣ်နယီၢ်ဒ့, ဒုးဆူၣ်ထီၣ်နသးလၢတၢ်အစိအကမီၤတုၤအလၢာ်တက့ၢ်."}
+{"ref": "Nahum 2:3", "kind": "meaning", "severity": "medium", "note": "'scattered, driven away' becomes 'killed'; branches 'kill him'", "fix": "အဂ့ၢ်ဒ်အံၤ, ပှၤမၤအိၣ်ကလီတၢ်ဖိမၤအိၣ်ကလီအီၤ, ဒီးမၤဟးဂီၤအဒ့အဖီဘၣ်ဆၣ်, ဒီးယွၤကဒုးအိၣ်ထီၣ်က့ၤယၤကိာ်အကဟုကညီၢ်ဒ်အံၣ်စရ့လးအကဟုကညီၢ်အသိးန့ၣ်လီၤ."}
+{"ref": "Nahum 2:4", "kind": "loop", "severity": "high", "note": "each clause doubled; shields become hills; warriors become kings", "fix": "အပှၤအဆူၣ်အကတီၤန့ၣ်ဂီၤဝဲ, ပှၤသုးဖိကူသိးဝဲလၢတၢ်ဂီၤဆှုၣ်ကလာ်လီၤ. လၢကတဲာ်ကတီၤတၢ်အမုၢ်တနံၤန့ၣ်အလ့ၣ်ကဟၣ်အိၣ်ဝဲဒီးထါဂဲာ်သီကပြုၢ်ကပြီၤ, ဘီသ့ၣ်ဆှိယၤထီၣ်အသးလီၤ."}
+{"ref": "Nahum 2:5", "kind": "meaning", "severity": "medium", "note": "chariots/horsemen become distress; torches become fire", "fix": "လ့ၣ်ကဟၣ်တဖၣ်ဃ့ၢ်သဖှိဝဲလၢခိ, လဲၤဝဲချ့ချ့ကလဲာ်လၢကျဲဖးလဲၢ်အပူၤလီၤ. ဖျါဝဲမၤသးဒ်ဆှီဧိၤဝၣ်ဧိၤအသိးန့ၣ်, ဃ့ၢ်ဝဲဒ်လီဝၢ်ဒံးအသိးန့ၣ်လီၤ."}
+{"ref": "Nahum 2:6", "kind": "loop", "severity": "high", "note": "'set up his branches' repeated over a dozen times", "fix": "အဝဲဒၣ်သ့ၣ်နီၣ်ထီၣ်က့ၤအပဒိၣ်ဖးဒိၣ်တဖၣ်လီၤ. အဝဲသ့ၣ်အခီၣ်ဘၣ်တိၢ်လၢအလဲၤဖိးဖိးအဖၢမုၢ်, လဲၤဝဲချ့ချ့ဆူဝ့ၢ်ခိၣ်ဒူ, ဒီးကတဲာ်ကတီၤတိာ်ဧိၤတာ်ဧိၤလီၤ."}
+{"ref": "Nahum 2:7", "kind": "meaning", "severity": "low", "note": "gates of the rivers become hills", "fix": "ထံမိၢ်ပှၢ်အတြဲၤအိၣ်အိးထီၣ်အသး, ဒီးအနူၢ်အစီၤန့ၣ်ပှံၢ်ကွံာ်ဝဲလီၤ."}
+{"ref": "Nahum 2:8", "kind": "meaning", "severity": "high", "note": "queen becomes king; doves become locusts; mourning becomes joy", "fix": "နံၤနဝ့အိၣ်ဘ့ၣ်ဆ့, ဒီးလဲၤထီၣ်ဝဲ, ဒီးအကုၢ်ပိာ်မုၣ်တဖၣ်မၤသီၣ်ထီၣ်အကလုၢ်ဒ်ထိၣ်လွံၢ်ပှ့ၤအသိးန့ၣ်, ဒီးဒဲလီၤအသးနါပှၢ်လီၤ."}
+{"ref": "Nahum 2:9", "kind": "name", "severity": "medium", "note": "Nineveh garbled; 'no one to guard' becomes 'no one to burn'", "fix": "နံၤနဝ့လၢမုၢ်နံၤတဖၣ်လၢပျၢၤလံၤလံၤမ့ၢ်မၤသးဒ်ထံနိၣ်ပူၤအသိးဘၣ်ဆၣ်ဒီး, ဃ့ၢ်ထီၣ်ဝဲလီၤ. အိၣ်ကတီၢ်, အိၣ်ကတီၢ်တက့ၢ်. ဘၣ်ဆၣ်ဒီးပှၤတကွၢ်ကဒါက့ၤဘၣ်လၢအလီၢ်ခံနီတဂၤဘၣ်."}
+{"ref": "Nahum 2:10", "kind": "meaning", "severity": "medium", "note": "silver and gold lost; plunder and treasures garbled", "fix": "ဂုာ်န့ၢ်စ့, ဂုာ်န့ၢ်ထူတက့ၢ်. ဒီးတၢ်အစုလီၢ်အခီၣ်ခိၣ်အကတၢၢ်တအိၣ်ဘၣ်. တၢ်အဃၢၤအဃိၢ်လၢပှၤသးလီဝဲန့ၣ်အိၣ်အါအါကလဲာ်လီၤ."}
+{"ref": "Nahum 2:11", "kind": "meaning", "severity": "medium", "note": "trembling list garbled with joy and gladness; faces become fathers", "fix": "တၢ်အိၣ်ကလီ, ဒီးတၢ်အိၣ်သဘျ့, ဒီးတၢ်အိၣ်သယုၢ်ဝဲလီၤ. ဒီးပှၤကညီအသးပှံၢ်ထီၣ်ဝဲ, ဒီးအခီၣ်လ့ၣ်ခိၣ်ကနိး, ဒီးပှၤအယီၢ်ဒ့ဆိးကဲးခဲလၢာ်, ဒီးကယဲၢ်ပှၤအမဲာ်လီၤဝါဝဲလီၤ."}
+{"ref": "Nahum 2:12", "kind": "meaning", "severity": "medium", "note": "lions and leopards become horns", "fix": "ခ့ယုၢ်မိၢ်အတဝၢ, ခ့ယုၢ်ဖိအီၣ်တၢ်အလီၢ်ဖဲခ့ယုၢ်, ဒီးခ့ယုၢ်မိၢ်, ဒီးခ့ယုၢ်အဖိလဲၤတၢ်, ဒီးတၢ်တမၤပျံၤဘၣ်အီၤန့ၣ်မ့ၢ်အအိၣ်ဖဲလဲၣ်."}
+{"ref": "Nahum 2:13", "kind": "meaning", "severity": "medium", "note": "lion, prey and dens become hills and branches", "fix": "ခ့ယုၢ်အ့ၣ်ဖှီတၢ်လၢအဖိအဂီၢ်, ဒီးမၤသံတၢ်လၢခ့ယုၢ်မိၢ်အဂီၢ်, ဒီးမၤပှဲၤအတဝၢပူၤဒီးတၢ်လၢအအ့ၣ်ဖှီဝဲ, ဒီးအအိၣ်အဆိးအလီၢ်န့ၣ်ဒီးအ့ၣ်ဖှီတၢ်လီၤ."}
+{"ref": "Nahum 2:14", "kind": "meaning", "severity": "medium", "note": "chariots become hills; young lions/sword garbled (EN's 'labor of your hands' is 'voice of your messengers' in Hebrew; fix follows Mason)", "fix": "ကွၢ်ကွၢ်, ယအိၣ်ထီဒါနၤ, တၢ်သုးမုၢ်ဂီၢ်မုၢ်အယွၤစံးဝဲဒၣ်, ယကဆူးထီၣ်ကွံာ်အလ့ၣ်ကဟၣ်လၢမ့ၣ်အူခုၣ်, ဒီးနးကအီၣ်ကွံာ်နခ့ယုၢ်ဖိ, ဒီးယကဒီၣ်တဲာ်ကွံာ်အအ့ၣ်ဖှီတၢ်လၢထံဧိၤကီၢ်ဧိၤအပူၤ, ဒီးပှၤတနၢ်ဟူလၢၤဘၣ်နကလူးအကလုၢ်ဘၣ်လီၤ."}
+{"done": "Nahum 2", "verses": 14, "flagged": 14}

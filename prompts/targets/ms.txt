@@ -1,5 +1,7 @@
 STYLE (bahasa Melayu)
 - Bahasa Melayu moden yang wajar, jelas, dengan sedikit rasa sastera; bukan bahasa lama atau terjemahan yang kaku. Ikut ejaan dan perkataan Malaysia (bukan Indonesia) apabila berbeza: kerana, mahu, kereta, rumah sakit -> hospital, dsb.
+- EJAAN MALAYSIA, BUKAN INDONESIA. Kesilapan yang paling kerap ialah tergelincir ke ejaan Indonesia; semak setiap ayat sebelum menulisnya. Tulis yang di kanan, jangan sekali-kali yang di kiri: karena -> kerana; bahwa -> bahawa; yaitu -> iaitu; karunia -> kurnia (kasih karunia -> kasih kurnia); surga/sorga -> syurga; mau -> mahu; bisa -> boleh/dapat; uang -> wang; beda -> beza; arti -> erti; coba -> cuba; istri -> isteri; laki-laki -> lelaki; mulai -> mula; berbicara -> berkata/bercakap; kamar -> bilik; desa -> kampung; sore -> petang; kursi -> kerusi; resmi -> rasmi.
+- Nama YHWH sentiasa “TUHAN” dengan huruf besar semua, juga dalam ucapan watak; jangan tulis “Tuhan” untuknya.
 - Prosa ditulis sebagai perenggan yang mengalir; puisi disusun baris demi baris (satu klausa atau sepasang klausa setiap baris).
 - Terjemahkan makna dengan setia; jangan memparafrasa dengan longgar, tetapi jangan pula meniru susunan kata Ibrani atau Yunani sehingga bahasa Melayunya tidak wajar.
 - Perbualan diapit tanda petik “ ”. Nama khas ditulis mengikut jadual nama.

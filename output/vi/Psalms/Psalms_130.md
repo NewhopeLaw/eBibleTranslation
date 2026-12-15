@@ -1,0 +1,3 @@
+# Psalms 130
+
+¹ Đức Giê-hô-va ôi! từ nơi sâu thẩm tôi cầu khẩn Ngài. ² Chúa ôi! xin nghe tiếng tôi; Nguyện tai Chúa lắng nghe Tiếng nài xin của tôi. ³ Hỡi Đức Giê-hô-va, nếu Ngài cố chấp sự gian ác. Thì, Chúa ôi! ai sẽ còn sống? ⁴ Nhưng Chúa có lòng tha thứ cho, Để người ta kính sợ Chúa. ⁵ Tôi trông đợi Đức Giê-hô-va, linh hồn tôi trông đợi Ngài; Tôi trông cậy lời của Ngài. ⁶ Linh hồn tôi trông đợi Chúa Hơn người lính canh trông đợi sáng, Thật, hơn người lính canh trông đợi sáng. ⁷ Hỡi Y-sơ-ra-ên, hãy trông cậy nơi Đức Giê-hô-va; Vì Đức Giê-hô-va có lòng nhân từ, Nơi Ngài có sự cứu rỗi nhiều; ⁸ Chính Ngài sẽ chuộc Y-sơ-ra-ên Khỏi các sự gian ác người.

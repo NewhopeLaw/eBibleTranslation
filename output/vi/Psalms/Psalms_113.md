@@ -1,0 +1,3 @@
+# Psalms 113
+
+¹ Ha-lê-lu-gia! Hỡi các tôi tớ Đức Giê-hô-va, hãy ngợi khen, Hãy ngợi khen danh Đức Giê-hô-va. ² Đáng chúc tụng danh Đức Giê-hô-va. Từ bây giờ cho đến đời đời! ³ Từ nơi mặt trời mọc cho đến nơi mặt trời lặn, Khá ngợi khen danh Đức Giê-hô-va! ⁴ Đức Giê-hô-va vượt cao hơn các dân. Sự vinh hiển Ngài cao hơn các từng trời. ⁵ Ai giống như Giê-hô-va Đức Chúa Trời chúng tôi? Ngôi Ngài ở trên cao; ⁶ Ngài hạ mình xuống Đặng xem xét trời và đất. ⁷ Ngài nâng đỡ người khốn cùng lên khỏi bụi tro, Cất kẻ thiếu thốn khỏi đống phân, ⁸ Đặng để người ngồi chung với các quan trưởng, Tức với các quan trưởng của dân sự Ngài. ⁹ Ngài khiến đàn bà son sẻ ở trong nhà, Làm mẹ vui vẻ của những con cái. Ha-lê-lu-gia!

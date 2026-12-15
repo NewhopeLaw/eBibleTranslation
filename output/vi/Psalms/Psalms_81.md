@@ -1,0 +1,8 @@
+# Psalms 81
+
+¹ Cho trưởng nhóm. Theo điệu hoa sen. Của A-sáp. ² Hãy hát reo cho Đức Chúa Trời là sức lực chúng ta; Hãy cất tiếng la vui vẻ cho Đức Chúa Trời của Gia-cốp. ³ Hãy hát xướng và nổi tiếng trống cơm, Đàn cầm êm dịu với đàn sắt. ⁴ Hãy thổi kèn khi trăng non, Lúc trăng rầm, và nhằm các ngày lễ chúng ta. ⁵ Vì ấy là một luật cho Y-sơ-ra-ên, Một lệ do Đức Chúa Trời của Gia-cốp. ⁶ Ngài lập điều ấy làm chứng cớ nơi Giô-sép, Lúc Ngài ra đánh xứ Ê-díp-tô, Là nơi tôi nghe một thứ tiếng tôi chẳng hiểu. ⁷ Ta đã cất gánh nặng khỏi vai người; Tay người được buông khỏi cái giỏ. ⁸ Trong cơn gian truân ngươi kêu cầu, ta bèn giải cứu ngươi, Đáp lại ngươi từ nơi kín đáo của sấm sét, Và cũng thử thách ngươi nơi nước Mê-ri-ba. ⁹ Hỡi dân sự ta, hãy nghe, ta sẽ làm chứng cho ngươi: ù Y-sơ-ra-ên! chớ chi ngươi khứng nghe ta! ¹⁰ Giữa ngươi chẳng nên có thần lạ nào, Ngươi cũng chẳng nên thờ lạy thần kẻ ngoại. ¹¹ Ta là Giê-hô-va, Đức Chúa Trời ngươi, Đấng đã đem ngươi lên khỏi xứ Ê-díp-tô: Hãy hả hoác miệng ngươi ra, thì ta sẽ làm đầy dẫy nó. ¹² Nhưng dân sự ta không khứng nghe tiếng ta, Y-sơ-ra-ên không muốn vâng theo ta. ¹³ Vì vậy, ta buông chúng nó đi theo sự cứng lòng chúng nó, Để chúng nó đi theo mưu kế riêng chúng nó. ¹⁴ Oâi! chớ chi dân ta khứng nghe ta! Chớ chi Y-sơ-ra-ên chịu đi trong đường lối ta! ¹⁵ Thì chẳng bao lâu ta bắt suy phục các thù nghịch chúng nó, Trở tay ta nghịch những cừu địch chúng nó. ¹⁶ Những kẻ ghen ghét Đức Giê-hô-va ắt sẽ suy phục Ngài; Song dân ta sẽ còn đến đời đời. ¹⁷ Ta sẽ lấy màu mỡ ngũ cốc mà nuôi họ. Và làm cho ngươi được no nê bằng mật ong nơi hòn đá.
+
+---
+
+Notes
+- vv. 1: not in the Vietnamese Bible of 1923/1934 (Kinh Thánh); this project's translation

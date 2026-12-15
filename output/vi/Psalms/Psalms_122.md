@@ -1,0 +1,3 @@
+# Psalms 122
+
+¹ Tôi vui mừng khi người ta nói với tôi rằng: Ta hãy đi đến nhà Đức Giê-hô-va. ² Hỡi Giê-ru-sa-lem, chân chúng ta dừng lại Trong các cửa ngươi. ³ Giê-ru-sa-lem là cái thành Được cất vững bền, kết nhau tề-chỉnh. ⁴ Các chi phái của Đức Giê-hô-va lên nơi ấy, Tùy theo thường lệ truyền cho Y-sơ-ra-ên. ⁵ Vì tại đó có lập các ngôi đoán xét, Tức là các ngôi nhà Đa-vít. ⁶ Hãy cầu hòa bình cho Giê-ru-sa-lem; Phàm kẻ nào yêu mến ngươi sẽ được thới thạnh. ⁷ Nguyện sự hòa bình ở trong vách tường ngươi, Sự thới thạnh trong các cung ngươi! ⁸ Vì cớ anh em ta và bậu bạn ta, Ta nói rằng: Nguyện sự hòa bình ở trong ngươi! ⁹ Nhân vì nhà Giê-hô-va, Đức Chúa Trời chúng ta, Ta sẽ cầu phước cho ngươi.

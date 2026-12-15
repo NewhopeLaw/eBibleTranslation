@@ -1,0 +1,12 @@
+- Genesis 24: runs 41-44 ahead, 47-66 ahead; moved 22, mended [40, 41, 45, 46, 47, 67]; own 0.69 -> 1.00
+- Genesis 31: runs 40-43 ahead; moved 3, mended [39, 40, 44]; own 0.93 -> 1.00
+- Exodus 22: runs 3-22 behind, 27-28 behind; moved 20, mended [2, 22, 23, 26, 28, 29]; own 0.37 -> 1.00
+- Deuteronomy 29: runs 6-13 behind; moved 7, mended [5, 13, 14]; own 0.71 -> 1.00
+- 1 Kings 3: runs 19-21 ahead; moved 2, mended [18, 19, 22]; own 0.89 -> 1.00
+- Psalms 22: runs 12-30 ahead; moved 18, mended [11, 12, 31]; own 0.44 -> 1.00
+- Isaiah 8: runs 20-23 behind; moved 3, mended [19, 23]; own 0.83 -> 1.00
+- Jeremiah 16: runs 20-21 behind; moved 1, mended [19, 21]; own 0.90 -> 1.00
+- Ezekiel 42: runs 4-8 ahead; moved 4, mended [3, 4, 9]; own 0.80 -> 1.00
+- Daniel 5: runs 15-29 ahead; moved 14, mended [14, 15, 30]; own 0.57 -> 1.00
+- Daniel 6: runs 8-22 ahead, 25-28 ahead; moved 17, mended [7, 8, 23, 24, 25, 29]; own 0.55 -> 0.90
+- Acts 23: runs 28-34 ahead; moved 6, mended [27, 28, 35]; own 0.80 -> 1.00

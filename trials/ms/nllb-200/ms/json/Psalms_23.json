@@ -1,0 +1,15 @@
+{
+ "book": "Psalms",
+ "chapter": 23,
+ "lang": "ms",
+ "verses": {
+  "1": "Mazmur Daud. TUHAN adalah gembalaku, aku tidak akan kekurangan apa-apa.",
+  "2": "Dia membuat saya berbaring di padang rumput yang segar, Dia membawa saya di tepi air yang tenang.",
+  "3": "Dia memulihkan jiwaku, dan menuntun aku ke jalan yang benar demi nama-Nya.",
+  "4": "Walaupun aku berjalan di lembah kegelapan, aku tidak takut kepada apa-apa yang jahat, kerana Engkau bersamaku, tongkat dan tongkat-Mu, mereka menghiburkan aku.",
+  "5": "Engkau menyediakan meja di hadapan-Ku di hadapan musuh-musuh-Ku; Engkau mengurapi kepala-Ku dengan minyak, dan cawan-Ku berlimpah-limpah.",
+  "6": "Sesungguhnya kebaikan dan kasih setia akan mengikuti aku sepanjang hidupku, dan aku akan tinggal di rumah TUHAN selama-lamanya."
+ },
+ "notes": "",
+ "engine": "nllb-200-distilled-1.3B, from our English"
+}

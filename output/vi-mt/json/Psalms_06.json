@@ -1,0 +1,21 @@
+{
+ "book": "Psalms",
+ "chapter": 6,
+ "lang": "vi",
+ "verses": {
+  "1": "Một ca-tụng dành cho người được kế vị. Một bài ca-tụng theo giai điệu “Hát lên tám lần” của Đa-vít.\n",
+  "2": "CHÚA ơi, xin đừng quở trách con bằng cơn giận của Ngài, đừng trừng phạt con bằng sự sục sôi của Ngài.\n",
+  "3": "Lòng thương xót của Ngài, CHÚA ơi, xin thương cảm cho con, vì con đã yếu đuối; CHÚA ơi, xin chữa lành con, vì xương con đã run rẩy.\n",
+  "4": "Linh hồn con đã bị xao động dữ dội, và chính Ngài, CHÚA ơi, còn đợi đến bao giờ?\n",
+  "5": "CHÚA ơi, xin trở lại đi, xin cứu linh hồn con; CHÚA ơi, xin cứu con vì lòng thương xót của Ngài.\n",
+  "6": "Vì dưới cõi chết, không ai còn nhớ đến Ngài; nơi âm phủ, ai sẽ tôn thờ Ngài?\n",
+  "7": "Con đã mỏi mệt vì tiếng than van, mỗi đêm con dội ướt giường bằng nước mắt, và gối con bằng nước mắt.\n",
+  "8": "Con đã nhụt trí vì giận dữ, con đã hao mòn vì mọi kẻ thù của con.\n",
+  "9": "Xin tất cả những kẻ làm điều gian ác hãy lui xa khỏi con, vì CHÚA đã nghe tiếng con khóc lóc.\n",
+  "10": "CHÚA đã nghe lời nài xin của con; CHÚA đã nhận lời cầu nguyện của con.\n",
+  "11": "Những kẻ thù của con sẽ xấu hổ, sẽ hoảng sợ dữ dội, và sẽ quay lại, sẽ xấu hổ ngay lập tức.\n"
+ },
+ "notes": "Notes\n- v. 6: \"âm phủ\" là cách dịch \"Sheol\" theo nghĩa đen, chỉ nơi chết, không còn khả năng thờ phượng CHÚA.\n- v. 8: \"nhụt trí vì giận dữ\" diễn tả từ \"עָֽתְקָה\" có thể mang nghĩa \"già đi nhanh\" hoặc \"bị tổn thương tinh thần\".\n- v. 11: \"sẽ xấu hổ ngay lập tức\" dịch từ \"רָֽגַע\" – có nghĩa là \"trong chốc lát\", \"ngay lập tức\".",
+ "raw": "[1] Một ca-tụng dành cho người được kế vị. Một bài ca-tụng theo giai điệu “Hát lên tám lần” của Đa-vít.\n\n[2] CHÚA ơi, xin đừng quở trách con bằng cơn giận của Ngài, đừng trừng phạt con bằng sự sục sôi của Ngài.\n\n[3] Lòng thương xót của Ngài, CHÚA ơi, xin thương cảm cho con, vì con đã yếu đuối; CHÚA ơi, xin chữa lành con, vì xương con đã run rẩy.\n\n[4] Linh hồn con đã bị xao động dữ dội, và chính Ngài, CHÚA ơi, còn đợi đến bao giờ?\n\n[5] CHÚA ơi, xin trở lại đi, xin cứu linh hồn con; CHÚA ơi, xin cứu con vì lòng thương xót của Ngài.\n\n[6] Vì dưới cõi chết, không ai còn nhớ đến Ngài; nơi âm phủ, ai sẽ tôn thờ Ngài?\n\n[7] Con đã mỏi mệt vì tiếng than van, mỗi đêm con dội ướt giường bằng nước mắt, và gối con bằng nước mắt.\n\n[8] Con đã nhụt trí vì giận dữ, con đã hao mòn vì mọi kẻ thù của con.\n\n[9] Xin tất cả những kẻ làm điều gian ác hãy lui xa khỏi con, vì CHÚA đã nghe tiếng con khóc lóc.\n\n[10] CHÚA đã nghe lời nài xin của con; CHÚA đã nhận lời cầu nguyện của con.\n\n[11] Những kẻ thù của con sẽ xấu hổ, sẽ hoảng sợ dữ dội, và sẽ quay lại, sẽ xấu hổ ngay lập tức.\n\n---\nNotes\n- v. 6: \"âm phủ\" là cách dịch \"Sheol\" theo nghĩa đen, chỉ nơi chết, không còn khả năng thờ phượng CHÚA.\n- v. 8: \"nhụt trí vì giận dữ\" diễn tả từ \"עָֽתְקָה\" có thể mang nghĩa \"già đi nhanh\" hoặc \"bị tổn thương tinh thần\".\n- v. 11: \"sẽ xấu hổ ngay lập tức\" dịch từ \"רָֽגַע\" – có nghĩa là \"trong chốc lát\", \"ngay lập tức\".",
+ "engine": "qwen3:32b"
+}

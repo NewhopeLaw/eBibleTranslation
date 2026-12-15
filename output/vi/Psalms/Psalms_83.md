@@ -1,0 +1,8 @@
+# Psalms 83
+
+¹ Một bài ca. Mối-ta của A-sáp. ² Đức Chúa Trời ôi! xin chớ làm thinh. Đức Chúa Trời ôi! xin chớ nín lặng, chớ đứng yên. ³ Vì, kìa, các kẻ thù nghịch Chúa náo loạn, Và những kẻ ghét Chúa ngước đầu lên. ⁴ Chúng nó toan mưu độc hại dân sự Chúa, Bàn nghị nhau nghịch những kẻ Chúa che giấu. ⁵ Chúng nó nói rằng: Hãy đến tuyệt diệt chúng nó đến nỗi không còn làm nước, Hầu cho danh Y-sơ-ra-ên không còn được kỷ niệm nữa. ⁶ Vì chúng nó một lòng bàn nghị nhau, Lập giao ước nghịch cùng Chúa: ⁷ Các trại Ê-đôm và người ỗch-ma-ên, Mô-áp và người Ha-ga-rít. ⁸ Ghê-banh, Am-môn, và A-ma-léc, Người Phi-li-tin, với dân Ty-rơ; ⁹ A-si-ri cũng hiệp với chúng nó, Mà giúp đỡ con cháu Lót. ¹⁰ Hãy đãi chúng nó như Ma-đi-an, Như Si-sê-ra, như Gia-bin tại khe Ki-sôn, ¹¹ Là kẻ bị hư nát tại Eân-Đô-rơ, Trở thành phân cho đất. ¹² Hãy làm cho các người tước vị chúng nó giống như Ô-rép và Xê-ép. Và hết thảy quan trưởng họ giống như Xê-bách và Xanh-mu-na; ¹³ Vì chúng nó nói rằng: Ta hãy chiếm lấy làm của Các nơi ở Đức Chúa Trời. ¹⁴ Đức Chúa Trời tôi ôi! hãy làm cho chúng nó giống như bụi bị gió cuộn, Tợ như rơm rạ ở trước gió. ¹⁵ Lửa thiêu đốt rừng, Lửa ngọn cháy núi thể nào, ¹⁶ Hãy lấy trận bão Chúa đuổi rượt chúng nó, Và dùng dông tố Chúa khiến chúng nó kinh khiếp thể ấy. ¹⁷ Hỡi Đức Giê-hô-va, xin hãy làm mặt chúng nó đầy nhuốc nhơ, Để chúng nó tìm cầu danh Ngài. ¹⁸ Nguyện chúng nó bị hổ thẹn và thất kinh đến đời đời; Nguyện chúng nó bị hổ ngươi và hư mất; ¹⁹ Hầu cho chúng nó biết rằng chỉ một mình Chúa, danh là Đức Giê-hô-va, Là Đấng Chí cao trên khắp trái đất.
+
+---
+
+Notes
+- vv. 1: not in the Vietnamese Bible of 1923/1934 (Kinh Thánh); this project's translation

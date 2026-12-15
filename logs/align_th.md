@@ -1,0 +1,152 @@
+# Alignment against English — th
+
+Chapters with a run of 2+ verses a verse off: 3
+Chapters with a single verse nearer a neighbour: 116
+
+- Exodus 22:2-3: SHIFT — reads like the English one verse behind
+- 2 Kings 3:5-10: SHIFT — reads like the English one verse ahead
+- Matthew 23:15-17: SHIFT — reads like the English one verse ahead
+- Matthew 23:21-22: SHIFT — reads like the English one verse ahead
+
+- Genesis 16:7: one verse nearer the English ahead
+- Genesis 34:9: one verse nearer the English behind
+- Genesis 41:24: one verse nearer the English behind
+- Genesis 42:15: one verse nearer the English ahead
+- Exodus 8:10: one verse nearer the English behind
+- Exodus 14:17: one verse nearer the English ahead
+- Exodus 25:25: one verse nearer the English ahead
+- Exodus 26:2: one verse nearer the English ahead
+- Exodus 26:36: one verse nearer the English behind
+- Exodus 38:9: one verse nearer the English behind
+- Exodus 40:10: one verse nearer the English behind
+- Exodus 40:20: one verse nearer the English ahead
+- Leviticus 4:21: one verse nearer the English behind
+- Leviticus 14:56: one verse nearer the English behind
+- Leviticus 20:7: one verse nearer the English ahead
+- Leviticus 20:9: one verse nearer the English ahead
+- Numbers 2:33: one verse nearer the English behind
+- Numbers 6:12: one verse nearer the English behind
+- Numbers 8:8: one verse nearer the English behind
+- Numbers 17:10: one verse nearer the English behind
+- Numbers 18:27: one verse nearer the English behind
+- Numbers 21:9: one verse nearer the English behind
+- Numbers 28:31: one verse nearer the English behind
+- Numbers 36:4: one verse nearer the English behind
+- Deuteronomy 14:5: one verse nearer the English behind
+- Deuteronomy 18:11: one verse nearer the English ahead
+- Deuteronomy 22:3: one verse nearer the English behind
+- Deuteronomy 28:32: one verse nearer the English behind
+- Judges 6:6: one verse nearer the English ahead
+- 1 Samuel 3:5: one verse nearer the English ahead
+- 1 Samuel 24:6: one verse nearer the English behind
+- 1 Samuel 28:12: one verse nearer the English behind
+- 2 Samuel 1:10: one verse nearer the English behind
+- 2 Samuel 13:36: one verse nearer the English behind
+- 2 Samuel 14:12: one verse nearer the English ahead
+- 1 Kings 6:35: one verse nearer the English behind
+- 1 Kings 11:23: one verse nearer the English behind
+- 2 Kings 3:12: one verse nearer the English ahead
+- 2 Kings 3:15: one verse nearer the English behind
+- 2 Kings 3:21: one verse nearer the English behind
+- 2 Kings 3:25: one verse nearer the English behind
+- 2 Kings 3:26: one verse nearer the English ahead
+- 2 Kings 4:3: one verse nearer the English behind
+- 2 Kings 16:17: one verse nearer the English ahead
+- Ezra 1:9: one verse nearer the English ahead
+- Esther 6:8: one verse nearer the English ahead
+- Esther 9:10: one verse nearer the English behind
+- Esther 9:15: one verse nearer the English behind
+- Esther 9:20: one verse nearer the English behind
+- Esther 9:23: one verse nearer the English behind
+- Esther 9:26: one verse nearer the English behind
+- Esther 9:29: one verse nearer the English behind
+- Esther 9:31: one verse nearer the English ahead
+- Job 1:11: one verse nearer the English ahead
+- Job 2:5: one verse nearer the English ahead
+- Job 4:21: one verse nearer the English behind
+- Job 23:14: one verse nearer the English ahead
+- Job 30:7: one verse nearer the English ahead
+- Job 30:11: one verse nearer the English behind
+- Job 31:30: one verse nearer the English behind
+- Job 31:40: one verse nearer the English behind
+- Job 32:14: one verse nearer the English behind
+- Job 38:6: one verse nearer the English behind
+- Job 38:32: one verse nearer the English ahead
+- Job 41:5: one verse nearer the English ahead
+- Job 41:12: one verse nearer the English ahead
+- Psalms 119:24: one verse nearer the English behind
+- Psalms 119:57: one verse nearer the English ahead
+- Psalms 119:119: one verse nearer the English behind
+- Psalms 140:6: one verse nearer the English behind
+- Psalms 144:6: one verse nearer the English behind
+- Psalms 145:4: one verse nearer the English behind
+- Psalms 25:1: one verse nearer the English ahead
+- Psalms 26:4: one verse nearer the English ahead
+- Psalms 69:15: one verse nearer the English ahead
+- Proverbs 4:15: one verse nearer the English behind
+- Proverbs 8:16: one verse nearer the English behind
+- Proverbs 9:16: one verse nearer the English behind
+- Proverbs 10:10: one verse nearer the English ahead
+- Proverbs 14:17: one verse nearer the English behind
+- Proverbs 21:24: one verse nearer the English behind
+- Proverbs 25:4: one verse nearer the English ahead
+- Proverbs 27:25: one verse nearer the English ahead
+- Ecclesiastes 7:6: one verse nearer the English behind
+- Song of Songs 8:12: one verse nearer the English behind
+- Isaiah 3:20: one verse nearer the English behind
+- Isaiah 14:11: one verse nearer the English ahead
+- Isaiah 15:3: one verse nearer the English behind
+- Isaiah 25:7: one verse nearer the English ahead
+- Isaiah 28:20: one verse nearer the English behind
+- Isaiah 35:7: one verse nearer the English behind
+- Isaiah 36:5: one verse nearer the English behind
+- Isaiah 40:13: one verse nearer the English ahead
+- Isaiah 41:24: one verse nearer the English behind
+- Isaiah 45:2: one verse nearer the English behind
+- Isaiah 54:11: one verse nearer the English behind
+- Jeremiah 2:32: one verse nearer the English behind
+- Jeremiah 25:35: one verse nearer the English ahead
+- Jeremiah 31:37: one verse nearer the English behind
+- Jeremiah 33:10: one verse nearer the English ahead
+- Jeremiah 38:7: one verse nearer the English ahead
+- Lamentations 3:20: one verse nearer the English behind
+- Lamentations 3:50: one verse nearer the English behind
+- Ezekiel 8:7: one verse nearer the English ahead
+- Ezekiel 10:3: one verse nearer the English behind
+- Ezekiel 13:7: one verse nearer the English behind
+- Ezekiel 21:20: one verse nearer the English behind
+- Ezekiel 21:23: one verse nearer the English behind
+- Ezekiel 21:27: one verse nearer the English ahead
+- Ezekiel 21:31: one verse nearer the English ahead
+- Ezekiel 24:7: one verse nearer the English ahead
+- Ezekiel 27:19: one verse nearer the English behind
+- Ezekiel 39:12: one verse nearer the English ahead
+- Ezekiel 43:23: one verse nearer the English behind
+- Ezekiel 44:3: one verse nearer the English behind
+- Daniel 3:10: one verse nearer the English ahead
+- Joel 4:13: one verse nearer the English behind
+- Jonah 1:11: one verse nearer the English ahead
+- Zephaniah 1:9: one verse nearer the English behind
+- Malachi 3:14: one verse nearer the English behind
+- Matthew 7:23: one verse nearer the English behind
+- Matthew 13:18: one verse nearer the English ahead
+- Matthew 22:19: one verse nearer the English behind
+- Matthew 23:19: one verse nearer the English ahead
+- Matthew 27:10: one verse nearer the English behind
+- Mark 13:1: one verse nearer the English ahead
+- Mark 14:4: one verse nearer the English behind
+- Luke 18:40: one verse nearer the English ahead
+- Luke 20:24: one verse nearer the English ahead
+- John 2:8: one verse nearer the English behind
+- John 5:3: one verse nearer the English behind
+- Acts 2:35: one verse nearer the English behind
+- Acts 19:37: one verse nearer the English behind
+- Romans 3:30: one verse nearer the English ahead
+- Romans 11:17: one verse nearer the English behind
+- 1 Corinthians 5:12: one verse nearer the English ahead
+- 1 Corinthians 7:26: one verse nearer the English ahead
+- 2 Corinthians 3:10: one verse nearer the English ahead
+- 2 Corinthians 12:16: one verse nearer the English ahead
+- Ephesians 2:11: one verse nearer the English ahead
+- Ephesians 2:12: one verse nearer the English behind
+- Hebrews 12:7: one verse nearer the English ahead

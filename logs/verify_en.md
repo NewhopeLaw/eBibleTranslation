@@ -1,6 +1,6 @@
 # Verification report — English (en)
 Chapters checked: 1189
-Flags: 2096
+Flags: 2086
 
 - 1 Chronicles 4:26: SHORT — 17 chars vs 37 source (possible truncation)
 - 1 Corinthians 1:22: SHORT — 45 chars vs 64 source (possible truncation)
@@ -8,7 +8,6 @@ Flags: 2096
 - 1 Corinthians 15:22: SHORT — 60 chars vs 89 source (possible truncation)
 - 1 John 4:10: SHORT — 107 chars vs 149 source (possible truncation)
 - 1 John 4:19: SHORT — 36 chars vs 47 source (possible truncation)
-- 1 Kings 22:39: SHORT — 71 chars vs 102 source (possible truncation)
 - 1 Peter 3:11: SHORT — 58 chars vs 79 source (possible truncation)
 - 1 Thessalonians 1:3: SHORT — 117 chars vs 160 source (possible truncation)
 - 1 Thessalonians 2:18: SHORT — 76 chars vs 96 source (possible truncation)
@@ -73,25 +72,17 @@ Flags: 2096
 - Colossians 1:20: SHORT — 114 chars vs 154 source (possible truncation)
 - Colossians 1:26: SHORT — 77 chars vs 102 source (possible truncation)
 - Daniel 3:24: SHORT — 28 chars vs 118 source (possible truncation)
-- Daniel 5:21: SHORT — 88 chars vs 152 source (possible truncation)
-- Daniel 5:23: SHORT — 77 chars vs 199 source (possible truncation)
-- Daniel 5:29: SHORT — 75 chars vs 100 source (possible truncation)
-- Daniel 6:11: SHORT — 79 chars vs 152 source (possible truncation)
-- Daniel 6:21: SHORT — 53 chars vs 120 source (possible truncation)
 - Ephesians 2:1: SHORT — 51 chars vs 65 source (possible truncation)
 - Ephesians 2:18: SHORT — 64 chars vs 81 source (possible truncation)
 - Ephesians 3:17: SHORT — 80 chars vs 102 source (possible truncation)
 - Ephesians 5:16: SHORT — 42 chars vs 55 source (possible truncation)
 - Exodus 8:25: SHORT — 84 chars vs 120 source (possible truncation)
 - Ezekiel 6:5: SHORT — 45 chars vs 70 source (possible truncation)
-- Ezekiel 32:23: SHORT — 53 chars vs 92 source (possible truncation)
-- Ezekiel 32:25: SHORT — 27 chars vs 126 source (possible truncation)
 - Galatians 1:19: SHORT — 57 chars vs 72 source (possible truncation)
 - Genesis 35:28: SHORT — 23 chars vs 33 source (possible truncation)
 - Hebrews 3:9: SHORT — 48 chars vs 63 source (possible truncation)
 - Hebrews 7:7: SHORT — 48 chars vs 67 source (possible truncation)
 - Hebrews 11:37: SHORT — 83 chars vs 137 source (possible truncation)
-- Hebrews 12:19: SHORT — 12 chars vs 93 source (possible truncation)
 - Hebrews 13:23: SHORT — 71 chars vs 89 source (possible truncation)
 - James 3:3: SHORT — 89 chars vs 117 source (possible truncation)
 - John 1:6: SHORT — 39 chars vs 60 source (possible truncation)
@@ -200,7 +191,6 @@ Flags: 2096
 - Matthew 25:7: SHORT — 54 chars vs 75 source (possible truncation)
 - Matthew 25:11: SHORT — 61 chars vs 79 source (possible truncation)
 - Matthew 26:12: SHORT — 53 chars vs 83 source (possible truncation)
-- Matthew 27:9: SHORT — 59 chars vs 148 source (possible truncation)
 - Matthew 27:30: SHORT — 60 chars vs 79 source (possible truncation)
 - Matthew 27:37: SHORT — 84 chars vs 110 source (possible truncation)
 - Matthew 27:39: SHORT — 51 chars vs 67 source (possible truncation)
@@ -886,18 +876,17 @@ Flags: 2096
 - NAME? 'Ammonites' (1x) vs 'Amorites' (3x) — same person/place spelled two ways?
 - NAME? 'Asher' (1x) vs 'Asherah' (3x) — same person/place spelled two ways?
 - NAME? 'Asherah' (3x) vs 'Asherahs' (1x) — same person/place spelled two ways?
-- NAME? 'Baal' (11x) vs 'Baalah' (1x) — same person/place spelled two ways?
-- NAME? 'Baal' (11x) vs 'Baals' (2x) — same person/place spelled two ways?
+- NAME? 'Baal' (12x) vs 'Baalah' (1x) — same person/place spelled two ways?
+- NAME? 'Baal' (12x) vs 'Baals' (1x) — same person/place spelled two ways?
 - NAME? 'Baasha' (22x) vs 'Bashan' (1x) — same person/place spelled two ways?
 - NAME? 'Beth' (4x) vs 'Bethel' (10x) — same person/place spelled two ways?
-- NAME? 'Book' (10x) vs 'Brook' (1x) — same person/place spelled two ways?
+- NAME? 'Book' (11x) vs 'Brook' (1x) — same person/place spelled two ways?
 - NAME? 'Calcol' (1x) vs 'Call' (5x) — same person/place spelled two ways?
-- NAME? 'Edomite' (3x) vs 'Edomites' (1x) — same person/place spelled two ways?
 - NAME? 'Elah' (4x) vs 'Elijah' (52x) — same person/place spelled two ways?
 - NAME? 'Ethan' (1x) vs 'Ethanim' (1x) — same person/place spelled two ways?
 - NAME? 'Gath' (5x) vs 'Ginath' (2x) — same person/place spelled two ways?
-- NAME? 'Geber' (3x) vs 'Gever' (1x) — same person/place spelled two ways?
-- NAME? 'Geber' (3x) vs 'Gezer' (3x) — same person/place spelled two ways?
+- NAME? 'Geber' (2x) vs 'Gever' (1x) — same person/place spelled two ways?
+- NAME? 'Geber' (2x) vs 'Gezer' (3x) — same person/place spelled two ways?
 - NAME? 'Gever' (1x) vs 'Gezer' (3x) — same person/place spelled two ways?
 - NAME? 'Gever' (1x) vs 'Never' (1x) — same person/place spelled two ways?
 - NAME? 'Gihon' (4x) vs 'Sihon' (1x) — same person/place spelled two ways?
@@ -908,10 +897,10 @@ Flags: 2096
 - NAME? 'Hittites' (2x) vs 'Hivites' (1x) — same person/place spelled two ways?
 - NAME? 'Israelite' (1x) vs 'Israelites' (7x) — same person/place spelled two ways?
 - NAME? 'Jezebel' (14x) vs 'Jezreel' (4x) — same person/place spelled two ways?
+- NAME? 'Kenaana' (1x) vs 'Kenaanah' (1x) — same person/place spelled two ways?
 - NAME? 'Kerethites' (1x) vs 'Pelethites' (1x) — same person/place spelled two ways?
-- NAME? 'King' (33x) vs 'Kings' (9x) — same person/place spelled two ways?
-- NAME? 'Moabite' (1x) vs 'Moabites' (1x) — same person/place spelled two ways?
-- NAME? 'Nabat' (4x) vs 'Nebat' (5x) — same person/place spelled two ways?
+- NAME? 'King' (33x) vs 'Kings' (10x) — same person/place spelled two ways?
+- NAME? 'Nabat' (3x) vs 'Nebat' (6x) — same person/place spelled two ways?
 - NAME? 'Once' (1x) vs 'One' (6x) — same person/place spelled two ways?
 - NAME? 'Peace' (2x) vs 'Place' (4x) — same person/place spelled two ways?
 - NAME? 'Shean' (1x) vs 'Sheba' (4x) — same person/place spelled two ways?
@@ -944,7 +933,6 @@ Flags: 2096
 - NAME? 'Say' (3x) vs 'Stay' (2x) — same person/place spelled two ways?
 - NAME? 'Shall' (2x) vs 'Shual' (1x) — same person/place spelled two ways?
 - NAME? 'Whenever' (1x) vs 'Whoever' (1x) — same person/place spelled two ways?
-- 1 Samuel 4: QUOTES — 1 closing ” with nothing open (v. 9)
 - NAME? 'Father' (1x) vs 'Rather' (2x) — same person/place spelled two ways?
 - NAME? 'Abijah' (15x) vs 'Ahijah' (2x) — same person/place spelled two ways?
 - NAME? 'Adoraim' (1x) vs 'Adoram' (1x) — same person/place spelled two ways?
@@ -1194,12 +1182,13 @@ Flags: 2096
 - NAME? 'Master' (1x) vs 'Masters' (1x) — same person/place spelled two ways?
 - NAME? 'Ammon' (1x) vs 'Among' (1x) — same person/place spelled two ways?
 - NAME? 'Belshazzar' (8x) vs 'Belteshazzar' (9x) — same person/place spelled two ways?
-- NAME? 'Chaldean' (2x) vs 'Chaldeans' (10x) — same person/place spelled two ways?
-- NAME? 'Mede' (2x) vs 'Medes' (6x) — same person/place spelled two ways?
+- NAME? 'Chaldean' (3x) vs 'Chaldeans' (9x) — same person/place spelled two ways?
+- NAME? 'Did' (1x) vs 'Didn' (1x) — same person/place spelled two ways?
+- NAME? 'Mede' (1x) vs 'Medes' (5x) — same person/place spelled two ways?
 - NAME? 'Michael' (3x) vs 'Mishael' (6x) — same person/place spelled two ways?
 - NAME? 'Persia' (7x) vs 'Persian' (1x) — same person/place spelled two ways?
-- NAME? 'Persia' (7x) vs 'Persians' (5x) — same person/place spelled two ways?
-- NAME? 'Persian' (1x) vs 'Persians' (5x) — same person/place spelled two ways?
+- NAME? 'Persia' (7x) vs 'Persians' (4x) — same person/place spelled two ways?
+- NAME? 'Persian' (1x) vs 'Persians' (4x) — same person/place spelled two ways?
 - NAME? 'Aaron' (4x) vs 'Arnon' (6x) — same person/place spelled two ways?
 - NAME? 'Abiram' (1x) vs 'Aram' (1x) — same person/place spelled two ways?
 - NAME? 'Ammonite' (1x) vs 'Ammonites' (2x) — same person/place spelled two ways?
@@ -1270,8 +1259,8 @@ Flags: 2096
 - NAME? 'Whatever' (3x) vs 'Whoever' (19x) — same person/place spelled two ways?
 - NAME? 'Whenever' (3x) vs 'Whoever' (19x) — same person/place spelled two ways?
 - NAME? 'Aholah' (6x) vs 'Aholibah' (7x) — same person/place spelled two ways?
-- NAME? 'Along' (1x) vs 'Among' (1x) — same person/place spelled two ways?
-- NAME? 'Ammon' (7x) vs 'Among' (1x) — same person/place spelled two ways?
+- NAME? 'Along' (1x) vs 'Among' (2x) — same person/place spelled two ways?
+- NAME? 'Ammon' (7x) vs 'Among' (2x) — same person/place spelled two ways?
 - NAME? 'Arabah' (1x) vs 'Arabia' (1x) — same person/place spelled two ways?
 - NAME? 'Asher' (3x) vs 'Ashur' (1x) — same person/place spelled two ways?
 - NAME? 'Assyria' (9x) vs 'Assyrians' (1x) — same person/place spelled two ways?
@@ -1486,10 +1475,12 @@ Flags: 2096
 - NAME? 'Trust' (1x) vs 'Truth' (1x) — same person/place spelled two ways?
 - NAME? 'Was' (4x) vs 'Wash' (1x) — same person/place spelled two ways?
 - NAME? 'Again' (2x) vs 'Against' (1x) — same person/place spelled two ways?
-- NAME? 'Ammon' (6x) vs 'Amon' (2x) — same person/place spelled two ways?
+- NAME? 'Ammon' (7x) vs 'Amon' (2x) — same person/place spelled two ways?
 - NAME? 'Arabah' (2x) vs 'Arabia' (1x) — same person/place spelled two ways?
 - NAME? 'Azah' (1x) vs 'Azekah' (1x) — same person/place spelled two ways?
 - NAME? 'Baal' (12x) vs 'Baalis' (1x) — same person/place spelled two ways?
+- NAME? 'Baal' (12x) vs 'Baals' (1x) — same person/place spelled two ways?
+- NAME? 'Baalis' (1x) vs 'Baals' (1x) — same person/place spelled two ways?
 - NAME? 'Baasha' (1x) vs 'Bashan' (1x) — same person/place spelled two ways?
 - NAME? 'Babylonian' (2x) vs 'Babylonians' (2x) — same person/place spelled two ways?
 - NAME? 'Blow' (1x) vs 'Bow' (1x) — same person/place spelled two ways?
@@ -1500,7 +1491,7 @@ Flags: 2096
 - NAME? 'Cush' (1x) vs 'Cushiy' (1x) — same person/place spelled two ways?
 - NAME? 'Daughter' (3x) vs 'Slaughter' (2x) — same person/place spelled two ways?
 - NAME? 'Ephai' (1x) vs 'Ephraim' (7x) — same person/place spelled two ways?
-- NAME? 'Father' (2x) vs 'Rather' (3x) — same person/place spelled two ways?
+- NAME? 'Father' (2x) vs 'Rather' (2x) — same person/place spelled two ways?
 - NAME? 'Gemaryah' (1x) vs 'Gemaryahu' (4x) — same person/place spelled two ways?
 - NAME? 'Hanamel' (4x) vs 'Hananel' (1x) — same person/place spelled two ways?
 - NAME? 'Hanan' (1x) vs 'Hananel' (1x) — same person/place spelled two ways?
@@ -1508,7 +1499,7 @@ Flags: 2096
 - NAME? 'Horses' (1x) vs 'Houses' (1x) — same person/place spelled two ways?
 - NAME? 'House' (1x) vs 'Houses' (1x) — same person/place spelled two ways?
 - NAME? 'Ishmael' (17x) vs 'Ismael' (4x) — same person/place spelled two ways?
-- NAME? 'Ismael' (4x) vs 'Israel' (121x) — same person/place spelled two ways?
+- NAME? 'Ismael' (4x) vs 'Israel' (122x) — same person/place spelled two ways?
 - NAME? 'Jehucal' (1x) vs 'Jehucam' (1x) — same person/place spelled two ways?
 - NAME? 'Judahite' (1x) vs 'Judahites' (1x) — same person/place spelled two ways?
 - NAME? 'Keriot' (1x) vs 'Kerioth' (1x) — same person/place spelled two ways?
@@ -1526,7 +1517,7 @@ Flags: 2096
 - NAME? 'Say' (9x) vs 'Stay' (2x) — same person/place spelled two ways?
 - NAME? 'Seraiah' (7x) vs 'Seraiyah' (1x) — same person/place spelled two ways?
 - NAME? 'Seraiah' (7x) vs 'Shemaiah' (5x) — same person/place spelled two ways?
-- NAME? 'Shall' (2x) vs 'Shallum' (1x) — same person/place spelled two ways?
+- NAME? 'Shall' (4x) vs 'Shallum' (1x) — same person/place spelled two ways?
 - NAME? 'Shelemiah' (4x) vs 'Shemaiah' (5x) — same person/place spelled two ways?
 - NAME? 'Sidon' (2x) vs 'Sihon' (1x) — same person/place spelled two ways?
 - NAME? 'Tema' (1x) vs 'Teman' (2x) — same person/place spelled two ways?
@@ -1553,7 +1544,6 @@ Flags: 2096
 - NAME? 'Samaria' (2x) vs 'Samaritan' (4x) — same person/place spelled two ways?
 - NAME? 'Samaritan' (4x) vs 'Samaritans' (4x) — same person/place spelled two ways?
 - NAME? 'Scripture' (2x) vs 'Scriptures' (1x) — same person/place spelled two ways?
-- John 7: QUOTES — 3 closing ” with nothing open (v. 27, 36, 42)
 - NAME? 'Aaron' (5x) vs 'Acharon' (1x) — same person/place spelled two ways?
 - NAME? 'Aaron' (5x) vs 'Arnon' (4x) — same person/place spelled two ways?
 - NAME? 'Abdon' (1x) vs 'Adoni' (1x) — same person/place spelled two ways?

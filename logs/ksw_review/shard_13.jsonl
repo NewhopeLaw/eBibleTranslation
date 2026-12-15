@@ -1,0 +1,843 @@
+{"ref": "SYSTEMATIC Jerusalem", "kind": "name", "severity": "low", "note": "Jerusalem is spelled ယရူၤၡယၤ (70x) or ယရူၤၡၣ် (25x) throughout the shard; Mason and names table: ယရူၤၡလ့ၣ်. Fix by global replace; not flagged per verse.", "fix": "ယရူၤၡလ့ၣ်"}
+{"ref": "SYSTEMATIC Zion", "kind": "name", "severity": "low", "note": "Zion spelled စံယၣ် throughout; Mason: စံယိၣ်. Not flagged per verse.", "fix": "စံယိၣ်"}
+{"ref": "SYSTEMATIC Babylon", "kind": "name", "severity": "high", "note": "Babylon is never spelled as Mason's ဘၤဘူၤလိၣ်; KSW mostly writes ဘံၣ်စရ့လး (looks like Israel, အံၣ်စရ့လး) or ဘ့ၤသံၣ'. Misleading; replace everywhere it stands for Babylon.", "fix": "ဘၤဘူၤလိၣ်"}
+{"ref": "SYSTEMATIC Chaldeans", "kind": "name", "severity": "low", "note": "Chaldeans written ပှၤကၤလဒၤဖိ; Mason ပှၤက့ၤစ့းဖိ.", "fix": "ပှၤက့ၤစ့းဖိ"}
+{"ref": "SYSTEMATIC Zedekiah/Nebuchadnezzar", "kind": "name", "severity": "low", "note": "Zedekiah written စဒၤကယၤ (Mason စံးဒကံယၤ); Nebuchadnezzar written နဘူၤဃန့ၡၣ်/နဘူၤဃဒ့ၡၣ် (Mason နဘူၤကးန့စၢ်). Jehoiakim varies (ယဟိၤယါက့လး etc; Mason ယဟိၤယါကံၣ်)."}
+{"ref": "Jeremiah 4:2", "kind": "loop", "severity": "medium", "note": "truth/justice/righteousness all rendered by the same phrase three times; 'nations will be blessed' became 'become salvation'"}
+{"ref": "Jeremiah 4:3", "kind": "meaning", "severity": "high", "note": "'do not sow among thorns' became 'sow in the water' with the negation lost; 'build up' rendered 'set down'"}
+{"ref": "Jeremiah 4:4", "kind": "meaning", "severity": "high", "note": "circumcision/foreskin lost (says 'put your sorrow'); 'not accept offerings' became 'not know you'; 'burns, not quenched' became 'dies and does not kill'"}
+{"ref": "Jeremiah 4:6", "kind": "meaning", "severity": "medium", "note": "'flee' became 'return'; 'do not stand still' lost negation ('rest'); disaster -> 'sin', devastation -> 'killing'"}
+{"ref": "Jeremiah 4:7", "kind": "meaning", "severity": "medium", "note": "'left its place' became 'returned from its land'; 'no one will live' lacks negation; lion garbled"}
+{"ref": "Jeremiah 4:9", "kind": "meaning", "severity": "medium", "note": "rulers -> 'king's head', 'lost' repeated; priests stunned / prophets bewildered both flattened to 'sorrowful'"}
+{"ref": "Jeremiah 4:10", "kind": "meaning", "severity": "medium", "note": "'deceived' rendered 'destroyed'"}
+{"ref": "Jeremiah 4:11", "kind": "meaning", "severity": "medium", "note": "'spirit of wandering in the wilderness' became 'a person bringing things to the land'"}
+{"ref": "Jeremiah 4:12", "kind": "meaning", "severity": "high", "note": "'speak judgments against them' became 'speak salvation'; 'spirit of fullness' -> 'righteousness'"}
+{"ref": "Jeremiah 4:13", "kind": "meaning", "severity": "medium", "note": "clouds, chariots and horses all the same word; 'lighter than eagles' lost; 'woe to us, worn out' -> 'we are not happy... quiet'"}
+{"ref": "Jeremiah 4:14", "kind": "meaning", "severity": "medium", "note": "'how long' rendered 'where'; 'evil thoughts' -> 'salvation sin'"}
+{"ref": "Jeremiah 4:15", "kind": "name", "severity": "high", "note": "'mountain of Ephraim' became 'mountain of Israel' (Mason အ့ဖရဲၣ်); 'news' -> 'saviour'"}
+{"ref": "Jeremiah 4:17", "kind": "meaning", "severity": "high", "note": "'you have forsaken me' became 'you killed me'"}
+{"ref": "Jeremiah 4:19", "kind": "loop", "severity": "medium", "note": "'my heart is sorrowful' repeated four times; 'I will not be silent' lost"}
+{"ref": "Jeremiah 4:20", "kind": "loop", "severity": "low", "note": "'my tent is empty' repeated; curtains stripped lost"}
+{"ref": "Jeremiah 4:21", "kind": "meaning", "severity": "medium", "note": "'sign' -> 'salvation'; 'how long/when' -> 'where'"}
+{"ref": "Jeremiah 4:22", "kind": "meaning", "severity": "high", "note": "'my people' became 'my kings'; last clause flipped: says wise to do good, not knowing evil"}
+{"ref": "Jeremiah 4:23", "kind": "meaning", "severity": "high", "note": "'I looked at the heavens' became 'the earth' again; 'no light' lost"}
+{"ref": "Jeremiah 4:24", "kind": "meaning", "severity": "medium", "note": "hills 'killed themselves'; trembling -> 'turned back'"}
+{"ref": "Jeremiah 4:25", "kind": "meaning", "severity": "medium", "note": "'no man' lacks negation; 'birds of the heavens' -> 'of the earth'; 'fled' -> 'returned'"}
+{"ref": "Jeremiah 4:26", "kind": "meaning", "severity": "medium", "note": "towns 'killed' rather than burned; Carmel spelled ကၤမ့ၤလၣ် (Mason/table ကၢ်မ့ၤလး)"}
+{"ref": "Jeremiah 4:28", "kind": "meaning", "severity": "medium", "note": "'earth will mourn' -> 'die'; 'heavens will darken' -> 'above the earth will be lost'"}
+{"ref": "Jeremiah 4:29", "kind": "meaning", "severity": "high", "note": "horseman/bowstring -> sorrowful people/plain; 'joy fled' -> 'salvation returned'; groves -> water; 'every city abandoned' -> 'kings rest'"}
+{"ref": "Jeremiah 4:30", "kind": "meaning", "severity": "high", "note": "crimson/eye-paint lost (sorrow repeated); 'lovers despise you, seek your life' lost"}
+{"ref": "Jeremiah 4:31", "kind": "name", "severity": "high", "note": "'woman in labor' became a man named Shi (စီၤၡံၤ) and 'daughter of Zion' 'Mr Shi's son'; 'consumed by the slain' garbled"}
+{"done": "Jeremiah 4", "verses": 31, "flagged": 26}
+{"ref": "Jeremiah 5:1", "kind": "meaning", "severity": "high", "note": "'one who seeks faithfulness' became 'one who does wrong'; 'forgive' rendered 'keep'"}
+{"ref": "Jeremiah 5:2", "kind": "meaning", "severity": "medium", "note": "'swear falsely' became 'die in vain'"}
+{"ref": "Jeremiah 5:3", "kind": "missing", "severity": "medium", "note": "'hardened their faces as stone' and 'refused discipline' lost; 'finished them' -> 'killed them'"}
+{"ref": "Jeremiah 5:5", "kind": "meaning", "severity": "medium", "note": "'broken the yoke, torn the straps' garbled ('killed the water')"}
+{"ref": "Jeremiah 5:6", "kind": "meaning", "severity": "high", "note": "lion/wolf/leopard became mountain and fire, repeated; 'sins multiplied' became 'mercy is great'"}
+{"ref": "Jeremiah 5:7", "kind": "meaning", "severity": "high", "note": "'forsaken me' -> 'killed me'; 'fed you' -> 'gathered you'; harlots -> murderers"}
+{"ref": "Jeremiah 5:8", "kind": "meaning", "severity": "high", "note": "horses became mountains; neighbour's wife -> 'husband's wife', 'makes a noise' -> 'kills'"}
+{"ref": "Jeremiah 5:10", "kind": "meaning", "severity": "medium", "note": "'destroy but do not finish' lost its restraint (just 'kill'); towers/supports -> 'head of den'"}
+{"ref": "Jeremiah 5:13", "kind": "meaning", "severity": "medium", "note": "'like the wind' -> 'like water'; 'the word is not in them' -> 'salvation does not come'"}
+{"ref": "Jeremiah 5:14", "kind": "meaning", "severity": "medium", "note": "'dry wood' -> 'fire's head'; 'consumed' -> 'killed'"}
+{"ref": "Jeremiah 5:15", "kind": "meaning", "severity": "medium", "note": "'enduring/ancient nation' became 'easy-hearted people' and 'a king of the night'; nation -> king"}
+{"ref": "Jeremiah 5:16", "kind": "meaning", "severity": "medium", "note": "'jaws like a grave' -> 'den like water'"}
+{"ref": "Jeremiah 5:17", "kind": "meaning", "severity": "medium", "note": "cattle/vines/figs/olives garbled; fortified cities -> 'sorrow cities'"}
+{"ref": "Jeremiah 5:18", "kind": "meaning", "severity": "high", "note": "negation flipped: says 'I will kill you' instead of 'I will not make a full end of you'", "fix": "ဒီးလၢမုၢ်နံၤတဖၣ်န့ၣ်, ယွၤစံးဝဲဒၣ်, ယတမၤသုတုၤသုလၢာ်ကွံာ်ဘၣ်."}
+{"ref": "Jeremiah 5:19", "kind": "meaning", "severity": "high", "note": "'because you forsook me' became 'so that you serve me'; foreign gods/strangers blurred"}
+{"ref": "Jeremiah 5:20", "kind": "meaning", "severity": "high", "note": "'let it be heard in Judah' became 'kill it in Judah'"}
+{"ref": "Jeremiah 5:21", "kind": "meaning", "severity": "high", "note": "'foolish people with no heart' became 'righteous people'; 'listen' -> 'be sorrowful'"}
+{"ref": "Jeremiah 5:22", "kind": "loop", "severity": "medium", "note": "'fear me' -> 'look me in the face'; sand boundary of sea garbled; 'water does not bring' repeated"}
+{"ref": "Jeremiah 5:23", "kind": "meaning", "severity": "medium", "note": "'stubborn and rebellious' -> 'sorrowful' twice"}
+{"ref": "Jeremiah 5:24", "kind": "meaning", "severity": "medium", "note": "'fear' -> 'know'; early/late rain -> 'night'; harvest -> 'circumcision'"}
+{"ref": "Jeremiah 5:25", "kind": "meaning", "severity": "medium", "note": "sins/iniquities rendered 'sorrow'"}
+{"ref": "Jeremiah 5:26", "kind": "meaning", "severity": "medium", "note": "'set traps' -> 'set sorrow'"}
+{"ref": "Jeremiah 5:27", "kind": "meaning", "severity": "high", "note": "houses 'full of righteousness' instead of deceit; sieve of birds -> fire"}
+{"ref": "Jeremiah 5:28", "kind": "meaning", "severity": "medium", "note": "'made fat' -> 'sorrowful'; orphan -> 'son'; widow lost, clause repeated"}
+{"ref": "Jeremiah 5:31", "kind": "name", "severity": "high", "note": "invented names (Mr Nia, Mr Peter-like ပ့းတရူး) for 'the prophets'; priests -> 'saviours'; my people -> my priests"}
+{"done": "Jeremiah 5", "verses": 31, "flagged": 25}
+{"ref": "Jeremiah 6:2", "kind": "meaning", "severity": "medium", "note": "'beauty and majesty taken away' -> 'her den has returned'"}
+{"ref": "Jeremiah 6:3", "kind": "meaning", "severity": "high", "note": "shepherds became 'killers'; pasturing -> killing"}
+{"ref": "Jeremiah 6:4", "kind": "meaning", "severity": "medium", "note": "'prepare a holy war' -> 'set up holiness'"}
+{"ref": "Jeremiah 6:5", "kind": "meaning", "severity": "medium", "note": "'destroy her foundations' -> 'kill her den'"}
+{"ref": "Jeremiah 6:6", "kind": "meaning", "severity": "medium", "note": "LORD of Hosts -> 'LORD of the earth'; cut down trees / siege mound garbled"}
+{"ref": "Jeremiah 6:7", "kind": "loop", "severity": "medium", "note": "violence and oppression -> 'lies lies ... lies lies'; pain/punishment -> trouble/salvation"}
+{"ref": "Jeremiah 6:8", "kind": "meaning", "severity": "medium", "note": "'lest my soul depart' -> 'if my heart does not return'; 'not inhabited' lacks negation"}
+{"ref": "Jeremiah 6:9", "kind": "meaning", "severity": "medium", "note": "'glean like grapes the remnant of Israel' -> 'eat/drink like wine, people of Israel'"}
+{"ref": "Jeremiah 6:10", "kind": "meaning", "severity": "medium", "note": "'ears uncircumcised' -> 'their water is not sorrowful'; 'they cannot hear' -> 'you do not hear'"}
+{"ref": "Jeremiah 6:11", "kind": "meaning", "severity": "medium", "note": "'infants outside', 'young men', 'man and woman taken', 'full of days' garbled"}
+{"ref": "Jeremiah 6:13", "kind": "meaning", "severity": "medium", "note": "'smallest to greatest' -> 'whoever'; 'prophet to priest' -> 'prophet and prophet'"}
+{"ref": "Jeremiah 6:14", "kind": "meaning", "severity": "high", "note": "'healed the wound of my people lightly' -> 'hid my king's peace'; 'there is no peace' lacks negation"}
+{"ref": "Jeremiah 6:15", "kind": "meaning", "severity": "medium", "note": "'fall and be destroyed at the time of judgment' -> 'return in the year of my greatness'"}
+{"ref": "Jeremiah 6:16", "kind": "meaning", "severity": "high", "note": "'ask for the ancient paths' -> 'the night road'; 'find rest for your souls' -> 'you will wander'"}
+{"ref": "Jeremiah 6:19", "kind": "meaning", "severity": "medium", "note": "'Listen, earth' -> 'O LORD, know'; 'fruit of rebellion' -> 'vain deeds'; teaching -> salvation"}
+{"ref": "Jeremiah 6:20", "kind": "meaning", "severity": "medium", "note": "incense -> sorrow; 'not pleasing' -> 'I do not know'"}
+{"ref": "Jeremiah 6:21", "kind": "meaning", "severity": "medium", "note": "stumbling block -> 'sorrowful swearing'; neighbour and friend lost"}
+{"ref": "Jeremiah 6:22", "kind": "meaning", "severity": "medium", "note": "'a people' -> 'a king'; 'farthest parts of the earth' lost"}
+{"ref": "Jeremiah 6:23", "kind": "meaning", "severity": "high", "note": "bow and spear -> 'mountain, mountain'; cruel -> 'do wrong'; ride on horses -> 'go into the north winds'"}
+{"ref": "Jeremiah 6:25", "kind": "meaning", "severity": "high", "note": "negation lost: tells them to go to the field and walk the road"}
+{"ref": "Jeremiah 6:26", "kind": "meaning", "severity": "medium", "note": "'roll in dust' -> 'turn on the earth'; mourning/spoiler -> 'trouble'"}
+{"ref": "Jeremiah 6:27", "kind": "meaning", "severity": "medium", "note": "'tester among my people... test their ways' -> 'put among wrongdoers... I wrong their ways'"}
+{"ref": "Jeremiah 6:29", "kind": "meaning", "severity": "high", "note": "bellows/refiner garbled; 'the wicked are not cut off' -> 'the righteous are not killed'"}
+{"ref": "Jeremiah 6:30", "kind": "meaning", "severity": "high", "note": "'rejected silver' -> 'the mountain is killed'; 'the LORD rejected them' -> 'the LORD killed them'"}
+{"done": "Jeremiah 6", "verses": 30, "flagged": 24}
+{"ref": "Jeremiah 7:2", "kind": "meaning", "severity": "medium", "note": "'Hear the word of the LORD' -> 'be sorrowful at the word'"}
+{"ref": "Jeremiah 7:4", "kind": "meaning", "severity": "high", "note": "'Do not trust in deceptive words' -> 'know righteousness'; 'temple of the LORD' x3 -> 'house, place, place... is not this'"}
+{"ref": "Jeremiah 7:6", "kind": "meaning", "severity": "medium", "note": "foreigner -> 'quiet person', orphan -> 'son'; 'follow other gods to your harm' -> 'bring gods for yourselves'"}
+{"ref": "Jeremiah 7:7", "kind": "meaning", "severity": "low", "note": "'forever and always' -> 'this day and this day'; 'gave' -> 'will give'"}
+{"ref": "Jeremiah 7:8", "kind": "meaning", "severity": "medium", "note": "'deceptive words that will not help' -> 'salvation that does not wrong you'"}
+{"ref": "Jeremiah 7:9", "kind": "meaning", "severity": "high", "note": "steal/adultery -> 'kill' repeated; Baal spelled ဘဧ့ၤဘြံၤ (table ဘဧၤလး); 'burn incense' -> 'kill sorrow'"}
+{"ref": "Jeremiah 7:12", "kind": "name", "severity": "medium", "note": "Shiloh spelled ၡၤလၤ (table ၡံလိၤ); 'placed my name' -> 'placed my house'"}
+{"ref": "Jeremiah 7:14", "kind": "name", "severity": "medium", "note": "Shiloh spelled ရှံၣ် here (different again); house -> land"}
+{"ref": "Jeremiah 7:15", "kind": "name", "severity": "high", "note": "Ephraim rendered as a man 'Mr Aphri' (စီၤအၤဖရိၤ; Mason အ့ဖရဲၣ်); 'cast away' -> 'kill'"}
+{"ref": "Jeremiah 7:16", "kind": "meaning", "severity": "high", "note": "'do not pray for this people' -> 'know this people' (negation and prayer lost); 'I do not listen' garbled"}
+{"ref": "Jeremiah 7:18", "kind": "meaning", "severity": "high", "note": "wood -> fire; women -> sons; dough/cakes -> sorrow; queen of heaven -> 'king of heaven's fire'"}
+{"ref": "Jeremiah 7:19", "kind": "meaning", "severity": "medium", "note": "'faces put to shame' -> 'feet do not turn'"}
+{"ref": "Jeremiah 7:20", "kind": "meaning", "severity": "medium", "note": "animals -> 'great offerings', trees of field -> 'feet'; 'not quenched' -> 'not kill'"}
+{"ref": "Jeremiah 7:22", "kind": "name", "severity": "high", "note": "'land of Egypt' became 'land of Israel'"}
+{"ref": "Jeremiah 7:23", "kind": "meaning", "severity": "medium", "note": "'Hear my voice' -> 'know my death'"}
+{"ref": "Jeremiah 7:24", "kind": "meaning", "severity": "medium", "note": "'incline their ears' -> 'turn their voice'; 'backward not forward' -> 'returned and did not return'"}
+{"ref": "Jeremiah 7:25", "kind": "meaning", "severity": "medium", "note": "'came out of Egypt' -> 'returned from Egypt'; 'morning and evening' -> 'night and night'"}
+{"ref": "Jeremiah 7:26", "kind": "meaning", "severity": "medium", "note": "'hardened their necks more than their ancestors' garbled"}
+{"ref": "Jeremiah 7:27", "kind": "meaning", "severity": "medium", "note": "subjects wrong: 'you will not listen to you', 'you will not answer' (should be they)"}
+{"ref": "Jeremiah 7:29", "kind": "meaning", "severity": "high", "note": "'shave your head' -> 'mountain your head'; mourning -> trumpet; 'rejected' -> 'killed'"}
+{"ref": "Jeremiah 7:30", "kind": "meaning", "severity": "high", "note": "abominations became 'good and glorious things'; 'in my sight' -> 'in my peace'"}
+{"ref": "Jeremiah 7:31", "kind": "name", "severity": "medium", "note": "Topheth spelled တၤဖၤ (table လၢတိဖ့း); Valley of Son of Hinnom -> 'mountain of Mr Hinnom's son'; daughters -> sons; burn -> kill"}
+{"ref": "Jeremiah 7:32", "kind": "meaning", "severity": "medium", "note": "Hinnom spelled differently again (ဃံနၣ်); 'bury... no room' garbled"}
+{"ref": "Jeremiah 7:33", "kind": "meaning", "severity": "medium", "note": "corpses -> 'den'; birds of sky -> 'of the earth'; 'no one to scare away' garbled"}
+{"ref": "Jeremiah 7:34", "kind": "meaning", "severity": "medium", "note": "joy/gladness -> 'salvation' x2; bridegroom/bride -> 'wife' x2"}
+{"done": "Jeremiah 7", "verses": 34, "flagged": 25}
+{"ref": "Jeremiah 8:1", "kind": "meaning", "severity": "low", "note": "rulers -> kings repeated; 'from their tombs' -> 'from their skulls'"}
+{"ref": "Jeremiah 8:2", "kind": "meaning", "severity": "medium", "note": "host of the heavens -> 'of the earth'; 'spectacle/dung on the earth' -> 'salvation'"}
+{"ref": "Jeremiah 8:3", "kind": "meaning", "severity": "medium", "note": "'death more desirable than life' -> 'death will become salvation for life'; 'evil family' lost"}
+{"ref": "Jeremiah 8:6", "kind": "meaning", "severity": "medium", "note": "'no one grieved over wrongdoing' -> 'they do no wrong'; horse rushing to battle -> 'sorrow'"}
+{"ref": "Jeremiah 8:7", "kind": "meaning", "severity": "high", "note": "turtledove/swallow/crane -> 'fire head'; heavens -> earth; 'my people' -> 'my king'"}
+{"ref": "Jeremiah 8:8", "kind": "meaning", "severity": "high", "note": "'we are wise' -> 'we are saved'; 'quill of falsehood... liar' -> 'righteousness'"}
+{"ref": "Jeremiah 8:9", "kind": "meaning", "severity": "medium", "note": "the wise -> 'saviour'; 'what wisdom' -> 'what salvation'"}
+{"ref": "Jeremiah 8:10", "kind": "name", "severity": "high", "note": "invented persons Mr Nia, Mr Jacob, Mr Peter-like (ပ့းတရူး) for 'least to greatest, prophet to priest'"}
+{"ref": "Jeremiah 8:11", "kind": "meaning", "severity": "high", "note": "'bound up the wound lightly' -> 'sorrowful at the feet'; 'no peace' lacks negation"}
+{"ref": "Jeremiah 8:12", "kind": "loop", "severity": "medium", "note": "'in vain' (ကလီကလီ) repeated through the verse; shame/fall/stumble lost"}
+{"ref": "Jeremiah 8:13", "kind": "meaning", "severity": "medium", "note": "'gather/consume them' -> 'set them up'; 'leaf will wither' -> 'will die'; 'passes by' -> 'brings'"}
+{"ref": "Jeremiah 8:14", "kind": "meaning", "severity": "high", "note": "fortified cities -> 'pitiful cities'; hide -> swear; 'abandoned us' -> 'killed us'; bitter water -> sorrow water"}
+{"ref": "Jeremiah 8:15", "kind": "meaning", "severity": "medium", "note": "peace -> salvation; time of healing -> 'year of offering'"}
+{"ref": "Jeremiah 8:16", "kind": "meaning", "severity": "medium", "note": "horses/steeds -> 'mountain'"}
+{"ref": "Jeremiah 8:17", "kind": "meaning", "severity": "medium", "note": "vipers -> ကလူး (same word used for horses/clouds); 'no charm' garbled"}
+{"ref": "Jeremiah 8:19", "kind": "meaning", "severity": "medium", "note": "idols/vanities of foreign land -> 'vain feet'; Zion spelled စံယိာ်"}
+{"ref": "Jeremiah 8:20", "kind": "meaning", "severity": "high", "note": "harvest -> 'year of lifting'; summer -> night; 'we have not been saved' -> 'we did not destroy it'"}
+{"ref": "Jeremiah 8:21", "kind": "meaning", "severity": "medium", "note": "'brokenness' -> 'peace'; woman in childbirth -> 'a sower'"}
+{"ref": "Jeremiah 8:22", "kind": "name", "severity": "low", "note": "Gilead spelled ကၤလဧး (table ကံးလဧး)"}
+{"ref": "Jeremiah 8:23", "kind": "meaning", "severity": "medium", "note": "spring of tears -> 'blood water'; night -> 'hard day'"}
+{"done": "Jeremiah 8", "verses": 23, "flagged": 20}
+{"ref": "Jeremiah 9:1", "kind": "meaning", "severity": "medium", "note": "'spring of tears for my eyes' -> 'falling water for my heart'; wounded -> killed; trailing repeated question"}
+{"ref": "Jeremiah 9:2", "kind": "meaning", "severity": "high", "note": "'lodging in the wilderness / abandon my people' -> 'who will kill me... so I kill my people'"}
+{"ref": "Jeremiah 9:3", "kind": "meaning", "severity": "high", "note": "tongue like a bow -> 'like a plain'; 'shoot falsehood' -> 'shoot righteousness'"}
+{"ref": "Jeremiah 9:4", "kind": "meaning", "severity": "high", "note": "'beware of your neighbour, do not trust brothers' -> 'face your sorrow, know your father'; treachery -> righteousness"}
+{"ref": "Jeremiah 9:5", "kind": "meaning", "severity": "high", "note": "'learned to speak lies and commit injustice' -> 'know righteousness and do righteousness'"}
+{"ref": "Jeremiah 9:7", "kind": "meaning", "severity": "medium", "note": "'refine and test' -> 'kill and destroy'"}
+{"ref": "Jeremiah 9:8", "kind": "meaning", "severity": "medium", "note": "'sharpened arrow' lost; 'speak peace' -> 'speak lies'"}
+{"ref": "Jeremiah 9:9", "kind": "meaning", "severity": "medium", "note": "'punish' -> 'kill'; 'avenge my soul' -> 'kill myself'"}
+{"ref": "Jeremiah 9:10", "kind": "loop", "severity": "high", "note": "wailing -> killing; 'not so' repeated four times; birds/beasts fled -> 'killed'"}
+{"ref": "Jeremiah 9:11", "kind": "meaning", "severity": "medium", "note": "'heaps, haunt of jackals' -> 'sorrowful people'; Jerusalem typo ယရူၤၡၡၣ်"}
+{"ref": "Jeremiah 9:12", "kind": "meaning", "severity": "medium", "note": "'why has the land perished' -> 'who killed the land'; 'no one travels' -> 'who travels'"}
+{"ref": "Jeremiah 9:13", "kind": "name", "severity": "high", "note": "'the LORD said to me' became 'Jacob said'; 'forsaken my law' -> 'killed my salvation'"}
+{"ref": "Jeremiah 9:14", "kind": "meaning", "severity": "medium", "note": "stubborn desires -> sorrow; Baals/idols -> 'great offerings'"}
+{"ref": "Jeremiah 9:15", "kind": "meaning", "severity": "medium", "note": "bitter food / water of gall -> 'sorrow' / 'vain water'"}
+{"ref": "Jeremiah 9:17", "kind": "meaning", "severity": "high", "note": "wailing women and wise women -> 'a killer', repeated"}
+{"ref": "Jeremiah 9:18", "kind": "meaning", "severity": "medium", "note": "'lament for you' -> 'beg you'; tears/eyelids lost"}
+{"ref": "Jeremiah 9:19", "kind": "meaning", "severity": "high", "note": "'shattered/ashamed' -> 'empty/sorrowful'; 'abandoned the land' -> 'we killed our land'"}
+{"ref": "Jeremiah 9:20", "kind": "meaning", "severity": "medium", "note": "women -> 'fathers', daughters -> sons; 'hear' -> 'be sorrowful'; lament -> 'death'"}
+{"ref": "Jeremiah 9:21", "kind": "meaning", "severity": "medium", "note": "added 'O LORD'; children outside / youths in streets merged"}
+{"ref": "Jeremiah 9:22", "kind": "meaning", "severity": "medium", "note": "'as dung' -> 'as salvation'; stubble after the reaper -> 'sorrow'"}
+{"ref": "Jeremiah 9:23", "kind": "meaning", "severity": "high", "note": "wise -> 'saviour'; glory -> 'heart turning'; strong -> 'wise', rich -> 'peaceful'"}
+{"ref": "Jeremiah 9:24", "kind": "meaning", "severity": "high", "note": "'these I desire' flipped to 'I do not delight in this'; steadfast love -> salvation"}
+{"ref": "Jeremiah 9:25", "kind": "meaning", "severity": "high", "note": "circumcised/uncircumcised -> 'those who make sorrow / do not'"}
+{"done": "Jeremiah 9", "verses": 25, "flagged": 23}
+{"ref": "Jeremiah 10:1", "kind": "meaning", "severity": "medium", "note": "'Hear the word' rendered 'be sorrowful at' (ကိၢ်တၢ်ဂီၤ), a recurring confusion"}
+{"ref": "Jeremiah 10:2", "kind": "meaning", "severity": "medium", "note": "'signs of the heavens' -> 'greatness of the earth'; 'fear' -> 'be sorrowful'"}
+{"ref": "Jeremiah 10:3", "kind": "meaning", "severity": "medium", "note": "'customs are empty' garbled; 'tree cut from the forest' -> 'fire in water'"}
+{"ref": "Jeremiah 10:4", "kind": "meaning", "severity": "medium", "note": "silver -> 'sword?'; chisel and hammer lost; 'fixed, will not move' -> 'gathered'"}
+{"ref": "Jeremiah 10:5", "kind": "meaning", "severity": "high", "note": "'Do not fear them' became 'pray to them' (no negation); tamarisk -> 'fire fire' repeated"}
+{"ref": "Jeremiah 10:6", "kind": "meaning", "severity": "medium", "note": "'your name is great in power' -> 'your father is great in wisdom'"}
+{"ref": "Jeremiah 10:7", "kind": "meaning", "severity": "low", "note": "'Who would not fear you' -> 'who loves you'"}
+{"ref": "Jeremiah 10:8", "kind": "meaning", "severity": "medium", "note": "'their instruction is empty' -> 'their salvation is on it'; wood -> water"}
+{"ref": "Jeremiah 10:9", "kind": "missing", "severity": "medium", "note": "'will be their clothing, adorned with blue and purple' lost/garbled into 'in vain'"}
+{"ref": "Jeremiah 10:10", "kind": "missing", "severity": "medium", "note": "'At his wrath the earth quakes' missing; 'cannot endure his anger' -> 'do not please him'"}
+{"ref": "Jeremiah 10:12", "kind": "meaning", "severity": "medium", "note": "strength -> hand; wisdom/understanding -> 'salvation'; heavens -> earth"}
+{"ref": "Jeremiah 10:13", "kind": "meaning", "severity": "high", "note": "rain -> water from the earth; clouds and lightning both ကလူး; wind -> water from his heart"}
+{"ref": "Jeremiah 10:14", "kind": "meaning", "severity": "high", "note": "sculptor -> 'killer'; 'his image is false' flipped to 'is righteousness'"}
+{"ref": "Jeremiah 10:16", "kind": "meaning", "severity": "high", "note": "'Jacob's portion' -> 'Jacob's hand'; 'Israel his inheritance' -> 'great offering'; 'LORD of Hosts is his name' -> 'is his father'"}
+{"ref": "Jeremiah 10:18", "kind": "meaning", "severity": "medium", "note": "'scatter' (sling out) -> 'kill'"}
+{"ref": "Jeremiah 10:20", "kind": "meaning", "severity": "medium", "note": "children 'gone out' -> 'returned'; curtains -> 'trumpet'"}
+{"ref": "Jeremiah 10:21", "kind": "meaning", "severity": "high", "note": "shepherds -> 'killers'; 'did not seek' -> 'did not know'; flocks scattered -> 'land killed'"}
+{"ref": "Jeremiah 10:22", "kind": "meaning", "severity": "medium", "note": "earthquake/commotion -> 'sorrow'; haunt of jackals -> 'land of sorrowful people'"}
+{"ref": "Jeremiah 10:24", "kind": "meaning", "severity": "low", "note": "'discipline me' -> 'show me'; 'make me small' -> 'make me hot'"}
+{"done": "Jeremiah 10", "verses": 25, "flagged": 19}
+{"ref": "Jeremiah 11:2", "kind": "meaning", "severity": "medium", "note": "'Listen to the words' -> 'be sorrowful at the words'"}
+{"ref": "Jeremiah 11:3", "kind": "meaning", "severity": "medium", "note": "'Cursed is the man' -> 'let him be killed'"}
+{"ref": "Jeremiah 11:4", "kind": "name", "severity": "high", "note": "'land of Egypt' -> 'land of Israel'; iron furnace garbled"}
+{"ref": "Jeremiah 11:5", "kind": "meaning", "severity": "high", "note": "'flowing with milk and honey' -> 'with sword and bird'"}
+{"ref": "Jeremiah 11:6", "kind": "name", "severity": "high", "note": "'the LORD said to me' -> 'Jacob said'"}
+{"ref": "Jeremiah 11:7", "kind": "meaning", "severity": "medium", "note": "'rising early and testifying' -> 'I brought them, I brought them'; 'listen to my voice' garbled"}
+{"ref": "Jeremiah 11:8", "kind": "meaning", "severity": "medium", "note": "'incline ears' -> 'turn hands'; 'they did not do' -> 'you did not do'"}
+{"ref": "Jeremiah 11:9", "kind": "name", "severity": "high", "note": "'the LORD said to me' -> 'Jacob said'; conspiracy -> 'salvation gathered'"}
+{"ref": "Jeremiah 11:10", "kind": "missing", "severity": "medium", "note": "'walk after other gods to serve them' missing; 'refused to listen' -> 'did not know'"}
+{"ref": "Jeremiah 11:11", "kind": "meaning", "severity": "medium", "note": "'from which they will not escape' -> 'so they will not bring it'"}
+{"ref": "Jeremiah 11:12", "kind": "meaning", "severity": "medium", "note": "'burn incense' -> 'kill sorrow'"}
+{"ref": "Jeremiah 11:13", "kind": "meaning", "severity": "medium", "note": "altars -> 'salvation'; Baal spelled ဘဧၤ (table ဘဧၤလး)"}
+{"ref": "Jeremiah 11:14", "kind": "meaning", "severity": "high", "note": "'do not pray for this people' -> 'know this people'; 'I will not listen' -> 'I will not kill them'"}
+{"ref": "Jeremiah 11:15", "kind": "meaning", "severity": "medium", "note": "'my beloved' -> 'the one who pities me'; holy offerings/sacred flesh -> salvation and cloth"}
+{"ref": "Jeremiah 11:16", "kind": "meaning", "severity": "high", "note": "olive tree -> 'mountain'; 'called by the LORD's name' garbled; branches withered -> 'water sorrowful'"}
+{"ref": "Jeremiah 11:17", "kind": "name", "severity": "high", "note": "invented 'Mr Aharid (စီၤအၤဟရိၣ်) said' at start; incense to Baal -> 'sorrow on Baal'"}
+{"ref": "Jeremiah 11:19", "kind": "meaning", "severity": "medium", "note": "'cutting down a tree in its strength' -> 'water'; 'name no longer remembered' -> 'not know him'"}
+{"ref": "Jeremiah 11:20", "kind": "meaning", "severity": "medium", "note": "'judge of righteousness' -> 'saviour'; kidneys and hearts lost; vengeance -> sorrow"}
+{"ref": "Jeremiah 11:21", "kind": "meaning", "severity": "high", "note": "'Do not prophesy in the LORD's name' -> 'know righteousness in the LORD's word'; Anathoth spelled ဧၤနၤတူး (table ဧၤနသိး)"}
+{"ref": "Jeremiah 11:22", "kind": "loop", "severity": "medium", "note": "'therefore' x3; LORD of Hosts -> 'of the earth'; famine -> night; young men -> sons"}
+{"ref": "Jeremiah 11:23", "kind": "meaning", "severity": "medium", "note": "'people of Anathoth' -> 'kings of Anathoth', spelled အၤနၤတၤ"}
+{"done": "Jeremiah 11", "verses": 23, "flagged": 21}
+{"ref": "Jeremiah 12:2", "kind": "meaning", "severity": "medium", "note": "'took root' -> 'became sorrowful'; 'far from their thoughts' -> 'around in their heart' (contrast lost)"}
+{"ref": "Jeremiah 12:3", "kind": "meaning", "severity": "low", "note": "'consecrate me for the day of killing' -> 'wrong me'"}
+{"ref": "Jeremiah 12:4", "kind": "missing", "severity": "high", "note": "truncated: only the last clause survives; land mourning, vegetation withering, beasts and birds vanished all missing"}
+{"ref": "Jeremiah 12:5", "kind": "meaning", "severity": "high", "note": "running with feet / contending with horses -> 'sorrow'; Jordan -> ယၤဒၣ် 'sorrow'; land of peace -> 'holy land'"}
+{"ref": "Jeremiah 12:6", "kind": "meaning", "severity": "high", "note": "'Do not trust them' -> 'know them' (negation lost); 'called after you' -> 'please you'"}
+{"ref": "Jeremiah 12:7", "kind": "meaning", "severity": "high", "note": "'abandoned/forsaken/given' all -> 'killed'; 'beloved' -> 'myself'"}
+{"ref": "Jeremiah 12:8", "kind": "meaning", "severity": "high", "note": "'like a lion in the forest' -> 'cloth in water'; 'I have hated her' -> 'I pity her'"}
+{"ref": "Jeremiah 12:9", "kind": "meaning", "severity": "medium", "note": "'beasts of the field' -> 'skulls of the earth'"}
+{"ref": "Jeremiah 12:10", "kind": "meaning", "severity": "medium", "note": "shepherds lost; 'defiled my portion' -> 'made my salvation vain'"}
+{"ref": "Jeremiah 12:11", "kind": "meaning", "severity": "medium", "note": "desolation -> killing throughout"}
+{"ref": "Jeremiah 12:12", "kind": "meaning", "severity": "medium", "note": "'no peace for all flesh' -> 'peace does not come to a killer'"}
+{"ref": "Jeremiah 12:13", "kind": "meaning", "severity": "medium", "note": "'sown wheat, reaped thorns, labored without profit, ashamed of harvest' garbled into sorrow"}
+{"ref": "Jeremiah 12:14", "kind": "meaning", "severity": "high", "note": "'evil neighbours who touch my inheritance' garbled; uproot/cast out -> 'kill' (incl. 'kill Judah')"}
+{"ref": "Jeremiah 12:15", "kind": "meaning", "severity": "high", "note": "'have mercy on them' -> 'put them in vain'"}
+{"ref": "Jeremiah 12:16", "kind": "meaning", "severity": "high", "note": "'if they learn' -> 'so they do not know'; 'my people' -> 'my king'; 'swear by my name' -> 'with my nations'; Baal ဘဧၣ်"}
+{"done": "Jeremiah 12", "verses": 17, "flagged": 15}
+{"ref": "Jeremiah 13:1", "kind": "meaning", "severity": "high", "note": "'buy a linen sash, put it around your waist' -> 'bring sorrow with cloth, put it in your hand'"}
+{"ref": "Jeremiah 13:2", "kind": "meaning", "severity": "medium", "note": "sash -> 'sorrow'; waist -> hand"}
+{"ref": "Jeremiah 13:3", "kind": "name", "severity": "high", "note": "inserted 'Jacob said'; 'a second time' -> 'two persons'"}
+{"ref": "Jeremiah 13:4", "kind": "missing", "severity": "medium", "note": "'Take the sash you bought and are wearing' missing; Euphrates spelled ဖရၤ (table ဖရၤသး)"}
+{"ref": "Jeremiah 13:6", "kind": "meaning", "severity": "medium", "note": "'after many days' -> 'that day'; sash -> sorrow"}
+{"ref": "Jeremiah 13:7", "kind": "loop", "severity": "medium", "note": "'came back' clause repeated; 'ruined, good for nothing' -> 'I did nothing'; Euphrates ဖရၤရၤ"}
+{"ref": "Jeremiah 13:8", "kind": "name", "severity": "high", "note": "inserted 'Jacob said'"}
+{"ref": "Jeremiah 13:9", "kind": "meaning", "severity": "medium", "note": "'ruin the pride' -> 'kill the peace'"}
+{"ref": "Jeremiah 13:11", "kind": "meaning", "severity": "medium", "note": "sash/waist -> sorrow/hand; house -> father; 'known' -> salvation; 'they' -> 'you'"}
+{"ref": "Jeremiah 13:12", "kind": "meaning", "severity": "medium", "note": "'Do we not know' -> 'we know' (negation lost)"}
+{"ref": "Jeremiah 13:13", "kind": "meaning", "severity": "medium", "note": "'fill with drunkenness' -> 'set up with drinking'; inhabitants -> fathers"}
+{"ref": "Jeremiah 13:14", "kind": "meaning", "severity": "high", "note": "ends 'so that I will not kill them' (intent flipped)"}
+{"ref": "Jeremiah 13:15", "kind": "meaning", "severity": "medium", "note": "'Do not be arrogant' -> 'do not be sorrowful'; listen -> sorrow"}
+{"ref": "Jeremiah 13:16", "kind": "meaning", "severity": "medium", "note": "'before the sun darkens' -> 'today does not turn'; 'wait for the light' missing"}
+{"ref": "Jeremiah 13:17", "kind": "meaning", "severity": "medium", "note": "'weep in secret' -> 'my heart will die'; flock -> ကလူး"}
+{"ref": "Jeremiah 13:18", "kind": "meaning", "severity": "high", "note": "queen mother -> 'O king'; crown -> 'trumpet skull'; 'has fallen' -> 'rested'"}
+{"ref": "Jeremiah 13:19", "kind": "loop", "severity": "high", "note": "Negev -> 'sorrow land'; exiles -> 'returned' repeated three times (meaning flipped)"}
+{"ref": "Jeremiah 13:20", "kind": "meaning", "severity": "medium", "note": "flock -> 'your cloth/heart'"}
+{"ref": "Jeremiah 13:21", "kind": "meaning", "severity": "medium", "note": "garbled subjects; 'woman in childbirth' -> 'a small person'"}
+{"ref": "Jeremiah 13:22", "kind": "meaning", "severity": "medium", "note": "'because of your sin your back is bared' -> 'your sorrow is empty'"}
+{"ref": "Jeremiah 13:23", "kind": "meaning", "severity": "high", "note": "skin/spots -> 'skull'; leopard -> ဝံဖိ; 'if you have learned evil' -> 'if I know good'; Cush spelled ကၤရှူ (table ကူၤၡး)"}
+{"ref": "Jeremiah 13:24", "kind": "meaning", "severity": "medium", "note": "stubble driven by wind -> 'flesh in water'"}
+{"ref": "Jeremiah 13:25", "kind": "meaning", "severity": "high", "note": "'forgotten me and trusted in lies' -> 'you keep me and I keep death'"}
+{"ref": "Jeremiah 13:26", "kind": "meaning", "severity": "low", "note": "'expose your skirts' -> 'bring you before your face'; disgrace -> sorrow"}
+{"ref": "Jeremiah 13:27", "kind": "meaning", "severity": "medium", "note": "adultery/prostitution -> 'sorrow'; 'how long' -> 'where'"}
+{"done": "Jeremiah 13", "verses": 27, "flagged": 25}
+{"ref": "Jeremiah 14:1", "kind": "missing", "severity": "medium", "note": "'concerning the droughts' -> 'for this day'"}
+{"ref": "Jeremiah 14:2", "kind": "meaning", "severity": "low", "note": "'its people are darkened' -> 'its kings are empty'"}
+{"ref": "Jeremiah 14:3", "kind": "meaning", "severity": "medium", "note": "'found no water' -> 'looked at water' (negation lost); leaders -> kings"}
+{"ref": "Jeremiah 14:4", "kind": "meaning", "severity": "medium", "note": "'the ground perished, no rain' garbled; farmers -> 'gathered people'"}
+{"ref": "Jeremiah 14:5", "kind": "meaning", "severity": "medium", "note": "deer -> birds; 'gave birth' -> 'came to the mountain'; 'no pasture' -> 'not pleased'"}
+{"ref": "Jeremiah 14:6", "kind": "loop", "severity": "medium", "note": "wild donkeys -> 'sorrow'; 'their heart is sorrowful' repeated; no grass lost"}
+{"ref": "Jeremiah 14:7", "kind": "meaning", "severity": "medium", "note": "'for your name's sake' -> 'for your house'"}
+{"ref": "Jeremiah 14:8", "kind": "meaning", "severity": "medium", "note": "'Hope of Israel... who saves' -> 'peace of Israel... whom I set up'; foreigner -> resting person"}
+{"ref": "Jeremiah 14:9", "kind": "meaning", "severity": "medium", "note": "'man in dreams' -> 'happy man'; 'cannot save' -> 'does no wrong'; 'your name is called on us' -> 'your father'"}
+{"ref": "Jeremiah 14:10", "kind": "meaning", "severity": "medium", "note": "'loved to wander' garbled; 'not afraid' -> 'not pleased'"}
+{"ref": "Jeremiah 14:11", "kind": "meaning", "severity": "high", "note": "inserted 'Jacob said'; 'Do not pray for this people' flipped to 'Pray for this people'"}
+{"ref": "Jeremiah 14:12", "kind": "meaning", "severity": "high", "note": "'if they fast' -> 'if they kill'; 'not hear' -> 'not know'; famine -> 'burnt offering'"}
+{"ref": "Jeremiah 14:14", "kind": "meaning", "severity": "high", "note": "'prophesying lies' -> 'speak death'; 'they prophesy lies to you' -> 'they know righteousness for you'"}
+{"ref": "Jeremiah 14:15", "kind": "meaning", "severity": "medium", "note": "'prophesy in my name' -> 'know righteousness in my house'; 'finished by famine' -> 'die of death'"}
+{"ref": "Jeremiah 14:16", "kind": "meaning", "severity": "low", "note": "daughters -> sons; famine -> trouble"}
+{"ref": "Jeremiah 14:17", "kind": "meaning", "severity": "medium", "note": "'let your eyes flow with tears' -> 'let your heart bring'; 'crushed by a great wound' -> 'killed like sorrow'"}
+{"ref": "Jeremiah 14:18", "kind": "meaning", "severity": "low", "note": "field and city both 'land'; famine -> trouble"}
+{"ref": "Jeremiah 14:19", "kind": "name", "severity": "medium", "note": "Zion -> ၡံယၤ; 'rejected' -> 'killed'; peace -> holiness"}
+{"ref": "Jeremiah 14:21", "kind": "meaning", "severity": "high", "note": "'do not break your covenant' -> 'make your covenant vain' (negation lost); throne -> skull"}
+{"ref": "Jeremiah 14:22", "kind": "meaning", "severity": "medium", "note": "'sends rain' -> 'sets sorrow'; heavens -> earth"}
+{"done": "Jeremiah 14", "verses": 22, "flagged": 20}
+{"ref": "Jeremiah 15:1", "kind": "name", "severity": "high", "note": "'The LORD said to me' -> 'Mr Shemuel said'; 'send them away from me' -> 'bring them back to me'"}
+{"ref": "Jeremiah 15:2", "kind": "meaning", "severity": "medium", "note": "captivity -> sorrow; famine -> trouble"}
+{"ref": "Jeremiah 15:3", "kind": "meaning", "severity": "medium", "note": "dogs lost; birds of the heavens -> of the earth; beasts -> 'killing'"}
+{"ref": "Jeremiah 15:4", "kind": "name", "severity": "low", "note": "Manasseh spelled မနါၡါ (table မနၤရှ့ၤ); Jerusalem ယရူၤၡၢ်"}
+{"ref": "Jeremiah 15:5", "kind": "meaning", "severity": "medium", "note": "'pity you' -> 'do so with you'; mourn -> beg; peace -> salvation"}
+{"ref": "Jeremiah 15:6", "kind": "meaning", "severity": "high", "note": "'turned away from me / go backward' -> 'returned to me' (flipped)"}
+{"ref": "Jeremiah 15:7", "kind": "meaning", "severity": "medium", "note": "'made orphans of them' -> 'like a son'; 'destroyed' -> 'scatter'"}
+{"ref": "Jeremiah 15:8", "kind": "meaning", "severity": "medium", "note": "'more than the sand of the sea' -> 'like the sea's skull'; mother -> father; noon -> today"}
+{"ref": "Jeremiah 15:9", "kind": "meaning", "severity": "medium", "note": "'she who bore seven' -> 'seven bore her'; sun struck -> 'brought away'; remnant lost"}
+{"ref": "Jeremiah 15:10", "kind": "meaning", "severity": "high", "note": "'Alas, mother, that you bore me' -> 'my father, be hot; O LORD, you bore me'; cursing lost"}
+{"ref": "Jeremiah 15:13", "kind": "meaning", "severity": "medium", "note": "treasures -> salvation; 'plunder without price' -> 'for offerings, I will not take'"}
+{"ref": "Jeremiah 15:15", "kind": "meaning", "severity": "high", "note": "'avenge me' -> 'make me vain'; 'Do not take me away' lost negation; 'borne disgrace' -> 'made vain'"}
+{"ref": "Jeremiah 15:16", "kind": "meaning", "severity": "high", "note": "joy and rejoicing -> 'sorrow' and 'pity'; 'your name called on me, LORD of Hosts' -> 'LORD, I will bring you'"}
+{"ref": "Jeremiah 15:17", "kind": "meaning", "severity": "medium", "note": "mockers -> sorrowful; 'I sat alone' -> 'I did not sit even once'"}
+{"ref": "Jeremiah 15:18", "kind": "meaning", "severity": "medium", "note": "'my pain endless, wound incurable' -> 'how is my peace good'"}
+{"ref": "Jeremiah 15:19", "kind": "meaning", "severity": "high", "note": "'utter precious words' -> 'speak lies'"}
+{"ref": "Jeremiah 15:20", "kind": "meaning", "severity": "medium", "note": "'fortified wall of bronze' garbled; 'not overcome you' -> 'not wrong you'; 'save' -> 'set up'"}
+{"ref": "Jeremiah 15:21", "kind": "loop", "severity": "medium", "note": "wicked and violent both 'liars', clause repeated; rescue/redeem -> 'set up'"}
+{"done": "Jeremiah 15", "verses": 21, "flagged": 18}
+{"ref": "Jeremiah 16:1", "kind": "name", "severity": "high", "note": "inserted 'Mr Silu (စီၤစီလူး) said'"}
+{"ref": "Jeremiah 16:2", "kind": "meaning", "severity": "high", "note": "prohibition lost: no တ negator, reads as 'you must take a wife... sons'; daughters -> 'my sons'"}
+{"ref": "Jeremiah 16:3", "kind": "meaning", "severity": "high", "note": "'born / gave them life / begot' all -> 'killed'; mothers -> fathers"}
+{"ref": "Jeremiah 16:4", "kind": "meaning", "severity": "high", "note": "plague -> trouble; 'not mourned' -> 'not killed'; 'not buried' -> 'not sown'; corpses as food for birds/beasts garbled"}
+{"ref": "Jeremiah 16:5", "kind": "meaning", "severity": "high", "note": "'Do not enter the house of mourning' lacks negation; 'taken away my peace, love, compassion' -> 'kill my salvation/worship', repeated"}
+{"ref": "Jeremiah 16:6", "kind": "meaning", "severity": "medium", "note": "great and small -> 'many and many'; 'not mourned' -> 'not killed'; shave head/cut beard -> 'burn'"}
+{"ref": "Jeremiah 16:7", "kind": "meaning", "severity": "medium", "note": "mourning feast -> 'trouble'; 'father or mother' -> 'husband and wife'"}
+{"ref": "Jeremiah 16:8", "kind": "meaning", "severity": "high", "note": "'You must not go to a banquet' lacks negation"}
+{"ref": "Jeremiah 16:9", "kind": "meaning", "severity": "medium", "note": "'remove' -> 'kill'; joy/gladness -> salvation; bridegroom/bride -> 'wife' x2"}
+{"ref": "Jeremiah 16:10", "kind": "meaning", "severity": "high", "note": "'all this great evil' -> 'this holy thing'"}
+{"ref": "Jeremiah 16:11", "kind": "meaning", "severity": "low", "note": "'worshiped them' -> 'turned them away'"}
+{"ref": "Jeremiah 16:13", "kind": "meaning", "severity": "medium", "note": "'serve other gods day and night' garbled ('work there day and today'); you and ancestors confused"}
+{"ref": "Jeremiah 16:14", "kind": "name", "severity": "high", "note": "'land of Egypt' -> 'land of Israel'"}
+{"ref": "Jeremiah 16:16", "kind": "meaning", "severity": "medium", "note": "fishermen and hunters both 'watchers'; mountain and hill identical"}
+{"ref": "Jeremiah 16:18", "kind": "loop", "severity": "medium", "note": "'repay double' lost; 'do not make my land...' repeated three times"}
+{"ref": "Jeremiah 16:19", "kind": "meaning", "severity": "high", "note": "stronghold -> 'mountain'; 'inherited false gods, no benefit' -> 'fathers put priests in hand so they do no wrong'"}
+{"ref": "Jeremiah 16:21", "kind": "meaning", "severity": "high", "note": "'make them know my hand' -> 'I will know them'; 'my name is the LORD' -> 'my father is the LORD'"}
+{"done": "Jeremiah 16", "verses": 21, "flagged": 17}
+{"ref": "Jeremiah 17:1", "kind": "meaning", "severity": "medium", "note": "iron pen/diamond point lost; horns of altars -> 'salvation horns'"}
+{"ref": "Jeremiah 17:2", "kind": "meaning", "severity": "low", "note": "flourishing tree -> mountain, repeated"}
+{"ref": "Jeremiah 17:3", "kind": "meaning", "severity": "medium", "note": "treasures -> salvation; high places -> 'big lands'"}
+{"ref": "Jeremiah 17:5", "kind": "meaning", "severity": "high", "note": "'Cursed who trusts in man... turns from the LORD' -> 'who acts like a person... acts like the LORD, let him be killed'"}
+{"ref": "Jeremiah 17:6", "kind": "meaning", "severity": "medium", "note": "bush in desert -> 'picture'; salt land lost"}
+{"ref": "Jeremiah 17:7", "kind": "meaning", "severity": "high", "note": "'Blessed is the one who trusts in the LORD' -> 'who acts like the LORD, let him be wronged' (flipped)"}
+{"ref": "Jeremiah 17:8", "kind": "meaning", "severity": "high", "note": "tree -> water; 'not fear heat' -> 'you do not look'; green leaves -> 'his way is empty'; fruit lost"}
+{"ref": "Jeremiah 17:11", "kind": "meaning", "severity": "medium", "note": "partridge -> mountain; fool -> sorrowful; 'middle of his days' -> today"}
+{"ref": "Jeremiah 17:12", "kind": "meaning", "severity": "medium", "note": "throne -> skull; sanctuary -> 'roof's skull'"}
+{"ref": "Jeremiah 17:13", "kind": "meaning", "severity": "medium", "note": "'Hope of Israel' -> 'sorrow of Israel'; 'put to shame' -> 'be sorrowful'"}
+{"ref": "Jeremiah 17:14", "kind": "loop", "severity": "high", "note": "'heal me / save me' -> 'put down my heart' repeated; praise -> salvation"}
+{"ref": "Jeremiah 17:16", "kind": "missing", "severity": "medium", "note": "'not burdened by following you' -> 'I did not wrong you'; 'right before your face' missing"}
+{"ref": "Jeremiah 17:17", "kind": "loop", "severity": "high", "note": "one clause repeated three times; 'be my refuge in the day of evil' missing"}
+{"ref": "Jeremiah 17:18", "kind": "meaning", "severity": "medium", "note": "'let me not be ashamed' -> 'I will wrong me'; terrified -> 'look in the face'"}
+{"ref": "Jeremiah 17:20", "kind": "meaning", "severity": "medium", "note": "'all who dwell in Jerusalem' -> 'kings of Jerusalem'; hear -> sorrow"}
+{"ref": "Jeremiah 17:21", "kind": "meaning", "severity": "high", "note": "'do not carry a burden on the Sabbath' lacks negation; 'be careful' -> 'put yourselves down'"}
+{"ref": "Jeremiah 17:22", "kind": "meaning", "severity": "high", "note": "'do not carry... do no work' both lack negation (reads as commands)"}
+{"ref": "Jeremiah 17:23", "kind": "meaning", "severity": "medium", "note": "'incline their ears' -> 'turn their water'"}
+{"ref": "Jeremiah 17:25", "kind": "meaning", "severity": "high", "note": "throne -> mouth; chariots -> 'north wind'; horses -> 'lies'"}
+{"ref": "Jeremiah 17:26", "kind": "meaning", "severity": "medium", "note": "lowlands/mountains both 'mountain'; Negev -> 'Sabbath'; offerings -> salvation; Benjamin ဘံၣ်ယၤမ့လး (table ဘံၣ်ယၤမံၣ်)"}
+{"ref": "Jeremiah 17:27", "kind": "meaning", "severity": "medium", "note": "towers -> mountain; 'not be extinguished' -> 'not kill'"}
+{"done": "Jeremiah 17", "verses": 27, "flagged": 21}
+{"ref": "Jeremiah 18:1", "kind": "loop", "severity": "medium", "note": "'The LORD says, the LORD says'; 'came to Jeremiah' missing"}
+{"ref": "Jeremiah 18:2", "kind": "meaning", "severity": "medium", "note": "potter -> 'a sower'; 'go down' -> 'return'"}
+{"ref": "Jeremiah 18:3", "kind": "meaning", "severity": "medium", "note": "potter -> 'sorrowful person'; clay -> water"}
+{"ref": "Jeremiah 18:4", "kind": "meaning", "severity": "medium", "note": "vessel -> 'ship' (ကဘီ); potter -> 'trumpet maker'; broken/remade sense garbled"}
+{"ref": "Jeremiah 18:5", "kind": "name", "severity": "high", "note": "inserted 'Jacob said'"}
+{"ref": "Jeremiah 18:6", "kind": "meaning", "severity": "medium", "note": "potter/clay -> 'trumpet maker / gold'; first question garbled"}
+{"ref": "Jeremiah 18:7", "kind": "meaning", "severity": "medium", "note": "kingdom -> 'a king'; uproot/destroy/ruin -> 'kill' x3"}
+{"ref": "Jeremiah 18:8", "kind": "loop", "severity": "high", "note": "'I will relent' -> 'I am angry'; 'I will not bring it back' repeated three times"}
+{"ref": "Jeremiah 18:10", "kind": "meaning", "severity": "high", "note": "'I will relent from the good I planned' flipped to 'I will do good to it'"}
+{"ref": "Jeremiah 18:11", "kind": "meaning", "severity": "high", "note": "'I am making evil plans against you' -> 'I know your good' twice; 'turn back from your evil ways' garbled"}
+{"ref": "Jeremiah 18:13", "kind": "meaning", "severity": "medium", "note": "'ask among the nations' -> 'look on the earth'; virgin -> 'small person'; outrage -> lies"}
+{"ref": "Jeremiah 18:14", "kind": "meaning", "severity": "medium", "note": "snow -> mountain; stream from source garbled"}
+{"ref": "Jeremiah 18:15", "kind": "meaning", "severity": "medium", "note": "'forgotten me' -> 'hard on me'; incense -> sorrow"}
+{"ref": "Jeremiah 18:16", "kind": "meaning", "severity": "medium", "note": "byword/hissing -> salvation/vain"}
+{"ref": "Jeremiah 18:17", "kind": "meaning", "severity": "medium", "note": "'like a dry wind' missing; disaster -> sorrow"}
+{"ref": "Jeremiah 18:18", "kind": "loop", "severity": "high", "note": "'devise a plan against Jeremiah' -> 'do wrong for Jeremiah'; 'salvation' repeated; 'strike with words / not listen' -> 'kill him' twice"}
+{"ref": "Jeremiah 18:20", "kind": "meaning", "severity": "medium", "note": "'repay good with evil' reversed; 'remember me' -> 'please me'; 'turn your anger away' -> 'make your heart vain'"}
+{"ref": "Jeremiah 18:21", "kind": "name", "severity": "high", "note": "inserted 'Israelites' (ယံၣ်စရ့လးဖိ) kill them; hunger -> trouble; men -> wives; battle -> Sabbath/night"}
+{"ref": "Jeremiah 18:22", "kind": "meaning", "severity": "low", "note": "sudden raiders -> 'killers today'"}
+{"ref": "Jeremiah 18:23", "kind": "meaning", "severity": "high", "note": "'Do not cover their guilt / do not wipe out their sin' lacks negation (reads as a plea to cover it)"}
+{"done": "Jeremiah 18", "verses": 23, "flagged": 20}
+{"ref": "Jeremiah 19:1", "kind": "meaning", "severity": "high", "note": "'buy a clay jar from a potter' -> 'eat the sower'"}
+{"ref": "Jeremiah 19:2", "kind": "name", "severity": "medium", "note": "Valley of Ben Hinnom -> 'mountain of Mr Hinnom Mr son'"}
+{"ref": "Jeremiah 19:3", "kind": "meaning", "severity": "medium", "note": "'people of Jerusalem' -> 'kings of Jerusalem'; hear -> sorrow"}
+{"ref": "Jeremiah 19:4", "kind": "meaning", "severity": "medium", "note": "incense -> 'kill sorrow'; 'filled with innocent blood' -> 'scattered with blood of the unjust'"}
+{"ref": "Jeremiah 19:5", "kind": "meaning", "severity": "high", "note": "'burn their children' -> 'kill their father'; high places -> 'Baal's land'"}
+{"ref": "Jeremiah 19:6", "kind": "name", "severity": "low", "note": "Ben Hinnom -> 'mountain Mr Hinnoya'; Topheth တၤဖၤ"}
+{"ref": "Jeremiah 19:7", "kind": "meaning", "severity": "medium", "note": "'destroy the counsel' -> 'make the words unjust'; beasts -> feet"}
+{"ref": "Jeremiah 19:8", "kind": "meaning", "severity": "medium", "note": "wasteland -> earth; mockery -> killers; wounds -> heart"}
+{"ref": "Jeremiah 19:9", "kind": "loop", "severity": "medium", "note": "daughters -> sons; neighbour -> father; clauses repeated"}
+{"ref": "Jeremiah 19:10", "kind": "missing", "severity": "high", "note": "'break the jar' missing; only 'in vain before the men'"}
+{"ref": "Jeremiah 19:11", "kind": "meaning", "severity": "medium", "note": "shatter -> kill; 'cannot be repaired' -> 'so they do not do good'; bury -> 'sleep'"}
+{"ref": "Jeremiah 19:13", "kind": "meaning", "severity": "medium", "note": "rooftops -> 'road of the earth'; incense -> 'kill sorrow'; libations -> burnt offerings"}
+{"ref": "Jeremiah 19:14", "kind": "meaning", "severity": "medium", "note": "'to prophesy' -> 'about the prophet'; courtyard -> 'mouth'"}
+{"done": "Jeremiah 19", "verses": 15, "flagged": 13}
+{"ref": "Jeremiah 20:1", "kind": "name", "severity": "high", "note": "'Pashhur son of Immer' -> 'Mr Amar Mr Pashur'; Pashhur spelled ပၤရှူၤ (table ပၣ်ၡဃူၢ်); 'chief officer' and 'heard' missing"}
+{"ref": "Jeremiah 20:2", "kind": "meaning", "severity": "high", "note": "'struck Jeremiah' -> 'killed the prophet Jeremiah'; stocks -> mountain"}
+{"ref": "Jeremiah 20:3", "kind": "meaning", "severity": "medium", "note": "'next day' -> today; 'called your name' -> 'your father'"}
+{"ref": "Jeremiah 20:6", "kind": "meaning", "severity": "medium", "note": "captivity -> sorrow; 'prophesied falsely' -> 'spoke of the prophet's death'"}
+{"ref": "Jeremiah 20:7", "kind": "loop", "severity": "medium", "note": "'made me vain' repeated five times; overpowered/prevailed and laughingstock lost"}
+{"ref": "Jeremiah 20:8", "kind": "meaning", "severity": "medium", "note": "'shame all day' -> 'killing me today'"}
+{"ref": "Jeremiah 20:9", "kind": "meaning", "severity": "high", "note": "'I will not mention him' -> 'I will know him' (negation lost); fire shut in my bones lost; sorrow repeated"}
+{"ref": "Jeremiah 20:10", "kind": "meaning", "severity": "medium", "note": "'denounce him' -> 'know him' x2; 'watching for my fall' -> 'set my enemies'"}
+{"ref": "Jeremiah 20:11", "kind": "meaning", "severity": "medium", "note": "'will not prevail' -> 'not wrong him'; 'they do not understand' -> 'you do not know'"}
+{"ref": "Jeremiah 20:12", "kind": "loop", "severity": "medium", "note": "'let me see your vengeance' -> sorrow, repeated; 'tests the righteous, sees heart and mind' lost"}
+{"ref": "Jeremiah 20:13", "kind": "meaning", "severity": "high", "note": "'sing/praise' -> 'make holy' x2; the poor -> 'enemy'"}
+{"ref": "Jeremiah 20:14", "kind": "meaning", "severity": "medium", "note": "'Cursed be the day I was born' -> 'may the day kill me'; mother bore me missing"}
+{"ref": "Jeremiah 20:15", "kind": "meaning", "severity": "high", "note": "'Cursed be the man' missing; 'a son is born to you' -> 'a son brought you away'"}
+{"ref": "Jeremiah 20:16", "kind": "meaning", "severity": "medium", "note": "'did not relent' -> 'did not wrong'; dawn -> night; midday -> today"}
+{"ref": "Jeremiah 20:17", "kind": "meaning", "severity": "high", "note": "inserted 'the LORD says'; mother -> father; womb/grave sense lost"}
+{"ref": "Jeremiah 20:18", "kind": "meaning", "severity": "medium", "note": "'came out of the womb' -> 'returned today'; toil -> offerings; shame -> trouble"}
+{"done": "Jeremiah 20", "verses": 18, "flagged": 16}
+{"ref": "Jeremiah 21:1", "kind": "name", "severity": "low", "note": "message -> 'salvation'; Malchiah/Maaseiah/Zephaniah spellings unverified, father-son order blurred"}
+{"ref": "Jeremiah 21:2", "kind": "meaning", "severity": "medium", "note": "'inquire of the LORD' -> 'know the LORD'; 'all his wonders' missing; Nebuchadrezzar spelled နဘူၤဃးဒရိၡၤ"}
+{"ref": "Jeremiah 21:4", "kind": "meaning", "severity": "medium", "note": "'turn back the weapons of war' -> 'bring soldiers'; Babylon -> ဘ့ၤသံၣ်"}
+{"ref": "Jeremiah 21:5", "kind": "meaning", "severity": "medium", "note": "'I will fight against you' -> 'I will bring you'"}
+{"ref": "Jeremiah 21:6", "kind": "meaning", "severity": "medium", "note": "beast -> 'killing'; 'great plague' missing"}
+{"ref": "Jeremiah 21:7", "kind": "meaning", "severity": "low", "note": "servants -> fathers; plague -> trouble; 'not pity' -> 'not be happy'"}
+{"ref": "Jeremiah 21:10", "kind": "meaning", "severity": "medium", "note": "'for evil and not for good' garbled; 'burned with fire' -> 'killed with fire'"}
+{"ref": "Jeremiah 21:11", "kind": "meaning", "severity": "medium", "note": "'listen to the word' -> 'be sorrowful at the word'"}
+{"ref": "Jeremiah 21:12", "kind": "meaning", "severity": "medium", "note": "'in the morning' -> today; 'deliver the oppressed from the oppressor' -> 'bring wrongdoer from wrongdoer'; 'no one can quench' -> 'you kill no one'"}
+{"ref": "Jeremiah 21:13", "kind": "meaning", "severity": "medium", "note": "valley/plain -> 'mountain'; 'who will attack us' -> 'who will kill us'"}
+{"ref": "Jeremiah 21:14", "kind": "meaning", "severity": "medium", "note": "'fire in its forest' -> 'fire in its water'"}
+{"done": "Jeremiah 21", "verses": 14, "flagged": 12}
+{"ref": "Jeremiah 22:2", "kind": "meaning", "severity": "medium", "note": "'sit on the throne of David' -> 'listen in David's mouth'; servants -> 'priest-son'; hear -> 'bring'"}
+{"ref": "Jeremiah 22:3", "kind": "meaning", "severity": "high", "note": "'Do not mistreat the foreigner, orphan, widow' -> 'destroy the foreigner...' (negation lost)"}
+{"ref": "Jeremiah 22:4", "kind": "loop", "severity": "medium", "note": "chariots/horses -> 'mountain' and 'north wind' repeated"}
+{"ref": "Jeremiah 22:5", "kind": "loop", "severity": "low", "note": "ruin -> 'fall fall'"}
+{"ref": "Jeremiah 22:6", "kind": "name", "severity": "medium", "note": "Lebanon -> ဘၤရူၤၡၢ် (table လဘၤနိၣ်); 'city not inhabited' -> 'a king'"}
+{"ref": "Jeremiah 22:7", "kind": "meaning", "severity": "medium", "note": "choice cedars -> 'cloth'"}
+{"ref": "Jeremiah 22:8", "kind": "meaning", "severity": "medium", "note": "'this great city' -> 'this great king'"}
+{"ref": "Jeremiah 22:10", "kind": "meaning", "severity": "medium", "note": "'wail for the one going into exile' -> 'for the one who makes hot'; 'land of his birth' lost"}
+{"ref": "Jeremiah 22:11", "kind": "name", "severity": "medium", "note": "Shallum and Jehoiakim garbled into 'Mr Jehoiakim Mr Shala' twice; 'left this place' -> 'returned from this land'"}
+{"ref": "Jeremiah 22:13", "kind": "meaning", "severity": "medium", "note": "'Woe' -> 'he is wrong'; 'workers toil for nothing' -> 'workers do injustice'"}
+{"ref": "Jeremiah 22:14", "kind": "meaning", "severity": "medium", "note": "windows/cedar lost; 'anoint with oil' -> 'burn with cloth'"}
+{"ref": "Jeremiah 22:16", "kind": "meaning", "severity": "high", "note": "'ruled in favour of the oppressed and poor' -> 'for wrongdoers and priests'"}
+{"ref": "Jeremiah 22:17", "kind": "meaning", "severity": "medium", "note": "'your eyes' -> 'your heart'; 'greedy for gain' -> 'bring yourself'"}
+{"ref": "Jeremiah 22:18", "kind": "meaning", "severity": "high", "note": "'They will not mourn for him: Woe brother...' -> 'they will not kill him; may he be happy...'; names garbled"}
+{"ref": "Jeremiah 22:19", "kind": "meaning", "severity": "medium", "note": "donkey -> ကလူး; 'buried' -> 'sown'"}
+{"ref": "Jeremiah 22:20", "kind": "meaning", "severity": "low", "note": "lovers 'shattered' -> 'killed'; Lebanon spelled လဘၤနၣ်"}
+{"ref": "Jeremiah 22:21", "kind": "meaning", "severity": "high", "note": "'I will not listen' -> 'I will listen' (negation lost); youth -> 'son'"}
+{"ref": "Jeremiah 22:22", "kind": "meaning", "severity": "medium", "note": "shepherds -> killers; 'scattered by wind' -> 'go into water'; shame -> trouble"}
+{"ref": "Jeremiah 22:23", "kind": "name", "severity": "high", "note": "'take pride in your cedars' -> 'act like Karen people (ပှၤကၤရံဖိ)'; woman in childbirth -> 'a sower'"}
+{"ref": "Jeremiah 22:24", "kind": "meaning", "severity": "medium", "note": "'signet ring on my right hand' -> 'a sign in my hand'; 'tear you away' -> 'kill you'"}
+{"ref": "Jeremiah 22:25", "kind": "name", "severity": "high", "note": "Chaldeans -> ပှၤကံၣ်စရ့လးဖိ (Israel-like); 'those you fear' -> 'those hot-hearted'"}
+{"ref": "Jeremiah 22:26", "kind": "meaning", "severity": "high", "note": "'cast you' -> 'kill you'; mother -> father"}
+{"ref": "Jeremiah 22:28", "kind": "meaning", "severity": "medium", "note": "broken jar -> 'hot trumpet'; descendants -> 'hand'; Jeconiah spelled ယကၤနါယၤ (table ယံးကၤနံယၤ)"}
+{"ref": "Jeremiah 22:29", "kind": "meaning", "severity": "medium", "note": "'hear the word' -> 'be sorrowful at the word'"}
+{"ref": "Jeremiah 22:30", "kind": "meaning", "severity": "high", "note": "'childless' -> 'a person with children'; descendants -> 'his ear'"}
+{"done": "Jeremiah 22", "verses": 30, "flagged": 23}
+{"ref": "Jeremiah 23:1", "kind": "meaning", "severity": "high", "note": "'Woe to the shepherds' -> 'let them be killed'; shepherds -> killers; flock -> cloth"}
+{"ref": "Jeremiah 23:2", "kind": "meaning", "severity": "high", "note": "shepherds who tend -> 'killers who kill my people'; scattered/driven -> killed; judgment -> salvation"}
+{"ref": "Jeremiah 23:3", "kind": "meaning", "severity": "medium", "note": "'remnant of my people' -> 'my kings'; 'driven' -> 'killed'; 'multiply and increase' -> 'gathered' x2"}
+{"ref": "Jeremiah 23:4", "kind": "meaning", "severity": "medium", "note": "shepherds -> priests; 'they will not fear' -> 'you will not'"}
+{"ref": "Jeremiah 23:5", "kind": "missing", "severity": "medium", "note": "'a righteous shoot/branch for David' reduced to 'righteousness for David'"}
+{"ref": "Jeremiah 23:6", "kind": "meaning", "severity": "medium", "note": "'his name by which they call him' -> 'his nation'"}
+{"ref": "Jeremiah 23:7", "kind": "name", "severity": "high", "note": "'from the land of Egypt' -> 'to the land of Israel'"}
+{"ref": "Jeremiah 23:9", "kind": "meaning", "severity": "medium", "note": "broken heart/trembling bones -> sorrow x2; drunk -> 'drinks a mountain'"}
+{"ref": "Jeremiah 23:10", "kind": "meaning", "severity": "high", "note": "adulterers missing ('killers of the earth'); inserted 'O LORD'; pastures dried -> 'empty'"}
+{"ref": "Jeremiah 23:12", "kind": "meaning", "severity": "medium", "note": "'slippery places in the dark' -> 'vain land today'; year of punishment garbled"}
+{"ref": "Jeremiah 23:13", "kind": "meaning", "severity": "high", "note": "'prophesied by Baal and led Israel astray' -> 'knew righteousness in Baal and brought Israel'"}
+{"ref": "Jeremiah 23:14", "kind": "meaning", "severity": "high", "note": "'not turn from his evil way' -> 'not return from the good way'; bribes -> sorrow; Sodom စၤဒၤ / Gomorrah ဂမါရၤ (table စဒိၣ် / ဂမိရၤ)"}
+{"ref": "Jeremiah 23:15", "kind": "meaning", "severity": "medium", "note": "wormwood/gall -> 'water'; LORD of Hosts -> 'of the earth'"}
+{"ref": "Jeremiah 23:16", "kind": "meaning", "severity": "medium", "note": "'deceiving themselves with visions' missing; 'do not listen' -> 'do not be sorrowful'"}
+{"ref": "Jeremiah 23:17", "kind": "meaning", "severity": "medium", "note": "'walk in their own desires / deceit' -> 'quiet in their sorrow'"}
+{"ref": "Jeremiah 23:19", "kind": "meaning", "severity": "high", "note": "storm -> mountain; wrath -> 'pity'; 'heads of the wicked' -> 'of the righteous'"}
+{"ref": "Jeremiah 23:20", "kind": "meaning", "severity": "medium", "note": "'until he has fulfilled his purposes' -> 'and does not do his peace'; latter days -> today"}
+{"ref": "Jeremiah 23:22", "kind": "meaning", "severity": "high", "note": "'turned my people from their evil ways' -> 'from their good way'; council -> house"}
+{"ref": "Jeremiah 23:23", "kind": "meaning", "severity": "medium", "note": "near/far both rendered 'around'; contrast lost"}
+{"ref": "Jeremiah 23:24", "kind": "meaning", "severity": "medium", "note": "'hides in secret places' -> 'acts like me'; 'fill heaven and earth' -> 'put in'"}
+{"ref": "Jeremiah 23:25", "kind": "meaning", "severity": "low", "note": "'I have dreamed' -> 'I see, I know, I know'; 'falsely' -> 'against'"}
+{"ref": "Jeremiah 23:26", "kind": "meaning", "severity": "medium", "note": "'how long... false prophets' garbled into 'who are many'"}
+{"ref": "Jeremiah 23:27", "kind": "loop", "severity": "high", "note": "'make my people forget my name' -> 'not know my salvation for Baal' repeated"}
+{"ref": "Jeremiah 23:28", "kind": "name", "severity": "high", "note": "'the prophet' -> 'Mr Nia' twice; chaff and wheat -> 'mountain'"}
+{"ref": "Jeremiah 23:29", "kind": "meaning", "severity": "medium", "note": "hammer -> ထးခိၣ်; 'breaks rock in pieces' lost"}
+{"ref": "Jeremiah 23:30", "kind": "meaning", "severity": "medium", "note": "'steal my words' -> 'kill my words'"}
+{"ref": "Jeremiah 23:32", "kind": "meaning", "severity": "high", "note": "'lead my people astray with lies' -> 'make my king vain with death and righteousness'; 'no benefit' -> 'not wrong'"}
+{"ref": "Jeremiah 23:33", "kind": "meaning", "severity": "high", "note": "'I will no longer listen to you / cast you off' -> 'I will listen to you' (no negation)"}
+{"ref": "Jeremiah 23:36", "kind": "loop", "severity": "high", "note": "'do not know' repeated three times; 'message becomes a man's word', 'you have turned the words' missing"}
+{"ref": "Jeremiah 23:38", "kind": "meaning", "severity": "high", "note": "'Do not say, A message of the LORD' -> 'Say, A message of the LORD'"}
+{"ref": "Jeremiah 23:39", "kind": "meaning", "severity": "medium", "note": "'take up and cast away / abandon' -> 'kill' twice"}
+{"ref": "Jeremiah 23:40", "kind": "meaning", "severity": "medium", "note": "disgrace -> trouble; 'not be forgotten' -> 'not kill'"}
+{"done": "Jeremiah 23", "verses": 40, "flagged": 32}
+{"ref": "Jeremiah 24:1", "kind": "meaning", "severity": "high", "note": "'two baskets of figs' -> 'two mountains'; temple -> place; officials -> kings; reordered with 'Mr' before Babylon"}
+{"ref": "Jeremiah 24:2", "kind": "meaning", "severity": "high", "note": "figs -> 'mountain'; the bad basket also called 'good' (bad figs lost)"}
+{"ref": "Jeremiah 24:3", "kind": "meaning", "severity": "high", "note": "'bad figs very bad' -> 'good' (no negation); figs -> mountain"}
+{"ref": "Jeremiah 24:4", "kind": "name", "severity": "high", "note": "inserted 'Jacob said'"}
+{"ref": "Jeremiah 24:5", "kind": "meaning", "severity": "high", "note": "good figs -> 'shepherd's head'; 'regard for good' -> 'so they do wrong'"}
+{"ref": "Jeremiah 24:8", "kind": "name", "severity": "high", "note": "bad figs -> 'trumpet'; officials -> kings; 'living in Egypt' -> 'in the land of Israel'"}
+{"ref": "Jeremiah 24:9", "kind": "loop", "severity": "medium", "note": "disgrace/curse -> 'trouble/swearing' repeated; ridicule -> 'great offerings'"}
+{"ref": "Jeremiah 24:10", "kind": "meaning", "severity": "low", "note": "famine -> trouble; disease -> killing"}
+{"done": "Jeremiah 24", "verses": 10, "flagged": 8}
+{"ref": "Jeremiah 25:1", "kind": "meaning", "severity": "high", "note": "'first year of Nebuchadrezzar' -> 'fourth year'; 'the word that came' -> 'all the people of Judah who came'; Josiah spelled ယၤရှံၤယၤ"}
+{"ref": "Jeremiah 25:3", "kind": "meaning", "severity": "medium", "note": "Josiah son of Amon -> 'Mr Amon Mr Josiah'; 'spoken early each morning' -> 'I know you, I know you'"}
+{"ref": "Jeremiah 25:5", "kind": "meaning", "severity": "high", "note": "'return from the evil path / wicked deeds' -> 'from the good path / good deeds'; 'eternity to eternity' -> 'this day and this day'"}
+{"ref": "Jeremiah 25:6", "kind": "meaning", "severity": "high", "note": "'Do not walk after other gods' lacks negation (reads 'bring other gods... worship')"}
+{"ref": "Jeremiah 25:9", "kind": "meaning", "severity": "medium", "note": "'make them a ruin and a curse forever' -> 'put them on the earth and in an oath forever'"}
+{"ref": "Jeremiah 25:10", "kind": "loop", "severity": "high", "note": "bridegroom/bride/millstones/lamp all -> 'wife's voice' repeated; joy -> salvation"}
+{"ref": "Jeremiah 25:17", "kind": "meaning", "severity": "medium", "note": "cup -> 'ship' (ကဘီ)"}
+{"ref": "Jeremiah 25:18", "kind": "meaning", "severity": "low", "note": "ruin/curse/reproach -> 'killing', 'oath'; officials -> heads"}
+{"ref": "Jeremiah 25:19", "kind": "meaning", "severity": "low", "note": "servants -> priests; officials -> kings"}
+{"ref": "Jeremiah 25:20", "kind": "name", "severity": "high", "note": "Philistines -> 'Pharaoh's people' (table ပှၤဖလ့ၡသးဖိ); Negev -> earth; Ashdod spelled အၤရှၤဒး"}
+{"ref": "Jeremiah 25:21", "kind": "name", "severity": "high", "note": "Moab -> ယၤဘံၣ် (table/Mason မိၤအး)"}
+{"ref": "Jeremiah 25:22", "kind": "name", "severity": "high", "note": "Tyre -> 'mountain'; islands -> mountains; Sidon spelled ၡၤဒၣ် (table စံဒိၣ်)"}
+{"ref": "Jeremiah 25:24", "kind": "name", "severity": "high", "note": "Arabia -> Israel"}
+{"ref": "Jeremiah 25:25", "kind": "name", "severity": "medium", "note": "Zimri, Elam, Media given the personal title 'Mr' (စီၤ) as if men"}
+{"ref": "Jeremiah 25:26", "kind": "meaning", "severity": "medium", "note": "'near and far' missing; kingdoms -> kings"}
+{"ref": "Jeremiah 25:27", "kind": "meaning", "severity": "low", "note": "'vomit' -> 'be sorrowful'"}
+{"ref": "Jeremiah 25:29", "kind": "meaning", "severity": "medium", "note": "'bring ruin' -> 'make sorrow'; 'you will not go unpunished' -> 'lie down'"}
+{"ref": "Jeremiah 25:30", "kind": "meaning", "severity": "medium", "note": "'roar from on high' -> 'tremble on the earth'; second roar -> 'mountain'"}
+{"ref": "Jeremiah 25:31", "kind": "meaning", "severity": "medium", "note": "'taking judgment against the nations' -> 'wrongs the nations'; ends of the earth lost"}
+{"ref": "Jeremiah 25:32", "kind": "meaning", "severity": "medium", "note": "evil -> trouble; great storm -> 'many mountains'"}
+{"ref": "Jeremiah 25:33", "kind": "meaning", "severity": "medium", "note": "'not be mourned' -> 'you will not kill them'"}
+{"ref": "Jeremiah 25:34", "kind": "meaning", "severity": "medium", "note": "shepherds and rulers of the flock -> priests; wail -> pray"}
+{"ref": "Jeremiah 25:35", "kind": "meaning", "severity": "medium", "note": "inserted 'O LORD'; 'beautiful vessel' -> 'cloth'"}
+{"ref": "Jeremiah 25:36", "kind": "meaning", "severity": "medium", "note": "shepherds -> priests; rulers of the flock -> 'heads of cloth'"}
+{"ref": "Jeremiah 25:37", "kind": "meaning", "severity": "medium", "note": "'cities of peace' -> 'cities of heaven'"}
+{"ref": "Jeremiah 25:38", "kind": "meaning", "severity": "high", "note": "lion -> mountain; dove -> ကလူး; fury -> 'peace'"}
+{"done": "Jeremiah 25", "verses": 38, "flagged": 26}
+{"ref": "Jeremiah 26:2", "kind": "meaning", "severity": "medium", "note": "'come to worship' -> 'bring things'; 'Do not omit a word' -> 'do not set yourself'"}
+{"ref": "Jeremiah 26:3", "kind": "meaning", "severity": "medium", "note": "'I will relent from the disaster' -> 'make vain the sin I command'; 'because of their evil deeds' -> 'so they do no wrong'"}
+{"ref": "Jeremiah 26:6", "kind": "name", "severity": "medium", "note": "Shiloh spelled စၤလၤ; curse -> 'death'"}
+{"ref": "Jeremiah 26:9", "kind": "name", "severity": "medium", "note": "Shiloh spelled စူၤရံ; 'prophesied' -> 'spoke about mourning'"}
+{"ref": "Jeremiah 26:10", "kind": "meaning", "severity": "medium", "note": "leaders -> kings; palace -> king's land; New Gate missing"}
+{"ref": "Jeremiah 26:11", "kind": "meaning", "severity": "medium", "note": "priests -> 'saviours'; 'with your own ears' -> 'in your sword'; death sentence wording ambiguous"}
+{"ref": "Jeremiah 26:12", "kind": "name", "severity": "low", "note": "Jeremiah misspelled ယံးၡံယၤ"}
+{"ref": "Jeremiah 26:17", "kind": "meaning", "severity": "low", "note": "elders -> 'fathers' nations'; 'said' doubled"}
+{"ref": "Jeremiah 26:18", "kind": "name", "severity": "high", "note": "Micah -> 'Mr Jacob'; 'Zion tilled like a field' garbled; forest -> 'blood'"}
+{"ref": "Jeremiah 26:19", "kind": "meaning", "severity": "medium", "note": "'fear the LORD' -> 'think of'; 'LORD relent from disaster' -> 'LORD not sorrowful'"}
+{"ref": "Jeremiah 26:20", "kind": "name", "severity": "medium", "note": "'Uriah son of Shemaiah' -> 'king Mr Shemaiah Mr Uriah'; Kiriath-jearim garbled"}
+{"ref": "Jeremiah 26:21", "kind": "name", "severity": "high", "note": "fled to Egypt -> 'to Israel'; officials -> 'Jehoiakim's kings' repeated"}
+{"ref": "Jeremiah 26:22", "kind": "name", "severity": "high", "note": "Egypt -> Israel"}
+{"ref": "Jeremiah 26:23", "kind": "name", "severity": "high", "note": "Egypt -> Israel; 'burial place of the common people' -> 'hands of the nations'"}
+{"ref": "Jeremiah 26:24", "kind": "name", "severity": "medium", "note": "'Ahikam son of Shaphan' -> 'Mr Shaphan Mr Ahi' (order/spelling wrong; table စီၤအဃံကၣ်)"}
+{"done": "Jeremiah 26", "verses": 24, "flagged": 15}
+{"ref": "Jeremiah 27:2", "kind": "meaning", "severity": "low", "note": "neck written ကိၣ် (bread) instead of ကိာ်"}
+{"ref": "Jeremiah 27:3", "kind": "name", "severity": "high", "note": "Moab -> မါဘၤ, Tyre -> စၤရၤ, Sidon -> စၤဒၣ်, Zedekiah -> စၤဒကယၤ; messengers -> ကလူး"}
+{"ref": "Jeremiah 27:4", "kind": "meaning", "severity": "medium", "note": "masters -> fathers"}
+{"ref": "Jeremiah 27:5", "kind": "meaning", "severity": "medium", "note": "wild animals -> 'great offerings'; 'by my great power' -> 'my great offering'"}
+{"ref": "Jeremiah 27:6", "kind": "meaning", "severity": "medium", "note": "'my servant' -> 'my people'; beasts of the field -> 'people of the sea'"}
+{"ref": "Jeremiah 27:8", "kind": "meaning", "severity": "high", "note": "'yoke of the king of Babylon' -> 'Judah of the king of Babylon' (ယူဒၤ for yoke); famine/pestilence -> trouble x2"}
+{"ref": "Jeremiah 27:9", "kind": "meaning", "severity": "medium", "note": "'must not listen to your prophets' garbled; dreams -> prayers"}
+{"ref": "Jeremiah 27:11", "kind": "meaning", "severity": "high", "note": "yoke -> 'Judah' again"}
+{"ref": "Jeremiah 27:12", "kind": "meaning", "severity": "high", "note": "yoke -> 'Judah'; 'you and your people' -> 'my people'"}
+{"ref": "Jeremiah 27:13", "kind": "meaning", "severity": "medium", "note": "'Why should you die' -> 'you must die'; your people -> my people"}
+{"ref": "Jeremiah 27:14", "kind": "meaning", "severity": "medium", "note": "'do not listen' -> 'do not be sorrowful'"}
+{"ref": "Jeremiah 27:15", "kind": "meaning", "severity": "medium", "note": "'drive you away and destroy you' -> 'kill you' x2; prophesy falsely -> 'speak against the LORD'"}
+{"ref": "Jeremiah 27:16", "kind": "loop", "severity": "high", "note": "'Do not listen' missing; 'return' repeated four times; vessels -> 'necks'"}
+{"ref": "Jeremiah 27:17", "kind": "meaning", "severity": "medium", "note": "'they are lying to you' -> 'it says to you'; city -> house"}
+{"ref": "Jeremiah 27:18", "kind": "meaning", "severity": "medium", "note": "'stand before the LORD of Hosts' -> 'gather on the earth today'"}
+{"ref": "Jeremiah 27:19", "kind": "meaning", "severity": "medium", "note": "pillars and stands -> 'skulls'"}
+{"ref": "Jeremiah 27:20", "kind": "name", "severity": "medium", "note": "Jehoiachin -> 'Jehoiakim' repeated three times; Nebuchadnezzar spelled နဘူၤၡါနၤ; leaders -> kings"}
+{"ref": "Jeremiah 27:22", "kind": "missing", "severity": "medium", "note": "'until the day I remember them' missing"}
+{"done": "Jeremiah 27", "verses": 22, "flagged": 18}
+{"ref": "Jeremiah 28:1", "kind": "meaning", "severity": "medium", "note": "'fifth month' -> 'fourth month' (and odd 'fourth year' repeated); priests -> 'saviours'; Gibeon spelled ကံးဘဧၣ်"}
+{"ref": "Jeremiah 28:3", "kind": "meaning", "severity": "medium", "note": "'took from this place' -> 'brought back to this land'; Nebuchadnezzar spelled နဘူၤၡၣ်န့ၡၤ"}
+{"ref": "Jeremiah 28:4", "kind": "meaning", "severity": "high", "note": "yoke -> 'Judah' (ယူဒၤ); exiles -> 'sorrowful people'"}
+{"ref": "Jeremiah 28:5", "kind": "meaning", "severity": "low", "note": "'the prophet' titles dropped; priests -> 'saviours'"}
+{"ref": "Jeremiah 28:6", "kind": "meaning", "severity": "low", "note": "vessels -> 'bread' (ကိၣ်); exiles -> sorrowful"}
+{"ref": "Jeremiah 28:7", "kind": "meaning", "severity": "low", "note": "'in your ears' -> 'in your heart'"}
+{"ref": "Jeremiah 28:9", "kind": "name", "severity": "high", "note": "'the prophet' -> 'Mr Nia' twice; peace -> righteousness"}
+{"ref": "Jeremiah 28:10", "kind": "meaning", "severity": "low", "note": "neck -> hand"}
+{"ref": "Jeremiah 28:11", "kind": "name", "severity": "high", "note": "speaker is Hananiah but KSW says 'Jeremiah said'; neck -> 'judgment'"}
+{"ref": "Jeremiah 28:12", "kind": "name", "severity": "high", "note": "'after Hananiah had broken the yoke' -> 'Jeremiah killed the yoke from Jeremiah's hand'"}
+{"ref": "Jeremiah 28:13", "kind": "meaning", "severity": "medium", "note": "wooden yokes -> 'night'; iron yokes garbled; Hananiah spelled ဃနၤနယၤ"}
+{"ref": "Jeremiah 28:14", "kind": "meaning", "severity": "medium", "note": "neck -> hand; beasts of the field -> 'blood of the earth'; Nebuchadnezzar spelled နဘူၤဃၣ်နစၤ"}
+{"ref": "Jeremiah 28:15", "kind": "meaning", "severity": "low", "note": "'Listen' -> 'look'"}
+{"ref": "Jeremiah 28:17", "kind": "meaning", "severity": "medium", "note": "'in the seventh month' -> 'in the seventh year'"}
+{"done": "Jeremiah 28", "verses": 17, "flagged": 14}
+{"ref": "Jeremiah 29:1", "kind": "meaning", "severity": "low", "note": "exiles -> 'sorrowful'; Jerusalem misspelled ယရံၤၡဲ"}
+{"ref": "Jeremiah 29:2", "kind": "meaning", "severity": "medium", "note": "queen mother -> 'Jeconiah's father'; eunuchs -> priests; 'gone out' -> 'returned'"}
+{"ref": "Jeremiah 29:3", "kind": "name", "severity": "low", "note": "father/son order inverted ('Mr Shaphan Mr Elasah', 'Mr Hilkiah Mr Gemariah'); Zedekiah spelled စၤဒကိယၤ"}
+{"ref": "Jeremiah 29:5", "kind": "meaning", "severity": "medium", "note": "'build houses' -> 'put away houses'; 'plant gardens' -> 'set up cloth'"}
+{"ref": "Jeremiah 29:6", "kind": "meaning", "severity": "medium", "note": "'do not decrease' -> 'gather yourselves' (negation lost); daughters -> sons"}
+{"ref": "Jeremiah 29:7", "kind": "meaning", "severity": "high", "note": "'Seek the peace of the city... pray to the LORD for it' garbled into 'look... say, say... so so'"}
+{"ref": "Jeremiah 29:8", "kind": "meaning", "severity": "medium", "note": "'deceive you' -> 'kill you'; 'do not listen to dreams' -> 'do not be sorrowful'"}
+{"ref": "Jeremiah 29:9", "kind": "meaning", "severity": "medium", "note": "'falsely in my name' -> 'against you in my house'"}
+{"ref": "Jeremiah 29:10", "kind": "meaning", "severity": "medium", "note": "'fulfil my good word to you' -> 'set my salvation against you'"}
+{"ref": "Jeremiah 29:11", "kind": "meaning", "severity": "medium", "note": "'a future and a hope' -> 'today and knowledge'"}
+{"ref": "Jeremiah 29:13", "kind": "meaning", "severity": "high", "note": "'you will seek me and find me' -> 'you will not find me' (negation added)"}
+{"ref": "Jeremiah 29:14", "kind": "meaning", "severity": "medium", "note": "'I will be found' -> 'you will know me'; 'restore your captivity' -> 'bring your sorrow'"}
+{"ref": "Jeremiah 29:16", "kind": "meaning", "severity": "medium", "note": "throne -> mouth; exile -> 'circumcision'"}
+{"ref": "Jeremiah 29:17", "kind": "meaning", "severity": "medium", "note": "figs too rotten to eat -> 'like sorrow... like lies'"}
+{"ref": "Jeremiah 29:18", "kind": "meaning", "severity": "medium", "note": "horror/hissing/mockery -> sorrow, 'face', 'vain'; pestilence -> 'sword around'"}
+{"ref": "Jeremiah 29:20", "kind": "meaning", "severity": "medium", "note": "'listen' -> 'be sorrowful'; exiles -> sorrowful"}
+{"ref": "Jeremiah 29:21", "kind": "meaning", "severity": "medium", "note": "'prophesied falsely' -> 'spoke of death'; father/son names inverted (Kolaiah/Ahab, Maaseiah/Zedekiah)"}
+{"ref": "Jeremiah 29:22", "kind": "meaning", "severity": "medium", "note": "'a curse will be taken from them' -> 'the exiles will kill them'"}
+{"ref": "Jeremiah 29:23", "kind": "meaning", "severity": "medium", "note": "'defiled neighbours' wives' -> 'made vain father's wife'; 'in my name' -> 'in my house'"}
+{"ref": "Jeremiah 29:26", "kind": "meaning", "severity": "high", "note": "priest -> 'saviour'; mad/false prophets -> priests and saviours; stocks/dungeon -> water/head"}
+{"ref": "Jeremiah 29:29", "kind": "meaning", "severity": "medium", "note": "'read this letter in the ears of Jeremiah' -> 'wrote this in the prophet's voice'"}
+{"ref": "Jeremiah 29:31", "kind": "meaning", "severity": "medium", "note": "'made you trust in falsehood' -> 'made you vain with death'"}
+{"ref": "Jeremiah 29:32", "kind": "meaning", "severity": "medium", "note": "'punish' -> 'wrong'; descendants -> 'blood'"}
+{"done": "Jeremiah 29", "verses": 32, "flagged": 23}
+{"ref": "Jeremiah 30:4", "kind": "name", "severity": "high", "note": "inserted 'Mr Silu (စီၤစီလူး) said'"}
+{"ref": "Jeremiah 30:6", "kind": "meaning", "severity": "medium", "note": "man in labour -> 'quiet person'; hands on loins / faces yellow -> 'quiet' repeated"}
+{"ref": "Jeremiah 30:7", "kind": "meaning", "severity": "medium", "note": "'that day is great' -> 'is holy'; inserted 'O LORD'"}
+{"ref": "Jeremiah 30:8", "kind": "meaning", "severity": "medium", "note": "'yoke from their neck' -> 'night from their head'; 'tear their bonds' -> 'kill them'; LORD of Hosts -> 'of the nations'"}
+{"ref": "Jeremiah 30:10", "kind": "meaning", "severity": "medium", "note": "'Do not fear / be dismayed' -> 'be peaceful' (negation dropped); 'save you from afar' -> 'set you up today'; descendants doubled"}
+{"ref": "Jeremiah 30:11", "kind": "meaning", "severity": "high", "note": "'to save you' -> 'to hide you'; 'I will not make a full end of you' lost its negation; 'judge fairly' -> 'wrong you'"}
+{"ref": "Jeremiah 30:12", "kind": "meaning", "severity": "medium", "note": "'your wound is grievous' -> 'your enemy'"}
+{"ref": "Jeremiah 30:13", "kind": "meaning", "severity": "medium", "note": "'no one to plead your cause' -> 'no one wrongs you'; 'no relief' -> 'no lies'"}
+{"ref": "Jeremiah 30:14", "kind": "meaning", "severity": "medium", "note": "'lovers have forgotten you' -> 'made you vain'"}
+{"ref": "Jeremiah 30:15", "kind": "loop", "severity": "medium", "note": "'your heart is sorrowful' repeated; 'because of your many sins' -> 'because of your sorrow'"}
+{"ref": "Jeremiah 30:16", "kind": "loop", "severity": "medium", "note": "'devourers devoured' -> 'eaters become drinkers'; 'put to shame' clause repeated"}
+{"ref": "Jeremiah 30:18", "kind": "meaning", "severity": "high", "note": "'restore Jacob's tents' -> 'bring away Jacob's mountain'; 'compassion on dwellings' -> 'make his houses vain'; city rebuilt -> 'king gathered'"}
+{"ref": "Jeremiah 30:19", "kind": "meaning", "severity": "low", "note": "'not be few / not shamed' garbled; subject switches to 'you'"}
+{"ref": "Jeremiah 30:20", "kind": "meaning", "severity": "medium", "note": "children -> fathers; 'punish oppressors' -> 'look at oppressors'"}
+{"ref": "Jeremiah 30:21", "kind": "meaning", "severity": "medium", "note": "'I will bring him near, he will approach me' -> 'I bring him, he will bring me'"}
+{"ref": "Jeremiah 30:23", "kind": "meaning", "severity": "medium", "note": "storm -> 'skull'; whirlwind -> 'water den'"}
+{"ref": "Jeremiah 30:24", "kind": "meaning", "severity": "medium", "note": "'until he has done his purpose' -> 'so that he does not do it'; last days -> today"}
+{"done": "Jeremiah 30", "verses": 24, "flagged": 17}
+{"ref": "Jeremiah 31:2", "kind": "meaning", "severity": "medium", "note": "'found grace/rest in the wilderness' -> 'make the killed rest in the land'"}
+{"ref": "Jeremiah 31:3", "kind": "meaning", "severity": "medium", "note": "'appeared to me' -> 'brought me'; compassion -> 'fear'"}
+{"ref": "Jeremiah 31:4", "kind": "meaning", "severity": "medium", "note": "timbrel -> trumpet; 'go out in dances' -> 'return from the hand of the joyful'; maiden -> 'flock'"}
+{"ref": "Jeremiah 31:7", "kind": "meaning", "severity": "high", "note": "'let Israel be glad' -> 'be sorrowful'; 'The LORD has saved his people, the remnant' -> 'the LORD gave away his king'"}
+{"ref": "Jeremiah 31:8", "kind": "meaning", "severity": "medium", "note": "north -> east; lame and pregnant -> 'happy and sorrowful'"}
+{"ref": "Jeremiah 31:9", "kind": "meaning", "severity": "high", "note": "weeping -> 'die'; 'straight path, not stumble' -> 'crooked road, I must not kill them'; Ephraim -> 'Mr Aphri'; firstborn lost"}
+{"ref": "Jeremiah 31:10", "kind": "meaning", "severity": "high", "note": "hear -> sorrow; islands -> water; 'he who scattered Israel' -> 'who killed Israel'; shepherd -> 'watch his hand'"}
+{"ref": "Jeremiah 31:11", "kind": "meaning", "severity": "medium", "note": "ransomed -> healed; 'hands stronger than his' -> 'vain hands'"}
+{"ref": "Jeremiah 31:12", "kind": "meaning", "severity": "medium", "note": "'sing joyfully' -> 'be sorrowful'; grain/oil/flocks/herds -> 'cloth'; 'no longer weary' lost negation"}
+{"ref": "Jeremiah 31:13", "kind": "meaning", "severity": "high", "note": "young women -> small people; old men -> 'today people'; 'make them rejoice from sorrow' -> 'destroy them'"}
+{"ref": "Jeremiah 31:14", "kind": "meaning", "severity": "high", "note": "'satisfy with abundance' -> 'make vain'; 'filled with my goodness' -> 'with my sin'"}
+{"ref": "Jeremiah 31:15", "kind": "name", "severity": "high", "note": "Rachel -> 'Mr Rachel' (male title); 'weeping for her children' -> 'killed her fathers'; 'refusing comfort' garbled"}
+{"ref": "Jeremiah 31:16", "kind": "meaning", "severity": "medium", "note": "'eyes from tears' -> 'heart from death'; 'reward for your labour' lost"}
+{"ref": "Jeremiah 31:17", "kind": "meaning", "severity": "high", "note": "'There is hope for your future' -> 'you will not return'"}
+{"ref": "Jeremiah 31:18", "kind": "meaning", "severity": "medium", "note": "'disciplined me' -> 'destroyed me'; calf -> 'cloth-child'"}
+{"ref": "Jeremiah 31:19", "kind": "meaning", "severity": "medium", "note": "'repented, ashamed, reproach of youth' -> 'peaceful... today's peace'"}
+{"ref": "Jeremiah 31:20", "kind": "name", "severity": "high", "note": "Ephraim -> 'Mr Aphri'; 'child of favour' -> 'sorrowful son'; 'surely have mercy' -> 'make him vain'"}
+{"ref": "Jeremiah 31:21", "kind": "meaning", "severity": "medium", "note": "signposts/markers lost; maiden -> 'wife'"}
+{"ref": "Jeremiah 31:22", "kind": "meaning", "severity": "high", "note": "'a woman will encircle a man' -> 'a woman will bring Jacob'; 'new thing' -> 'good thing'"}
+{"ref": "Jeremiah 31:23", "kind": "meaning", "severity": "medium", "note": "'Blessed be the LORD... holy hill' -> 'may the LORD be saved'"}
+{"ref": "Jeremiah 31:24", "kind": "meaning", "severity": "medium", "note": "shepherds -> 'killers'"}
+{"ref": "Jeremiah 31:25", "kind": "meaning", "severity": "medium", "note": "'filled every soul' -> 'hide every sorrowful person'"}
+{"ref": "Jeremiah 31:26", "kind": "meaning", "severity": "medium", "note": "'I awoke' -> 'my trumpet'; 'sleep was sweet' -> 'hardness was vain'"}
+{"ref": "Jeremiah 31:28", "kind": "meaning", "severity": "medium", "note": "'watchful' lost; 'build and plant' -> 'do things and put'"}
+{"ref": "Jeremiah 31:29", "kind": "meaning", "severity": "medium", "note": "'ate sour grapes, teeth set on edge' -> 'healed hot wine, beard vain'"}
+{"ref": "Jeremiah 31:30", "kind": "meaning", "severity": "medium", "note": "teeth -> 'hands fall'"}
+{"ref": "Jeremiah 31:31", "kind": "missing", "severity": "high", "note": "'new covenant' -> just 'covenant' (new missing)"}
+{"ref": "Jeremiah 31:32", "kind": "name", "severity": "high", "note": "Egypt -> Israel; 'which they broke' missing"}
+{"ref": "Jeremiah 31:34", "kind": "meaning", "severity": "medium", "note": "'no longer teach each other' -> 'you will not know yourselves'; least/greatest -> many/many; 'forgive' -> 'hide'"}
+{"ref": "Jeremiah 31:35", "kind": "meaning", "severity": "high", "note": "night -> day; sea -> 'Israel's water' (ပံၣ်စရ့လး); 'waves roar' -> 'water dies'; 'his name' -> 'his father'"}
+{"ref": "Jeremiah 31:36", "kind": "meaning", "severity": "high", "note": "'Israel will cease to be a nation' -> 'will become a nation forever'; descendants -> 'way'"}
+{"ref": "Jeremiah 31:37", "kind": "meaning", "severity": "high", "note": "conditional logic lost: 'let heaven be known... I will kill all of Israel'; cast away -> kill"}
+{"ref": "Jeremiah 31:38", "kind": "meaning", "severity": "medium", "note": "'city rebuilt for the LORD' -> 'the king will build'; Tower of Hananel garbled"}
+{"ref": "Jeremiah 31:39", "kind": "meaning", "severity": "medium", "note": "measuring line -> 'mountain'; Goah -> 'vain'"}
+{"ref": "Jeremiah 31:40", "kind": "loop", "severity": "medium", "note": "valley -> mountain; ashes -> sorrow; horse gate -> mountain gate; 'never abandoned or destroyed' -> 'let them not kill it' twice"}
+{"done": "Jeremiah 31", "verses": 40, "flagged": 33}
+{"ref": "Jeremiah 32:1", "kind": "meaning", "severity": "high", "note": "'eighteenth year' -> 'fourteenth year'; 'the word came' -> 'the LORD said'", "fix": "ယူဒၤအစီၤပၤစံးဒကံယၤအနံၣ်ပှဲၤထီၣ်ဆံဆဲၣ်နံၣ်န့ၣ်(အဝဲန့ၣ်မ့ၢ်စီၤနဘူၤကးန့စၢ်အနံၣ်ပှဲၤထီၣ်တဆံဃိးနံၣ်တနံၣ်န့ၣ်)ယွၤအကလုၢ်ဘၣ်စီၤယံးရမံယၤလီၤ."}
+{"ref": "Jeremiah 32:2", "kind": "meaning", "severity": "medium", "note": "'besieging' and 'confined' -> 'rested'; courtyard of the guard -> 'bird-head road'", "fix": "အကတီၢ်ဖဲန့ၣ်ဘၤဘူၤလိၣ်အစီၤပၤအသုးမုၢ်ကဝီၤဃာ်ယရူၤၡလ့ၣ်, ဒီးဝံယံးရမံယၤအိၣ်ကးတံာ်ဃာ်အသးလၢဃိာ်အဂၢၤပူၤလၢအအိၣ်ဝဲလၢယူဒၤအစီၤပၤအဟံၣ်ပူၤလီၤ."}
+{"ref": "Jeremiah 32:3", "kind": "missing", "severity": "medium", "note": "'Why are you prophesying like this?' missing; 'captured' -> 'carry it'", "fix": "အဂ့ၢ်ဒ်အံၤ, ယူဒၤအစီၤပၤစံးဒကံယၤကးတံာ်ဃာ်တ့ၢ်အီၤ, ဒီးစံးဝဲဒၣ်, နကတိၤတၢ်လၢဝံကျိာ်ဒီးနစံး, ယွၤစံးဒ်အံၤ, ကွၢ်ကွၢ်, ယကဟ့ၣ်လီၤကွံာ်ဝ့ၢ်တဝ့ၢ်အံၤလၢဘၤဘူၤလိၣ်အစီၤပၤအစုပူၤ, ဒီးကမၤန့ၢ်အီၤလီၤ."}
+{"ref": "Jeremiah 32:4", "kind": "meaning", "severity": "medium", "note": "'not escape' -> 'not return'; 'eyes see eyes' -> 'heart know heart'", "fix": "ဒီးယူဒၤအစီၤပၤစံးဒကံယၤတပူၤတဖျဲးဘၣ်လၢပှၤက့ၤစ့းဖိအစုဘၣ်. မ့မ့ၢ်တၢ်ကဟ့ၣ်လီၤကွံာ်အီၤလၢဘၤဘူၤလိၣ်အစီၤပၤအစုပူၤသပှၢ်တၢၢ်, ဒီးကကတိၤလိာ်အသးလၢထးခိၣ်သကိးထးခိၣ်လီၤ. ဒီးအမဲာ်ကထံၣ်ဘၣ်အမဲာ်,"}
+{"ref": "Jeremiah 32:5", "kind": "meaning", "severity": "low", "note": "'you will not succeed' -> 'you will not be saved'", "fix": "ဒီးကဆှၢစီၤစံးဒကံယၤဆူဘၤဘူၤလိၣ်, ဒီးကအိၣ်ဖဲန့ၣ်တုၤယအိၣ်သကိးအီၤလီၤ. ယွၤစံးဝဲဒၣ်, သုမ့ၢ်ဒုးသုးဒီးပှၤက့ၤစ့းဖိဘၣ်ဆၣ်ဒီး, သုကဘီၣ်ထီၣ်တညီထီၣ်ဘၣ်လီၤ."}
+{"ref": "Jeremiah 32:7", "kind": "meaning", "severity": "high", "note": "'son of your uncle' -> 'your son'; 'buy my field' -> 'eat my sword'; right of redemption -> sorrow", "fix": "ကွၢ်ကွၢ်, နဖါတံၢ်စီၤၡၤလူၣ်အဖိခွါစီၤဃနၤန့လးကဟဲဆူနအိၣ်ဒီးစံး, ပှ့ၤယဟီၣ်ခိၣ်တကဝီၤလၢအအိၣ်ဝဲလၢဧၤနသိးအပူၤလၢနဂီၢ်ဒၣ်နဲတက့ၢ်. အဂ့ၢ်ဒ်အံၤ, တၢ်စံၣ်ညီၣ်ပှ့ၤက့ၤအီၤန့ၣ်အိၣ်ဝဲလၢနကပှ့ၤအီၤလီၤ."}
+{"ref": "Jeremiah 32:8", "kind": "meaning", "severity": "high", "note": "'son of my uncle' -> 'my son'; 'buy my field' -> 'give me Shiloh(?)'; redemption sense lost", "fix": "ဒီးယဖါတံၢ်အဖိခွါစီၤဃနၤန့လးဟဲဝဲဆူယအိၣ်လၢဃိာ်အဂၢၤပူၤဒ်ယွၤအကလုၢ်အသိးန့ၣ်, ဒီးစံးဘၣ်ယၤ, ပှ့ၤယဟီၣ်ခိၣ်တကဝီၤလၢအအိၣ်ဝဲလၢဧၤနသိး, လၢဘံၣ်ယၤမံၣ်အကီၢ်ပူၤတက့ၢ်. အဂ့ၢ်ဒ်အံၤ, တၢ်စံၣ်ညီၣ်န့ၢ်သါအီၤ, ဒီးတၢ်ပှ့ၤက့ၤအီၤန့ၣ်ဘၣ်နၤလီၤ. ပှ့ၤအီၤလၢနဂီၢ်ဒၣ်နဲတက့ၢ်. တုၤနုၤတစုယသ့ၣ်ညါလၢတၢ်န့ၣ်မ့ၢ်ယွၤအကလုၢ်ကထါလီၤ."}
+{"ref": "Jeremiah 32:9", "kind": "loop", "severity": "medium", "note": "Hanamel named twice; weighing seventeen shekels of silver garbled", "fix": "ဒီးယပှ့ၤဟီၣ်ခိၣ်တကဝီၤလၢအအိၣ်ဝဲလၢဧၤနသိးအပူၤလၢယဖါတံၢ်အဖိခွါစီၤဃနၤန့လးအစုပူၤ, ဒီးယစီၤစ့ၡက့လးတဆံတဆံနွံဘ့ၣ်လၢအဂီၢ်လီၤ."}
+{"ref": "Jeremiah 32:10", "kind": "meaning", "severity": "medium", "note": "wrote/sealed deed, witnesses, scales all garbled into salvation and sorrow", "fix": "ဒီးယကွဲးတၢ်လၢလံာ်ပူၤ, ဒီးစဲဃာ်ပနီၣ်အီၤ, ဒီးဟံးန့ၢ်ပှၤအုၣ်အသးတဖၣ်, ဒီးစီၤစ့လၢစီၤပီၢ်အပူၤလီၤ."}
+{"ref": "Jeremiah 32:11", "kind": "meaning", "severity": "medium", "note": "sealed and open deeds -> 'setting up' repeated", "fix": "ဒီးယဟံးန့ၢ်ပှ့ၤတၢ်အလံာ်အိၣ်စဲဃာ်, ပနီၣ်ဒ်တၢ်မၤလိာ်ဒီးတၢ်အလုၢ်အလၢ်အသိး, ဒီးလံာ်လၢအအိၣ်ဖျါတဘ့ၣ်လီၤ."}
+{"ref": "Jeremiah 32:12", "kind": "meaning", "severity": "medium", "note": "deed -> salvation; witnesses -> 'saviours'; courtyard of the guard -> 'bird-head road'", "fix": "ဒီးယဟ့ၣ်ပှ့ၤတၢ်အလံာ်တဘ့ၣ်န့ၣ်လၢစီၤဘၤရူး, စီၤန့ၤရံယၤအဖိခွါ, စီၤမၤစ့ယၤအဖိခွါလၢယဖါတံၢ်အဖိခွါစီၤဃနၤန့လးအမဲာ်ညါ, ဒီးလၢပှၤအုၣ်အသးလၢအကွဲးအမံၤလၢလံာ်ပှ့ၤတၢ်အလိၤတဖၣ်အမဲာ်ညါ, ဒီးလၢကယဲၢ်ပှၤယူဒၤဖိလၢအဆ့ၣ်နီၤလၢဃိာ်အဂၢၤပူၤအမဲာ်ညါခဲလၢာ်လီၤ."}
+{"ref": "Jeremiah 32:14", "kind": "loop", "severity": "high", "note": "deeds -> 'this bringing' x3; earthen jar -> 'mountain'; 'last many days' -> 'put away one day'", "fix": "တၢ်သုးမုၢ်ဂီၢ်မုၢ်အယွၤအံၣ်စရ့လးအကစၢ်စံးဒ်အံၤ, ဟံးန့ၢ်လံာ်တဖၣ်အံၤတက့ၢ်. ပှ့ၤတၢ်အလံာ်လၢအစဲဃာ်ပနီၣ်အသးတဘ့ၣ်, ဒီးလံာ်အိၣ်ဖျါတဘ့ၣ်ဒီးပာ်အီၤလၢသပၢၤဟီၣ်ခိၣ်အပူၤ, ဒ်သိးအကအိၣ်အါနံၤအါသီအဂ့ၢ်န့ၣ်တက့ၢ်."}
+{"ref": "Jeremiah 32:15", "kind": "meaning", "severity": "medium", "note": "'will again be bought' -> 'will come back and look'", "fix": "အဂ့ၢ်ဒ်အံၤ, တၢ်သုးမုၢ်ဂီၢ်မုၢ်အယွၤ, အံၣ်စရ့လးအကစၢ်စံးဒ်အံၤ, ဟံၣ်ဧိၤဃီဧိၤဒီးဟီၣ်ခိၣ်အကဝီၤ, ဒီးစပံးအလီၢ်န့ၣ်ပှၤကပှ့ၤဒံးအီၤလၢကီၢ်တဘ့ၣ်အံၤအပူၤလီၤ."}
+{"ref": "Jeremiah 32:16", "kind": "name", "severity": "medium", "note": "'Baruch son of Neriah' garbled to 'Mr Neriah Mr Mr Baruch'", "fix": "ဒီးလၢယဟ့ၣ်ပှ့ၤတၢ်အလံာ်လၢစီၤန့ၤရံယၤအဖိခွါစီၤဘၤရူးအစုပူၤအလီၢ်ခံန့ၣ်, ယဘါထုကဖၣ်ယွၤဒီးယစံး,"}
+{"ref": "Jeremiah 32:17", "kind": "meaning", "severity": "high", "note": "'heavens and earth' -> 'earth and earth'; 'nothing too difficult' -> 'nothing vain'", "fix": "ကစၢ်ယွၤဧၢ, ကွၢ်ကွၢ်, နတ့လီၤဟီၣ်ခိၣ်ဒီးမူခိၣ်လၢနစိဒိၣ်နကမီၤထီ, ဒီးလၢနစုယူာ်ထီၣ်အသးလီၤ. တၢ်ကီတၢ်ခဲတအိၣ်ဘၣ်ဒီးနၤဘၣ်."}
+{"ref": "Jeremiah 32:18", "kind": "meaning", "severity": "high", "note": "'love to a thousand generations' -> 'pity one generation'; 'mighty God' -> 'does wrong'", "fix": "နမၤဘျုးမၤဖှိၣ်ပှၤကထိတဖၣ်, ဒီးနမၤဆၢပၢ်တဖၣ်အတၢ်အၢလၢအဖိတဖၣ်လၢအလီၢ်ခံန့ၣ်အသးနါပှၢ်အပူၤလီၤ. တၢ်အဒိၣ်, တၢ်အစိအကမီၤအကစၢ်, တၢ်သုးမုၢ်ဂီၢ်မုၢ်အယွၤမ့ၢ်အမံၤလီၤ."}
+{"ref": "Jeremiah 32:19", "kind": "meaning", "severity": "medium", "note": "'eyes open on the paths of the sons of men' -> 'heart in the fathers' ways'", "fix": "ဒိၣ်ဝဲလၢကူၣ်တၢ်, ဒီးဒိၣ်ဝဲလၢမၤတၢ်လီၤ. အဂ့ၢ်ဒ်အံၤ, နမဲာ်အိၣ်အိးထီၣ်အသးလၢပှၤကညီဖိအကျဲခဲလၢာ်အလိၤ, ဒ်သိးနကဟ့ၣ်ပှၤဒ်အကျဲအသိး, ဒီးဒ်အမၤတၢ်အတၤသၣ်အသိးန့ၣ်,"}
+{"ref": "Jeremiah 32:20", "kind": "name", "severity": "high", "note": "signs and wonders -> salvation and sin; Egypt -> Israel", "fix": "လၢအပာ်တၢ်အပနီၣ်လီၤလး, ဒီးတၢ်လီၤလးလၢကီၢ်အဲၤကူပတူးအပူၤတုၤမုၢ်မဆါတနံၤအံၤဒီးလၢအံၣ်စရ့လးအကျါ, ဒီးလၢပှၤကညီအဂၤတဖၣ်အကျါ, ဒီးပာ်ထီၣ်နမံၤတုၤမုၢ်မဆါတနံၤအံၤလီၤ."}
+{"ref": "Jeremiah 32:21", "kind": "name", "severity": "high", "note": "Egypt -> Israel; signs/wonders -> salvation x2; outstretched arm -> 'sorrow hand'", "fix": "အဂ့ၢ်ဒ်အံၤ, နဒုးဟးထီၣ်နပှၤဂီၢ်မုၢ်အံၣ်စရ့လးလၢကီၢ်အဲၤကူပတူးအပူၤအိၣ်ဒီးတၢ်အပနီၣ်လီၤလး, ဒီးတၢ်လီၤလး, ဒီးနစုဆူၣ်, ဒီးနစုယူာ်ထီၣ်အသး, ဒီးတၢ်မၤပျံၤအလီၢ်ဖးဒိၣ်လီၤ."}
+{"ref": "Jeremiah 32:22", "kind": "meaning", "severity": "high", "note": "'milk and honey' -> 'sword and fire'", "fix": "ဒီးဟ့ၣ်လီၤအီၤလၢကီၢ်တဘ့ၣ်အံၤလၢနဆိၣ်တၢ်ဒီးအပၢ်တဖၣ်လၢနကဟ့ၣ်အီၤ, ကီၢ်တဘ့ၣ်လၢအယွၤဝဲဒီးတၢ်နုၢ်ထံဒီးကနဲစီလီၤ."}
+{"ref": "Jeremiah 32:23", "kind": "meaning", "severity": "medium", "note": "'took possession' -> 'returned and put it away'", "fix": "ဒီးအဝဲသ့ၣ်ဟဲနုာ်န့ၢ်သါအီၤလီၤ. ဘၣ်ဆၣ်ဒီးတကနၣ်ဘၣ်နကလုၢ်, ဒီးတလဲၤဘၣ်လၢနတၢ်သိၣ်တၢ်သီအကျဲပူၤ, တၢ်လၢနမၤလိာ်အီၤလၢအဘၣ်မၤန့ၣ်တမၤဘၣ်ဝဲနီတမံၤဘၣ်. မၤသးဒ်န့ၣ်ဒီးနဒုးဘၣ်အီၤလၢတၢ်အၢအံၤခဲလၢာ်လီၤ."}
+{"ref": "Jeremiah 32:24", "kind": "meaning", "severity": "medium", "note": "siege ramps -> 'mountain'; famine/plague -> 'trouble' x2", "fix": "ကွၢ်ကွၢ်, နီၣ်ခးတၢ်မိၢ်ပှၢ်တဖၣ်ဟဲပၢၢ်လၢဝ့ၢ်ဒ်သိးအကမၤန့ၢ်ဝဲ, ဒီးတၢ်ဟ့ၣ်လီၤဝ့ၢ်လၢပှၤက့ၤစ့းဖိအစုပူၤ, လၢအဒုးတၢ်ဒီးအီၤလၢနးဧိၤဘီဧိၤ, ဒီးလၢတၢ်သၣ်ဝံၤလီၤဒိ, ဒီးလၢတၢ်သံသတြိာ်လီၤ. တၢ်လၢနကတိၤတ့ၢ်န့ၣ်မၤအသး, ဒီးကွၢ်ကွၢ်, နထံၣ်နဲလီၤ."}
+{"ref": "Jeremiah 32:25", "kind": "meaning", "severity": "high", "note": "'Buy the field with silver and get witnesses' -> 'put yourself in the land with cloth, set up saviours'", "fix": "ဘၣ်ဆၣ်ဒီး, ကစၢ်ယွၤဧၢ, နစံးတ့ၢ်လၢယၤ, ပှ့ၤဟီၣ်ခိၣ်တကဝီၤတဘ့ၣ်အံၤလၢစ့, ဒီးဟံးန့ၢ်ပှၤအုၣ်အသးတက့ၢ်. မ့ၢ်နာ်သက့ဒ်န့ၣ်ဒီးတၢ်ဟ့ၣ်လီၤကွံာ်ဝ့ၢ်လၢပှၤက့ၤစ့းဖိအစုပူၤလီၤ."}
+{"ref": "Jeremiah 32:26", "kind": "extra", "severity": "low", "note": "inserted 'Jeremiah said'", "fix": "တုၤနုၤတစုယွၤအကလုၢ်ဘၣ်စီၤယံးရမံယၤဒီးစံးဝဲဒၣ်,"}
+{"ref": "Jeremiah 32:27", "kind": "meaning", "severity": "medium", "note": "'Is anything too difficult for me?' -> 'Do I not know anything?'", "fix": "ကွၢ်ကွၢ်, ယၤ, ယွၤအံၤယမ့ၢ်တၢ်ဖံးတၢ်ညၣ်ခဲလၢာ်အကစၢ်လီၤ. တၢ်ကီတၢ်ခဲတမံၤမံၤအိၣ်ဒီးယၤဘၣ်ကသ့ဧါ."}
+{"ref": "Jeremiah 32:29", "kind": "meaning", "severity": "medium", "note": "'fighting against' -> 'killing'; incense -> 'kill fire'; Baal spelled ဘဧ့ၤဘြံၤ", "fix": "ဒီးပှၤက့ၤစ့းဖိလၢအဒုးတၢ်ဒီးဝ့ၢ်အံၤကဟဲဆိၣ်ကဲၤထီၣ်ဝ့ၢ်အံၤလၢမ့ၣ်အူ, ဒီးဆူးထီၣ်ကွံာ်အီၤ, ဒီးဟံၣ်တဖၣ်လၢပှၤဆိၣ်ကဲၤတၢ်နၢမူလၢဘဧၤလးအဂီၢ်, ဒီးလူလီၤတၢ်လုၢ်အီလၢကစၢ်အဂၤအဂီၢ်ဒ်သိးအကထိၣ်ဂဲၤယသးထီၣ်လၢအဟံၣ်ခိၣ်န့ၣ်လီၤ."}
+{"ref": "Jeremiah 32:30", "kind": "meaning", "severity": "high", "note": "'done nothing but evil... only provoked me' -> 'did no good... I am happy... did not wrong me'; Israel misspelled အံၣ်စရူၤ", "fix": "အဂ့ၢ်ဒ်အံၤ, ပှၤအံၣ်စရ့လးဖိ, ဒီးပှၤယူဒၤဖိမၤထဲတၢ်အၢလၢယမဲာ်ညါလၢအဖိၣ်သၣ်ခွါထီၣ်လံၤလံၤလီၤ. အဂ့ၢ်ဒ်အံၤ, ပှၤအံၣ်စရ့လးဖိ, မၤထဲတၢ်ထိၣ်ဂဲၤယသးထီၣ်လၢအစုအတၢ်မၤလီၤ, ယွၤစံးဝဲဒၣ်."}
+{"ref": "Jeremiah 32:31", "kind": "meaning", "severity": "high", "note": "'a provocation to me' -> 'pleased me'", "fix": "အဂ့ၢ်ဒ်အံၤ, ဝ့ၢ်တဝ့ၢ်အံၤမ့ၢ်လၢယသးထီၣ်ဘၣ်အလီၢ်, ဒီးယသးကဲၤဘၣ်အလီၢ်လၢမုၢ်တနံၤလၢပှၤတ့အီၤတုၤမုၢ်မဆါတနံၤအံၤ, ဒ်သိးယကသုးကွံာ်အီၤလၢယမဲာ်ညါ,"}
+{"ref": "Jeremiah 32:32", "kind": "meaning", "severity": "low", "note": "kings and rulers -> 'kings' twice", "fix": "လၢပှၤအံၣ်စရ့လးဖိ, ဒီးပှၤယူဒၤဖိအတၢ်အၢခဲလၢာ်လၢအမၤဝဲဒ်သိးအကထိၣ်ဂဲၤယသးထီၣ်, အဝဲသ့ၣ်, အစီၤပၤ, အပဒိၣ်ဖးဒိၣ်, အပှၤလုၢ်တၢ်အဒိၣ်, ဒီးအဝံ, ဒီးယူဒၤအပှၤကညီ, ဒီးပှၤယရူၤၡလ့ၣ်ဖိလီၤ."}
+{"ref": "Jeremiah 32:33", "kind": "meaning", "severity": "medium", "note": "'turned their backs, not faces' garbled; 'they would not listen' -> 'you'", "fix": "အဂ့ၢ်ဒ်အံၤ, ဃၣ်ဒူၣ်ချၢအသးလၢယၤ, ဒီးတမ့ၢ်ဘၣ်အဃၣ်အမဲာ်ဆူယအိၣ်ဘၣ်. ယသိၣ်လိအီၤ, ယဂဲၤဆၢထၢၣ်ဂီၤဂီၤ, ဒီးယသိၣ်လိအီၤဘၣ်ဆၣ်ဒီး, တကနၣ်ဘၣ်ဒ်သိးကမၤလိတၢ်ဘၣ်."}
+{"ref": "Jeremiah 32:34", "kind": "meaning", "severity": "high", "note": "abominations -> 'good and glorious things'", "fix": "မ့ၢ်အပာ်တၢ်သးဘၣ်အၢအလီၢ်လၢဟံၣ်ပူၤလၢတၢ်ကိးအီၤလၢယမံၤ, ဒ်သိးအကမၤဘၣ်အၢအီၤလီၤ."}
+{"ref": "Jeremiah 32:35", "kind": "name", "severity": "medium", "note": "Ben Hinnom -> 'Mr Hinnom Mr Shi'; Molech -> 'Mr Mila'; daughters -> sons", "fix": "ဒီးမၤထီၣ်ဘဧၤလးအလီၢ်ထီၣ်ထီလၢကစၢၢ်ကဆူးဟံၣ်နိၣ်အပူၤဒ်သိးအကဒုးခီဂာ်အဖိမုၣ်, ဒီးအဖိခွါလၢမ့ၣ်အူဆူမိလး, လၢယတမၤလိာ်ဘၣ်, ဒီးတအိၣ်ထီၣ်ဘၣ်လၢယသးကံၢ်ပူၤဘၣ်. မၤဝဲလၢတၢ်သးဘၣ်အၢတမံၤန့ၣ်ဒ်သိးအကဒုးမၤပှၤယူဒၤဖိလၢတၢ်ဒဲးဘးလီၤ."}
+{"ref": "Jeremiah 32:36", "kind": "meaning", "severity": "medium", "note": "'this city' -> 'this king'; famine/plague -> trouble x2", "fix": "ဘၣ်ဆၣ်ဒီးခဲကနံၣ်အံၤ, ယွၤအံၣ်စရ့လးအကစၢ်စံးလၢဝ့ၢ်တဝ့ၢ်အံၤလၢသုစံးလၢတၢ်ကဟ့ၣ်လီၤကွံာ်အီၤလၢဘၤဘူၤလိၣ်အစီၤပၤအစုပူၤလၢနးဧိၤဘီဧိၤ, ဒီးလၢတၢ်သၣ်ဝံၤလီၤဒိ, ဒီၤလၢတၢ်သံသတြိာ်အဂ့ၢ်အကျိၤဒ်အံၤ,"}
+{"ref": "Jeremiah 32:37", "kind": "meaning", "severity": "high", "note": "'settle them in safety' -> 'I will not please them'; wrath -> pity", "fix": "ကွၢ်ကွၢ်, ယကထၢဖှိၣ်ပှၤဝ့ၢ်ဖိ, လၢကီၢ်ခဲလၢာ်အပူၤဖဲယဟီထီၣ်ကွံာ်အီၤလၢယသးထီၣ်, ဒီးယသးကဲၤထီၣ်, ဒီးယသးကိၢ်လူး, ဒီးယကဒုးဟဲက့ၤအီၤဆူတၢ်အလီၢ်ဖဲအံၤ, ဒီးယကဒုးအိၣ်ဒုးဆိးအီၤဒီးတၢ်သန့ၤအသးအလီၢ်လီၤ."}
+{"ref": "Jeremiah 32:39", "kind": "meaning", "severity": "high", "note": "'to fear me... for their good' -> 'to pity me... so they do wrong'", "fix": "ဒီးယကဟ့ၣ်လီၤအီၤလၢအသးတဖျၢၣ်ဃီဒ်သိးအကပျံၤယၤလီၤထူလီၤယိာ်လၢအတၢ်ဂ့ၤအဂီၢ်, ဒီးလၢအဖိလၢအလီၢ်ခံအဂီၢ်လီၤ."}
+{"ref": "Jeremiah 32:40", "kind": "meaning", "severity": "high", "note": "'everlasting covenant... to do good' -> 'everlasting salvation... so I wrong them'; 'my fear' -> 'my salvation'", "fix": "ဒီးယကအၢၣ်လီၤအီလီၤတၢ်အၢၣ်လီၤအီလီၤအထူအယိာ်ဒီးအီၤ, ဒီးလၢယမၤအီၤလၢတၢ်ဂ့ၤန့ၣ်ယတဃၣ်ကွံာ်ဘၣ်ယသးလၢအီၤဘၣ်. ဒီးယကပာ်ယတၢ်ပျံၤလၢအသးကံၢ်ပူၤဒ်သိးအသုတဟးဖးဒီးယၤတဂ့ၤ."}
+{"ref": "Jeremiah 32:41", "kind": "meaning", "severity": "low", "note": "'all my heart and all my soul' -> 'one heart' twice", "fix": "ဒီးယကသးခုလၢအဖီခိၣ်ဒ်သိးယကမၤဂ့ၤအီၤ, ဒီးယကပာ်အီၤလၢကီၢ်တဘ့ၣ်အံၤအပူၤသပှၢ်တၢၢ်, လၢယသးဒီဖျၢၣ်ဒီးလၢယသးတုၤအလၢာ်လီၤ."}
+{"ref": "Jeremiah 32:43", "kind": "meaning", "severity": "medium", "note": "'fields will be bought' -> 'they will eat and drink'; waste -> 'hot'", "fix": "ဒီးပှၤကပှ့ၤဟီၣ်ခိၣ်အကဝီၤတဖၣ်လၢကီၢ်တဘ့ၣ်အံၤအပူၤလၢသုစံးလၢအဂ့ၢ်, ပှၤကညီမ့ၢ်ဂ့ၤ, ဆၣ်ဖိကီၢ်ဖိမ့ၢ်ဂ့ၤ, တအိၣ်ဘၣ်လၢအပူၤ, ဒီးအိၣ်သယုၢ်ဝဲန့ၣ်, တၢ်ဟ့ၣ်လီၤကွံာ်အီၤဆူပှၤက့ၤစ့းဖိအစုပူၤန့ၣ်လီၤ."}
+{"ref": "Jeremiah 32:44", "kind": "loop", "severity": "high", "note": "'fields bought' -> 'eat the sea'; sealed -> lies; city lists repeated; 'restore their captivity' -> 'bring away the sorrowful'", "fix": "ဒီးပှၤကပှ့ၤဟီၣ်ခိၣ်အကဝီၤတဖၣ်လၢစ့, ဒီးကွဲးအမံၤလၢလံာ်ပူၤ, ဒီးစဲဃာ်ပနီၣ်အီၤ, ဒီးဟံးန့ၢ်ပှၤအုၣ်အသးလၢဘံၣ်ယၤမံၣ်အကီၢ်ပူၤ, ဒီးလၢတၢ်အလီၢ်အိၣ်ဝးတရံးယရူၤၡလ့ၣ်လၢခိ, ဒီးလၢယူဒၤအဝ့ၢ်တဖၣ်အပူၤ, ဒီးလၢကစၢၢ်ကလိအဝ့ၢ်တဖၣ်အပူၤ, ဒီးလၢကစၢၢ်ကဆူးအဝ့ၢ်တဖၣ်အပူၤ, ဒီးလၢတၢ်လၢကလံၤထံးအဝ့ၢ်တဖၣ်အပူၤလီၤ. အဂ့ၢ်ဒ်အံၤယကဒုးဟဲက့ၤကဒါက့ၤအီၤလၢအလဲၤကဲကုၢ်န့ၣ်လီၤ. ယွၤစံးဝဲဒၣ်."}
+{"done": "Jeremiah 32", "verses": 44, "flagged": 39}
+{"ref": "Jeremiah 33:1", "kind": "meaning", "severity": "low", "note": "'confined in the courtyard of the guard' -> 'on the road above'", "fix": "ဒီးလၢစီၤယံးရမံယၤအိၣ်ကးတံာ်ဃာ်ဒံးအသးလၢဃိာ်အဂၢၤပူၤန့ၣ်ယွၤအကလုၢ်ဘၣ်အီၤပှဲၤထီၣ်ခံဘျီတဘျီ, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Jeremiah 33:3", "kind": "meaning", "severity": "low", "note": "'answer you... reveal' -> 'know you'", "fix": "ကိးထီၣ်ယၤတက့ၢ်, ဒီးယကစံးဆၢနၤ, ဒီးယကဒုးနဲၣ်နၤလၢတၢ်အဒိၣ်အထီ, ဒီးတၢ်လီၤလးတဖၣ်, လၢနတသ့ၣ်ညါဘၣ်လီၤ."}
+{"ref": "Jeremiah 33:4", "kind": "meaning", "severity": "medium", "note": "'this city' -> 'this land'; siegeworks and sword -> 'make sorrowful'", "fix": "အဂ့ၢ်ဒ်အံၤ, ယွၤအံၣ်စရ့လးအကစၢ်စံးဒ်အံၤ, လၢဝ့ၢ်အံၤအဟံၣ်တဖၣ်အဂ့ၢ်, ဒီးလၢယူဒၤအစီၤပၤတဖၣ်အဟံၣ်လၢပှၤရူာ်လီၤကွံာ်လၢနီၣ်ခးတၢ်မိၢ်ပှၢ်အဂီၢ်, ဒီးလၢပှၤသုးဖိစိာ်နးအဂီၢ်န့ၣ်,"}
+{"ref": "Jeremiah 33:5", "kind": "meaning", "severity": "high", "note": "'fight against the Chaldeans' -> 'return with them'; anger -> sorrow x3; 'hid my face for their evil' lost", "fix": "ပှၤဟဲဒုးတၢ်ဒီးပှၤက့ၤစ့းဖိဒီးဒ်သိးအကမၤပှဲၤတၢ်ဒီးပှၤကညီအစိၣ်လၢယမၤသံအီၤလၢယသးထီၣ်, ဒီးလၢယသးကဲၤထီၣ်လီၤ. အဂ့ၢ်ဒ်အံၤ, မ့ၢ်လၢပှၤခဲလၢာ်အတၢ်ဒဲးဘးအဃိဒီး, ယပာ်တဒၢယမဲာ်လၢဝ့ၢ်အံၤလီၤ."}
+{"ref": "Jeremiah 33:6", "kind": "meaning", "severity": "medium", "note": "healing/peace -> 'give sorrow', 'worship him'", "fix": "ကွၢ်ကွၢ်, ယကဒုးအိၣ်ဆူၣ်မၤကဲအီၤ, ဒီးယကမၤဘျါက့ၤအီၤ, ဒီးယကလီၣ်ဖျါတၢ်ဃူတၢ်ဖိး, ဒီးတၢ်မ့ၢ်တၢ်တီအါအါကလဲာ်လၢအီၤလီၤ."}
+{"ref": "Jeremiah 33:7", "kind": "meaning", "severity": "medium", "note": "'restore the captivity' -> 'bring the sorrowful'; 'as at first' -> 'as today'", "fix": "ဒီးယကဒုးဟဲက့ၤပှၤယူဒၤဖိလၢအလဲၤကဲကုၢ်, ဒီးအံၣ်စရ့လးလၢအလဲၤကဲကုၢ်, ဒီးယကမၤထီၣ်အီၤဒ်လၢအခီၣ်ထံးအသိးန့ၣ်,"}
+{"ref": "Jeremiah 33:8", "kind": "meaning", "severity": "medium", "note": "cleanse -> 'put in vain'; forgive -> 'drive away'", "fix": "ဒီးယကသ့စီတၢ်ကမၣ်ခဲလၢာ်လၢအလိၤလၢအမၤကမၣ်ဘၣ်ယၤ, ဒီးယကပျၢ်အတၢ်ဒဲးဘးခဲလၢာ်လၢအမၤကမၣ်ဘၣ်ယၤ, ဒီးလၢအပူထီၣ်ထီဒါယၤလီၤ."}
+{"ref": "Jeremiah 33:9", "kind": "meaning", "severity": "low", "note": "'name of joy, praise' -> 'my salvation, my good'", "fix": "ဒီးကကဲထီၣ်တၢ်သူၣ်ဖှံသးညီအမံၤလၢယဂီၢ်, တၢ်စံးထီၣ်ပတြၢၤအလီၢ်, ဒီးတၢ်လၤကပီၤအလီၢ်လၢပှၤကလုာ်လၢဟီၣ်ခိၣ်ချၢခဲလၢာ်အမဲာ်ညါလၢအနၢ်ဟူကယဲၢ်တၢ်ဂ့ၤလၢယမၤအီၤလီၤ. ဒီးကပျံၤဝဲ, ဒီးကကနိးဝဲလၢတၢ်ဂ့ၤခဲလၢာ်အဃိ, ဒီးလၢတၢ်ဘီၣ်တၢ်ညီခဲလၢာ်အဃိလၢယဒုးဘၣ်အီၤလီၤ."}
+{"ref": "Jeremiah 33:10", "kind": "loop", "severity": "high", "note": "'Jerusalem lies waste, no person' repeated 5 times; animals lost", "fix": "ယွၤစံးဒ်အံၤ, တၢ်အလီၢ်အံၤလၢသုစံးလၢပှၤကညီမ့ၢ်ဂ့ၤ, ဆၣ်ဖိကီၢ်ဖိမ့ၢ်ဂ့ၤ, တအိၣ်ဘၣ်လၢအပူၤ, အိၣ်သယုၢ်ဝဲန့ၣ်လၢယူဒၤအဝ့ၢ်တဖၣ်အပူၤ, ဖဲပှၤကညီတအိၣ်, ဖဲပှၤအိၣ်ဝဲဆိးဝဲမ့ၢ်ဂ့ၤ, ဆၣ်ဖိကီၢ်ဖိမ့ၢ်ဂ့ၤတအိၣ်ဘၣ်, ဒီးအိၣ်သယုၢ်ဝဲန့ၣ်, တၢ်ကနၣ်ဟူကဒီးလၢအပူၤ,"}
+{"ref": "Jeremiah 33:11", "kind": "meaning", "severity": "medium", "note": "bridegroom -> 'wife' twice; LORD of Hosts -> 'God of the earth'; steadfast love -> 'his sorrow'", "fix": "တၢ်သူၣ်ဖှံသးညီအသီၣ်, ဒီးတၢ်သူၣ်ခုသးခုအသီၣ်, တလးမူးပိာ်ခွါအသီၣ်, ဒီးတလးမူးပိာ်မုၣ်အသီၣ်, ပှၤအသီၣ်လၢအစံး, စံးထီၣ်ပတြၢၤတၢ်သုးမုၢ်ဂီၢ်မုၢ်အယွၤတက့ၢ်. အဂ့ၢ်ဒ်အံၤ, ဂ့ၤဝဲလီၤ. မ့ၢ်အဘျုးအဖှိၣ်အိၣ်ဝဲလီၤစိၤလီၤထီလီၤ. ပှၤအသီၣ်ဒၣ်လဲာ်လၢအဟဲစိာ်တၢ်လုၢ်စံးထီၣ်ပတြၢၤဆူယွၤအဟံၣ်ပူၤလီၤ. အဂ့ၢ်ဒ်အံၤ, ယကဒုးဟဲက့ၤပှၤကီၢ်ဖိလၢအလဲၤကဲကုၢ်, ဒ်လၢအခီၣ်ထံးအသိးန့ၣ်လီၤ, ယွၤစံးဝဲဒၣ်,"}
+{"ref": "Jeremiah 33:12", "kind": "meaning", "severity": "high", "note": "shepherds' encampments -> 'sorrowful people'; cities -> 'kings' lands'; sheep lie down -> 'in the iron'", "fix": "တၢ်သုးမုၢ်ဂီၢ်မုၢ်အယွၤစံးဝဲဒ်အံၤ, တၢ်အလီၢ်ဖဲအံၤလၢပှၤကညီမ့ၢ်ဂ့ၤ, ဆၣ်ဖိကီၢ်ဖိမ့ၢ်ဂ့ၤ, တအိၣ်ဘၣ်, ဒီးအိၣ်သယုၢ်ဝဲန့ၣ်, ပှၤကွၢ်သိလၢအဒုးကိာ်လီၤအသိဒီးမဲာ်တဲးလဲးတဖၣ်အအိၣ်အဆိးအလီၢ်န့ၣ်ကအိၣ်ကဒီးဝဲ, ဒီးလၢအဝ့ၢ်တဖၣ်ခဲလၢာ်အပူၤန့ၣ်လီၤ."}
+{"ref": "Jeremiah 33:13", "kind": "name", "severity": "medium", "note": "lowland -> 'Samaria'; Benjamin misspelled; 'Mr Jerusalem'; cities of Judah -> 'kings of Judah'", "fix": "လၢကစၢၢ်ကလိအဝ့ၢ်တဖၣ်, လၢတၢ်ပျီပူၤအဝ့ၢ်တဖၣ်, ဒီးလၢတၢ်လၢကလံၤထံးအဝ့ၢ်တဖၣ်, ဒီးလၢဘံၣ်ယၤမံၣ်အကီၢ်ပူၤ, ဒီးလၢတၢ်အလီၢ်အိၣ်ဝးတရံးယရူၤၡလ့ၣ်လၢခိ, ဒီးလၢယူဒၤအဝ့ၢ်တဖၣ်အပူၤန့ၣ်သိဒီးမဲာ်တဲးလဲးတဖၣ်ကလဲၤတြူာ်ကဒီးလၢပှၤလၢအဂံၢ်အီၤအစုဖီလာ်လီၤ, ယွၤစံးဝဲဒၣ်."}
+{"ref": "Jeremiah 33:15", "kind": "meaning", "severity": "medium", "note": "'sprout of righteousness' -> 'mountain of righteousness'", "fix": "တၢ်လၢမုၢ်နံၤတဖၣ်, ဒီးတၢ်လၢအကတီၢ်န့ၣ်, ယကဒုးမဲထီၣ်တၢ်တီအဒ့တဒ့လၢစီၤဒၤဝံး, ဒီးကမၤတၢ်စံၣ်ညီၣ်, ဒီးတၢ်တီတၢ်လိၤလၢဟီၣ်ခိၣ်ချၢလီၤ."}
+{"ref": "Jeremiah 33:17", "kind": "meaning", "severity": "high", "note": "'David will never lack a man on the throne' -> 'David will not kill a head of Israel's throne'", "fix": "အဂ့ၢ်ဒ်အံၤ, ယွၤစံးဒ်အံၤ, စီၤဒၤဝံးအပှၤကညီလၢအကဆ့ၣ်နီၤလၢအံၣ်စရ့လးအဟံၣ်အလီၢ်ပစိာ်အဖီခိၣ်န့ၣ်ကအိၣ်ဝဲ,"}
+{"ref": "Jeremiah 33:18", "kind": "meaning", "severity": "high", "note": "'never lack an offerer before me' -> 'will not be'; offerings all 'fire offering'", "fix": "ဒီးပှၤလုၢ်တၢ်အဒိၣ်, ဒီးပှၤလ့ၤဝံဖိလၢအလုၢ်တၢ်လုၢ်မ့ၣ်အူ, ဒီးဆိၣ်ကဲၤတၢ်မၤဘူၣ်, ဒီးလၢ်တၢ်လုၢ်ကိးမုၢ်နံၤဒဲးန့ၣ်ကအိၣ်ဝဲလၢယမဲာ်ညါလီၤ."}
+{"ref": "Jeremiah 33:19", "kind": "extra", "severity": "low", "note": "inserted 'Jeremiah said'", "fix": "ဒီးယွၤအကလုၢ်ဘၣ်စီၤယံးရမံယၤဒီးစံးဝဲဒၣ်,"}
+{"ref": "Jeremiah 33:20", "kind": "meaning", "severity": "medium", "note": "'if you can break my covenant with day and night' garbled into repeated 'one day'", "fix": "ယွၤစံးဒ်အံၤ, သုမၤဟးဂီၤယတၢ်အၢၣ်လီၤအီလီၤဒီးမုၢ်နံၤ, ဒီၤယတၢ်အၢၣ်လီၤအီလီၤဒီးမုၢ်နၤတုၤမုၢ်နံၤဒီးမုၢ်နၤတအိၣ်ဘၣ်လၢအဆၢကတီၢ်န့ၣ်မ့ၢ်သ့ဒီး,"}
+{"ref": "Jeremiah 33:21", "kind": "meaning", "severity": "medium", "note": "covenant 'broken' -> 'scattered'; 'a son to reign' garbled", "fix": "ယတၢ်အၢၣ်လီၤအီလီၤဒီးယခ့ယပှၤစီၤဒၤဝံးလၢအဖိခွါကကဲစီၤပၤလၢအလီၢ်ပစိာ်အဖီခိၣ်, ဒီးယတၢ်အၢၣ်လီၤအီလီၤဒီးယခ့ယပှၤပှၤလ့ၤဝံဖိ, ဒီးပှၤလုၢ်တၢ်အဒိၣ်န့ၣ်ဟးဂီၤကသ့လီၤ."}
+{"ref": "Jeremiah 33:22", "kind": "meaning", "severity": "medium", "note": "'host of heaven cannot be numbered' -> 'earth's people are not seen'", "fix": "ဒ်ပဂံၢ်မူခိၣ်အသုးမုၢ်ဂီၢ်မုၢ်တသ့ဘၣ်အသိး, ဒီးဒ်ပီၣ်လဲၣ်အမဲးအဟီၣ်ပှၤဃီၣ်အီၤတသ့ဘၣ်အသိးန့ၣ်, ယကမၤအါထီၣ်ယခ့ယပှၤစီၤဒၤဝံးအချံအသၣ်, ဒီးပှၤလ့ၤဝံဖိလၢအမၤယတၢ်ဒ်န့ၣ်သိးလီၤ."}
+{"ref": "Jeremiah 33:23", "kind": "extra", "severity": "low", "note": "inserted 'Jeremiah said'", "fix": "ဒီးယွၤအကလုၢ်ဘၣ်စီၤယံးရမံယၤဒီးစံးဝဲဒၣ်,"}
+{"ref": "Jeremiah 33:24", "kind": "meaning", "severity": "high", "note": "'the two families the LORD chose he has rejected' -> 'whom the LORD put away'; 'our king' invented", "fix": "တၢ်လၢပှၤဂီၢ်မုၢ်အံၤကတိၤတၢ်, ဒီးစံး, ပှၤခံဒူၣ်လၢယွၤဃုထၢအီၤန့ၣ်ညိကွံာ်လံဝဲလံန့ၣ်နတထံၣ်ဘၣ်ဧါ. ဒီးမၤတရီတပါယပှၤဂီၢ်မုၢ်ဒ်အတမ့ၢ်လၢၤဘၣ်ပှၤတကလုာ်လၢအမဲာ်ညါဘၣ်အသိးန့ၣ်,"}
+{"ref": "Jeremiah 33:25", "kind": "meaning", "severity": "medium", "note": "'appointed the laws of heaven and earth' -> 'not set up God'", "fix": "ယွၤစံးဒ်အံၤ, ယတၢ်အၢၣ်လီၤအီလီၤဒီးနံၤဒီးနၤမ့ၢ်တအိၣ်လၢၤဘၣ်, ယမ့ၢ်တပာ်ဘၣ်မူခိၣ်ဒီးဟီၣ်ခိၣ်အကလုၢ်အလၢ်ဘၣ်ဒီး,"}
+{"ref": "Jeremiah 33:26", "kind": "meaning", "severity": "medium", "note": "'restore their captivity' -> 'carry them away'; Abraham and Isaac misspelled", "fix": "ယကညိကွံာ်စီၤယၤကိာ်အချံအသၣ်, ဒီးယခ့ယပှၤစီၤဒၤဝံး, ဒ်သိးယတဟံးန့ၢ်ဘၣ်အချံအသၣ်လၢပှၤပၢစီၤအၤဘြၤဟၣ်, ဒီးစီၤအံၤစဲး, ဒီးစီၤယၤကိာ်အချံအသၣ်အဂီၢ်ဘၣ်လီၤ. အဂ့ၢ်ဒ်အံၤ, ယကဒုးဟဲက့ၤပှၤလၢအလဲၤကဲကုၢ်, ဒီးယကသးအိၣ်အီၤလီၤ."}
+{"done": "Jeremiah 33", "verses": 26, "flagged": 23}
+{"ref": "Jeremiah 34:2", "kind": "meaning", "severity": "low", "note": "'this city' -> 'this land'", "fix": "ယွၤအံၣ်စရ့လးအကစၢ်စံးဒ်အံၤ, လဲၤကတိၤတၢ်ဒီးယူဒၤအစီၤပၤ, စီၤစံးဒကံယၤ, ဒီးစံးဘၣ်အီၤ, ယွၤစံးဒ်အံၤ, ကွၢ်ကွၢ်, ယကဟ့ၣ်လီၤဝ့ၢ်အံၤလၢဘၤဘူၤလိၣ်အစီၤပၤအစုပူၤ, ဒီးအဝဲဒၣ်ကဆူးထီၣ်ကွံာ်အီၤလၢမ့ၣ်အူ,"}
+{"ref": "Jeremiah 34:3", "kind": "meaning", "severity": "medium", "note": "'escape' -> 'return'; 'captured, delivered' -> 'set up'; 'your eyes see his eyes, mouth speak' -> 'heart look, mouth know'", "fix": "ဒီးနတပူၤတဖျဲးဘၣ်လၢအစုပူၤဘၣ်, ဒီးတၢ်ကဖီၣ်န့ၢ်နၤသပှၢ်တၢၢ်, ဒီးဟ့ၣ်လီၤကွံာ်နၤလၢအစုပူၤ, ဒီးနမဲာ်ကထံၣ်ဘၤဘူၤလိၣ်အစီၤပၤအမဲာ်, ဒီးအထးခိၣ်ကကတိၤတၢ်ဒီးနထးခိၣ်, ဒီးနကလဲၤဆူဘၤဘူၤလိၣ်လီၤ."}
+{"ref": "Jeremiah 34:4", "kind": "meaning", "severity": "low", "note": "'listen' -> 'be sorrowful'", "fix": "ဘၣ်ဆၣ်ဒီးကနၣ်ယွၤအကလုၢ်ကထါ, ယူဒၤအစီၤပၤစံးဒကံယၤဧၢ, ယွၤအကလုၢ်ကထါ, ယူဒၤအစီၤပၤစံးဒကံယၤဧၢ, ယွၤစံးလၢနဂ့ၢ်ဒ်အံၤ, နတသံဘၣ်လၢနးဘၣ်,"}
+{"ref": "Jeremiah 34:5", "kind": "meaning", "severity": "high", "note": "'die in peace' -> 'in pity'; funeral burning -> 'killed with fire... will kill you'; 'Alas, lord' -> 'my God, let him die'", "fix": "နကသံမုာ်မုာ်, ဒီးဒ်နပၢ်တဖၣ်စီၤပၤလၢပျၢၤ, လၢအအိၣ်ဝဲလၢနမဲာ်ညါအတၢ်ဆိၣ်ကဲၤနၢမူအသိးန့ၣ်ပှၤကဆိၣ်ကဲၤတၢ်နၢမူဒ်န့ၣ်သိးလၢနဂီၢ်, ဒီးကဟီၣ်ဝဲလၢနဃိ, ဒီးစံးဝဲ, အၣ်လါ, ကစၢ်ဧၢန့ၣ်လီၤ. အဂ့ၢ်ဒ်အံၤ, ယကတိၤလံတၢ်လံ, ယွၤစံးဝဲဒၣ်."}
+{"ref": "Jeremiah 34:6", "kind": "missing", "severity": "low", "note": "'the prophet' lost; Mason verse runs into v7, fix built from its first part", "fix": "ဒီးဝံယံးရမံယၤစံးဘၣ်ယူဒၤအစီၤပၤစံးဒကံယၤလၢတၢ်ကတိၤန့ၣ်ခဲလၢာ်လၢယရူၤၡလ့ၣ်အပူၤလီၤ."}
+{"ref": "Jeremiah 34:7", "kind": "meaning", "severity": "medium", "note": "'fighting against' -> 'gathered with'; 'fortified cities' -> 'heads of kings' lands'; fix joins Mason's split v6-7", "fix": "ဒီးဘၤဘူၤလိၣ်အစီၤပၤအသုးမုၢ်ဒုးတၢ်ဒီးယရူၤၡလ့ၣ်, ဒီးယူဒၤအဝ့ၢ်ခဲလၢာ်လၢအအိၣ်လီၤတဲာ်, ဒီးလၤကံၣ်, ဒီးဧစ့ကၤ. အဂ့ၢ်ဒ်အံၤ, ဝ့ၢ်အိၣ်ဒီးအခိၣ်ဒူတဖၣ်န့ၣ်အိၣ်လီၤတဲာ်ဒံးဝဲလၢယူဒၤအဝ့ၢ်တဖၣ်အကျါလီၤ."}
+{"ref": "Jeremiah 34:8", "kind": "meaning", "severity": "medium", "note": "'proclaim release' -> 'proclaim righteousness'; Mason puts 'the word came' in v9, fix moves it back", "fix": "ယွၤအကလုၢ်ဘၣ်စီၤယံးရမံယၤဖဲစီၤပၤစံးဒကံယၤအၢၣ်လီၤအီလီၤတၢ်ဒီးပှၤဂီၢ်မုၢ်ခဲလၢာ်လၢအအိၣ်ဝဲလၢယရူၤၡလ့ၣ်အပူၤလၢအကကိးထီၣ်တၢ်မၤပူၤဖျဲးတၢ်အလီၢ်ခံန့ၣ်လီၤ."}
+{"ref": "Jeremiah 34:9", "kind": "meaning", "severity": "medium", "note": "'release his slaves' -> 'bring'; male/female servant -> 'mountain'; Hebrew woman misspelled", "fix": "ဒီးပှၤကိးဂၤဒဲးကပျၢ်အကုၢ်ပိာ်ခွါဒီးအကုၢ်ပိာ်မုၣ်လၢအမ့ၢ်ပှၤဧ့ၤဘြံၤဖိ, ဒ်သိးပှၤဧ့ၤဘြံၤဖိအသုတမၢကဲကုၢ်အဒီပုၢ်ဝဲၢ်လၢၤဘၣ်လီၤ."}
+{"ref": "Jeremiah 34:10", "kind": "loop", "severity": "medium", "note": "officials -> kings; 'one to his place' repeated; 'heard and obeyed' -> 'said'", "fix": "ဒီးတုၤပဒိၣ်ဖးဒိၣ်, ဒီးပှၤဂီၢ်မုၢ်ခဲလၢာ်လၢအအၢၣ်လီၤအီလီၤတၢ်န့ၣ်နၢ်ဟူဝဲလၢပှၤကိးဂၤဒဲးဘၣ်ပျၢ်အကုၢ်ပိာ်ခွါ, ဒီးအကုၢ်ပိာ်မုၣ်, လၢအတမၢကဲကုၢ်လၢၤဘၣ်အီၤဘၣ်ဒီး, စူၢ်ဝဲ, ဒီးပျၢ်ဝဲလီၤ."}
+{"ref": "Jeremiah 34:11", "kind": "meaning", "severity": "medium", "note": "slaves -> 'hands, heads'; 'forced into servitude' -> 'became their fathers'", "fix": "မ့မ့ၢ်လၢအလီၢ်ခံန့ၣ်ဃၣ်အသး, ဒီးဒုးဟဲက့ၤကဒါက့ၤအကုၢ်ပိာ်ခွါဒီးအကုၢ်ပိာ်မုၣ်လၢအပျၢ်ဝဲ, ဒီးဒုးကဲအီၤလၢကုၢ်ပိာ်ခွါ, ဒီးကုၢ်ပိာ်မုၣ်လီၤ."}
+{"ref": "Jeremiah 34:12", "kind": "extra", "severity": "low", "note": "inserted 'Jeremiah said'", "fix": "ဒီးယွၤအကလုၢ်ဘၣ်စီၤယံးရမံယၤဒီးစံးဝဲဒၣ်,"}
+{"ref": "Jeremiah 34:13", "kind": "name", "severity": "high", "note": "'land of Egypt' -> 'land of Israel'; house of slavery -> 'sorrow'", "fix": "ယွၤအံၣ်စရ့လးအကစၢ်စံးဒ်အံၤ, ယအၢၣ်လီၤအီလီၤတၢ်ဒီးသုပၢ်တဖၣ်လၢမုၢ်နံၤတနံၤလၢယဒုးဟးထီၣ်အီၤလၢကီၢ်အဲၤကူပတူး, လၢပှၤကုၢ်ဖိအဟံၣ်ပူၤ, ဒီးယစံး,"}
+{"ref": "Jeremiah 34:14", "kind": "meaning", "severity": "medium", "note": "'release' -> 'bring'; brother -> 'son'; 'incline their ear' -> 'turn their hand'", "fix": "နွံနံၣ်အကတၢၢ်န့ၣ်သုဝဲကိးဂၤဒဲးဘၣ်ပျၢ်သုဒီပုၢ်ဝဲၢ်ပှၤဧ့ၤဘြံၤဖိလၢပှၤဆါကွံာ်အီၤလၢနၤ, ဒီးတုၤအမၤနတၢ်ဃုနံၣ်ဒီး, နဘၣ်ပျၢ်အီၤလၢနအိၣ်လီၤ. ဒီးသုပၢ်တဖၣ်တကနၣ်ဘၣ်ယကလုၢ်ဘၣ်, ဒီးတဒိးနူၤတဒိးနၢ်ဘၣ်."}
+{"ref": "Jeremiah 34:15", "kind": "meaning", "severity": "medium", "note": "'right in my eyes' -> 'in my joy'; release -> righteousness", "fix": "ဒီးလၢမုၢ်တနံၤအံၤသုဃၣ်ဃီၤသုသး, ဒီးမၤတၢ်လိၤလၢယမဲာ်ညါ, ဒီးကိးထီၣ်တၢ်ထူၣ်ဖျဲးတဂၤလၢပှၤလၢအဃၢၤခဲလၢာ်, ဒီးသုအၢၣ်လီၤအီလီၤတၢ်လၢဟံၣ်ပူၤလၢတၢ်ကိးအီၤလၢယမံၤလီၤ."}
+{"ref": "Jeremiah 34:16", "kind": "meaning", "severity": "high", "note": "'profaned my name' -> 'my house'; servants -> nonsense words", "fix": "ဘၣ်ဆၣ်ဒီးသုဃၣ်ကဒါက့ၤသုသး, ဒီးမၤဘၣ်အၢယမံၤ, ဒီးသုဒုးဟဲက့ၤကဒါက့ၤ, ဒီးမၢကဲကုၢ်တဂၤအကုၢ်ပိာ်ခွါ, တဂၤအကုၢ်ပိာ်မုၣ်စုာ်စုာ်လၢသုပျၢ်အလဲၤမၤဖဲဒၣ်အသးလီၤ."}
+{"ref": "Jeremiah 34:17", "kind": "meaning", "severity": "medium", "note": "release -> righteousness; plague and famine -> 'trouble' x2; 'horror to kingdoms' -> 'kings will destroy you'", "fix": "မၤသးဒ်န့ၣ်ဒီးယွၤစံးဒ်အံၤ, သုတဒိကနၣ်ယကလုၢ်ဒီးကိးထီၣ်တၢ်ထူၣ်ဖျဲး, တဂၤလၢအဒီပုၢ်ဝဲၢ်, ဒီးတဂၤလၢပှၤလၢအဃၢၤဘၣ်, ကွၢ်ကွၢ်, ယကိးထီၣ်တၢ်ထူၣ်ဖျဲးလၢသုဂီၢ်ဆူနးဧိၤဘီဧိၤ, ဒီးဆူတၢ်သၣ်ဝံၤလီၤဒိ, ဒီးဆူတၢ်သံသတြိာ်, ဒီးယကဒုးဘၣ်သုလၢတၢ်ကိၢ်တၢ်ဂီၤလၢဟီၣ်ခိၣ်အဘီမုၢ်ခဲလၢာ်အပူၤလီၤ."}
+{"ref": "Jeremiah 34:18", "kind": "meaning", "severity": "high", "note": "calf cut in two, passing between pieces -> 'sheep that cut two persons, bring into his hand'", "fix": "ဒီးပှၤလၢအလုၣ်သ့ၣ်ခါပတာ်ယတၢ်အၢၣ်လီၤအီလီၤ, လၢအတတိၢ်န့ၢ်ဘၣ်တၢ်အၢၣ်လီၤအီလီၤအကလုၢ်လၢအအၢၣ်လီၤအီလီၤလၢယမဲာ်ညါ, ဖဲအဒီၣ်တဲာ်ကွံာ်ဂီၤဖံးဖိလၢခံခီ, ဒီးလဲၤဝဲလၢခံခီ, အဘၢၣ်စၢၤ,"}
+{"ref": "Jeremiah 34:19", "kind": "meaning", "severity": "medium", "note": "rulers -> kings; court officials -> priests (doubled); calf pieces -> 'sheep head's hand'", "fix": "ယူဒၤအပဒိၣ်ဖးဒိၣ်, ဒီးယရူၤၡလ့ၣ်အပဒိၣ်ဖးဒိၣ်, ပှၤဒ့ဒံၣ်, ဒီးပှၤလုၢ်တၢ်အဒိၣ်, ဒီးထံဧိၤကီၢ်ဧိၤအပှၤကညီခဲလၢာ်လၢအလဲၤတၢ်လၢဂီၤဖံးဖိခံခီအဘၢၣ်စၢၤန့ၣ်,"}
+{"ref": "Jeremiah 34:20", "kind": "meaning", "severity": "medium", "note": "corpses -> 'heads'; birds of the sky -> 'earth'", "fix": "ယကဟ့ၣ်လီၤအီၤလၢအဒုၣ်အဒါအစုပူၤ, ဒီးလၢပှၤလၢအဃုအသးသမူတဖၣ်အစုပူၤ, ဒီးအစိၣ်န့ၣ်ကကဲထီၣ်တၢ်အီၣ်လၢမူကပိာ်လိၤအထိၣ်အလံၣ်အဂီၢ်, ဒီးလၢဟီၣ်ခိၣ်အဆၣ်ဖိကီၢ်ဖိအဂီၢ်လီၤ."}
+{"ref": "Jeremiah 34:21", "kind": "meaning", "severity": "low", "note": "officials -> kings; 'seek their lives' -> 'killers'", "fix": "ဒီးယူဒၤအစီၤပၤစံးဒကံယၤ, ဒီးအပဒိၣ်ဖးဒိၣ်တဖၣ်န့ၣ်ယကဟ့ၣ်လီၤကွံာ်လၢအဒုၣ်အဒါအစုပူၤ, ဒီးလၢပှၤလၢအဃုအသးသမူအစုပူၤ, ဒီးလၢဘၤဘူၤလိၣ်အစီၤပၤအသုးမုၢ်အစုပူၤလၢအဟးထီၣ်လၢသုအိၣ်လီၤ."}
+{"ref": "Jeremiah 34:22", "kind": "meaning", "severity": "medium", "note": "city -> land; 'take it' -> 'set it up'; 'cities desolate' -> 'lands on the earth'", "fix": "ကွၢ်ကွၢ်, ယွၤစံးဝဲဒၣ်, ယကမၤလိာ်တၢ်, ဒီးဒုးဟဲက့ၤအီၤဆူဝ့ၢ်အံၤ, ဒီးကဒုးတၢ်ဒီးအီၤ, ဒီးမၤန့ၢ်အီၤ, ဒီးဆူးထီၣ်ကွံာ်အီၤလၢမ့ၣ်အူပူၤ, ဒီးယကပာ်ယူဒၤအဝ့ၢ်တဖၣ်လၢတၢ်အိၣ်သယုၢ်, အပှၤအိၣ်ဝဲဆိးဝဲလၢအပူၤတအိၣ်ဘၣ်လီၤ."}
+{"done": "Jeremiah 34", "verses": 22, "flagged": 21}
+{"ref": "Jeremiah 35:1", "kind": "name", "severity": "medium", "note": "'Jehoiakim son of Josiah' -> 'Jehoiakim, Mr Yarhyaya, Mr Jacob'; 'the word came to Jeremiah' lost", "fix": "ယွၤအကလုၢ်လၢအဘၣ်စီၤယံးရမံယၤလၢယူဒၤအစီၤပၤစီၤယိၤၡံယၤအဖိခွါစီၤယဟိၤယါကံၣ်အမုၢ်နံၤတဖၣ်န့ၣ်, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Jeremiah 35:2", "kind": "meaning", "severity": "medium", "note": "house of the archers (Rechabites) -> 'sorrowful people'; side chamber lost", "fix": "လဲၤဆူပှၤရ့ကးဖိအဟံၣ်ပူၤ, ဒီးကတိၤတၢ်ဒီးအီၤ, ဒီးဒုးဟဲအီၤဆူယွၤအဟံၣ်အဒၢးတဖျၢၣ်အပူၤ, ဒီးဟ့ၣ်အီအီၤလၢစပံးထံတက့ၢ်."}
+{"ref": "Jeremiah 35:3", "kind": "name", "severity": "high", "note": "Jaazaniah, Cephaiah garbled; 'Mr Jerusalem' invented; house of archers -> 'mountain people'", "fix": "ဒီးယဟံးန့ၢ်စီၤဃဘၤစံနယၤအဖိခွါစီၤယံးရမံယၤအဖိခွါစီၤယၤစါနယၤ, ဒီးအဒီပုၢ်ဝဲၢ်, ဒီးအဖိခွါခဲလၢာ်, ဒီးစီၤရ့ကးအပှၤဟံၣ်ဖိခဲလၢာ်,"}
+{"ref": "Jeremiah 35:4", "kind": "loop", "severity": "high", "note": "Hanan/Igdaliah/Maaseiah lost in a loop of ~15 invented names", "fix": "ဒီးယဒုးဟဲနုာ်အီၤလၢယွၤအဟံၣ်ပူၤဆူယွၤအပှၤကညီစီၤယံးကဒးလယၤအဖိခွါစီၤဃၤနၣ်အဖိခွါတဖၣ်အဒၢးပူၤလၢအအိၣ်ဝဲလၢပဒိၣ်ဖးဒိၣ်တဖၣ်အဒၢးပူၤလၢအအိၣ်ဝဲလၢပဒိၣ်ဖးဒိၣ်တဖၣ်အဒၢးဃၢၤလၢအအိၣ်ဝဲလၢပှၤပၢၤတြဲၤစီၤၡၤလူၣ်အဖိခွါစီၤမၤစ့ယၤအဒၢးအဖီခိၣ်လီၤ."}
+{"ref": "Jeremiah 35:5", "kind": "meaning", "severity": "medium", "note": "bowls -> 'ship'; cups -> 'mountain'", "fix": "ဒီးယပာ်သလၢပှဲၤဒီးစပံးထံ, ဒီးလီခီတဖၣ်, ဒီးယစံးအီၤ, အီစပံးထံတက့ၢ်."}
+{"ref": "Jeremiah 35:6", "kind": "name", "severity": "low", "note": "'Jonadab son of Rechab' -> 'Rechab Jonadab'; 'forever' lost", "fix": "ဒီးအဝဲသ့ၣ်တဖၣ်န့ၣ်စံးဝဲဒၣ်, ပတအီဘၣ်စပံးထံဘၣ်. အဂ့ၢ်ဒ်အံၤ, ပပၢ်စီၤရ့ကးအဖိခွါစီၤယိၤနဒာ်မၤလိာ်ပှၤဒီးစံးဝဲဒၣ်, သုတအီစပံးထံတဂ့ၤ, သုဝဲ, ဒီးသုဖိခွါတဖၣ်လီၤထူလီၤယိာ်, အီတဂ့ၤ."}
+{"ref": "Jeremiah 35:7", "kind": "meaning", "severity": "high", "note": "negations dropped: 'you will not build/plant' -> 'you must build/plant'; tents lost", "fix": "သုတမၤဟံၣ်တဂ့ၤ, သုတဖှံတၢ်အချံတဂ့ၤ, သုတသူၣ်စပံးအလီၢ်တဂ့ၤ. ဒီးအိၣ်ဒီးအီၤတဂ့ၤ. အိၣ်သုဝဲဆိးသုဝဲလၢဒဲပူၤတစိၤဒၣ်သု, ဒ်သိးသုကမူအါနံၤအါသီလၢကီၢ်ပူၤဖဲသုမ့ၢ်ပှၤတခီဘီမုၢ်ဖိတက့ၢ်."}
+{"ref": "Jeremiah 35:8", "kind": "meaning", "severity": "low", "note": "'obeyed the voice' -> 'commanded'; 'all our days' -> 'today'", "fix": "ဒီးပစူၢ်ပပၢ်စီၤရ့ကးအဖိခွါစီၤယိၤနဒာ်အကလုၢ်လၢကယဲၢ်အတၢ်မၤလိာ်ပှၤခဲလၢာ်, ဒ်သိးပသုတအီစပံးထံတစိၤဒၣ်ပှၤ, ပဝဲဒၣ်, ဒီးပမါ, ဒီးပဖိခွါ, ဒီးပဖိမုၣ်တဂ့ၤ."}
+{"ref": "Jeremiah 35:9", "kind": "meaning", "severity": "high", "note": "negations dropped: 'not to build houses' -> 'you must build'; we -> you", "fix": "ဒီးဒ်သိးပသုတမၤဟံၣ်လၢပကအိၣ်ကဆိးလၢအပူၤတဂ့ၤ. ဒီးစပံးအလီၢ်မ့ၢ်ဂ့ၤ, ဟီၣ်ခိၣ်အကဝီၤမ့ၢ်ဂ့ၤ, တၢ်အချံအသၣ်မ့ၢ်ဂ့ၤ, တအိၣ်ဘၣ်ဒီးပှၤဘၣ်."}
+{"ref": "Jeremiah 35:10", "kind": "meaning", "severity": "low", "note": "'lived in tents' -> 'gathered'; 'heard' -> 'knew'", "fix": "မ့ၢ်ပအိၣ်ပဆိးလၢဒဲပူၤ, ဒီးပစူၢ်တ့ၢ်, ဒီးပမၤတ့ၢ်ဒ်ကယဲၢ်တၢ်လၢပပၢ်စီၤယိၤနဒာ်မၤလိာ်ပှၤအသိးန့ၣ်လီၤ."}
+{"ref": "Jeremiah 35:11", "kind": "meaning", "severity": "low", "note": "'for fear of the army' -> 'from the hand of'", "fix": "ဒီးတုၤဘၤဘူၤလိၣ်အစီၤပၤနဘူၤကးန့စၢ်ဟဲထီၣ်ဆူကီၢ်ပူၤဒီး, တၢ်မၤအသးလၢပစံး, ဟဲ, လဲၤသကိးဆူယရူၤၡလ့ၣ်အပူၤလၢပှၤက့ၤစ့းဖိအသုးမုၢ်အမဲာ်ညါ, ဒီးပှၤစူၤရံဖိအသုးမုၢ်အမဲာ်ညါတက့ၢ်. မၤသးဒ်န့ၣ်ဒီးပအိၣ်ပဆိးလၢယရူၤၡလ့ၣ်အပူၤလီၤ."}
+{"ref": "Jeremiah 35:12", "kind": "extra", "severity": "low", "note": "inserted 'Jeremiah said'", "fix": "တုၤနုၤတဘျီယွၤအကလုၢ်ဘၣ်စီၤယံးရမံယၤဒီးစံးဝဲဒၣ်,"}
+{"ref": "Jeremiah 35:13", "kind": "meaning", "severity": "medium", "note": "inhabitants of Jerusalem -> 'kings'; 'learn to listen' -> 'know yourselves'", "fix": "တၢ်သုးမုၢ်ဂီၢ်မုၢ်အယွၤအံၣ်စရ့လးအကစၢ်စံးဒ်အံၤ, လဲၤစံးဘၣ်ယူဒၤအပှၤကညီ, ဒီးပှၤယရူၤၡလ့ၣ်ဖိ, သုတဒိးဘၣ်တၢ်သိၣ်က့ၤသီက့ၤဒ်သိးသုကကနၣ်ယကလုၢ်ဘၣ်ဧါ. ယွၤစံးဝဲဒၣ်."}
+{"ref": "Jeremiah 35:14", "kind": "meaning", "severity": "medium", "note": "'I spoke early and often' -> 'I know you' repeated", "fix": "စီၤရ့ကးအဖိခွါစီၤယိၤနဒာ်အတၢ်ကတိၤလၢအမၤလိာ်အဖိခွါတဖၣ်ဒ်သိးအသုတအီစပံးထံတဂ့ၤန့ၣ်ပှၤတိၢ်န့ၢ်အီၤလီၤ. အဂ့ၢ်ဒ်အံၤ, အဝဲသ့ၣ်တအီဘၣ်ဝဲတုၤမုၢ်မဆါတနံၤအံၤ, ဒီးတိၢ်န့ၢ်အပၢ်အကလုၢ်လီၤ. ဒီးယကတိၤတၢ်ဒီးသု, ယဂဲၤဆၢထၢၣ်ဂီၤဂီၤဒီးယကတိၤတၢ်ဘၣ်ဆၣ်ဒီး, သုတကနၣ်ဘၣ်ယကလုၢ်ဘၣ်."}
+{"ref": "Jeremiah 35:15", "kind": "meaning", "severity": "high", "note": "'turn from your evil way, do good' -> 'turn from your good way and do wrong'; ban on other gods garbled; 'I am sorrowful' inserted", "fix": "ဒီးယမၢလီၤယခ့ယပှၤခဲလၢာ်, ဝံတဖၣ်ဆူသုအိၣ်, ယဂဲၤဆၢထၢၣ်ဂီၤဂီၤဒီးမၢလီၤအီၤ, ဒီးစံးဘၣ်အီၤဃၣ်ကွံာ်သုသးတဂၤလၢအကျဲဒၢဒၣ်ဝဲ, တဂၤလၢအကျဲအၢဒၣ်ဝဲ, ဒီးမၤဂ့ၤထီၣ်သုမၤတၢ်တက့ၢ်. ဒီးလဲၤပိာ်ကစၢ်အဂၤတဖၣ်အခံလၢသုကမၤအတၢ်တဂ့ၤ, ဒီးသုကအိၣ်ကဆိးလၢကီၢ်အပူၤလၢယဟ့ၣ်သုဒီးသုပၢ်တဖၣ်လီၤ. ဘၣ်ဆၣ်ဒီးသုတဒိးနူၤဒိးနၢ်ဘၣ်, ဒီးသုတကနၣ်ဘၣ်ယကလုၢ်ဘၣ်."}
+{"ref": "Jeremiah 35:16", "kind": "meaning", "severity": "low", "note": "'obeyed' -> 'drank water'", "fix": "စီၤရ့ကးအဖိခွါစီၤယိၤနဒာ်အဖိခွါတဖၣ်တိၢ်န့ၢ်အပၢ်အတၢ်မၤလိာ်လၢအမၤလိာ်အီၤလီၤ. မ့မ့ၢ်ပှၤဂီၢ်မုၢ်အံၤတကနၣ်ဘၣ်ယကလုၢ်ဘၣ်."}
+{"ref": "Jeremiah 35:18", "kind": "name", "severity": "medium", "note": "'house of the archers' -> 'Mr Jehonadab'; commands -> covenant", "fix": "ဒီးစီၤယံးရမံယၤစံးဘၣ်စီၤရ့ကးအပှၤဟံၣ်ဖိ, တၢ်သုးမုၢ်ဂီၢ်မုၢ်အယွၤ, အံၣ်စရ့လးအကစၢ်စံးဒ်အံၤ, မ့ၢ်သုစူၢ်သုပၢ်စီၤယိၤနဒာ်အတၢ်မၤလိာ်, ဒီးတိၢ်န့ၢ်အတၢ်သိၣ်က့ၤသီက့ၤခဲလၢာ်, ဒီးမၤဒ်ကယဲၢ်တၢ်လၢအမၤလိာ်သုအသိးန့ၣ်ဒီး,"}
+{"ref": "Jeremiah 35:19", "kind": "meaning", "severity": "high", "note": "'will never lack a man to stand before me' -> 'Israel's fathers will not kill him'; LORD of hosts -> 'God of the earth'", "fix": "တၢ်သုးမုၢ်ဂီၢ်မုၢ်အယွၤ, အံၣ်စရ့လးအကစၢ်စံးဒ်အံၤ, စီၤရ့ကးအဖိခွါစီၤယိၤနဒာ်ကအိၣ်ဒီးပှၤကညီလၢအကဆၢထၢၣ်လၢယမဲာ်ညါလီၤထူလီၤယိာ်လီၤ."}
+{"done": "Jeremiah 35", "verses": 19, "flagged": 18}
+{"ref": "Jeremiah 36:1", "kind": "name", "severity": "low", "note": "'Jehoiakim son of Josiah' -> one garbled name repeated", "fix": "တၢ်မၤအသးလၢယူဒၤအစီၤပၤစီၤယိၤၡံယၤအဖိခွါစီၤယဟိၤယါကံၣ်အနံၣ်ပှဲၤထီၣ်လွံၢ်နံၣ်တနံၣ်န့ၣ်ယွၤအကလုၢ်ဘၣ်စီၤယံးရမံယၤဒီးစံးဝဲဒၣ်,"}
+{"ref": "Jeremiah 36:2", "kind": "missing", "severity": "high", "note": "'Take a scroll and write on it all the words' lost -> 'I show you'", "fix": "ဟံးန့ၢ်လံာ်တထူ, ဒီးကွဲးလၢအပူၤလၢကယဲၢ်တၢ်ကတိၤလၢယကတိၤတ့ၢ်လၢအံၣ်စရ့လးအဂ့ၢ်, ဒီးလၢယူဒၤအဂ့ၢ်, ဒီးလၢပှၤကလုာ်ခဲလၢာ်အဂ့ၢ်, လၢမုၢ်တနံၤလၢယကတိၤတၢ်ဒီးနၤလၢစီၤယိၤၡံယၤအမုၢ်နံၤတဖၣ်လံၤလံၤတုၤမုၢ်မဆါတနံၤအံၤတက့ၢ်."}
+{"ref": "Jeremiah 36:3", "kind": "meaning", "severity": "high", "note": "'turn from their evil way' -> 'from their good way'; forgive -> 'hide'; sin -> sorrow", "fix": "ဘၣ်တဘၣ်ယူဒၤအပှၤဟံၣ်ဖိတကနၣ်ကယဲၢ်တၢ်အၢလၢယတိာ်လၢယကမၤအီၤဒ်သိးအကဃၣ်ကွံာ်အသးတဂၤလၢအကျဲအၢဒၣ်ဝဲ, တဂၤလၢအကျဲအၢဒၣ်ဝဲ, ဒီးယကပျၢ်အတၢ်အၢ, ဒီးအတၢ်ဒဲးဘးလီၤ."}
+{"ref": "Jeremiah 36:4", "kind": "meaning", "severity": "medium", "note": "'Baruch wrote' -> 'Baruch said' twice; 'son of Neriah' reversed", "fix": "ဒီးစီၤယံးရမံယၤကိးန့ၢ်စီၤန့ၤရံယၤအဖိခွါစီၤဘၤရူး, ဒီးစီၤဘၤရူးကွဲးယွၤအကလုၢ်ခဲလၢာ်လၢအကတိၤတၢ်ဒီးစီၤယံးရမံယၤ, လၢစီၤယံးရမံယၤအထးခိၣ်လၢလံာ်တထူအပူၤလီၤ."}
+{"ref": "Jeremiah 36:5", "kind": "meaning", "severity": "high", "note": "negation lost: 'I cannot go into the house of the LORD' -> 'I will go'", "fix": "ဒီးစီၤယံးရမံယၤမၤလိာ်စီၤဘၤရူးဒီးစံးဝဲဒၣ်, ယအိၣ်ကးတံာ်ဃာ်ယသးလီၤ. ယလဲၤဆူယွၤအဟံၣ်ပူၤတသ့ဘၣ်."}
+{"ref": "Jeremiah 36:6", "kind": "meaning", "severity": "medium", "note": "'read in the ears' -> 'know... raise up'; day of fasting -> 'today'", "fix": "ဒီးလဲၤနဲ, ဒီးဖးယွၤအကလုၢ်လၢလံာ်တထူအပူၤလၢနကွဲးလၢယထးခိၣ်န့ၣ်, လၢပှၤဂီၢ်မုၢ်အနၢ်ပူၤ, လၢယွၤအဟံၣ်ပူၤဖဲတၢ်ဒုၣ်တၢ်အီၣ်အနံၤတနံၤန့ၣ်တက့ၢ်. ဒီးနဘၣ်ဖးစ့ၢ်ကီးအီၤလၢပှၤယူဒၤဖိလၢအဟဲထီၣ်လၢအဝ့ၢ်တဖၣ်အနၢ်ပူၤလီၤ."}
+{"ref": "Jeremiah 36:7", "kind": "meaning", "severity": "high", "note": "'turn from their evil ways' -> 'good way'; plea -> 'priest'; anger -> sorrow", "fix": "ဘၣ်တဘၣ်ကဃ့ကညးတၢ်လၢယွၤအမဲာ်ညါ, ဒီးကဃၣ်ကွံာ်အသး, တဂၤလၢအကျဲအၢဒၣ်ဝဲ, တဂၤလၢအကျဲအၢဒၣ်ဝဲန့ၣ်လီၤ. အဂ့ၢ်ဒ်အံၤ, တၢ်သးထီၣ်, ဒီးတၢ်သးကဲၤထီၣ်, လၢယွၤကတိၤထီဒါပှၤဂီၢ်မုၢ်အံၤမ့ၢ်အဒိၣ်နီၢ်မးလီၤ."}
+{"ref": "Jeremiah 36:8", "kind": "meaning", "severity": "low", "note": "'reading' -> 'knowing'", "fix": "ဒီးစီၤန့ၤရံယၤအဖိခွါစီၤဘၤရူးမၤဝဲဒ်ကယဲၢ်တၢ်ကတိၤလၢဝံယံးရမံယၤမၤလိာ်အီၤ, ဒီးဖးယွၤအကလုၢ်လၢလံာ်ပူၤလၢယွၤအဟံၣ်ပူၤလီၤ."}
+{"ref": "Jeremiah 36:9", "kind": "meaning", "severity": "medium", "note": "fifth year -> 'fourth'; ninth month -> 'seventh'; 'a fast was proclaimed' -> 'sorrowful people'", "fix": "ဒီးတၢ်မၤအသးလၢယူဒၤအစီၤပၤယိၤၡံယၤအဖိခွါစီၤယဟိၤယါကံၣ်အနံၣ်ပှဲၤထီၣ်ယဲၢ်နံၣ်တနံၣ်, လါခွံလါတလါန့ၣ်ပှၤဂီၢ်မုၢ်လၢယရူၤၡလ့ၣ်အပူၤခဲလၢာ်, ဒီးကယဲၢ်ပှၤလၢအဟဲဝဲလၢယူဒၤအဝ့ၢ်ဆူယရူၤၡလ့ၣ်အပူၤခဲလၢာ်, ကိးထီၣ်တၢ်ဒုၣ်တၢ်အီၣ်လၢယွၤအမဲာ်ညါလီၤ."}
+{"ref": "Jeremiah 36:10", "kind": "meaning", "severity": "medium", "note": "'Baruch read' -> 'Baruch said, Jeremiah said'; chamber/new gate garbled; Gemariah son of Shaphan reversed", "fix": "ဒီးစီၤဘၤရူးဖးစီၤယံးရမံယၤအတၢ်ကတိၤလၢလံာ်ပူၤလၢယွၤအဟံၣ်ပူၤ, လၢပှၤကွဲးလံာ်စီၤၡၤဖၣ်အဖိခွါစီၤကမၤရယၤအဒၢးပူၤ, လၢတၢ်ဂၢၤထီၣ်ထီတပူၤဖဲတၢ်လဲၤနုာ်ယွၤအဟံၣ်အပဲတရီသီ, လၢပှၤဂီၢ်မုၢ်ခဲလၢာ်အနၢ်ပူၤလီၤ."}
+{"ref": "Jeremiah 36:11", "kind": "name", "severity": "high", "note": "Michaiah lost in a string of garbled names; 'seven water-drinkers of Jacob' invented", "fix": "ဒီးစီၤၡၤဖၣ်အဖိခွါစီၤကမၤရယၤအဖိခွါစီၤမံၤကါယၤနၢ်ဟူယွၤအကလုၢ်ခဲလၢာ်လၢလံာ်ပူၤ,"}
+{"ref": "Jeremiah 36:12", "kind": "name", "severity": "medium", "note": "father/son names reversed throughout; officials -> kings", "fix": "ဒီးလဲၤလီၤဝဲဆူစီၤပၤအဟံၣ်ဆူပှၤကွဲးလံာ်အဒၢးပူၤ, ဒီးကွၢ်ကွၢ်, ပဒိၣ်ဖးဒိၣ်ခဲလၢာ်ဆ့ၣ်နီၤဖဲန့ၣ်, ပှၤကွဲးလံာ်စီၤအလံၡမၤ, ဒီးစီၤၡမါယၤအဖိခွါစီၤဒလါယၤ, ဒီးစီၤဧးကဘိၢ်အဖိခွါစီၤအ့လနၤသၣ်, ဒီးစီးၡၤဖၣ်အဖိခွါစီၤကမၤရယၤ, ဒီးစီၤစံးဒကံယၤအဖိခွါစီၤဃနၤနယၤ, ဒီးပဒိၣ်ဖးဒိၣ်ခဲလၢာ်လီၤ."}
+{"ref": "Jeremiah 36:13", "kind": "name", "severity": "low", "note": "Michaiah -> 'Shikaiah'; read -> said", "fix": "ဒီးစီၤမံၤကါစံၣ်တဲၤတဲလီၤအီၤလၢကယဲၢ်တၢ်ကတိၤလၢအနၢ်ဟူဝဲလၢစီၤဘၤရူးဖးလံာ်လၢပှၤဂီၢ်မုၢ်အနၢ်ပူၤအဖၢမုၢ်လီၤ."}
+{"ref": "Jeremiah 36:14", "kind": "loop", "severity": "medium", "note": "genealogy garbled and repeated; 'bring the scroll' -> 'bring back back'. Mason puts Baruch's coming in v15; fix moves it back", "fix": "ဒီးပဒိၣ်ဖးဒိၣ်ခဲလၢာ်မၢလီၤစီၤကူၤၡံအဖိခွါစီၤၡလ့မယၤ, စီၤနသၤနံယၤအဖိခွါစီၤယဟူဒံၤတဂၤဆူဘၤရူးအအိၣ်ဒီးစံးဝဲဒၣ်, ဟံးန့ၢ်လံာ်တထူန့ၣ်လၢနဖးလၢအပူၤလၢပှၤဂီၢ်မုၢ်အနၢ်ပူၤ, ဒီးဟံးန့ၢ်လၢနစုပူၤ, ဒီးဟဲတက့ၢ်. ဒီးစီၤန့ၤရံယၤအဖိခွါစီၤဘၤရူးဟံးန့ၢ်လံာ်တထူန့ၣ်လၢအစုပူၤ, ဒီးဟဲဆူအအိၣ်လီၤ."}
+{"ref": "Jeremiah 36:15", "kind": "meaning", "severity": "low", "note": "'sit down and read it' -> 'put yourself and look at it'", "fix": "ဒီးအဝဲသ့ၣ်တဖၣ်န့ၣ်စံးဘၣ်အီၤ, ဆ့ၣ်နီၤ, ဒီးဖးလၢပနၢ်ပူၤတက့ၢ်. ဒီးစီၤဘၤရူးဖးဝဲလၢအနၢ်ပူၤလီၤ."}
+{"ref": "Jeremiah 36:16", "kind": "missing", "severity": "medium", "note": "'they were afraid of each other' lost; officials' words given to Baruch", "fix": "ဒီးတုၤအနၢ်ဟူတၢ်ကတိၤခဲလၢာ်ဒီး, တၢ်မၤအသးလၢအပျံၤဝဲတဂၤဒီးတဂၤ, ဒီးစံးဘၣ်စီၤဘၤရူး, ပကစံးဘၣ်စီၤပၤလၢတၢ်ကတိၤအံၤခဲလၢာ်သပှၢ်တၢၢ်န့ၣ်လီၤ."}
+{"ref": "Jeremiah 36:18", "kind": "meaning", "severity": "low", "note": "'He read to me' -> 'he looked at me'; ink lost", "fix": "ဒီးစီၤဘၤရူးစံးဆၢအီၤ, အဝဲဒၣ်ကတိၤဝဲဒီးယၤလၢအထးခိၣ်, ဒီးယကွဲးလၢကသံၣ်ထံလၢလံာ်ပူၤလီၤ."}
+{"ref": "Jeremiah 36:19", "kind": "name", "severity": "medium", "note": "the officials' warning is put in Baruch's mouth", "fix": "ဒီးပဒိၣ်ဖးဒိၣ်တဖၣ်စံးဘၣ်စီၤဘၤရူး, လဲၤပာ်ခူသူၣ်နသးနဲဒၣ်, ဒီးစီၤယံးရမံယၤတက့ၢ်. ဒီးဒုးသ့ၣ်ညါပှၤဖဲသုအိၣ်န့ၣ်နီတဂၤတဂ့ၤ."}
+{"ref": "Jeremiah 36:20", "kind": "meaning", "severity": "low", "note": "court -> 'road'; chamber -> house", "fix": "ဒီးလဲၤနုာ်ဝဲဆူစီၤပၤအအိၣ်လၢဂၢၤပူၤ, ဒီးပာ်လံာ်တထူလၢပှၤကွဲးလံာ်စီၤအလံၡမၤအဒၢးပူၤ, ဒီးစံၣ်တဲၤတဲလီၤတၢ်ကတိၤခဲလၢာ်လၢစီၤပၤအနၢ်ပူၤလီၤ."}
+{"ref": "Jeremiah 36:21", "kind": "meaning", "severity": "low", "note": "'read it in the ears' -> 'knew it in the water'; officials -> 'heads'", "fix": "ဒီးစီၤပၤမၢလီၤစီၤယဟူဒံၤဒ်သိးအကဟဲစိာ်လံာ်တထူန့ၣ်, ဒီးဟံးန့ၢ်ဝဲလၢပှၤကွဲးလံာ်စီၤအလံၡမၤအဒၢးပူၤလီၤ. ဒီးစီၤယဟူဒံၤဖးဝဲလၢစီၤပၤအနၢ်ပူၤ, ဒီးလၢပဒိၣ်ဖးဒိၣ်လၢအဆၢထၢၣ်လၢစီၤပၤအဃၢၤတဖၣ်အနၢ်ပူၤလီၤ."}
+{"ref": "Jeremiah 36:22", "kind": "name", "severity": "high", "note": "the king -> 'Mr Shishah'; ninth month -> garbled; firepot 'behind him'", "fix": "ဒီးစီၤပၤဆ့ၣ်နီၤဝဲလၢတၢ်ဂိၢ်အကတီၢ်အဟံၣ်ပူၤ, လၢလါပှဲၤထီၣ်ခွံလါတလါ, ဒီးမ့ၣ်အူကဲၤထီၣ်လၢဖၣ်ကပူၤလၢအမဲာ်ညါလီၤ."}
+{"ref": "Jeremiah 36:23", "kind": "meaning", "severity": "medium", "note": "'read' -> 'looked'; scribe's knife -> 'scribe's ear'; 'scroll burned' -> 'the fire killed everything'", "fix": "ဒီးတုၤစီၤယဟူဒံၤဖးလံာ်သၢတီၤလွံၢ်တီၤဒီး, တၢ်မၤအသးလၢအသွဲၣ်ကွံာ်လံာ်လၢပှၤကွဲးလံာ်အဒီတဘ့ၣ်, ဒီးဖၢလီၤကွံာ်လၢမ့ၣ်အူအိၣ်လၢဖၣ်ကပူၤတုၤလံာ်တထူလၢာ်ဝဲလီၤ."}
+{"ref": "Jeremiah 36:24", "kind": "name", "severity": "medium", "note": "attendants -> 'Mr Aaron'; 'did not fear' -> 'not angry'", "fix": "ဒီးပှၤလၢအနၢ်ဟူတၢ်ကတိၤန့ၣ်စီၤပၤမ့ၢ်ဂ့ၤ, အခ့အပှၤမ့ၢ်ဂ့ၤ, တပျံၤဘၣ်, ဒီးတဖှီဘၣ်အဆ့နီတဂၤဘၣ်."}
+{"ref": "Jeremiah 36:25", "kind": "meaning", "severity": "low", "note": "Elnathan misspelled; scroll -> 'the surrounding thing'", "fix": "မ့ၢ်နာ်သက့ဒ်န့ၣ်ဒီးစီၤအ့လနၤသၣ်, ဒီးစီၤဒလါယၤ, ဒီးစီၤကမၤရယၤန့ၣ်ဃ့ကညးစီၤပၤဒ်သိးအသုတဆူးထီၣ်ကွံာ်လံာ်တထူန့ၣ်တဂ့ၤ, ဒီးတကနၣ်ဘၣ်အကလုၢ်ဘၣ်,"}
+{"ref": "Jeremiah 36:26", "kind": "name", "severity": "medium", "note": "'Jerahmeel the king's son' -> 'king Jerahmeel'; father/son reversed; arrest -> 'set up'; Jeremiah -> 'Baruch's Jeremiah'", "fix": "ဒီးစီၤပၤမၤလိာ်စီၤဟံးမ့လ့းအဖိခွါစီၤယရၤဃမအ့လး, ဒီးစီၤဧၤစရံၤအ့လးအဖိခွါစီၤစရါယၤ, ဒီးစီၤဧၤဘံးဒ့လးအဖိခွါစီၤၡလ့မယၤ, ဒ်သိးအကဖီၣ်န့ၢ်ပှၤကွဲးလံာ်စီၤဘၤရူး, ဒီးဝံယံးရမံယၤလီၤ. ဘၣ်ဆၣ်ဒီးယွၤပာ်ခူသူၣ်အီၤလီၤ."}
+{"ref": "Jeremiah 36:27", "kind": "name", "severity": "medium", "note": "Jeremiah -> a Josiah-like name x3; 'burned the scroll' -> 'killed sorrow'", "fix": "ဒီးလၢစီၤပၤဆူးထီၣ်ကွံာ်လံာ်တထူ, ဒီးတၢ်ကတိၤလၢစီၤဘၤရူးကွဲးဝဲလၢစီၤယံးရမံယၤအထးခိၣ်အလီၢ်ခံန့ၣ်ယွၤအကလုၢ်ဘၣ်စီၤယံးရမံယၤဒီးစံးဝဲဒၣ်,"}
+{"ref": "Jeremiah 36:28", "kind": "meaning", "severity": "high", "note": "'take another scroll and write' -> 'put yourself to a slave's head, write as salvation'; burned -> killed", "fix": "ဟံးန့ၢ်ကဒိးလံာ်အထူအဂၤတထူ, ဒီးကွဲးကယဲၢ်တၢ်ကတိၤလၢအခီၣ်ထံးလၢအလိၤလၢအအိၣ်ဝဲလၢလံာ်ထူလၢအခီၣ်ထံးတထူ, လၢယူဒၤအစီၤပၤစီၤယဟိၤယါကံၣ်ဆူးထီၣ်ကွံာ်န့ၣ်တက့ၢ်."}
+{"ref": "Jeremiah 36:29", "kind": "meaning", "severity": "medium", "note": "'burned this scroll' -> 'killed'; destroy the land -> kill", "fix": "ဒီးနဘၣ်စံးဘၣ်ယူဒၤအစီၤပၤစီၤယဟိၤယါကံၣ်, ယွၤစံးဒ်အံၤ, နဆူးထီၣ်ကွံာ်လံလံာ်တထူအံၤ, ဒီးနစံး, နကွဲးလၢအပူၤလၢဘၤဘူၤလိၣ်အစီၤပၤကဟဲသပှၢ်တၢၢ်, ဒီးမၤဟးဂီၤကီၢ်တဘ့ၣ်အံၤ, ဒီးကမၤစှီၢ်ပှၤကညီဒီးဆၣ်ဖိကီၢ်ဖိလၢအပူၤန့ၣ်မ့ၢ်အဘၣ်မနုၤလဲၣ်."}
+{"ref": "Jeremiah 36:30", "kind": "meaning", "severity": "high", "note": "negation lost: 'no one to sit on David's throne' -> 'people gather in David's mouth'; corpse exposed to heat/frost garbled", "fix": "မၤသးဒ်န့ၣ်ဒီးယွၤစံးလၢယူဒၤအစီၤပၤယဟိၤယါကံၣ်အဂ့ၢ်ဒ်အံၤ, အဝဲဒၣ်တဘၣ်အိၣ်ဘၣ်ဒီးပှးလၢအကဆ့ၣ်နီၤလၢစီၤဒၤဝံးအလီၢ်ပစိာ်အဖီခိၣ်နီတဂၤဘၣ်. ဒီးပှၤကကွံာ်တ့ၢ်ကွံာ်အစိၣ်ဒ်သိးအကဘၣ်တၢ်ကိၢ်လၢမုၢ်ဆါခီ, ဒီးတၢ်ဂိၢ်လၢမုၢ်နၤခီလီၤ."}
+{"ref": "Jeremiah 36:31", "kind": "meaning", "severity": "medium", "note": "'punish for their iniquity' lost; servants -> priest", "fix": "ဒီးယကအိၣ်သကိးအီၤ, ဒီးအချံအသၣ်, ဒီးအခ့အပှၤ, လၢအတၢ်အၢအဃိ, ဒီးယကဒုးဘၣ်အီၤ, ဒီးပှၤယရူၤၡလ့ၣ်ဖိ, ဒီးယူဒၤအပှၤကညီလၢကယဲၢ်တၢ်အၢလၢယကတိၤတၢ်လၢအဂ့ၢ်, ဒီးအဝဲသ့ၣ်တဒိကနၣ်ဘၣ်ဝဲဘၣ်လီၤ."}
+{"ref": "Jeremiah 36:32", "kind": "missing", "severity": "high", "note": "second scroll, Baruch's writing and the added words all lost", "fix": "ဒီးစီၤယံးရမံယၤဟံးန့ၢ်လံၣ်တထူဒၣ်, ဒီးဟ့ၣ်ဝဲလၢပှၤကွဲးလံာ်စီၤန့ၤရံယၤအဖိခွါစီၤဘၤရူးလၢအကွဲးဝဲကယဲၢ်တၢ်ကတိၤလၢစီၤယံးရမံယၤအထးခိၣ်လၢယူဒၤအစီၤပၤစီၤယဟိယါကံၣ်ဆူးထီၣ်ကွံာ်ဝဲလၢမ့ၣ်အူပူၤန့ၣ်, ဒီးပာ်ဖှိၣ်တၢ်ကတိၤအါထံၣ်ဒ်အဝဲသ့ၣ်အသိးန့ၣ်လၢအဖီခိၣ်လီၤ."}
+{"done": "Jeremiah 36", "verses": 32, "flagged": 31}
+{"ref": "Jeremiah 37:1", "kind": "name", "severity": "medium", "note": "'Zedekiah son of Josiah in place of Coniah son of Jehoiakim' -> fathers and sons run together and garbled", "fix": "ဒီးစီၤယိၤၡံယၤအဖိခွါစီၤစံးဒကံယၤကဲစီၤပၤလၢစီၤယဟိၤယါကံၣ်အဖိခွါစီၤကၤနယၤအလီၢ်လၢဘၤဘူၤလိၣ်အစီၤပၤနဘူၤကးန့စၢ်ပာ်စီၤပၤလၢကီၢ်ယူဒၤအပူၤလီၤ."}
+{"ref": "Jeremiah 37:2", "kind": "name", "severity": "medium", "note": "'he, his servants and the people' -> 'Josiah said'", "fix": "ဘၣ်ဆၣ်ဒီးအဝဲဒၣ်မ့ၢ်ဂ့ၤ, အခ့အပှၤမ့ၢ်ဂ့ၤ, ကီၢ်အပှၤဂီၢ်မုၢ်မ့ၢ်ဂ့ၤ, တကနၣ်ဘၣ်ယွၤအကလုၢ်လၢအကတိၤဝဲလၢဝံယံးရမံယၤအစုပူၤန့ၣ်ဘၣ်."}
+{"ref": "Jeremiah 37:3", "kind": "meaning", "severity": "medium", "note": "father/son names reversed; 'the priest' -> 'a saviour'", "fix": "ဒီးစီၤပၤစံးဒကံယၤမၢလီၤစီၤၡလ့မယၤအဖိခွါစီၤယဟူကၤလး, ဒီးပှၤလုၢ်တၢ်အဒိၣ်စီၤမၤစ့ယၤအဖိခွါစီၤစဖါနယၤဆူဝံယံးရမံယၤအအိၣ်ဒီးစံးဝဲဒၣ်, ဘါထုကဖၣ်န့ၢ်ပဂီၢ်လၢယွၤပကစၢ်တက့ၢ်."}
+{"ref": "Jeremiah 37:4", "kind": "meaning", "severity": "low", "note": "'they did not put him' -> 'you did not'; prison -> 'rice'", "fix": "ဒီးစီၤယံးရမံယၤဟဲနုာ်, ဒီးဟးထီၣ်လၢပှၤဂီၢ်မုၢ်အကျါလီၤ. အဂ့ၢ်ဒ်အံၤ, တၢ်တဒၢနုာ်ဘၣ်အီၤလၢဃိာ်ပူၤဘၣ်."}
+{"ref": "Jeremiah 37:5", "kind": "name", "severity": "high", "note": "'out of Egypt' -> 'from Israel'; 'marched out' -> 'returned'", "fix": "ဒီးဖၤရိၤအသုးမုၢ်ဟးထီၣ်တ့ၢ်လၢကီၢ်အဲၤကူပတူးအပူၤ, ဒီးပှၤက့ၤစ့းဖိလၢအကဝီၤဃာ်ယရူၤၡလ့ၣ်န့ၣ်နၢ်ဟူအကစီၣ်, ဒီးဟးထီၣ်ကွံာ်ဝဲလၢယရူၤၡလ့ၣ်လီၤ."}
+{"ref": "Jeremiah 37:6", "kind": "extra", "severity": "low", "note": "inserted 'Jeremiah said'", "fix": "ဒီးယွၤအကလုၢ်ဘၣ်ဝံယံးရမံယၤဒီးစံးဝဲဒၣ်,"}
+{"ref": "Jeremiah 37:7", "kind": "name", "severity": "high", "note": "'its own land, Egypt' -> 'its land Israel'; 'came out to help' -> 'returned to help'", "fix": "ယွၤအံၣ်စရ့လးအကစၢ်စံးဒ်အံၤ, သုကဘၣ်စံးဘၣ်ယူဒၤအစီၤပၤလၢအမၢလီၤသုဟဲသံကွၢ်တၢ်လၢယၤ, ကွၢ်ကွၢ်, ဖၤရိၤအသုးမုၢ်လၢအဟဲထီၣ်မၤစၢၤသုအံၤကက့ၤကဒါက့ၤဆူအကီၢ်ဒၣ်ဝဲအပူၤလီၤ."}
+{"ref": "Jeremiah 37:8", "kind": "meaning", "severity": "low", "note": "city -> land; capture -> 'set up'", "fix": "ဒီးပှၤက့ၤစ့းဖိကဟဲကဒီး, ဒီးဒုးတၢ်ဒီးဝ့ၢ်အံၤ, ဒီးမၤန့ၢ်အီၤ, ဒီးဆူးထီၣ်ကွံာ်အီၤလၢမ့ၣ်အူလီၤ."}
+{"ref": "Jeremiah 37:9", "kind": "meaning", "severity": "medium", "note": "'do not deceive yourselves' -> 'do not kill yourselves'; 'leave us' -> 'return for us'", "fix": "ယွၤစံးဒ်အံၤ, လီလီၤသုသးလၢသုစံး, ပှၤက့ၤစ့းဖိကဟးထီၣ်လၢပအိၣ်သပှၢ်တၢၢ်န့ၣ်တဂ့ၤ. အဂ့ၢ်ဒ်အံၤ, တဟးထီၣ်ဘၣ်ဝဲဘၣ်."}
+{"ref": "Jeremiah 37:10", "kind": "meaning", "severity": "medium", "note": "'strike down' -> 'burn'; 'only wounded men left in their tents' -> 'many will gather'", "fix": "အဂ့ၢ်ဒ်အံၤ, သုမ့ၢ်ကျီပှၤက့ၤစ့းဖိအသုးမုၢ်ခဲလၢာ်လၢအဒုးတၢ်ဒီးသု, ဒီးအိၣ်လီၤတဲာ်ဝဲထဲပှၤလၢအဘၣ်ဆဲးလၢအကျါဘၣ်ဆၣ်ဒီး, ကဂဲၤဆၢထၢၣ်တဂၤလၢအဒဲဒၣ်ဝဲ, တဂၤလၢအဒဲဒၣ်ဝဲ, ဒီးဆူးထီၣ်ကွံာ်ဝ့ၢ်အံၤလၢမ့ၣ်အူလီၤ."}
+{"ref": "Jeremiah 37:11", "kind": "meaning", "severity": "low", "note": "army -> 'people of the land'", "fix": "ဒီးတုၤပှၤက့ၤစ့းဖိအသုးမုၢ်ဟးထီၣ်ကွံာ်လၢယရူၤၡလ့ၣ်လၢဖၤရိၤအသုးမုၢ်အဃိဒီး,"}
+{"ref": "Jeremiah 37:12", "kind": "meaning", "severity": "medium", "note": "'left Jerusalem' -> 'came to Jerusalem'; 'to get his share among the people' -> 'into the king's hand'", "fix": "တၢ်မၤအသးလၢစီၤယံးရမံယၤဟးထီၣ်လၢယရူၤၡလ့ၣ်ဒ်သိးအကလဲၤဆူဘံၣ်ယၤမံၣ်အကီၢ်ပူၤဒ်သိးအကမၤန့ၢ်အဂီၢ်လၢပှၤဂီၢ်မုၢ်အကျါလီၤ."}
+{"ref": "Jeremiah 37:13", "kind": "loop", "severity": "high", "note": "captain's name looped through a dozen invented names; 'seized' -> 'set up'. Fix uses Mason's Irijah (the Hebrew name; EN has Seraiah)", "fix": "ဒီးအိၣ်ဝဲလၢဘံၣ်ယၤမံၣ်အပဲတရီအဖၢမုၢ်ဒီး, ပှၤပၢၤတၢ်ဖိအခိၣ်တဂၤအိၣ်ဝဲဖဲန့ၣ်, အမံၤမ့ၢ်စီၤယရံယၤ, စီၤၡလ့မယၤအဖိခွါစီၤဃနနယၤ, အဖိခွါလီၤ. ဒီးဟံးဃာ်ဝံယံးရမံယၤဒီးစံးဝဲဒၣ်, နကလဲၤဆူပှၤက့ၤစ့းဖိအအိၣ်န့ၣ်လီၤ."}
+{"ref": "Jeremiah 37:14", "kind": "missing", "severity": "medium", "note": "'That is a lie' lost; 'he would not listen' -> 'you'; officials -> kings", "fix": "ဒီးစီၤယံးရမံယၤစံးဝဲဒၣ်, မ့ၢ်တၢ်ကတိၤကဘျံးကဘျၣ်လီၤ. ယတလဲၤဘၣ်ဆူပှၤက့ၤစ့းဖိအအိၣ်ဘၣ်. ဘၣ်ဆၣ်ဒီးစီၤယရံယၤတဒိကနၣ်ဘၣ်အကလုၢ်ဘၣ်, ဒီးဟံးဃာ်စီၤယံးရမံယၤ, ဒီးဟဲစိာ်အီၤဆူပဒိၣ်ဖးဒိၣ်အအိၣ်လီၤ."}
+{"ref": "Jeremiah 37:15", "kind": "meaning", "severity": "high", "note": "the officials' anger given to Jeremiah; 'struck' -> 'killed'; Jonathan misspelled", "fix": "ဒီးပဒိၣ်တဖၣ်န့ၣ်သးထီၣ်ဘၣ်စီၤယံးရမံယၤ, ဒီးတီၢ်အီၤ, ဒီးဒၢနုာ်အီၤလၢဃိာ်ပူၤလၢပှၤကွဲးလံာ်စီၤယိနၤသၣ်အဟံၣ်ပူၤလီၤ. အဂ့ၢ်ဒ်အံၤ, ပာ်ဟံၣ်အဝဲန့ၣ်လၢဃိာ်လီၤ."}
+{"ref": "Jeremiah 37:16", "kind": "meaning", "severity": "low", "note": "cistern -> 'water'; 'many days' -> 'many people'", "fix": "ဒီးတုၤစီၤယံးရမံယၤလဲၤနုာ်လၢဟံၣ်အတၢ်ပူၤ, ဒီးလၢတၢ်ကဆူးပူၤဒီး, အိၣ်ဝဲဖဲန့ၣ်အါနံၤအါသီလီၤ."}
+{"ref": "Jeremiah 37:17", "kind": "meaning", "severity": "medium", "note": "'you will be delivered into the hand of the king of Babylon' -> 'it is in his hand'; secrecy lost", "fix": "ဒီးစီၤပၤစံးဒကံယၤမၢလီၤတၢ်, ဒီးဟံးထီၣ်က့ၤအီၤ, ဒီးစီၤပၤသံကွၢ်ခူသူၣ်အီၤလၢအဟံၣ်ပူၤ, ဒီးစံးဝဲဒၣ်, တၢ်အကလုၢ်လၢယွၤန့ၣ်အိၣ်ဝဲစ့ၢ်ကီးဧါ. ဒီးစီၤယံးရမံယၤစံးဝဲဒၣ်, အိၣ်ဝဲလီၤ. အဂ့ၢ်ဒ်အံၤ, စံးဝဲဒၣ်, တၢ်ကဟ့ၣ်လီၤကွံာ်နၤဆူဘၤဘူၤလိၣ်အစီၤပၤအစုပူၤလီၤ."}
+{"ref": "Jeremiah 37:18", "kind": "meaning", "severity": "medium", "note": "question 'What wrong have I done?' -> 'I wronged you'; prison -> 'mountain'", "fix": "ဒီးစီၤယံးရမံယၤစံးဘၣ်စီၤပၤစံးဒကံယၤ, နၤမ့ၢ်ဂ့ၤ, နခ့နပှၤမ့ၢ်ဂ့ၤ, ပှၤဂီၢ်မုၢ်အံၤမ့ၢ်ဂ့ၤ, ယမၤကမၣ်ဘၣ်သုလၢသုဒၢနုာ်ယၤလၢဃိာ်ပူၤန့ၣ်မ့ၢ်မနုၤတမံၤလဲၣ်."}
+{"ref": "Jeremiah 37:20", "kind": "meaning", "severity": "high", "note": "negation lost: 'Do not send me back to Jonathan's house' -> 'bring me there'", "fix": "ဒီးခဲကနံၣ်အံၤ, ယကစၢ်စီၤပၤဧၢ, ကနၢ်လၢ်တက့ၢ်, မ်ယဃ့ကညးတၢ်ဘၣ်နသးဒ်သိးနသုတဒုးက့ၤက့ၤယၤဆူပှၤကွဲးလံာ်စီၤယိနၤသၣ်အဟံၣ်ပူၤတဂ့ၤ, ယကသံဘၣ်ဖုးဖဲန့ၣ်လီၤ."}
+{"ref": "Jeremiah 37:21", "kind": "meaning", "severity": "medium", "note": "daily bread -> 'sorrow'; 'until the bread ran out' garbled", "fix": "ဒီးစီၤပၤစံးဒကံယၤမၤလိာ်ဝဲလၢပှၤကပာ်စီၤယံးရမံယၤလၢဃိာ်အဂၢၤပူၤ, ဒီးလၢပှၤကဟ့ၣ်လီၤအီၤလၢကိၣ်တလိၣ်လၢပှၤကုၢ်ကိၣ်အကျဲပူၤကိးမုၢ်နံၤဒဲးတုၤကိၣ်လၢဝ့ၢ်ပူၤလၢာ်ဝဲလီၤ. ဒီးစီၤယံးရမံယၤအိၣ်ဝဲဆိးဝဲလၢဃိာ်အဂၢၤပူၤလီၤ."}
+{"done": "Jeremiah 37", "verses": 21, "flagged": 20}
+{"ref": "Jeremiah 38:1", "kind": "name", "severity": "medium", "note": "all four father/son pairs reversed", "fix": "ဒီးစီၤမးတၣ်အဖိခွါစီၤၡဖၤတယၤ, ဒီးစီၤပၣ်ၡဃူၢ်အဖိခွါစီၤကဒါလယၤ, ဒီးစီၤၡလ့မယၤအဖိခွါစီၤယူကၤလး, ဒီးစီၤမၤကလံယၤအဖိခွါစီၤပၣ်ၡဃူၢ်နၢ်ဟူတၢ်ကတိၤလၢစီၤယံးရမံယၤကတိၤဝဲဒီးပှၤဂီၢ်မုၢ်လၢအစံးဝဲ,"}
+{"ref": "Jeremiah 38:2", "kind": "meaning", "severity": "medium", "note": "'those who go out to the Chaldeans' -> 'who gather among them'; famine/plague -> 'trouble' x2", "fix": "ယွၤစံးဒ်အံၤ, ပှၤလၢအအိၣ်ဝဲဆိးဝဲလၢဝ့ၢ်အံၤအပူၤန့ၣ်ကသံဝဲလၢနးဧိၤဘီဧိၤ, လၢတၢ်သၣ်ဝံၤလီၤဒိ, ဒီးလၢတၢ်သံသတြိာ်လီၤ. မ့မ့ၢ်ပှၤလၢအဟးထီၣ်ဆူပှၤက့ၤစ့းဖိအအိၣ်န့ၣ်ကမူဝဲလီၤ, မ့ၢ်မးအသးသမူကကဲထီၣ်အတၢ်ဂုာ်န့ၢ်, ဒီးကမူဝဲလီၤ."}
+{"ref": "Jeremiah 38:3", "kind": "meaning", "severity": "low", "note": "city -> house; capture -> 'set up'", "fix": "ယွၤစံးဒ်အံၤ, တၢ်ကဟ့ၣ်လီၤကွံာ်ဝ့ၢ်အံၤလၢဘၤဘူၤလိၣ်အစီၤပၤအသုးမုၢ်အစုပူၤသပှၢ်တၢၢ်, ဒီးကမၤန့ၢ်အီၤလီၤ."}
+{"ref": "Jeremiah 38:4", "kind": "meaning", "severity": "medium", "note": "'weakening the hands of the soldiers' -> garbled; 'seeks their harm' -> 'wronged him'", "fix": "ဒီးပဒိၣ်ဖးဒိၣ်တဖၣ်စံးဘၣ်စီၤပၤ, မ်ပှၤတဂၤအံၤဘၣ်တၢ်မၤသံအီၤတက့ၢ်. အဂ့ၢ်ဒ်အံၤ, မ့ၢ်အကတိၤတၢ်ဒီးအီၤဒ်တၢ်ကတိၤတဖၣ်န့ၣ်အသိးဒီး, မၤစၢ်လီၤဝဲပှၤသုးဖိအစုလၢအအိၣ်လီၤတဲာ်လၢဝ့ၢ်ပူၤ, ဒီးပှၤဂီၢ်မုၢ်ခဲလၢာ်အစုလီၤ. အဂ့ၢ်ဒ်အံၤ, တမ့ၢ်ဘၣ်ပှၤတဂၤအံၤဃုပှၤဂီၢ်မုၢ်အံၤအတၢ်ဃူတၢ်ဖိးဘၣ်, မ့ၢ်တၢ်မၤဟးဂီၤအီၤတခီလီၤ."}
+{"ref": "Jeremiah 38:5", "kind": "meaning", "severity": "low", "note": "'the king can do nothing against you' -> 'Zedekiah (misspelled) does not do you'", "fix": "ဒီးစီၤပၤစံးဒကံယၤစံးဝဲဒၣ်, ကွၢ်ကွၢ်, အိၣ်ဝဲလၢသုစုပူၤလီၤ. အဂ့ၢ်ဒ်အံၤ, စီၤပၤမၤတၢ်ထီဒါသုတသ့ဘၣ်နီတမံၤဘၣ်."}
+{"ref": "Jeremiah 38:6", "kind": "meaning", "severity": "high", "note": "'no water, only mud; Jeremiah sank in the mud' -> 'water not... water in it; Jeremiah burned in the pit'; ropes lost", "fix": "ဒီးအဝဲသ့ၣ်ဟံးဃာ်စီၤယံးရမံယၤဒီးဒၢနုာ်အီၤဆူစီၤဟးမ့လ့းအဖိခွါစီၤမၤလကံယၤအတၢ်ပူၤလၢအအိၣ်ဝဲလၢဃိာ်အဂၢၤပူၤ, ဒီးစဲၤလီၤစီၤယံးရမံယၤလၢပျံၤတဖၣ်လီၤ. ဒီးထံတအိၣ်ဘၣ်လၢတၢ်ပူၤဘၣ်. အိၣ်ထဲကပံာ်, ဒီးစီၤယံးရမံယၤလီၤဘျၢလၢကပံာ်ကျါလီၤ."}
+{"ref": "Jeremiah 38:7", "kind": "meaning", "severity": "low", "note": "eunuch -> priest; cistern -> 'mountain'", "fix": "ဒီးပှၤကူၤၡးဖိစီးဧ့ၤဘ့းမ့လ့း, ပှၤဒ့ဒံၣ်ဖိလၢအအိၣ်ဝဲလၢစီၤပၤအဟံၣ်ပူၤတဂၤနၢ်ဟူဝဲလၢပှၤဒၢနုာ်စီၤယံးရမံယၤလၢတၢ်ပူၤလီၤ. ဒီးစီၤပၤဆ့ၣ်နီၤလၢဘံၣ်ယၤမံၣ်အပဲတရီအပူၤလီၤ."}
+{"ref": "Jeremiah 38:8", "kind": "meaning", "severity": "low", "note": "'left the palace and spoke to the king' -> 'returned to the palace'", "fix": "ဒီးစီၤဧ့ၤဘ့းမ့လ့းန့ၣ်ဟးထီၣ်လၢစီၤပၤအဟံၣ်ပူၤ, ဒီးကတိၤတၢ်ဒီးစီၤပၤ, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Jeremiah 38:9", "kind": "meaning", "severity": "medium", "note": "'done evil' lost; starvation -> 'trouble'; bread -> 'sorrow'", "fix": "ယကစၢ်စီၤပၤဧၢ, ပှၤတဖၣ်န့ၣ်မၤတၢ်အၢလၢကယဲၢ်တၢ်လၢအမၤဝံယံးရမံယၤလၢအဝဲသ့ၣ်တ့ၢ်လီၤကွံာ်အီၤလၢတၢ်ပူၤ, ဒီးကသံဝဲလၢတၢ်သၣ်ဝံၤအသးအဃိလၢတၢ်အလီၢ်ဖဲအအိၣ်ဝဲလီၤ. အဂ့ၢ်ဒ်အံၤ, ကိၣ်တအိၣ်လၢၤဘၣ်လၢဝ့ၢ်ပူၤဘၣ်."}
+{"ref": "Jeremiah 38:10", "kind": "missing", "severity": "medium", "note": "'take thirty men with you' lost; Ebed-Melech misspelled; cistern -> 'mountain'", "fix": "ဒီးစီၤပၤမၤလိာ်ပှၤကူၤၡးဖိစီၤဧ့ၤဘ့းမ့လ့း, ဒီးစံးဝဲဒၣ်, ဟံးန့ၢ်ဖဲအံၤပှၤသၢဆံအိၣ်ဒီးနၤ, ဒီးဟံးထီၣ်က့ၤစီၤယံးရမံယၤလၢတၢ်ပူၤလၢအတချုးသံဒံးဘၣ်န့ၣ်တက့ၢ်."}
+{"ref": "Jeremiah 38:11", "kind": "meaning", "severity": "medium", "note": "rags -> 'ship ship'; storehouse lost; ropes -> 'iron'", "fix": "ဒီးစီၤဧ့ၤဘ့းမ့လ့းဟံးန့ၢ်ပှၤကညီတဖၣ်အိၣ်ဒီးအီၤ, ဒီးလဲၤနုာ်လၢစီးပၤအဟံၣ်လၢတၢ်ပာ်ဖှိၣ်စ့အဖီလာ်, ဒီးဟံးထီၣ်ဖဲန့ၣ်လၢတၢ်ကံးညာ်လီၤလံၤ, ဒီးတၢ်အကူအသိးလီၢ်လံၤ, ဒီးစဲၤလီၤအီၤဆူဝံယံးရမံယၤအအိၣ်လၢတၢ်ပူၤန့ၣ်လီၤ."}
+{"ref": "Jeremiah 38:12", "kind": "meaning", "severity": "medium", "note": "rags -> 'sorrow, lies'; armpits -> hands; 'slipping off the ropes' -> 'return from the pit'", "fix": "ဒီးပှၤကူၤၡးဖိစီၤဧ့ၤဘ့းမ့လ့းစံးဘၣ်စီၤယံးရမံယၤ, ပာ်တၢ်ကံးညာ်ယာ်, ဒီးတၢ်ကူတၢ်သိးလီၢ်လံၤ, လၢနစုဆၢအဖီလာ်လၢပျံၤအဖီလာ်တက့ၢ်, ဒီးဝံယံးရမံယၤမၤဝဲဒ်န့ၣ်လီၤ."}
+{"ref": "Jeremiah 38:13", "kind": "meaning", "severity": "medium", "note": "'they pulled him up with ropes' -> 'Jeremiah gathered with his Kalu, carried him into the mountain'", "fix": "ဒီးပှၤစဲၤထီၣ်ကွံာ်စီၤယံးရမံယၤလၢပျံၤတဖၣ်ဒီးထုးထီၣ်အီၤလၢတၢ်ပူၤ, ဒီးစီၤယံးရမံယၤအိၣ်ဝဲလၢဃိာ်အဂၢၤပူၤလီၤ."}
+{"ref": "Jeremiah 38:14", "kind": "meaning", "severity": "medium", "note": "third entrance -> 'tenth'; 'ask you' -> 'know you'; 'do not hide anything' loses its negation", "fix": "ဒီးစီၤပၤစံးဒကံယၤမၢလီၤတၢ်, ဒီးဟံးန့ၢ်စီၤယံးရမံယၤဆူတၢ်လဲၤနုာ်ယွၤအဟံၣ်ပူၤသၢပူၤတပူၤ, ဒီးစီၤပၤစံးလၢစီၤယံးရမံယၤ, ယကသံကွၢ်နၤလၢတၢ်တမံၤ, ပာ်ခူသူၣ်ဒီးယၤလၢတၢ်နီတမံၤတဂ့ၤ."}
+{"ref": "Jeremiah 38:15", "kind": "meaning", "severity": "low", "note": "'will not listen' -> 'will not know'", "fix": "ဒီးစီၤယံးရမံယၤစံးဘၣ်စီၤစံးဒကံယၤ, ယမ့ၢ်စံးဘၣ်တဲဘၣ်နၤဒီး, နကမၤသံယၤသပှၢ်တၢၢ်, တမ့ၢ်ဘၣ်ဧါ. ဒီးယမ့ၢ်ဒုးကူၣ်နၤဒီး, နတကနၣ်ဘၣ်ယကလုၢ်ဘၣ်."}
+{"ref": "Jeremiah 38:16", "kind": "name", "severity": "high", "note": "the king's secret oath is given to Jeremiah", "fix": "ဒီးစီၤပၤစံးဒကံယၤဆိၣ်တၢ်ခူသူၣ်ဒီးစီၤယံးရမံယၤ, ဒီးစံးဝဲဒၣ်, ယွၤမူဝဲလၢအဟ့ၣ်လီၤပှးလၢပသးသမူအံၤ, ယတမၤသံဘၣ်နၤဘၣ်, ဒီးယတဟ့ၣ်လီၤကွံာ်ဘၣ်နၤလၢပှၤလၢအဃုနသးသမူအစုပူၤဘၣ်."}
+{"ref": "Jeremiah 38:17", "kind": "meaning", "severity": "medium", "note": "'your life will be spared' -> 'your heart will come'; city 'burned' -> 'killed'", "fix": "တုၤနုၤတဘျီစီၤယံးရမံယၤစံးဘၣ်စီၤစံးဒကံယၤ, တၢ်သုးမုၢ်ဂီၢ်မုၢ်အယွၤ, အံၣ်စရ့လးအကစၢ်စံးဒ်အံၤ, နမ့ၢ်လဲၤထီၣ်ဒၣ်တၢ်ဆူဘၤဘူၤလိၣ်အစီၤပၤအပဒိၣ်ဖးဒိၣ်အအိၣ်ဒီး, နသးကမူဝဲ, ဒီးပှၤတဆူးကွံာ်ဘၣ်ဝ့ၢ်တဝ့ၢ်အံၤလၢမ့ၣ်အူဘၣ်, ဒီးနကမူ, ဒီးနပှၤဟံၣ်ဖိလီၤ."}
+{"ref": "Jeremiah 38:18", "kind": "meaning", "severity": "low", "note": "'go out' -> 'return'; 'escape' -> 'return'", "fix": "မ့မ့ၢ်နမ့ၢ်တဟးထီၣ်ဘၣ်ဆူဘၤဘူၤလိၣ်အစီၤပၤအပဒိၣ်ဖးအအိၣ်ဘၣ်ဒီး, တၢ်ကဟ့ၣ်လီၤကွံာ်ဝ့ၢ်တဝ့ၢ်အံၤလၢပှၤက့ၤစ့းဖိအစုပူၤ, ဒီးကဆူးထီၣ်ကွံာ်အီၤလၢမ့ၣ်အူ, ဒီးနတပူၤတဖျဲးဘၣ်လၢအစုပူၤဘၣ်."}
+{"ref": "Jeremiah 38:19", "kind": "meaning", "severity": "high", "note": "'I am afraid of the Jews' -> 'I am happy with the Jews'", "fix": "ဒီးစီၤစံးဒကံယၤစံးဘၣ်စီၤယံးရမံယၤ, ယပျံၤပှၤယူဒၤဖိလၢအလဲၤတ့ၢ်ဒၣ်ဆူပှၤက့ၤစ့းဖိအအိၣ်န့ၣ်လီၤ. ကဟ့ၣ်လီၤကွံာ်ဘၣ်ဖုးယၤလၢအစုပူၤ, ဒီးပှၤကမၤယၤတရီတပါလီၤ."}
+{"ref": "Jeremiah 38:20", "kind": "meaning", "severity": "medium", "note": "'listen to the word of the LORD' -> 'you must be sorrowful'; doubled clause", "fix": "ဒီးစီၤယံးရမံယၤစံးဝဲဒၣ်, တဟ့ၣ်လီၤကွံာ်ဘၣ်နၤဘၣ်. စူၢ်လၢ်ယွၤအကလုၢ်လၢယကတိၤတၢ်ဒီးနၤတက့ၢ်. ဒီးတၢ်ကဂ့ၤထီၣ်လၢနဂီၢ်, ဒီးနသးကမူလီၤ."}
+{"ref": "Jeremiah 38:22", "kind": "meaning", "severity": "medium", "note": "women -> 'fathers'; 'feet sunk in mud' -> 'put yourselves in flesh, back into thorns'", "fix": "ဒီးကွၢ်ကွၢ်, ကယဲၢ်ပှၤပိာ်မုၣ်လၢအအိၣ်လီၤတဲာ်လၢယူဒၤအစီၤပၤအဟံၣ်ပူၤခဲလၢာ်န့ၣ်ပှၤကစိာ်ထီၣ်အီၤဆူဘၤဘူၤလိၣ်အစီၤပၤအပဒိၣ်ဖးဒိၣ်တဖၣ်အအိၣ်, ဒီးကစံးဝဲ, နတံၤနသကိးထိၣ်ဂဲၤနၤ, ဒီးမၤနၢၤနၤလီၤ. နခီၣ်လီၤဘျၢလၢကပံာ်ကျါ, ဒီးအဝဲသ့ၣ်ဃၣ်ကဒါက့ၤအသးလီၤ."}
+{"ref": "Jeremiah 38:23", "kind": "meaning", "severity": "medium", "note": "'you will not escape' -> 'you will not bring them'; city burned -> house killed", "fix": "ဒီးပှၤကဟဲစိာ်နမါခဲလၢာ်ဒီးနဖိနလံၤဆူပှၤက့ၤစ့းဖိအအိၣ်, ဒီးနတပူၤတဖျဲးဘၣ်လၢအစုဘၣ်. ဒီးဘၤဘူၤလိၣ်အစီၤပၤအစုကဖီၣ်ဃာ်နၤ, ဒီးနကဒုးဆူးထီၣ်ကွံာ်ဝ့ၢ်အံၤလၢမ့ၣ်အူလီၤ."}
+{"ref": "Jeremiah 38:24", "kind": "meaning", "severity": "medium", "note": "'or you will die' -> 'and you must die'", "fix": "ဒီးစီၤစံးဒကံယၤစံးစီၤယံးရမံယၤ, ဘိးဘၣ်သ့ၣ်ညါပှၤကညီလၢတၢ်ကတိၤတဖၣ်အံၤနီတဂၤတဂ့ၤ, ဒီးနတသံဘၣ်ဘၣ်."}
+{"ref": "Jeremiah 38:25", "kind": "loop", "severity": "medium", "note": "'what did you/the king say' repeated; 'do not hide it from us' lost", "fix": "ဒီးပဒိၣ်ဖးဒိၣ်တဖၣ်န့ၣ်မ့ၢ်နၢ်ဟူဝဲလၢယကတိၤတၢ်ဒီးနၤ, ဒီးဟဲဆူနအိၣ်, ဒီးစံးလၢနၤ, စံးဘၣ်ပှၤလၢတၢ်လၢနစံးလၢစီၤပၤတက့ၢ်, ပာ်ခူသူၣ်ဒီးပှၤတဂ့ၤ, ဒီးပတမၤသံဘၣ်နၤဘၣ်, ဒီးတၢ်လၢစီၤပၤစံးလၢနၤန့ၣ်ဒီး,"}
+{"ref": "Jeremiah 38:26", "kind": "name", "severity": "low", "note": "Jonathan misspelled", "fix": "နဘၣ်စံးဘၣ်အီၤ, ယဃ့ကညးစီးပၤဒ်သိးအသုတဒုးက့ၤယၤဆူစီၤယိနၤသၣ်အဟံၣ်ပူၤဒ်သိးယသုတသံဖဲန့ၣ်တဂ့ၤလီၤ."}
+{"ref": "Jeremiah 38:27", "kind": "meaning", "severity": "medium", "note": "officials -> kings; questioned -> 'knew'; 'they were silent' -> 'angry'", "fix": "ဒီးပဒိၣ်ဖးဒိၣ်ခဲလၢာ်န့ၣ်ဟဲဝဲဆူစီၤယံးရမံယၤအအိၣ်, ဒီးသံကွၢ်အီၤ, ဒီးအဝဲဒၣ်စံးဘၣ်အီၤဒ်ကယဲၢ်တၢ်ကတိၤလၢစီၤပၤမၤလိာ်အီၤလီၤ. ဒီးအဝဲသ့ၣ်အိၣ်ဃိကလာ်ဒီးဟးထီၣ်လၢအအိၣ်လီၤ. အဂ့ၢ်ဒ်အံၤ, တထံၣ်ဘၣ်တၢ်ကတိၤတဖၣ်န့ၣ်ဘၣ်."}
+{"ref": "Jeremiah 38:28", "kind": "meaning", "severity": "high", "note": "'until Jerusalem was captured' -> 'Jerusalem gathered'; Jeremiah 'set up'; Jerusalem misspelled. Fix is Mason with a stray mark removed from Jerusalem", "fix": "ဒီးစီၤယံးရမံယၤအိၣ်ဝဲလၢဃိာ်အဂၢၤပူၤတုၤမုၢ်တနံၤလၢပှၤမၤန့ၢ်ယရူၤၡလ့ၣ်, ဒီးတုၤပှၤမၤန့ၢ်ယရူၤၡလ့ၣ်ဒီး, အိၣ်ဝဲလၢအပူၤလီၤ."}
+{"done": "Jeremiah 38", "verses": 28, "flagged": 27}
+{"ref": "Jeremiah 39:1", "kind": "meaning", "severity": "medium", "note": "'encircled it' -> 'burned it'; tenth month -> 'ten ten'", "fix": "ယူဒၤအစီၤပၤစံးဒကံယၤအနံၣ်ပှဲၤထီၣ်ခွံနံၣ်တနံၣ်, လါဆံဆဲၣ်လါတလါန့ၣ်ဘၤဘူၤလိၣ်အစီၤပၤနဘူၤကးန့စၢ်, ဒီးအသုးမုၢ်ခဲလၢာ်ဟဲထီၣ်ဆူယရူၤၡလ့ၣ်ဒီးကဝီၤဃာ်အီၤလီၤ."}
+{"ref": "Jeremiah 39:2", "kind": "meaning", "severity": "medium", "note": "'the city was broken through' -> 'the land was killed'; date garbled. Mason gives the eleventh year (Hebrew); EN says twelfth", "fix": "ဒီးလၢစီၤစံးဒကံယၤအနံၣ်ပှဲၤထီၣ်တဆံတနံၣ်, လါလွံၢ်လါတလါ, လါထီၣ်ခွံနံၤတနံၤန့ၣ်ဝ့ၢ်ဘၣ်တၢ်ဘၢၣ်ဖျိအီၤလီၤ."}
+{"ref": "Jeremiah 39:3", "kind": "meaning", "severity": "medium", "note": "'sat at the middle gate' -> 'gathered at the gate of the mouth'; commanders -> 'heads'; officers' names garbled", "fix": "ဒီးဘၤဘူၤလိၣ်အစီၤပၤအပဒိၣ်ဖးဒိၣ်ခဲလၢာ်ဟဲနုာ်ဝဲ, ဒီးဆ့ၣ်နီၤဝဲလၢပဲတရီတၢ်သးကံၢ်ပူၤ, ဒီးန့ရကၤလးၡရ့ၢ်စၢ်, စီၤစၤမကၢ်နဘိ, ပှၤဒ့ဒံၣ်ဖိအခိၣ်စီၤစၢ်စကံၣ်, ပှၤမါကူးအခိၣ်, စီၤန့ရကၤလးၡရှ့ၢ်စၢ်, ဒီးဘၤဘူၤလိၣ်အစီၤပၤအပဒိၣ်ဖးဒိၣ်လၢအအိၣ်လီၤတဲာ်တဖၣ်န့ၣ်လီၤ."}
+{"ref": "Jeremiah 39:4", "kind": "meaning", "severity": "medium", "note": "'fled' lost; king's garden -> 'king's descendants'; 'between the two walls' -> 'behind'; Arabah -> 'the land'", "fix": "ဒီးတုၤယူဒၤအစီၤပၤစံးဒကံယၤ, ဒီးပှၤသုးဖိခဲလၢာ်န့ၣ်ထံၣ်ဘၣ်အီၤဒီး, တၢ်မၤအသးလၢအဃ့ၢ်ထီၣ်ဝဲ, ဒီးဟးထီၣ်လၢဝ့ၢ်ပူၤလၢမုၢ်နၤလၢစီၤပၤအတၤသၣ်အလီၢ်အကျဲလၢပဲတရီအိၣ်ဝဲလၢတၢ်အဒူၣ်ခံဒူၣ်အဘၢၣ်စၢၤ, ဒီးဟးထီၣ်ဝဲလၢတၢ်ပျီပူၤအကျဲလီၤ."}
+{"ref": "Jeremiah 39:5", "kind": "meaning", "severity": "high", "note": "'plains of Jericho' -> 'Jerusalem's road'; 'passed judgment' -> 'wronged him'; Hamath misspelled", "fix": "ဒီးပှၤက့ၤစ့းအသုးမုၢ်လူၤပိာ်အခံ, ဒီးချုးန့ၢ်စီၤစံးဒကံယၤလၢယရံၤဃိအတၢ်ပျီပူၤ, ဒီးဖီၣ်န့ၢ်အီၤ, ဒီးစိာ်ထီၣ်အီၤဆူဘၤဘူၤလိၣ်အစီၤပၤနဘူၤကးန့စၢ်အအိၣ်လၢရံးဘလၤလၢကီၢ်ဃမါသးအပူၤ, ဒီးအဝဲဒၣ်စံၣ်ညီၣ်အီၤလီၤ."}
+{"ref": "Jeremiah 39:6", "kind": "meaning", "severity": "low", "note": "'before his eyes' -> 'behind him'; nobles -> 'heads'", "fix": "ဒီးဘၤဘူၤလိၣ်အစီၤပၤမၤသံစီၤစံးဒကံယၤအဖိခွါတဖၣ်လၢအမဲာ်ညါလၢရံးဘလၤလၢကီၢ်ဃမါသးအပူၤ, ဒီးဘၤဘူၤလိၣ်အစီၤပၤမၤသံကီၢ်ယူဒၤအပဒိၣ်ဖးဒိၣ်ခဲလၢာ်လီၤ."}
+{"ref": "Jeremiah 39:7", "kind": "meaning", "severity": "medium", "note": "'put out his eyes' -> 'sowed his eyes'; bronze chains -> 'an iron rod'; bound -> burned", "fix": "ဒီးအူခွဲးထီၣ်ကွံာ်စီၤစံးဒကံယၤအမဲာ်, ဒီးစၢဃာ်အီၤလၢသွဲတိၢ်ဒ်သိးအကစိာ်ထီၣ်ကွံာ်အီၤဆူဘၤဘူၤလိၣ်လီၤ."}
+{"ref": "Jeremiah 39:8", "kind": "meaning", "severity": "medium", "note": "'tore down the walls of Jerusalem' -> 'killed Jerusalem's place'", "fix": "ဒီးပှၤက့ၤစ့းဖိဆူးထီၣ်ကွံာ်စီၤပၤအဟံၣ်, ဒီးပှၤဂီၢ်မုၢ်အဟံၣ်တဖၣ်လၢမ့ၣ်အူ, ဒီးမၤလီၤပှီၢ်ကွံာ်ယရူၤၡလ့ၣ်အခိၣ်ဒူလီၤ."}
+{"ref": "Jeremiah 39:9", "kind": "meaning", "severity": "medium", "note": "captain of the guard -> 'king's head'; deserters -> 'those in the Chaldeans' hand'; exile -> 'brought'", "fix": "ဒီးပှၤပၢၤတၢ်ဖိအခိၣ်စီၤနဘူစၢ်ရဒၣ်စိာ်မၢကဲကုၢ်ပှၤဂီၢ်မုၢ်လၢအအိၣ်လီၤတဲာ်လၢအအိၣ်ဝဲလၢဝ့ၢ်ပူၤ, ဒီးပှၤလၢအလဲၤပာ်ဒၣ်တၢ်ဆူအအိၣ်, ဒီးပှၤဂီၢ်မုၢ်လၢအအိၣ်လီၤတဲာ်, ဆူဘၤဘူၤလိၣ်လီၤ."}
+{"ref": "Jeremiah 39:10", "kind": "meaning", "severity": "medium", "note": "'the poor who had nothing' lost; captain of the guard -> 'chief of the sorrowful'; fields -> 'land'", "fix": "ဒီးပှၤပၢၤတၢ်ဖိအခိၣ်စီၤနဘူစၢ်ရဒၣ်ပာ်လီၤတဲာ်ပှၤဖှီၣ်ဖိလၢအတၢ်တအိၣ်ဘၣ်တနီၤလၢကီၢ်ယူဒၤအပူၤ, ဒီးဟ့ၣ်လီၤအီၤလၢစပံးလီၢ်တဖၣ်, ဒီးဟီၣ်ခိၣ်အကဝီၤတဖၣ်လၢမုၢ်တနံၤန့ၣ်လီၤ."}
+{"ref": "Jeremiah 39:11", "kind": "name", "severity": "low", "note": "Nebuchadrezzar and Nebuzaradan misspelled; 'gave orders' -> 'said, said'", "fix": "ဒီးဘၤဘူၤလိၣ်အစီၤပၤနဘူၤကးန့စၢ်မၤလိာ်ပှၤပၢၤတၢ်ဖိအခိၣ်စီၤနဘူစၢ်ရဒၢ်လၢစီၤယံးရမံယၤအဂ့ၢ်အကျိၤ, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Jeremiah 39:13", "kind": "name", "severity": "medium", "note": "Nebushazban/Nergal-Sharezer garbled; captain of the guard -> 'chief of the sorrowful'", "fix": "ဒီးပှၤပၢၤတၢ်ဖိအခိၣ်စီၤနဘူစၢ်ရဒၢ်, ဒီးပှၤဒ့ဒံၣ်ဖိအခိၣ်စီၤနဘူၡၤစဘၣ်, ဒီးပှၤမါကူးအခိၣ်စီၤန့ရကၤလးၡရှ့ၢ်စၢ်, ဒီးဘၤဘူၤလိၣ်အစီၤပၤအပဒိၣ်ဖးဒိၣ်ခဲလၢာ်,"}
+{"ref": "Jeremiah 39:14", "kind": "name", "severity": "medium", "note": "'Gedaliah son of Ahikam son of Shaphan' scrambled; court of the guard -> 'road above'; 'to take him home' lost", "fix": "မၢလီၤတၢ်, ဒီးဟံးထီၣ်က့ၤစီၤယံးရမံယၤလၢဃိာ်အဂၢၤပူၤ, ဒီးဟ့ၣ်လီၤအီၤလၢစီၤၡၤဖၣ်အဖိခွါစီၤအဃံကၣ်အဖိခွါ, စီၤကဒါလယၤအစုပူၤဒ်သိးအကစိာ်ထီၣ်အီၤဆူအဟံၣ်ပူၤလီၤ. ဒီးအိၣ်ဝဲဆိးဝဲလၢပှၤဂီၢ်မုၢ်အကျါလီၤ."}
+{"ref": "Jeremiah 39:15", "kind": "meaning", "severity": "low", "note": "court of the guard -> 'road above'", "fix": "ဒီးလၢစီၤယံးရမံယၤအိၣ်ကးတံာ်ဃာ်အသးလၢဃိာ်အဂၢၤပူၤအဖၢမုၢ်ဒီး, ယွၤအကလုၢ်ဘၣ်အီၤ, ဒီးစံးဝဲဒၣ်,"}
+{"ref": "Jeremiah 39:16", "kind": "meaning", "severity": "high", "note": "'for harm, not for good' -> 'to do wrong, not to do wrong'; Ebed-Melech misspelled; 'that day' -> 'today'", "fix": "လဲၤကတိၤတၢ်ဒီးပှၤကူၤၡးဖိစီၤဧ့ၤဘ့းမ့လ့း, ဒီးစံး, တၢ်သုးမုၢ်ဂီၢ်မုၢ်အယွၤ, အံၣ်စရ့လးအကစၢ်စံးဒ်အံၤ, ကွၢ်ကွၢ်, ယကမၤလၢထီၣ်ပှဲၤထီၣ်ယတၢ်ကတိၤလၢဝ့ၢ်အံးအဂ့ၢ်အကျိၤလၢတၢ်အၢအဂီၢ်, တမ့ၢ်ဘၣ်လၢတၢ်ဂ့ၤအဂီၢ်ဘၣ်, ဒီးတၢ်လၢမုၢ်တနံၤန့ၣ်ကလၢထီၣ်ပှဲၤထီၣ်လၢနမဲာ်ညါလီၤ."}
+{"ref": "Jeremiah 39:17", "kind": "meaning", "severity": "high", "note": "'I will save you' -> 'I will put you away'; 'whom you fear' -> 'who make you sorrowful'", "fix": "ဘၣ်ဆၣ်ဒီးယကမၤပူၤမၤဖျဲးနၤလၢမုၢ်တနံၤန့ၣ်, ယွၤစံးဝဲဒၣ်, ဒီးတၢ်တဟ့ၣ်လီၤကွံာ်ဘၣ်နၤလၢပှၤကညီလၢနပျံၤအီၤအစုပူၤဘၣ်."}
+{"ref": "Jeremiah 39:18", "kind": "meaning", "severity": "high", "note": "'I will rescue you' -> 'I will hand you over'; 'you trusted in me' -> 'you know me'", "fix": "အဂ့ၢ်ဒ်အံၤ, ယကမၤပူၤမၤဖျဲးနၤသပှၢ်တၢၢ်, ဒီးနတလီၤဃံၤဘၣ်လၢနးဘၣ်, မ့ၢ်နသးသမူကကဲထီၣ်တၢ်ဂုာ်န့ၢ်လၢနဂီၢ်လီၤ. အဂ့ၢ်ဒ်အံၤ, နသန့ၤနသးလၢယၤလီၤ."}
+{"done": "Jeremiah 39", "verses": 18, "flagged": 17}
+{"ref": "Jeremiah 40:1", "kind": "meaning", "severity": "medium", "note": "'the word' -> 'salvation'; 'let him go from Ramah' -> 'brought him back'; chains -> 'iron'; captives -> 'killers'", "fix": "လၢပှၤပၢၤတၢ်ဖိအခိၣ်စီၤနဘူစၢ်ရဒၢ်ပျၢ်စီၤယံးရမံယၤလၢရၤမါအလီၢ်ခံန့ၣ်ယွၤအကလုၢ်ဘၣ်စီၤယံးရမံယၤလီၤ. အဂ့ၢ်ဒ်အံၤ, စီၤနဘူစၢ်ရဒၣ်ဟံးန့ၢ်တ့ၢ်အီၤ, ဒီးစၢဃာ်အီၤလၢပျံၤသွဲလၢပှၤလၢအစိာ်ကဲကုၢ်ဆူဘၤဘူၤလိၣ်တဖၣ်အကျါလီၤ."}
+{"ref": "Jeremiah 40:2", "kind": "meaning", "severity": "low", "note": "'this evil' -> 'this sin'; place -> land", "fix": "ဒီးပှၤပၢၤတၢ်ဖိအခိၣ်ဟံးန့ၢ်စီၤယံးရမံယၤ, ဒီးစံးဘၣ်အီၤ, ယွၤနကစၢ်ကတိၤတၢ်အၢအံၤလၢတၢ်အလီၢ်အံၤအဂ့ၢ်လီၤ."}
+{"ref": "Jeremiah 40:4", "kind": "meaning", "severity": "high", "note": "'freed you from the chains' -> 'set you up from the heat'; the choice ('if it seems good... if it seems bad') lost, both halves 'if you must come'; 'look after you' -> 'know you'", "fix": "ဒီးခဲကနံၣ်အံၤ, ကွၢ်ကွၢ်, ယမၤထူၣ်ဖျဲးနၤဒီးပျံၤသွဲလၢအအိၣ်ဝဲလၢနစုလိၤလီၤ. နဟဲဒီးယၤဆူဘၤဘူၤလိၣ်န့ၣ်မ့ၢ်ဂ့ၤလၢနမဲာ်ညါဒီးဟဲတက့ၢ်. ဒီးယကအံးကွၢ်နၤလီၤ, ဒီးဟဲဒီးယၤဆူဘၤဘူၤလိၣ်န့ၣ်မ့ၢ်အၢလၢနမဲာ်ညါလီၤ, အိၣ်ဒၣ်နတၢ်တက့ၢ်. ကွၢ်ကွၢ်, ကီၢ်ဒီဘ့ၣ်ညါအိၣ်ဝဲလၢနမဲာ်ညါလီၤ. ဖဲအဂ့ၤဒီးအလိၤလၢနမဲာ်ညါလၢနကလဲၤန့ၣ်လဲၤဆူန့ၣ်တက့ၢ်."}
+{"ref": "Jeremiah 40:5", "kind": "meaning", "severity": "medium", "note": "'go back to Gedaliah' turned into a prohibition; names scrambled; provisions and gift -> 'salvation' x2", "fix": "ဒီးတက့ၤက့ၤဒံးဘၣ်အဖၢမုၢ်ဒီး, စံးဝဲဒၣ်, က့ၤကဒါက့ၤဆူစီၤၡၤဖၣ်အဖိခွါ, စီၤအဃံကၣ်အဖိခွါ, စီၤကဒါလယၤအအိၣ်, လၢဘၤဘူၤလိၣ်အစီၤပၤပာ်လီၤပှၤအခိၣ်လၢယူဒၤအဝ့ၢ်တဖၣ်အဖီခိၣ်, ဒီးအိၣ်ဒီးအီၤလၢပှၤဂီၢ်မုၢ်အကျါတက့ၢ်. မ့တမ့ၢ်ဘၣ်ဒ်န့ၣ်ဒီး, ဖဲအဂ့ၤဒီးအလိၤလၢနမဲာ်ညါန့ၣ်လဲၤတက့ၢ်. ဒီးပှၤပၢၤတၢ်ဖိအခိၣ်န့ၣ်ဟ့ၣ်လီၤအီၤလၢတၢ်အီၣ်လၢကျဲအဂီၢ်, ဒီးခိၣ်ဖး, ဒီးပျၢ်အီၤလီၤ."}
+{"ref": "Jeremiah 40:6", "kind": "name", "severity": "low", "note": "Mizpah misspelled", "fix": "ဒီးစီၤယံးရမံယၤလဲၤဝဲဆူစီၤအဃံကၣ်အဖိခွါစီၤကဒါလယၤအအိၣ်လၢမံးစပၤအပူၤ, ဒီးအိၣ်ဝဲဒီးအီၤလၢပှၤဂီၢ်မုၢ်လၢအအိၣ်လီၤတဲာ်လၢကီၢ်ပူၤအကျါလီၤ."}
+{"ref": "Jeremiah 40:7", "kind": "missing", "severity": "high", "note": "'the army commanders in the field heard' lost; king of Babylon -> 'Mr Bethel'; 'men, women and children' -> 'sons'", "fix": "ဒီးတုၤပှၤသုးဖိအခိၣ်လၢအအိၣ်ဝဲလၢပှၢ်လၢ်ကျါခဲလၢာ်, အဝဲသ့ၣ်, ဒီးအပှၤကညီနၢ်ဟူဝဲလၢဘၤဘူၤလိၣ်အစီၤပၤပာ်စီၤအဃံကၣ်အဖိခွါစီၤကဒါလယၤလၢကီၢ်အဖီခိၣ်, ဒီးပာ်လီၤပှၤပိာ်ခွါ, ဒီးပှၤပိာ်မုၣ်, ဒီးဖိဒံဖိသၣ်, ဒီးကီၢ်အပှၤဖှိၣ်ဖိယာ်ဖိတနီၤလၢအစုပူၤ, ပှၤလၢတၢ်တစိာ်မၢကဲကုၢ်ဘၣ်ဝဲဆူဘၤဘူၤလိၣ်အပူၤဘၣ်ဒီး,"}
+{"ref": "Jeremiah 40:8", "kind": "name", "severity": "medium", "note": "father/son names scrambled throughout; Netophathite garbled", "fix": "စီၤနသၤနံယၤအဖိခွါစီၤယံးၡမၤအ့လး, ဒီးစီၤကါရ့ၤအဖိခွါစီၤယိဃၤနၣ်, ဒီးစီၤယိနၤသၣ်, ဒီးစီၤတးနဃူမ့းအဖိခွါစီၤစရါယၤ, ဒီးပှၤနတိဖၤဖိ, စီၤဧ့ၤဖ့ၤအဖိခွါတဖၣ်, ဒီးပှၤမၤကးဖိတဂၤအဖိခွါစီၤယစၤနယၤ, ဒီးအပှၤကညီတဖၣ်န့ၣ်ဟဲဆူစီၤကဒါလကၤအအိၣ်လၢမံးစပၤအပူၤလီၤ."}
+{"ref": "Jeremiah 40:9", "kind": "meaning", "severity": "medium", "note": "'Do not be afraid to serve the Chaldeans' -> 'if you do not serve them, do not fear'; oath lost", "fix": "ဒီးစီၤၡဖၣ်အဖိခွါ, စီၤအဃံကၣ်အဖိခွါ, စီၤကဒါလယၤဆိၣ်တၢ်ဒီးအီၤ, ဒီးအပှၤကညီ, ဒီးစံးဝဲဒၣ်, ပျံၤတၢ်တဂ့ၤ, မၤပှၤက့ၤစ့းဖိအတၢ်တက့ၢ်. အိၣ်လၢကီၢ်ပူၤ, ဒီးမၤဘၤဘူၤလိၣ်အစီးပၤအတၢ်တက့ၢ်. ဒီးတၢ်ကဂ့ၤထီၣ်လၢသုဂီၢ်လီၤ."}
+{"ref": "Jeremiah 40:10", "kind": "meaning", "severity": "medium", "note": "'stand before the Chaldeans' -> 'gather on them'; summer fruit -> 'today'; oil -> 'iron'", "fix": "မ့မ့ၢ်တၢ်လၢယၤအံၤ, ကွၢ်ကွၢ်, ယအိၣ်လၢမံးစပၤဒ်သိးယကမၤပှၤက့ၤစ့းဖိလၢအကဟဲဆူပအိၣ်အတၢ်လီၤ. မ့မ့ၢ်သုဝဲသ့ၣ်ထၢဖှိၣ်စပံးထံ, ဒီးတၢ်ကိၢ်အကတီၢ်အတၤသၣ်, ဒီးသိဧိၤချါဧိၤ, ဒီးဒၢနုာ်အီၤလၢသုတၢ်ပူၤတၢ်လီၢ်အပူၤ, ဒီးအိၣ်လၢဝ့ၢ်ပူၤတဖၣ်လၢသုမၤန့ၢ်အီၤတက့ၢ်."}
+{"ref": "Jeremiah 40:11", "kind": "name", "severity": "medium", "note": "Moab -> 'Shama'; Ammon/Edom misspelled; Gedaliah's genealogy looped", "fix": "ဒီးတုၤပှၤယူဒၤဖိခဲလၢာ်လၢအအိၣ်ဝဲလၢမိၤအးအပူၤ, ဒီးလၢပှၤဧၣ်မိၣ်ဖိအကျါ, ဒီးလၢအဒိၣ်အပူၤ, ဒီးပှၤလၢအအိၣ်ဝဲလၢကီၢ်ခဲလၢာ်အပူၤန့ၣ်နၢ်ဟူဝဲလၢဘၤဘူၤလိၣ်အစီၤပၤပာ်လီၤတဲာ်ပှၤလၢယူဒၤဖိအကျါ, ဒီးပာ်စီးၡၤဖၣ်အဖိခွါစီၤအဃံကၣ်အဖိခွါစီၤကဒါလယၤလၢအဖီခိၣ်ဒီး,"}
+{"ref": "Jeremiah 40:12", "kind": "meaning", "severity": "medium", "note": "'from all the places they were scattered' -> 'from the earth'; summer fruit -> 'descendants'; oil -> 'iron'", "fix": "ပှၤယူဒၤဖိခဲလၢာ်ဟဲက့ၤဝဲလၢအလီၢ်ဖဲတၢ်ဟီထီၣ်ကွံာ်အီၤ, ဒီးဟဲဝဲဆူကီၢ်ယူဒၤဆူစီၤကဒါလယၤအအိၣ်လၢမံးစပၤအပူၤ, ဒီးထၢဖှိၣ်စပံးထံ, ဒီးတၢ်ကိၢ်အကတီၢ်အတၤသၣ်အါအါကလဲာ်လီၤ."}
+{"ref": "Jeremiah 40:13", "kind": "name", "severity": "low", "note": "'Johanan son of Kareah' reversed", "fix": "ဒီးစီၤကါရ့ၤအဖိခွါစီၤယိဃၤနၣ်, ဒီးပှၤသုးဖိအခိၣ်လၢအအိၣ်ဝဲလၢပှၢ်လၢ်ကျါခဲလၢာ်ဟဲဝဲဆူစီၤကဒါလယၤအအိၣ်လၢမံးစပၤအပူၤ,"}
+{"ref": "Jeremiah 40:14", "kind": "meaning", "severity": "medium", "note": "'did not believe them' -> 'did not know'; names reversed; Baalis misspelled", "fix": "ဒီးစံးဘၣ်အီၤ, ပှၤဧၣ်မိၣ်ဖိအစီၤပၤဘဧၤလံၣ်မၢလီၤစီၤနသၤနံယၤအဖိခွါစီၤယံးၡမၤအ့လးဒ်သိးအကမၤသံနၤန့ၣ်နသ့ၣ်ညါသပှၢ်တၢၢ်ဧါ. ဒီးစီၤအဃံကၣ်အဖိခွါစီၤကဒါလယၤတနာ်ဘၣ်ဝဲဘၣ်."}
+{"ref": "Jeremiah 40:15", "kind": "meaning", "severity": "medium", "note": "'secretly' lost; 'no one will know' -> 'you will not know'; 'scattered' -> 'imprisoned'. Fix is Mason with its stray negative removed ('I will kill', not 'I will not kill')", "fix": "ဒီးစီၤကါရ့းအဖိခွါစီၤယဃနၣ်ကတိၤတၢ်ခူသူၣ်ဒီးစီၤကဒါလယၤလၢမံးစပၤအပူၤ, ဒီးစံးဝဲဒၣ်, ဒုးလဲၤလၢ်ယၤတက့ၢ်, ဒီးယကမၤသံစီၤနသၤနံယၤအဖိခွါစီၤယံးၡမၤအ့လး, ဒီးပှၤတသ့ၣ်ညါဘၣ်နီတဂၤဘၣ်. ကမၤသံနၤ, ဒီးပှၤယူဒၤဖိလၢအအိၣ်ဖှိၣ်လၢနအိၣ်ခဲလၢာ်ကလီၤပြံလီၤပြါ, ဒီးပှၤအိၣ်လီၤတဲာ်လၢယူဒၤတဖၣ်ကဟးဂူာ်ဟးဂီၤန့ၣ်မ့ၢ်အဘၣ်မနုၤလဲၣ်."}
+{"ref": "Jeremiah 40:16", "kind": "meaning", "severity": "high", "note": "negation lost: 'Do not do this' -> 'do this'", "fix": "ဒီးစီၤအဃံကၣ်အဖိခွါစီၤကဒါလယၤစံးဘၣ်စီၤကါရ့ၤအဖိခွါစီၤယိဃၤနၣ်, မၤတၢ်န့ၣ်တမံၤတဂ့ၤ, အဂ့ၢ်ဒ်အံၤ, နကတိၤတၢ်ကဘျံးကဘျၣ်လၢစီၤယံးၡမၤအ့လးအဂ့ၢ်လီၤ."}
+{"done": "Jeremiah 40", "verses": 16, "flagged": 15}
+{"ref": "Jeremiah 41:1", "kind": "name", "severity": "high", "note": "Ishmael -> 'Mr Israel'; genealogy garbled; 'Ephraimite' invented; 'ate bread together' -> 'made sorrow together'", "fix": "ဒီးတၢ်မၤအသးလၢလါနွံလါတလါန့ၣ်စီၤအလံၡမၤအဖိခွါ, စီးနသၤနံယၤအဖိခွါ, စီၤယံးၡမၤအ့လး, စီၤပၤအစၢၤအသွဲၣ်တဂၤ, ဒီးစီၤပၤအပဒိၣ်ဖးဒိၣ်တဖၣ်, ဒီးပှၤဆံဆဲၣ်ဂၤအိၣ်ဒီးအီၤန့ၣ်ဟဲဝဲဆူစီၤအဃံကၣ်အဖိခွါစီၤကဒါလယၤအအိၣ်, ဆူမံးစပၤအပူၤ, ဒီးအီၣ်ကိၣ်တပူၤဃီလၢမံးစပၤအပူၤလီၤ."}
+{"ref": "Jeremiah 41:2", "kind": "name", "severity": "medium", "note": "Ishmael -> 'Asamin'; Gedaliah's genealogy looped; 'rose up' -> 'gathered'", "fix": "ဒီးစီၤနသၤနံယၤအဖိခွါစီၤယံးၡမၤအ့လး, ဒီးပှၤဆံဆဲၣ်ဂၤလၢအအိၣ်ဒီးအီၤဂဲၤဆၢထၢၣ်ကျီကွံာ်စီၤၡဖၣ်အဖိခွါ, စီၤအဃံကၣ်အဖိခွါ, စီၤကဒါလယၤလၢနး, ဒီးမၤသံပှၤလၢဘၤဘူၤလိၣ်အစီၤပၤပာ်လၢကီၢ်အဖီခိၣ်လီၤ."}
+{"ref": "Jeremiah 41:3", "kind": "meaning", "severity": "high", "note": "'the Chaldeans found there' -> garbled people; killer made Gedaliah (already dead)", "fix": "ဒီးစီၤယံးၡမၤအ့လးမၤသံစ့ၢ်ကီးကယဲၢ်ပှၤယူဒၤဖိလၢအအိၣ်ဝဲဒီးစီၤကဒါလယၤလၢမံးစပၤအပူၤခဲလၢာ်, ဒီးပှၤက့ၤစ့းဖိအပှၤသုးဖိလၢအအိၣ်ဖဲန့ၣ်လီၤ."}
+{"ref": "Jeremiah 41:4", "kind": "meaning", "severity": "low", "note": "'second day' -> 'two years'", "fix": "ဒီးလၢအမၤသံစီၤကဒါလယၤအလီၢ်ခံပှဲၤထီၣ်ခံနံၤတနံၤ, ဒီးပှၤတသ့ၣ်ညါဘၣ်နီတဂၤဘၣ်န့ၣ်,"}
+{"ref": "Jeremiah 41:5", "kind": "name", "severity": "high", "note": "Shechem/Shiloh/Samaria made into 'Mr' persons' fathers; eighty -> forty; shaved/torn/gashed -> 'mountain... killed'; incense -> 'sorrow'", "fix": "တၢ်မၤအသးလၢပှၤဃိးဆံဟဲဝဲလၢၡက့ၣ်, လၢၡံလိၤ, ဒီးလၢၡၤမရံ, ဒီးအခၣ်ဆူၣ်လူၤအသး, ဒီးအကူအသိးယာ်, ဒီးဂဲာ်လီၤတ့ၢ်ဒၣ်အသး, ဒီးအိၣ်ဝဲဒီးတၢ်မၤဘူၣ်ကိၣ်, ဒီးလီၢ်ဘၣ်လၢအစုပူၤဒ်သိးကဟဲစိာ်ဝဲဆူယွၤအဟံၣ်ပူၤလီၤ."}
+{"ref": "Jeremiah 41:6", "kind": "meaning", "severity": "medium", "note": "'weeping as he went' -> 'died'; Ishmael -> 'Josakiah'", "fix": "ဒီးစီၤနသၤနံယၤအဖိခွါစီၤယံးၡမၤအ့လးလဲၤသဂၢၢ်ထီၣ်အီၤလၢမံးစပၤ, ဒီးလဲၤဟီၣ်လဲၤဟီၣ်, ဒီးတုၤအတုၤလၢအအိၣ်ဒီး, တၢ်မၤအသးလၢအစံးဘၣ်အီၤ, ဟဲဆူစီၤအဃံကၣ်အဖိခွါစီၤကဒါလယၤအအိၣ်တက့ၢ်."}
+{"ref": "Jeremiah 41:7", "kind": "name", "severity": "low", "note": "Ishmael misspelled", "fix": "ဒီးတုၤအဟဲနုာ်လၢဝ့ၢ်အသးကံၢ်ပူၤဒီး, တၢ်မၤအသးလၢစီၤနသၤနံယၤအဖိခွါစီၤယံးၡမၤအ့လးမၤသံအီၤ, ဒီးကွံာ်လီၤကွံာ်အီၤလၢတၢ်ပူၤအသးကံၢ်ပူၤ, အဝဲဒၣ်ဒီးပှၤကညီတဖၣ်လၢအအိၣ်ဝဲဒီးအီၤလီၤ."}
+{"ref": "Jeremiah 41:8", "kind": "meaning", "severity": "high", "note": "'Do not kill us' put in Ishmael's mouth; wheat/barley/oil/honey garbled; 'did not kill them' followed by 'killed them'", "fix": "ဘၣ်ဆၣ်ဒီးပှၤဆံဆဲၣ်ဂၤအိၣ်ဝဲလၢအကျါလၢအစံးလၢစီၤယံးၡမၤအ့လး, မၤသံပှၤတဂ့ၤ, အဂ့ၢ်ဒ်အံၤ, ပအိၣ်ဒီးဘုကၠူၣ်, ဒီးဘုမုယီၤ, ဒီးသိဧိၤချါဧိၤ, ဒီးကနဲစီပာ်ဖှိၣ်အသးလၢစံာ်ပူၤလီၤ. ဒီးဆိတ့ၢ်ဝဲ, ဒီးတမၤသံဘၣ်အီၤလၢအဒီပုၢ်ဝဲၢ်အကျါဘၣ်."}
+{"ref": "Jeremiah 41:9", "kind": "meaning", "severity": "medium", "note": "pit -> 'mountain'; Asa/Baasha misspelled; 'filled it with the slain' -> 'set it up'", "fix": "ဒီးတၢ်ပူၤလၢစီၤယံးၡမၤအ့လးကွံာ်လီၤကွံာ်ပှၤကညီအစိၣ်လၢအမၤသံအီၤလၢအအိၣ်ဝဲလၢစီၤကဒါလယၤအဃၢၤန့ၣ်မ့ၢ်တၢ်ပူၤလၢစီၤပၤအၤစါခူၣ်လီၤဝဲလၢပှၤအံၣ်စရ့လးအစီၤပၤဘါၡၤအဃိလီၤ. စီၤနသၤနံယၤအဖိခွါစီၤယံးၡမၤအ့လးန့ၣ်မၤပှဲၤဝဲလၢပှၤဘၣ်တၢ်မၤသံအီၤလီၤ."}
+{"ref": "Jeremiah 41:10", "kind": "name", "severity": "medium", "note": "'the king's daughters' -> 'Mr Shamar's children'; Ishmael misspelled", "fix": "ဒီးစီၤယံးၡမၤအ့လးစိာ်မၢကဲကုၢ်ကယဲၢ်ပှၤဂီၢ်မုၢ်လၢအအိၣ်လီၤတဲာ်လၢမံးစပၤအပူၤ, စီၤပၤအဖိမုၣ်တဖၣ်, ဒီးကယဲၢ်ပှၤဂီၢ်မုၢ်လၢအအိၣ်လီၤတဲာ်လၢမံးစပၤလၢပှၤပၢၤတၢ်ဖိအခိၣ်စီၤနဘူစၢ်ရဒၣ်ပာ်လီၤဝဲလၢစီၤအဃံကၣ်အဖိခွါစီၤကဒါလယၤအစုပူၤလီၤ. ဒီးစီၤနသၤနံယၤအဖိခွါစီၤယံးၡမၤအ့လးစိာ်မၢကဲကုၢ်အီၤ, ဒီးဟးဝဲဒ်သိးအကလဲၤထီၣ်ဝဲဆူပှၤဧၣ်မိၣ်မိအအိၣ်လီၤ."}
+{"ref": "Jeremiah 41:11", "kind": "meaning", "severity": "low", "note": "evil -> 'sin'; Johanan son of Kareah reversed", "fix": "ဒီးတုၤစီၤကါရ့ၤအဖိခွါစီၤယိဃၤနၣ်, ဒီးပှၤသုးဖိအခိၣ်လၢအအိၣ်ဝဲဒီးအီၤခဲလၢာ်န့ၣ်နၢ်ဟူဝဲလၢကယဲၢ်တၢ်အၢလၢစီၤနသၤနံယၤအဖိခွါစီၤယံးၡမၤအ့လးမၤဝဲဒီး,"}
+{"ref": "Jeremiah 41:12", "kind": "meaning", "severity": "high", "note": "'went to fight Ishmael' -> 'Ishmael, king Aaron and Mr Yibae put away their people and gathered with him'", "fix": "ဟံးန့ၢ်ပှၤကညီခဲလၢာ်, ဒီးလဲၤဒုးတၢ်ဒီးစီၤနသၤနံယၤအဖိခွါစီၤယံးၡမၤအ့လး, ဒီးထံၣ်န့ၢ်အီၤလၢထံဖးဒိၣ်အဃၢၤလၢအအိၣ်ဝဲလၢကံးဘိၣ်အပူၤလီၤ."}
+{"ref": "Jeremiah 41:13", "kind": "meaning", "severity": "high", "note": "'when the people saw Johanan they were glad' -> 'the Israelites remained'", "fix": "ဒီးတုၤပှၤဂီၢ်မုၢ်လၢအအိၣ်ဝဲဒီးစီၤယံးၡမၤအ့လးခဲလၢာ်ထံၣ်ဘၣ်စီၤကါရ့ၤအဖိခွါ, စီၤယိဃၤနၣ်, ဒီးပှၤသုးမုၢ်အခိၣ်လၢအအိၣ်ဝဲဒီးအီၤခဲလၢာ်ဒီး, တၢ်မၤအသးလၢအသူၣ်ခုသးခုဝဲလီၤ."}
+{"ref": "Jeremiah 41:14", "kind": "meaning", "severity": "medium", "note": "'the people turned back' -> 'Ishmael brought the people back'", "fix": "ဒီးကယဲၢ်ပှၤလၢစီၤယံးၡမၤအ့လးစိာ်ထီၣ်မၢကဲကုၢ်လၢမံးစပၤခဲလၢာ်န့ၣ်ဃၣ်ကဒါက့ၤအသး, ဒီးဟဲက့ၤကဒါက့ၤ, ဒီးလဲၤဝဲဆူစီၤကါရ့ၤအဖိခွါစီၤယိဃၤနၣ်အအိၣ်လီၤ."}
+{"ref": "Jeremiah 41:15", "kind": "meaning", "severity": "medium", "note": "'escaped with eight men' -> 'brought... seven men'", "fix": "ဘၣ်ဆၣ်ဒီးစီၤနသၤနံယၤအဖိခွါစီၤယံးၡမၤအ့လး, ဒီးပှၤဃိးဂၤန့ၣ်ပူၤဖျဲးလၢစီၤယိဃၤနၣ်အစုပူၤ, ဒီးလဲၤဝဲဆူပှၤဧၣ်မိၣ်ဖိအအိၣ်လီၤ."}
+{"ref": "Jeremiah 41:16", "kind": "meaning", "severity": "high", "note": "'after Ishmael killed Gedaliah' -> 'king Israel killed Gedaliah'; women -> 'fathers'; eunuchs -> 'household'", "fix": "တုၤနုၤတဘျီစီၤကါရ့ၤအဖိခွါစီၤယိဃၤနၣ်, ဒီးပှၤသုးမုၢ်အခိၣ်လၢအအိၣ်ဝဲဒီးအီၤခဲလၢာ်, ဟံးန့ၢ်ပှၤဂီၢ်မုၢ်လၢအအိၣ်လီၤတဲာ်လၢအမၤန့ၢ်လၢစီၤနသၤနံယၤအဖိခွါစီၤယံးၡမၤအ့လးအစုပူၤလၢအမၤသံစီၤအဃံကၣ်အဖိခွါစီၤကဒါလယၤအလီၢ်ခံန့ၣ်, ပှၤအဆူၣ်ပှၤသုးဖိ, ဒီးပိာ်မုၣ်, ဒီးဖိဒံဖိသၣ်, ဒီးပှၤဒ့ဒံၣ်လၢအဟဲက့ၤစိာ်လၢကံးဘိၣ်,"}
+{"ref": "Jeremiah 41:17", "kind": "name", "severity": "high", "note": "near Bethlehem -> 'in Babylon'; 'to go to Egypt' -> 'to Israel'", "fix": "ဒီးဟးဝဲ, ဒီးအိၣ်ဝဲလၢကံးမဟၣ်အအိၣ်အဆိးအလီၢ်လၢအအိၣ်ဝဲလၢဘ့ၤသလ့ဃ့ၢ်အဃၢၤဒ်သိးအအကလဲၤနုာ်လၢအဲၤကူပတူးအပူၤလၢပှၤက့ၤစ့းဖိအဃိန့ၣ်လီၤ."}
+{"ref": "Jeremiah 41:18", "kind": "meaning", "severity": "medium", "note": "'they feared the Chaldeans' -> 'looked at the face of the Kabi people'; 'the LORD said' inserted", "fix": "မ့ၢ်အပျံၤအီၤအဂ့ၢ်လီၤ. အဂ့ၢ်ဒ်အံၤ, စီၤနသၤနံယၤအဖိခွါစီၤယံးၡမၤအ့လးမၤသံတ့ၢ်စီၤအဃံကၣ်အဖိခွါစီၤကဒါလယၤလၢဘၤဘူၤလိၣ်အစီၤပၤပာ်လီၤဝဲလၢကီၢ်အဖီခိၣ်လီၤ."}
+{"done": "Jeremiah 41", "verses": 18, "flagged": 18}

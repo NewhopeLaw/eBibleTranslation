@@ -399,6 +399,29 @@ conditions beyond attribution:
     builder's own machines only.
   - The APK this produces contains none of the above: it is our page, our
     WebView shell, and the androidx libraries below.
+- **The Taiwanese and Hakka voices** (`site/voice/`, and in the APK under
+  `voice/`). No phone has a voice for either language, so the reader carries
+  two small voices of its own (VITS, 15.4 M weights each), taught on this PC
+  from recordings other voices made of these translations. The recordings
+  stay on the PC; the voices are distributed, and keep their teachers' terms:
+  - *Taiwanese* (`scripts/taiwanese_student.py`; `docs/taiwanese-student.md`):
+    the teacher is ga642381's Taiwanese-Speech-Synthesis (MIT, © 2021 Kai-Wei
+    Chang), trained on the **SuíSiann Dataset** (台灣媠聲, read by 王秀容,
+    © 意傳科技, https://suisiann-dataset.ithuan.tw/), whose audio is **CC BY-SA
+    4.0** - "The audio is CC BY-SA license", as its page says, and its
+    readers' licence form names 4.0. The voice file is shared under CC BY-SA
+    4.0 with that credit. ShareAlike reaches the file, not the app beside it.
+  - *Hakka* (`scripts/hakka_student.py`; `docs/hakka-student.md`): the
+    teacher is FormoSpeech's `yourtts-htia-240704` (VoxHakka,
+    arXiv:2409.01548), **CC BY-NC 4.0**, speaker XF; the pronunciation is
+    worked out by formog2p (MIT), whose lexicons stay on the PC. The voice
+    file is CC BY-NC 4.0 with the credit, and **NonCommercial is taken as
+    reaching the whole APK that carries it**: such an APK may be given away
+    but not sold, and nothing in it may be put behind a payment. An APK built
+    with `--langs` that leaves Hakka out carries no Hakka voice and no such
+    condition.
+  - The website runs them with onnxruntime-web (MIT, `site/voice/ort/`); the
+    APK runs them with the ONNX Runtime it already has for search (MIT).
 - **androidx libraries in the Android app** (`androidx.core`,
   `androidx.activity`, `androidx.core:core-splashscreen`) and the Kotlin
   standard library they depend on - Apache License 2.0. These are compiled
@@ -435,6 +458,16 @@ mistake the absence for an oversight.
 > edition by the Open Greek and Latin project, University of Leipzig, 2015,
 > CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/),
 > https://github.com/OpenGreekAndLatin/First1KGreek (data/tlg0527).
+>
+> Taiwanese voice: taught from recordings made with the SuíSiann Dataset
+> (台灣媠聲), read by 王秀容, © 意傳科技, CC BY-SA 4.0
+> (https://suisiann-dataset.ithuan.tw/), via ga642381's
+> Taiwanese-Speech-Synthesis (MIT). The voice is shared under CC BY-SA 4.0.
+>
+> Hakka voice: taught from recordings made with FormoSpeech's
+> yourtts-htia-240704 (VoxHakka), speaker XF, CC BY-NC 4.0
+> (https://creativecommons.org/licenses/by-nc/4.0/); pronunciation by
+> formog2p (MIT). The voice is shared under CC BY-NC 4.0 and may not be sold.
 
 ## 8. Re-verifying this record
 

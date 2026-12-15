@@ -1,0 +1,20 @@
+{
+ "book": "Jonah",
+ "chapter": 3,
+ "lang": "vi",
+ "verses": {
+  "1": "Lời Chúa đến với Giô-na lần thứ hai, phán rằng:\n",
+  "2": "Hãy đứng dậy, đi đến thành Ni-ni-ve, thành lớn, và rao truyền lời rao giảng mà Ta đã phán với ngươi.\n",
+  "3": "Giô-na đứng dậy, đi đến thành Ni-ni-ve, đúng như Chúa đã phán. Ni-ni-ve là một thành lớn, cần đi ba ngày đường.\n",
+  "4": "Giô-na bắt đầu vào thành, đi khoảng một ngày đường, rồi rao truyền rằng: “Còn bốn mươi ngày nữa, Ni-ni-ve sẽ bị quật ngã!”\n",
+  "5": "Người dân thành Ni-ni-ve tin vào Đức Chúa Trời, họ rao truyền ăn chay và mặc áo xô từ người lớn đến trẻ nhỏ.\n",
+  "6": "Tin này đến tai vua Ni-ni-ve, vua đứng dậy khỏi ngai vàng, cởi áo vua ra khỏi mình, mặc áo xô, và ngồi trên tro.\n",
+  "7": "Ông truyền lệnh và rao truyền trong thành Ni-ni-ve, vua và các quan lớn phán: “Người và súc vật, bò và chiên, không ai được nếm thức ăn, không được gặm cỏ, và không được uống nước.”\n",
+  "8": "“Cả người và súc vật hãy mặc áo xô, và cùng kêu cầu to lên đến Đức Chúa Trời, để mỗi người từ bỏ đường ác và tội lỗi trong tay họ.”\n",
+  "9": "“Ai biết được, Đức Chúa Trời sẽ lại thay đổi ý định, sẽ xoay chuyển cơn giận Ngài, và chúng ta sẽ được sống?”\n",
+  "10": "Đức Chúa Trời nhìn thấy việc họ làm, thấy họ đã từ bỏ đường ác, Ngài thay đổi ý định về điều dữ mà Ngài đã phán sẽ giáng xuống họ, và Ngài không làm điều ấy.\n"
+ },
+ "notes": "Notes\n- v. 1: \"שֵׁנִית\" được dịch là \"lần thứ hai\" theo nghĩa \"thứ hai\" trong chuỗi việc Chúa giao cho Giô-na.\n- v. 4: \"עִיר הַגְּדוֹלָה\" được dịch là \"thành lớn\" cho cả hai lần xuất hiện trong chương này, phù hợp với văn phong tự nhiên tiếng Việt.\n- v. 9: \"יָשׁוּב וְנִחַם\" được dịch theo nghĩa \"thay đổi ý định\" thay vì \"thương xót\" để phù hợp với bối cảnh hành động của Đức Chúa Trời.",
+ "raw": "[1] Lời Chúa đến với Giô-na lần thứ hai, phán rằng:\n\n[2] Hãy đứng dậy, đi đến thành Ni-ni-ve, thành lớn, và rao truyền lời rao giảng mà Ta đã phán với ngươi.\n\n[3] Giô-na đứng dậy, đi đến thành Ni-ni-ve, đúng như Chúa đã phán. Ni-ni-ve là một thành lớn, cần đi ba ngày đường.\n\n[4] Giô-na bắt đầu vào thành, đi khoảng một ngày đường, rồi rao truyền rằng: “Còn bốn mươi ngày nữa, Ni-ni-ve sẽ bị quật ngã!”\n\n[5] Người dân thành Ni-ni-ve tin vào Đức Chúa Trời, họ rao truyền ăn chay và mặc áo xô từ người lớn đến trẻ nhỏ.\n\n[6] Tin này đến tai vua Ni-ni-ve, vua đứng dậy khỏi ngai vàng, cởi áo vua ra khỏi mình, mặc áo xô, và ngồi trên tro.\n\n[7] Ông truyền lệnh và rao truyền trong thành Ni-ni-ve, vua và các quan lớn phán: “Người và súc vật, bò và chiên, không ai được nếm thức ăn, không được gặm cỏ, và không được uống nước.”\n\n[8] “Cả người và súc vật hãy mặc áo xô, và cùng kêu cầu to lên đến Đức Chúa Trời, để mỗi người từ bỏ đường ác và tội lỗi trong tay họ.”\n\n[9] “Ai biết được, Đức Chúa Trời sẽ lại thay đổi ý định, sẽ xoay chuyển cơn giận Ngài, và chúng ta sẽ được sống?”\n\n[10] Đức Chúa Trời nhìn thấy việc họ làm, thấy họ đã từ bỏ đường ác, Ngài thay đổi ý định về điều dữ mà Ngài đã phán sẽ giáng xuống họ, và Ngài không làm điều ấy.\n\n---\nNotes\n- v. 1: \"שֵׁנִית\" được dịch là \"lần thứ hai\" theo nghĩa \"thứ hai\" trong chuỗi việc Chúa giao cho Giô-na.\n- v. 4: \"עִיר הַגְּדוֹלָה\" được dịch là \"thành lớn\" cho cả hai lần xuất hiện trong chương này, phù hợp với văn phong tự nhiên tiếng Việt.\n- v. 9: \"יָשׁוּב וְנִחַם\" được dịch theo nghĩa \"thay đổi ý định\" thay vì \"thương xót\" để phù hợp với bối cảnh hành động của Đức Chúa Trời.",
+ "engine": "qwen3:32b"
+}

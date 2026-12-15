@@ -117,6 +117,9 @@ public class MainActivity extends ComponentActivity {
     @Nullable private Meaning meaning;                            // search by meaning, built the first time it is asked
     @Nullable private String meaningFailed;                       // why it could not be, once that is known
     @Nullable private ExecutorService meaningWork;                // one question at a time, off every thread the page waits on
+    @Nullable private OwnVoice voice;                                // Taiwanese and Hakka, read by the app (OwnVoice.java)
+    @Nullable private String voiceFailed;                         // why the voices cannot run on this phone, once known
+    @Nullable private ExecutorService voiceWork;                  // one verse at a time, apart from search so neither waits on the other
     private long leaveAskedAt;                                    // when back was last pressed with nowhere to go
     private final Runnable recheckBars = this::matchBarsToPage;
 
@@ -580,11 +583,61 @@ public class MainActivity extends ComponentActivity {
             Meaning m = meaning;
             return m != null && m.loaded() ? "ready" : "not loaded yet (it loads with the first search)";
         }
+
+        /**
+         * Read a verse in Taiwanese or Hakka with the voice this copy carries,
+         * and answer the page with voiceMade(seq, wav as base64) - or with null
+         * and the reason, which the page says in its toast.
+         *
+         * The page sends what the model reads, worked out on the PC (see
+         * OwnVoice.java), so nothing about the languages lives here. The answer
+         * goes back by number because the page asks for the next verse while
+         * this one plays, and may have been stopped in between.
+         */
+        @JavascriptInterface
+        public void voiceVerse(int seq, String lang, String ids, String pauses, int blank, String scales, int sr) {
+            voiceWorker().execute(() -> {
+                String wav = "null", why = "";
+                try {
+                    if (voiceFailed != null) throw new IllegalStateException(voiceFailed);
+                    String[] s = scales.split(",");
+                    float[] sc = new float[s.length];
+                    for (int i = 0; i < s.length; i++) sc[i] = Float.parseFloat(s[i].trim());
+                    byte[] w = voiceEngine().wav(lang, ids, pauses, blank, sc, sr);
+                    // base64 is letters, digits, + / and =, so it needs no escaping inside the quotes
+                    wav = "'" + android.util.Base64.encodeToString(w, android.util.Base64.NO_WRAP) + "'";
+                } catch (Throwable e) {        // a phone the runtime cannot run on says so, rather than crash
+                    why = e.getClass().getSimpleName() + ": " + e.getMessage();
+                    if (e instanceof LinkageError) voiceFailed = why;
+                }
+                final String js = "if(typeof window.voiceMade==='function')voiceMade(" + seq + "," + wav + ","
+                        + JSONObject.quote(why) + ")";
+                runOnUiThread(() -> { if (web != null) web.evaluateJavascript(js, null); });
+            });
+        }
+
+        /** For ?diag: which voice is loaded, or why none can be. */
+        @JavascriptInterface
+        public String voiceState() {
+            if (voiceFailed != null) return "failed - " + voiceFailed;
+            OwnVoice v = voice;
+            return v != null && v.loaded() ? "ready" : "not loaded yet (it loads with the first verse heard)";
+        }
     }
 
     private synchronized ExecutorService meaningWorker() {
         if (meaningWork == null) meaningWork = Executors.newSingleThreadExecutor();
         return meaningWork;
+    }
+
+    private synchronized ExecutorService voiceWorker() {
+        if (voiceWork == null) voiceWork = Executors.newSingleThreadExecutor();
+        return voiceWork;
+    }
+
+    private synchronized OwnVoice voiceEngine() {
+        if (voice == null) voice = new OwnVoice(name -> getAssets().open(name));
+        return voice;
     }
 
     /**
@@ -1035,6 +1088,7 @@ public class MainActivity extends ComponentActivity {
         if (root != null) root.removeCallbacks(recheckBars);
         if (speech != null) { speech.shutdown(); speech = null; }
         if (meaningWork != null) { meaningWork.shutdownNow(); meaningWork = null; }
+        if (voiceWork != null) { voiceWork.shutdownNow(); voiceWork = null; }
         if (web != null) {
             holder.removeView(web);
             web.destroy();

@@ -1,0 +1,3 @@
+# Psalms 110
+
+¹ Đức Giê-hô-va phán cùng Chúa tôi rằng: Hãy ngồi bên hữu ta, Cho đến chừng ta đặt kẻ thù nghịch ngươi làm bệ chân cho ngươi. ² Đức Giê-hô-va từ Si-ôn sẽ sai đến cây phủ việt về sự năng lực ngươi; Hãy cai trị giữa các thù nghịch ngươi. ³ Trong ngày quyền thế Chúa, dân Chúa tình nguyện lại đến; Những kẻ trẻ tuổi ngươi mặc trang sức thánh cũng đến cùng ngươi Như giọt sương bởi lòng rạng đông mà ra. ⁴ Đức Giê-hô-va đã thề, không hề đổi ý, rằng: Ngươi là thầy tế lễ đời đời, Tùy theo ban Mên-chi-xê-đéc. ⁵ Chúa ở bên hữu ngươi Sẽ chà nát các vua trong ngày Ngài nổi giận. ⁶ Ngài sẽ đoán xét các nước, làm khắp nơi đầy xác chết; Cũng sẽ chà nát kẻ làm đầu của nước lớn. ⁷ Ngài sẽ uống nước khe trong đường, Và nhân đó ngước đầu lên.

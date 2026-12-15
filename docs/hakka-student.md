@@ -9,7 +9,8 @@ The decision of 2026-11-03 holds for Hakka as for Taiwanese: the full
 recordings for the PC, a voice model for the phone. This is that model, made
 the way the Taiwanese one is (`docs/taiwanese-student.md`, which says why
 VITS, why this size, and how it is shipped), and only what differs is written
-down here. Nothing here is in the APK yet.
+down here. Since 2026-12-02 the APK carries it (`build_apk.py` stages
+`site/voice/hak/`, and the app runs it itself: `OwnVoice.java`).
 
 ## Where it stands
 
@@ -23,7 +24,9 @@ with 8-bit weights**, 12× real time on one thread of this PC's CPU and 28× on
 two, and the phone preview plays it. The night run is the dashboard's
 **hakka-student** job, under TTS processing, which carries that run on to 360
 minutes at full speed, with Make sample, its chart and a gentle Stop, like the
-Taiwanese student's.
+Taiwanese student's. That run finished on 2026-11-22 and exported itself at
+15:44; it is the voice `build_voices.py` puts on the website and
+`build_apk.py` puts in the APK. How well it reads has not been written up yet.
 
 <!-- RESULT -->
 
@@ -62,8 +65,8 @@ voice inside it is a commercial use of the voice whatever licence the rest has.
 no other source or terms stated. They stay on the PC: what ships is the
 reading of each verse, worked out here, as for Taiwanese.
 
-**What it needs.** Nothing in `LEGAL.md`, the reader or the app credits
-FormoSpeech yet. The APK that carries the student needs a line such as:
+**The credit.** `LEGAL.md` carries it (sections 5 and 7), and the reader
+shows its short form where it offers the voice:
 
 > Hakka voice: taught from FormoSpeech's yourtts-htia-240704 (VoxHakka),
 > speaker XF, CC BY-NC 4.0; pronunciation by formog2p (MIT).

@@ -1,0 +1,10 @@
+# Zechariah 3
+
+¹ Tôi ngước mắt lên và thấy Ê-li-sê đang đứng trước thiên sứ của CHÚA, còn ma quỷ đứng bên tay phải ông để chống lại ông. ² CHÚA phán với ma quỷ: “CHÚA quở trách ngươi, hỡi ma quỷ! CHÚA, Đấng đã chọn Giê-ru-sa-lem, quở trách ngươi! Này, ngươi là một thanh sắt được rút ra khỏi lửa.” ³ Ê-li-sê đang mặc những chiếc áo quần bẩn, và đứng trước thiên sứ. ⁴ Thiên sứ nói với những người đứng trước mặt mình rằng: “Hãy cởi những áo quần bẩn ra khỏi người ấy.” Rồi thiên sứ nói với Ê-li-sê: “Này, Ta đã xóa tội lỗi ngươi khỏi ngươi; hãy cho người ấy mặc áo giày.” ⁵ Tôi nói: “Hãy đặt vương miện sạch sẽ lên đầu người ấy.” Họ liền đặt một vương miện sạch đẹp lên đầu Ê-li-sê, và mặc áo quần cho ông. Thiên sứ của CHÚA vẫn đứng đó. ⁶ Thiên sứ của CHÚA liền nhắn bảo Ê-li-sê rằng: ⁷ “CHÚA các đạo binh phán như sau: Nếu ngươi đi theo các con đường của Ta và giữ các mạng lịnh của Ta, thì ngươi sẽ được quyền xét xử nhà Ta và coi sóc vườn của Ta. Ta sẽ cho ngươi quyền đứng giữa những người đang đứng đây.” ⁸ “Hỡi Ê-li-sê, thầy tế lễ cao cả, ngươi và những người đang ngồi bên cạnh ngươi, hãy nghe đây! Các ngươi là những người được chọn để làm điều kỳ diệu, vì Ta sẽ sai tôi tớ Ta là Cây Nhựa đến.” ⁹ “Vì hòn đá mà Ta đã đặt trước mặt Ê-li-sê là một hòn đá duy nhất có bảy con mắt. Này, Ta sẽ đào hố và lấp đầy nó,” CHÚA các đạo binh phán, “Ta sẽ loại bỏ mọi tội ác của xứ này trong một ngày.” ¹⁰ “Vào ngày ấy,” CHÚA các đạo binh phán, “người ta sẽ kêu gọi mỗi người bạn của mình dưới cây nho và dưới cây chà là.”
+
+---
+
+Notes
+- v. 1: "ma quỷ" là dịch "שָׂטָן" (satân), trong văn cảnh này là một nhân vật đối lập với Ê-li-sê, không mang nghĩa tôn giáo cụ thể như "quỷ dữ" trong tiếng Việt hiện đại.
+- v. 2: "thanh sắt được rút ra khỏi lửa" là dịch ẩn dụ cho một người được chọn và thử thách, không phải là hình ảnh phổ biến trong tiếng Việt, do đó giữ nguyên nghĩa ẩn dụ.
+- v. 8: "Cây Nhựa" là dịch "צֶמַח" (tzemach), một từ mang nhiều nghĩa như "cây mọc lên" hoặc "người được chọn". Tên "Cây Nhựa" được chọn để giữ tính ẩn dụ theo văn mạch.

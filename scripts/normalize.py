@@ -102,6 +102,23 @@ def normalize_wlc(code: str) -> dict:
     return chapters
 
 
+# Verses the SBLGNT leaves out of its text and every Bible read here prints.
+# Romans ends in it at 16:24; the doxology stands in its notes, because the
+# manuscripts divide over its place (after 14:23, after 15:33, after 16:23).
+# Without it the Union Version and the rest lost three verses that are theirs.
+# The Greek is STEPBible's TAGNT (CC BY 4.0), which marks it as read by the
+# Nestle-Aland and the older editions at 16:25-27.
+NT_ADDED = {
+    "Rom": {"16": [
+        (25, "Τῷ δὲ δυναμένῳ ὑμᾶς στηρίξαι κατὰ τὸ εὐαγγέλιόν μου καὶ τὸ κήρυγμα Ἰησοῦ Χριστοῦ, κατὰ ἀποκάλυψιν "
+             "μυστηρίου χρόνοις αἰωνίοις σεσιγημένου"),
+        (26, "φανερωθέντος δὲ νῦν διά τε γραφῶν προφητικῶν κατʼ ἐπιταγὴν τοῦ αἰωνίου θεοῦ εἰς ὑπακοὴν πίστεως εἰς "
+             "πάντα τὰ ἔθνη γνωρισθέντος,"),
+        (27, "μόνῳ σοφῷ θεῷ διὰ Ἰησοῦ Χριστοῦ ᾧ ἡ δόξα εἰς τοὺς αἰῶνας· ἀμήν."),
+    ]},
+}
+
+
 def normalize_sblgnt(code: str) -> dict:
     chapters = {}
     ref_re = re.compile(r"^(\S+)\s+(\d+):(\d+)\t(.*)$")
@@ -113,6 +130,9 @@ def normalize_sblgnt(code: str) -> dict:
         text = SBL_SIGLA.sub("", text)
         text = unicodedata.normalize("NFC", re.sub(r"\s+", " ", text).strip())
         chapters.setdefault(str(ch), []).append({"v": v, "text": text})
+    for ch, verses in NT_ADDED.get(code, {}).items():
+        have = {x["v"] for x in chapters[ch]}
+        chapters[ch] += [{"v": v, "text": unicodedata.normalize("NFC", t)} for v, t in verses if v not in have]
     return chapters
 
 

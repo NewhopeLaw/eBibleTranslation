@@ -1,0 +1,3 @@
+# Psalms 1
+
+¹ Phước cho người nào chẳng theo mưu kế của kẻ dữ, Chẳng đứng trong đường tội nhân, Không ngồi chỗ của kẻ nhạo báng; ² Song lấy làm vui vẻ về luật pháp của Đức Giê-hô-va, Và suy gẫm luật pháp ấy ngày và đêm. ³ Người ấy sẽ như cây trồng gần dòng nước, Sanh bông trái theo thì tiết, Lá nó cũng chẳng tàn héo; Mọi sự người làm đều sẽ thạnh vượng. ⁴ Kẻ ác chẳng như vậy đâu; Nhưng chúng nó khác nào rơm rác gió thổi bay đi. ⁵ Bởi cớ ấy kẻ ác chẳng đứng nổi trong ngày đoán xét, Tội nhân cũng không được vào hội người công bình. ⁶ Vì Đức Giê-hô-va biết đường người công bình, Song đường kẻ ác rồi bị diệt vong.

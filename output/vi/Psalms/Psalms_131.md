@@ -1,0 +1,3 @@
+# Psalms 131
+
+¹ Hỡi Đức Giê-hô-va, lòng tôi không kiêu ngạo, Mắt tôi không tự cao, Tôi cũng không tìm tòi những việc lớn, Hoặc những việc cao k” quá cho tôi. ² Tôi đã làm cho linh hồn tôi êm dịu an tịnh, Như con trẻ dứt sữa bên mẹ mình; Linh hồn ở trong mình tôi cũng như con trẻ dứt sữa vậy. ³ Hỡi Y-sơ-ra-ên, hãy trông cậy nơi Đức Giê-hô-va, Từ bây giờ cho đến đời đời.

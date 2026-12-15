@@ -1,0 +1,22 @@
+{
+ "book": "Psalms",
+ "chapter": 58,
+ "lang": "vi",
+ "verses": {
+  "1": "Bài ca trưởng ban. Đừng huỷ hoại. Thơ của Đa-vít.\n",
+  "2": "Hỡi người công chính, các ngươi có thật là nói lẽ ngay? Các ngươi có thật sự xét xử công minh, hỡi các con người?\n",
+  "3": "Vì trong lòng các ngươi, các ngươi làm điều gian ác; trên mặt đất, bàn tay các ngươi giao cấu với sự bất công.\n",
+  "4": "Kẻ ác đã lìa khỏi lòng mẹ, đã đi sai lầm ngay từ trong lòng mẹ, đã nói dối ngay từ khi sinh ra.\n",
+  "5": "Mưu tính của chúng giống như rắn, như rắn hổ mang câm lặng, bịt kín tai nó,\n",
+  "6": "rắn ấy không nghe tiếng người khẩn cầu, dù người ta trộn thuốc và bị trúng độc, dù người khôn ngoan làm thuốc giải.\n",
+  "7": "Đức Chúa Trời đã đập nát răng chúng trong miệng chúng; CHÚA đã đập vỡ những cối xay của sư tử.\n",
+  "8": "Chúng sẽ tiêu vong như nước chảy qua, tên của chúng sẽ bay đi, khi chúng yếu đuối.\n",
+  "9": "Như sáp nến bị đốt cháy, chúng sẽ biến mất; như lửa ném xuống, chúng sẽ không nhìn thấy mặt trời.\n",
+  "10": "Trước khi các ngươi nhận ra cây gai của mình đã mọc lên, trước khi hoa gai nở rộ, như người đang sống, như sự giận dữ nuốt chửng chúng.\n",
+  "11": "Người công chính sẽ vui mừng khi thấy sự báo thù; bàn tay người ấy sẽ rửa trong máu kẻ gian ác.\n",
+  "12": "Và người đời sẽ nói: “Chắc là quả của người công chính! Chắc là có Đức Chúa Trời xét xử nơi cõi trần!”\n"
+ },
+ "notes": "Notes\n- v. 6: \"φαρμάκου τε φαρμακευομένου παρὰ σοφοῦ\" trong bản Hy Lạp gợi ý một hình ảnh về thuốc và thuốc giải, nhưng tiếng Hebrew không có yếu tố thuốc giải. Tôi chọn dịch theo hình ảnh \"người trộn thuốc và bị trúng độc\" để giữ lại ý tưởng mâu thuẫn trong hành động.\n- v. 11: \"נָקָם\" được dịch là \"sự báo thù\", theo nghĩa tích cực trong văn cảnh này, vì sự công lý được thực hiện.",
+ "raw": "[1] Bài ca trưởng ban. Đừng huỷ hoại. Thơ của Đa-vít.\n\n[2] Hỡi người công chính, các ngươi có thật là nói lẽ ngay? Các ngươi có thật sự xét xử công minh, hỡi các con người?\n\n[3] Vì trong lòng các ngươi, các ngươi làm điều gian ác; trên mặt đất, bàn tay các ngươi giao cấu với sự bất công.\n\n[4] Kẻ ác đã lìa khỏi lòng mẹ, đã đi sai lầm ngay từ trong lòng mẹ, đã nói dối ngay từ khi sinh ra.\n\n[5] Mưu tính của chúng giống như rắn, như rắn hổ mang câm lặng, bịt kín tai nó,\n\n[6] rắn ấy không nghe tiếng người khẩn cầu, dù người ta trộn thuốc và bị trúng độc, dù người khôn ngoan làm thuốc giải.\n\n[7] Đức Chúa Trời đã đập nát răng chúng trong miệng chúng; CHÚA đã đập vỡ những cối xay của sư tử.\n\n[8] Chúng sẽ tiêu vong như nước chảy qua, tên của chúng sẽ bay đi, khi chúng yếu đuối.\n\n[9] Như sáp nến bị đốt cháy, chúng sẽ biến mất; như lửa ném xuống, chúng sẽ không nhìn thấy mặt trời.\n\n[10] Trước khi các ngươi nhận ra cây gai của mình đã mọc lên, trước khi hoa gai nở rộ, như người đang sống, như sự giận dữ nuốt chửng chúng.\n\n[11] Người công chính sẽ vui mừng khi thấy sự báo thù; bàn tay người ấy sẽ rửa trong máu kẻ gian ác.\n\n[12] Và người đời sẽ nói: “Chắc là quả của người công chính! Chắc là có Đức Chúa Trời xét xử nơi cõi trần!”\n\n---\nNotes\n- v. 6: \"φαρμάκου τε φαρμακευομένου παρὰ σοφοῦ\" trong bản Hy Lạp gợi ý một hình ảnh về thuốc và thuốc giải, nhưng tiếng Hebrew không có yếu tố thuốc giải. Tôi chọn dịch theo hình ảnh \"người trộn thuốc và bị trúng độc\" để giữ lại ý tưởng mâu thuẫn trong hành động.\n- v. 11: \"נָקָם\" được dịch là \"sự báo thù\", theo nghĩa tích cực trong văn cảnh này, vì sự công lý được thực hiện.",
+ "engine": "qwen3:32b"
+}

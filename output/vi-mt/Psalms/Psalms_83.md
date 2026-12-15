@@ -1,0 +1,8 @@
+# Psalms 83
+
+¹ Một bài ca. Mối-ta của A-sáp. ² Chúa ơi, ai sánh được với Chúa? Xin chớ thinh lặng, chớ để yên, hỡi Ðức Chúa Trời. ³ Vì chúa ơi, các kẻ thù của Ngài đã nổi tiếng, và những kẻ ghét Ngài đã ngẩng đầu lên. ⁴ Chúng đã âm mưu chống lại dân Ngài, và bàn tính về những điều thánh của Ngài. ⁵ Chúng nói: “Hãy đến và tiêu diệt chúng khỏi nước, để danh Y-sơ-ra-ên chẳng còn ai nhớ nữa.” ⁶ Vì chúng đã đồng lòng lập giao ước chống lại Ngài. ⁷ Có những trại của Ê-đôm, các người I-xma-ên, Mô-áp và các người Ha-ga-rít. ⁸ Có Na-ban, Am-môn, A-ma-léc, và những người ngoại quốc sống ở Ty-rơ. ⁹ Dù cả A-si-ri cũng đã gia nhập với chúng, trở thành một mối đe dọa cho dòng dõi Lót. Selah. ¹⁰ Xin Ngài xử với chúng như đã xử Ma-đi-an, như đã xử Si-sê-ra, như đã xử Gia-bin ở sông Ki-sôn. ¹¹ Chúng bị tiêu diệt tại Aen-đơ-rơ, trở thành bụi tro trên mặt đất. ¹² Xin Ngài trị các lãnh tụ của chúng như Ê-rếp, như Xê-ba, như Xê-bếc, như Tê-lu-mát, và tất cả các thủ lãnh của chúng. ¹³ Những người đã nói: “Chúng ta sẽ chiếm lấy nơi thờ phượng của Ðức Chúa Trời làm của riêng.” ¹⁴ Hỡi Ðức Chúa Trời của con, xin Ngài xử chúng như bánh xe, như cỏ khô trước gió. ¹⁵ Như lửa thiêu rừng, như ngọn lửa bốc cháy núi. ¹⁶ Như vậy, xin Ngài đuổi chúng bằng cơn giông của Ngài, và bằng cơn giận Ngài làm chúng hoảng hốt. ¹⁷ Xin Ngài khiến mặt chúng đầy nhục nhã, và chúng sẽ tìm kiếm danh Ngài, là CHÚA. ¹⁸ Xin chúng bị tủi hổ và kinh hoàng mãi mãi, và xin chúng bị lừa gạt rồi tiêu vong. ¹⁹ Và xin chúng biết rằng danh Ngài là CHÚA, là Ðấng duy nhất cao cả trên khắp mặt đất.
+
+---
+
+Notes
+- v. 9: "Selah" là một từ nghi lễ hoặc hiệu lệnh âm nhạc, có thể là để dừng lại hoặc nhấn mạnh, được giữ nguyên theo truyền thống.

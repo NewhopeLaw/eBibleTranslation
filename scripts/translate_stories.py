@@ -70,9 +70,11 @@ def main():
     ap.add_argument("--langs", default="", help="comma list (default: every finished translation but English)")
     ap.add_argument("--limit", type=int, default=0, help="at most this many descriptions a language (a trial)")
     a = ap.parse_args()
-    whole = len(list((ROOT / "output" / "en" / "json").glob("*.json")))
-    langs = [c.strip() for c in a.langs.split(",") if c.strip()] or [
-        c for c in TARGETS if c != "en" and len(list((ROOT / "output" / c / "json").glob("*.json"))) >= whole]
+    # Finished as scripts/finished.py counts it, verses against the source,
+    # not by counting chapter files, which takes in a language with a hollow
+    # chapter.
+    import finished
+    langs = [c.strip() for c in a.langs.split(",") if c.strip()] or [c for c in finished.codes() if c != "en"]
     texts = sorted({t for _, _, t in story_rows()})
     if a.limit:
         texts = texts[:a.limit]

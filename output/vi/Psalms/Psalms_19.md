@@ -1,0 +1,8 @@
+# Psalms 19
+
+¹ Đàn hát của người giữ chiến thắng — của Đa-vít. ² Các từng trời rao truyền sự vinh hiển của Đức Chúa Trời, Bầu trời giải tỏ công việc tay Ngài làm. ³ Ngày nầy giảng cho ngày kia, Đêm nầy tỏ sự tri thức cho đêm nọ. ⁴ Chẳng có tiếng, chẳng có lời nói; Cũng không ai nghe tiếng của chúng nó. ⁵ Dây đo chúng nó bủa khắp trái đất, Và lời nói chúng nó truyền đến cực địa. Nơi chúng nó Ngài đã đóng trại cho mặt trời; ⁶ Mặt trời khác nào người tân lang ra khỏi phòng huê chúc, Vui mừng chạy đua như người dõng sĩ. ⁷ Mặt trời ra từ phương trời nầy, Chạy vòng giáp đến phương trời kia; Chẳng chi tránh khỏi hơi nóng mặt trời được. ⁸ Luật pháp của Đức Giê-hô-va là trọn vẹn, bổ linh hồn lại; Sự chứng cớ Đức Giê-hô-va là chắc chắn, làm cho kẻ ngu dại trở nên khôn ngoan. ⁹ Giềng mối của Đức Giê-hô-va là ngay thẳng, làm cho lòng vui mừng; Điều răn của Đức Giê-hô-va trong sạch, làm cho mắt sáng sủa. ¹⁰ Sự kính sợ Đức Giê-hô-va là trong sạch, hằng còn đến đời đời; Các mạng lịnh của Đức Giê-hô-va là chân thật, thảy đều công bình cả. ¹¹ Các điều ấy quí hơn vàng, thật báu hơn vàng ròng; Lại ngọt hơn mật, hơn nước ngọt của tàng ong. ¹² Các điều ấy dạy cho kẻ tôi tớ Chúa được thông hiểu; Ai gìn giữ lấy, được phần thưởng lớn thay. ¹³ Ai biết được các sự sai lầm mình? Xin Chúa tha các lỗi tôi không biết. ¹⁴ Xin Chúa giữ kẻ tôi tớ Chúa khỏi cố ý phạm tội; Nguyện tội ấy không cai trị tôi; Thì tôi sẽ không chỗ trách được, và không phạm tội trọng. ¹⁵ Hỡi Đức Giê-hô-va là hòn đá tôi, và là Đấng cứu chuộc tôi, Nguyện lời nói của miệng tôi, Sự suy gẫm của lòng tôi được đẹp ý Ngài!
+
+---
+
+Notes
+- vv. 1: not in the Vietnamese Bible of 1923/1934 (Kinh Thánh); this project's translation

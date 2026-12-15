@@ -1,0 +1,14 @@
+STYLE (ភាសាខ្មែរ)
+- Write Khmer in Khmer script, in Unicode, with the subscript consonants formed by the coeng sign (្) in the standard order.
+- Use the plain, respectful Khmer a Khmer church would read aloud: full sentences, modern vocabulary, the royal and honorific register Khmer uses for God and for Jesus (ព្រះអង្គ, ទ្រង់, មានព្រះបន្ទូល), without piling it up until a sentence becomes hard to read.
+- Prose is set as flowing paragraphs. Poetry is set as verse lines (one clause or colon per line). Khmer does not put spaces between words; put a space between clauses as Khmer does, and end sentences with ។
+- Translate meaning faithfully; do not paraphrase loosely, but do not mimic Hebrew or Greek word order where it breaks natural Khmer.
+- Write only Khmer in the verses. No English, Thai or Chinese words, no romanised names.
+
+TERMINOLOGY (fixed conventions — apply consistently)
+- The divine name YHWH (יהוה) -> "ព្រះអម្ចាស់". Elohim as God's title -> "ព្រះជាម្ចាស់". The compound YHWH Elohim -> "ព្រះជាអម្ចាស់". Adonai YHWH -> "ព្រះជាអម្ចាស់".
+- ha-adam (הָאָדָם) -> "មនុស្ស" until the narrative clearly uses Adam (អដាំ) as a proper name.
+- Genesis 1:1 follows the dependent-clause reading: "When God began to create the heavens and the earth..."
+- Kyrios (κύριος) -> "ព្រះអម្ចាស់".
+- Christos (χριστός) -> "ព្រះមេស្ស៊ី" where titular, "ព្រះគ្រិស្ដ" where it functions as a name. Jesus -> "ព្រះយេស៊ូ".
+- Spell every proper name the same way each time it occurs.

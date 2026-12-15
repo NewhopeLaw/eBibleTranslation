@@ -1,0 +1,17 @@
+{
+ "book": "Psalms",
+ "chapter": 87,
+ "lang": "vi",
+ "verses": {
+  "1": "Bài ca của con trai Kô-rết: Đây là bài ca, nền tảng của nó được đặt trên những ngọn núi thánh.\n",
+  "2": "CHÚA yêu dấu các cổng thành Si-ôn hơn hết thảy các lều trại của Gia-cốp.\n",
+  "3": "Những điều cao cả đã được nói về ngươi, hỡi thành của Đức Chúa Trời. Selah.\n",
+  "4": "Tôi sẽ ghi nhớ Ra-háp và Ba-by-lôn cho những người biết tôi; xem nè, dân Phếc-li, Ty-rơ và Ê-thi-ô-bi đều sinh ra ở đó.\n",
+  "5": "Và người ta sẽ nói về Si-ôn: “Người này và người kia được sinh ra trong đó, và chính Đấng Cao Cả đã đặt nền móng cho thành.”\n",
+  "6": "CHÚA sẽ ghi chép các dân tộc, rằng: “Người này và người kia sinh ra ở đó.” Selah.\n",
+  "7": "Các người hát ca vui vẻ như những dòng suối trong ngươi.\n"
+ },
+ "notes": "Notes  \n- v. 4: “dân Phếc-li” là bản dịch tự do cho “פלשׁת” (Pleshet), tương đương với “dân Phếc-li” trong văn cảnh này.  \n- v. 6: “Người này và người kia sinh ra ở đó” là cách dịch tự nhiên hóa cho “זה ילד-שם”, giữ ý nghĩa nhưng điều chỉnh trật tự câu để phù hợp tiếng Việt.",
+ "raw": "[1] Bài ca của con trai Kô-rết: Đây là bài ca, nền tảng của nó được đặt trên những ngọn núi thánh.\n\n[2] CHÚA yêu dấu các cổng thành Si-ôn hơn hết thảy các lều trại của Gia-cốp.\n\n[3] Những điều cao cả đã được nói về ngươi, hỡi thành của Đức Chúa Trời. Selah.\n\n[4] Tôi sẽ ghi nhớ Ra-háp và Ba-by-lôn cho những người biết tôi; xem nè, dân Phếc-li, Ty-rơ và Ê-thi-ô-bi đều sinh ra ở đó.\n\n[5] Và người ta sẽ nói về Si-ôn: “Người này và người kia được sinh ra trong đó, và chính Đấng Cao Cả đã đặt nền móng cho thành.”\n\n[6] CHÚA sẽ ghi chép các dân tộc, rằng: “Người này và người kia sinh ra ở đó.” Selah.\n\n[7] Các người hát ca vui vẻ như những dòng suối trong ngươi.\n\n---\nNotes  \n- v. 4: “dân Phếc-li” là bản dịch tự do cho “פלשׁת” (Pleshet), tương đương với “dân Phếc-li” trong văn cảnh này.  \n- v. 6: “Người này và người kia sinh ra ở đó” là cách dịch tự nhiên hóa cho “זה ילד-שם”, giữ ý nghĩa nhưng điều chỉnh trật tự câu để phù hợp tiếng Việt.",
+ "engine": "qwen3:32b"
+}

@@ -1,0 +1,19 @@
+{
+ "book": "Psalms",
+ "chapter": 12,
+ "lang": "vi",
+ "verses": {
+  "1": "Cho người giữ binh, theo điệu nhạc thứ tám. Thơ của Đa-vít.\n",
+  "2": "Hỡi CHÚA, xin cứu giúp, vì người công chính đã hết sạch, vì sự trung thực đã biến mất khỏi con người.\n",
+  "3": "Họ nói dối với nhau, mỗi người đều nói lời dối trá từ lòng mình, họ gian dối trong lòng và gian dối khi nói.\n",
+  "4": "CHÚA ơi, xin cất đi mọi lời dối trá, xin diệt lời nói kiêu ngạo.\n",
+  "5": "Những kẻ nói rằng: “Chúng ta sẽ lớn tiếng, chúng ta sẽ nói những điều lớn lao; ai có thể làm chủ chúng ta?”\n",
+  "6": "Từ nỗi khổ của kẻ nghèo và tiếng kêu của những người nghèo túng, nay CHÚA sẽ đứng dậy, Ngài phán: “Ta sẽ đặt mình trong sự cứu rỗi, ta sẽ đến gần họ.”\n",
+  "7": "Lời của CHÚA là lời trong sạch, như bạc đã được luyện trong lò, được tinh luyện bảy lần trên đất.\n",
+  "8": "Hỡi CHÚA, xin Ngài gìn giữ chúng con, xin bảo vệ chúng con khỏi thế hệ này cho đến muôn đời.\n",
+  "9": "Kẻ ác vây quanh, lòng người đã tham lam, lòng người đã trống rỗng như không.\n"
+ },
+ "notes": "Notes\n- v. 1: \"theo điệu nhạc thứ tám\" là dịch từ \"עַל־הַשְּׁמִינִית\", là tên một điệu nhạc trong truyền thống Do Thái.\n- v. 8: \"cho đến muôn đời\" dịch từ \"לְעוֹלָֽם\", có thể hiểu là vĩnh viễn, đời đời.",
+ "raw": "[1] Cho người giữ binh, theo điệu nhạc thứ tám. Thơ của Đa-vít.\n\n[2] Hỡi CHÚA, xin cứu giúp, vì người công chính đã hết sạch, vì sự trung thực đã biến mất khỏi con người.\n\n[3] Họ nói dối với nhau, mỗi người đều nói lời dối trá từ lòng mình, họ gian dối trong lòng và gian dối khi nói.\n\n[4] CHÚA ơi, xin cất đi mọi lời dối trá, xin diệt lời nói kiêu ngạo.\n\n[5] Những kẻ nói rằng: “Chúng ta sẽ lớn tiếng, chúng ta sẽ nói những điều lớn lao; ai có thể làm chủ chúng ta?”\n\n[6] Từ nỗi khổ của kẻ nghèo và tiếng kêu của những người nghèo túng, nay CHÚA sẽ đứng dậy, Ngài phán: “Ta sẽ đặt mình trong sự cứu rỗi, ta sẽ đến gần họ.”\n\n[7] Lời của CHÚA là lời trong sạch, như bạc đã được luyện trong lò, được tinh luyện bảy lần trên đất.\n\n[8] Hỡi CHÚA, xin Ngài gìn giữ chúng con, xin bảo vệ chúng con khỏi thế hệ này cho đến muôn đời.\n\n[9] Kẻ ác vây quanh, lòng người đã tham lam, lòng người đã trống rỗng như không.\n\n---\nNotes\n- v. 1: \"theo điệu nhạc thứ tám\" là dịch từ \"עַל־הַשְּׁמִינִית\", là tên một điệu nhạc trong truyền thống Do Thái.\n- v. 8: \"cho đến muôn đời\" dịch từ \"לְעוֹלָֽם\", có thể hiểu là vĩnh viễn, đời đời.",
+ "engine": "qwen3:32b"
+}

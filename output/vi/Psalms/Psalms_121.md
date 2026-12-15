@@ -1,0 +1,3 @@
+# Psalms 121
+
+¹ Tôi ngước mắt lên trên núi: Sự tiếp trợ tôi đến từ đâu? ² Sự tiếp trợ tôi đến từ Đức Giê-hô-va, Là Đấng đã dựng nên trời và đất. ³ Ngài không để cho chân ngươi xiêu tó; Đấng gìn giữ ngươi không hề buồn ngủ. ⁴ Đấng gìn giữ Y-sơ-ra-ên Không hề nhắp mắt, cũng không buồn ngủ. ⁵ Đức Giê-hô-va là Đấng gìn giữ ngươi; Đức Giê-hô-va là bóng che ở bên hữu ngươi. ⁶ Mặt trời sẽ không giọi ngươi lúc ban ngày, Mặt trăng cũng không hại ngươi trong ban đêm. ⁷ Đức Giê-hô-va sẽ gìn giữ ngươi khỏi mọi tai họa. Ngài sẽ gìn giữ linh hồn ngươi. ⁸ Đức Giê-hô-va sẽ gìn giữ ngươi khi ra khi vào, Từ nay cho đến đời đời.

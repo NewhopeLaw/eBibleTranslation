@@ -1,0 +1,10 @@
+# Ezekiel 19
+
+¹ Ngươi hãy hát một bài ca tang cho các thủ lãnh của Y-sơ-ra-ên. ² Ngươi sẽ nói: “Con của mẹ ngươi là gì? Nó giống như một con sư tử mẹ, nằm giữa các con sư tử, sinh ra nhiều con mèo rừng. ³ Một trong những con mèo rừng của nó đã ra đi, trở thành một con sư tử, học cách săn mồi, nuốt thịt người. ⁴ Các dân tộc nghe tiếng nó, trong lúc chúng gian dối, đã bắt được nó, và mang nó đi trong xiềng xích đến xứ Ê-díp-tô. ⁵ Mẹ ngươi thấy nó bị mất, hy vọng của nó tan vỡ. Nó đã chọn một con mèo rừng khác, đặt nó làm sư tử. ⁶ Con mèo rừng này bước giữa các con sư tử, trở nên một con sư tử, học cách săn mồi, nuốt thịt người. ⁷ Nó đã làm cho các thành trì của nó tan vỡ, khiến đất đai và tất cả những gì trên đó bị tiêu diệt vì tiếng gào thét của nó. ⁸ Các dân tộc từ khắp nơi đã đến vây quanh nó, xung quanh mảnh đất của nó, và bủa vây nó bằng lưới. Trong lúc chúng gian dối, nó bị bắt. ⁹ Chúng đã nhốt nó vào trong lồng, trong xiềng xích, và dẫn nó đến vua Ba-by-lôn, giam nó trong ngục, để tiếng nó không còn vang vọng nữa trên các núi của Y-sơ-ra-ên. ¹⁰ Mẹ ngươi giống như một cây nho, được trồng bên dòng nước, sinh trái và cành lá do nước dồi dào. ¹¹ Nó đã có những cành mạnh mẽ, hướng đến các chi phái lãnh đạo. Nó cao lớn giữa các bụi cây, người ta nhìn thấy vẻ vĩ đại của nó nhờ những cành lá rậm rạp. ¹² Nhưng nó bị chặt hạ vì cơn giận, đổ xuống đất; gió nóng thiêu đốt trái của nó. Cành lá của nó bị đốt cháy, khô héo; cây nho mạnh mẽ của nó bị lửa nuốt trọn. ¹³ Bây giờ, nó được trồng giữa sa mạc, nơi khô cằn và thiếu nước. ¹⁴ Lửa đã bùng lên từ cành của nó, nuốt trọn trái của nó. Nó không còn cành nào mạnh mẽ để làm cây gậy lãnh đạo. Nó trở thành một bài ca tang, và sẽ mãi là một bài ca tang.”
+
+---
+
+Notes  
+- v. 2: “con mèo rừng” là dịch của *kippir* (כְּפִיר), một loài mèo hoang lớn, gần giống sư tử.  
+- v. 10: “cây nho” là hình ảnh biểu tượng cho triều đại hoặc vua của Y-sơ-ra-ên.  
+- v. 14: “bài ca tang” là dịch của *qinah* (קִינָה), thể thơ tang thương thường dùng trong Kinh Thánh để diễn tả sự sụp đổ của một vua hay một triều đại.

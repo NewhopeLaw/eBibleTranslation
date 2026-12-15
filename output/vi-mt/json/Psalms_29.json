@@ -1,0 +1,21 @@
+{
+ "book": "Psalms",
+ "chapter": 29,
+ "lang": "vi",
+ "verses": {
+  "1": "Lời ca tụng của Đa-vít. Hãy dâng cho CHÚA, các con của thần linh, hãy dâng cho CHÚA vinh quang và sức mạnh.\n",
+  "2": "Hãy dâng cho CHÚA vinh quang xứng với tên Ngài, hãy sấp mình thờ lạy CHÚA trong đền thánh tôn nghiêm của Ngài.\n",
+  "3": "Tiếng của CHÚA giáng trên mặt nước, Đấng Toàn Năng rống vang, CHÚA rống vang trên những biển cả mênh mông.\n",
+  "4": "Tiếng của CHÚA đầy uy quyền, tiếng của CHÚA rực rỡ vinh quang.\n",
+  "5": "Tiếng CHÚA khiến những cây thông cao đổ xuống, CHÚA làm sập những cây sồi ở Li-ban.\n",
+  "6": "CHÚA làm chúng rung rinh như con bê ở Li-ban, như một con nai con nhảy nhót.\n",
+  "7": "Tiếng CHÚA nổ tung lửa đốt.\n",
+  "8": "Tiếng CHÚA lay chuyển hoang mạc, CHÚA làm lay chuyển hoang mạc Kha-đết.\n",
+  "9": "Tiếng CHÚA làm náo nhiệt đàn nai, CHÚA phơi bày các khu rừng. Trong cung điện Ngài, ai nấy đều thốt lên vinh quang.\n",
+  "10": "CHÚA ngự trên sóng dữ, CHÚA yên ngự như vua muôn đời.\n",
+  "11": "CHÚA ban sức mạnh cho dân Ngài, CHÚA chúc phước cho dân Ngài bằng sự bình an.\n"
+ },
+ "notes": "Notes\n- v. 1: \"benei elohim\" được dịch là \"các con của thần linh\", một cách hiểu phổ biến trong văn chương cổ xưa, không dịch theo nghĩa đen là \"con cái thần linh\".\n- v. 3: \"el ha-kavod\" được hiểu là \"Đấng Toàn Năng rống vang\" — \"Đấng Toàn Năng\" là dịch nghĩa của \"el ha-kavod\", thay vì giữ nguyên cụm từ tiếng Hebrew.",
+ "raw": "[1] Lời ca tụng của Đa-vít. Hãy dâng cho CHÚA, các con của thần linh, hãy dâng cho CHÚA vinh quang và sức mạnh.\n\n[2] Hãy dâng cho CHÚA vinh quang xứng với tên Ngài, hãy sấp mình thờ lạy CHÚA trong đền thánh tôn nghiêm của Ngài.\n\n[3] Tiếng của CHÚA giáng trên mặt nước, Đấng Toàn Năng rống vang, CHÚA rống vang trên những biển cả mênh mông.\n\n[4] Tiếng của CHÚA đầy uy quyền, tiếng của CHÚA rực rỡ vinh quang.\n\n[5] Tiếng CHÚA khiến những cây thông cao đổ xuống, CHÚA làm sập những cây sồi ở Li-ban.\n\n[6] CHÚA làm chúng rung rinh như con bê ở Li-ban, như một con nai con nhảy nhót.\n\n[7] Tiếng CHÚA nổ tung lửa đốt.\n\n[8] Tiếng CHÚA lay chuyển hoang mạc, CHÚA làm lay chuyển hoang mạc Kha-đết.\n\n[9] Tiếng CHÚA làm náo nhiệt đàn nai, CHÚA phơi bày các khu rừng. Trong cung điện Ngài, ai nấy đều thốt lên vinh quang.\n\n[10] CHÚA ngự trên sóng dữ, CHÚA yên ngự như vua muôn đời.\n\n[11] CHÚA ban sức mạnh cho dân Ngài, CHÚA chúc phước cho dân Ngài bằng sự bình an.\n\n---\nNotes\n- v. 1: \"benei elohim\" được dịch là \"các con của thần linh\", một cách hiểu phổ biến trong văn chương cổ xưa, không dịch theo nghĩa đen là \"con cái thần linh\".\n- v. 3: \"el ha-kavod\" được hiểu là \"Đấng Toàn Năng rống vang\" — \"Đấng Toàn Năng\" là dịch nghĩa của \"el ha-kavod\", thay vì giữ nguyên cụm từ tiếng Hebrew.",
+ "engine": "qwen3:32b"
+}

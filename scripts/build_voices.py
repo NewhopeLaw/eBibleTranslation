@@ -26,8 +26,10 @@ Written to site/voice/ (committed: GitHub Pages publishes site/ as it stands):
                            them (the page puts those back), pause in seconds
     ort/                   onnxruntime-web's wasm build (MIT), pinned to ORT_VERSION
 
-The voices are taught from SuíSiann (Taiwanese, CC BY-NC-SA) and FormoSpeech
-(Hakka, CC BY-NC 4.0) and keep those terms; the page credits both.
+The voices are taught from SuíSiann (Taiwanese, CC BY-SA 4.0 - its site and its
+readers' licence form both say so) and FormoSpeech (Hakka, CC BY-NC 4.0) and
+keep those terms; the page credits both. NonCommercial is the one that binds:
+anything that carries the Hakka voice may be given away and not sold.
 """
 from __future__ import annotations
 
@@ -49,7 +51,7 @@ ORT_VERSION = "1.31.1"
 ORT_FILES = ("ort.wasm.min.js", "ort-wasm-simd-threaded.mjs", "ort-wasm-simd-threaded.wasm")
 VOICES = {
     "nan": {"home": ROOT / "models" / "taiwanese-student", "text": None,
-            "credit": "Taiwanese voice taught from recordings made with SuíSiann (CC BY-NC-SA)"},
+            "credit": "Taiwanese voice taught from recordings made with SuíSiann (CC BY-SA 4.0)"},
     "hak": {"home": ROOT / "models" / "hakka-student", "text": "hakka",
             "credit": "Hakka voice taught from recordings made with FormoSpeech's YourTTS (CC BY-NC 4.0)"},
 }

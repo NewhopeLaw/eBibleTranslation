@@ -1,0 +1,8 @@
+# Psalms 56
+
+¹ Bài ca của trưởng ban. Thơ của Đa-vít, khi những người Phi-li-tin bắt giữ Ngài tại Ga-t. ² Đức Chúa Trời ôi! xin thương xót tôi; vì người ta muốn ăn nuốt tôi; Hằng ngày họ đánh giặc cùng tôi, và hà hiếp tôi. ³ Trọn ngày kẻ thù nghịch tôi muốn ăn nuốt tôi, Vì những kẻ đánh giặc cùng tôi cách kiêu ngạo là nhiều thay. ⁴ Trong ngày sợ hãi, Tôi sẽ để lòng nhờ cậy nơi Chúa. ⁵ Tôi nhờ Đức Chúa Trời, và ngợi khen lời của Ngài; Tôi để lòng tin cậy nơi Đức Chúa Trời, ắt sẽ chẳng sợ gì; Người xác thịt sẽ làm chi tôi? ⁶ Hằng ngày chúng nó trái ý lời tôi, Các tư tưởng chúng nó đều toan hại tôi. ⁷ Chúng nó nhóm nhau lại, rình rập, nom dòm các bước tôi, Bởi vì chúng nó muốn hại mạng sống tôi. ⁸ Chúng nó sẽ nhờ sự gian ác mà được thoát khỏi sao? Hỡi Đức Chúa Trời, xin hãy nổi giận mà đánh đổ các dân. ⁹ Chúa đếm các bước đi qua đi lại của tôi: Xin Chúa để nước mắt tôi trong ve của Chúa, Nước mắt tôi há chẳng được ghi vào sổ Chúa sao? ¹⁰ Ngày nào tôi kêu cầu, các kẻ thù nghịch tôi sẽ thối lại sau; Tôi biết điều đó, vì Đức Chúa Trời binh vực tôi. ¹¹ Tôi nhờ Đức Chúa Trời, và ngợi khen lời của Ngài; Tôi nhờ Đức Giê-hô-va, và ngợi khen lời của Ngài. ¹² Tôi đã để lòng tin cậy nơi Đức Chúa Trời, ắt sẽ chẳng sợ chi; Người đời sẽ làm chi tôi? ¹³ Hỡi Đức Chúa Trời, điều tôi hứa nguyện cùng Chúa vẫn ở trên mình tôi; Tôi sẽ dâng của lễ thù ân cho Chúa. ¹⁴ Vì Chúa đã giải cứu linh hồn tôi khỏi chết: Chúa há chẳng giữ chân tôi khỏi vấp ngã, Hầu cho tôi đi trước mặt Đức Chúa Trời trong sự sáng của sự sống?
+
+---
+
+Notes
+- vv. 1: not in the Vietnamese Bible of 1923/1934 (Kinh Thánh); this project's translation

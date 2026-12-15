@@ -25,6 +25,8 @@ logs/webview/
 # the dashboard's watch over the jobs: which to keep running, and their charts
 logs/jobs_wanted.json
 logs/jobs_history.json
+# the chapter a translation job is writing, for the dashboard; rewritten every batch
+logs/live/
 sources/STEPBible-Data/
 sources/openbible/
 sources/macula/

@@ -1,0 +1,1043 @@
+{"ref": "Genesis 1:1", "kind": "meaning", "severity": "high", "note": "'earth and earth': heavens missing; 'creating' rendered as 'made' on 'a day'", "fix": "လၢယွၤတ့လီၤမူခိၣ်ဒီးဟီၣ်ခိၣ်အခါန့ၣ်,"}
+{"ref": "Genesis 1:2", "kind": "meaning", "severity": "high", "note": "darkness rendered as 'flesh' put in the water; 'wind from God' as God's blood/seed; 'face of the deep' lost"}
+{"ref": "Genesis 1:3", "kind": "name", "severity": "high", "note": "Aaron speaks instead of God; 'light' rendered with wrong word", "fix": "ဒီးယွၤစံးဝဲဒၣ်, တၢ်ကပီၤမ်အကဲထီၣ်တက့ၢ်, ဒီးတၢ်ကပီၤကဲထီၣ်ဝဲလီၤ."}
+{"ref": "Genesis 1:4", "kind": "name", "severity": "high", "note": "Jacob inserted as speaker and as the one who separates light from darkness"}
+{"ref": "Genesis 1:5", "kind": "meaning", "severity": "high", "note": "darkness is called 'Day' as well (both named day); light word wrong; 'first day' garbled"}
+{"ref": "Genesis 1:6", "kind": "name", "severity": "high", "note": "Aaron speaks; vault missing; 'let water be in water' repeated three times (loop)"}
+{"ref": "Genesis 1:7", "kind": "name", "severity": "high", "note": "garbled name (Sir Sir Da-) inserted as speaker; 'vault' rendered as 'four'; above/beneath distinction lost"}
+{"ref": "Genesis 1:8", "kind": "missing", "severity": "medium", "note": "'God called the vault Heaven' missing; morning as 'fire'; 'second day' as 'two persons'"}
+{"ref": "Genesis 1:9", "kind": "name", "severity": "high", "note": "Aaron speaks; waters gather 'in a house' instead of one place; 'beneath the heavens' rendered as 'on the earth'"}
+{"ref": "Genesis 1:10", "kind": "meaning", "severity": "medium", "note": "dry ground rendered as 'hot/picture thing'; 'God saw it was good' weakened"}
+{"ref": "Genesis 1:11", "kind": "loop", "severity": "medium", "note": "vegetation as 'blood'; 'blood making hot pictures' phrase repeated three times; plants/trees/fruit lost"}
+{"ref": "Genesis 1:12", "kind": "meaning", "severity": "medium", "note": "'kinds' rendered as 'road/way'; plants and trees with fruit not rendered"}
+{"ref": "Genesis 1:13", "kind": "meaning", "severity": "low", "note": "'third day' written as 'three years'"}
+{"ref": "Genesis 1:14", "kind": "loop", "severity": "medium", "note": "lights placed in vault of 'earth'; seasons/days/years become 'day, day, day'"}
+{"ref": "Genesis 1:16", "kind": "name", "severity": "high", "note": "Saul inserted as speaker; greater and lesser light both rule 'the day' (night lost)"}
+{"ref": "Genesis 1:17", "kind": "meaning", "severity": "medium", "note": "placed in the vault of 'earth' rather than Heaven"}
+{"ref": "Genesis 1:18", "kind": "loop", "severity": "medium", "note": "'day and day' instead of day and night; 'separate' rendered as 'set up'"}
+{"ref": "Genesis 1:19", "kind": "meaning", "severity": "low", "note": "'fourth day' written as 'fourth year'"}
+{"ref": "Genesis 1:20", "kind": "meaning", "severity": "high", "note": "birds rendered as 'fire'; swarming creatures lost"}
+{"ref": "Genesis 1:21", "kind": "name", "severity": "high", "note": "Jacob inserted twice as speaker; birds rendered as 'snakes/ones' muddled"}
+{"ref": "Genesis 1:22", "kind": "name", "severity": "high", "note": "garbled name inserted as speaker in place of God's blessing; 'be fruitful' garbled"}
+{"ref": "Genesis 1:23", "kind": "loop", "severity": "medium", "note": "'fifth day' lost; 'this morning' phrase repeated"}
+{"ref": "Genesis 1:25", "kind": "name", "severity": "high", "note": "Shimshai-like name inserted twice as speaker"}
+{"ref": "Genesis 1:26", "kind": "meaning", "severity": "medium", "note": "birds/cattle muddled; dominion over creeping things rendered as 'make all things rest'"}
+{"ref": "Genesis 1:27", "kind": "meaning", "severity": "high", "note": "'male and female' rendered as 'son and son'; 'image of God' blurred", "fix": "ဒီးယွၤတ့လီၤပှၤကညီဒ်အဂီၤဒၣ်ဝဲအသိးလီၤ. တ့လီၤဝဲလၢယွၤအဂီၤလီၤ, ပိာ်မုၣ်ဒီးပိာ်ခွါန့ၣ်တ့လီၤဝဲလီၤ."}
+{"ref": "Genesis 1:28", "kind": "meaning", "severity": "medium", "note": "'blessed' rendered as 'gave away'; birds as 'fire'; moving things 'in heaven'"}
+{"ref": "Genesis 1:29", "kind": "meaning", "severity": "medium", "note": "plants/trees bearing seed garbled into 'new things that make...'; 'on the surface of all the Earth' lost"}
+{"ref": "Genesis 1:30", "kind": "loop", "severity": "medium", "note": "'living things on earth' repeated; green plants not named"}
+{"ref": "Genesis 1:31", "kind": "missing", "severity": "medium", "note": "'God saw everything He had made... very good' missing"}
+{"done": "Genesis 1", "verses": 31, "flagged": 29}
+{"ref": "Genesis 2:1", "kind": "meaning", "severity": "high", "note": "'the heavens' rendered as 'God'; 'host' as 'its land's people'"}
+{"ref": "Genesis 2:2", "kind": "meaning", "severity": "low", "note": "'seventh day' as 'seventh year'; 'completed' as 'commanded'"}
+{"ref": "Genesis 2:3", "kind": "name", "severity": "high", "note": "Jacob inserted as speaker; 'blessed' rendered with the light word; 'rested' lost"}
+{"ref": "Genesis 2:4", "kind": "meaning", "severity": "medium", "note": "'made earth and heavens' rendered 'earth and earth'"}
+{"ref": "Genesis 2:5", "kind": "meaning", "severity": "medium", "note": "shrub/plant of the field rendered 'land's head'; 'no human to till the soil' loses the negation"}
+{"ref": "Genesis 2:6", "kind": "meaning", "severity": "high", "note": "mist rendered as 'fire' coming down"}
+{"ref": "Genesis 2:7", "kind": "name", "severity": "high", "note": "Jacob speaks and Jacob becomes the living being; dust as 'vault'; nostrils lost"}
+{"ref": "Genesis 2:8", "kind": "name", "severity": "high", "note": "Adam-like name inserted as speaker; 'planted a garden' garbled; Eden spelled differently from Mason"}
+{"ref": "Genesis 2:9", "kind": "name", "severity": "high", "note": "Jacob inserted; tree of life 'in the blood'; 'knowledge' rendered with the light word; trees not named"}
+{"ref": "Genesis 2:10", "kind": "meaning", "severity": "high", "note": "river rendered as 'fire'; garden as garbled word"}
+{"ref": "Genesis 2:11", "kind": "name", "severity": "medium", "note": "Pishon spelled unlike Mason; 'flows around' garbled; gold 'is put down'"}
+{"ref": "Genesis 2:12", "kind": "meaning", "severity": "medium", "note": "gold 'is on it' instead of good; bdellium and onyx rendered as 'stars'"}
+{"ref": "Genesis 2:13", "kind": "meaning", "severity": "high", "note": "second river rendered as 'two fires'; Gihon and Cush misspelled against Mason"}
+{"ref": "Genesis 2:14", "kind": "name", "severity": "medium", "note": "third river called 'fourth'; Tigris rendered as 'iron-head water'; Assyria misspelled (names table)"}
+{"ref": "Genesis 2:16", "kind": "loop", "severity": "high", "note": "Jacob inserted; 'you must command a person' repeated three times; permission to eat freely from every tree lost"}
+{"ref": "Genesis 2:17", "kind": "meaning", "severity": "high", "note": "'good and evil' rendered 'good and good'; 'eat' as 'drink'"}
+{"ref": "Genesis 2:18", "kind": "name", "severity": "high", "note": "Jacob inserted as speaker; 'helper' garbled"}
+{"ref": "Genesis 2:19", "kind": "name", "severity": "high", "note": "Jacob inserted; animals/birds rendered as 'blood'; naming of creatures garbled"}
+{"ref": "Genesis 2:20", "kind": "meaning", "severity": "medium", "note": "'gave names' as 'gave them heads'; 'no helper found' garbled with repetition"}
+{"ref": "Genesis 2:21", "kind": "meaning", "severity": "medium", "note": "deep sleep rendered as 'sickness' repeated; rib as 'head'; 'closed up the flesh' garbled"}
+{"ref": "Genesis 2:22", "kind": "name", "severity": "high", "note": "garbled name inserted as speaker; rib lost; 'woman' as 'person child'"}
+{"ref": "Genesis 2:23", "kind": "meaning", "severity": "high", "note": "'Woman' rendered as 'son/boy'; bone as 'head', flesh as other word"}
+{"ref": "Genesis 2:24", "kind": "meaning", "severity": "medium", "note": "'father and mother' rendered 'father and father'; 'cleave to his wife' as 'gather his wife'; one flesh as 'one blood'"}
+{"ref": "Genesis 2:25", "kind": "meaning", "severity": "medium", "note": "'naked' rendered 'were glad'; 'not ashamed' turned into second person 'you'"}
+{"done": "Genesis 2", "verses": 25, "flagged": 24}
+{"ref": "Genesis 3:1", "kind": "meaning", "severity": "high", "note": "serpent rendered with 'fire'; 'more shrewd' as 'did much wrong'; addressee (the woman) lost"}
+{"ref": "Genesis 3:2", "kind": "name", "severity": "high", "note": "Aram (Syria) inserted: 'eat from Aram's new road' for fruit of the garden trees"}
+{"ref": "Genesis 3:3", "kind": "meaning", "severity": "high", "note": "negation lost: 'you must eat it and must touch it'; tree rendered as 'water'"}
+{"ref": "Genesis 3:4", "kind": "meaning", "severity": "low", "note": "speaker 'the serpent' rendered as unclear word; woman lost"}
+{"ref": "Genesis 3:5", "kind": "meaning", "severity": "high", "note": "negation flipped: 'you will not know good and evil'; 'eat' as 'do', 'eyes opened' as 'hearts come up'"}
+{"ref": "Genesis 3:6", "kind": "name", "severity": "high", "note": "woman given a garbled male-titled name; tree as 'road'; gives fruit to her 'father' not husband; 'ate' as 'drank'"}
+{"ref": "Genesis 3:7", "kind": "meaning", "severity": "medium", "note": "eyes opened/naked garbled; fig leaves and coverings lost"}
+{"ref": "Genesis 3:8", "kind": "meaning", "severity": "high", "note": "garbled: someone 'defeats God God' gathering; Adam's wife 'brings him' instead of hiding; day breeze as evening"}
+{"ref": "Genesis 3:9", "kind": "meaning", "severity": "low", "note": "'called to the man' rendered 'brought the man'"}
+{"ref": "Genesis 3:10", "kind": "meaning", "severity": "medium", "note": "'sound of You' as 'your death'; garden as 'blood'; 'afraid' as 'troubled'"}
+{"ref": "Genesis 3:11", "kind": "meaning", "severity": "medium", "note": "tree rendered as 'water'; command clause garbled"}
+{"ref": "Genesis 3:12", "kind": "meaning", "severity": "medium", "note": "tree rendered as 'water'; 'I ate' as future 'I will eat'"}
+{"ref": "Genesis 3:13", "kind": "name", "severity": "high", "note": "Jacob inserted twice as speaker; the woman's reply attributed to Jacob"}
+{"ref": "Genesis 3:14", "kind": "name", "severity": "high", "note": "Jacob inserted as speaker; 'cursed among livestock and wild animals' lost; dust as 'blood'"}
+{"ref": "Genesis 3:15", "kind": "meaning", "severity": "medium", "note": "woman rendered 'father'; offspring garbled; heel as 'hand'"}
+{"ref": "Genesis 3:16", "kind": "meaning", "severity": "high", "note": "woman addressed as 'father'; desire for 'your wife' instead of husband; childbirth pain garbled"}
+{"ref": "Genesis 3:17", "kind": "meaning", "severity": "medium", "note": "Adam spelled unlike Mason; 'ate from the tree' lost; 'cursed is the ground' blurred"}
+{"ref": "Genesis 3:18", "kind": "meaning", "severity": "high", "note": "thorns and thistles rendered as 'garden'; 'eat the herb' as 'be like sea flesh'"}
+{"ref": "Genesis 3:19", "kind": "loop", "severity": "medium", "note": "'return to the ground' repeated; 'from it you were taken' lost; dust rendered as 'blood'"}
+{"ref": "Genesis 3:20", "kind": "name", "severity": "high", "note": "Aaron speaks; Eve given male title and wrong spelling (Mason: woman's title); 'mother of all living' lost"}
+{"ref": "Genesis 3:21", "kind": "name", "severity": "high", "note": "Aaron inserted as speaker and as recipient of garments; skins lost"}
+{"ref": "Genesis 3:22", "kind": "meaning", "severity": "high", "note": "negation flipped: 'you do not know good and evil'"}
+{"ref": "Genesis 3:23", "kind": "name", "severity": "high", "note": "Adam-like name inserted as speaker; Eden misspelled; 'till the ground' as 'beat the land'"}
+{"ref": "Genesis 3:24", "kind": "meaning", "severity": "medium", "note": "cherubim spelled unlike Mason; east of Eden as 'blood Eden's head'; flaming sword garbled"}
+{"done": "Genesis 3", "verses": 24, "flagged": 24}
+{"ref": "Genesis 4:1", "kind": "name", "severity": "medium", "note": "Eve given male title; Cain spelled unlike Mason throughout ch.4; 'gotten a man' as 'I put myself'"}
+{"ref": "Genesis 4:2", "kind": "name", "severity": "medium", "note": "Abel spelled unlike Mason; 'his brother' as 'his father'; shepherd of flocks garbled"}
+{"ref": "Genesis 4:3", "kind": "meaning", "severity": "medium", "note": "offering rendered with the light word; fruit of the ground as 'on the earth'"}
+{"ref": "Genesis 4:4", "kind": "meaning", "severity": "medium", "note": "Abel's name varies within verse; firstborn/fat garbled; 'looked with favor' as 'knew'"}
+{"ref": "Genesis 4:5", "kind": "missing", "severity": "low", "note": "'his face fell' lost"}
+{"ref": "Genesis 4:7", "kind": "meaning", "severity": "high", "note": "'If you do well' rendered 'if you do wrong'; door as 'cloth'"}
+{"ref": "Genesis 4:8", "kind": "name", "severity": "high", "note": "Israel replaces Abel as the brother killed"}
+{"ref": "Genesis 4:9", "kind": "name", "severity": "high", "note": "Cain asks instead of the LORD; 'I do not know' loses negation; brother as 'son'"}
+{"ref": "Genesis 4:11", "kind": "meaning", "severity": "medium", "note": "'cursed' lost ('you must carry yourself'); mouth as 'birds'"}
+{"ref": "Genesis 4:12", "kind": "meaning", "severity": "medium", "note": "'restless wanderer' rendered 'pregnant person'; 'no longer yield strength' blurred"}
+{"ref": "Genesis 4:13", "kind": "meaning", "severity": "medium", "note": "punishment rendered with the light word"}
+{"ref": "Genesis 4:14", "kind": "meaning", "severity": "medium", "note": "'driven me away' as 'killed me'; 'hidden from your face' as 'I will hide you'; wanderer as 'resting'"}
+{"ref": "Genesis 4:15", "kind": "meaning", "severity": "medium", "note": "sevenfold as 'seventy'; Cain spelled a third way; mark as light word"}
+{"ref": "Genesis 4:16", "kind": "name", "severity": "low", "note": "Nod and Eden spelled unlike Mason; 'east of' as 'head of'"}
+{"ref": "Genesis 4:17", "kind": "meaning", "severity": "medium", "note": "Cain (not wife) rests and gives birth; city naming garbled with extra name"}
+{"ref": "Genesis 4:18", "kind": "name", "severity": "medium", "note": "Enoch spelled differently from 4:17 and Mason; Methushael misspelled"}
+{"ref": "Genesis 4:19", "kind": "name", "severity": "high", "note": "wives given male title; 'Zillah's kind is Zillah' (X is X)"}
+{"ref": "Genesis 4:20", "kind": "meaning", "severity": "medium", "note": "tents and livestock lost; Adah given male title"}
+{"ref": "Genesis 4:21", "kind": "meaning", "severity": "medium", "note": "Jubal 'is his father'; lyre and flute rendered as 'iron people'"}
+{"ref": "Genesis 4:22", "kind": "meaning", "severity": "high", "note": "Naamah made Tubal-Cain's wife, not sister; bronze as 'gold'"}
+{"ref": "Genesis 4:23", "kind": "meaning", "severity": "medium", "note": "'hear my voice' as 'my death'; wounding/striking garbled ('killed for killing')"}
+{"ref": "Genesis 4:24", "kind": "meaning", "severity": "medium", "note": "'avenged' rendered 'sins'"}
+{"ref": "Genesis 4:25", "kind": "name", "severity": "high", "note": "Seth's naming missing; Adam spelled unlike Mason"}
+{"ref": "Genesis 4:26", "kind": "name", "severity": "medium", "note": "Seth spelled unlike Mason; Enosh given Enoch's name; 'call upon the name' as 'spoke the voice'"}
+{"done": "Genesis 4", "verses": 26, "flagged": 24}
+{"ref": "Genesis 5:1", "kind": "name", "severity": "high", "note": "Adam rendered as Aaron (twice)"}
+{"ref": "Genesis 5:2", "kind": "meaning", "severity": "high", "note": "'male and female' as 'son and son'; Adam given a garbled name"}
+{"ref": "Genesis 5:3", "kind": "meaning", "severity": "medium", "note": "fathered a 'daughter' instead of son; likeness/image repeated garbled; Adam and Seth spelled unlike Mason"}
+{"ref": "Genesis 5:4", "kind": "meaning", "severity": "medium", "note": "800 years lost; 'sons and daughters' as 'sons and sons'"}
+{"ref": "Genesis 5:5", "kind": "name", "severity": "high", "note": "Adam as Aaron; 930 years garbled to about 90"}
+{"ref": "Genesis 5:6", "kind": "meaning", "severity": "medium", "note": "105 years given as 14; Enosh given Enoch's spelling"}
+{"ref": "Genesis 5:7", "kind": "meaning", "severity": "medium", "note": "807 years given as 407; Enosh spelled a different way"}
+{"ref": "Genesis 5:10", "kind": "meaning", "severity": "medium", "note": "815 years garbled"}
+{"ref": "Genesis 5:11", "kind": "meaning", "severity": "low", "note": "905 years given as 904"}
+{"ref": "Genesis 5:13", "kind": "meaning", "severity": "medium", "note": "840 years garbled ('forty forty'); Mahalalel spelled two ways"}
+{"ref": "Genesis 5:15", "kind": "name", "severity": "high", "note": "Jared spelled like Jerusalem; 65 years garbled"}
+{"ref": "Genesis 5:16", "kind": "meaning", "severity": "medium", "note": "830 years garbled; Jared spelled inconsistently"}
+{"ref": "Genesis 5:17", "kind": "meaning", "severity": "medium", "note": "895 years garbled"}
+{"ref": "Genesis 5:18", "kind": "meaning", "severity": "medium", "note": "162 years garbled; Jared as Jerusalem; Enoch spelled unlike Mason"}
+{"ref": "Genesis 5:19", "kind": "meaning", "severity": "medium", "note": "800 given as 400; 'sons and sons'"}
+{"ref": "Genesis 5:20", "kind": "meaning", "severity": "medium", "note": "962 years garbled"}
+{"ref": "Genesis 5:21", "kind": "meaning", "severity": "medium", "note": "65 years garbled; Enoch and Methuselah spelled unlike Mason"}
+{"ref": "Genesis 5:22", "kind": "meaning", "severity": "medium", "note": "300 years lost (garbled 'year and day')"}
+{"ref": "Genesis 5:23", "kind": "meaning", "severity": "medium", "note": "365 years garbled"}
+{"ref": "Genesis 5:25", "kind": "meaning", "severity": "medium", "note": "187 years garbled"}
+{"ref": "Genesis 5:26", "kind": "meaning", "severity": "medium", "note": "782 years garbled; 'sons and sons'"}
+{"ref": "Genesis 5:27", "kind": "meaning", "severity": "medium", "note": "969 years garbled"}
+{"ref": "Genesis 5:28", "kind": "name", "severity": "high", "note": "Lamech's son named Jacob; 182 years garbled"}
+{"ref": "Genesis 5:29", "kind": "name", "severity": "high", "note": "Noah's naming missing; 'the ground the LORD cursed' as 'that the LORD killed'"}
+{"ref": "Genesis 5:30", "kind": "meaning", "severity": "medium", "note": "595 years garbled; 'sons and sons'"}
+{"ref": "Genesis 5:31", "kind": "meaning", "severity": "low", "note": "777 written oddly ('seven seven-ty seven')"}
+{"ref": "Genesis 5:32", "kind": "name", "severity": "medium", "note": "500 given as 400; Shem and Japheth spelled unlike Mason"}
+{"done": "Genesis 5", "verses": 32, "flagged": 27}
+{"ref": "Genesis 6:1", "kind": "meaning", "severity": "medium", "note": "'daughters were born' rendered 'sons gathered'"}
+{"ref": "Genesis 6:2", "kind": "loop", "severity": "high", "note": "'daughters of the human' as 'sons'; 'took wives from all' repeated three times"}
+{"ref": "Genesis 6:3", "kind": "name", "severity": "high", "note": "Jacob speaks instead of the LORD; 120 years garbled"}
+{"ref": "Genesis 6:4", "kind": "name", "severity": "high", "note": "Aaron inserted at end; Nephilim garbled; daughters as 'sons'"}
+{"ref": "Genesis 6:5", "kind": "name", "severity": "high", "note": "Jacob inserted as speaker; 'thoughts of their minds' lost"}
+{"ref": "Genesis 6:6", "kind": "name", "severity": "high", "note": "garbled name inserted as speaker; 'regretted' as 'was troubled'"}
+{"ref": "Genesis 6:7", "kind": "meaning", "severity": "medium", "note": "birds of the sky as 'sheep/goats in the bird'; beasts as odd word"}
+{"ref": "Genesis 6:8", "kind": "meaning", "severity": "medium", "note": "'found favor in the eyes of the LORD' as 'Noah waited on the LORD's face'"}
+{"ref": "Genesis 6:9", "kind": "meaning", "severity": "low", "note": "'blameless in his generations' as 'not wrong this year'; 'walked with' as 'gathered with'"}
+{"ref": "Genesis 6:10", "kind": "name", "severity": "low", "note": "'three sons' count lost; Shem and Japheth spelled unlike Mason"}
+{"ref": "Genesis 6:11", "kind": "meaning", "severity": "medium", "note": "'filled with violence' lost; corrupt rendered 'collapsed'"}
+{"ref": "Genesis 6:12", "kind": "name", "severity": "high", "note": "Saul inserted as speaker; 'all flesh corrupted its way' as 'earth's road ...'"}
+{"ref": "Genesis 6:13", "kind": "meaning", "severity": "high", "note": "Noah speaks instead of God speaking to Noah; violence lost"}
+{"ref": "Genesis 6:14", "kind": "meaning", "severity": "high", "note": "ark rendered as 'iron head'; gopher wood and pitch garbled; rooms as 'houses'"}
+{"ref": "Genesis 6:15", "kind": "meaning", "severity": "medium", "note": "width 50 given as 40, height 30 as 40; 'long' as 'cubit'"}
+{"ref": "Genesis 6:16", "kind": "name", "severity": "high", "note": "Saul inserted as speaker; window as 'iron head'; door 'in its hand'; decks garbled"}
+{"ref": "Genesis 6:17", "kind": "meaning", "severity": "low", "note": "flood as plain 'water'; 'from beneath the heavens' lost"}
+{"ref": "Genesis 6:19", "kind": "meaning", "severity": "low", "note": "living things as 'living people'; male and female rendered oddly"}
+{"ref": "Genesis 6:21", "kind": "name", "severity": "high", "note": "Saul addressed instead of Noah; food clause garbled"}
+{"done": "Genesis 6", "verses": 22, "flagged": 19}
+{"ref": "Genesis 7:1", "kind": "meaning", "severity": "high", "note": "Noah speaks to Noah instead of the LORD; ark as 'iron head'; 'I have seen' as 'I will know'"}
+{"ref": "Genesis 7:2", "kind": "name", "severity": "high", "note": "'beast' rendered as an Israel-like name; clean as 'empty'; seven pairs as seven"}
+{"ref": "Genesis 7:4", "kind": "meaning", "severity": "low", "note": "'seven days' as 'seven years'; forty nights misspelled"}
+{"ref": "Genesis 7:6", "kind": "meaning", "severity": "medium", "note": "six hundred years garbled"}
+{"ref": "Genesis 7:7", "kind": "name", "severity": "high", "note": "Noah's sons replaced by a name ('Sir Ama'); 'water ship' repeated"}
+{"ref": "Genesis 7:8", "kind": "meaning", "severity": "medium", "note": "clean/unclean beasts as 'troubled people/clean people'; birds as 'fire'"}
+{"ref": "Genesis 7:10", "kind": "meaning", "severity": "low", "note": "'seventh day' as 'seventh year'"}
+{"ref": "Genesis 7:11", "kind": "meaning", "severity": "medium", "note": "600th year as 400; floodgates of heaven as 'earth's mountains broke'"}
+{"ref": "Genesis 7:12", "kind": "meaning", "severity": "high", "note": "rain rendered as 'fire'"}
+{"ref": "Genesis 7:13", "kind": "meaning", "severity": "medium", "note": "'three wives of his sons' as 'Noah's three wives'"}
+{"ref": "Genesis 7:14", "kind": "loop", "severity": "high", "note": "runaway repetition of 'creeping things on the earth', truncated; birds lost"}
+{"ref": "Genesis 7:15", "kind": "meaning", "severity": "low", "note": "ark rendered as 'iron head'"}
+{"ref": "Genesis 7:16", "kind": "meaning", "severity": "low", "note": "'every kind of flesh' lost; extra 'stayed on the earth'"}
+{"ref": "Genesis 7:17", "kind": "meaning", "severity": "medium", "note": "waters 'rested' instead of increased; ark as 'iron head'"}
+{"ref": "Genesis 7:18", "kind": "meaning", "severity": "medium", "note": "ark rendered 'mountain'; increase greatly lost"}
+{"ref": "Genesis 7:19", "kind": "meaning", "severity": "medium", "note": "mountains 'gathered' instead of covered"}
+{"ref": "Genesis 7:20", "kind": "meaning", "severity": "medium", "note": "fifteen cubits given as nineteen"}
+{"ref": "Genesis 7:21", "kind": "meaning", "severity": "medium", "note": "birds as 'fire', beasts as 'sheep/goats'"}
+{"ref": "Genesis 7:23", "kind": "meaning", "severity": "high", "note": "Noah does the wiping out instead of God; Noah misspelled in second half"}
+{"ref": "Genesis 7:24", "kind": "meaning", "severity": "medium", "note": "150 days given as 140"}
+{"done": "Genesis 7", "verses": 24, "flagged": 20}
+{"ref": "Genesis 8:1", "kind": "meaning", "severity": "high", "note": "Noah speaks and makes the waters return; 'God remembered Noah' and the wind lost"}
+{"ref": "Genesis 8:2", "kind": "meaning", "severity": "medium", "note": "floodgates of heaven as 'earth's mountains'; rain as 'fire'"}
+{"ref": "Genesis 8:3", "kind": "meaning", "severity": "medium", "note": "150 days given as 190"}
+{"ref": "Genesis 8:4", "kind": "name", "severity": "medium", "note": "ark as 'iron head'; Ararat spelled unlike Mason"}
+{"ref": "Genesis 8:5", "kind": "meaning", "severity": "medium", "note": "month dates garbled; mountain tops 'returned' instead of became visible"}
+{"ref": "Genesis 8:6", "kind": "meaning", "severity": "medium", "note": "'opened the window' lost; ark as 'iron head'"}
+{"ref": "Genesis 8:7", "kind": "meaning", "severity": "medium", "note": "raven garbled; 'sent out' as 'brought'"}
+{"ref": "Genesis 8:8", "kind": "meaning", "severity": "medium", "note": "dove garbled; 'sent out' as 'brought'"}
+{"ref": "Genesis 8:9", "kind": "missing", "severity": "medium", "note": "'dove found no resting place' lost; ark as 'mountain'; dove not named"}
+{"ref": "Genesis 8:10", "kind": "meaning", "severity": "medium", "note": "dove as 'snakes'; 'seven days' as 'years'; 'from the ark' as 'in the field'"}
+{"ref": "Genesis 8:11", "kind": "meaning", "severity": "high", "note": "dove rendered 'mountain'; olive leaf as 'mountain'"}
+{"ref": "Genesis 8:12", "kind": "meaning", "severity": "high", "note": "dove rendered 'son'; 'waited' as 'looked'"}
+{"ref": "Genesis 8:13", "kind": "loop", "severity": "medium", "note": "601st year garbled; date phrase loops"}
+{"ref": "Genesis 8:15", "kind": "meaning", "severity": "high", "note": "Noah speaks to Noah instead of God"}
+{"ref": "Genesis 8:16", "kind": "meaning", "severity": "medium", "note": "'your wife, your sons' as 'my wife, my sons'; ark as 'iron head'"}
+{"ref": "Genesis 8:17", "kind": "meaning", "severity": "medium", "note": "birds as 'blood'; 'multiply and fill the earth' lost to repetition"}
+{"ref": "Genesis 8:18", "kind": "name", "severity": "low", "note": "extra garbled Noah-like name added"}
+{"ref": "Genesis 8:19", "kind": "loop", "severity": "medium", "note": "'on the earth' repeated; birds/creeping things lost"}
+{"ref": "Genesis 8:20", "kind": "loop", "severity": "medium", "note": "burnt-offering clause repeated three times; clean cattle and birds lost"}
+{"ref": "Genesis 8:21", "kind": "meaning", "severity": "medium", "note": "'evil from youth' as 'empty today'; pleasing aroma garbled; 'never again strike' blurred"}
+{"ref": "Genesis 8:22", "kind": "loop", "severity": "medium", "note": "seasons list becomes 'evening, fire, evening, evening, day, day'"}
+{"done": "Genesis 8", "verses": 22, "flagged": 21}
+{"ref": "Genesis 9:1", "kind": "missing", "severity": "medium", "note": "'God blessed' lost (Noah's sons as 'Sir Ama'); 'be fertile, multiply, fill' garbled"}
+{"ref": "Genesis 9:2", "kind": "name", "severity": "high", "note": "fish of the sea rendered as 'flesh of Israel'; birds as other word"}
+{"ref": "Genesis 9:3", "kind": "meaning", "severity": "medium", "note": "green plants rendered as 'blood'"}
+{"ref": "Genesis 9:4", "kind": "meaning", "severity": "high", "note": "negation lost: 'you must eat flesh with its life'"}
+{"ref": "Genesis 9:5", "kind": "meaning", "severity": "medium", "note": "'demand an accounting' as 'bring'; beast as 'earth'; brother as 'father'"}
+{"ref": "Genesis 9:7", "kind": "meaning", "severity": "medium", "note": "'be fertile, multiply' as 'gather, gather'; 'dominate it' lost"}
+{"ref": "Genesis 9:8", "kind": "name", "severity": "high", "note": "Noah's sons replaced by a Noah-like name and Israel"}
+{"ref": "Genesis 9:9", "kind": "meaning", "severity": "medium", "note": "descendants rendered as 'your goats/sheep'"}
+{"ref": "Genesis 9:10", "kind": "meaning", "severity": "low", "note": "domestic animals as 'in the house'; ark as 'iron head'"}
+{"ref": "Genesis 9:11", "kind": "meaning", "severity": "medium", "note": "covenant given with the light word; 'no flood to destroy the earth' muddled into purpose clause"}
+{"ref": "Genesis 9:12", "kind": "meaning", "severity": "medium", "note": "'sign' lost; 'all generations' as 'today, today'"}
+{"ref": "Genesis 9:13", "kind": "meaning", "severity": "high", "note": "bow in the clouds rendered 'my mountain in the water'"}
+{"ref": "Genesis 9:14", "kind": "meaning", "severity": "high", "note": "clouds and bow both rendered 'ship'"}
+{"ref": "Genesis 9:15", "kind": "meaning", "severity": "low", "note": "'remember' as 'know'"}
+{"ref": "Genesis 9:16", "kind": "meaning", "severity": "high", "note": "bow as 'mountain', clouds as 'fire'; eternal covenant 'fire of God'"}
+{"ref": "Genesis 9:17", "kind": "meaning", "severity": "high", "note": "Noah speaks to Noah instead of God"}
+{"ref": "Genesis 9:18", "kind": "name", "severity": "medium", "note": "'sons of Noah who went out from the ark' garbled; Shem, Japheth, Canaan spelled unlike Mason/names table"}
+{"ref": "Genesis 9:19", "kind": "name", "severity": "high", "note": "three sons given wrong names and called 'fathers of Naya'; 'dispersed' as 'rested'"}
+{"ref": "Genesis 9:20", "kind": "meaning", "severity": "medium", "note": "'man of the soil' as 'resting person'; vineyard as 'wine'"}
+{"ref": "Genesis 9:21", "kind": "meaning", "severity": "medium", "note": "drunk and uncovered lost ('drank and rested')"}
+{"ref": "Genesis 9:22", "kind": "meaning", "severity": "medium", "note": "nakedness lost; brothers as 'fathers'; outside lost"}
+{"ref": "Genesis 9:23", "kind": "meaning", "severity": "medium", "note": "shoulders as 'hands'; walking backward garbled; 'you did not see'"}
+{"ref": "Genesis 9:24", "kind": "meaning", "severity": "medium", "note": "'youngest son' rendered 'eldest son'"}
+{"ref": "Genesis 9:25", "kind": "meaning", "severity": "high", "note": "'Cursed be Canaan' as 'let Canaan be killed'; 'slave of slaves' loops three times"}
+{"ref": "Genesis 9:26", "kind": "meaning", "severity": "medium", "note": "'blessed' with the light word; slave as 'trouble'; Shem spelled unlike Mason"}
+{"ref": "Genesis 9:27", "kind": "meaning", "severity": "medium", "note": "'enlarge' as 'make empty'; tents as 'road'; slave as 'empty'"}
+{"ref": "Genesis 9:28", "kind": "meaning", "severity": "medium", "note": "350 years given as about 390"}
+{"ref": "Genesis 9:29", "kind": "meaning", "severity": "medium", "note": "950 years given as 990"}
+{"done": "Genesis 9", "verses": 29, "flagged": 28}
+{"ref": "Genesis 10:1", "kind": "meaning", "severity": "medium", "note": "'they had sons after the flood' rendered 'Japheth had daughters on the sixth day'"}
+{"ref": "Genesis 10:2", "kind": "name", "severity": "medium", "note": "Gomer, Magog, Madai, Meshech, Tiras spelled unlike Mason; 'sons of' garbled to 'Sir Sir'"}
+{"ref": "Genesis 10:5", "kind": "name", "severity": "high", "note": "Aaron and another name inserted in place of families and nations"}
+{"ref": "Genesis 10:6", "kind": "name", "severity": "high", "note": "Egypt rendered as Israel; Cush misspelled"}
+{"ref": "Genesis 10:9", "kind": "meaning", "severity": "low", "note": "'mighty hunter' rendered with 'troubled' phrase"}
+{"ref": "Genesis 10:10", "kind": "name", "severity": "medium", "note": "Babel rendered with a Benjamin/Israel-like form; Erech, Accad spelled unlike Mason"}
+{"ref": "Genesis 10:11", "kind": "name", "severity": "medium", "note": "Nineveh given a Noah-like form; Rehoboth-Ir garbled"}
+{"ref": "Genesis 10:13", "kind": "name", "severity": "high", "note": "Egypt rendered as Israel"}
+{"ref": "Genesis 10:14", "kind": "name", "severity": "high", "note": "Philistines rendered as Pharaoh's people"}
+{"ref": "Genesis 10:18", "kind": "meaning", "severity": "low", "note": "'dispersed' rendered 'stayed'"}
+{"ref": "Genesis 10:21", "kind": "meaning", "severity": "medium", "note": "Shem made father of Japheth's line; 'sons born to him' and 'older brother' garbled"}
+{"ref": "Genesis 10:25", "kind": "name", "severity": "high", "note": "Israel inserted; Peleg named inconsistently; 'divided' as 'gathered'; brother as 'his woman'"}
+{"ref": "Genesis 10:32", "kind": "meaning", "severity": "medium", "note": "sons of Noah given garbled name; 'dispersed' as 'rested'; flood as 'water rose'"}
+{"done": "Genesis 10", "verses": 32, "flagged": 13}
+{"ref": "Genesis 11:1", "kind": "missing", "severity": "high", "note": "'one language and the same words' lost; ends with dangling 'and said'"}
+{"ref": "Genesis 11:2", "kind": "meaning", "severity": "medium", "note": "'found a plain' as 'brought it'; Shinar spelled unlike Mason"}
+{"ref": "Genesis 11:3", "kind": "meaning", "severity": "medium", "note": "bricks rendered 'cakes'; clay mortar as 'water'"}
+{"ref": "Genesis 11:4", "kind": "meaning", "severity": "medium", "note": "tower as 'mountain'; 'make a name' lost; 'scattered' as 'empty'"}
+{"ref": "Genesis 11:5", "kind": "name", "severity": "high", "note": "Jacob inserted as speaker; tower as 'mountain'"}
+{"ref": "Genesis 11:6", "kind": "name", "severity": "high", "note": "Jacob speaks instead of the LORD; 'nothing impossible' inverted"}
+{"ref": "Genesis 11:7", "kind": "meaning", "severity": "low", "note": "'confuse' as 'trouble'; 'go down' as 'come'"}
+{"ref": "Genesis 11:8", "kind": "meaning", "severity": "medium", "note": "'ceased to build the city' rendered 'became pregnant'"}
+{"ref": "Genesis 11:9", "kind": "name", "severity": "medium", "note": "Babel rendered Benjamin/Israel-like; 'confused the language' as 'troubled the earth'"}
+{"ref": "Genesis 11:10", "kind": "meaning", "severity": "medium", "note": "100 years garbled; 'two years after the flood' as 'two years in the water'; Shem spelled unlike Mason"}
+{"ref": "Genesis 11:11", "kind": "meaning", "severity": "medium", "note": "500 years given as 400; 'sons and sons'"}
+{"ref": "Genesis 11:12", "kind": "meaning", "severity": "medium", "note": "35 years garbled to 20s"}
+{"ref": "Genesis 11:13", "kind": "loop", "severity": "medium", "note": "403 years garbled; invented names repeat in place of sons and daughters"}
+{"ref": "Genesis 11:16", "kind": "meaning", "severity": "medium", "note": "34 years given as 24"}
+{"ref": "Genesis 11:19", "kind": "meaning", "severity": "medium", "note": "'sons and daughters' replaced by two invented names"}
+{"ref": "Genesis 11:20", "kind": "meaning", "severity": "medium", "note": "32 years given as 22"}
+{"ref": "Genesis 11:21", "kind": "meaning", "severity": "medium", "note": "'sons and daughters' replaced by invented names"}
+{"ref": "Genesis 11:22", "kind": "name", "severity": "high", "note": "Nahor rendered as Noah"}
+{"ref": "Genesis 11:25", "kind": "meaning", "severity": "medium", "note": "119 years given as 19; 'sons and sons'"}
+{"ref": "Genesis 11:26", "kind": "name", "severity": "low", "note": "Abram and Haran spelled unlike Mason/names table"}
+{"ref": "Genesis 11:28", "kind": "meaning", "severity": "low", "note": "'in the presence of' as 'after'; Ur spelled unlike Mason"}
+{"ref": "Genesis 11:29", "kind": "name", "severity": "high", "note": "Sarai made Israel's wife and Milcah Jacob's wife; women given male titles; daughter as 'son'"}
+{"ref": "Genesis 11:30", "kind": "meaning", "severity": "high", "note": "'barren, no child' rendered 'was a rib/head, not father'"}
+{"ref": "Genesis 11:31", "kind": "name", "severity": "high", "note": "Abram called Terah's 'father'; Israel inserted; 'went to Canaan' repeated three times; Ur lost"}
+{"ref": "Genesis 11:32", "kind": "meaning", "severity": "low", "note": "205 years given as 204"}
+{"done": "Genesis 11", "verses": 32, "flagged": 25}
+{"ref": "Genesis 12:1", "kind": "name", "severity": "high", "note": "Abram speaks instead of the LORD; 'show you' as 'know you'"}
+{"ref": "Genesis 12:2", "kind": "meaning", "severity": "medium", "note": "'great nation' as 'head of the earth'; 'your name' as 'your father'; bless with light word"}
+{"ref": "Genesis 12:3", "kind": "meaning", "severity": "medium", "note": "'families of the earth will be blessed' as 'will put holiness'; bless with light word"}
+{"ref": "Genesis 12:4", "kind": "name", "severity": "medium", "note": "75 years given as 77; Haran rendered as Ham; Lot spelled unlike Mason"}
+{"ref": "Genesis 12:5", "kind": "meaning", "severity": "medium", "note": "Lot made Abram's son; Sarai given male title; Haran spelled unlike Mason"}
+{"ref": "Genesis 12:6", "kind": "name", "severity": "low", "note": "terebinth as 'rib'; Shechem and Moreh spelled unlike Mason"}
+{"ref": "Genesis 12:7", "kind": "meaning", "severity": "medium", "note": "'The LORD appeared to Abram' as 'Abram knew the LORD'"}
+{"ref": "Genesis 12:8", "kind": "meaning", "severity": "medium", "note": "Bethel placed to the east instead of west; 'called upon the name' as 'the voice'; Ai spelled unlike Mason"}
+{"ref": "Genesis 12:9", "kind": "meaning", "severity": "medium", "note": "'southward' rendered with the word for north"}
+{"ref": "Genesis 12:10", "kind": "name", "severity": "high", "note": "Egypt rendered as Israel; famine as 'evening'"}
+{"ref": "Genesis 12:11", "kind": "name", "severity": "high", "note": "Egypt rendered as Israel; Sarai given male title"}
+{"ref": "Genesis 12:12", "kind": "name", "severity": "high", "note": "Egyptians rendered as Israelites; 'see you' as 'know you'"}
+{"ref": "Genesis 12:13", "kind": "meaning", "severity": "high", "note": "'my sister' rendered 'my son'"}
+{"ref": "Genesis 12:14", "kind": "meaning", "severity": "high", "note": "Egypt as Israel; they see Abram, not the woman, as beautiful"}
+{"ref": "Genesis 12:15", "kind": "meaning", "severity": "medium", "note": "praise to Pharaoh garbled; woman as 'another person'"}
+{"ref": "Genesis 12:16", "kind": "meaning", "severity": "high", "note": "Pharaoh 'wronged' Abram instead of treating him well; donkeys, slaves, camels garbled"}
+{"ref": "Genesis 12:17", "kind": "meaning", "severity": "high", "note": "'sent a great plague' rendered 'killed Pharaoh'"}
+{"ref": "Genesis 12:19", "kind": "meaning", "severity": "high", "note": "'my sister' rendered 'my son'"}
+{"ref": "Genesis 12:20", "kind": "meaning", "severity": "low", "note": "'sent away' as 'brought'"}
+{"done": "Genesis 12", "verses": 20, "flagged": 19}
+{"ref": "Genesis 13:1", "kind": "name", "severity": "high", "note": "Egypt rendered as Israel; Negev as 'land of bread'"}
+{"ref": "Genesis 13:2", "kind": "meaning", "severity": "medium", "note": "livestock and silver garbled ('straight things', 'goats')"}
+{"ref": "Genesis 13:3", "kind": "name", "severity": "high", "note": "Ai rendered as Aaron; Negev as 'sixth day'"}
+{"ref": "Genesis 13:4", "kind": "name", "severity": "high", "note": "Saul inserted in place of Abram; altar as light word; name as voice"}
+{"ref": "Genesis 13:6", "kind": "meaning", "severity": "medium", "note": "'could not live together' garbled; possessions as 'deeds'"}
+{"ref": "Genesis 13:7", "kind": "meaning", "severity": "medium", "note": "quarrel as 'fear'; herdsmen as 'troubled people'; peoples given male titles"}
+{"ref": "Genesis 13:8", "kind": "meaning", "severity": "medium", "note": "herdsmen as 'killers'; 'O God' inserted; 'brothers' as 'fathers'"}
+{"ref": "Genesis 13:9", "kind": "meaning", "severity": "medium", "note": "'God said' inserted; left and right garbled"}
+{"ref": "Genesis 13:10", "kind": "name", "severity": "high", "note": "Egypt as Israel; Zoar as Aram; plain as 'mountain'; Jordan spelled unlike names table"}
+{"ref": "Genesis 13:11", "kind": "meaning", "severity": "medium", "note": "plain of the Jordan garbled; Lot spelled two ways"}
+{"ref": "Genesis 13:13", "kind": "meaning", "severity": "medium", "note": "Sodom given male title; 'great sinners' as 'great priests'"}
+{"ref": "Genesis 13:14", "kind": "meaning", "severity": "medium", "note": "four directions garbled; 'lift up your eyes' as 'lift yourself'"}
+{"ref": "Genesis 13:15", "kind": "extra", "severity": "low", "note": "'God said' inserted"}
+{"ref": "Genesis 13:16", "kind": "meaning", "severity": "medium", "note": "'count' rendered 'know'"}
+{"ref": "Genesis 13:17", "kind": "meaning", "severity": "medium", "note": "length and breadth as 'birds'"}
+{"ref": "Genesis 13:18", "kind": "name", "severity": "low", "note": "oaks as 'ribs'; Mamre and Hebron spelled unlike Mason/names table"}
+{"done": "Genesis 13", "verses": 18, "flagged": 16}
+{"ref": "Genesis 14:2", "kind": "meaning", "severity": "medium", "note": "'made war against' rendered 'went to'; king names spelled unlike Mason"}
+{"ref": "Genesis 14:3", "kind": "meaning", "severity": "medium", "note": "Valley of Siddim as 'mountain of Sodom'"}
+{"ref": "Genesis 14:4", "kind": "meaning", "severity": "medium", "note": "'served' as 'did'; 'rebelled' as 'sinned'"}
+{"ref": "Genesis 14:7", "kind": "name", "severity": "medium", "note": "Amorites rendered same as Amalekites; Kadesh and En-mishpat spelled unlike Mason; 'defeated' as 'beat'"}
+{"ref": "Genesis 14:8", "kind": "meaning", "severity": "low", "note": "'went out' rendered 'returned'"}
+{"ref": "Genesis 14:9", "kind": "meaning", "severity": "medium", "note": "'four kings against five' as 'four against four'"}
+{"ref": "Genesis 14:10", "kind": "meaning", "severity": "medium", "note": "bitumen pits as 'water of goats'; 'fled' as 'brought'; survivors as 'gathered people'"}
+{"ref": "Genesis 14:11", "kind": "meaning", "severity": "medium", "note": "'took the goods' as 'threw away'; food lost"}
+{"ref": "Genesis 14:12", "kind": "meaning", "severity": "high", "note": "Lot made Abram's son; Abram (not Lot) said to live in Sodom"}
+{"ref": "Genesis 14:13", "kind": "name", "severity": "high", "note": "the fugitive and report lost; Abram 'gathers with' the Hebrews; allies 'of Israel'"}
+{"ref": "Genesis 14:14", "kind": "meaning", "severity": "medium", "note": "318 garbled; brother as 'father'; trained men lost"}
+{"ref": "Genesis 14:15", "kind": "name", "severity": "high", "note": "Damascus rendered as a David-like person and an Israel-like name; left hand as 'mountain'"}
+{"ref": "Genesis 14:16", "kind": "meaning", "severity": "medium", "note": "brother Lot as 'father'; goods as 'straight things'"}
+{"ref": "Genesis 14:17", "kind": "meaning", "severity": "medium", "note": "king of Sodom 'brought him' instead of went out to meet; Shaveh spelled oddly"}
+{"ref": "Genesis 14:18", "kind": "meaning", "severity": "high", "note": "Melchizedek made 'king of God' instead of priest of God Most High; Salem misspelled"}
+{"ref": "Genesis 14:19", "kind": "meaning", "severity": "medium", "note": "'Creator of heaven and earth' as 'maker of God and earth'; Most High as 'great person'"}
+{"ref": "Genesis 14:21", "kind": "meaning", "severity": "medium", "note": "'take the goods for yourself' garbled"}
+{"ref": "Genesis 14:22", "kind": "meaning", "severity": "medium", "note": "'heaven and earth' as 'God and earth'"}
+{"ref": "Genesis 14:23", "kind": "loop", "severity": "medium", "note": "thread/sandal strap lost; 'I will not bring you ten by ten' repeated"}
+{"ref": "Genesis 14:24", "kind": "meaning", "severity": "medium", "note": "'what the young men have eaten' as 'what they did'; share as 'lift'; Aner and Mamre spelled unlike Mason"}
+{"done": "Genesis 14", "verses": 24, "flagged": 20}
+{"ref": "Genesis 15:1", "kind": "meaning", "severity": "high", "note": "'Do not fear' rendered 'be glad'; shield rendered 'mountain'; vision as 'knowledge'"}
+{"ref": "Genesis 15:2", "kind": "meaning", "severity": "medium", "note": "childless blurred; heir as 'father of my house'; Eliezer spelled unlike Mason"}
+{"ref": "Genesis 15:3", "kind": "meaning", "severity": "medium", "note": "'no offspring' lost; servant inheriting rendered with light word"}
+{"ref": "Genesis 15:4", "kind": "meaning", "severity": "medium", "note": "'inherit' rendered 'give away' and 'raise up'"}
+{"ref": "Genesis 15:5", "kind": "meaning", "severity": "medium", "note": "'heavens' as 'earth'; 'count' as 'know'"}
+{"ref": "Genesis 15:6", "kind": "meaning", "severity": "medium", "note": "'believed' rendered 'knew'"}
+{"ref": "Genesis 15:7", "kind": "meaning", "severity": "medium", "note": "'possess it' rendered 'throw it away'"}
+{"ref": "Genesis 15:8", "kind": "meaning", "severity": "medium", "note": "'possess it' rendered 'make it rest'"}
+{"ref": "Genesis 15:9", "kind": "meaning", "severity": "medium", "note": "heifer, goat, ram, dove, pigeon garbled; ages wrong"}
+{"ref": "Genesis 15:10", "kind": "meaning", "severity": "medium", "note": "halves as 'hands'; birds rendered 'goats'"}
+{"ref": "Genesis 15:11", "kind": "meaning", "severity": "high", "note": "birds of prey as 'mountain'; 'drove away' as 'killed'"}
+{"ref": "Genesis 15:12", "kind": "meaning", "severity": "high", "note": "sun 'rose' instead of set; deep sleep as 'sick'; darkness as 'flesh'; Abram misspelled"}
+{"ref": "Genesis 15:13", "kind": "meaning", "severity": "medium", "note": "'know for certain' lost; 400 years garbled; 'serve' as 'do'"}
+{"ref": "Genesis 15:14", "kind": "meaning", "severity": "medium", "note": "'judge' rendered with the light word; possessions as 'blessings'"}
+{"ref": "Genesis 15:15", "kind": "meaning", "severity": "medium", "note": "'buried at a good old age' as 'rest today'"}
+{"ref": "Genesis 15:16", "kind": "meaning", "severity": "medium", "note": "generation as 'year'; 'not yet complete' as 'will not return'; Amorites spelled unlike names table"}
+{"ref": "Genesis 15:17", "kind": "loop", "severity": "high", "note": "sun 'rose'; furnace as 'mountain'; torch passing garbled and repeated"}
+{"ref": "Genesis 15:19", "kind": "loop", "severity": "low", "note": "Kenite and Kenezzite given same word; Kadmonite misspelled"}
+{"ref": "Genesis 15:21", "kind": "name", "severity": "high", "note": "Amorite rendered as Israelite"}
+{"done": "Genesis 15", "verses": 21, "flagged": 19}
+{"ref": "Genesis 16:1", "kind": "name", "severity": "high", "note": "Abram called an Israelite servant; Hagar given male title and starts speaking; Egyptian as Israelite; 'did not bear children' lost"}
+{"ref": "Genesis 16:2", "kind": "name", "severity": "high", "note": "'my servant' rendered 'my Israelite'; 'withheld' as 'hid'"}
+{"ref": "Genesis 16:3", "kind": "name", "severity": "high", "note": "Hagar the Egyptian rendered as Israelite with male title"}
+{"ref": "Genesis 16:4", "kind": "meaning", "severity": "high", "note": "pregnancy as 'rested'; she despises her 'father' not mistress"}
+{"ref": "Genesis 16:5", "kind": "name", "severity": "high", "note": "servant rendered 'Israel'; 'LORD judge between' as 'LORD wrong me'"}
+{"ref": "Genesis 16:6", "kind": "meaning", "severity": "high", "note": "Abram (not Sarai) treats her harshly; Hagar 'returned with her' instead of fled; servant as Israelite"}
+{"ref": "Genesis 16:7", "kind": "meaning", "severity": "low", "note": "'found her' as 'brought her'; wilderness as 'earth'"}
+{"ref": "Genesis 16:8", "kind": "meaning", "severity": "high", "note": "Hagar called Sarai's 'father'; 'fleeing' as 'returning'; 'where going' lost"}
+{"ref": "Genesis 16:9", "kind": "meaning", "severity": "medium", "note": "'be subject to her hand' as 'put down your hand'; mistress garbled"}
+{"ref": "Genesis 16:10", "kind": "loop", "severity": "medium", "note": "'very many' repeated; 'innumerable' lost; offspring as 'blood'"}
+{"ref": "Genesis 16:11", "kind": "name", "severity": "high", "note": "name Ishmael missing; 'suffering' as 'enemies'"}
+{"ref": "Genesis 16:12", "kind": "meaning", "severity": "medium", "note": "'wild man' as 'troubled man'; 'against' lost; brothers as 'fathers'"}
+{"ref": "Genesis 16:13", "kind": "meaning", "severity": "medium", "note": "'God who sees me' as 'God who knows me'"}
+{"ref": "Genesis 16:14", "kind": "meaning", "severity": "low", "note": "'the well was named' garbled; Bered spelled oddly"}
+{"ref": "Genesis 16:15", "kind": "name", "severity": "high", "note": "Israel names the child; Ishmael misspelled; 'bore Abram' instead of bore Abram a son"}
+{"ref": "Genesis 16:16", "kind": "name", "severity": "high", "note": "86 years given as 47; Ishmael rendered as a different name"}
+{"done": "Genesis 16", "verses": 16, "flagged": 16}
+{"ref": "Genesis 17:1", "kind": "meaning", "severity": "high", "note": "'be blameless' rendered 'do wrong'; 99 given as 97; 'appeared' as 'brought'; El Shaddai lost"}
+{"ref": "Genesis 17:3", "kind": "meaning", "severity": "low", "note": "'fell on his face' rendered 'returned'"}
+{"ref": "Genesis 17:5", "kind": "missing", "severity": "high", "note": "renaming Abram to Abraham missing; one clause repeated twice"}
+{"ref": "Genesis 17:6", "kind": "meaning", "severity": "medium", "note": "'exceedingly fruitful' as 'dust of the earth'; nations as 'lands'"}
+{"ref": "Genesis 17:7", "kind": "meaning", "severity": "low", "note": "'generation after generation' as 'day and day'"}
+{"ref": "Genesis 17:8", "kind": "meaning", "severity": "medium", "note": "'permanent possession' rendered 'throw it away forever'; descendants as 'blood'"}
+{"ref": "Genesis 17:9", "kind": "name", "severity": "high", "note": "Aaron speaks instead of God to Abraham; generations as 'today and today'"}
+{"ref": "Genesis 17:10", "kind": "meaning", "severity": "high", "note": "'be circumcised' rendered 'make trouble' (same error through ch.17); descendants as 'grandchildren'"}
+{"ref": "Genesis 17:11", "kind": "meaning", "severity": "high", "note": "circumcise foreskin as 'trouble yourselves'; 'sign' lost"}
+{"ref": "Genesis 17:12", "kind": "meaning", "severity": "high", "note": "'eight days old' lost; circumcision as 'trouble'; bought with money garbled"}
+{"ref": "Genesis 17:13", "kind": "meaning", "severity": "high", "note": "circumcision as 'trouble'; 'in your flesh' as 'in your heart'"}
+{"ref": "Genesis 17:14", "kind": "meaning", "severity": "high", "note": "'cut off from his people' as 'killed among the kings'; circumcision as 'trouble on his head'"}
+{"ref": "Genesis 17:15", "kind": "name", "severity": "high", "note": "Aaron speaks instead of God; Sarai/Sarah given male title; 'no longer call her Sarai' garbled"}
+{"ref": "Genesis 17:16", "kind": "meaning", "severity": "medium", "note": "'bless' rendered 'offer up'; 'mothers of nations' as 'father'"}
+{"ref": "Genesis 17:17", "kind": "meaning", "severity": "high", "note": "'laughed' as 'was troubled'; 100 years given as 20; 'fell on his face' as 'cut off his head'"}
+{"ref": "Genesis 17:18", "kind": "name", "severity": "medium", "note": "Ishmael rendered as a different name; 'before you' as 'with you'"}
+{"ref": "Genesis 17:19", "kind": "name", "severity": "high", "note": "Isaac's name garbled; 'bear you a son' as 'bear me a son'; descendants as 'blood later'"}
+{"ref": "Genesis 17:20", "kind": "loop", "severity": "medium", "note": "Ishmael misnamed; 'heard you' as 'know you'; filler repeated; chieftains as kings"}
+{"ref": "Genesis 17:21", "kind": "name", "severity": "medium", "note": "Isaac spelled unlike Mason; 'next year at this time' garbled"}
+{"ref": "Genesis 17:22", "kind": "name", "severity": "high", "note": "Aaron inserted as speaker; 'went up from Abraham' as 'came up to Abram'"}
+{"ref": "Genesis 17:23", "kind": "name", "severity": "high", "note": "Aaron for Abraham; Ishmael called 'his father'; circumcision as 'trouble'"}
+{"ref": "Genesis 17:24", "kind": "name", "severity": "high", "note": "Aaron for Abraham; 99 given as 97; circumcision as 'trouble'"}
+{"ref": "Genesis 17:25", "kind": "name", "severity": "medium", "note": "Ishmael misnamed; circumcision as 'trouble'"}
+{"ref": "Genesis 17:26", "kind": "meaning", "severity": "medium", "note": "circumcision as 'trouble'; Ishmael misnamed"}
+{"ref": "Genesis 17:27", "kind": "meaning", "severity": "medium", "note": "circumcision as 'trouble'; bought with money garbled"}
+{"done": "Genesis 17", "verses": 27, "flagged": 25}
+{"ref": "Genesis 18:1", "kind": "meaning", "severity": "high", "note": "'the LORD appeared' lost (Abram 'gathered with' God); tent entrance and heat of day as 'rib'"}
+{"ref": "Genesis 18:2", "kind": "meaning", "severity": "medium", "note": "men 'gathered' not standing; 'ran to greet' as 'brought'; 'bowing' as 'cut himself'"}
+{"ref": "Genesis 18:3", "kind": "meaning", "severity": "medium", "note": "'found favor' lost; 'pass by your servant' as 'bring your people'"}
+{"ref": "Genesis 18:4", "kind": "meaning", "severity": "medium", "note": "'a little water' as 'much'; 'rest under the tree' as 'in the water'"}
+{"ref": "Genesis 18:5", "kind": "meaning", "severity": "medium", "note": "bread rendered as 'trouble'; 'refresh' as 'command yourselves'"}
+{"ref": "Genesis 18:6", "kind": "meaning", "severity": "high", "note": "flour, knead, cakes all rendered as 'trouble'; Abraham spelled unlike names table"}
+{"ref": "Genesis 18:7", "kind": "name", "severity": "high", "note": "Aaron for Abraham; young bull garbled"}
+{"ref": "Genesis 18:8", "kind": "meaning", "severity": "medium", "note": "curd and milk as 'trouble' and 'sick'; tree as 'water'"}
+{"ref": "Genesis 18:10", "kind": "name", "severity": "high", "note": "Saul speaks for the visitor; 'appointed time' as 'today'"}
+{"ref": "Genesis 18:11", "kind": "meaning", "severity": "medium", "note": "'old, advanced in years' garbled; 'way of women' as 'way of people'"}
+{"ref": "Genesis 18:12", "kind": "meaning", "severity": "medium", "note": "'laughed' as 'was troubled'; 'grown old' as 'rested'; master as 'father'"}
+{"ref": "Genesis 18:13", "kind": "name", "severity": "high", "note": "Aaron speaks instead of the LORD; 'laugh' as 'trouble'"}
+{"ref": "Genesis 18:14", "kind": "missing", "severity": "medium", "note": "'Is anything too hard for the LORD?' missing"}
+{"ref": "Genesis 18:15", "kind": "meaning", "severity": "medium", "note": "'I did not laugh' as 'I did not bring'; afraid as 'wait'"}
+{"ref": "Genesis 18:16", "kind": "meaning", "severity": "low", "note": "'left from there' as 'brought him away'"}
+{"ref": "Genesis 18:18", "kind": "meaning", "severity": "low", "note": "'mighty' as 'head'; nations as 'lands'"}
+{"ref": "Genesis 18:19", "kind": "name", "severity": "high", "note": "Israel for Abraham; 'chosen' as 'know'; 'command' as 'raise up'"}
+{"ref": "Genesis 18:20", "kind": "name", "severity": "high", "note": "Jacob speaks instead of the LORD; 'outcry' as 'death'; sin as 'trouble'"}
+{"ref": "Genesis 18:23", "kind": "name", "severity": "high", "note": "Israel for Abraham; question turned into statement 'you must kill the righteous'"}
+{"ref": "Genesis 18:24", "kind": "meaning", "severity": "medium", "note": "'fifty' rendered oddly; 'spare the place' as 'I pity the earth'"}
+{"ref": "Genesis 18:25", "kind": "meaning", "severity": "high", "note": "'the wicked' rendered 'the righteous': 'kill the righteous with the righteous'"}
+{"ref": "Genesis 18:26", "kind": "name", "severity": "high", "note": "Jacob speaks instead of the LORD; fifty given as ninety; 'spare' as 'hide'"}
+{"ref": "Genesis 18:27", "kind": "meaning", "severity": "medium", "note": "dust and ashes as 'earth and blood'"}
+{"ref": "Genesis 18:28", "kind": "meaning", "severity": "medium", "note": "'lacking five' garbled; forty-five given as forty-four; 'five' as 'four'"}
+{"ref": "Genesis 18:31", "kind": "meaning", "severity": "medium", "note": "dust and ashes as 'blood'; first answer says 'I will destroy it' (negation lost)"}
+{"ref": "Genesis 18:33", "kind": "name", "severity": "high", "note": "Aaron speaks/leaves instead of the LORD; Aaron for Abraham"}
+{"done": "Genesis 18", "verses": 33, "flagged": 26}
+{"ref": "Genesis 19:1", "kind": "meaning", "severity": "medium", "note": "Lot 'heard' instead of sitting at the gate; 'rose to meet' as 'gathered'; bowing as 'raised his hand'"}
+{"ref": "Genesis 19:2", "kind": "meaning", "severity": "medium", "note": "'my lords' as 'my fathers'; refusal 'we will spend the night in the square' inverted to 'let us not stay in the road'"}
+{"ref": "Genesis 19:3", "kind": "meaning", "severity": "low", "note": "'urged them strongly' lost"}
+{"ref": "Genesis 19:4", "kind": "meaning", "severity": "medium", "note": "'before they lay down' as 'they rested'; 'youngest to oldest' as 'many and many'"}
+{"ref": "Genesis 19:7", "kind": "meaning", "severity": "low", "note": "'my brothers' as 'my fathers'"}
+{"ref": "Genesis 19:8", "kind": "meaning", "severity": "high", "note": "two 'daughters' rendered 'sons'; 'God said' inserted; 'shade of my roof' as 'sickness'"}
+{"ref": "Genesis 19:9", "kind": "meaning", "severity": "high", "note": "'stand back' as 'throw him away'; threats garbled; Lot 'returns in the door' instead of being pressed"}
+{"ref": "Genesis 19:11", "kind": "meaning", "severity": "high", "note": "blinding lost; 'small and great' as 'many and many'; 'unable to find the door' as 'look for water'"}
+{"ref": "Genesis 19:12", "kind": "name", "severity": "medium", "note": "Lot misspelled (Elisha-like); sons-in-law as 'your wife's child'"}
+{"ref": "Genesis 19:13", "kind": "meaning", "severity": "medium", "note": "'outcry has become great to the Lord' as 'killers became more than God'"}
+{"ref": "Genesis 19:14", "kind": "meaning", "severity": "high", "note": "sons-in-law missing; 'seemed like a joke' as 'a lie in Lot's hand'; Lot spelled two ways"}
+{"ref": "Genesis 19:15", "kind": "meaning", "severity": "medium", "note": "morning as 'evening'; daughters as 'sons'; punishment as 'sin'"}
+{"ref": "Genesis 19:16", "kind": "name", "severity": "high", "note": "Aaron 'killed him' replaces Lot hesitating; daughters as 'sons'"}
+{"ref": "Genesis 19:17", "kind": "meaning", "severity": "medium", "note": "'escape for your life' as 'bring your ...'; 'do not look back or stand in the valley' lost"}
+{"ref": "Genesis 19:18", "kind": "meaning", "severity": "low", "note": "'my lords' as 'my fathers'"}
+{"ref": "Genesis 19:19", "kind": "meaning", "severity": "medium", "note": "favor as light word; 'cannot escape to the mountains' as 'will not return'; disaster as 'whoever brings me'"}
+{"ref": "Genesis 19:20", "kind": "meaning", "severity": "medium", "note": "'city is near and small' as 'this house is surrounded and empty'; 'O God' inserted"}
+{"ref": "Genesis 19:21", "kind": "meaning", "severity": "medium", "note": "'the city' rendered 'the king'; 'grant this favor' garbled"}
+{"ref": "Genesis 19:22", "kind": "loop", "severity": "medium", "note": "'Hurry' as 'pray'; naming of Zoar garbled and repeated; 'God said' inserted"}
+{"ref": "Genesis 19:24", "kind": "meaning", "severity": "medium", "note": "Sodom and Gomorrah given male titles; brimstone as 'fire'; 'out of the heavens' as 'on the earth'"}
+{"ref": "Genesis 19:25", "kind": "meaning", "severity": "low", "note": "plants of the land as 'foot of the land'"}
+{"ref": "Genesis 19:26", "kind": "name", "severity": "high", "note": "Aaron's wife instead of Lot's; 'pillar of salt' missing"}
+{"ref": "Genesis 19:27", "kind": "meaning", "severity": "medium", "note": "'rose early' as 'gathered today'; 'stood before the Lord' blurred"}
+{"ref": "Genesis 19:28", "kind": "meaning", "severity": "medium", "note": "smoke rendered 'mountain'; furnace as 'trouble'"}
+{"ref": "Genesis 19:29", "kind": "meaning", "severity": "medium", "note": "'remembered' as 'knew'; disaster as 'sin'; Abraham as Abram"}
+{"ref": "Genesis 19:30", "kind": "name", "severity": "high", "note": "two daughters rendered as a male name; 'afraid' as 'troubled'; cave as 'mountain'; Zoar misspelled"}
+{"ref": "Genesis 19:31", "kind": "meaning", "severity": "medium", "note": "'older to younger' lost; 'father is old' as 'great'"}
+{"ref": "Genesis 19:32", "kind": "meaning", "severity": "medium", "note": "'lie with him' as 'be pregnant'; 'preserve life from our father' as 'make our father live'"}
+{"ref": "Genesis 19:33", "kind": "meaning", "severity": "medium", "note": "older daughter rendered 'big son'"}
+{"ref": "Genesis 19:34", "kind": "meaning", "severity": "medium", "note": "'you go in and lie with him' addressed vaguely; 'last night' as 'today'"}
+{"ref": "Genesis 19:35", "kind": "meaning", "severity": "high", "note": "the younger daughter rendered 'the big son' (wrong person)"}
+{"ref": "Genesis 19:36", "kind": "meaning", "severity": "high", "note": "'became pregnant by their father' as 'did like their father'; daughters given male title"}
+{"ref": "Genesis 19:37", "kind": "name", "severity": "high", "note": "name Moab missing; daughter as 'son'; Moabites spelled unlike names table"}
+{"ref": "Genesis 19:38", "kind": "name", "severity": "high", "note": "younger daughter lost; Ammon made a person who is Ben-Ammi's father; Ben-Ammi garbled"}
+{"done": "Genesis 19", "verses": 38, "flagged": 34}
+{"ref": "Genesis 20:1", "kind": "meaning", "severity": "low", "note": "Negev lost; 'settled between Kadesh and Shur' as 'came to Kadesh and to Shur'"}
+{"ref": "Genesis 20:2", "kind": "meaning", "severity": "high", "note": "'Say you are my sister' rendered 'you are my wife'; Abimelech garbled with Jacob ('Abi-Jacob')"}
+{"ref": "Genesis 20:3", "kind": "meaning", "severity": "medium", "note": "dream as 'heart'; 'married woman' lost; Abimelech spelled a second way"}
+{"ref": "Genesis 20:4", "kind": "name", "severity": "low", "note": "Abimelech spelled a third way; 'approach' as 'bring'"}
+{"ref": "Genesis 20:5", "kind": "meaning", "severity": "high", "note": "'sister' and 'brother' both rendered 'son'; 'pure heart' as 'troubled heart'; clean hands as 'empty hands'"}
+{"ref": "Genesis 20:6", "kind": "meaning", "severity": "high", "note": "'pure heart' rendered 'not upright heart'; 'God of heaven' as 'God of earth'; dream as other word"}
+{"ref": "Genesis 20:7", "kind": "meaning", "severity": "medium", "note": "'man's wife' as 'man's son'; 'pray for you' as 'know you'; 'you and all yours will die' as 'my heart will die'"}
+{"ref": "Genesis 20:8", "kind": "name", "severity": "high", "note": "Abimelech rendered Absalom; servants as 'fathers'; 'afraid' as 'waited'"}
+{"ref": "Genesis 20:9", "kind": "name", "severity": "medium", "note": "Abimelech as 'Abi-Jacob'; 'my kingdom' as 'my land'"}
+{"ref": "Genesis 20:10", "kind": "name", "severity": "low", "note": "Abraham addressed as Abram"}
+{"ref": "Genesis 20:12", "kind": "meaning", "severity": "high", "note": "'daughter of my father' as 'son'; 'not of my mother' as 'not my father's son' (contradiction)"}
+{"ref": "Genesis 20:13", "kind": "meaning", "severity": "medium", "note": "kindness rendered with light word; 'he is my brother' as 'my father'"}
+{"ref": "Genesis 20:14", "kind": "meaning", "severity": "medium", "note": "male and female slaves rendered 'empty, empty'; Abimelech as 'Abi-Jacob'"}
+{"ref": "Genesis 20:16", "kind": "meaning", "severity": "medium", "note": "'your brother' as 'your son'; silver as 'sheep'; vindication garbled"}
+{"ref": "Genesis 20:17", "kind": "name", "severity": "high", "note": "Israel replaces Abimelech; 'God healed' and 'had children' lost; slaves as 'sons'"}
+{"ref": "Genesis 20:18", "kind": "name", "severity": "high", "note": "Abimelech's house as Israel's; 'closed every womb' as 'hid all heads'; Abraham as Israel"}
+{"done": "Genesis 20", "verses": 18, "flagged": 16}
+{"ref": "Genesis 21:1", "kind": "meaning", "severity": "high", "note": "the LORD is missing: Sarah (with male title) visits and acts on herself"}
+{"ref": "Genesis 21:2", "kind": "name", "severity": "high", "note": "Sarah replaced by a garbled name; 'old age' as 'evening'"}
+{"ref": "Genesis 21:3", "kind": "name", "severity": "high", "note": "Israel does the naming; Isaac misspelled; 'Sarah bore me'"}
+{"ref": "Genesis 21:4", "kind": "name", "severity": "high", "note": "Aaron circumcises 'his father'; eight days as 'sixth day'; circumcision as 'trouble'"}
+{"ref": "Genesis 21:5", "kind": "name", "severity": "high", "note": "Aaron for Abraham; 'Isaac was born' as 'Isaac brought'"}
+{"ref": "Genesis 21:6", "kind": "meaning", "severity": "medium", "note": "'laughter' rendered 'sorrow'; 'everyone will laugh with me' lost"}
+{"ref": "Genesis 21:7", "kind": "meaning", "severity": "medium", "note": "'nurse children' as 'make trouble'; 'old age' as 'today'"}
+{"ref": "Genesis 21:8", "kind": "name", "severity": "high", "note": "Aaron gathers; weaned as 'cut off'; feast as 'trouble'"}
+{"ref": "Genesis 21:9", "kind": "name", "severity": "high", "note": "Hagar the Egyptian rendered Israelite with male title; laughing as 'troubled'"}
+{"ref": "Genesis 21:10", "kind": "meaning", "severity": "high", "note": "'drive out' as 'bring'; slave woman garbled; 'God said' inserted; Abraham as Abram"}
+{"ref": "Genesis 21:11", "kind": "name", "severity": "high", "note": "'his son was his heir' rendered 'Israel was his daughter'"}
+{"ref": "Genesis 21:12", "kind": "name", "severity": "high", "note": "Aaron speaks instead of God; slave woman as 'Israel's wife'; 'listen to her' as 'trouble'; Isaac misspelled"}
+{"ref": "Genesis 21:13", "kind": "meaning", "severity": "medium", "note": "slave woman as 'troubled person'; 'God said' inserted"}
+{"ref": "Genesis 21:14", "kind": "meaning", "severity": "low", "note": "child put 'in her hand' not on shoulder; 'at dawn' as 'today'; Beersheba spelled unlike Mason"}
+{"ref": "Genesis 21:15", "kind": "meaning", "severity": "medium", "note": "water skin and desert shrub both rendered 'rib/mountain'"}
+{"ref": "Genesis 21:16", "kind": "loop", "severity": "medium", "note": "'sat opposite' repeated; 'bowshot' lost; 'weep' rendered 'die'"}
+{"ref": "Genesis 21:17", "kind": "meaning", "severity": "high", "note": "'Do not fear' rendered 'be glad'; 'from heaven' as 'from earth'; boy's voice as 'death'"}
+{"ref": "Genesis 21:18", "kind": "meaning", "severity": "low", "note": "'rise up' as 'gather'; great nation as 'many nations'"}
+{"ref": "Genesis 21:19", "kind": "name", "severity": "high", "note": "garbled name inserted as speaker and as the boy; well of water as 'water'"}
+{"ref": "Genesis 21:20", "kind": "meaning", "severity": "medium", "note": "'skillful bowman' as 'bird person'; 'grew up' as 'gathered'"}
+{"ref": "Genesis 21:21", "kind": "name", "severity": "high", "note": "Egypt rendered Israel; 'his mother' as 'his wife'"}
+{"ref": "Genesis 21:22", "kind": "meaning", "severity": "medium", "note": "Abraham made a speaker alongside Abimelech; 'his general' lost; Phicol spelled unlike Mason"}
+{"ref": "Genesis 21:23", "kind": "meaning", "severity": "medium", "note": "'kindness I have shown' as 'the lies I did'; descendants as 'son'"}
+{"ref": "Genesis 21:24", "kind": "name", "severity": "high", "note": "Israel for Abraham"}
+{"ref": "Genesis 21:25", "kind": "meaning", "severity": "high", "note": "'Abraham reproved Abimelech' as 'Abram killed Abram'; servants as 'fathers'"}
+{"ref": "Genesis 21:26", "kind": "meaning", "severity": "medium", "note": "'I did not know' loses negation; 'until today' garbled"}
+{"ref": "Genesis 21:27", "kind": "name", "severity": "high", "note": "Aaron for Abraham; oxen as 'blood'"}
+{"ref": "Genesis 21:29", "kind": "meaning", "severity": "low", "note": "'what is the meaning' as 'who is it'; Abraham as 'father Abram'"}
+{"ref": "Genesis 21:30", "kind": "name", "severity": "high", "note": "Israel for Abraham; 'I give you' as 'I give myself'; witness as light word"}
+{"ref": "Genesis 21:31", "kind": "meaning", "severity": "medium", "note": "'swore an oath' rendered 'died'"}
+{"ref": "Genesis 21:32", "kind": "name", "severity": "high", "note": "Philistines rendered as Pharaoh's land; 'his general' as 'his kings'; covenant lost"}
+{"ref": "Genesis 21:33", "kind": "meaning", "severity": "medium", "note": "tamarisk tree as 'goat bread'; 'called on the name' as 'prayed ... word'; Beersheba spelled unlike Mason"}
+{"ref": "Genesis 21:34", "kind": "name", "severity": "high", "note": "Israel for Abraham; Philistines rendered as Pharaoh's people"}
+{"done": "Genesis 21", "verses": 34, "flagged": 33}
+{"ref": "Genesis 22:1", "kind": "name", "severity": "high", "note": "Abraham rendered Israel three times; 'tested' as 'made to know'"}
+{"ref": "Genesis 22:2", "kind": "meaning", "severity": "high", "note": "'sacrifice him as a burnt offering' rendered 'throw him away to the mountain'; Isaac and Moriah spelled unlike Mason"}
+{"ref": "Genesis 22:3", "kind": "loop", "severity": "high", "note": "'returned' repeated four times; donkey and wood rendered 'head-ear'; young men as 'servants of hand'"}
+{"ref": "Genesis 22:4", "kind": "missing", "severity": "medium", "note": "'on the third day' lost; 'from afar' as 'his wife'"}
+{"ref": "Genesis 22:5", "kind": "name", "severity": "high", "note": "Aaron speaks; 'we will worship' rendered 'we will sin'; donkey as 'sheep'"}
+{"ref": "Genesis 22:6", "kind": "name", "severity": "high", "note": "wood laid on Isaac lost; Israel carries the fire; knife as 'sick'"}
+{"ref": "Genesis 22:7", "kind": "loop", "severity": "medium", "note": "'my father' repeated; wood rendered 'hot'; lamb as 'offering'"}
+{"ref": "Genesis 22:9", "kind": "meaning", "severity": "medium", "note": "altar rendered with the light word; wood as 'straight things'; 'bound' garbled"}
+{"ref": "Genesis 22:10", "kind": "meaning", "severity": "high", "note": "knife raised 'to slaughter Abram' (himself) instead of his son"}
+{"ref": "Genesis 22:11", "kind": "name", "severity": "high", "note": "Aaron called and answering instead of Abraham; 'from heaven' lost"}
+{"ref": "Genesis 22:12", "kind": "meaning", "severity": "high", "note": "negation lost: 'lay your hand on the boy and do it'; 'fear God' as 'please God'"}
+{"ref": "Genesis 22:13", "kind": "meaning", "severity": "high", "note": "ram rendered 'hot person' and 'clean person'; offered 'in place of Abram' instead of his son"}
+{"ref": "Genesis 22:14", "kind": "meaning", "severity": "medium", "note": "naming of the place lost; 'it shall be seen' as 'God will look'"}
+{"ref": "Genesis 22:15", "kind": "name", "severity": "high", "note": "Aaron speaks; 'a second time from heaven' lost"}
+{"ref": "Genesis 22:17", "kind": "meaning", "severity": "medium", "note": "stars 'on the earth'; sand as 'field'; descendants as 'sons'; 'possess the gates' as 'put the door'"}
+{"ref": "Genesis 22:18", "kind": "meaning", "severity": "low", "note": "'obeyed my voice' rendered oddly; descendants as 'blood'"}
+{"ref": "Genesis 22:19", "kind": "name", "severity": "low", "note": "Beersheba spelled unlike Mason; 'rose' lost"}
+{"ref": "Genesis 22:20", "kind": "name", "severity": "high", "note": "Nahor rendered Noah; Milcah given male title; 'bore me' instead of bore children"}
+{"ref": "Genesis 22:21", "kind": "name", "severity": "medium", "note": "firstborn/brother lost; Uz misspelled; Aram given the place-name form"}
+{"ref": "Genesis 22:23", "kind": "name", "severity": "high", "note": "'Bethuel bore me, Rebekah bore me'; eight given as four; Nahor as Noah; Rebekah male title"}
+{"ref": "Genesis 22:24", "kind": "meaning", "severity": "medium", "note": "concubine Reumah made 'his father'; 'bore children' lost"}
+{"done": "Genesis 22", "verses": 24, "flagged": 21}
+{"ref": "Genesis 23:1", "kind": "meaning", "severity": "low", "note": "Sarah's age phrasing blurred"}
+{"ref": "Genesis 23:2", "kind": "meaning", "severity": "high", "note": "Sarah's death and Abraham's mourning garbled; names wrong"}
+{"ref": "Genesis 23:3", "kind": "meaning", "severity": "medium", "note": "Hittites and 'rose from before his dead' blurred"}
+{"ref": "Genesis 23:4", "kind": "meaning", "severity": "high", "note": "'sojourner' and request for a burial site garbled"}
+{"ref": "Genesis 23:5", "kind": "meaning", "severity": "medium", "note": "Hittites' answer blurred"}
+{"ref": "Genesis 23:6", "kind": "meaning", "severity": "medium", "note": "'prince of God among us' and offer of tombs blurred"}
+{"ref": "Genesis 23:7", "kind": "name", "severity": "high", "note": "Israel for Abraham"}
+{"ref": "Genesis 23:8", "kind": "meaning", "severity": "medium", "note": "Ephron son of Zohar garbled; request blurred"}
+{"ref": "Genesis 23:9", "kind": "meaning", "severity": "high", "note": "cave of Machpelah and full price garbled"}
+{"ref": "Genesis 23:10", "kind": "loop", "severity": "high", "note": "runaway repetition"}
+{"ref": "Genesis 23:11", "kind": "meaning", "severity": "medium", "note": "gift of field and cave blurred"}
+{"ref": "Genesis 23:12", "kind": "meaning", "severity": "low", "note": "bowing phrasing off"}
+{"ref": "Genesis 23:13", "kind": "meaning", "severity": "medium", "note": "offer to pay the price blurred"}
+{"ref": "Genesis 23:14", "kind": "meaning", "severity": "low", "note": "minor"}
+{"ref": "Genesis 23:15", "kind": "name", "severity": "high", "note": "shekels rendered as Israel"}
+{"ref": "Genesis 23:16", "kind": "meaning", "severity": "medium", "note": "weighing of silver blurred"}
+{"ref": "Genesis 23:17", "kind": "meaning", "severity": "medium", "note": "field, cave and trees description blurred"}
+{"ref": "Genesis 23:18", "kind": "meaning", "severity": "low", "note": "'in the presence of the Hittites' blurred"}
+{"ref": "Genesis 23:19", "kind": "name", "severity": "medium", "note": "Abraham misspelled; Sarah given male title; cave as 'camel'; Machpelah/Mamre/Hebron garbled"}
+{"ref": "Genesis 23:20", "kind": "meaning", "severity": "high", "note": "burial place rendered 'so that he would kill him'; purchase from the Hittites lost; field as 'water'"}
+{"done": "Genesis 23", "verses": 20, "flagged": 20}
+{"ref": "Genesis 24:1", "kind": "meaning", "severity": "medium", "note": "'blessed' rendered 'made to rest'; Abraham misspelled"}
+{"ref": "Genesis 24:2", "kind": "name", "severity": "high", "note": "Aaron speaks; description of the servant lost; thigh as 'my hand'"}
+{"ref": "Genesis 24:4", "kind": "name", "severity": "medium", "note": "Isaac rendered with a different, wrong name"}
+{"ref": "Genesis 24:5", "kind": "meaning", "severity": "medium", "note": "the woman rendered as a son; 'bring your son back' blurred"}
+{"ref": "Genesis 24:7", "kind": "meaning", "severity": "medium", "note": "'swore to me' lost; 'this land' as 'my land'"}
+{"ref": "Genesis 24:9", "kind": "name", "severity": "high", "note": "Israel for Abraham; thigh as hand"}
+{"ref": "Genesis 24:10", "kind": "name", "severity": "high", "note": "camels rendered as 'cave'; master as 'father'; Aram-Naharaim and Nahor built from Israel"}
+{"ref": "Genesis 24:11", "kind": "meaning", "severity": "high", "note": "camels kneeling rendered as 'blessed the servants'; women as sons; 'outside the city' as 'in the land'"}
+{"ref": "Genesis 24:12", "kind": "meaning", "severity": "high", "note": "Aaron for Abraham; 'show kindness to my master' rendered 'do wrong to my master'"}
+{"ref": "Genesis 24:13", "kind": "meaning", "severity": "medium", "note": "daughters rendered as sons"}
+{"ref": "Genesis 24:14", "kind": "meaning", "severity": "high", "note": "'you have shown kindness' rendered 'you did wrong to my master'; Isaac wrong name; young woman as son"}
+{"ref": "Genesis 24:15", "kind": "name", "severity": "high", "note": "genealogy garbled with Israel and wrong names; Rebekah given male title"}
+{"ref": "Genesis 24:16", "kind": "missing", "severity": "medium", "note": "'very beautiful, a virgin' lost; 'filled her jar' garbled"}
+{"ref": "Genesis 24:17", "kind": "meaning", "severity": "low", "note": "'ran' lost; 'a little water' as 'ten ten'"}
+{"ref": "Genesis 24:18", "kind": "meaning", "severity": "medium", "note": "'my lord' rendered 'my God'"}
+{"ref": "Genesis 24:19", "kind": "meaning", "severity": "medium", "note": "camels as 'cave'; 'until they finish' garbled"}
+{"ref": "Genesis 24:20", "kind": "meaning", "severity": "medium", "note": "emptying jar into trough garbled; camels as 'servants'"}
+{"ref": "Genesis 24:21", "kind": "name", "severity": "high", "note": "Aaron watches; silence rendered 'pleaded'; journey 'made empty'"}
+{"ref": "Genesis 24:22", "kind": "meaning", "severity": "medium", "note": "ring and bracelets garbled; half-shekel as ten"}
+{"ref": "Genesis 24:24", "kind": "meaning", "severity": "high", "note": "'I am Nahor' instead of daughter of Bethuel; Milcah male title"}
+{"ref": "Genesis 24:25", "kind": "meaning", "severity": "medium", "note": "straw and feed rendered as 'cave' and 'trouble'"}
+{"ref": "Genesis 24:26", "kind": "name", "severity": "high", "note": "Aaron; bowing/worship rendered 'raised his hand'"}
+{"ref": "Genesis 24:27", "kind": "meaning", "severity": "high", "note": "Aaron; kindness rendered 'did not kill my heart'; master's brothers as 'father's father'"}
+{"ref": "Genesis 24:28", "kind": "name", "severity": "high", "note": "the young woman replaced by an invented male name"}
+{"ref": "Genesis 24:29", "kind": "meaning", "severity": "medium", "note": "brother rendered as 'father'; Rebekah male title; stray 'Laban said'"}
+{"ref": "Genesis 24:30", "kind": "meaning", "severity": "medium", "note": "ring and bracelets garbled; sister as 'father'"}
+{"ref": "Genesis 24:31", "kind": "meaning", "severity": "medium", "note": "'come in' as 'come down'; camels' place garbled"}
+{"ref": "Genesis 24:32", "kind": "meaning", "severity": "medium", "note": "untying camels as 'set up'; washing of feet lost"}
+{"ref": "Genesis 24:33", "kind": "meaning", "severity": "high", "note": "negation lost: 'I will not eat until I have spoken' becomes a promise to set out food after speaking; food as 'trouble'"}
+{"ref": "Genesis 24:34", "kind": "name", "severity": "high", "note": "Israel for Abraham"}
+{"ref": "Genesis 24:35", "kind": "name", "severity": "high", "note": "Jacob speaks; 'became great' as 'became holy'; livestock list garbled"}
+{"ref": "Genesis 24:36", "kind": "meaning", "severity": "high", "note": "Sarah bore a daughter instead of a son; 'old age' as 'evening'; Sarah male title"}
+{"ref": "Genesis 24:37", "kind": "meaning", "severity": "high", "note": "'made me swear' rendered 'killed me'"}
+{"ref": "Genesis 24:40", "kind": "meaning", "severity": "medium", "note": "'make your journey successful' rendered 'make your way empty'"}
+{"ref": "Genesis 24:42", "kind": "meaning", "severity": "high", "note": "Israel for Abraham; prayer for success rendered 'let me destroy'"}
+{"ref": "Genesis 24:43", "kind": "meaning", "severity": "low", "note": "young woman as 'son'; 'a little' as 'ten ten'"}
+{"ref": "Genesis 24:44", "kind": "meaning", "severity": "medium", "note": "camels as 'little fires'; appointed for master's son garbled"}
+{"ref": "Genesis 24:45", "kind": "meaning", "severity": "medium", "note": "Rebekah male title; jar as 'cave'"}
+{"ref": "Genesis 24:46", "kind": "meaning", "severity": "medium", "note": "jar as 'garment'; camels as 'little fires'"}
+{"ref": "Genesis 24:47", "kind": "meaning", "severity": "high", "note": "genealogy garbled; nose ring lost, ring and bracelets as 'trouble'"}
+{"ref": "Genesis 24:48", "kind": "meaning", "severity": "high", "note": "'true path' rendered 'untrue path'; Israel for Abraham; brother's daughter garbled"}
+{"ref": "Genesis 24:49", "kind": "meaning", "severity": "medium", "note": "right and left both rendered 'his head'"}
+{"ref": "Genesis 24:50", "kind": "meaning", "severity": "high", "note": "'cannot speak good or bad' becomes 'we speak good to you and not wrong'"}
+{"ref": "Genesis 24:51", "kind": "name", "severity": "high", "note": "Rebekah to be wife of the servant, called 'your master Jacob'; 'master's son' lost"}
+{"ref": "Genesis 24:53", "kind": "meaning", "severity": "medium", "note": "silver lost (gold twice); brother and mother both as 'father'"}
+{"ref": "Genesis 24:54", "kind": "meaning", "severity": "medium", "note": "invented name inserted; morning as 'today'; master as 'my God'"}
+{"ref": "Genesis 24:55", "kind": "name", "severity": "high", "note": "Aaron's son and father speak instead of brother and mother; ten days as ten people"}
+{"ref": "Genesis 24:56", "kind": "meaning", "severity": "medium", "note": "'made my journey successful' rendered 'made my way empty'"}
+{"ref": "Genesis 24:57", "kind": "meaning", "severity": "low", "note": "young woman as 'son'; asking her as 'know her'"}
+{"ref": "Genesis 24:59", "kind": "meaning", "severity": "medium", "note": "sister as 'father'; nurse lost"}
+{"ref": "Genesis 24:60", "kind": "meaning", "severity": "medium", "note": "blessing verb lost; sister as 'son'; enemies as 'trouble'"}
+{"ref": "Genesis 24:61", "kind": "meaning", "severity": "medium", "note": "camels as 'wind'; 'rose' lost"}
+{"ref": "Genesis 24:62", "kind": "name", "severity": "medium", "note": "Isaac and Beer-lahai-roi garbled; Negev lost"}
+{"ref": "Genesis 24:63", "kind": "name", "severity": "medium", "note": "Isaac garbled; meditate as 'know'; camels as 'cave'"}
+{"ref": "Genesis 24:64", "kind": "meaning", "severity": "medium", "note": "dismounting garbled; camel as 'servant'; Isaac misspelled"}
+{"ref": "Genesis 24:65", "kind": "missing", "severity": "medium", "note": "veil lost; servant as speaker lost"}
+{"ref": "Genesis 24:66", "kind": "meaning", "severity": "low", "note": "'Isaac's servant' rather than told Isaac"}
+{"ref": "Genesis 24:67", "kind": "meaning", "severity": "high", "note": "Sarah made Isaac's father; comforted after mother's death becomes 'pitied her because his father died'; Isaac garbled"}
+{"done": "Genesis 24", "verses": 67, "flagged": 58}
+{"ref": "Genesis 25:1", "kind": "name", "severity": "medium", "note": "Keturah given male title; 'her name was' lost"}
+{"ref": "Genesis 25:2", "kind": "name", "severity": "low", "note": "Zimran, Midian, Ishbak spelled unlike Mason"}
+{"ref": "Genesis 25:3", "kind": "meaning", "severity": "low", "note": "tribal descendants rendered as individual sons"}
+{"ref": "Genesis 25:4", "kind": "loop", "severity": "medium", "note": "list repeated; Keturah merged into it; 'descendants of Keturah' lost"}
+{"ref": "Genesis 25:5", "kind": "name", "severity": "medium", "note": "Isaac rendered with wrong name"}
+{"ref": "Genesis 25:6", "kind": "name", "severity": "high", "note": "Aaron for Abraham; concubines' sons and gifts lost"}
+{"ref": "Genesis 25:7", "kind": "meaning", "severity": "high", "note": "Aaron for Abraham; age garbled. Note EN line says 137 but Hebrew and Mason have 175"}
+{"ref": "Genesis 25:8", "kind": "loop", "severity": "high", "note": "Aaron; 'good old age' as evening/morning repeated; 'gathered to his people' as 'thrown into his lords' hands'"}
+{"ref": "Genesis 25:9", "kind": "meaning", "severity": "high", "note": "'buried him' rendered 'killed him'; cave as 'camel'; Isaac and Ishmael garbled"}
+{"ref": "Genesis 25:10", "kind": "meaning", "severity": "high", "note": "burial rendered 'Abraham and his wife Sarah killed him there'"}
+{"ref": "Genesis 25:11", "kind": "name", "severity": "medium", "note": "Aaron for Abraham; Isaac and Beer-lahai-roi garbled"}
+{"ref": "Genesis 25:12", "kind": "name", "severity": "high", "note": "Hagar the Egyptian rendered 'Israelite, Sarah's father' (male); Aaron for Abraham"}
+{"ref": "Genesis 25:13", "kind": "name", "severity": "medium", "note": "Ishmael garbled; 'names in order of birth' lost"}
+{"ref": "Genesis 25:16", "kind": "extra", "severity": "medium", "note": "stray 'and Israel said' appended; settlements and strongholds lost"}
+{"ref": "Genesis 25:18", "kind": "name", "severity": "high", "note": "Egypt rendered Israel"}
+{"ref": "Genesis 25:19", "kind": "name", "severity": "high", "note": "Aaron fathers Isaac; Isaac wrong name"}
+{"ref": "Genesis 25:20", "kind": "meaning", "severity": "medium", "note": "Padan-aram lost; Rebekah made Laban's 'father'"}
+{"ref": "Genesis 25:21", "kind": "meaning", "severity": "high", "note": "'the LORD answered' rendered 'the LORD killed him'; barren as troubled heart; conceived as 'became trouble'"}
+{"ref": "Genesis 25:22", "kind": "meaning", "severity": "medium", "note": "'went to inquire of the LORD' rendered 'carried the LORD'"}
+{"ref": "Genesis 25:23", "kind": "name", "severity": "high", "note": "Jacob speaks instead of the LORD; nations as 'kings'; 'older will serve the younger' lost"}
+{"ref": "Genesis 25:24", "kind": "meaning", "severity": "medium", "note": "twins rendered 'two people fell on her'"}
+{"ref": "Genesis 25:25", "kind": "name", "severity": "high", "note": "Esau given several garbled names; red and hairy lost"}
+{"ref": "Genesis 25:26", "kind": "meaning", "severity": "high", "note": "heel-grasping lost; 'his father came out'; Esau as an Israel-like name"}
+{"ref": "Genesis 25:27", "kind": "meaning", "severity": "high", "note": "hunter and quiet man both rendered 'trouble person'; tents as 'camels'"}
+{"ref": "Genesis 25:28", "kind": "meaning", "severity": "medium", "note": "loved as 'pitied'; game as 'trouble'"}
+{"ref": "Genesis 25:29", "kind": "meaning", "severity": "medium", "note": "stew as 'trouble'; exhausted as 'troubled heart'"}
+{"ref": "Genesis 25:30", "kind": "meaning", "severity": "medium", "note": "red stew rendered 'camel'; why named Edom lost"}
+{"ref": "Genesis 25:31", "kind": "meaning", "severity": "medium", "note": "birthright rendered vaguely as 'great precious thing'"}
+{"ref": "Genesis 25:32", "kind": "loop", "severity": "medium", "note": "question repeated; birthright lost"}
+{"ref": "Genesis 25:33", "kind": "meaning", "severity": "high", "note": "selling the birthright rendered 'went carrying on his head'"}
+{"ref": "Genesis 25:34", "kind": "name", "severity": "high", "note": "Esau given Isaac's (wrong) name; lentil stew as 'trouble'"}
+{"done": "Genesis 25", "verses": 34, "flagged": 31}
+{"ref": "Genesis 26:1", "kind": "name", "severity": "high", "note": "famine rendered 'evening'; Israel for Abraham; Philistines and Gerar garbled"}
+{"ref": "Genesis 26:2", "kind": "meaning", "severity": "high", "note": "Isaac speaks instead of the LORD appearing; 'do not go down to Egypt' becomes 'the LORD came back to Israel'"}
+{"ref": "Genesis 26:3", "kind": "name", "severity": "high", "note": "Aaron for Abraham; 'bless' rendered 'prosper'"}
+{"ref": "Genesis 26:4", "kind": "name", "severity": "high", "note": "stars rendered 'Israel's head'; Israel for Abraham"}
+{"ref": "Genesis 26:5", "kind": "meaning", "severity": "medium", "note": "Abraham misspelled; commandments and statutes rendered 'blessing' and 'precious things'"}
+{"ref": "Genesis 26:6", "kind": "name", "severity": "low", "note": "Isaac and Gerar spelled unlike Mason"}
+{"ref": "Genesis 26:7", "kind": "meaning", "severity": "high", "note": "he says 'she is my wife' instead of 'my sister', undoing the deception; question lost"}
+{"ref": "Genesis 26:8", "kind": "name", "severity": "high", "note": "Abimelech rendered with Jacob inside the name; window as 'water'"}
+{"ref": "Genesis 26:9", "kind": "meaning", "severity": "high", "note": "'my sister' rendered 'my son'; Abimelech gives Isaac's answer"}
+{"ref": "Genesis 26:11", "kind": "missing", "severity": "medium", "note": "command to all his people lost; Abimelech garbled"}
+{"ref": "Genesis 26:12", "kind": "meaning", "severity": "medium", "note": "hundredfold harvest garbled; blessing rendered 'raised him'"}
+{"ref": "Genesis 26:13", "kind": "name", "severity": "high", "note": "Aaron; growing wealthy rendered 'gathered' twice"}
+{"ref": "Genesis 26:15", "kind": "name", "severity": "high", "note": "Israel for Abraham; servants who dug lost"}
+{"ref": "Genesis 26:16", "kind": "meaning", "severity": "high", "note": "'leave us' rendered 'send you back to us'; 'mightier than us' as 'wronged people greatly'"}
+{"ref": "Genesis 26:17", "kind": "meaning", "severity": "medium", "note": "Wadi Gerar rendered 'camel Gerar'; camping lost"}
+{"ref": "Genesis 26:18", "kind": "meaning", "severity": "medium", "note": "re-digging wells garbled; naming them as his father had lost"}
+{"ref": "Genesis 26:19", "kind": "meaning", "severity": "medium", "note": "servants as 'fathers'; wadi as 'camel'"}
+{"ref": "Genesis 26:20", "kind": "loop", "severity": "high", "note": "shepherds rendered 'killers'; runaway repetition; Esek naming lost"}
+{"ref": "Genesis 26:21", "kind": "meaning", "severity": "medium", "note": "digging another well rendered 'raised a ship'; quarrel as 'pleaded'"}
+{"ref": "Genesis 26:22", "kind": "meaning", "severity": "high", "note": "Rehoboth naming lost; 'the LORD has given us room' rendered 'the LORD made trouble'"}
+{"ref": "Genesis 26:23", "kind": "name", "severity": "low", "note": "Beer-sheba spelled unlike Mason"}
+{"ref": "Genesis 26:24", "kind": "meaning", "severity": "high", "note": "'do not be afraid' rendered 'be glad'; Aaron for Abraham"}
+{"ref": "Genesis 26:25", "kind": "meaning", "severity": "medium", "note": "'called on the name' as 'said'; servants as 'fathers'"}
+{"ref": "Genesis 26:26", "kind": "name", "severity": "medium", "note": "Abimelech, Ahuzzath, Phicol garbled; 'friend' lost"}
+{"ref": "Genesis 26:27", "kind": "meaning", "severity": "high", "note": "'driven me away' rendered 'killed me'"}
+{"ref": "Genesis 26:29", "kind": "meaning", "severity": "high", "note": "treaty terms reversed: 'may we wrong you as we wronged you like good'; blessing as 'make holy'"}
+{"ref": "Genesis 26:30", "kind": "missing", "severity": "low", "note": "'made a feast' lost"}
+{"ref": "Genesis 26:31", "kind": "meaning", "severity": "medium", "note": "morning as 'evening'; oath rendered 'his heart was troubled'"}
+{"ref": "Genesis 26:34", "kind": "name", "severity": "medium", "note": "Judith and Basemath given male title and called 'sons'; Hittite garbled"}
+{"ref": "Genesis 26:35", "kind": "name", "severity": "low", "note": "Isaac garbled; Rebekah male title"}
+{"done": "Genesis 26", "verses": 35, "flagged": 30}
+{"ref": "Genesis 27:1", "kind": "name", "severity": "high", "note": "Isaac and Esau given the same name, so Esau's answer reads as Isaac's; dim eyes lost"}
+{"ref": "Genesis 27:2", "kind": "meaning", "severity": "high", "note": "negation lost: 'I know the day of my death'; old as 'evening'"}
+{"ref": "Genesis 27:3", "kind": "meaning", "severity": "medium", "note": "quiver and bow rendered 'bread bread'; hunting game lost"}
+{"ref": "Genesis 27:4", "kind": "meaning", "severity": "medium", "note": "tasty food as 'precious things'; 'before I die' as 'if I do not die'"}
+{"ref": "Genesis 27:5", "kind": "name", "severity": "high", "note": "Isaac and Esau share one name; reads as Isaac going to hunt"}
+{"ref": "Genesis 27:6", "kind": "name", "severity": "high", "note": "Jacob as addressee lost; Esau rendered 'your father' with Isaac's name"}
+{"ref": "Genesis 27:7", "kind": "meaning", "severity": "medium", "note": "tasty food as 'precious'; 'before my death' as 'if I do not die'"}
+{"ref": "Genesis 27:9", "kind": "meaning", "severity": "medium", "note": "prepare tasty food rendered 'make trouble'"}
+{"ref": "Genesis 27:10", "kind": "meaning", "severity": "medium", "note": "'before his death' lost its negation: 'bless you at his death'"}
+{"ref": "Genesis 27:11", "kind": "meaning", "severity": "high", "note": "brother as 'my son'; hairy and smooth both rendered 'small'; mother Rebekah lost"}
+{"ref": "Genesis 27:12", "kind": "meaning", "severity": "high", "note": "deceiver rendered 'one who blesses'; curse rendered 'death'"}
+{"ref": "Genesis 27:13", "kind": "meaning", "severity": "high", "note": "mother rendered 'his wife'; 'your curse be on me' reversed to 'my oath on you'"}
+{"ref": "Genesis 27:14", "kind": "name", "severity": "high", "note": "brought to 'his father' instead of his mother; mother given a male name; husband as 'father'"}
+{"ref": "Genesis 27:15", "kind": "name", "severity": "high", "note": "Esau called 'her father' with Isaac's name; Jacob called 'her father'"}
+{"ref": "Genesis 27:16", "kind": "meaning", "severity": "medium", "note": "goat skins rendered as a young girl's; neck lost"}
+{"ref": "Genesis 27:17", "kind": "meaning", "severity": "medium", "note": "tasty food and bread both rendered 'trouble'"}
+{"ref": "Genesis 27:18", "kind": "meaning", "severity": "low", "note": "'Here I am' garbled"}
+{"ref": "Genesis 27:19", "kind": "name", "severity": "high", "note": "Jacob claims to be Isaac (Isaac's name used for Esau); firstborn lost"}
+{"ref": "Genesis 27:20", "kind": "meaning", "severity": "medium", "note": "both speakers given Isaac's name; game rendered 'camel'"}
+{"ref": "Genesis 27:21", "kind": "meaning", "severity": "medium", "note": "'come near' rendered 'come to Jacob'; Esau garbled"}
+{"ref": "Genesis 27:22", "kind": "name", "severity": "high", "note": "'the hands are Esau's' rendered with Isaac's name; voice as 'death'"}
+{"ref": "Genesis 27:23", "kind": "meaning", "severity": "medium", "note": "brother as 'father'; hairy lost"}
+{"ref": "Genesis 27:25", "kind": "meaning", "severity": "low", "note": "'ate' as 'drank'"}
+{"ref": "Genesis 27:27", "kind": "meaning", "severity": "medium", "note": "smelled rendered 'touched'; field as 'water'; blessing word lost"}
+{"ref": "Genesis 27:28", "kind": "meaning", "severity": "high", "note": "dew as 'camel'; fatness as 'bracelet'; grain as 'flesh'"}
+{"ref": "Genesis 27:29", "kind": "meaning", "severity": "high", "note": "'cursed be those who curse you' rendered 'kill those who bow to you'; brothers as fathers"}
+{"ref": "Genesis 27:30", "kind": "meaning", "severity": "high", "note": "'finished blessing' rendered 'did wrong to'; Esau called 'his father'"}
+{"ref": "Genesis 27:31", "kind": "meaning", "severity": "medium", "note": "invented name for Esau; game lost"}
+{"ref": "Genesis 27:32", "kind": "name", "severity": "high", "note": "Esau gives Isaac's name as his own"}
+{"ref": "Genesis 27:33", "kind": "meaning", "severity": "medium", "note": "'trembled violently' softened to 'troubled'"}
+{"ref": "Genesis 27:34", "kind": "loop", "severity": "medium", "note": "bitter cry as 'pleaded'; plea duplicated"}
+{"ref": "Genesis 27:35", "kind": "name", "severity": "high", "note": "Aaron speaks; brother as 'son'; deception as 'did wrong'"}
+{"ref": "Genesis 27:36", "kind": "meaning", "severity": "medium", "note": "'twice' as 'two years'; birthright blurred"}
+{"ref": "Genesis 27:37", "kind": "meaning", "severity": "medium", "note": "brothers as 'fathers'; grain as 'sheep'"}
+{"ref": "Genesis 27:38", "kind": "meaning", "severity": "high", "note": "'only one blessing?' garbled; 'bless me' as 'raise me and my father'; wept rendered 'died'"}
+{"ref": "Genesis 27:39", "kind": "loop", "severity": "medium", "note": "opening repeated; fatness and dew rendered 'bracelet'"}
+{"ref": "Genesis 27:40", "kind": "meaning", "severity": "medium", "note": "brother as 'father'; yoke on neck blurred"}
+{"ref": "Genesis 27:41", "kind": "meaning", "severity": "high", "note": "hated rendered 'threw away'; 'days that kill my father' and 'I will kill my father Jacob'"}
+{"ref": "Genesis 27:42", "kind": "name", "severity": "high", "note": "Esau called 'her king'; brother as 'your son'"}
+{"ref": "Genesis 27:43", "kind": "meaning", "severity": "medium", "note": "brother Laban as 'my father'; flee as 'carry'; Haran garbled"}
+{"ref": "Genesis 27:44", "kind": "meaning", "severity": "medium", "note": "brother as 'father'; anger rendered 'pity'"}
+{"ref": "Genesis 27:45", "kind": "meaning", "severity": "medium", "note": "brother as 'father'; anger as 'trouble'"}
+{"ref": "Genesis 27:46", "kind": "name", "severity": "high", "note": "daughters of Heth rendered 'sons of Isaac'; Rebekah male title"}
+{"done": "Genesis 27", "verses": 46, "flagged": 43}
+{"ref": "Genesis 28:1", "kind": "meaning", "severity": "high", "note": "negation lost: tells Jacob to take a wife from the Canaanites", "fix": "ဒီးစီၤအံၤစဲးကိးန့ၢ်စီၤယၤကိာ်ဒီးဆိၣ်ဂ့ၤအီၤ, ဒီးမၤလိာ်အီၤ, ဒီးစံးဘၣ်အီၤ, န့ၢ်မါလၢပှၤကနၤဧၣ်ဖိအဖိမုၣ်တဂ့ၤ."}
+{"ref": "Genesis 28:2", "kind": "meaning", "severity": "high", "note": "mother's father as 'your father'; mother's brother Laban as 'your father's father'", "fix": "ဂဲၤဆၢထၢၣ်လဲၤဆူကီၢ်ပၤဒနါရၣ်, ဆူနမိၢ်အပၢ်စီၤဘသူၤအ့လးအဟံၣ်ပူၤ, ဒီးန့ၢ်နမါလၢနမိၢ်အဒီပုၢ်ဝဲၢ်ခွါစီၤလၤဘၣ်အဖိမုၣ်အကျါဖဲန့ၣ်တက့ၢ်."}
+{"ref": "Genesis 28:3", "kind": "meaning", "severity": "high", "note": "'bless' rendered 'do wrong to'; fruitful and multiply as 'trouble'", "fix": "ဒီးယွၤလၢအသ့တၢ်လၢာ်န့ၣ်မ်အဆိၣ်ဂ့ၤနၤ, ဒီးဒုးသၣ်ထီၣ်နၤ, ဒီးမၤအါထီၣ်နၤ, ဒီးဒုးကဲထီၣ်နၤလၢပှၤဂီၢ်မုၢ်တဖၣ်အတၢ်အိၣ်ဖှိၣ်တဖု,"}
+{"ref": "Genesis 28:4", "kind": "name", "severity": "low", "note": "Abraham misspelled", "fix": "ဒီးဟ့ၣ်လီၤတၢ်ဆိၣ်ဂ့ၤဘၣ်ဃးဒီးစီၤအၤဘြၤဟၣ်လၢနၤ, ဒီးလၢနချံနသၣ်အိၣ်ဒီးနၤ, ဒ်သိးနကန့ၢ်သါကီၢ်လၢနအိၣ်တမှံၤလၢအပူၤ, လၢယွၤဟ့ၣ်လီၤစီၤအၤဘြၤဟၣ်န့ၣ်တက့ၢ်."}
+{"ref": "Genesis 28:5", "kind": "meaning", "severity": "high", "note": "Rebekah made Laban's father; 'mother of Jacob and Esau' lost", "fix": "ဒီးစီၤအံၤစဲးမၢစီၤယၤကိာ်လဲၤတၢ်, ဒီးလဲၤဝဲဆူပၤဒနါရၣ်, ဆူပှၤစူၤရံဖိစီၤယၤကိာ်ဒီးစီၤဧ့ၡီၤအမိၢ်နီၢ်ရံးဘကၤအဒီပုၢ်ဝဲၢ်စီၤဘသူၤအ့လးအဖိခွါစီၤလၤဘၣ်အအအိၣ်လီၤ."}
+{"ref": "Genesis 28:6", "kind": "meaning", "severity": "high", "note": "'blessed' rendered 'did wrong to' twice; Paddan-aram built from Israel", "fix": "ဒီးစီၤဧ့ၡီၤထံၣ်ဝဲလၢစီၤအံၤစဲးဆိၣ်ဂ့ၤစီၤယၤကိာ်, ဒီးမၢအလဲၤဝဲဆူပၤဒနါရၣ်လၢအကန့ၢ်မါဖဲန့ၣ်, ဒီးဖဲအဆိၣ်ဂ့ၤအီၤန့ၣ်မၤလိာ်ဝဲ, ဒီးစံးဝဲဒၣ်, န့ၢ်နမါလၢပှၤကနၤဧၣ်ဖိအဖိမုၣ်တဂ့ၤန့ၣ်,"}
+{"ref": "Genesis 28:7", "kind": "meaning", "severity": "medium", "note": "mother rendered 'father'; Paddan-aram garbled", "fix": "ဒီးစီၤယၤကိာ်ကနၣ်အမိၢ်အပၢ်အကလုၢ်, ဒီးလဲၤဝဲဆူပၤဒနါရၣ်လီၤ."}
+{"ref": "Genesis 28:8", "kind": "meaning", "severity": "medium", "note": "Esau and Isaac names confused; displeasure blurred", "fix": "ဒီးစီၤဧ့ၡီၤထံၣ်ဝဲလၢပှၤကနၤဧၣ်ဖိအဖိမုၣ်တဘၣ်ဘၣ်အပၢ်စီၤအံၤစဲးအသးဘၣ်,"}
+{"ref": "Genesis 28:9", "kind": "name", "severity": "high", "note": "Mahalath given male title and called a son; Israel inserted; sister as 'wife'", "fix": "ဒီးစီၤဧ့ၡီၤလဲၤဆူစီၤယံးၡမၤဧ့လးအအိၣ်, ဒီးပာ်ဖှိၣ်ဒီးအမါလၢအအိၣ်တ့ၢ်တဖၣ်လၢစီၤအၤဘြၤဟၣ်အဖိခွါစီၤယံးၡမၤဧ့လးအဖိမုၣ်, စီၤနဘါယိးအဒီပုၢ်ဝဲၢ်မုၣ်, နီၢ်မၤဃလးလီၤ."}
+{"ref": "Genesis 28:10", "kind": "meaning", "severity": "medium", "note": "'left Beer-sheba' rendered 'went to Beer-sheba'", "fix": "ဒီးစီၤယၤကိာ်ဟးထီၣ်လၢဘ့ၢ်ၡဘၤ, ဒီးလဲၤဝဲဆူဟၤရၣ်လီၤ."}
+{"ref": "Genesis 28:11", "kind": "meaning", "severity": "medium", "note": "sunset rendered 'sun rose'; lying down as 'struggled'", "fix": "ဒီးဘၣ်လၢတၢ်အလီၢ်တပူၤ, ဒီးအိၣ်ဝဲဖဲန့ၣ်သီတနၤကျၢၤလီၤ. အဂ့ၢ်ဒ်အံၤ, မုၢ်လီၤနုာ်တ့ၢ်လံ. ဒီးဟံးန့ၢ်လၢၢ်တဖျၢၣ်လၢတၢ်အလီၢ်တပူၤန့ၣ်, ဒီးပာ်ဝဲလၢအခိၣ်တခၢၣ်, ဒီးမံနီၤလၢတၢ်အလီၢ်တပူၤန့ၣ်လီၤ."}
+{"ref": "Genesis 28:12", "kind": "meaning", "severity": "high", "note": "dream and ladder lost ('be glad'); top reaching heaven as 'earth'", "fix": "ဒီးမံမီၢ်တၢ်ဒီးကွၢ်ကွၢ်, ဃီတဆိအိၣ်ဆၢထၢၣ်လၢဟီၣ်ခိၣ်ချၢ, ဒီးအခိၣ်ထီၣ်ဘးလၢမူခိၣ်လီၤ. ဒီးကွၢ်ကွၢ်, ယွၤအကလူးတဖၣ်လဲၤထီၣ်, ဒီးဟဲလီၤလၢအလိၤလီၤ."}
+{"ref": "Genesis 28:13", "kind": "name", "severity": "high", "note": "Aaron for Abraham", "fix": "ဒီးကွၢ်ကွၢ်, ယွၤအိၣ်ဆၢထၢၣ်လၢအခိၣ်, ဒီးစံးဝဲဒၣ်, ယဲဒၣ်အံၤယမ့ၢ်ယွၤ, စီၤအၤဘြၤဟၣ်နပၢ်အကစၢ်, ဒီးစီၤအံၤစဲးအကစၢ်လီၤ. ကီၢ်လၢနမံလၢအလၢအဖီခိၣ်တဘ့ၣ်အံၤယကဟ့ၣ်လီၤနၤ, ဒီးနချံနသၣ်လီၤ."}
+{"ref": "Genesis 28:14", "kind": "meaning", "severity": "medium", "note": "north rendered as a person's name; west given as sunrise", "fix": "ဒီးနချံနသၣ်န့ၣ်ကမၤသးဒ်ဟီၣ်ခိၣ်အကမူၣ်အသိးန့ၣ်, ဒီးနကပြံထီၣ်ပြါထီၣ်ဆူမုၢ်နုာ်, ဒီးဆူမုၢ်ထီၣ်, ဒီးဆူကလံၤစိး, ဒီးဆူကလံၤထံး, ဒီးကယဲၢ်ပှၤဟီၣ်ခိၣ်အဒူၣ်တဖၣ်ကဘၣ်တၢ်ဆိၣ်ဂ့ၤလၢနၤ, ဒီးလၢနချံနသၣ်အပူၤခဲလၢာ်လီၤ."}
+{"ref": "Genesis 28:15", "kind": "meaning", "severity": "high", "note": "'I will not leave you until I have done' garbled into a negated promise; 'keep you wherever' lost", "fix": "ဒီးကွၢ်ကွၢ်, ယအိၣ်ဒီးနၤ, ဒီးဖဲဒၣ်နလဲၤတၢ်တပူၤလၢ်လၢ်န့ၣ်ယကအံးက့ၤကွၢ်က့ၤနၤ, ဒီးယကဒုးဟဲက့ၤကဒါက့ၤနၤဆူကီၢ်တဘ့ၣ်အံၤလီၤ. အဂ့ၢ်ဒ်အံၤ, ယတလဲၤသဒၣ်ဘၣ်နၤတုၤယမၤတၢ်လၢယစံးဘၣ်နၤလီၤ."}
+{"ref": "Genesis 28:16", "kind": "meaning", "severity": "low", "note": "'surely' rendered 'let'", "fix": "ဒီးစီၤယၤကိာ်ဖုသံနီၣ်ထီၣ်ဒီးစံးဝဲဒၣ်, မ့ၢ်မးယွၤအိၣ်ဝဲလၢတၢ်အလီၢ်တပူၤအံၤ, ဒီးယတသ့ၣ်ညါဘၣ်ယဲဘၣ်."}
+{"ref": "Genesis 28:17", "kind": "missing", "severity": "medium", "note": "'how awesome' lost; house of God as 'place'", "fix": "ဒီးပျံၤဝဲ, ဒီးစံးဝဲဒၣ်, တၢ်အလီၢ်တပူၤအံၤမ့ၢ်တၢ်ပျံၤအလီၢ်ဆံးဒိၣ်လဲၣ်. အဝဲအံၤတမ့ၢ်ဘၣ်တၢ်ဂၤဘၣ်, မ့ၢ်ယွၤအဟံၣ်ဒီးအဝဲအံၤမ့ၢ်မူခိၣ်အပဲတရီလီၤ."}
+{"ref": "Genesis 28:18", "kind": "meaning", "severity": "medium", "note": "morning as 'today'; setting up as a pillar lost", "fix": "ဒီးမုၢ်ဆ့ၣ်ထီၣ်န့ၣ်စီၤယၤကိာ်ဂဲၤဆၢထၢၣ်ဂီၤဂီၤ, ဒီးဟံးန့ၢ်လၢၢ်တဖျၢၣ်လၢအပာ်လၢအခိၣ်တခၢၣ်န့ၣ်, ဒီးပာ်ဆၢထၢၣ်အီၤလၢထူၣ်တထူၣ်, ဒီးလူလီၤသိလၢအဖီခိၣ်လီၤ."}
+{"ref": "Genesis 28:19", "kind": "name", "severity": "medium", "note": "Bethel and Luz garbled; 'at first' as 'today'", "fix": "ဒီးယုၢ်အလီၢ်တပူၤန့ၣ်အမံၤလၢဘ့ၤသ့လးလီၤ. ဘၣ်ဆၣ်ဒီးဝ့ၢ်တဖျၢၣ်အမံၤလၢအခီၣ်ထံးန့ၣ်မ့ၢ်လူးစးလီၤ."}
+{"ref": "Genesis 28:20", "kind": "meaning", "severity": "medium", "note": "vow lost; bread and clothing as 'trouble'", "fix": "ဒီးစီၤယၤကိာ်ဆိၣ်လီၤအသး, ဒီးစံးဝဲဒၣ်, ယွၤမ့ၢ်အိၣ်ဒီးယၤ, ဒီးမ့ၢ်အံးက့ၤကွၢ်က့ၤယၤလၢကျဲပူၤလၢယပိာ်အံၤ, ဒီးမ့ၢ်ဟ့ၣ်လီၤယၤလၢကိၣ်လၢယအီၣ်, ဒီးတၢ်ကူတၢ်သိးလၢယကကူကသိး,"}
+{"ref": "Genesis 28:21", "kind": "loop", "severity": "low", "note": "'return' repeated; 'safely' lost", "fix": "ဒီးယဟဲက့ၤကဒါက့ၤမုာ်မုာ်တုၤလၢယပၢ်အဟံၣ်ပူၤဒီး, ယွၤကကဲထီၣ်ယကစၢ်လီၤ."}
+{"ref": "Genesis 28:22", "kind": "meaning", "severity": "medium", "note": "pillar lost; tenth as 'ten ten'", "fix": "ဒီးလၢၢ်တဖျၢၣ်လၢယပာ်ဆၢထၢၣ်လၢထူၣ်တထူၣ်အံၤကကဲထီၣ်ယွၤအဟံၣ်, ဒီးကယဲၢ်တၢ်လၢနဟ့ၣ်လီၤယၤတမံၤလၢ်လၢ်န့ၣ်ယကဟ့ၣ်နၤလၢဆံဆဲၣ်ပူတပူသပှၢ်တၢၢ်လီၤ."}
+{"done": "Genesis 28", "verses": 22, "flagged": 22}
+{"ref": "Genesis 29:1", "kind": "meaning", "severity": "low", "note": "'set out' rendered 'gathered'", "fix": "ဒီးစီၤယၤကိာ်ထွဲထီၣ်အခီၣ်, ဒီးလဲၤတုၤလၢပှၤမုၢ်ထီၣ်ဖိအကီၢ်ပူၤလီၤ."}
+{"ref": "Genesis 29:2", "kind": "meaning", "severity": "medium", "note": "well rendered 'camel'; flocks as 'little fires'", "fix": "ဒီးကွၢ်ဝဲ, ဒီးကွၢ်ကွၢ်, ထံပူၤအိၣ်ဝဲတပူၤလၢပျီပူၤ, ဒီးကွၢ်ကွၢ်, ဖဲန့ၣ်သိဒီးမဲာ်တဲးလဲးသၢဖုကိာ်လီၤလၢအဃၢၤန့ၣ်လီၤ. အဂ့ၢ်ဒ်အံၤ, ပှၤဒုးအီသိဒီးမဲာ်တဲးလဲးအထံ, လၢထံပူၤန့ၣ်လီၤ. ဒီးလၢၢ်ဖးဒိၣ်တဖျၢၣ်အိၣ်ဝဲလၢထံပူၤအခိၣ်ထိးလီၤ."}
+{"ref": "Genesis 29:3", "kind": "meaning", "severity": "medium", "note": "stones gather instead of flocks; watering lost", "fix": "ဒီးသိဒီးမဲာ်တဲးလဲးအိၣ်ဖှိၣ်ရိဖှိၣ်ဖဲန့ၣ်ခဲလၢာ်ဒီးပှၤတလ့ၣ်ကွံာ်လၢၢ်န့ၣ်လၢထံပူၤအခိၣ်ထိး, ဒီးဒုးအီသိဒီးမဲာ်တဲးလဲးအထံ, ဒီးတလ့ၣ်ကဒါက့ၤလၢၢ်ဆူအလီၢ်ဒၣ်ဝဲလၢထံပူၤအခိၣ်ထိးလီၤ."}
+{"ref": "Genesis 29:4", "kind": "meaning", "severity": "medium", "note": "'my brothers' rendered 'my fathers'", "fix": "ဒီးစီၤယၤကိာ်စံးဘၣ်အီၤ, ယဒီပုၢ်ဝဲၢ်ဧၢ, သုဟဲလၢလဲၣ်. ဒီးစံးဝဲဒၣ်, လၢဟၤရၣ်ပဝဲလီၤ."}
+{"ref": "Genesis 29:5", "kind": "name", "severity": "low", "note": "Nahor garbled", "fix": "ဒီးစံးဘၣ်အီၤ, စီၤနၤဃိၢ်အဖိခွါစီၤလၤဘၣ်န့ၣ်သုသ့ၣ်ညါအီၤစ့ၢ်ကီးဧါ. ဒီးစံးဝဲဒၣ်, ပသ့ၣ်ညါသၢၣ်."}
+{"ref": "Genesis 29:6", "kind": "name", "severity": "high", "note": "Rachel given male title and called a son; sheep lost", "fix": "ဒီးစံးဘၣ်အီၤ, မ့ၢ်အအိၣ်မုာ်စ့ၢ်ကီးဧါ. ဒီးစံးဝဲဒၣ်, အိၣ်မုာ်, ဒီးကွၢ်ကွၢ်, အဖိမုၣ်နီၢ်ရၤဃ့လးဟဲဝဲဒီးသိဒီးမဲာ်တဲးလဲးန့ၣ်လီၤ."}
+{"ref": "Genesis 29:7", "kind": "meaning", "severity": "medium", "note": "'still early' rendered 'evening'; watering and grazing lost", "fix": "ဒီးစံးဝဲဒၣ်, ကွၢ်ကွၢ်, မုၢ်အိၣ်ဒံးဖးထီ, ဒီးအဆၢအကတီၢ်လၢပှၤဒုးအိၣ်ဖှိၣ်ဆၣ်ဖိကီၢ်ဖိအဒၢတဘၣ်ဒံးဘၣ်. ဒုးအီသိဒီးမဲာ်တဲးလဲးအထံ, ဒီးလဲၤဒုးအီၣ်အဆၣ်တက့ၢ်."}
+{"ref": "Genesis 29:8", "kind": "meaning", "severity": "medium", "note": "'we cannot until' garbled; flocks as 'young ones'", "fix": "ဒီးစံးဝဲဒၣ်, ကယဲၢ်သိဒီးမဲာ်တဲးလဲးခဲလၢာ်တချုးအိၣ်ဖှိၣ်ဒံးဘၣ်, ဒီးတချုးပှၤတလ့ၣ်ကွံာ်ဒံးဘၣ်လၢၢ်လၢထံပူၤအခိၣ်ထိးဘၣ်ဒီး, ပမၤတသ့ဘၣ်. တုၤအန့ၣ်တစုပဒုးအီသိတဖၣ်အထံလီၤ."}
+{"ref": "Genesis 29:9", "kind": "meaning", "severity": "high", "note": "shepherdess rendered 'killer'; sheep as 'water children'", "fix": "ဒီးကတိၤဝဲဒီးအီၤအဖၢမုၢ်ဒီး, နီၢ်ရၤဃ့လးဟဲဒီးအပၢ်အသိဒီးမဲာ်တဲးလဲးလီၤ. အဂ့ၢ်ဒ်အံၤ, အဝဲဒၣ်ကွၢ်အီၤလီၤ."}
+{"ref": "Genesis 29:10", "kind": "meaning", "severity": "high", "note": "mother's brother as 'father's father'; daughter as son; sheep as 'water children'", "fix": "ဒီးတုၤစီၤယၤကိာ်ထံၣ်ဘၣ်အမိၢ်အဒီပုၢ်ဝဲၢ်ခွါစီၤလၤဘၣ်အဖိမုၣ်နီၢ်ရၤဃ့လး, ဒီးအမိၢ်အဒီပုၢ်ဝဲၢ်ခွါစီၤလၤဘၣ်အသိဒီးမဲာ်တဲးလဲးဒီး, တၢ်မၤအသးလၢစီၤယၤကိာ်သုးဘူးအသး, ဒီးတလ့ၣ်ကွံာ်လၢၢ်လၢထံပူၤအခိၣ်ထိး, ဒီးဒုးအီအမိၢ်အဒီပုၢ်ဝဲၢ်ခွါ, စီၤလၤဘၣ်အသိဒီးမဲာ်တဲးလဲးအထံန့ၣ်လီၤ."}
+{"ref": "Genesis 29:11", "kind": "meaning", "severity": "medium", "note": "wept rendered 'died'", "fix": "ဒီးစီၤယၤကိာ်နၢမူနီၢ်ရၤဃ့လး, ဒီးထုထီၣ်အကလုၢ်, ဒီးအမဲာ်ထံလီၤဝဲလီၤ."}
+{"ref": "Genesis 29:12", "kind": "name", "severity": "high", "note": "Rebekah runs instead of Rachel; kinship garbled", "fix": "ဒီးစီၤယၤကိာ်စံးဘၣ်တဲဘၣ်နီၢ်ရၤဃ့လးလၢသါဒီပုၢ်ဒီဝဲၢ်ဒီးအပၢ်, ဒီးလၢသါမ့ၢ်နီၢ်နီၢ်ရံးဘကၤအဖိခွါလီၤ. ဒီးအဝဲဒၣ်ဃ့ၢ်စံးဘၣ်က့ၤအပၢ်လီၤ."}
+{"ref": "Genesis 29:13", "kind": "loop", "severity": "low", "note": "kiss duplicated; embrace lost", "fix": "ဒီးတုၤစီၤလၤဘၣ်နၢ်ဟူအဒီပုၢ်ဝဲၢ်မုၣ်အဖိခွါစီၤယၤကိာ်အကစီၣ်ဒီး, တၢ်မၤအသးလၢအဃ့ၢ်သဂၢၢ်အီၤ, ဒီးဖိးအီၤ, ဒီးနၢမူအီၤဒီးဆှၢအီၤဆူအဟံၣ်လီၤ. ဒီးအဝဲဒၣ်စံၣ်တဲၤတဲလီၤစီၤလၤဘၣ်လၢတၢ်တဖၣ်န့ၣ်ခဲလၢာ်လီၤ."}
+{"ref": "Genesis 29:15", "kind": "meaning", "severity": "medium", "note": "brother as 'son'; wages question garbled", "fix": "ဒီးစီၤလၤဘၣ်စံးဘၣ်စီၤယၤကိာ်, မ့ၢ်နမ့ၢ်ယဒီပုၢ်ဝဲၢ်ဒီး, နဂ့ၤမၤယတၢ်ကလီကလီစ့ၢ်ကီးဧါ. နဘူးနလဲမ့ၢ်မနုၤမနုၤလဲၣ်န့ၣ်စံးဘၣ်ယၤတက့ၢ်."}
+{"ref": "Genesis 29:16", "kind": "name", "severity": "high", "note": "daughters as sons; Leah and Rachel given male title; names as 'fathers'", "fix": "ဒီးစီၤလၤဘၣ်အိၣ်ဒီးအဖိမုၣ်ခံဂၤလီၤ. အဒိၣ်တဂၤအမံၤမ့ၢ်နီၢ်လ့ၤအၤ, ဒီးအဆံးတဂၤအမံၤမ့ၢ်နီၢ်ရၤဃ့လးလီၤ."}
+{"ref": "Genesis 29:17", "kind": "meaning", "severity": "high", "note": "weak eyes and beauty both rendered 'troubled heart'", "fix": "ဒီးနီၢ်လ့အၤန့ၣ်အမဲာ်ဖ့လီၤ. မ့မ့ၢ်နီၢ်ရၤဃ့လးတဂၤန့ၣ်အိၣ်ဒီးအဃံအလၤ, ဒီးအက့ၢ်အဂီၤဂ့ၤလီၤ."}
+{"ref": "Genesis 29:18", "kind": "name", "severity": "medium", "note": "daughter as son; Rachel male title", "fix": "ဒီးစီၤယၤကိာ်အဲၣ်နီၢ်ရၤဃ့လး, ဒီးစံးဝဲဒၣ်, ယကမၤနတၢ်နွံနံၣ်လၢနီၢ်ရၤဃ့လး, နဖိမုၣ်အဆံးတဂၤအဂီၢ်လီၤ."}
+{"ref": "Genesis 29:19", "kind": "meaning", "severity": "low", "note": "'another man' as 'many people'", "fix": "ဒီးစီၤလၤဘၣ်စံးဝဲဒၣ်, ယဟ့ၣ်အီၤလၢနၤန့ၣ်ဂ့ၤန့ၢ်ယဟ့ၣ်အီၤလၢပှၤဂၤတက့ၢ်လီၤ. အိၣ်ဒီးယၤတက့ၢ်."}
+{"ref": "Genesis 29:20", "kind": "meaning", "severity": "medium", "note": "'a few days' rendered 'many days'", "fix": "ဒီးစီၤယၤကိာ်မၤတၢ်နွံနံၣ်လၢနီၢ်ရၤဃ့လးအဂီၢ်, ဒီးအိၣ်ဝဲလၢအမဲာ်ညါဒ်စှၤနံၤစှၤသီအသိး, လၢအအဲၣ်အီၤအဃိလီၤ."}
+{"ref": "Genesis 29:22", "kind": "meaning", "severity": "medium", "note": "men of the place as 'fathers of the earth'; feast as 'trouble'", "fix": "ဒီးစီၤလၤဘၣ်ဒုးအိၣ်ဖှိၣ်ရိဖှိၣ်ပှၤကညီအိၣ်ဝဲလၢအလီၢ်တပူၤန့ၣ်ခဲလၢာ်, ဒီးမၤတၢ်အီၣ်တၢ်အီလီၤ."}
+{"ref": "Genesis 29:23", "kind": "name", "severity": "medium", "note": "Leah called a son with male title", "fix": "ဒီးတၢ်မၤအသးလၢမုၢ်နၤန့ၣ်, လၢအဟံးန့ၢ်အဖိမုၣ်နီၢ်လ့ၤအၤ, ဒီးဆှၢဝဲဆူအအိၣ်, ဒီးအဝဲဒၣ်လဲၤနုာ်ဆူအအိၣ်လီၤ."}
+{"ref": "Genesis 29:24", "kind": "name", "severity": "medium", "note": "Zilpah given male title; maidservant lost", "fix": "ဒီးစီၤလၤဘၣ်ဟ့ၣ်အကုၢ်ပိာ်မုၣ်နီၢ်စံၤလပၤ, လၢအဖိမုၣ်နီၢ်လ့ၤအၤလၢအကုၢ်ပိာ်မုၣ်အဂီၢ်လီၤ."}
+{"ref": "Genesis 29:25", "kind": "meaning", "severity": "high", "note": "'I worked for Rachel' garbled; 'deceived me' as 'made me empty'", "fix": "ဒီးတၢ်မၤအသးလၢမုၢ်ဆ့ၣ်ထီၣ်န့ၣ်, ကွၢ်ကွၢ်, မ့ၢ်နီၢ်လ့ၤအၤလီၤ. ဒီးအဝဲဒၣ်စံးဘၣ်စီၤလၤဘၣ်, တၢ်လၢနမၤယၤမ့ၢ်မနုၤလဲၣ်. ယမၤနတၢ်လၢနီၢ်ရၤဃ့လးအဂီၢ်တမ့ၢ်ဘၣ်ဧါ. ဒီးနလီန့ၢ်ယၤမ့ၢ်အဘၣ်မနုၤလဲၣ်."}
+{"ref": "Genesis 29:26", "kind": "meaning", "severity": "medium", "note": "younger before older garbled", "fix": "ဒီးစီၤလၤဘၣ်စံးဝဲဒၣ်, ဟ့ၣ်ဆိပှၤအဆံးလၢအဝဲၢ်ကိအမဲာ်ညါန့ၣ်, တမၤဘၣ်ဘၣ်လၢပလီၢ်တပူၤအံၤဘၣ်."}
+{"ref": "Genesis 29:27", "kind": "meaning", "severity": "high", "note": "'complete this week' rendered 'seven years'", "fix": "မၤပှဲၤထီၣ်အဝဲတဂၤန့ၣ်အတနွံတက့ၢ်. ဒီးပကဟ့ၣ်အီၤစ့ၢ်ကီးလၢနၤလၢနမၤတၢ်လၢနကမၤဒီးယၤနွံနံၣ်အဂၤတဖၣ်အဃိလီၤ."}
+{"ref": "Genesis 29:28", "kind": "meaning", "severity": "high", "note": "week rendered 'two years'", "fix": "ဒီးစီၤယၤကိာ်မၤဝဲဒ်န့ၣ်, ဒီးမၤပှဲၤထီၣ်အဝဲတဂၤန့ၣ်အတနွံ, ဒီးအဝဲဒၣ်ဟ့ၣ်အီၤလၢအဖိမုၣ်နီၢ်ရၤဃ့လးလၢအမါစ့ၢ်ကီးလီၤ."}
+{"ref": "Genesis 29:29", "kind": "name", "severity": "medium", "note": "Bilhah given male title", "fix": "ဒီးစီၤလၤဘၣ်ဟ့ၣ်အကုၢ်ပိာ်မုၣ်နီၢ်ဘံၤလဟၤလၢအဖိမုၣ်နီၢ်ရၤဃ့လးအကုၢ်ပိာ်မုၣ်အဂီၢ်လီၤ."}
+{"ref": "Genesis 29:30", "kind": "meaning", "severity": "low", "note": "'another' seven years lost", "fix": "ဒီးလဲၤနုာ်ဝဲစ့ၢ်ကီးဆူနီၢ်ရၤဃ့လးအအိၣ်, ဒီးအဲၣ်စ့ၢ်ကီးနီၢ်ရၤဃ့လးဒိၣ်န့ၢ်နီၢ်လ့အၤတက့ၢ်, ဒီးမၤကဒီးအတၢ်နွံနံၣ်တဂၤတဖၣ်ဒီးအီၤလီၤ."}
+{"ref": "Genesis 29:31", "kind": "meaning", "severity": "high", "note": "unloved and barren rendered 'not her heart'; womb opened lost", "fix": "ဒီးယွၤထံၣ်ဝဲလၢနီၢ်လ့ၤအၤဘၣ်တၢ်သးဟ့အီၤ, ဒီးအိးထီၣ်အဒၢလီၢ်လီၤ. မ့မ့ၢ်နီၢ်ရၤဃ့လးမ့ၢ်ပှၤတူာ်ဖိလီၤ."}
+{"ref": "Genesis 29:32", "kind": "meaning", "severity": "high", "note": "Reuben's naming lost; husband rendered 'my son'", "fix": "ဒီးနီၢ်လ့ၤအၤဒၢထီၣ်, ဒီးဆံးစၢ်န့ၢ်အဖိခွါလီၤ. ဒီးယုၢ်အမံၤလၢစီၤရူၤဘ့ၣ်လီၤ. အဂ့ၢ်ဒ်အံၤ, စံးဝဲဒၣ်, ယွၤကွၢ်က့ၤယတၢ်နးတၢ်ဖှီၣ်လီၤ. အဂ့ၢ်ဒ်အံၤ, ခဲကနံၣ်အံၤယဝၤကအဲၣ်ယၤလီၤ."}
+{"ref": "Genesis 29:33", "kind": "name", "severity": "high", "note": "conceived as 'rested'; Simeon rendered as Aram", "fix": "ဒီးဒၢထီၣ်ကဒီးတစု, ဒီးဆံးစၢ်န့ၢ်အဖိခွါ, ဒီးစံးဝဲဒၣ်, မ့ၢ်ယွၤနၢ်ဟူလၢယဘၣ်တၢ်သးဟ့ယၤဒီး, ဟ့ၣ်လီၤယၤလၢအဝဲအံၤစ့ၢ်ကီးလီၤ. ဒီးယုၢ်အမံၤလၢစီၤစူၤမ့းအိၣ်လီၤ."}
+{"ref": "Genesis 29:34", "kind": "meaning", "severity": "high", "note": "husband rendered 'my wife'; conceived as 'rested'", "fix": "ဒီးဒၢထီၣ်ကဒီးတစု, ဒီးဆံးစၢ်န့ၢ်အဖိခွါ, ဒီးစံးဝဲဒၣ်, အအံၤတဘျီယဝၤကဘျုးအသးဒီးယၤလၢယဆံးစၢ်န့ၢ်အဖိခွါသၢဂၤအဃိလီၤ. မၤသးဒ်န့ၣ်ဒီးယုၢ်ဝဲအမံၤလၢစီၤလ့ၤဝံလီၤ."}
+{"ref": "Genesis 29:35", "kind": "loop", "severity": "high", "note": "praise line repeated three times; Judah's naming lost; 'stopped bearing' as 'Judahites must not bear me'", "fix": "ဒီးဒၢထီၣ်ကဒီးတစု, ဒီးဆံးစၢ်န့ၢ်အဖိခွါ, ဒီးစံးဝဲဒၣ်, ခဲကနံၣ်အံၤယကစံးထီၣ်ပတြၢၤယွၤလီၤ. မၤသးဒ်န့ၣ်ဒီးယုၢ်ဝဲအမံၤလၢစီၤယူဒၤလီၤ. ဒီးဆံးစၢ်န့ၢ်တၢ်တၢ်န့ၣ်ဆိတ့ၢ်ဝဲလီၤ."}
+{"done": "Genesis 29", "verses": 35, "flagged": 33}
+{"ref": "Genesis 30:1", "kind": "meaning", "severity": "high", "note": "jealous of Jacob instead of her sister; 'had not borne' lost its negation; 'or I die' garbled", "fix": "ဒီးနီၢ်ရၤဃ့လးထံၣ်ဘၣ်ဝဲလၢအတဆံးစၢ်န့ၢ်ဘၣ်အဖိလၢစီၤယၤကိာ်အဂီၢ်ဘၣ်. ဒီးနီၢ်ရၤဃ့လးန့ၣ်သးက့ၣ်အဒီပုၢ်ဝဲၢ်မုၣ်, ဒီးစံးဘၣ်စီၤယၤကိာ်, ဟ့ၣ်ယၤလၢဖိတဖၣ်တက့ၢ်. မ့တမ့ၢ်ဘၣ်ဒီးယမ့ၢ်တၢ်သံလီၤ."}
+{"ref": "Genesis 30:2", "kind": "meaning", "severity": "high", "note": "angry rendered 'threw away'; withholding the fruit of the womb as 'hid your heart'", "fix": "ဒီးစီၤယၤကိာ်သးထီၣ်နီၢ်ရၤဃ့လး, ဒီးစံးဝဲဒၣ်, ယဲဒၣ်အံၤ, ယအိၣ်လၢယွၤအလီၢ်, လၢအတြီဃာ်ဒၢလီၢ်အတၤသၣ်ဒီးနၤဧါ."}
+{"ref": "Genesis 30:3", "kind": "name", "severity": "high", "note": "servant rendered 'Israelite'; Bilhah male title; 'bear on my knees' as 'bear me'", "fix": "ဒီးစံးဝဲဒၣ်, ကွၢ်ကွၢ်, ယကုၢ်ပိာ်မုၣ်နီၢ်ဘံၤလဟၤတဂၤအံၤ, လဲၤနုာ်ဆူအအိၣ်တက့ၢ်. ဒီးကဆံးစၢ်န့ၢ်ဝဲလၢယခီၣ်လ့ၢ်ခိၣ်အဖီခိၣ်, ဒီးယကန့ၢ်ဘၣ်ယဖိစ့ၢ်ကီးလၢအီၤလီၤ."}
+{"ref": "Genesis 30:4", "kind": "name", "severity": "medium", "note": "Jacob gives Bilhah to Rachel (giver reversed); male title", "fix": "ဒီးဟ့ၣ်အီၤလၢအကုၢ်ပိာ်မုၣ်နီၢ်ဘံၤလဟၤလၢအမါ, ဒီးစီၤယၤကိာ်လဲၤနုာ်ဆူအအိၣ်လီၤ."}
+{"ref": "Genesis 30:5", "kind": "meaning", "severity": "medium", "note": "conceived rendered 'rested'; male title", "fix": "ဒီးနီၢ်ဘံၤလဟၤန့ၢ်ဒၢထီၣ်, ဒီးဆံးစၢ်န့ၢ်အဖိခွါလၢစီၤယၤကိာ်အဂီၢ်လီၤ."}
+{"ref": "Genesis 30:6", "kind": "meaning", "severity": "high", "note": "'judged me' rendered 'did wrong to me'; Dan named as a king", "fix": "ဒီးနီၢ်ရၤဃ့လးစံးဝဲဒၣ်, ယွၤစံၣ်ညီၣ်ယကွီၢ်, ဒီးကနၣ်စ့ၢ်ကီးယကလုၢ်, ဒီးဟ့ၣ်လီၤယၤလၢယဖိခွါလီၤ. မၤသးဒ်န့ၣ်ဒီးယုၢ်ဝဲအမံၤလၢစီၤဒၣ်လီၤ."}
+{"ref": "Genesis 30:7", "kind": "meaning", "severity": "medium", "note": "'a second son' rendered 'two sons'; male title", "fix": "ဒီးနီၢ်ရၤဃ့လးအကုၢ်ပိာ်မုၣ်နီၢ်ဘံၤလဟၤန့ၣ်ဒၢထီၣ်ကဒီးတစု, ဒီးဆံးစၢ်န့ၢ်အဖိခွါခံဂၤတဂၤလၢစီၤယၤကိာ်အဂီၢ်လီၤ."}
+{"ref": "Genesis 30:8", "kind": "meaning", "severity": "high", "note": "'did wrong to me'; Naphtali garbled", "fix": "ဒီးနီၢ်ရၤဃ့လးစံးဝဲဒၣ်, ယကနိဒီးယဒီပုၢ်ဝဲၢ်မုၣ်လၢယွၤအတၢ်ကနိတဖၣ်, ဒီးယမၤနၢၤတၢ်လီၤ. ဒီးယုၢ်ဝဲအမံၤလၢစီၤနးသၤလံလီၤ."}
+{"ref": "Genesis 30:9", "kind": "meaning", "severity": "high", "note": "'stopped bearing' rendered 'raised up'; Zilpah rendered 'camel'", "fix": "ဒီးနီၢ်လ့ၤအၤထံၣ်ဝဲလၢအဆံးစၢ်န့ၢ်တၢ်န့ၣ်ဆိတ့ၢ်ဝဲ, ဒီးဟံးန့ၢ်အကုၢ်ပိာ်မုၣ်နီၢ်စံၤလပၤဒီးဟ့ၣ်အီၤလၢစီၤယၤကိာ်လၢအမါလီၤ."}
+{"ref": "Genesis 30:10", "kind": "name", "severity": "high", "note": "servant rendered 'Israelite'; Zilpah male title", "fix": "ဒီးနီၢ်လ့ၤအၤအကုၢ်ပိာ်မုၣ်နီၢ်စံၤလပၤန့ၣ်ဆံးစၢ်န့ၢ်အဖိခွါလၢစီၤယၤကိာ်အဂီၢ်လီၤ."}
+{"ref": "Genesis 30:11", "kind": "meaning", "severity": "medium", "note": "'named him Gad' became 'his father was Gad'", "fix": "ဒီးနီၢ်လ့ၤအၤစံးဝဲဒၣ်, ပှၤတဖု, ဒီးယုၢ်အမံၤလၢစီၤကးလီၤ."}
+{"ref": "Genesis 30:12", "kind": "name", "severity": "high", "note": "servant as 'Israelite'; 'second son' as 'two sons'", "fix": "ဒီးနီၢ်လ့ၤအၤအကုၢ်ပိာ်မုၣ်နီၢ်စံၤလပၤဆံးစၢ်န့ၢ်အဖိခွါလၢစီၤယၤကိာ်အဂီၢ်ခံဂၤတဂၤလီၤ."}
+{"ref": "Genesis 30:13", "kind": "name", "severity": "high", "note": "Asher named Israel; happy as 'pitied'; daughters as sons", "fix": "ဒီးနီၢ်လ့ၤအၤစံးဝဲဒၣ်, ယဘၣ်တၢ်အမုာ်လီၤ. အဂ့ၢ်ဒ်အံၤ, ပှၤပိာ်မုၣ်တဖၣ်ကကိးယၤလၢပှၤဘၣ်တၢ်အမုာ်လီၤ. ဒီးယုၢ်ဝဲအမံၤလၢစီၤအၤရှ့ၢ်လီၤ."}
+{"ref": "Genesis 30:14", "kind": "meaning", "severity": "high", "note": "wheat harvest and mandrakes lost; Leah made Reuben's father", "fix": "ဒီးကူးဘုကၠူၣ်အမုၢ်နံၤတဖၣ်န့ၣ်စီၤရူၤဘ့ၣ်လဲၤတၢ်, ဒီးထံၣ်န့ၢ်ဒူးဒးသၣ်လၢပျီပူၤ, ဒီးဟဲက့ၤစိာ်ဝဲဆူအမိၢ်နီၢ်လ့ၤအၤအအိၣ်လီၤ. ဒီးနီၢ်ရၤဃ့လးစံးဘၣ်နီၢ်လ့ၤအၤ, ဟ့ၣ်စာ်ယၤလၢနဖိခွါအဒူးဒးသၣ်တနီၤတက့ၢ်."}
+{"ref": "Genesis 30:15", "kind": "meaning", "severity": "high", "note": "husband rendered 'my wife'; mandrakes as 'bracelet'; the night's exchange lost", "fix": "ဒီးစံးဘၣ်အီၤ, နဟံးထီၣ်ကွံာ်ယဝၤန့ၣ်မ့ၢ်တၢ်အဆံးဧါ, ဒီးနကဟံးထီၣ်ကွံာ်စ့ၢ်ကီးယဖိခွါအဒူးဒးသၣ်ဧါ. ဒီးနီၢ်ရၤဃ့လးစံးဝဲဒၣ်, အဂ့ၢ်မ့ၢ်ဒ်န့ၣ်ဒီးကမံဃုာ်ဒီးနၤခဲမုၢ်နၤအံၤလၢနဖိခွါအဒူးဒးသၣ်အဃိလီၤ."}
+{"ref": "Genesis 30:16", "kind": "meaning", "severity": "medium", "note": "'hired you' rendered 'commanded you'; stray 'O God'", "fix": "ဒီးလၢမုၢ်ဟါန့ၣ်စီၤယၤကိာ်ဟဲက့ၤထီၣ်လၢပျီပူၤ, ဒီးနီၢ်လ့ၤအၤလဲၤသဂၢၢ်အီၤ, ဒီးစံးဝဲဒၣ်, နဘၣ်ဟဲဆူယအိၣ်လီၤ. အဂ့ၢ်ဒ်အံၤ, ယမၢလဲနၤလၢယဖိခွါအဒူးဒးသၣ်လီၤ. ဒီးမံဃုာ်ဝဲဒီးအီၤလၢမုၢ်နၤန့ၣ်လီၤ."}
+{"ref": "Genesis 30:17", "kind": "meaning", "severity": "high", "note": "'fifth son' rendered 'son of the fortieth year'; conceived as 'rested'", "fix": "ဒီးယွၤကနၣ်နီၢ်လ့ၤအၤအကလုၢ်, ဒီးအဝဲဒၣ်ဒၢထီၣ်ဝဲ, ဒီးဆံးစၢ်န့ၢ်အဖိခွါလၢစီၤယၤကိာ်အဂီၢ်ယဲၢ်ဂၤတဂၤလီၤ."}
+{"ref": "Genesis 30:18", "kind": "name", "severity": "high", "note": "servant as 'Israelite'; husband as 'wife'; Issachar garbled", "fix": "ဒီးနီၢ်လ့ၤအၤစံးဝဲဒၣ်, ယွၤဟ့ၣ်လီၤယၤလၢယဘူးယလဲလၢယဟ့ၣ်ယကုၢ်ပိာ်မုၣ်လၢယဝၤအဃိလီၤ. ဒီးယုၢ်ဝဲအမံၤလၢစီၤယံးစၣ်ကၢ်လီၤ."}
+{"ref": "Genesis 30:19", "kind": "meaning", "severity": "high", "note": "'sixth son' rendered 'six daughters'", "fix": "ဒီးနီၢ်လ့ၤအၤဒၢထီၣ်ကဒီးတစု, ဒီးဆံးစၢ်န့ၢ်အဖိခွါလၢစီၤယၤကိာ်အဂီၢ်ဃုဂၤတဂၤလီၤ."}
+{"ref": "Genesis 30:20", "kind": "meaning", "severity": "high", "note": "'will honor me' rendered 'will do wrong to me'; six sons and Zebulun's naming garbled; truncated", "fix": "ဒီးနီၢ်လ့ၤအၤစံးဝဲဒၣ်, ယွၤနီၤဟ့ၣ်ယၤလၢတၢ်နီၤဟ့ၣ်အဂ့ၤလီၤ. ခဲကနံၣ်အံၤယဝၤကအိၣ်ဃုာ်ဒီးယၤလၢယဆံးစၢ်န့ၢ်အဖိခွါဃုဂၤအဃိလီၤ. ဒီးယုၢ်ဝဲအမံၤလၢစီၤစဘူလိၣ်လီၤ."}
+{"ref": "Genesis 30:21", "kind": "missing", "severity": "medium", "note": "Dinah's naming lost; daughter given male title", "fix": "လၢခံက့ၤဒီးဆံးစၢ်န့ၢ်အဖိမုၣ်တဂၤ, ဒီးယုၢ်ဝဲအမံၤလၢနီၢ်ဒံနၤလီၤ."}
+{"ref": "Genesis 30:22", "kind": "meaning", "severity": "medium", "note": "remembered as 'knew'; opening the womb as 'raised her head'", "fix": "ဒီးယွၤသ့ၣ်နီၣ်ထီၣ်က့ၤနီၢ်ရၤဃ့လး, ဒီးယွၤကနၣ်အကလုၢ်, ဒီးအိးထီၣ်အဒၢလီၢ်န့ၣ်လီၤ."}
+{"ref": "Genesis 30:23", "kind": "meaning", "severity": "low", "note": "conceived as 'trouble'", "fix": "ဒီးအဝဲဒၣ်ဒၢထီၣ်ဒီးဆံးစၢ်န့ၢ်အဖိခွါ, ဒီးစံးဝဲဒၣ်, ယွၤမၤပူၤမၤဖျဲးယၤဒီးတၢ်ဒုၣ်ဒွဲၣ်ယၤလီၤ."}
+{"ref": "Genesis 30:24", "kind": "missing", "severity": "high", "note": "naming of Joseph lost", "fix": "ဒီးယုၢ်ဝဲအမံၤလၢစီၤယိၤသးလီၤ. ဒီးစံးဝဲဒၣ်, ယွၤကဟ့ၣ်ဒံးယၤလၢဖိခွါအဂၤတဂၤလီၤ."}
+{"ref": "Genesis 30:25", "kind": "meaning", "severity": "medium", "note": "Joseph rendered 'me'; Laban as addressee lost", "fix": "ဒီးနီၢ်ရၤဃ့လးဆံးစၢ်န့ၢ်စီၤယိၤသးဝံၤဒီး, တၢ်မၤအသးလၢစီၤယၤကိာ်စံးဘၣ်စီၤလၤဘၣ်, ပျၢ်ယၤဒ်သိးယကက့ၤက့ၤဆူယလီၢ်ဒၣ်ယဲ, ဒီးဆူယကီၢ်ဒၣ်ယဲန့ၣ်တက့ၢ်."}
+{"ref": "Genesis 30:27", "kind": "meaning", "severity": "high", "note": "'the LORD blessed me' rendered 'did wrong to me'", "fix": "ဒီးစီၤလၤဘၣ်စံးဘၣ်အီၤ, ယဘၣ်ဘျုးဘၣ်ဖှိၣ်လၢနမဲာ်ညါစ့ၢ်ကီးဧါ. ယဖးတၢ်ဒီးယသ့ၣ်ညါလၢယွၤဆိၣ်ဂ့ၤယၤလၢနဃိလီၤ."}
+{"ref": "Genesis 30:28", "kind": "meaning", "severity": "low", "note": "wages as 'precious things'", "fix": "ဒီးစံးဝဲဒၣ်, ပာ်နဘူးနလဲဒီးယကဟ့ၣ်ယဲလီၤ."}
+{"ref": "Genesis 30:29", "kind": "loop", "severity": "low", "note": "clause duplicated", "fix": "ဒီးစံးဘၣ်အီၤ, ယမၤနတၢ်, ဒီးနဆၣ်ဖိကီၢ်ဖိအဒၢအိၣ်ဒီးယၤဒ်လဲၣ်ဒ်လဲၣ်န့ၣ်နသ့ၣ်ညါလီၤ."}
+{"ref": "Genesis 30:30", "kind": "meaning", "severity": "high", "note": "increase lost; blessing rendered 'made you rest'", "fix": "အဂ့ၢ်ဒ်အံၤ, လၢယတချုးဟဲဒံးဘၣ်န့ၣ်နတၢ်အိၣ်ဝဲစှၤမးလီၤ. ဒီးဖျိးထီၣ်လံအါအါကလဲာ်လံ. ဒီးယွၤဆိၣ်ဂ့ၤနၤလၢယခီၣ်အဃိလီၤ. ဒီးခဲကနံၣ်အံၤယကမၤစ့ၢ်ကီးလၢယဟံၣ်ဒၣ်ယဲအဂီၢ်အကတီၢ်ဖဲလဲၣ်."}
+{"ref": "Genesis 30:31", "kind": "meaning", "severity": "medium", "note": "'tend and watch your flock' rendered 'put'", "fix": "ဒီးစံးဘၣ်အီၤ, ယဘၣ်ဟ့ၣ်နၤလၢမနုၤတမံၤလဲၣ်. ဒီးစီၤယၤကိာ်စံးဘၣ်အီၤ, နတဘၣ်ဟ့ၣ်ယၤလၢတၢ်နီတမံၤဘၣ်. နမ့ၢ်မၤတၢ်အံၤတမံၤလၢယဂီၢ်ဒီး, ယကကွၢ်, ဒီးပၢၤကဒီးနသိဒီးမဲာ်တဲးလဲးလီၤ."}
+{"ref": "Genesis 30:32", "kind": "meaning", "severity": "high", "note": "flock as 'your son's hand'; lambs as sons; speckled as 'troubled'", "fix": "တၢ်လၢမုၢ်မဆါတနံၤအံၤယကလဲၤခီတူာ်နသိဒီးမဲာ်တဲးလဲးခဲလၢာ်, ဒီးဟီထီၣ်ကွံာ်ဖဲန့ၣ်ကယဲၢ်ဆၣ်ဖိကီၢ်ဖိလၢအကံၣ်စံၣ်ဘှဲ, ဒီးကံၣ်ဖျၢၣ်သလၢၣ်တဒုလၢ်လၢ်, ဒီးကယဲၢ်ဆၣ်ဖိကီၢ်ဖိလၢအဃးလၢသိတဖၣ်အကျါ, တဒုလၢ်လၢ်, ဒီးတၢ်လၢအကံၣ်ဖျၢၣ်သလၢၣ်, ဒီးကံၣ်စံၣ်ဘှဲလၢမဲာ်တဲးလဲးအကျါန့ၣ်လီၤ. ဒီးတၢ်န့ၣ်ကမ့ၢ်ယဘူးယလဲလီၤ."}
+{"ref": "Genesis 30:33", "kind": "meaning", "severity": "high", "note": "tomorrow as 'today'; 'counted stolen' as 'make trouble'", "fix": "ဒီးတုၤနဟဲလီၤလၢယဘူးယလဲအဂ့ၢ်ဒီး, ယတၢ်တီတၢ်လိၤကအုၣ်အသးလၢယဂီၢ်လၢမုၢ်တနံၤခဲကိာ်န့ၣ်လီၤ. ကယဲၢ်တၢ်လၢအတကံၣ်စံၣ်ဘှဲဘၣ်, ဒီးတကံၣ်ဖျၢၣ်သလၢၣ်ဘၣ်လၢမဲာ်တဲးလဲးအကျါ, ဒီးတဃးဘၣ်လၢသိအကျါဘၣ်န့ၣ်, ကကဲထီၣ်တၢ်ဟုၣ်တၢ်ဒီးယၤလီၤ."}
+{"ref": "Genesis 30:35", "kind": "meaning", "severity": "high", "note": "markings garbled; sons rendered 'fathers'", "fix": "ဒီးတၢ်လၢမုၢ်နံၤန့ၣ်ဟီထီၣ်ကွံာ်မဲာ်တဲးလဲးအဖါလၢအကံၣ်တပလူာ်တပလူာ်, ဒီးကံၣ်ဖျၢၣ်သလၢၣ်, ဒီးကယဲၢ်မဲာ်တဲးလဲးအမိၢ်လၢအကံၣ်စံၣ်ဘှဲ, ဒီးကံၣ်ဖျၢၣ်သလၢၣ်, ဒီးကယဲၢ်တၢ်လၢအအိၣ်ဒီးတၢ်အဝါလၢအလိၤ, ကယဲၢ်တၢ်လၢအဃးလၢသိအကျါခဲလၢာ်, ဒီးဟ့ၣ်ဝဲလၢအဖိခွါတဖၣ်အစုပူၤလီၤ."}
+{"ref": "Genesis 30:36", "kind": "meaning", "severity": "medium", "note": "three days' journey rendered 'three years'", "fix": "ဒီးပာ်သၢသီကျဲလၢအကစၢ်ဒၣ်ဝဲဒီးစီၤယၤကိာ်အဘၢၣ်စၢၤလီၤ. ဒီးစီၤယၤကိာ်ကွၢ်စီၤလၤဘၣ်အသိဒီးမဲာ်တဲးလဲးလၢအအိၣ်လီၤတဲာ်တဖၣ်န့ၣ်လီၤ."}
+{"ref": "Genesis 30:37", "kind": "meaning", "severity": "high", "note": "trees rendered 'fire', 'Israel'; peeling as 'bore'", "fix": "ဒီးစီၤယၤကိာ်ဟံးန့ၢ်နီၣ်ဘိလၢသ့ၣ်လံးဘန့ၤအသံကစဲာ်, ဒီးလၢသ့ၣ်လူးစး, ဒီးလၢသ့ၣ်ဧၢ်မိၣ်, ဒီးကုၣ်လီၤအဘိဝါလၢအလိၤ, ဒီးဒုးအိၣ်ဖျါထီၣ်တၢ်အဝါလၢအလိၤလီၤ."}
+{"ref": "Genesis 30:38", "kind": "meaning", "severity": "medium", "note": "mating rendered 'struggled'; poles as 'bracelets'", "fix": "ဒီးတုၤသိဒီးမဲာ်တဲးလဲးတဖၣ်ဟဲအီထံဒီး, ပာ်နီၣ်ဘိလၢအကုၣ်လီၤတဖၣ်လၢနီၣ်အီထံအပူၤ, လၢကျိးဧိၤကျးဧိၤအပူၤလၢသိဒီးမဲာ်တဲးလဲးတဖၣ်အမဲာ်ညါ, ဒီးတုၤအဟဲအီထံဒီး, ဒၢထီၣ်လီၤ."}
+{"ref": "Genesis 30:39", "kind": "meaning", "severity": "high", "note": "sheep rendered 'fire'; markings as 'camel'", "fix": "ဒီးသိဒီးမဲာ်တဲးလဲးတဖၣ်ဒၢထီၣ်လၢနီၣ်ဘိတဖၣ်အမဲာ်ညါ, ဒီးဖှံလီၤသိဒီးမဲာ်တဲးလဲးတဖၣ်လၢအကံၣ်တပလူာ်တပလူာ်, ကံၣ်စံၣ်ဘှဲ, ဒီးကံၣ်ဖျၢၣ်သလၢၣ်လီၤ."}
+{"ref": "Genesis 30:40", "kind": "meaning", "severity": "medium", "note": "facing the striped animals garbled", "fix": "ဒီးစီၤယၤကိာ်နီၤဖးသိဖိတဖၣ်, ဒီးပာ်သိဒီးမဲာ်တဲးလဲးသ့ၣ်တဖၣ်အမဲာ်ဆူတၢ်လၢအကံၣ်တပလူာ်တပလူာ်, ဒီးကယဲၢ်အဃးလၢစီၤလၤဘၣ်အသိဒီးမဲာ်တဲးလဲးအကျါလီၤ. ဒီးပာ်အဆၣ်ဖိကီၢ်ဖိအဖုဒၣ်ဝဲတဖၣ်လၢတၢ်တပူၤဒၣ်, ဒီးတပာ်ဘၣ်တပူၤဃီဒီးစီၤလၤဘၣ်အသိဒီးမဲာ်တဲးလဲးတဖၣ်ဘၣ်."}
+{"ref": "Genesis 30:41", "kind": "meaning", "severity": "high", "note": "poles as 'bracelets'; strong as 'happy'", "fix": "ဒီးဖဲဒၣ်တၢ်အဂံၢ်ဆူၣ်အဘါဆူၣ်တဖၣ်ဒၢထီၣ်ဝဲတဘျီလၢ်လၢ်န့ၣ်တၢ်မၤအသးလၢစီၤယၤကိာ်ပာ်နီၣ်ဘိတဖၣ်လၢကျိးဧိၤကျးဧိၤအပူၤလၢသိဒီးမဲာ်တဲးလဲးအမဲာ်ညါဒ်သိးအကဒၢထီၣ်လၢနီၣ်ဘိတဖၣ်အကျါလီၤ."}
+{"ref": "Genesis 30:42", "kind": "meaning", "severity": "high", "note": "weak and strong animals all rendered 'precious things'", "fix": "မ့မ့ၢ်ဘၣ်လၢတၢ်အဂံၢ်စၢ်ဘါစၢ်ဒီး, တပာ်ဘၣ်ဝဲလၢအပူၤဘၣ်. မၤသးဒ်န့ၣ်ဒီးတၢ်လၢအဂံၢ်စၢ်ဘါစၢ်တဖၣ်န့ၣ်မ့ၢ်စီၤလၤဘၣ်အတၢ်, ဒီးတၢ်လၢအဂံၢ်ဆူၣ်အဘါဆူၣ်န့ၣ်မ့ၢ်စီၤယၤကိာ်အတၢ်လီၤ."}
+{"ref": "Genesis 30:43", "kind": "meaning", "severity": "high", "note": "'prospered' rendered 'did wrong'; servants and camels garbled", "fix": "ဒီးတၢ်လၢပှၤတဂၤန့ၣ်ဖျိးထီၣ်အါအါကလဲာ်, ဒီးအိၣ်ဒီးသိဒီးမဲာ်တဲးလဲးအါဖု, ဒီးကုၢ်ပိာ်မုၣ်, ဒီးကုၢ်ပိာ်ခွါ, ဒီးကီၤလၤအူး, ဒီးကသ့ၣ်ယီၤသ့ၣ်တဖၣ်လီၤ."}
+{"done": "Genesis 30", "verses": 43, "flagged": 41}
+{"ref": "Genesis 31:1", "kind": "name", "severity": "high", "note": "Laban's sons turned into a string of names; honor rendered 'goodness put away'", "fix": "ဒီးနၢ်ဟူဝဲလၢစီၤလၤဘၣ်အဖိခွါတဖၣ်အတၢ်ကတိၤလၢအစံးဝဲ, စီၤယၤကိာ်ဟံးန့ၢ်ကွံာ်ကယဲၢ်တၢ်လၢအအိၣ်ဒီးပပၢ်, ဒီးမ့ၢ်တၢ်လၢအအိၣ်တ့ၢ်ဒီးပပၢ်သတးဒီး, န့ၢ်ဘၣ်တၢ်လၤကပီၤအံၤခဲလၢာ်လီၤ."}
+{"ref": "Genesis 31:2", "kind": "meaning", "severity": "medium", "note": "'as before' rendered 'as today'", "fix": "ဒီးစီၤယၤကိာ်ကွၢ်စီၤလၤဘၣ်အမဲာ်, ဒီးထံၣ်ဝဲလၢအတဘၣ်အမဲာ်ဒ်လၢမဟါမဟိအသိးန့ၣ်ဘၣ်လီၤ."}
+{"ref": "Genesis 31:4", "kind": "meaning", "severity": "medium", "note": "flock rendered 'water children'", "fix": "ဒီးစီၤယၤကိာ်မၢပှၤလဲၤကိးန့ၢ်နီၢ်ရၤဃ့လး, ဒီးနီၢ်လ့ၤအၤဆူပျီပူၤ, ဆူအသိဒီးမဲာ်တဲးလဲးအအိၣ်,"}
+{"ref": "Genesis 31:5", "kind": "meaning", "severity": "low", "note": "'as before' rendered 'as today'", "fix": "ဒီးစံးဘၣ်အီၤ, ယကွၢ်သုပၢ်အမဲာ်လၢအတဘၣ်ယၤဒ်လၢမဟါမဟိအသိးန့ၣ်ဘၣ်. ဘၣ်ဆၣ်ဒီးယပၢ်အကစၢ်န့ၣ်အိၣ်တ့ၢ်ဒီးယၤလီၤ."}
+{"ref": "Genesis 31:7", "kind": "meaning", "severity": "medium", "note": "wages rendered 'happenings'; tricks as 'destroyed'", "fix": "ဒီးသုပၢ်န့ၢ်လီန့ၢ်ယၤ, ဒီးလဲက့ၤလံယဘူးယလဲဆံဆဲၣ်ဘျီလံ. ဘၣ်ဆၣ်ဒီးယွၤတဟ့ၣ်အမၤအၢဘၣ်ယၤနီတမံၤဘၣ်."}
+{"ref": "Genesis 31:8", "kind": "meaning", "severity": "medium", "note": "speckled and spotted as 'trouble people'", "fix": "အဝဲဒၣ်မ့ၢ်စံးဒ်အံၤ, တၢ်ကံၣ်စံၣ်ဘှဲကကဲထီၣ်နဘူးနလဲန့ၣ်ဒီး, သိဒီးမဲာ်တဲးလဲးတဖၣ်ဆံးစၢ်တၢ်ကံၣ်စံၣ်ဘှဲဒီဖုညါလီၤ. မ့ၢ်စံးဒ်အံၤ, တၢ်ကံၣ်တပလူာ်တပလူာ်ကကဲထီၣ်နဘူးနလဲန့ၣ်ဒီး, သိဒီးမဲာ်တဲးလဲးတဖၣ်ဆံးစၢ်တၢ်ကံၣ်တပလူာ်တပလူာ်ဒီဖုညါလီၤ."}
+{"ref": "Genesis 31:9", "kind": "meaning", "severity": "medium", "note": "herds rendered 'heads'", "fix": "ဒီးယွၤထုးထီၣ်ကွံာ်သုပၢ်အဆၣ်ဖိကီၢ်ဖိအဒၢ, ဒီးဟ့ၣ်လၢယၤလီၤ."}
+{"ref": "Genesis 31:10", "kind": "meaning", "severity": "high", "note": "dream rendered 'trouble'; rams and markings garbled", "fix": "ဒီးတၢ်ဆၢကတီၢ်လၢသိဒီးမဲာ်တဲးလဲးတဖၣ်ဒၢထီၣ်ဒီး, တၢ်မၤအသးလၢယကျ့ထီၣ်ယမဲာ်, ဒီးယထံၣ်တၢ်လၢယတၢ်မံမီၢ်အပူၤ, ဒီးကွၢ်ကွၢ်, မဲာ်တဲးလဲးဖါတဖၣ်လၢအစံၣ်ထီၣ်လၢမဲာ်တဲးလဲးတဖၣ်အလိၤန့ၣ်, မ့ၢ်အကံၣ်တပလူာ်တပလူာ်, ကံၣ်စံၣ်ဘှဲ, ဒီးကံၣ်စံၣ်ပိၣ်လီၤ."}
+{"ref": "Genesis 31:11", "kind": "meaning", "severity": "medium", "note": "'in the dream' rendered 'in my womb'", "fix": "ဒီးယွၤအကလူးစံးဘၣ်ယၤလၢတၢ်မံမီၢ်အပူၤ, ဒီးစံးဝဲဒၣ်, စီၤယၤကိာ်ဧၢ, ဒီးယစံး, ကွၢ်ကွၢ်, ယၤလီၤ."}
+{"ref": "Genesis 31:12", "kind": "loop", "severity": "high", "note": "'heads' repeated for each marking", "fix": "ဒီးအဝဲဒၣ်စံး, ကျ့ထီၣ်နမဲာ်, ဒီးကွၢ်, ကယဲၢ်မဲာ်တဲးလဲးဖါလၢအစံၣ်ထီၣ်လၢမဲာ်တဲးလဲးတဖၣ်အလိၤန့ၣ်မ့ၢ်အကံၣ်တပလူာ်တပလူာ်, ကံၣ်စံၣ်ဘှဲ, ကံၣ်စံၣ်ပိၣ်ခဲလၢာ်လီၤ. အဂ့ၢ်ဒ်အံၤ, တၢ်လၢစီၤလၤဘၣ်မၤနၤန့ၣ်ယထံၣ်ခဲလၢာ်လံ."}
+{"ref": "Genesis 31:13", "kind": "meaning", "severity": "high", "note": "anointing the pillar rendered 'bore a head'; vow garbled", "fix": "ယမ့ၢ်ဘ့ၤသ့လးအကစၢ်, ဖဲနဖှူတၢ်အထူၣ်တထူၣ်, ဖဲနဆိၣ်တၢ်ဆိၣ်ဒီးယၤလီၤ. ခဲကနံၣ်အံၤ, ဂဲၤဆၢထၢၣ်, ဟးထီၣ်ကွံာ်လၢကီၢ်ပူၤအံၤ, ဒီးက့ၤကဒါက့ၤဆူနဘူးနတံၢ်အကီၢ်တက့ၢ်."}
+{"ref": "Genesis 31:14", "kind": "meaning", "severity": "medium", "note": "question about portion and inheritance garbled", "fix": "ဒီးနီၢ်ရၤဃ့လး, ဒီးနီၢ်လ့ၤအၤစံးဆၢတၢ်, ဒီးစံးက့ၤအီၤ, တၢ်လၢပဂီၢ်, ဒီးတၢ်လၢပကန့ၢ်သါန့ၣ်အိၣ်ဒံးလၢပပၢ်အဟံၣ်ပူၤစ့ၢ်ကီးဧါ."}
+{"ref": "Genesis 31:15", "kind": "meaning", "severity": "high", "note": "foreigners as 'nations'; 'sold us' as 'brought us'; money as 'sheep'", "fix": "အဝဲဒၣ်ပာ်ပှၤဒ်ပှၤတခီဘီမုၢ်ဖိအသိးန့ၣ်တမ့ၢ်ဘၣ်ဧါ. အဂ့ၢ်ဒ်အံၤ, ဆါကွံာ်ပှၤ, ဒီးအီၣ်ကွံာ်စ့ၢ်ကီးပစ့လၢာ်စီဖ့ကလ့ၤလီၤ."}
+{"ref": "Genesis 31:16", "kind": "meaning", "severity": "medium", "note": "wealth as 'happenings'; children as sons", "fix": "အဂ့ၢ်ဒ်အံၤ, ကယဲၢ်တၢ်အစုလီၢ်အခီၣ်ခိၣ်လၢယွၤထုးထီၣ်ကွံာ်လၢပပၢ်န့ၣ်မ့ၢ်ပတၢ်, ဒီးပဖိပလံၤအတၢ်လီၤ. ဒီးခဲကနံၣ်အံၤ, ကယဲၢ်တၢ်လၢယွၤစံးဘၣ်နၤခဲလၢာ်န့ၣ်မၤတက့ၢ်."}
+{"ref": "Genesis 31:17", "kind": "meaning", "severity": "high", "note": "sons rendered 'fathers'; camels as 'servants'", "fix": "ဒီးစီၤယၤကိာ်ဂဲၤဆၢထၢၣ်, ဒီးပာ်အဖိခွါ, ဒီးအမါသ့ၣ်တဖၣ်လၢကီၤလၤအူးအခိၣ်,"}
+{"ref": "Genesis 31:18", "kind": "meaning", "severity": "high", "note": "livestock and goods rendered 'head'; Paddan-aram and Isaac garbled", "fix": "ဒီးဆှၢထီၣ်ကွံာ်အဆၣ်ဖိကီၢ်ဖိအဒၢခဲလၢာ်, ဒီးကယဲၢ်အတၢ်ဖိတၢ်လံၤလၢအန့ၢ်ဘၣ်, ဆၣ်ဖိကီၢ်ဖိအဒၢလၢအန့ၢ်တ့ၢ်, လၢအန့ၢ်ဘၣ်ဝဲလၢပၤဒနါရၣ်အပူၤ, ဒ်သိးအကလဲၤဆူအပၢ်စီၤအံၤစဲးအအိၣ်လၢကီၢ်ကနၤဧၣ်အပူၤလီၤ."}
+{"ref": "Genesis 31:19", "kind": "meaning", "severity": "high", "note": "shearing rendered 'camel'; household idols as 'bracelets'", "fix": "ဒီးစီၤလၤဘၣ်လဲၤတံာ်သိအဆူၣ်, ဒီးနီၢ်ရၤဃ့လးဟုၣ်န့ၢ်တ့ၢ်အပၢ်အတၢ်ဂီၤတရၤဖးလီၤ."}
+{"ref": "Genesis 31:20", "kind": "meaning", "severity": "high", "note": "'stole Laban's heart' rendered 'killed his heart'; stray 'I came'", "fix": "ဒီးစီၤယၤကိာ်ဟုၣ်န့ၢ်ပှၤစူၤရံဖိစီၤလၤဘၣ်အသးလီၤ. အဂ့ၢ်ဒ်အံၤ, တစံးဘၣ်အီၤလၢအဃ့ၢ်န့ၣ်ဘၣ်."}
+{"ref": "Genesis 31:21", "kind": "meaning", "severity": "high", "note": "crossing the river and Gilead garbled", "fix": "ဒီးဃ့ၢ်အဝဲဒၣ်ဒီးကယဲၢ်တၢ်လၢအအိၣ်ဒီးအီၤ, ဒီးဂဲၤဆၢထၢၣ်, ဒီးခီဂာ်ထံမိၢ်ပှၢ်, ဒီးဒိးအမဲာ်ဆူကစၢၢ်ကံးလဧးလီၤ."}
+{"ref": "Genesis 31:22", "kind": "missing", "severity": "high", "note": "third day and Jacob's flight lost: 'Laban said, Jacob returned'", "fix": "ဒီးသၢနံၤတနံၤန့ၣ်, ပှၤစံးဘၣ်စီၤလၤဘၣ်လၢစီၤယၤကိာ်ဃ့ၢ်လံန့ၣ်လီၤ."}
+{"ref": "Genesis 31:23", "kind": "meaning", "severity": "medium", "note": "relatives as 'fathers'; seven days as 'seven years'", "fix": "ဒီးဟံးန့ၢ်အဒီပုၢ်ဝဲၢ်တဖၣ်ဒီးအီၤ, ဒီးလူၤပိာ်အခံနွံသီကျဲ, ဒီးချုးန့ၢ်အီၤလၢကစၢၢ်ကံးလဧးအလိၤလီၤ."}
+{"ref": "Genesis 31:24", "kind": "meaning", "severity": "medium", "note": "dream rendered 'sword'", "fix": "ဒီးယွၤဟဲဆူပှၤစူၤရံဖိစီၤလၤဘၣ်အအိၣ်လၢတၢ်မံမီၢ်အပူၤလၢမုၢ်နၤ, ဒီးစံးဘၣ်အီၤ, ပလီၢ်နသးဒ်သိးနသုတစံးတၢ်လၢစီၤယၤကိာ်လၢတၢ်ဂ့ၤပၢၢ်လၢတၢ်အၢန့ၣ်နီတမံၤတဂ့ၤ."}
+{"ref": "Genesis 31:25", "kind": "meaning", "severity": "medium", "note": "Laban's brothers made Jacob's fathers; hill as 'camel'", "fix": "ဒီးစီၤလၤဘၣ်ချုးန့ၢ်စီၤယၤကိာ်လီၤ. ဒီးစီၤယၤကိာ်သူၣ်လီၤလံအဒဲလၢကစၢၢ်အလိၤန့ၣ်, ဒီးစီၤလၤဘၣ်ဒီးအဒီပုၢ်ဝဲၢ်သူၣ်လီၤဝဲလၢကစၢၢ်ကံးလဧးအလိၤလီၤ."}
+{"ref": "Genesis 31:26", "kind": "meaning", "severity": "high", "note": "stolen heart as 'killed my heart'; daughters as sons; captives as 'killed'", "fix": "ဒီးစီၤလၤဘၣ်စံးဘၣ်စီၤယၤကိာ်, နမၤဒ်လဲၣ်. နဟုၣ်န့ၢ်ယသး, ဒီးမိၤထီၣ်ကွံာ်ယဖိမုၣ်တဖၣ်ဒ်ပှၤလၢပှၤဖီၣ်န့ၢ်အီၤလၢနးအသိးမးလဲၣ်."}
+{"ref": "Genesis 31:27", "kind": "loop", "severity": "high", "note": "'return' and 'blessing' repeated; songs and instruments lost", "fix": "နဃ့ၢ်ခူသူၣ်, ဒီးနဟးထီၣ်ကစုဒု, ဒီးနတစံးဘၣ်ယၤဒ်သိးယကပျၢ်နၤဒီးတၢ်သးခု, ဒီးတၢ်သးဝံၣ်, ဒီးဒၢဧိၤတြၤဧိၤ, ဒီးတနၢ်တဖီန့ၣ်မ့ၢ်အဘၣ်မနုၤလဲၣ်."}
+{"ref": "Genesis 31:28", "kind": "meaning", "severity": "high", "note": "daughters as sons; 'done foolishly' lost", "fix": "ဒီးနတဒုးနၢမူဘၣ်ယၤလၢယဖိခွါ, ဒီးယဖိမုၣ်သ့ၣ်တဖၣ်န့ၣ်မးလဲၣ်. ခဲကနံၣ်အံၤနမၤပှၤဟးဂီၤဖိအတၢ်မၤလီၤ."}
+{"ref": "Genesis 31:29", "kind": "meaning", "severity": "high", "note": "'power to harm you' negated; last night as 'today'", "fix": "တၢ်အစိအကမီၤအိၣ်လၢယစုပူၤလၢယမၤအၢမၤနးသုသ့လီၤ. ဘၣ်ဆၣ်ဒီးသုပၢ်အကစၢ်ကတိၤတၢ်ဒီးယၤလၢမုၢ်နၤတနၤန့ၣ်ဒီးစံးဝဲဒၣ်, ပလီၢ်နသးဒ်သိးနသုတကတိၤတၢ်ဒီးစံးဘၣ်စီၤယၤကိာ်လၢတၢ်ဂ့ၤပၢၢ်လၢတၢ်အၢန့ၣ်တဂ့ၤ."}
+{"ref": "Genesis 31:30", "kind": "meaning", "severity": "high", "note": "'steal my gods' rendered 'kill my gods'", "fix": "ဒီးခဲကနံၣ်အံၤမ့ၢ်နသးသယုၢ်ဘၣ်နပၢ်အဟံၣ်ဒိၣ်မးဒီး, က့ၤဒီးနကက့ၤက့ၤလီၤ. နဟုၣ်န့ၢ်ယကစၢ်တဖၣ်န့ၣ်မ့ၢ်အဘၣ်မနုၤလဲၣ်."}
+{"ref": "Genesis 31:31", "kind": "meaning", "severity": "high", "note": "'I was afraid' rendered 'I was glad'; 'take by force' negated", "fix": "ဒီးစီၤယၤကိာ်စံးဆၢတၢ်, ဒီးစံးဘၣ်စီၤလၤဘၣ်, မ့ၢ်ယပျံၤတၢ်အဂ့ၢ်လီၤ. အဂ့ၢ်ဒ်အံၤ, ယစံး, နကဂုာ်ဆူၣ်န့ၢ်ဘၣ်ဖုးနဖိမုၣ်တဖၣ်လၢယၤလီၤ."}
+{"ref": "Genesis 31:32", "kind": "loop", "severity": "high", "note": "whole verse replaced by repeated 'Rachel/Jacob killed him'", "fix": "ပှၤလၢနထံၣ်န့ၢ်နကစၢ်တဖၣ်အိၣ်ဒီးအီၤတဂၤန့ၣ်, မ်အသုတမူတဂ့ၤ. လၢပဒီပုၢ်ဝဲၢ်အမဲာ်ညါအံၤကွၢ်နီၣ်တၢ်လၢအမ့ၢ်နတၢ်အိၣ်ဒီးယၤ, ဒီးဟံးန့ၢ်လၢနဂီၢ်တက့ၢ်. ဒီးစီၤယၤကိာ်တသ့ၣ်ညါဘၣ်ဝဲလၢနီၢ်ရၤဃ့လးဟုၣ်န့ၢ်အီၤဘၣ်."}
+{"ref": "Genesis 31:33", "kind": "meaning", "severity": "medium", "note": "servant women as 'trouble people'; 'did not find' as 'knew'", "fix": "ဒီးစီၤလၤဘၣ်လဲၤနုာ်ဝဲလၢစီၤယၤကိာ်အဒဲပူၤ, ဒီးလၢနီၢ်လ့ၤအၤအဒဲပူၤ, ဒီးလၢအကုၢ်ပိာ်မုၣ်ခံဂၤအဒဲပူၤ, ဒီးတထံၣ်န့ၢ်ဘၣ်ဝဲဘၣ်. ဒီးဟးထီၣ်လၢနီၢ်လ့ၤအၤအဒဲပူၤ, ဒီးလဲၤနုာ်ဝဲလၢနီၢ်ရၤဃ့လးအဒဲပူၤလီၤ."}
+{"ref": "Genesis 31:34", "kind": "meaning", "severity": "medium", "note": "camel's saddle rendered 'servant's bracelet'", "fix": "ဒီးနီၢ်ရၤဃ့လးဟံးန့ၢ်တ့ၢ်တၢ်ဂီၤတရၤဖးတဖၣ်န့ၣ်, ဒီးပာ်ဝဲလၢကီၤလၤအူးအဂီၤကၢ်အဖီလာ်, ဒီးဆ့ၣ်နီၤဝဲလၢအဖီခိၣ်လီၤ. ဒီးစီၤလၤဘၣ်ကလၢၢ်တၢ်လၢဒဲပူၤဒီဖျၢၣ်ညါ, ဒီးတထံၣ်န့ၢ်ဘၣ်ဝဲဘၣ်."}
+{"ref": "Genesis 31:35", "kind": "meaning", "severity": "high", "note": "'do not be angry' flipped to 'be angry with me'; custom of women as 'sons' doing'", "fix": "ဒီးစံးဘၣ်အပၢ်, လၢယဂဲၤဆၢထၢၣ်လၢနမဲာ်ညါတကဲဘၣ်အံၤမ်ယကစၢ်အသုတသးထီၣ်တဂ့ၤ. အဂ့ၢ်ဒ်အံၤ, ပိာ်မုၣ်အလုၢ်အလၢ်အိၣ်လၢယလိၤလီၤ. ဒီးဃုဝဲ, ဒီးတထံၣ်န့ၢ်ဘၣ်တၢ်ဂီၤတရၤဖးန့ၣ်ဘၣ်."}
+{"ref": "Genesis 31:36", "kind": "missing", "severity": "low", "note": "argued with Laban lost", "fix": "ဒီးစီၤယၤကိာ်အသးထီၣ်, ဒီးအ့ၣ်လိာ်အသးဒီးစီၤလၤဘၣ်, ဒီးစီၤယၤကိာ်စံးဆၢတၢ်ဒီးစံးဘၣ်စီၤလၤဘၣ်, လၢနလူၤသဖှိပိာ်ယခံန့ၣ်ယတၢ်ကမၣ်မ့ၢ်မနုၤလဲၣ်. ယတၢ်ဒဲးဘးမ့ၢ်မနုၤလဲၣ်."}
+{"ref": "Genesis 31:37", "kind": "meaning", "severity": "medium", "note": "relatives as 'fathers'; judge as 'do wrong'", "fix": "အဂ့ၢ်ဒ်အံၤ, နကလၢၢ်တ့ၢ်ယတၢ်ဖိတၢ်လံၤခဲလၢာ်, ဒီးနထံၣ်န့ၢ်တၢ်ဘၣ်ဃးဒီးနဟံၣ်အတၢ်ဖိတၢ်လံၤခဲလၢာ်န့ၣ်မနုၤတမံၤလဲၣ်. ပာ်လီၤအီၤဖဲအံၤလၢယဒီပုၢ်ဝဲၢ်, ဒီးနဒီပုၢ်ဝဲၢ်အမဲာ်သၣ်ပူၤဒ်သိးအကလိာ်ပကွီၢ်တက့ၢ်."}
+{"ref": "Genesis 31:38", "kind": "meaning", "severity": "high", "note": "twenty years lost; 'not miscarried' as 'not brought'; rams eaten lost", "fix": "ယအိၣ်ဒီးနၤအနံၣ်ခံဆံအံၤနသိမိၢ်, နမဲာ်တဲးလဲးမိၢ်အဟုးတဟးဂီၤဘၣ်. ဒီးနသိဒီးနမဲာ်တဲးလဲးအဖါယတအီၣ်ဘၣ်."}
+{"ref": "Genesis 31:39", "kind": "loop", "severity": "high", "note": "runaway repetition; torn animals and theft lost", "fix": "တၢ်ဘၣ်ဖှီသံန့ၣ်ယတဟဲစိာ်ဘၣ်ဆူနအိၣ်ဘၣ်, ယလိးက့ၤယဲလီၤ. လၢမုၢ်ဆါခီမ့ၢ်ဂ့ၤ, လၢမုၢ်နၤခီမ့ၢ်ဂ့ၤ, တၢ်လၢအဘၣ်တၢ်ဟုၣ်အီၤန့ၣ်, နဃုလၢယစုပူၤလီၤ."}
+{"ref": "Genesis 31:40", "kind": "meaning", "severity": "medium", "note": "heat and cold rendered 'picture' and 'flesh'; sleep as 'trouble'", "fix": "ယအိၣ်လၢမုၢ်ဆါခီန့ၣ်တၢ်ကိၢ်အီၣ်ယၤ, ဒီးလၢမုၢ်နၤန့ၣ်တၢ်ဂိၢ်အီၣ်ယၤ, ဒီးယတၢ်မံဟးသဒၣ်ကွံာ်ယမဲာ်လီၤ."}
+{"ref": "Genesis 31:41", "kind": "script", "severity": "high", "note": "Burmese pronoun ငါ in the verse; twenty years lost; daughters as sons; wages as 'goats'", "fix": "ဒ်န့ၣ်အသိးယအိၣ်လၢနဟံၣ်ပူၤအနံၣ်ခံဆံလီၤ. ယမၤနတၢ်တဆံလွံၢ်နံၣ်လၢနဖိမုၣ်ခံဂၤအဂီၢ်, ဒီးဃုနံၣ်လၢနသိဒီးမဲာ်တဲးလဲးအဂီၢ်, ဒီးနလဲက့ၤယဘူးယလဲဆံဆဲၣ်ဘျီလီၤ."}
+{"ref": "Genesis 31:42", "kind": "name", "severity": "high", "note": "Israel for Abraham; 'fear of Isaac' as Isaac's trouble; 'rebuked you last night' as 'did wrong today'", "fix": "ယပၢ်အကစၢ်, စီၤအၤဘြၤဟၣ်အကစၢ်, ဒီးစီၤအံၤစဲးအတၢ်ပျံၤန့ၣ်မ့ၢ်တအိၣ်ဘၣ်ဒီးယၤဘၣ်ဒီး, မ့ၢ်မးခဲကနံၣ်အံၤနကဒုးက့ၤကလီယၤလီၤ. ယွၤကွၢ်ယတၢ်နးတၢ်ဖှီၣ်, ဒီးယမၤတၢ်လၢယစု, ဒီးသိၣ်ဃီၣ်နၤလၢမကိာ်တနၤအံၤလီၤ."}
+{"ref": "Genesis 31:43", "kind": "meaning", "severity": "medium", "note": "daughters and children both rendered 'sons'", "fix": "ဒီးစီၤလၤဘၣ်စံးဆၢတၢ်, ဒီးစံးဘၣ်စီၤယၤကိာ်, တၢ်လၢဖိမုၣ်တဖၣ်အံၤမ့ၢ်ယဖိမုၣ်, ဒီးတၢ်လၢဖိသၣ်တဖၣ်အံၤမ့ၢ်ယဖိသၣ်, ဒီးတၢ်လၢသိဒီးမဲာ်တဲးလဲးတဖၣ်အံၤမ့ၢ်ယသိဒီးမဲာ်တဲးလဲးတဖၣ်, ဒီးကယဲၢ်တၢ်လၢနထံၣ်ဘၣ်တဖၣ်န့ၣ်မ့ၢ်ယတၢ်ခဲလၢာ်လီၤ. ဒီးတၢ်လၢမုၢ်မဆါတနံၤအံၤယမၤယဖိမုၣ်ဒီးအဖိလၢအဆံးစၢ်တဖၣ်န့ၣ်ကသ့မနုၤတမံၤလဲၣ်."}
+{"ref": "Genesis 31:44", "kind": "meaning", "severity": "medium", "note": "witness rendered 'blessing'", "fix": "ဒီးခဲကနံၣ်အံၤဟဲမီၣ်, မ်ပမၤတၢ်အၢၣ်လီၤအီလီၤ, ယၤဒီးနၤ, ဒီးမ်အကဲထီၣ်တၢ်အုၣ်အသးလၢယၤဒီးနၤအဘၢၣ်စၢၤန့ၣ်တက့ၢ်."}
+{"ref": "Genesis 31:45", "kind": "meaning", "severity": "medium", "note": "pillar rendered 'bracelet'", "fix": "ဒီးစီၤယၤကိာ်ဟံးန့ၢ်လၢၢ်တဖျၢၣ်, ဒီးပာ်ထီၣ်အီၤလၢထူၣ်တထူၣ်လီၤ."}
+{"ref": "Genesis 31:46", "kind": "missing", "severity": "medium", "note": "'his brothers' lost; heap rendered 'stone place'", "fix": "ဒီးစီၤယၤကိာ်စံးဘၣ်အဒီပုၢ်ဝဲၢ်တဖၣ်, ထၢထီၣ်န့ၢ်လၢၢ်တဖၣ်န့ၣ်တက့ၢ်. ဒီးအဝဲသ့ၣ်ဟံးန့ၢ်လၢၢ်တဖၣ်, ဒီးပူဖှိၣ်ထီၣ်တပူ, ဒီးအီၣ်တၢ်ဖဲန့ၣ်လၢတၢ်တပူအဖီခိၣ်လီၤ."}
+{"ref": "Genesis 31:47", "kind": "name", "severity": "low", "note": "Jegar-sahadutha and Galeed spelled unlike Mason", "fix": "ဒီးစီၤလၤဘၣ်ယုၢ်အမံၤလၢယကၢ်စၤဒူသၤလီၤ. မ့မ့ၢ်စီၤယၤကိာ်ယုၢ်အမံၤလၢကံးလဧးလီၤ."}
+{"ref": "Genesis 31:48", "kind": "meaning", "severity": "medium", "note": "heap as 'road'; witness as 'blessing'", "fix": "ဒီးစီၤလၤဘၣ်စံးဝဲဒၣ်, တၢ်လၢတၢ်ပူအံၤမ့ၢ်တၢ်အုၣ်အသးလၢယၤဒီးနၤအဘၢၣ်စၢၤလၢမုၢ်မဆါတနံၤအံၤလီၤ. မၤသးဒ်န့ၣ်ဒီးပှၤကိးအမံၤလၢကံးလဧးဒီးမံးစပၤလီၤ."}
+{"ref": "Genesis 31:49", "kind": "meaning", "severity": "high", "note": "watchfulness clause garbled into 'do not wrong me'", "fix": "အဂ့ၢ်ဒ်အံၤ, စံးဝဲဒၣ်, တုၤပအိၣ်သဒၢလိာ်ပသးဒီးမ်ယွၤကွၢ်တၢ်လၢယၤဒီးနၤအဘၢၣ်စၢၤန့ၣ်တက့ၢ်."}
+{"ref": "Genesis 31:50", "kind": "meaning", "severity": "high", "note": "daughters as sons; 'other wives' lost", "fix": "နမ့ၢ်မၤနးမၤဖှီၣ်ယဖိမုၣ်တဖၣ်, ဒီးနမ့ၢ်ဟံးန့ၢ်နမါလၢယဖိမုၣ်အဖီခိၣ်ဒီး, ပှၤကညီတအိၣ်ဘၣ်ဒီးပှၤနီတဂၤဘၣ်. ကွၢ်, ယွၤမ့ၢ်တၢ်အုၣ်အသးအိၣ်လၢယၤဒီးနၤအဘၢၣ်စၢၤန့ၣ်လီၤ."}
+{"ref": "Genesis 31:51", "kind": "meaning", "severity": "medium", "note": "heap and pillar as 'mountain' and 'bracelet'", "fix": "ဒီးစီၤလၤဘၣ်စံးဘၣ်စီၤယၤကိာ်, ကွၢ်ကွၢ်, တၢ်ပူတဖျၢၣ်အံၤ, ဒီးကွၢ်ကွၢ်, တၢ်ထူၣ်တထူၣ်အံၤလၢယပာ်ထီၣ်လၢယၤဒီးနၤအဘၢၣ်စၢၤန့ၣ်,"}
+{"ref": "Genesis 31:52", "kind": "meaning", "severity": "medium", "note": "pillar rendered 'head'; witness as 'blessing'", "fix": "မ်တၢ်ပူတဖျၢၣ်အံၤကဲထီၣ်တၢ်အုၣ်အသး, ဒီးမ်တၢ်ထူၣ်တထူၣ်အံၤကဲထီၣ်တၢ်အုၣ်အသးလၢယတခီဂာ်တၢ်ပူတဖျၢၣ်အံၤဆူနအိၣ်, ဒီးနတခီဂာ်တၢ်ပူတဖျၢၣ်အံၤဒီးတၢ်ထူၣ်တထူၣ်အံၤဆူယအိၣ်လၢတၢ်အၢတၢ်နးအဂီၢ်ဘၣ်န့ၣ်တက့ၢ်."}
+{"ref": "Genesis 31:53", "kind": "name", "severity": "high", "note": "Israel for Abraham; Jacob's oath lost; 'fear of Isaac' as Isaac's anger", "fix": "ဒီးမ်စီၤအၤဘြၤဟၣ်အကစၢ်, ဒီးစီၤနၤဃိၢ်အကစၢ်, အဝဲသ့ၣ်အပၢ်အကစၢ်န့ၣ်စံၣ်ညီၣ်တၢ်လၢပဘၢၣ်စၢၤတက့ၢ်. ဒီးစီၤယၤကိာ်ဆိၣ်လီၤအသးလၢအပၢ်စီၤအံၤစဲးအတၢ်ပျံၤအမဲာ်ညါန့ၣ်လီၤ."}
+{"ref": "Genesis 31:54", "kind": "meaning", "severity": "medium", "note": "sacrifice as 'blessing'; bread as 'trouble'; brothers as fathers", "fix": "ဒီးစီၤယၤကိာ်လုၢ်ထီၣ်တၢ်လုၢ်လၢကစၢၢ်လိၤ, ဒီးကိးန့ၢ်အဒီပုၢ်ဝဲၢ်ဒ်သိးအကအီၣ်ကိၣ်လီၤဒီးအီၣ်ကိၣ်, ဒီးအိၣ်ဝဲသ့တနၤကျၢၤလၢကစၢၢ်လိၤလီၤ."}
+{"done": "Genesis 31", "verses": 54, "flagged": 52}
+{"ref": "Genesis 32:1", "kind": "meaning", "severity": "medium", "note": "next morning as 'today'; 'returned' repeated. Mason has no matching line here (its English numbering puts this at 31:55); fix built from Mason's wording in 28:18, 31:28, 30:25", "fix": "ဒီးမုၢ်ဆ့ၣ်ထီၣ်န့ၣ်စီၤလၤဘၣ်ဂဲၤဆၢထၢၣ်ဂီၤဂီၤ, ဒီးနၢမူအဖိခွါဒီးအဖိမုၣ်တဖၣ်, ဒီးဆိၣ်ဂ့ၤအီၤလီၤ. ဒီးစီၤလၤဘၣ်လဲၤက့ၤဆူအလီၢ်ဒၣ်ဝဲလီၤ."}
+{"ref": "Genesis 32:2", "kind": "meaning", "severity": "low", "note": "'met him' as 'carried him'. Mason numbers this 32:1", "fix": "ဒီးစီၤယၤကိာ်လဲၤပိာ်အကျဲ, ဒီးယွၤအကလူးတဖၣ်ဟဲသဂၢၢ်အီၤလီၤ."}
+{"ref": "Genesis 32:3", "kind": "name", "severity": "medium", "note": "camp as 'behind'; Mahanaim given male title. Mason numbers this 32:2", "fix": "ဒီးတုၤစီၤယၤကိာ်ထံၣ်ဘၣ်အီၤဒီး, စံးဝဲဒၣ်, အဝဲအံၤမ့ၢ်ယွၤအပှၤသုးမုၢ်ဂီၢ်မုၢ်လီၤ. ဒီးတၢ်လၢအလီၢ်တပူၤန့ၣ်ယုၢ်ဝဲအမံၤလၢမၤဃန့ၤလီၤ."}
+{"ref": "Genesis 32:4", "kind": "name", "severity": "medium", "note": "Esau, Seir and Edom garbled. Mason's 32:3 line also carries the message of the next verse; fix keeps only this verse's part", "fix": "ဒီးစီၤယၤကိာ်မၢအကလူးတဖၣ်လဲၤလၢအမဲာ်ညါဆူအဝဲၢ်စီၤဧ့ၡီၤအအိၣ်, ဆူကီၢ်စံဧ့ၢ်, အဒိၣ်အပျီပူၤလီၤ."}
+{"ref": "Genesis 32:5", "kind": "meaning", "severity": "medium", "note": "'my lord Esau' as 'my father'; Esau garbled. Mason numbers this 32:4", "fix": "ဒီးမၤလိာ်အီၤ, ဒီးစံးဝဲဒၣ်, သုဘၣ်စံးယကစၢ်စီၤဧ့ၡီၤဒ်အံၤ, နကုၢ်နပှၤစီၤယၤကိာ်စံးဒ်အံၤ, ယအိၣ်တမှံၤဒီးစီၤလၤဘၣ်, ဒီးအိၣ်ဖဲန့ၣ်တုၤခဲကနံၣ်အံၤလီၤ."}
+{"ref": "Genesis 32:6", "kind": "meaning", "severity": "high", "note": "oxen and donkeys as sheep and servants; 'gain your favor' as 'carry your heart'", "fix": "ယအိၣ်ဒီးဂီၤဖံး, ဒီးကသ့ၣ်ယီၤ, ဒီးသိ, ဒီးမဲာ်တဲးလဲး, ဒီးကုၢ်ပိာ်ခွါ, ဒီးကုၢ်ပိာ်မုၣ်သ့ၣ်တဖၣ်, ဒီးယမၢပှၤလဲၤစံးဘၣ်ယကစၢ်ဒ်သိးယကဘၣ်ဘျုးဘၣ်ဖှိၣ်လၢနမဲာ်ညါလီၤ."}
+{"ref": "Genesis 32:7", "kind": "meaning", "severity": "medium", "note": "brother rendered 'father'", "fix": "ဒီးအကလူးတဖၣ်န့ၣ်ဟဲက့ၤကဒါက့ၤဆူစီၤယၤကိာ်အအိၣ်, ဒီးစံးဝဲဒၣ်, ပလဲၤဆူနဝဲၢ်စီၤဧ့ၡီၤအအိၣ်, ဒီးအဝဲဒၣ်န့ၣ်ဟဲသဂၢၢ်စ့ၢ်ကီးနၤ, ဒီးပှၤကညီလွံၢ်ကယၤအိၣ်ဒီးအီၤလီၤ."}
+{"ref": "Genesis 32:8", "kind": "meaning", "severity": "high", "note": "'afraid and distressed' rendered 'very glad'; two camps as 'two people'", "fix": "ဒီးစီၤယၤကိာ်ပျံၤတၢ်ဒိၣ်မး, ဒီးအသူၣ်ကိၢ်အသးဂီၤလီၤ. ဒီးနီၤဖးပှၤကညီလၢအအိၣ်ဒီးအီၤ, ဒီးသိ, ဒီးမဲာ်တဲးလဲး, ဒီးဂီၤဖံး, ဒီးကီၤလၤအူးသ့ၣ်တဖၣ်လၢတၢ်ခံဖုလီၤ."}
+{"ref": "Genesis 32:9", "kind": "loop", "severity": "medium", "note": "'escape' rendered as 'return' twice", "fix": "ဒီးစံးဝဲဒၣ်, စီၤဧ့ၡီၤမ့ၢ်ဟဲပၢၢ်လၢအဝဲတဖု, ဒီးကျီကွံာ်အီၤဒီး, အဝဲတဖုလၢအအိၣ်လီၤတဲာ်န့ၣ်ကပူၤကဖျဲးလီၤ."}
+{"ref": "Genesis 32:10", "kind": "meaning", "severity": "high", "note": "'I will deal well with you' rendered 'do wrong to you'; Israel for Abraham", "fix": "ဒီးစီၤယၤကိာ်စံးဝဲဒၣ်, ယပၢ်စီၤအၤဘြၤဟၣ်အကစၢ်, ဒီးယပၢ်စီၤအံၤစဲးအကစၢ်, ယွၤလၢအစံးဘၣ်ယၤ, က့ၤကဒါက့ၤဆူနကီၢ်, ဒီးဆူနဘူးနတံၢ်အအိၣ်, ဒီးယကမၤဂ့ၤနၤန့ၣ်တဂၤဧၢ,"}
+{"ref": "Genesis 32:11", "kind": "meaning", "severity": "high", "note": "'unworthy' garbled; staff and Jordan crossing garbled; two camps as 'two people'", "fix": "ယဆံးန့ၢ်ကယဲၢ်နဘျုးနဖှိၣ်, ဒီးနတၢ်မ့ၢ်တၢ်တီလၢနမၤနခ့နပှၤတမံၤလၢ်လၢ်န့ၣ်တက့ၢ်လီၤ. အဂ့ၢ်ဒ်အံၤ, ယခီဂာ်ထံယၢ်ဒ့ၣ်အံၤအိၣ်ဒီးယနီၣ်ထိးဘိ, ဒီးခဲကနံၣ်အံၤယမ့ၢ်တၢ်ခံဖုလီၤ."}
+{"ref": "Genesis 32:12", "kind": "meaning", "severity": "high", "note": "rescue as 'hide'; brother as 'father'; 'afraid' as 'look in the face'; mothers as 'father'", "fix": "မၤပူၤမၤဖျဲးလၢ်ယၤဒီးယဝဲၢ်အစုလၢစီၤဧ့ၡီၤအစုန့ၣ်တက့ၢ်. အဂ့ၢ်ဒ်အံၤ, ယပျံၤအီၤလီၤ. ကဟဲကျီသံကွံာ်ဘၣ်ဖုးယၤ, ဒီးဖိဒီးမါလီၤ."}
+{"ref": "Genesis 32:13", "kind": "meaning", "severity": "high", "note": "'do good to you' rendered 'do wrong to you'; sand of the sea garbled", "fix": "ဒီးနစံး, ယကမၤဂ့ၤနၤသပှၢ်တၢၢ်, ဒီးယကမၤနချံနသၣ်ဒ်မဲးလၢပီၣ်လဲၣ်နံၤအသိး, လၢပဂံၢ်တသ့ဘၣ်လၢအအါအဃိလီၤ."}
+{"ref": "Genesis 32:14", "kind": "meaning", "severity": "medium", "note": "gift rendered 'blessing'; Esau given Isaac's name", "fix": "ဒီးတၢ်လၢမုၢ်တနၤန့ၣ်အိၣ်ဝဲဖဲန့ၣ်, ဒီးဟံးန့ၢ်တၢ်လၢအအိၣ်လၢအစုပူၤတနီၤနီၤ, တၢ်ခိၣ်ဖးလၢအဝဲၢ်စီၤဧ့ၡီၤအဂီၢ်,"}
+{"ref": "Genesis 32:15", "kind": "meaning", "severity": "low", "note": "goats, ewes and rams all 'little sheep'", "fix": "မဲာ်တဲးလဲးအမိၢ်ခံကယၤ, ဒီးမဲာ်တဲးလဲးအဖါခံဆံ, သိအမိၢ်ခံကယၤ, ဒီးသိအဖါခံဆံ,"}
+{"ref": "Genesis 32:16", "kind": "meaning", "severity": "high", "note": "camels, cows, bulls, donkeys and all numbers garbled", "fix": "ကီၤလၤအူးအမိၢ်အိၣ်ဒီးအနုၢ်ထံဒီးအဖိသၢဆံ, ဂီၤဖံးအမိၢ်လွံၢ်ဆံ, ဒီးဂီၤဖံးအဖါတဆံ, ကသ့ၣ်ယီၤအမိၢ်ခံဆံ, ဒီးအဖါတဆံလီၤ."}
+{"ref": "Genesis 32:17", "kind": "loop", "severity": "medium", "note": "'hand' repeated; space between droves garbled", "fix": "ဒီးဟ့ၣ်ဝဲလၢအကုၢ်အပှၤတဖၣ်အစုပူၤ, တဖုလၢတပူၤဒၣ်, တဖုလၢတပူၤဒၣ်, ဒီးစံးဘၣ်အကုၢ်အပှၤ, လဲၤခီဂာ်တၢ်လၢယမဲာ်ညါ, ဒီးပာ်တၢ်အလီၢ်လၢတဖုတဖုအဘၢၣ်စၢၤန့ၣ်တက့ၢ်."}
+{"ref": "Genesis 32:18", "kind": "name", "severity": "medium", "note": "first servant rendered 'Esau'; brother as 'father'", "fix": "ဒီးမၤလိာ်ပှၤလၢအခီၣ်ထံးတဂၤဒီးစံးဝဲဒၣ်, တုၤယဝဲၢ်စီၤဧ့ၡီၤဟဲသဂၢၢ်နၤ, ဒီးစံးဝဲ, နမ့ၢ်မတၤအဝဲလဲၣ်, ဒီးနကလဲၤဖဲလဲၣ်, ဒီးတၢ်အိၣ်လၢနမဲာ်ညါတဖၣ်မ့ၢ်မတၤအဝဲလဲၣ်န့ၣ်ဒီး,"}
+{"ref": "Genesis 32:19", "kind": "meaning", "severity": "medium", "note": "gift as 'precious thing'; 'my lord' as 'my father'", "fix": "နဘၣ်စံး, မ့ၢ်နကုၢ်နပှၤစီၤယၤကိာ်အဝဲ, မ့ၢ်တၢ်ခိၣ်ဖးဟ့ၣ်ယုၢ်လၢယကစၢ်စီၤဧ့ၡီၤအဂီၢ်လီၤ. ဒီးကွၢ်ကွၢ်, အကစၢ်ဒၣ်ဝဲအိၣ်ဝဲစ့ၢ်ကီးလၢပလီၢ်ခံန့ၣ်လီၤ."}
+{"ref": "Genesis 32:20", "kind": "meaning", "severity": "medium", "note": "herds as 'sheep'; instruction blurred", "fix": "ဒီးမၤလိာ်စ့ၢ်ကီးပှၤခံဂၤတဂၤ, ဒီးပှၤသၢဂၤတဂၤ, ဒီးကယဲၢ်ပှၤလၢအပိာ်တၢ်အဖုသ့ၣ်တဖၣ်အခံကိးဂၤဒဲး, ဒီးစံးဝဲဒၣ်, တုၤသုထံၣ်န့ၢ်ဘၣ်စီၤဧ့ၡီၤဒီး, သုဘၣ်ကကတိၤတၢ်ဒီးအီၤလၢတၢ်ကတိၤတဖၣ်အံၤလီၤ."}
+{"ref": "Genesis 32:21", "kind": "meaning", "severity": "high", "note": "'appease him' rendered 'make empty'; 'receive me' as 'send me back'", "fix": "ဒီးစံးစ့ၢ်ကီး, ကွၢ်ကွၢ်, နကုၢ်နပှၤစီၤယၤကိာ်အိၣ်ဝဲလၢပလီၢ်ခံန့ၣ်တက့ၢ်. အဂ့ၢ်ဒ်အံၤ, စံးဝဲဒၣ်, ယကမၤဘၢအမဲာ်လၢတၢ်ခိၣ်ဖးလၢအလဲၤလၢညါ, ဒီးယကထံၣ်ဘၣ်အမဲာ်လၢအလီၢ်ခံလီၤ. ဘၣ်တဘၣ်ကကွၢ်ယမဲာ်လီၤ."}
+{"ref": "Genesis 32:22", "kind": "meaning", "severity": "medium", "note": "night as 'day'; camp as 'house'", "fix": "ဒီးတၢ်ခိၣ်ဖးလဲၤခီဂာ်တၢ်လၢအမဲာ်ညါလီၤ. မ့မ့ၢ်အကစၢ်ဒၣ်ဝဲ, အိၣ်သီတနၤကျၢၤလၢမုၢ်တနၤန့ၣ်လၢအပှၤတဖုအကျါလီၤ."}
+{"ref": "Genesis 32:23", "kind": "meaning", "severity": "medium", "note": "servants as 'little wives'; eleven sons as 'ten ten'", "fix": "ဒီးဂဲၤဆၢထၢၣ်လၢမုၢ်တနၤန့ၣ်, ဒီးဟံးန့ၢ်အမါခံဂၤ, ဒီးအကုၢ်ပိာ်မုၣ်ခံဂၤ, ဒီးအဖိခွါတဆံတဂၤ, ဒီးလဲၤခီဂာ်ယးဘိးအတၢ်ကျိးထံအလီၢ်လီၤ."}
+{"ref": "Genesis 32:24", "kind": "meaning", "severity": "medium", "note": "stream rendered 'camel'", "fix": "ဒီးဟံးန့ၢ်အဝဲသ့ၣ်တဖၣ်, ဒီးမၢအလဲၤခီထံကျိဒီးမၢတၢ်လၢအအိၣ်ဒီးအီၤလဲၤခီဂာ်တၢ်လီၤ."}
+{"ref": "Genesis 32:25", "kind": "meaning", "severity": "high", "note": "wrestled rendered 'made trouble'; dawn as 'evening'", "fix": "ဒီးစီၤယၤကိာ်အိၣ်လီၤတဲာ်တဂၤဃီ, ဒီးပှၤကညီတဂၤကနိဒီးအီၤတုၤမုၢ်ဆ့ၣ်ဝါထီၣ်လီၤ."}
+{"ref": "Genesis 32:26", "kind": "meaning", "severity": "high", "note": "'could not prevail' as 'did not wrong him'; hip socket as 'bracelet'", "fix": "ဒီးတုၤအထံၣ်လၢအတမၤဃၣ်အီၤဘၣ်ဒီး, ထိးဘၣ်စီၤယၤကိာ်အကံၣ်ဒုၣ်ဆၢ, ဒီးကနိဝဲအဖၢမုၢ်ဒီး, စီၤယၤကိာ်အကံၣ်ဒုၣ်ဆၢတလံာ်လီၤ."}
+{"ref": "Genesis 32:27", "kind": "meaning", "severity": "high", "note": "'unless you bless me' garbled to 'do not make me rest'; dawn as 'evening'", "fix": "ဒီးစံးဝဲဒၣ်, ပျၢ်ယၤတက့ၢ်. အဂ့ၢ်ဒ်အံၤမုၢ်ဆ့ၣ်ဝါထီၣ်လံ. ဒီးစံးဝဲဒၣ်, နမ့ၢ်တဆိၣ်ဂ့ၤဘၣ်ယၤဘၣ်ဒီး, ယတပျၢ်ဘၣ်နၤဘၣ်."}
+{"ref": "Genesis 32:28", "kind": "meaning", "severity": "medium", "note": "'your name' rendered 'your father'", "fix": "ဒီးအဝဲဒၣ်စံးဘၣ်အီၤ, နမံၤမ့ၢ်ဒ်လဲၣ်, ဒီးစံးဝဲဒၣ်, စီၤယၤကိာ်လီၤ."}
+{"ref": "Genesis 32:29", "kind": "meaning", "severity": "high", "note": "'your name shall no longer be Jacob' as 'your heart will not be Jacob'; struggled with God as 'like God'", "fix": "ဒီးစံးဝဲဒၣ်, တၢ်တကိးလၢၤဘၣ်နမံၤလၢစီၤယၤကိာ်ဘၣ်. မ့ၢ်စီၤအံၣ်စရ့လးတခီလီၤ. အဂ့ၢ်ဒ်အံၤ, နမၤပဒိၣ်နသးဒီးယွၤဒီးပှၤကညီ, ဒီးနမၤဃၣ်တၢ်လီၤ."}
+{"ref": "Genesis 32:30", "kind": "meaning", "severity": "low", "note": "'tell me your name' blurred", "fix": "ဒီးစီၤယၤကိာ်သံကွၢ်ဝဲ, ဒီးစံးဝဲဒၣ်, စံးဘၣ်တဲဘၣ်လၢ်ယၤလၢနမံၤတက့ၢ်. ဒီးစံးဝဲဒၣ်, ဘၣ်မနုၤလၢနသံကွၢ်ယမံၤလဲၣ်, ဒီးဆိၣ်ဂ့ၤအီၤဖဲန့ၣ်လီၤ."}
+{"ref": "Genesis 32:31", "kind": "missing", "severity": "high", "note": "naming of Peniel lost; face to face as 'heart'", "fix": "ဒီးစီၤယၤကိာ်ယုၢ်တၢ်အလီၢ်န့ၣ်အမံၤလၢပနံၤအ့လးလီၤ. အဂ့ၢ်ဒ်အံၤ, ယကွၢ်ဆၢညါယွၤအမဲာ်, ဒီးယသးသမူပူၤဖျဲးလီၤ."}
+{"ref": "Genesis 32:32", "kind": "name", "severity": "high", "note": "sun rendered 'the LORD'; Aaron limping; Peniel garbled", "fix": "ဒီးလဲၤခီဂာ်ပနံၤအ့လးအဖၢမုၢ်ဒီး, မုၢ်ထီၣ်န့ၢ်အီၤ, ဒီးလဲၤတၢ်တကျဲၢ်တကျဲၢ်လၢအကံၣ်ဒုၣ်လီၤ."}
+{"ref": "Genesis 32:33", "kind": "meaning", "severity": "high", "note": "sinew rendered 'bracelet'; 'struck' as 'killed'", "fix": "မၤသးဒ်န့ၣ်ဒီးပှၤအံၣ်စရ့လးဖိတအီၣ်ဘၣ်ထူၣ်လၢအအိၣ်လၢကံၣ်ဒုၣ်လာ်တဘိန့ၣ်တုၤမုၢ်မဆါတနံၤအံၤလီၤ. အဂ့ၢ်ဒ်အံၤ, တၢ်ထိးစီၤယၤကိာ်အကံၣ်ဒုၣ်လာ်လၢအထူၣ်လိၤလီၤ."}
+{"done": "Genesis 32", "verses": 33, "flagged": 33}
+{"ref": "Genesis 33:1", "kind": "name", "severity": "high", "note": "Esau given Isaac's name; 'with him' lost", "fix": "ဒီးစီၤယၤကိာ်ကျ့ထီၣ်အမဲာ်ဒီးကွၢ်တၢ်, ဒီးကွၢ်ကွၢ်, စီၤဧ့ၡီၤဟဲ, ဒီးပှၤကညီလွံၢ်ကယၤအိၣ်ဒီးအီၤလီၤ, ဒီးနီၤဖးဟ့ၣ်ဖိသၣ်တဖၣ်လၢနီၢ်လ့ၤအၤ, ဒီးနီၢ်ရၤဃ့လး, ဒီးအကုၢ်ပိာ်မုၣ်ခံဂၤလီၤ."}
+{"ref": "Genesis 33:2", "kind": "name", "severity": "high", "note": "servants as 'trouble people'; Joseph garbled; order of placing lost", "fix": "ဒီးပာ်အကုၢ်ပိာ်မုၣ်ဒီးအဖိတဖၣ်လၢညါ, ဒီးနီၢ်လ့ၤအၤ, ဒီးအဖိတဖၣ်လၢခံ, ဒီးနီၢ်ရၤဃ့လးဒီးစီၤယိၤသးလၢအခံကတၢၢ်လီၤ."}
+{"ref": "Genesis 33:3", "kind": "name", "severity": "high", "note": "Aaron goes ahead; bowing seven times as 'went to the ground seven years'; brother as Aaron", "fix": "ဒီးအဝဲဒၣ်လဲၤခီလၢအမဲာ်ညါ, ဒီးတီၤလီၤကဒွံကျိာ်နွံစုတုၤအဘူးထီၣ်ဒီးအဝဲၢ်လီၤ."}
+{"ref": "Genesis 33:4", "kind": "meaning", "severity": "high", "note": "wept rendered 'died'; embraced as 'carried'", "fix": "ဒီးစီၤဧ့ၡီၤဃ့ၢ်သဂၢၢ်အီၤ, ဒီးဖိးအီၤ, ဒီးထိၣ်လီၤတီၢ်အသးလၢအကိာ်လိၤ, ဒီးနၢမူအီၤ, ဒီးအမဲာ်ထံလီၤတကူၢ်သ့ၣ်လီၤ."}
+{"ref": "Genesis 33:5", "kind": "meaning", "severity": "high", "note": "'graciously given' rendered 'did wrong to your servant'", "fix": "ဒီးကျ့ထီၣ်အမဲာ်, ဒီးထံၣ်ပိာ်မုၣ်ဒီးအဖိတဖၣ်, ဒီးစံးဝဲဒၣ်, ပှၤအိၣ်ဒီးနၤန့ၣ်မ့ၢ်မတၤတဖၣ်လဲၣ်. ဒီးစံးဝဲဒၣ်, ဖိသၣ်တဖၣ်လၢယွၤဟ့ၣ်သးကညီၤနကုၢ်နပှၤလီၤ."}
+{"ref": "Genesis 33:6", "kind": "meaning", "severity": "medium", "note": "female servants as 'bread children'", "fix": "ဒီးအကုၢ်အပှၤပိာ်မုၣ်, အဝဲသ့ၣ်ဒီးအဖိတဖၣ်, ဟဲဘူး, ဒီးသကူးလီၤအသးလီၤ."}
+{"ref": "Genesis 33:7", "kind": "name", "severity": "high", "note": "Aaron inserted; Joseph garbled", "fix": "ဒီးနီၢ်လ့ၤအၤဒီးအဖိတဖၣ်ဟဲဘူးစ့ၢ်ကီး, ဒီးသကူးလီၤအသးလီၤ. ဒီးလၢအလီၢ်ခံန့ၣ်စီၤယိၤသးဟဲဘူးဒီးနီၢ်ရၤဃ့လး, ဒီးသကူးလီၤအသးလီၤ."}
+{"ref": "Genesis 33:8", "kind": "meaning", "severity": "medium", "note": "Jacob's answer given to Esau; favor as 'blessing'", "fix": "ဒီးစံးဝဲဒၣ်, တၢ်တဖုဒီဖုညါလၢယဘၣ်သဃိာ်အံၤမ့ၢ်အဂ့ၢ်ဒ်လဲၣ်. ဒီးစံးဝဲဒၣ်, မ့ၢ်ဒ်သိးယကဘၣ်ဘျုးဘၣ်ဖှိၣ်လၢယကစၢ်အမဲာ်ညါလီၤ."}
+{"ref": "Genesis 33:9", "kind": "meaning", "severity": "medium", "note": "'I have enough' lost; brother as 'father'", "fix": "ဒီးစီၤဧ့ၡီၤစံးဝဲဒၣ်, ယတၢ်အါလံ, ယပုၢ်ဧၢ, တၢ်လၢအအိၣ်ဒီးနၤအံၤမ်အအိၣ်ဒီးနၤတက့ၢ်."}
+{"ref": "Genesis 33:10", "kind": "meaning", "severity": "high", "note": "gift as 'blessing'; face as 'heart'; 'accepted me' as 'brought me'", "fix": "ဒီးစီၤယၤကိာ်စံးဝဲဒၣ်, တမ့ၢ်ဘၣ်, ယမ့ၢ်ဘၣ်ဘျုးဘၣ်ဖှိၣ်လၢနမဲာ်ညါဒီး, ဒိးန့ၢ်လၢ်ယခိၣ်ဖးလၢယစုပူၤအံၤတက့ၢ်. အဂ့ၢ်ဒ်အံၤ, မ့ၢ်ယထံၣ်ဘၣ်လံနမဲာ်, မၤသးဒ်ယထံၣ်ယွၤအမဲာ်အသိး, ဒီးဘၣ်နသးလၢယၤလီၤ."}
+{"ref": "Genesis 33:11", "kind": "meaning", "severity": "high", "note": "'gracious to me' rendered 'did wrong to me'; urging and accepting garbled", "fix": "ဒိးန့ၢ်လၢ်ယတၢ်ဆိၣ်ဂ့ၤလၢပှၤဟဲစိာ်ဆူနအိၣ်တက့ၢ်. မ့ၢ်လၢယွၤဟ့ၣ်သးကညီၤယၤအဂ့ၢ်, ဒီးမ့ၢ်လၢတၢ်ခဲလၢာ်အိၣ်ဒီးယၤအဂ့ၢ်လီၤ. ဒီးကညးဝဲဒီး, ဒိးန့ၢ်ဝဲလီၤ."}
+{"ref": "Genesis 33:13", "kind": "meaning", "severity": "high", "note": "'my lord' as 'my father'; frail as 'stay'; driven as 'killed'", "fix": "ဒီးစံးဘၣ်အီၤ, ယကစၢ်သ့ၣ်ညါဝဲလၢဖိသၣ်တဖၣ်အဂံၢ်စၢ်ဘါစၢ်, ဒီးသိဒီးမဲာ်တဲးလဲးအဖုတဖၣ်, ဒီးဂီၤဖံးအဖုတဖၣ်လၢအဒၢထီၣ်အိၣ်ဒီးယၤ, ဒီးပှၤမ့ၢ်ဟီလဲၤအီၤဆူၣ်တနံၤဒီး, ကသံဒီဖုညါလီၤ."}
+{"ref": "Genesis 33:14", "kind": "loop", "severity": "medium", "note": "'return' repeated; Seir garbled", "fix": "မ်ယကစၢ်လဲၤဆိလၢနကုၢ်နပှၤအမဲာ်ညါတက့ၢ်. ဒီးယကဆှၢတၢ်ကဘဲးကဘဲးဒ်ဆၣ်ဖိကီၢ်ဖိလၢယမဲာ်ညါထွဲတၢ်အသိး, ဒီးဒ်ဖိသၣ်ထွဲတၢ်အသိး, တုၤယဟဲဆူယကစၢ်အအိၣ်, ဆူစံဧ့ၢ်လီၤ."}
+{"ref": "Genesis 33:15", "kind": "meaning", "severity": "medium", "note": "favor as 'blessing'; 'my lord' as 'my father'", "fix": "ဒီးစီၤဧ့ၡီၤစံးဝဲဒၣ်, ဒုးပာ်လီၤတဲာ်ယၤလၢပှၤတနီၤ, ဒီးနၤတက့ၢ်. ဒီးစံးဝဲဒၣ်, အလီၢ်အိၣ်ဒ်လဲၣ်, မ်ယဘၣ်ဘျုးဘၣ်ဖှိၣ်လၢယကစၢ်အမဲာ်ညါတက့ၢ်."}
+{"ref": "Genesis 33:16", "kind": "name", "severity": "low", "note": "Seir garbled", "fix": "ဒီးတၢ်လၢမုၢ်တနံၤန့ၣ်စီၤဧ့ၡီၤက့ၤကဒါက့ၤဝဲလၢအကျဲဆူစံဧ့ၢ်လီၤ."}
+{"ref": "Genesis 33:17", "kind": "meaning", "severity": "medium", "note": "shelters for the flock rendered 'heads'", "fix": "ဒီးစီၤယၤကိာ်လဲၤတၢ်ဆူစူးကိၤသး, ဒီးသူၣ်ဟံၣ်တဖျၢၣ်လၢအဂီၢ်, ဒီးမၤတကူးတဖၣ်လၢအဆၣ်ဖိကီၢ်ဖိအဒၢအဂီၢ်လီၤ. မၤသးဒ်န့ၣ်ဒီးတၢ်အလီၢ်န့ၣ်ပှၤကိးအမံၤလၢစူးကိၤသးလီၤ."}
+{"ref": "Genesis 33:18", "kind": "name", "severity": "low", "note": "Shechem and Paddan-aram garbled; city as 'land'", "fix": "ဒီးစီၤယၤကိာ်ဟဲဝဲမုာ်မုာ်ဆူဝ့ၢ်ၡက့ၣ်အိၣ်လၢကီၢ်ကနၤဧၣ်အပူၤ, ဖဲအဟဲလၢပၤဒနါရၣ်လီၤ. ဒီးသူၣ်အဒဲလၢဝ့ၢ်အမဲာ်ညါန့ၣ်လီၤ."}
+{"ref": "Genesis 33:19", "kind": "meaning", "severity": "high", "note": "Hamor made the sons' father wrongly; hundred pieces of money as 'hundred sheep'", "fix": "ဒီးဖဲအသလၣ်ထီၣ်အဒဲန့ၣ်ပှ့ၤဟီၣ်ခိၣ်အကဝီၤတပူၤလၢပှၤဃမိၢ်ဖိစီၤရှက့ၣ်အပၢ်အစုပူၤလၢစ့ကစံတၤတကယၤလီၤ."}
+{"ref": "Genesis 33:20", "kind": "loop", "severity": "medium", "note": "naming of the altar lost; phrase repeated", "fix": "ဒီးမၤထီၣ်တၢ်လုၢ်အလီၢ်ဖဲန့ၣ်, ဒီးယုၢ်အမံၤလၢယွမ့ၢ်အံၣ်စရ့လးအကစၢ်န့ၣ်လီၤ."}
+{"done": "Genesis 33", "verses": 20, "flagged": 19}
+{"ref": "Genesis 34:1", "kind": "name", "severity": "medium", "note": "Dinah given male title and called a son; 'went out' as 'returned'", "fix": "ဒီးနီၢ်လ့ၤအၤအဖိမုၣ်နီၢ်ဒံနၤ, လၢအဆံးစၢ်န့ၢ်လၢစီၤယၤကိာ်တဂၤန့ၣ်လဲၤအိၣ်သကိးပှၤကီၢ်ဖိအဖိမုၣ်လီၤ."}
+{"ref": "Genesis 34:2", "kind": "name", "severity": "medium", "note": "Hamor, Hivite and Shechem garbled into a name string", "fix": "ဒီးပှၤဃံၤဝံၤဖိကီၢ်အပဒိၣ်စီၤဃမိၢ်အဖိခွါစီၤၡက့ၣ်ထံၣ်အီၤ, ဒီးဟံးန့ၢ်အီၤ, ဒီးမံဃုာ်ဒီးအီၤ, ဒီးမၤဟးဂီၤအီၤလီၤ."}
+{"ref": "Genesis 34:3", "kind": "missing", "severity": "medium", "note": "'clung' as 'troubled'; Dinah male title; 'spoke tenderly' truncated", "fix": "ဒီးအသးစဲဘူးဒီးစီၤယၤကိာ်အဖိမုၣ်နီၢ်ဒံနၤ, ဒီးအဲၣ်ဖိသၣ်ပိာ်မုၣ်န့ၣ်, ဒီးကတိၤတၢ်ဒီးဖိသၣ်ပိာ်မုၣ်န့ၣ်ဘၣ်သူၣ်ဘၣ်သးလီၤ."}
+{"ref": "Genesis 34:4", "kind": "meaning", "severity": "low", "note": "young woman as 'son'", "fix": "ဒီးစီၤၡက့ၣ်ကတိၤတၢ်ဒီးအပၢ်စီၤဃမိၢ်, ဒီးစံးဝဲဒၣ်, မၤန့ၢ်ယၤလၢပိာ်မုၣ်ဖိသၣ်တဂၤအံၤလၢယမါတက့ၢ်."}
+{"ref": "Genesis 34:5", "kind": "meaning", "severity": "high", "note": "defiled by an invented person; sons as 'fathers'; 'silent' as 'troubled'", "fix": "ဒီးစီၤယၤကိာ်နၢ်ဟူဝဲလၢအမၤဘၣ်အၢအဖိမုၣ်နီၢ်ဒံနၤလီၤ. ဒီးအဖိခွါတဖၣ်အိၣ်ဝဲဒီးဆၣ်ဖိကီၢ်ဖိအဒၢလၢပှၢ်လၢ်ကျါ, ဒီးစီၤယၤကိာ်အိၣ်ဘှီၣ်ဝဲတုၤအဟဲက့ၤလီၤ."}
+{"ref": "Genesis 34:6", "kind": "meaning", "severity": "low", "note": "'to speak with him' as 'to know him'", "fix": "ဒီးစီၤၡက့ၣ်အပၢ်စီၤဃမိၢ်ဟးထီၣ်ဝဲဆူစီၤယၤကိာ်အအိၣ်ဒ်သိးအကကတိၤတၢ်ဒီးအီၤလီၤ."}
+{"ref": "Genesis 34:7", "kind": "meaning", "severity": "high", "note": "sons as 'fathers'; Dinah as Jacob's 'woman-father'; lying with as 'hating'", "fix": "ဒီးတုၤစီၤယၤကိာ်အဖိခွါတဖၣ်နၢ်ဟူဝဲဒီး, ဟဲက့ၤထီၣ်ဝဲလၢပှၢ်လၢ်ကျါ, ဒီးအသးဆါဒီးအသးထီၣ်နးမးလီၤ. အဂ့ၢ်ဒ်အံၤ, မ့ၢ်အမံဃုာ်ဒီးစီၤယၤကိာ်အဖိမုၣ်ဒီးမၤပှၤဟးဂီၤဖိအတၢ်မၤလၢအံၣ်စရ့လးအကျါလီၤ. ဒီးတဂ့ၤမၤဘၣ်ဒ်န့ၣ်ဘၣ်."}
+{"ref": "Genesis 34:8", "kind": "meaning", "severity": "low", "note": "daughter as 'son'", "fix": "ဒီးစီၤဃမိၢ်ကတိၤတၢ်ဒီးအီၤ, ဒီးစံးဝဲဒၣ်, ယဖိခွါစီၤၡက့ၣ်အသးစဲဘူးဒီးသုဖိမုၣ်လီၤ. ဟ့ၣ်လၢ်အီၤလၢအမါတက့ၢ်."}
+{"ref": "Genesis 34:9", "kind": "meaning", "severity": "high", "note": "intermarriage terms garbled; daughters as sons", "fix": "ဒီးန့ၢ်မါန့ၢ်ဝၤဒီးပှၤတက့ၢ်. ဟ့ၣ်သုဖိမုၣ်တဖၣ်လၢပှၤ, ဒီးဟံးန့ၢ်ပဖိမုၣ်လၢသုဂီၢ်တက့ၢ်."}
+{"ref": "Genesis 34:10", "kind": "meaning", "severity": "low", "note": "'open' and 'broad' garbled", "fix": "ဒီးသုကအိၣ်ကဆိးဒီးပှၤ, ဒီးကီၢ်အံၤကအိၣ်လၢသုမဲာ်ညါလီၤ. အိၣ်သုဝဲဒီးကၤတၢ်လၢအပူၤ, ဒီးမၤန့ၢ်တၢ်ဟံးဃာ်လၢအပူၤတက့ၢ်."}
+{"ref": "Genesis 34:11", "kind": "missing", "severity": "medium", "note": "'to her father and brothers' lost", "fix": "ဒီးစီၤၡက့ၣ်စံးဘၣ်ပိာ်မုၣ်အပၢ်ဒီးအဒီပုၢ်ဝဲၢ်တဖၣ်, မ်ယဘၣ်ဘျုးဘၣ်ဖှိၣ်လၢသုမဲာ်ညါတက့ၢ်. ဒီးတၢ်လၢသုစံးဘၣ်ယၤယကဟ့ၣ်လီၤ."}
+{"ref": "Genesis 34:12", "kind": "meaning", "severity": "medium", "note": "bride-price reversed to 'give me'; girl as 'son'", "fix": "တၢ်ကလိးဒီးတၢ်ဟ့ၣ်န့ၣ်သုမ့ၢ်ဃ့လၢယၤအါအါကလဲာ်နာ်သက့ဒီး, ယကဟ့ၣ်ဖဲဒၣ်သုစံးတၢ်လီၤ. ဒီးဟ့ၣ်ဖိသၣ်ပိာ်မုၣ်န့ၣ်လၢယမါတက့ၢ်."}
+{"ref": "Genesis 34:13", "kind": "meaning", "severity": "high", "note": "'with guile' rendered 'with righteousness'; violated as 'killed'; sister as 'father'", "fix": "ဒီးစီၤယၤကိာ်အဖိခွါတဖၣ်စံးဆၢစီၤၡက့ၣ်, ဒီးအပၢ်စီၤဃမိၢ်အိၣ်ဒီးလီတၢ်လီၤ. ဒီးစံးဝဲဒၣ်, မ့ၢ်အမၤဘၣ်အၢပဒီပုၢ်ဝဲၢ်မုၣ်အဂ့ၢ်လီၤ."}
+{"ref": "Genesis 34:14", "kind": "meaning", "severity": "high", "note": "negation lost: 'we do this'; uncircumcised as 'not troubled'; sister as son", "fix": "ဒီးစံးဘၣ်အီၤ, တၢ်တမံၤအံၤဟ့ၣ်ပဒီပုၢ်ဝဲၢ်မုၣ်လၢပှၤလၢအတဒိးဘၣ်တၢ်ကူးတရံးန့ၣ်ပမၤတသ့ဘၣ်. အဂ့ၢ်ဒ်အံၤ, မ့ၢ်တၢ်ဒုၣ်ဒွဲၣ်ပှၤအလီၢ်လီၤ."}
+{"ref": "Genesis 34:15", "kind": "meaning", "severity": "high", "note": "circumcision rendered 'make trouble'", "fix": "ဘၣ်ဆၣ်ဒီးပကအၢၣ်လီၤသုဒ်အံၤ, သုမ့ၢ်ကဲထီၣ်ဒ်ပှၤအသိး, ကယဲၢ်ပိာ်ခွါဒိးတၢ်ကူးတရံးကိးဂၤဒဲးန့ၣ်ဒီး,"}
+{"ref": "Genesis 34:16", "kind": "meaning", "severity": "medium", "note": "'one people' as 'many people'; daughters as sons", "fix": "ပကဟ့ၣ်ပဖိမုၣ်လၢသု, ဒီးပကဟံးန့ၢ်သုဖိမုၣ်လၢပဂီၢ်, ဒီးပကအိၣ်ကဆိးဒီးသု, ဒီးပကကဲထီၣ်ပှၤတကလုာ်ဃီလီၤ."}
+{"ref": "Genesis 34:17", "kind": "meaning", "severity": "medium", "note": "circumcision as 'trouble'; sister as 'son'", "fix": "မ့မ့ၢ်သုမ့ၢ်တကနၣ်ဘၣ်ပကလုၢ်လၢသုကဒိးတၢ်ကူးတရံးန့ၣ်ဘၣ်ဒီး, ပကဟံးန့ၢ်ကွံာ်ပဖိမုၣ်, ဒီးလဲၤတၢ်လီၤ."}
+{"ref": "Genesis 34:18", "kind": "missing", "severity": "medium", "note": "'pleased' lost", "fix": "ဒီးအတၢ်ကတိၤန့ၣ်ဂ့ၤဝဲလၢစီၤဃမိၢ်, ဒီးစီၤဃမိၢ်အဖိခွါစီၤၡက့ၣ်အမဲာ်ညါလီၤ."}
+{"ref": "Genesis 34:19", "kind": "meaning", "severity": "medium", "note": "'did not delay' as 'did not dislike'; honored garbled", "fix": "ဒီးဖိၣ်သၣ်ခွါန့ၣ်ဒ်သိးအကမၤတၢ်တမံၤန့ၣ်ဒီး, တသုးနံၤသုးသီဘၣ်, မ့ၢ်အဘၣ်အသးလၢစီၤယၤကိာ်အဖိမုၣ်အဂ့ၢ်လီၤ. ဒီးအဝဲဒၣ်န့ၣ်အလၤအကပီၤဒိၣ်န့ၢ်အပၢ်အပှၤဟံၣ်ဖိခဲလၢာ်တက့ၢ်လီၤ."}
+{"ref": "Genesis 34:20", "kind": "missing", "severity": "low", "note": "speaking to the men of the city lost", "fix": "ဒီးစီၤဃမိၢ်, ဒီးအဖိခွါစီၤၡက့ၣ်လဲၤဝဲဆူအဝ့ၢ်အပဲတရီ, ဒီးကတိၤတၢ်ဒီးပှၤဝ့ၢ်ဖိဒီးစံးဝဲဒၣ်,"}
+{"ref": "Genesis 34:21", "kind": "meaning", "severity": "high", "note": "'at peace with us' rendered 'deceiving us'; stray 'God said'", "fix": "ပှၤတဖၣ်န့ၣ်အိၣ်ဃူအိၣ်ဖိးဒီးပှၤ, ဒီးမ်အအိၣ်အဆိးလၢကီၢ်ပူၤ, ဒီးကၤတၢ်လၢအပူၤတက့ၢ်. ကွၢ်ကွၢ်, ကီၢ်အံၤလဲၢ်ဝဲလၢအမဲာ်ညါလီၤ. မ်ပန့ၢ်မါလၢအဖိမုၣ်, ဒီးဟ့ၣ်အီၤလၢပဖိမုၣ်တက့ၢ်."}
+{"ref": "Genesis 34:22", "kind": "meaning", "severity": "high", "note": "circumcision rendered 'make trouble'", "fix": "ဘၣ်ဆၣ်ဒီးပှၤတဖၣ်န့ၣ်ကအၢၣ်လီၤဒီးပှၤလၢအကအိၣ်ဒီးပှၤဒီးကဲထီၣ်ပှၤတကလုာ်ဃီဒီးပှၤမ့ၢ်ထဲလၢကယဲၢ်ပှၤပိာ်ခွါလၢပကျါဘၣ်ဒိးတၢ်ကူးတရံးဒ်အဝဲသ့ၣ်တဖၣ်ဒိးတၢ်ကူးတရံးအသိးဧိၤန့ၣ်လီၤ."}
+{"ref": "Genesis 34:23", "kind": "meaning", "severity": "high", "note": "livestock and property rendered 'head' repeatedly", "fix": "ဒီးအတၢ်ဖိတၢ်လံၤ, ဒီးအစုလီၢ်အခီၣ်ခိၣ်, ဒီးကယဲၢ်အဆၣ်ဖိကီၢ်ဖိအဒၢခဲလၢာ်န့ၣ်ကကဲလၢပတၢ်တမ့ၢ်ဘၣ်ဧါ. ထဲပအၢၣ်လီၤဒီးအီၤန့ၣ်ဒီး, ကအိၣ်ဝဲဆိးဝဲဒီးပှၤလီၤ."}
+{"ref": "Genesis 34:24", "kind": "meaning", "severity": "medium", "note": "men of the city as 'fathers'; circumcision as 'trouble'", "fix": "ဒီးကယဲၢ်ပှၤလၢအဟးထီၣ်လၢအဝ့ၢ်ပဲတရီန့ၣ်ကနၣ်စီၤဃမိၢ်, ဒီးစီၤၡက့ၣ်အကလုၢ်, ဒီးကယဲၢ်ပှၤပိာ်ခွါဒိးတၢ်ကူးတရံး, ပှၤလၢအဟးထီၣ်လၢအဝ့ၢ်ပဲတရီကိးဂၤဒဲးလီၤ."}
+{"ref": "Genesis 34:25", "kind": "meaning", "severity": "high", "note": "third day and pain lost; brothers as 'fathers'; Simeon garbled", "fix": "ဒီးတုၤပှၤဆါထီၣ်ဖဲမုၢ်သၢနံၤတနံၤန့ၣ်တၢ်မၤအသးလၢစီၤယၤကိာ်အဖိခွါဒီပုၢ်ဝဲၢ်ဒီးနီၢ်ဒံနၤ, စီၤစူးမ့းအိၣ်ဒီးစီၤလ့ၤဝံခံဂၤန့ၣ်, ဟံးန့ၢ်နးတဂၤတဘ့ၣ်တဂၤတဘ့ၣ်, ဒီးလဲၤနုာ်ဝဲလၢဝ့ၢ်ပူၤအိၣ်ဒီးအသးခူတလ့ၢ်, ဒီးမၤသံပှၤပိာ်ခွါခဲလၢာ်လီၤ."}
+{"ref": "Genesis 34:26", "kind": "meaning", "severity": "medium", "note": "'took Dinah out' rendered 'put Dinah away'; male title", "fix": "ဒီးမၤသံစီၤဃမိၢ်, ဒီးအဖိခွါစီၤၡက့ၣ်လၢနးအကနၣ်, ဒီးဟံးထီၣ်ကွံာ်နီၢ်ဒံနၤလၢစီၤၡက့ၣ်အဟံၣ်ပူၤ, ဒီးဟးထီၣ်ကွံာ်ဝဲလီၤ."}
+{"ref": "Genesis 34:27", "kind": "meaning", "severity": "high", "note": "violated as 'killed'; sister as 'father'; sons as 'fathers'", "fix": "ဒီးစီၤယၤကိာ်အဖိခွါတဖၣ်ဟဲလီၤဘၣ်လၢပှၤဘၣ်တၢ်မၤသံအီၤအလိၤ, ဒီးဂုာ်န့ၢ်ဝ့ၢ်အတၢ်, လၢပှၤမၤဘၣ်အၢအဒီပုၢ်ဝဲၢ်မုၣ်အဃိလီၤ."}
+{"ref": "Genesis 34:28", "kind": "meaning", "severity": "medium", "note": "flocks and herds as 'water children' and 'heads'; donkeys as 'servants'", "fix": "ဒီးဟံးန့ၢ်အသိ, ဒီးမဲာ်တဲးလဲး, ဒီးအဂီၤဖံး, ဒီးအကသ့ၣ်ယီၤ, ဒီးတၢ်အိၣ်လၢဝ့ၢ်ပူၤ, ဒီးတၢ်အိၣ်လၢပျီပူၤ,"}
+{"ref": "Genesis 34:29", "kind": "meaning", "severity": "high", "note": "little ones as 'fathers'; wealth and plunder lost", "fix": "ဒီးအတၢ်ဖိတၢ်လံၤခဲလၢာ်, ဒီးကယဲၢ်အဖိဒံဖိသၣ်ဒီးဖီၣ်န့ၢ်အမါ, ဒီးဂုာ်န့ၢ်တၢ်အိၣ်လၢဟံၣ်ပူၤခဲလၢာ်လီၤ."}
+{"ref": "Genesis 34:30", "kind": "meaning", "severity": "high", "note": "Simeon replaced by invented name; 'make me stink' as 'did wrong'; 'few' as 'many'", "fix": "ဒီးစီၤယၤကိာ်စံးဘၣ်စီၤစူးမ့းအိၣ်, ဒီးစီၤလ့ၤဝံ, သုမၤကိၢ်မၤဂီၤယၤတုၤယကနၢအုၣ်လၢပှၤကီၢ်ဖိအကျါ, လၢပှၤကနၤဧၣ်ဖိ, ဒီးပှၤပရံးစၤဖိအကျါလီၤ. ဒီးယၤယမ့ၢ်ပှၤစှၤဂၤ, ဒီးကအိၣ်ဖှိၣ်ရိဖှိၣ်ထီဒါယၤဒီးကျီသံယၤ, ဒီးယကတုၤလၢတၢ်ဟးဂူာ်ဟးဂီၤ, ယၤဒီးယပှၤဟံၣ်ဖိလီၤ."}
+{"ref": "Genesis 34:31", "kind": "meaning", "severity": "medium", "note": "sister as 'son'", "fix": "ဒီးအဝဲသ့ၣ်စံးဝဲဒၣ်, ကမၤဘၣ်ပဒီပုၢ်ဝဲၢ်မုၣ်ဒ်ပှၤဃဲသဲမုၣ်အသိးန့ၣ်ဧါ."}
+{"done": "Genesis 34", "verses": 31, "flagged": 31}
+{"ref": "Genesis 35:1", "kind": "name", "severity": "high", "note": "Jacob speaks instead of God; 'appeared when you fled' garbled; brother as 'father'", "fix": "ဒီးယွၤစံးဘၣ်စီၤယၤကိာ်, ဂဲၤဆၢထၢၣ်လဲၤထီၣ်ဆူဘ့ၤသ့လး, ဒီးအိၣ်ဖဲန့ၣ်ဒီးမၤထီၣ်တၢ်လုၢ်လီၢ်လၢယွၤလၢအလီၣ်ဖျါထီၣ်အသးလၢနၤဖဲနဃ့ၢ်ထီၣ်လၢနဝဲၢ်စီၤဧ့ၡီၤအမဲာ်ညါ, အဂီၢ်န့ၣ်တက့ၢ်."}
+{"ref": "Genesis 35:2", "kind": "meaning", "severity": "medium", "note": "household as 'in the house'; foreign gods as 'nations'", "fix": "ဒီးစီၤယၤကိာ်စံးဘၣ်အပှၤဟံၣ်ဖိ, ဒီးပှၤလၢအအိၣ်ဒီးအီၤခဲလၢာ်, ပှၤတခီဘီမုၢ်ဖိအကစၢ်တဖၣ်လၢအအိၣ်လၢသုကျါန့ၣ်, ကွံာ်တ့ၢ်ကွံာ်အီၤတက့ၢ်. ဒီးမၤကဆှီသုသး, ဒီးကလံၤသုသး,"}
+{"ref": "Genesis 35:3", "kind": "meaning", "severity": "low", "note": "'answered me' as 'spoke'", "fix": "ဒီးဂဲၤဆၢထၢၣ်, ဒီးလဲၤထီၣ်သကိးဆူဘ့ၤသ့လးတက့ၢ်. ဒီးယကမၤထီၣ်တၢ်လုၢ်လီၢ်ဖဲန့ၣ်လၢယွၤအဂီၢ်လၢအစံးဆၢယၤဖဲမုၢ်တနံၤလၢယဘၣ်တၢ်ကိၢ်တၢ်ဂီၤ, ဒီးအိၣ်ဒီးယၤလၢကျဲလၢယပိာ်အီၤန့ၣ်လီၤ."}
+{"ref": "Genesis 35:4", "kind": "meaning", "severity": "high", "note": "foreign gods as 'precious things'; earrings as 'bread'; terebinth as 'fire'", "fix": "ဒီးအဝဲသ့ၣ်ဟ့ၣ်စီၤယၤကိာ်လၢကယဲၢ်တခီဘီမုၢ်ဖိအကစၢ်လၢအအိၣ်လၢအစုပူၤခဲလၢာ်, ဒီးအကွီၤလၢအအိၣ်လၢအနၢ်ပူၤလီၤ. ဒီးစီၤယၤကိာ်ပာ်ခူသူၣ်အီၤလၢသ့ထိးဖၣ်လၢအအိၣ်လၢၡက့ၣ်အဃၢၤတထံးအဖီလာ်လီၤ."}
+{"ref": "Genesis 35:5", "kind": "meaning", "severity": "high", "note": "terror of God on the cities rendered 'the god of the cities troubled them'", "fix": "ဒီးဟးထီၣ်ဝဲ, ဒီးတၢ်ပျံၤယွၤအိၣ်ဝဲလၢပှၤဝ့ၢ်ဖိလၢအအိၣ်ဝးတရံးအီၤသတးဒီးတလူၤပိာ်ဘၣ်စီၤယၤကိာ်အဖိခွါတဖၣ်အခံဘၣ်."}
+{"ref": "Genesis 35:6", "kind": "name", "severity": "low", "note": "Luz and Bethel spelled unlike Mason", "fix": "ဒီးစီၤယၤကိာ်ဟဲဝဲဆူဝ့ၢ်လူၤစး, လၢကီၢ်ကနၤဧၣ်အပူၤ(အဝဲန့ၣ်မ့ၢ်ဘ့ၤသ့လး), အဝဲဒၣ်ဒီးပှၤအိၣ်ဒီးအီၤခဲလၢာ်လီၤ."}
+{"ref": "Genesis 35:7", "kind": "meaning", "severity": "high", "note": "altar as 'blessing'; El-Bethel garbled; fleeing his brother as 'returning from his father'", "fix": "ဒီးမၤထီၣ်တၢ်လုၢ်အလီၢ်ဖဲန့ၣ်, ဒီးကိးတၢ်အလီၢ်န့ၣ်လၢအ့လးဘ့ၤသ့လးလီၤ. အဂ့ၢ်ဒ်အံၤ, လၢအဃ့ၢ်ထီၣ်ကွံာ်လၢအဝဲၢ်အမဲာ်ညါန့ၣ်ယွၤဒုးနဲၣ်အသးလၢအီၤဖဲန့ၣ်လီၤ."}
+{"ref": "Genesis 35:8", "kind": "meaning", "severity": "high", "note": "Deborah made Rebekah's father's father; nurse lost; burial as 'took heart'", "fix": "ဒီးနီၢ်ဒဘိရၣ်, ပှၤလၢအဒုးအီၣ်နုၢ်နီၢ်ရံးဘကၤန့ၣ်သံဝဲ, ဒီးဘၣ်တၢ်ခူၣ်လီၤအီၤလၢဘ့ၤသ့လးအလာ်ခီလၢသ့ထိးဖၣ်တထံးအဖီလာ်, ဒီးပှၤယုၢ်အမံၤလၢအးလိၣ်ဘၤကူာ်လီၤ."}
+{"ref": "Genesis 35:9", "kind": "missing", "severity": "high", "note": "'and blessed him' lost; ends mid-sentence", "fix": "ဒီးတုၤစီၤယၤကိာ်ဟဲက့ၤလၢပၤဒနါရၣ်န့ၣ်ယွၤလီၣ်ဖျါထီၣ်အသးကဒီးတစုလၢအီၤ, ဒီးဆိၣ်ဂ့ၤအီၤလီၤ."}
+{"ref": "Genesis 35:10", "kind": "name", "severity": "high", "note": "Aaron speaks instead of God; name rendered 'heart'", "fix": "ဒီးယွၤစံးဘၣ်အီၤ, နမံၤမ့ၢ်ယၤကိာ်လီၤ. တၢ်တကိးလၢၤဘၣ်နမံၤလၢယၤကိာ်ဘၣ်, မ့မ့ၢ်အံၣ်စရ့လးကမ့ၢ်နမံၤလီၤ. ဒီးယုၢ်ဝဲအမံၤလၢစီၤအံၣ်စရ့လးလီၤ."}
+{"ref": "Genesis 35:11", "kind": "meaning", "severity": "medium", "note": "'God Almighty' as 'all God'; 'be fruitful and multiply' and 'company of nations' lost", "fix": "ဒီးယွၤစံးဘၣ်အီၤ, တၢ်လၢယၤအံၤယမ့ၢ်ယွၤလၢအသ့တၢ်လၢာ်လီၤ. သၣ်ထီၣ်, ဒီးအါထီၣ်တက့ၢ်. ပှၤတကလုာ်, ဒီးပှၤအကလုာ်တဖၣ်အတၢ်အိၣ်ဖှိၣ်တဖုကကဲထီၣ်လၢနၤ, ဒီးစီၤပၤတဖၣ်ကဟဲထီၣ်လၢနယီၢ်ဒ့ပူၤလီၤ."}
+{"ref": "Genesis 35:12", "kind": "name", "severity": "high", "note": "Aaron for Abraham", "fix": "ဒီးကီၢ်လၢယဟ့ၣ်လီၤစီၤအၤဘြၤဟၣ်, ဒီးစီၤအံၤစဲးတဘ့ၣ်န့ၣ်ယကဟ့ၣ်လီၤလၢနၤ, ဒီးယကဟ့ၣ်လီၤကီၢ်န့ၣ်လၢနချံနသၣ်လၢနလီၢ်ခံလီၤ."}
+{"ref": "Genesis 35:13", "kind": "meaning", "severity": "medium", "note": "'went up' as 'came back'; place as 'house'", "fix": "ဒီးယွၤဟးထီၣ်ဆူထးလၢတၢ်အလီၢ်ဖဲအကတိၤတၢ်ဒီးအီၤလီၤ."}
+{"ref": "Genesis 35:14", "kind": "meaning", "severity": "high", "note": "pillar rendered 'altar'; drink offering as 'fire offering'", "fix": "ဒီးစီၤယၤကိာ်သူၣ်လီၤထူၣ်တထူၣ်ဖဲအလီၢ်လၢအကတိၤတၢ်ဒီးအီၤ, လၢၢ်အထူၣ်တထူၣ်လီၤ. ဒီးလူလီၤတၢ်လုၢ်အီလၢအဖီခိၣ်, ဒီးဂၢ်လီၤသိလၢအဖီခိၣ်လီၤ."}
+{"ref": "Genesis 35:15", "kind": "name", "severity": "low", "note": "Bethel garbled", "fix": "ဒီးတၢ်အလီၢ်လၢယွၤကတိၤတၢ်ဒီးအီၤန့ၣ်, စီၤယၤကိာ်ယုၢ်ဝဲအမံၤလၢဘ့ၤသ့လးလီၤ."}
+{"ref": "Genesis 35:16", "kind": "meaning", "severity": "high", "note": "hard labor rendered 'killed things'", "fix": "ဒီးဟးထီၣ်ဝဲလၢဘ့ၤသ့လး, ဒီးယံၤဒီးဝ့ၢ်အ့ဖရးသးဖးဖီတီၤလဲၤန့ၣ်, နီၢ်ရၤဃ့လးအဟုးဆါထီၣ်, ဒီးအဟုးဆါအဖၢမုၢ်န့ၣ်ဘၣ်တၢ်ကီတၢ်ခဲလီၤ."}
+{"ref": "Genesis 35:17", "kind": "meaning", "severity": "high", "note": "midwife rendered 'killer'; 'do not fear' as 'be glad'", "fix": "ဒီးတၢ်မၤအသးလၢအဟုးဆါ, ဒီးဘၣ်တၢ်ကီတၢ်ခဲအဖၢမုၢ်န့ၣ်, ပှၤကွၢ်ဟုးတဂၤစံးဘၣ်အီၤ, ဘၣ်ယိၣ်တဂ့ၤ. အဂ့ၢ်ဒ်အံၤ, နကအိၣ်ဒီးနဖိခွါတဂၤအံၤစ့ၢ်ကီးလီၤ."}
+{"ref": "Genesis 35:18", "kind": "name", "severity": "medium", "note": "Ben-oni and Benjamin garbled", "fix": "ဒီးတၢ်မၤအသးလၢအသးဟးထီၣ်အဖၢမုၢ်န့ၣ်(အဂ့ၢ်ဒ်အံၤ, သံဝဲ)ယုၢ်ဝဲအမံၤလၢဘံၣ်အိနံလီၤ. မ့မ့ၢ်အပၢ်တဂၤန့ၣ်ယုၢ်ဝဲအမံၤလၢဘံၣ်ယၤမံၣ်လီၤ."}
+{"ref": "Genesis 35:19", "kind": "name", "severity": "medium", "note": "burial as 'took heart'; Bethlehem rendered Bethel", "fix": "ဒီးနီၢ်ရၤဃ့လးသံဝဲ, ဒီးဘၣ်တၢ်ခူၣ်လီၤကွံာ်အီၤလၢအ့ဖရးသးအကျဲန့ၣ်လီၤ. အဝဲန့ၣ်မ့ၢ်ဘ့ၤသလ့ဃ့ၣ်လီၤ."}
+{"ref": "Genesis 35:20", "kind": "meaning", "severity": "medium", "note": "pillar as 'offering'; grave as 'head'", "fix": "ဒီးစီၤယၤကိာ်သူၣ်လီၤထူၣ်တထူၣ်လၢအသွၣ်ခိၣ်န့ၣ်လီၤ. အဝဲန့ၣ်မ့ၢ်နီၢ်ရၤဃ့လးအသွၣ်ခိၣ်ထူၣ်တုၤမုၢ်မဆါတနံၤအံၤလီၤ."}
+{"ref": "Genesis 35:21", "kind": "meaning", "severity": "medium", "note": "tent as 'camel'; Migdal-eder garbled", "fix": "ဒီးစီၤအံၣ်စရ့လးဟးထီၣ်, ဒီးသလၣ်ထီၣ်အဒဲလၢတၢးထီဧ့ၤဒ့ၢ်ဝၢ်ဘးခီလီၤ."}
+{"ref": "Genesis 35:22", "kind": "name", "severity": "medium", "note": "concubine as 'wife'; Bilhah male title. Mason puts 'Jacob's sons were twelve' at the head of 35:23; fix moves it back", "fix": "ဒီးတၢ်မၤအသးလၢစီၤအံၣ်စရ့လးအိၣ်ဝဲဆိးဝဲလၢကီၢ်န့ၣ်အဖၢမုၢ်ဒီး, စီၤရူၤဘ့ၣ်လဲၤမံဃုာ်ဒီးအပၢ်သံၣ်မါ, နီၢ်ဘံၤလဟၤ, ဒီးစီၤအံၣ်စရ့လးနၢ်ဟူဝဲလီၤ. ဒီးစီၤယၤကိာ်အဖိခွါအိၣ်တဆံခံဂၤလီၤ."}
+{"ref": "Genesis 35:23", "kind": "name", "severity": "medium", "note": "firstborn lost; Reuben and Simeon garbled", "fix": "နီၢ်လ့ၤအၤအဖိခွါတဖၣ်မ့ၢ်စီၤယၤကိာ်အဖိဝဲၢ်ကိ, စီၤရူၤဘ့ၣ်, ဒီးစီၤစူၤမ့းအိၣ်, ဒီးစီၤလ့ၤဝံ, ဒီးစီၤယူဒၤ, ဒီးစီၤယံးစၣ်ကၢ်, ဒီးစီၤစဘူလိၣ်လီၤ."}
+{"ref": "Genesis 35:24", "kind": "name", "severity": "low", "note": "Joseph and Benjamin garbled", "fix": "နီၢ်ရၤဃ့လးအဖိခွါတဖၣ်မ့ၢ်စီၤယိၤသး, ဒီးစီၤဘံၣ်ယၤမံၣ်လီၤ."}
+{"ref": "Genesis 35:25", "kind": "name", "severity": "low", "note": "Bilhah male title; servant as 'hand'", "fix": "ဒီးနီၢ်ရၤဃ့လးအကုၢ်ပိာ်မုၣ်, နီၢ်ဘံၤလဟၤအဖိခွါတဖၣ်မ့ၢ်စီၤဒၣ်, ဒီးစီၤနးသၤလံလီၤ."}
+{"ref": "Genesis 35:26", "kind": "meaning", "severity": "medium", "note": "servant as 'Israelite'; sons as 'fathers'", "fix": "နီၢ်လ့ၤအၤအကုၢ်ပိာ်မုၣ်, နီၢ်စံၤလပၤအဖိခွါတဖၣ်မ့ၢ်စီၤကး, ဒီးစီၤအၤရှ့ၢ်လီၤ. အဝဲသ့ၣ်တဖၣ်န့ၣ်မ့ၢ်စီၤယၤကိာ်အဖိခွါလၢပှၤဆံးစၢ်န့ၢ်အီၤ, လၢပၤဒနါရာ်အပူၤလီၤ."}
+{"ref": "Genesis 35:27", "kind": "name", "severity": "medium", "note": "Mamre, Arba, Hebron garbled; Isaac wrong name", "fix": "ဒီးစီၤယၤကိာ်ဟဲဝဲဆူအပၢ်စီၤအံၤစဲးအအိၣ်, ဆူမးမရ့, ဆူဝ့ၢ်အၤရဘၤ, (အဝဲန့ၣ်မ့ၢ်ဃ့ဘြိၣ်)ဖဲစီၤအၤဘြၤဟၣ်ဒီးစီၤအံၤစဲးအိၣ်တမှံၤန့ၣ်လီၤ."}
+{"ref": "Genesis 35:28", "kind": "meaning", "severity": "high", "note": "180 years garbled", "fix": "ဒီးစီၤအံၤစဲးအမုၢ်နံၤတဖၣ်န့ၣ်မ့ၢ်အနံၣ်တကယၤဃိးဆံလီၤ."}
+{"ref": "Genesis 35:29", "kind": "name", "severity": "high", "note": "Aaron dies instead of Isaac; 'gathered to his people' lost; burial as 'killed'", "fix": "ဒီးစီၤအံၤစဲးအသးလၢာ်, ဒီးသံဝဲ, ဒီးတၢ်ပာ်ဖှိၣ်အီၤဒီးအပှၤတကလုာ်ဒၣ်ဝဲလီၤ. အသးပှၢ်ဒီးပှဲၤဒီးအနံၤအသီလီၤ. ဒီးအဖိခွါစီၤဧ့ၡီၤ, ဒီးစီၤယၤကိာ်ခူၣ်လီၤကွံာ်အီၤလီၤ."}
+{"done": "Genesis 35", "verses": 29, "flagged": 29}
+{"ref": "Genesis 36:1", "kind": "name", "severity": "medium", "note": "Edom treated as a second person beside Esau", "fix": "ဒီးအဝဲအံၤမ့ၢ်စီၤဧ့ၡီၤအစၢၤအသွဲၣ်(အဝဲန့ၣ်မ့ၢ်အဒိၣ်)လီၤ."}
+{"ref": "Genesis 36:2", "kind": "name", "severity": "medium", "note": "wives given male title and called sons", "fix": "စီၤဧ့ၡီၤန့ၢ်မါလၢကနၤဧၣ်အဖိမုၣ်အကျါန့ၣ်, ပှၤဃ့ၤသးဖိစီၤအ့လိၣ်အဖိမုၣ်နီၢ်ဧဒၤတဂၤ, ဒီးနီၢ်အဟိးလံးဘါမၤ, စီၤဧနၤအဖိမုၣ်, ပှၤဃံၤဝံၤဖိစီၤစံးဘဧိၣ်အဖိခွါန့ၣ်လီၤ."}
+{"ref": "Genesis 36:3", "kind": "name", "severity": "high", "note": "Basemath male title; 'Israel's father' inserted", "fix": "ဒီးစီၤယံးၡမၤဧ့လးအဖိမုၣ်, စီၤနဘါယိးအဒီပုၢ်ဝဲၢ်မုၣ်, နီၢ်ဘၤစမးတဂၤလီၤ."}
+{"ref": "Genesis 36:4", "kind": "name", "severity": "medium", "note": "Adah male title; Eliphaz garbled", "fix": "ဒီးနီၢ်ဧဒၤန့ၣ်ဆံးစၢ်န့ၢ်စီၤအလံဖးစးန့ၣ်လၢစီၤဧ့ၡီၤအဂီၢ်, ဒီးနီၢ်ဘၤစမးန့ၣ်ဆံးစၢ်န့ၢ်စီၤရဧူၤအ့လး,"}
+{"ref": "Genesis 36:5", "kind": "name", "severity": "low", "note": "Jeush, Jalam, Korah spelled unlike Mason", "fix": "ဒီးနီၢ်အဟိးလံဘါမၤန့ၣ်ဆံးစၢ်န့ၢ်စီၤယဧူၤၡး, ဒီးစီၤယၤဧလၣ်, ဒီးစီၤကိးရးလီၤ. အဝဲသ့ၣ်တဖၣ်န့ၣ်မ့ၢ်စီၤဧ့ၡီၤအဖိခွါလၢအအိၣ်ဖျဲၣ်လၢအဂီၢ်လၢကီၢ်ကနၤဧၣ်အပူၤလီၤ."}
+{"ref": "Genesis 36:6", "kind": "meaning", "severity": "medium", "note": "livestock as 'head'; brother as 'father'", "fix": "ဒီးစီၤဧ့ၡီၤဟံးန့ၢ်အမါ, ဒီးအဖိခွါ, ဒီးအဖိမုၣ်, ဒီးကယဲၢ်ပှၤအသးလၢအဟံၣ်ပူၤခဲလၢာ်, ဒီးအသိဒီးမဲာ်တဲးလဲး, ဒီးအဆၣ်ဖိကီၢ်ဖိအဒၢခဲလၢာ်, ဒီးကယဲၢ်အစုလီၢ်ခီၣ်ခိၣ်လၢအန့ၢ်ဘၣ်လၢကီၢ်ကနၤဧၣ်အပူၤ, ဒီးဟးဆူကီၢ်ယံၤဒီးအဒီပုၢ်ဝဲၢ်စီၤယၤကိာ်တဘ့ၣ်အပူၤလီၤ."}
+{"ref": "Genesis 36:7", "kind": "meaning", "severity": "medium", "note": "livestock rendered 'houses'", "fix": "အဂ့ၢ်ဒ်အံၤ, အတၢ်ဖိတၢ်လံၤအါတုၤအအိၣ်တပူၤဃီတသ့ဘၣ်လီၤ. ဒီးကီၢ်လၢအအိၣ်တမှံၤလၢအပူၤအိၣ်ဒီးအီၤတသ့ဘၣ်လၢအဆၣ်ဖိကီၢ်ဖိအဒၢအဃိလီၤ."}
+{"ref": "Genesis 36:8", "kind": "name", "severity": "low", "note": "Seir and Edom spelled unlike Mason", "fix": "ဒီးစီၤဧ့ၡီၤအိၣ်ဝဲဆိးဝဲလၢကစၢၢ်စ့ဧ့ၢ်အလိၤလီၤ. စီၤဧ့ၡီၤန့ၣ်မ့ၢ်အဒိၣ်လီၤ."}
+{"ref": "Genesis 36:9", "kind": "name", "severity": "medium", "note": "Esau made a son of Adah", "fix": "ဒီးအအံၤမ့ၢ်ပှၤအဒိၣ်ဖိလၢကစၢၢ်စ့ဧ့ၢ်အလိၤတဖၣ်အပၢ်စီၤဧ့ၡီၤအစၢၤအသွဲၣ်လီၤ."}
+{"ref": "Genesis 36:10", "kind": "loop", "severity": "medium", "note": "names repeated in a string; wives' names misplaced", "fix": "အအံၤမ့ၢ်စီၤဧ့ၡီၤအဖိခွါအမံၤ, စီၤဧ့ၡီၤအမါနီၢ်ဧဒၤအဖိခွါစီၤအလံဖးစးတဂၤ, ဒီးစီၤဧ့ၡီၤအမါနီၢ်ဘၤစမးအဖိခွါစီၤရဧူၤအ့လးတဂၤလီၤ."}
+{"ref": "Genesis 36:11", "kind": "name", "severity": "low", "note": "Teman, Omar, Kenaz spelled unlike Mason", "fix": "ဒီးစီၤအလံဖးစးအဖိခွါမ့ၢ်စီၤတ့ၤမၣ်, ဒီးစီၤအိမၢ်, စီၤစဖိၤ, ဒီးစီၤကၤတၣ်, ဒီးစီၤကနးစးလီၤ."}
+{"ref": "Genesis 36:12", "kind": "name", "severity": "high", "note": "Timna replaced by Teman; Amalek born 'to Israel'", "fix": "ဒီးနီၢ်တံးမနၤမ့ၢ်စီၤဧ့ၡီၤအဖိခွါစီၤအလံဖးစးအသံၣ်မါလီၤ. ဒီးဆံးစၢ်န့ၢ်စီၤဧမၤလ့းလၢစီၤအလံဖးစးအဂီၢ်လီၤ. အဝဲသ့ၣ်တဖၣ်န့ၣ်မ့ၢ်စီၤဧ့ၡီၤအမါနီၢ်ဧဒၤအဖိခွါလီၤ."}
+{"ref": "Genesis 36:13", "kind": "meaning", "severity": "medium", "note": "Basemath's 'father' instead of her sons", "fix": "ဒီးအအံၤမ့ၢ်စီၤရဧူၤအ့လးအဖိခွါ, စီၤနၤဃး, ဒီးစီၤစ့ရၤ, စီၤၡးမၤ, ဒီးစီၤမံစၤလီၤ. အဝဲသ့ၣ်တဖၣ်န့ၣ်မ့ၢ်စီၤဧ့ၡီၤအမါနီၢ်ဘၤစမးအဖိခွါလီၤ."}
+{"ref": "Genesis 36:14", "kind": "name", "severity": "medium", "note": "Aholibamah male title; lineage garbled", "fix": "ဒီးအအံၤမ့ၢ်စီၤစံးဘဧိၣ်အဖိခွါစီၤဧနၤအဖိမုၣ်, စီၤဧ့ၡီၤအမါနီၢ်အဟိးလံးဘါမၤအဖိခွါ, ဒီးဆံးစၢ်န့ၢ်စီၤယဧူၡၢ်, ဒီးစီၤယၤဧလၣ်, ဒီးစီၤကိးရးလၢစီၤဧ့ၡီၤအဂီၢ်လီၤ."}
+{"ref": "Genesis 36:15", "kind": "name", "severity": "high", "note": "Israel inserted; chiefs garbled", "fix": "ဒီးအအံၤမ့ၢ်စီၤဧ့ၡီၤအဖိခွါအစကီၤတဖၣ်, လၢစီၤဧ့ၡီၤအဖိဝဲၢ်ကိစီၤအလံဖးစးအဖိခွါအကျါ, စကီၤတ့ၤမၣ်, စကီၤအိမၢ်, စကီၤစဖိၤ, စကီၤကနးစး,"}
+{"ref": "Genesis 36:16", "kind": "name", "severity": "medium", "note": "'sons of Adah' replaced by a stray name; ends mid-sentence", "fix": "စကီၤကိးရး, စကီၤကၤတၣ်, စကီၤဧမၤလ့းလီၤ. အဝဲသ့ၣ်တဖၣ်န့ၣ်မ့ၢ်စီၤအလံဖးစးအစကီၤအိၣ်လၢကီၢ်အဒိၣ်အပူၤလီၤ. အဝဲသ့ၣ်န့ၣ်မ့ၢ်နီၢ်ဧဒၤအဖိခွါလီၤ."}
+{"ref": "Genesis 36:17", "kind": "name", "severity": "low", "note": "chiefs rendered 'kings'; names spelled unlike Mason", "fix": "ဒီးအအံၤမ့ၢ်စီၤဧ့ၡီၤအဖိခွါစီၤရဧူၤအ့လးအဖိခွါ, စကီၤနၤဃး, စကီၤစ့ရၤ, စကီၤၡးမၤ, စကီၤမံစၤလီၤ. အဝဲသ့ၣ်တဖၣ်န့ၣ်မ့ၢ်စီၤရဧူၤအ့လးအစကီၤတဖၣ်လၢကီၢ်အဒိၣ်အပူၤလီၤ. အဝဲသ့ၣ်န့ၣ်မ့ၢ်စီၤဧ့ၡီၤအမါနီၢ်ဘၤစမးအဖိခွါလီၤ."}
+{"ref": "Genesis 36:18", "kind": "name", "severity": "low", "note": "chiefs as 'kings'; Aholibamah garbled", "fix": "ဒီးအအံၤမ့ၢ်စီၤဧ့ၡီၤအမါနီၢ်အဟိးလံးဘါမၤအဖိခွါ, စကီၤယဧူၢ်ၡး, စကီၤယၤဧလၣ်, စကီၤကိးရးလီၤ. အဝဲသ့ၣ်တဖၣ်န့ၣ်မ့ၢ်စီၤဧနၤအဖိမုၣ်စီၤဧ့ၡီၤအမါနီၢ်အဟိးလံးဘါမၤအစကီၤတဖၣ်န့ၣ်လီၤ."}
+{"ref": "Genesis 36:19", "kind": "name", "severity": "medium", "note": "'Esau is Adah' instead of Edom; chiefs lost", "fix": "အဝဲသ့ၣ်တဖၣ်န့ၣ်မ့ၢ်စီၤဧ့ၡီၤအဖိခွါ(အဝဲဒၣ်မ့ၢ်အဒိၣ်)ဒီးအဝဲသ့ၣ်တဖၣ်န့ၣ်မ့ၢ်စကီၤတဖၣ်လီၤ."}
+{"ref": "Genesis 36:20", "kind": "name", "severity": "low", "note": "Horite and Seir spelled unlike Mason", "fix": "ဒီးအအံၤမ့ၢ်ပှၤဃိၢ်ဖိစီၤစ့ဧ့ၢ်အဖိခွါတဖၣ်လၢအအိၣ်ဝဲဆိးဝဲလၢကီၢ်ပူၤ, စီၤလိတၣ်, ဒီးစီၤၡိဘလး, ဒီးစီၤစံးဘဧိၣ်, ဒီးစီၤဧနၤ,"}
+{"ref": "Genesis 36:22", "kind": "meaning", "severity": "medium", "note": "sister rendered 'wife'; Timna male title", "fix": "ဒီးစီၤလိတၣ်အဖိခွါမ့ၢ်စီၤဃိၢ်ရၤ, ဒီးစီၤဟ့ၣ်မၣ်လီၤ. ဒီးစီၤလိတၣ်အဒီပုၢ်ဝဲၢ်မုၣ်မ့ၢ်နီၢ်တံးမနၤလီၤ."}
+{"ref": "Genesis 36:24", "kind": "meaning", "severity": "high", "note": "Anah made his own grandfather; donkeys as 'head'; finding water garbled", "fix": "ဒီးအအံၤမ့ၢ်စီၤစံးဘဧိၣ်အဖိခွါ, စီၤအၤယၤ, ဒီးစီၤဧနၤလီၤ. တၢ်လၢစီၤဧနၤန့ၣ်မ့ၢ်ပှၤလၢအကွၢ်အပၢ်စီၤစံးဘဧိၣ်အကသ့ၣ်ယီၤအဖၢမုၢ်န့ၣ်ထံၣ်န့ၢ်ထံထီၣ်ကိၢ်အလီၢ်လၢပှၢ်လၢ်ကျါလီၤ."}
+{"ref": "Genesis 36:25", "kind": "name", "severity": "medium", "note": "Aholibamah male title and called a son", "fix": "ဒီးအအံၤမ့ၢ်စီၤဧနၤအဖိ, စီၤဒံၡိၣ်, ဒီးစီၤဧနၤအဖိမုၣ်နီၢ်အဟိးလံးဘါမၤလီၤ."}
+{"ref": "Genesis 36:32", "kind": "name", "severity": "low", "note": "city as 'king's land'; Dinhabah given male title", "fix": "ဒီးစီၤဘဧိၣ်အဖိခွါစီၤဘ့လၤကဲစီၤပၤလၢကီၢ်အဒိၣ်အပူၤ, ဒီးအဝ့ၢ်အမံၤမ့ၢ်ဒံးနဟးဘၤလီၤ."}
+{"ref": "Genesis 36:33", "kind": "meaning", "severity": "medium", "note": "'ruled in his place' became 'king in Bozrah'", "fix": "ဒီးစီၤဘ့လၤန့ၣ်သံဝဲ, ဒီးစီၤစ့ရၤအဖိခွါဘၣ်ဃးဒီးဝ့ၢ်ဘိးစရၤ, စီၤယိၤဘးကဲစီၤပၤလၢအလီၢ်လီၤ."}
+{"ref": "Genesis 36:35", "kind": "meaning", "severity": "medium", "note": "Moab rendered 'evening'; city name 'said'", "fix": "ဒီးစီၤဃူၡၣ်န့ၣ်သံဝဲ, ဒီးစီၤဘဒးအဖိခွါ(ပှၤလၢအကျီသံကွံာ်မံးဒယၣ်လၢပျီမိၤအးအပူၤ)စီၤဟဒးကဲစီၤပၤလၢအလီၢ်လီၤ. ဒီးအဝ့ၢ်အမံၤမ့ၢ်ဧဝံးလီၤ."}
+{"ref": "Genesis 36:37", "kind": "name", "severity": "medium", "note": "Saul 'of Syria'; the river lost", "fix": "ဒီးစီၤစးမလၤန့ၣ်သံဝဲ, ဒီးစီၤစီလူးဘၣ်ဃးဒီးဝ့ၢ်ရဃိဘိးလၢထံမိၢ်ပှၢ်အနံၤန့ၣ်ကဲစီၤပၤလၢအလီၢ်လီၤ."}
+{"ref": "Genesis 36:38", "kind": "name", "severity": "low", "note": "Achbor and Baal-hanan garbled", "fix": "ဒီးစီၤစီလူးန့ၣ်သံဝဲ, ဒီးစီၤဧးကဘိၢ်အဖိခွါစီၤဘဧၤလဃါနၣ်ကဲစီၤပၤလၢအလီၢ်လီၤ."}
+{"ref": "Genesis 36:39", "kind": "name", "severity": "medium", "note": "wife given male title; daughter as son; city as 'father'", "fix": "ဒီးစီၤဧးကဘိၢ်အဖိခွါစီၤဘဧၤလဃါနၣ်သံဝဲ, ဒီးစီၤဃဒၢ်ကဲစီၤပၤလၢအလီၢ်လီၤ. ဒီးအဝ့ၢ်အမံၤမ့ၢ်ဖၤဧူၤ, ဒီးအမါအမံၤမ့ၢ်နီၢ်မဟ့တးဘးအ့လး, နီၢ်မးတရ့းအဖိမုၣ်, စီၤမ့စဟးအဖိမုၣ်လီၤ."}
+{"ref": "Genesis 36:43", "kind": "name", "severity": "high", "note": "Edom rendered Israel; Esau made father of Israel", "fix": "စကီၤမးကဒံအ့လး, စကီၤဧံရၣ်လီၤ. အဝဲသ့ၣ်တဖၣ်န့ၣ်မ့ၢ်အဒိၣ်အစကီၤတဖၣ်, ဒ်အအိၣ်ဝဲဆိးဝဲအလီၢ်အသိးလၢအတၢ်ဟံးဃာ်အကီၢ်ပူၤလီၤ. အဝဲဒၣ်န့ၣ်မ့ၢ်ပှၤအဒိၣ်ဖိအပၢ်, စီၤဧ့ၡီၤလီၤ."}
+{"done": "Genesis 36", "verses": 43, "flagged": 30}
+{"ref": "Genesis 37:2", "kind": "name", "severity": "high", "note": "Joseph rendered Jacob; brothers as fathers; Bilhah and Zilpah garbled; ill report as 'wrongdoers'", "fix": "အအံၤမ့ၢ်စီၤယၤကိာ်အစၢၤအသွဲၣ်, စီၤယိၤသးအသးအိၣ်တဆံနွံနံၣ်ဒီးကွၢ်သိဒီးမဲာ်တဲးလဲးတဖၣ်ဒီးအဒီပုၢ်ဝဲၢ်လီၤ. ဒီးဖိၣ်သၣ်ခွါန့ၣ်အိၣ်ဒီးနီၢ်ဘံၤလဟၤအဖိခွါသ့ၣ်ဒီးနီၢ်စံၤလပၤအဖိခွါသ့ၣ်, အပၢ်အမါတဖၣ်လီၤ. ဒီးစီၤယိၤသးဟဲစိာ်အဝဲသ့ၣ်အကစီၣ်အအၢဆူအပၢ်အအိၣ်လီၤ."}
+{"ref": "Genesis 37:3", "kind": "meaning", "severity": "high", "note": "Joseph garbled; loved as 'pitied'; son of old age as 'today'; tunic as 'gold'", "fix": "ဒီးစီၤအံၣ်စရ့လးအဲၣ်စီၤယိၤသးအါန့ၢ်အဖိခွါခဲလၢာ်တက့ၢ်လီၤ. အဂ့ၢ်ဒ်အံၤ, မ့ၢ်အသးပှၢ်အဖိခွါလီၤ. ဒီးမၤဆ့ဖးထီတဘ့ၣ်အိၣ်ဒီးအစုလၢအဂီၢ်လီၤ."}
+{"ref": "Genesis 37:4", "kind": "meaning", "severity": "high", "note": "brothers as 'fathers'; hated as 'threw away'", "fix": "ဒီးအဒီပုၢ်ဝဲၢ်တဖၣ်န့ၣ်ထံၣ်ဘၣ်ဝဲလၢအပၢ်အဲၣ်အီၤအါန့ၢ်အအဲၣ်အဒီပုၢ်ဝဲၢ်ခဲလၢာ်တက့ၢ်, ဒီးသးဟ့အီၤလီၤ. ဒီးကတိၤမုာ်မုာ်ဒီးအီၤတကဲဘၣ်."}
+{"ref": "Genesis 37:5", "kind": "meaning", "severity": "medium", "note": "dream rendered 'trouble'", "fix": "ဒီးစီၤယိၤသးမံမီၢ်တၢ်မံမီၢ်, ဒီးစံးဘၣ်တဲဘၣ်အဒီပုၢ်ဝဲၢ်, ဒီးအဝဲသ့ၣ်သးဟ့အီၤအါန့ၢ်အန့ၣ်တက့ၢ်လီၤ."}
+{"ref": "Genesis 37:6", "kind": "meaning", "severity": "medium", "note": "dream rendered 'trouble'", "fix": "ဒီးစံးဘၣ်အီၤ, ကနၣ်လၢတၢ်မံမီၢ်အံၤလၢယမံမီၢ်တက့ၢ်."}
+{"ref": "Genesis 37:7", "kind": "meaning", "severity": "high", "note": "sheaves rendered 'bracelets'", "fix": "ဒီးကွၢ်ကွၢ်, ပဃ့ဘုကဒိၣ်လၢစံာ်ပူၤ, ဒီးကွၢ်ကွၢ်, ယဘုကဒိၣ်ဂဲၤဆၢထၢၣ်, ဒီးအိၣ်ဝဲထူၣ်ကလာ်လီၤ. ဒီးကွၢ်ကွၢ်, သုဘုကဒိၣ်အိၣ်ဝးတရံးဝဲ, ဒီးသကူးလီၤအသးလၢယဘုကဒိၣ်အမဲာ်ညါလီၤ."}
+{"ref": "Genesis 37:8", "kind": "meaning", "severity": "medium", "note": "hatred as 'trouble'; dreams lost", "fix": "ဒီးအဒီပုၢ်ဝဲၢ်စံးဘၣ်အီၤ, နကကဲစီၤပၤလၢပဖီခိၣ်သပှၢ်တၢၢ်ဧါ, နကပၢပှၤသပှၢ်တၢၢ်ဧါ. ဒီးသးဟ့ဒံးအီၤနးန့ၢ်အန့ၣ်တက့ၢ်လၢအတၢ်မံမီၢ်အဃိ, ဒီးလၢအတၢ်ကတိၤအဃိလီၤ."}
+{"ref": "Genesis 37:9", "kind": "meaning", "severity": "high", "note": "dream as 'trouble'; eleven stars as 'ten ten stones'", "fix": "ဒီးမံမီၢ်ဒံးတၢ်မံမီၢ်လၢအဂၤတမံၤ, ဒီးစံးဘၣ်တဲဘၣ်အဒီပုၢ်ဝဲၢ်, ဒီးစံးဝဲဒၣ်, ကွၢ်ကွၢ်, ယမံမီၢ်ဒံးတၢ်မံမီၢ်တမံၤ, ဒီးကွၢ်ကွၢ်, မုၢ်ဒီးလါ, ဒီးဆၣ်တဆံတဖျၢၣ်သကူးလီၤအသးလၢယမဲာ်ညါလီၤ."}
+{"ref": "Genesis 37:10", "kind": "meaning", "severity": "high", "note": "rebuked rendered 'killed'; mother as 'my father'", "fix": "ဒီးစံးဘၣ်အပၢ်ဒီးအဒီပုၢ်ဝဲၢ်, ဒီးအပၢ်သိၣ်ဃီၣ်အီၤ, ဒီးစံးဘၣ်အီၤ, တၢ်မံမီၢ်လၢနမံမီၢ်အံၤမ့ၢ်ဒ်လဲၣ်. ယၤ, ဒီးနမိၢ်, ဒီးနဒီပုၢ်ဝဲၢ်သ့ၣ်တဖၣ်ကဟဲတီၤလီၤကဒွံကျိာ်လၢနမဲာ်ညါသပှၢ်တၢၢ်ဧါ."}
+{"ref": "Genesis 37:11", "kind": "name", "severity": "high", "note": "Aaron is jealous; brothers lost", "fix": "ဒီးအဒီပုၢ်ဝဲၢ်တဖၣ်န့ၣ်သးက့ၣ်အီၤလီၤ. မ့မ့ၢ်အပၢ်တဂၤန့ၣ်တိၢ်န့ၢ်တၢ်ကတိၤတထံၣ်န့ၣ်လီၤ."}
+{"ref": "Genesis 37:12", "kind": "meaning", "severity": "medium", "note": "brothers as 'fathers'; flock as 'water children'", "fix": "ဒီးအဒီပုၢ်ဝဲၢ်တဖၣ်န့ၣ်လဲၤကွၢ်အပၢ်အသိဒီးမဲာ်တဲးလဲးတဖၣ်လၢၡက့ၣ်လီၤ."}
+{"ref": "Genesis 37:13", "kind": "meaning", "severity": "medium", "note": "pasturing as 'making trouble'; 'Here I am' garbled", "fix": "ဒီးစီၤအံၣ်စရ့လးစံးဘၣ်စီၤယိၤသး, နဒီပုၢ်ဝဲၢ်တဖၣ်ကွၢ်တၢ်လၢၡက့ၣ်အပူၤတမ့ၢ်ဘၣ်ဧါ, ဟဲမီၣ်, ယကမၢနလဲၤတၢ်ဆူအအိၣ်လီၤ. ဒီးစံးဘၣ်အီၤ, ကွၢ်ကွၢ်, ယၤလီၤ."}
+{"ref": "Genesis 37:14", "kind": "name", "severity": "medium", "note": "Valley of Hebron rendered 'mountain Sheba'", "fix": "ဒီးစံးဘၣ်အီၤ, လဲၤလၢ်တက့ၢ်. နဒီပုၢ်ဝဲၢ်အိၣ်မုာ်ဧါန့ၣ်, ဒီးသိဒီးမဲာ်တဲးလဲးတဖၣ်အိၣ်မုာ်ဧါန့ၣ်, လဲၤကွၢ်, ဒီးဟဲက့ၤစံးဘၣ်ယၤတက့ၢ်. ဒီးမၢအဟးထီၣ်လၢဃ့ဘြိၣ်အပျီ, ဒီးအဝဲဒၣ်ဟဲက့ၤဆူၡက့ၣ်လီၤ."}
+{"ref": "Genesis 37:15", "kind": "missing", "severity": "medium", "note": "wandering in the field lost", "fix": "ဒီးပှၤတဂၤထံၣ်န့ၢ်အီၤ, ဒီးကွၢ်ကွၢ်, လဲၤဝ့ၤဝီၤတၢ်လၢပှၢ်လၢ်ကျါလီၤ. ဒီးပှၤတဂၤန့ၣ်သံကွၢ်အီၤ, ဒီးစံးဝဲဒၣ်, နဃုမနုၤတမံၤလဲၣ်,"}
+{"ref": "Genesis 37:16", "kind": "meaning", "severity": "medium", "note": "brothers as 'fathers'; pasturing as 'eating'", "fix": "ဒီးစံးဝဲဒၣ်, ယဃုယဒီပုၢ်ဝဲၢ်လီၤ. ဒုးနဲၣ်လၢ်ယၤဖဲအကွၢ်တၢ်တက့ၢ်."}
+{"ref": "Genesis 37:17", "kind": "name", "severity": "high", "note": "Jacob speaks instead of the man", "fix": "ဒီးပှၤတဂၤန့ၣ်စံးဝဲဒၣ်, ဟးထီၣ်လံလၢအံၤလံ. အဂ့ၢ်ဒ်အံၤ, ယနၢ်ဟူအစံး, လဲၤသကိးဆူဒိၤသၣ်တက့ၢ်. ဒီးစီၤယိၤသးလူၤပိာ်အခံ, ဒီးထံၣ်န့ၢ်အီၤလၢဒိၤသၣ်လီၤ."}
+{"ref": "Genesis 37:18", "kind": "name", "severity": "high", "note": "Aaron inserted; conspiring rendered 'killed him'", "fix": "ဒီးအဝဲသ့ၣ်တဖၣ်န့ၣ်ထံၣ်ဘၣ်အီၤလၢအယံၤ, ဒီးတချုးအဟဲဘူးဒံးဘၣ်ဒီး, ကူၣ်ထီဒါအီၤလၢအကမၤသံအီၤလီၤ."}
+{"ref": "Genesis 37:19", "kind": "meaning", "severity": "medium", "note": "dreamer rendered 'pleader'", "fix": "ဒီးကတိၤလိာ်အသးဒီးစံးဝဲဒၣ်, ကွၢ်ကွၢ်, တၢ်မံမီၢ်အကစၢ်တဂၤဟဲဝဲလီၤ."}
+{"ref": "Genesis 37:20", "kind": "meaning", "severity": "medium", "note": "pits as 'water'; wild beast as 'a man'; dreams as 'happy'", "fix": "ဒီးခဲကနံၣ်အံၤဟဲမီၣ်, မၤသံသကိးအီၤ, ဒီးတ့ၢ်လီၤကွံာ်အီၤလၢတၢ်ပူၤတပူၤပူၤတက့ၢ်. ဒီးပကစံးလၢဆၣ်ဖိကီၢ်ဖိအအၢတဒုအီၣ်ကွံာ်အီၤ, ဒီးအတၢ်မံမီၢ်တဖၣ်ကကဲထီၣ်ဒ်လဲၣ်ဒ်လဲၣ်န့ၣ်ပကထံၣ်ဘၣ်လီၤ."}
+{"ref": "Genesis 37:21", "kind": "meaning", "severity": "medium", "note": "rescued rendered 'raised'", "fix": "ဒီးစီၤရူၤဘ့ၣ်နၢ်ဟူဝဲ, ဒီးမၤပူၤမၤဖျဲးအီၤလၢအစုပူၤ, ဒီးစံးဝဲဒၣ်, မ်ပသုတကျီသံအသးတဂ့ၤ."}
+{"ref": "Genesis 37:22", "kind": "meaning", "severity": "high", "note": "negations lost: 'shed his blood' and 'put your hand on him'", "fix": "ဒီးစီၤရူၤဘ့ၣ်စံးဘၣ်အီၤ, လူလီၤတၢ်သွံၣ်တဂ့ၤ, တ့ၢ်လီၤကွံာ်အီၤလၢတၢ်ပူၤအံၤလၢပှၢ်လၢ်ကျါတက့ၢ်. သုသုတပာ်သုစုလၢအလိၤတဂ့ၤ, ဒ်သိးအကမၤပူၤမၤဖျဲးအီၤဒီးအစုပူၤလၢအကဟ့ၣ်က့ၤအီၤလၢအပၢ်အဂ့ၢ်လီၤ."}
+{"ref": "Genesis 37:23", "kind": "meaning", "severity": "high", "note": "stripping the tunic lost; brothers as 'fathers'", "fix": "ဒီးတုၤစီၤယိၤသးဟဲဆူအဒီပုၢ်ဝဲၢ်အအိၣ်ဒီး, အဝဲသ့ၣ်ဘ့ၣ်ကွံာ်အဆ့ဖးထီအိၣ်ဒီးအစုတဘ့ၣ်န့ၣ်လၢအလိၤလီၤ."}
+{"ref": "Genesis 37:24", "kind": "meaning", "severity": "medium", "note": "pit rendered 'water'", "fix": "ဒီးဟံးန့ၢ်အီၤ, ဒီးတ့ၢ်လီၤကွံာ်အီၤလၢတၢ်ပူၤလီၤ. ဒီးတၢ်ပူၤန့ၣ်အိၣ်ကလီလီၤ. ထံတအိၣ်ဘၣ်လၢအပူၤဘၣ်."}
+{"ref": "Genesis 37:25", "kind": "name", "severity": "high", "note": "Ishmaelites rendered Israelites; spices garbled", "fix": "ဒီးအဝဲသ့ၣ်တဖၣ်န့ၣ်ဆ့ၣ်နီၤအီၣ်တၢ်, ဒီးကျ့ထီၣ်အမဲာ်, ဒီးထံၣ်တၢ်, ဒီးကွၢ်ကွၢ်, ပှၤယံးၡမၤဧ့လးဖိတဖုဟဲလၢကီၢ်ကံးလဧးအိၣ်ဒီးအကီၤလၤအူး, ဒီးစိာ်ဝဲဒီးနီၣ်တြူးနကိးအဃ့, ဒီးသ့ၣ်စရံအထုးဒီးသ့ၣ်လိးအထုး, ဒီးလဲၤစိာ်လီၤဝဲဆူအဲၤကူပတူးလီၤ."}
+{"ref": "Genesis 37:26", "kind": "meaning", "severity": "medium", "note": "brother rendered 'father'", "fix": "ဒီးစီၤယူဒၤစံးဘၣ်အဒီပုၢ်ဝဲၢ်, ပမ့ၢ်မၤသံပဒီပုၢ်ဝဲၢ်တဂၤန့ၣ်ဒီးပာ်ခူသူၣ်အသွံၣ်ဒီး, မ့ၢ်အဂိာ်မနုၤလဲၣ်."}
+{"ref": "Genesis 37:27", "kind": "name", "severity": "medium", "note": "Ishmael's brothers listen instead of Judah's; flesh as 'heart'", "fix": "ဟဲမီၣ်, ဆါကွံာ်သကိးအီၤလၢပှၤယံးၡမၤဧ့လးဖိန့ၣ်တက့ၢ်. ဒီးမ်ပစုသုတအိၣ်လၢအလိၤတဂ့ၤ. အဂ့ၢ်ဒ်အံၤ, မ့ၢ်ဝဲလၢပဒီပုၢ်ဝဲၢ်ပဖံးပညၣ်လီၤ. ဒီးအဒီပုၢ်ဝဲၢ်သ့ၣ်တဖၣ်န့ၣ်ကနၣ်ဝဲလီၤ."}
+{"ref": "Genesis 37:28", "kind": "name", "severity": "high", "note": "Egypt rendered Israel; silver as 'sheep'", "fix": "ဒီးပှၤမံးဒယၣ်ဖိ, ပှၤကၤတၢ်ဖိ, လဲၤပူၤလၢအအိၣ်, ဒီးအဝဲသ့ၣ်စဲၤထီၣ်, ဒီးစိာ်ထီၣ်စီၤယိၤသးလၢတၢ်ပူၤ, ဒီးဆါကွံာ်စီၤယိၤသးလၢပှၤယံးၡမၤဧ့လးဖိလၢစ့ခံဆံအဂီၢ်လီၤ. ဒီးအဝဲသ့ၣ်ဟဲစိာ်စီၤယိၤသးဆူအဲၤကူပတူးအပူၤလီၤ."}
+{"ref": "Genesis 37:29", "kind": "meaning", "severity": "low", "note": "tearing clothes blurred", "fix": "ဒီးစီၤရူၤဘ့ၣ်က့ၤက့ၤဝဲဆူတၢ်ပူၤ, ဒီးကွၢ်ကွၢ်, စီၤယိၤသးတအိၣ်ဘၣ်လၢတၢ်ပူၤဘၣ်, ဒီးဖှီဝဲအယၣ်,"}
+{"ref": "Genesis 37:30", "kind": "meaning", "severity": "high", "note": "'the boy is gone' rendered 'the boy has returned'", "fix": "ဒီးက့ၤကဒါက့ၤဆူအဒီပုၢ်ဝဲၢ်အအိၣ်, ဒီးစံးဝဲဒၣ်, ဖိသၣ်ပိာ်ခွါတဂၤန့ၣ်တအိၣ်လၢၤဘၣ်. ဒီးယဲဒၣ်အံၤယကလဲၤယဲဖဲလဲၣ်."}
+{"ref": "Genesis 37:31", "kind": "meaning", "severity": "medium", "note": "tunic rendered 'stick'", "fix": "ဒီးအဝဲသ့ၣ်ဟံးန့ၢ်စီၤယိၤသးအဆ့တဘ့ၣ်, ဒီးမၤသံမဲာ်တဲးလဲးဖိတဒု, ဒီးဘျၢလီၤဆ့တဘ့ၣ်န့ၣ်လၢအသွံၣ်ပူၤ,"}
+{"ref": "Genesis 37:32", "kind": "meaning", "severity": "high", "note": "tunic rendered 'ten ten servants'; 'found' as 'know'", "fix": "ဒီးမၢပှၤက့ၤစိာ်ဆ့ဖးထီအိၣ်ဒီးအစုန့ၣ်, ဒီးလဲၤစိာ်ဝဲဆူအပၢ်အအိၣ်, ဒီးစံးဝဲဒၣ်, တၢ်အံၤတဘ့ၣ်ပထံၣ်န့ၢ်အီၤလီၤ. မ့ၢ်နဖိခွါအဆ့ဧါ, တမ့ၢ်ဘၣ်ဧါန့ၣ်ကွၢ်တက့ၢ်."}
+{"ref": "Genesis 37:33", "kind": "meaning", "severity": "high", "note": "wild beast as 'a man'; torn apart as 'separated'", "fix": "ဒီးအဝဲဒၣ်ကွၢ်နီၣ်အီၤ, ဒီးစံးဝဲဒၣ်, မ့ၢ်ယဖိခွါအဆ့မးလဲၣ်. ဆၣ်ဖိကီၢ်ဖိအအၢတဒုအီၣ်ကွံာ်လံအီၤလံ. စီၤယိၤသးဘၣ်ယာ်သံကွံာ်လံသပှၢ်တၢၢ်လံ."}
+{"ref": "Genesis 37:34", "kind": "meaning", "severity": "high", "note": "sackcloth lost; mourning as 'raised'; many days as one", "fix": "ဒီးစီၤယၤကိာ်ဖှီအယၣ်, ဒီးကူထၢၣ်တၢ်ကံးညာ်လၢအယီၢ်ဒ့, ဒီးသူၣ်အုးသးအုးလၢအဃိအါနံၤအါသီလီၤ."}
+{"ref": "Genesis 37:35", "kind": "meaning", "severity": "high", "note": "daughters as sons; comfort as 'carry'; Sheol as 'soldier head'; weeping lost", "fix": "ဒီးအဖိခွါခဲလၢာ်, ဒီးအဖိမုၣ်ခဲလၢာ်ဂဲၤဆၢထၢၣ်မၤမုာ်ထီၣ်အီၤ, ဒီးဒိးဘၣ်တၢ်မၤမုာ်ထီၣ်က့ၤအီၤန့ၣ်တအဲၣ်ဝဲဘၣ်, ဒီးစံးဝဲဒၣ်, အဂ့ၢ်ဒ်အံၤ, ယကလဲၤလီၤဒီးတၢ်ဟီၣ်တၢ်ယၢၤဆူယဖိခွါအအိၣ်လၢပျုၤပူၤလီၤ. ဒီးအပၢ်အမဲာ်ထံလီၤလၢအဃိလီၤ."}
+{"ref": "Genesis 37:36", "kind": "name", "severity": "high", "note": "Egypt rendered Israel; Potiphar and his office garbled", "fix": "ဒီးပှၤမံးဒယၣ်ဖိန့ၣ်ဆါကွံာ်အီၤလၢဖၤရိၤအပှၤဒ့ဒံၣ်ဖိ, ဒီးပှၤမၤသံတၢ်တဖၣ်အဒိၣ်, စီၤပိၤတံၤဖၢ်, လၢအဲၤကူပတူးအပူၤလီၤ."}
+{"done": "Genesis 37", "verses": 36, "flagged": 35}

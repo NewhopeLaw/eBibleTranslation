@@ -67,6 +67,22 @@ for stream in (sys.stdout, sys.stderr):
         stream.reconfigure(encoding="utf-8", errors="replace", line_buffering=True)   # a job log shows each chapter as it lands
 
 ROOT = T.ROOT
+# Words that hold a character the table or the rules would turn, and must not.
+# 他 is "he" everywhere but inside a name: the rule that made it 佢 and 伊 made
+# Tarshish, Naphtali and Golgotha 佢施, 拿弗佢利 and 各各佢, 們 being a plural
+# ending made Amen 阿兜 in Hakka and a bare 阿 in Taiwanese, and 都 made the
+# Sadducees 撒攏該 (found 2026-12-12, some 350 verses in each). These are
+# taken out of the text before the words are cut and put back at the end.
+# Where the same characters are also an ordinary phrase (他施洗, 将他拉住)
+# the pattern says what must not stand beside them. Either script matches.
+KEEP = re.compile(
+    "阿[们們]|[亚亞][们們](?=[王的是生之作为為，、])|哈[们們]|"
+    "[拿]弗他(?!们|們)|以他玛|以他瑪|他玛|他瑪|耶弗他|[亚亞]比[亚亞]他|[亚亞]他利雅|[亚亞]斯他|以法他|[玛瑪馬马]他[提尼拿]|各各他|"
+    "雅各他(?![全們们的])|比革他|撒弗他|以拉他|[罗羅]哈他瓦|他[连連]得|他泊|他普[亚亞]|他迦[玛瑪]|基希拉他|他[备備][拉利]|"
+    "(?<![给給为為向求请請叫])他施(?![洗恩慈怜憐舍捨展行])|(?<![把将將要])他拉(?![到住着著他她出来來回开開过過上])|"
+    "他[纳納](?![粮糧税稅贡貢])|"
+    "撒都|哈摩那|[亚亞]都[兰蘭拉]|伯[·‧]?和[仑崙伦倫]|舍伯那")
+
 CJK = re.compile(r"^[一-鿿\U00020000-\U0003ffff]{2,4}$")
 GPU_LAYERS = None      # --gpu-layers: hold only this many of the model's layers on the GPU, to share it
 SHARE_LAYERS = 24      # what a Karen voice training leaves room for: qwen3.5 has 40 layers of ~0.55 GB
@@ -323,6 +339,25 @@ class Converter:
         return self.cc.convert(s)
 
     def line(self, text, hits, god=True):
+        """The words turned, with KEEP's left as they stand."""
+        text, kept = self.hold(text)
+        return self.put_back(self.turned(text, hits, god), kept)
+
+    def hold(self, text):
+        kept = []
+
+        def take(m):
+            kept.append(self.trad(m.group()))
+            return chr(0xE000 + len(kept) - 1)      # one private-use character each: no word and no rule holds one
+        return KEEP.sub(take, text), kept
+
+    @staticmethod
+    def put_back(text, kept):
+        for i, w in enumerate(kept):
+            text = text.replace(chr(0xE000 + i), w)
+        return text
+
+    def turned(self, text, hits, god):
         tokens = self.cut(text, HMM=False)
         whole = self.trad(text)
         if len(whole) == len(text):           # s2tw keeps length: cut the converted text at the same places
@@ -363,9 +398,10 @@ class Converter:
         the last rule turns it back."""
         text = "".join(self.trad(c) if c not in keep and self.simp(c) == c and self.trad(c) != c else c
                        for c in text)
+        text, kept = self.hold(text)
         for pat, rep in self.rules:
             text = pat.sub(rep, text)
-        return text
+        return self.put_back(text, kept)
 
     def verse(self, text, hits, god=True):
         return "\n".join(self.line(ln, hits, god) if ln.strip() else ln for ln in text.split("\n"))

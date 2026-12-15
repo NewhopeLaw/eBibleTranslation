@@ -58,9 +58,12 @@ MARKS = re.compile(r"[֑-ׇ̀-ͯ]")   # Hebrew points/accents, Greek combining m
 HAN, KANA, HANGUL = r"一-鿿㐀-䶿豈-﫿", r"぀-ヿ", r"가-힯"
 MYANMAR = r"က-႟ꧠ-꧿ꩠ-ꩿ"   # the Myanmar block and its two extensions; Sgaw Karen's own tone letters sit in the first
 SCRIPTS = {"th": (r"฀-๿", "Thai"), "ja": (HAN + KANA, "Japanese"), "ja-easy": (HAN + KANA, "Japanese"),
-           "ko": (HANGUL + HAN, "Korean"), "ug": (r"؀-ۿ", "Arabic-script"),
+           "ko": (HANGUL + HAN, "Korean"),
            "zh": (HAN, "Han"), "yue": (HAN, "Han"), "nan": (HAN, "Han"), "hak": (HAN, "Han"),
-           "ksw": (MYANMAR, "Myanmar"), "my": (MYANMAR, "Myanmar"), "shn": (MYANMAR, "Myanmar")}
+           "ksw": (MYANMAR, "Myanmar"), "my": (MYANMAR, "Myanmar"), "shn": (MYANMAR, "Myanmar"),
+           "lo": (r"຀-໿", "Lao"), "km": (r"ក-៿", "Khmer")}
+# Our own translation kept beside a published Bible is in its language's script.
+SCRIPTS.update({c: SCRIPTS[t["of"]] for c, t in TARGETS.items() if t.get("of") in SCRIPTS})
 OTHERS = r"฀-๿" + HAN + KANA + HANGUL + MYANMAR + r"Ѐ-ӿ؀-ۿऀ-ॿ"
 LATIN_WORD = re.compile(r"\b[A-Za-z]{4,}\b")
 CAP_TOKEN = re.compile(r"\b[A-ZÁÉÍÓÚÑ][a-záéíóúñ]{2,}\b")
@@ -142,7 +145,11 @@ def name_inventory(chapters_out):
 
 QUOTES = [("“", "”"), ("「", "」"), ("『", "』"), ("«", "»")]
 WORDS = re.compile(r"[^\W\d_]{4,}", re.UNICODE)
-UNSPACED = {"zh", "yue", "nan", "hak", "ja", "ja-easy", "th"}   # written without spaces between words
+# Written without spaces between words - or, in Myanmar script, with vowel
+# signs and tone marks that \w does not count as letters, so a word comes apart
+# at every one of them and Burmese, Karen and Shan had no words to compare.
+UNSPACED = {"zh", "yue", "nan", "hak", "ja", "ja-easy", "th", "my", "ksw", "shn"}
+UNSPACED |= {c for c, t in TARGETS.items() if t.get("of") in UNSPACED}
 _refs = {}
 
 

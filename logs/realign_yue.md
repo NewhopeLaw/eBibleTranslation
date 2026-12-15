@@ -1,0 +1,135 @@
+- Genesis 3: runs 14-15 behind; moved 1, mended [13, 15, 16]; own 0.92 -> 1.00
+- Genesis 24: runs 43-56 ahead; moved 13, mended [42, 43, 57]; own 0.82 -> 1.00
+- Exodus 2: runs 10-18 behind; moved 8, mended [9, 18, 19]; own 0.52 -> 0.92
+- Exodus 5: runs 15-22 ahead; moved 7, mended [14, 15, 23]; own 0.65 -> 1.00
+- Exodus 13: runs 15-18 behind; moved 3, mended [14, 18, 19]; own 0.82 -> 1.00
+- Numbers 1: runs 35-44 ahead; moved 9, mended [34, 35, 45]; own 0.80 -> 1.00
+- Numbers 4: runs 31-36 ahead; moved 5, mended [30, 31, 37]; own 0.88 -> 1.00
+- Numbers 9: runs 12-16 ahead, 20-22 ahead; moved 6, mended [11, 12, 17, 19, 20, 23]; own 0.70 -> 1.00
+- Numbers 13: runs 6-9 behind, 12-17 behind; moved 8, mended [5, 9, 10, 11, 17, 18]; own 0.73 -> 1.00
+- Numbers 17: runs 11-19 behind; moved 8, mended [10, 19, 20]; own 0.68 -> 1.00
+- Numbers 28: runs 4-7 behind; moved 3, mended [3, 7, 8]; own 0.87 -> 1.00
+- Numbers 31: runs 14-18 ahead; moved 4, mended [13, 14, 19]; own 0.93 -> 1.00
+- Deuteronomy 14: runs 18-28 ahead; moved 10, mended [17, 18, 29]; own 0.59 -> 0.97
+- Deuteronomy 29: runs 13-16 ahead; moved 3, mended [12, 13, 17]; own 0.86 -> 0.96
+- Deuteronomy 31: runs 10-29 ahead; moved 19, mended [9, 10, 30]; own 0.40 -> 1.00
+- Joshua 6: runs 9-13 ahead; moved 4, mended [8, 9, 14]; own 0.85 -> 1.00
+- Joshua 9: runs 6-26 behind; moved 20, mended [5, 26, 27]; own 0.30 -> 1.00
+- Joshua 15: runs 17-21 ahead, 24-28 ahead; moved 8, mended [16, 17, 22, 23, 24, 29]; own 0.86 -> 1.00
+- Judges 9: runs 9-10 behind, 12-18 behind; moved 7, mended [8, 10, 11, 18, 19]; own 0.82 -> 0.98
+- Judges 10: runs 12-17 ahead; moved 5, mended [11, 12, 18]; own 0.67 -> 1.00
+- Ruth 2: runs 18-22 ahead; moved 4, mended [17, 18, 23]; own 0.83 -> 1.00
+- 1 Samuel 4: runs 8-20 ahead; moved 12, mended [7, 8, 21]; own 0.45 -> 1.00
+- 2 Samuel 8: runs 9-11 ahead; moved 2, mended [8, 9, 12]; own 0.83 -> 1.00
+- 2 Samuel 13: runs 27-38 ahead; moved 11, mended [26, 27, 39]; own 0.72 -> 1.00
+- 2 Samuel 15: runs 17-24 ahead; moved 7, mended [16, 17, 25]; own 0.76 -> 0.97
+- 2 Samuel 19: runs 17-42 ahead; moved 25, mended [16, 17, 43]; own 0.50 -> 0.98
+- 1 Kings 13: runs 12-16 behind; moved 4, mended [11, 16, 17]; own 0.85 -> 1.00
+- 1 Kings 14: runs 4-17 behind, 23-25 ahead; moved 15, mended [3, 17, 18, 22, 23, 26]; own 0.42 -> 0.87
+- 1 Kings 18: runs 11-23 ahead, 26-28 ahead; moved 14, mended [10, 11, 24, 25, 26, 29]; own 0.67 -> 1.00
+- 1 Kings 22: runs 24-45 ahead; moved 21, mended [23, 24, 46]; own 0.59 -> 0.98
+- 2 Kings 9: runs 20-35 ahead; moved 15, mended [19, 20, 36]; own 0.59 -> 1.00
+- 1 Chronicles 2: runs 19-24 behind; moved 5, mended [18, 24, 25]; own 0.91 -> 1.00
+- 1 Chronicles 12: runs 8-17 ahead, 20-40 ahead; moved 29, mended [7, 8, 18, 19, 20, 41]; own 0.20 -> 0.95
+- 2 Chronicles 29: runs 14-21 ahead; moved 7, mended [13, 14, 22]; own 0.81 -> 1.00
+- Nehemiah 10: runs 3-15 ahead, 18-19 ahead, 22-36 ahead; moved 27, mended [2, 3, 16, 17, 18, 20, 21, 22, 37]; own 0.33 -> 0.97
+- Job 41: runs 3-6 ahead; moved 3, mended [2, 3, 7]; own 0.81 -> 0.96
+- Psalms 60: runs 2-5 ahead; moved 3, mended [1, 2, 6]; own 0.71 -> 1.00
+- Psalms 78: runs 2-11 behind; moved 9, mended [1, 11, 12]; own 0.86 -> 1.00
+- Psalms 87: runs 1-6 ahead; moved 5, mended [1, 7]; own 0.29 -> 1.00
+- Isaiah 36: runs 12-19 ahead; moved 7, mended [11, 12, 20]; own 0.64 -> 1.00
+- Jeremiah 9: runs 3-25 behind; moved 22, mended [2, 25]; own 0.12 -> 1.00
+- Jeremiah 16: runs 1-4 ahead; moved 3, mended [1, 5]; own 0.81 -> 1.00
+- Jeremiah 25: runs 21-26 ahead; moved 5, mended [20, 21, 27]; own 0.87 -> 1.00
+- Ezekiel 16: runs 39-53 ahead; moved 14, mended [38, 39, 54]; own 0.75 -> 0.98
+- Ezekiel 27: runs 6-14 ahead, 20-21 ahead; moved 9, mended [5, 6, 15, 19, 20, 22]; own 0.75 -> 0.97
+- Daniel 3: runs 4-5 ahead, 7-18 ahead; moved 12, mended [3, 4, 6, 7, 19]; own 0.52 -> 0.88
+- Daniel 5: runs 15-29 ahead; moved 14, mended [14, 15, 30]; own 0.53 -> 1.00
+- Daniel 6: runs 4-7 ahead, 10-12 ahead, 18-22 ahead; moved 9, mended [3, 4, 8, 9, 10, 13, 17, 18, 23]; own 0.59 -> 0.79
+- Matthew 8: runs 9-13 ahead, 24-33 ahead; moved 13, mended [8, 9, 14, 23, 24, 34]; own 0.59 -> 0.97
+- Matthew 9: runs 3-4 behind; moved 1, mended [2, 4, 5]; own 0.95 -> 1.00
+- Matthew 11: runs 18-22 ahead, 24-29 ahead; moved 9, mended [17, 18, 23, 24, 30]; own 0.60 -> 1.00
+- Matthew 12: runs 17-18 ahead; moved 1, mended [16, 17, 19]; own 0.96 -> 1.00
+- Matthew 17: runs 22-23 ahead; put back, verses [21] not written
+- Matthew 18: runs 12-34 ahead; put back, verses [11] not written
+- Mark 5: runs 10-16 behind; moved 6, mended [9, 16, 17]; own 0.84 -> 1.00
+- Mark 6: runs 18-37 ahead, 40-55 ahead; moved 34, mended [17, 18, 38, 39, 40, 56]; own 0.41 -> 1.00
+- Genesis 3: no run of two or more off by vote; left
+- Genesis 24: no run of two or more off by vote; left
+- Exodus 2: no run of two or more off by vote; left
+- Exodus 5: no run of two or more off by vote; left
+- Exodus 13: no run of two or more off by vote; left
+- Numbers 1: no run of two or more off by vote; left
+- Numbers 4: no run of two or more off by vote; left
+- Numbers 9: no run of two or more off by vote; left
+- Numbers 13: no run of two or more off by vote; left
+- Numbers 17: no run of two or more off by vote; left
+- Numbers 28: no run of two or more off by vote; left
+- Numbers 31: no run of two or more off by vote; left
+- Deuteronomy 14: no run of two or more off by vote; left
+- Deuteronomy 29: no run of two or more off by vote; left
+- Deuteronomy 31: no run of two or more off by vote; left
+- Joshua 6: no run of two or more off by vote; left
+- Joshua 9: no run of two or more off by vote; left
+- Joshua 15: no run of two or more off by vote; left
+- Judges 9: no run of two or more off by vote; left
+- Judges 10: no run of two or more off by vote; left
+- Ruth 2: no run of two or more off by vote; left
+- 1 Samuel 4: no run of two or more off by vote; left
+- 2 Samuel 8: no run of two or more off by vote; left
+- 2 Samuel 13: no run of two or more off by vote; left
+- 2 Samuel 15: no run of two or more off by vote; left
+- 2 Samuel 19: no run of two or more off by vote; left
+- 1 Kings 13: no run of two or more off by vote; left
+- 1 Kings 14: no run of two or more off by vote; left
+- 1 Kings 18: no run of two or more off by vote; left
+- 1 Kings 22: no run of two or more off by vote; left
+- 2 Kings 9: no run of two or more off by vote; left
+- 1 Chronicles 2: no run of two or more off by vote; left
+- 1 Chronicles 12: no run of two or more off by vote; left
+- 2 Chronicles 29: no run of two or more off by vote; left
+- Nehemiah 10: no run of two or more off by vote; left
+- Job 41: no run of two or more off by vote; left
+- Psalms 60: no run of two or more off by vote; left
+- Psalms 78: no run of two or more off by vote; left
+- Psalms 87: no run of two or more off by vote; left
+- Isaiah 36: no run of two or more off by vote; left
+- Jeremiah 9: no run of two or more off by vote; left
+- Jeremiah 16: no run of two or more off by vote; left
+- Jeremiah 25: no run of two or more off by vote; left
+- Ezekiel 16: no run of two or more off by vote; left
+- Ezekiel 27: no run of two or more off by vote; left
+- Daniel 3: no run of two or more off by vote; left
+- Daniel 5: no run of two or more off by vote; left
+- Daniel 6: runs 10-12 ahead, 20-22 ahead; moved 4, mended [9, 10, 13, 19, 20, 23]; own 0.79 -> 0.90
+- Matthew 8: no run of two or more off by vote; left
+- Matthew 9: no run of two or more off by vote; left
+- Matthew 11: no run of two or more off by vote; left
+- Matthew 12: no run of two or more off by vote; left
+- Matthew 17: runs 22-23 ahead; moved 1, mended [22, 24]; own 0.92 -> 1.00
+- Matthew 18: runs 12-34 ahead; moved 22, mended [12, 35]; own 0.35 -> 1.00
+- Mark 5: no run of two or more off by vote; left
+- Mark 6: no run of two or more off by vote; left
+- Mark 9: runs 13-49 ahead; moved 32, mended [12, 13, 50]; own 0.33 -> 0.96
+- Mark 10: runs 4-37 ahead, 40-41 ahead, 48-50 ahead; moved 36, mended [3, 4, 38, 39, 40, 42, 47, 48, 51]; own 0.25 -> 0.96
+- Mark 11: runs 27-32 ahead; moved 5, mended [27, 33]; own 0.84 -> 1.00
+- Mark 12: runs 3-9 ahead, 18-30 ahead; moved 18, mended [2, 3, 10, 17, 18, 31]; own 0.55 -> 1.00
+- Mark 14: runs 4-20 behind; moved 16, mended [3, 20, 21]; own 0.78 -> 1.00
+- Mark 15: runs 29-31 ahead; moved 2, mended [29, 32]; own 0.93 -> 1.00
+- Luke 4: runs 34-43 ahead; moved 9, mended [33, 34, 44]; own 0.80 -> 1.00
+- Luke 6: runs 22-24 behind; moved 2, mended [21, 24, 25]; own 0.94 -> 1.00
+- Luke 7: runs 26-35 behind; moved 9, mended [25, 35, 36]; own 0.80 -> 1.00
+- Luke 8: runs 6-9 behind; moved 3, mended [5, 9, 10]; own 0.93 -> 1.00
+- Luke 13: runs 7-15 behind, 22-34 ahead; moved 20, mended [6, 15, 16, 21, 22, 35]; own 0.34 -> 0.91
+- Luke 14: runs 2-4 ahead, 20-22 ahead; moved 4, mended [1, 2, 5, 19, 20, 23]; own 0.60 -> 0.74
+- Luke 18: runs 5-42 ahead; moved 37, mended [4, 5, 43]; own 0.14 -> 1.00
+- Luke 20: runs 43-46 ahead; moved 3, mended [42, 43, 47]; own 0.91 -> 1.00
+- Luke 22: runs 37-38 behind; moved 1, mended [36, 38, 39]; own 0.97 -> 1.00
+- John 6: runs 41-50 ahead; moved 9, mended [40, 41, 51]; own 0.87 -> 1.00
+- John 12: runs 39-49 ahead; moved 10, mended [38, 39, 50]; own 0.82 -> 1.00
+- Acts 8: runs 11-12 behind, 38-39 ahead; moved 2, mended [10, 12, 13, 38, 40]; own 0.90 -> 1.00
+- Acts 15: runs 35-40 ahead; moved 5, mended [35, 41]; own 0.85 -> 1.00
+- Acts 17: runs 7-12 ahead, 20-28 ahead; moved 13, mended [6, 7, 13, 19, 20, 29]; own 0.56 -> 1.00
+- Acts 28: runs 18-25 behind; moved 7, mended [17, 25, 26]; own 0.73 -> 1.00
+- 1 John 3: runs 3-4 behind, 14-17 behind; moved 4, mended [2, 4, 5, 13, 17, 18]; own 0.75 -> 0.96
+- Revelation 2: runs 3-21 behind; moved 18, mended [2, 21, 22]; own 0.34 -> 1.00

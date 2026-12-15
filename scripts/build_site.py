@@ -18,13 +18,17 @@ the planned Android APK will wrap unchanged.
 import html
 import json
 import os
+import re
 import sys
 import zlib
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 from books import BOOKS, LANGS, MIXED, TARGETS, chapter_lang, slug, verse_lang
+from finished import whole as whole_chapter
+import lang_menu
 import readaloud as RA
+import versify
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT_ROOT = ROOT / "output"
@@ -235,6 +239,11 @@ dialog.sheet::backdrop { background:var(--scrim); }
 .rowlist button[aria-expanded] .chev { flex:none; color:var(--muted); transition:transform .15s; }
 .rowlist button[aria-expanded="true"] .chev { transform:rotate(90deg); }
 .rowlist .sub { margin-left:.9rem; border-left:2px solid var(--border); padding-left:.2rem; }
+/* A heading over a group of languages: quieter than the section's own heading
+   above it, and the rows under it set in, so it reads as part of the list. */
+.lgh { padding:.55rem .7rem .2rem; font:600 calc(12px * var(--ui))/1.3 system-ui,sans-serif; color:var(--muted); }
+.langs .rowlist .lgh { padding:.45rem .55rem .15rem; }
+.getopts .sub { margin-left:.9rem; border-left:2px solid var(--border); padding-left:.2rem; }
 .chgrid { display:grid; grid-template-columns:repeat(auto-fill,minmax(48px,1fr)); gap:.4rem; }
 .chgrid a { display:flex; align-items:center; justify-content:center; min-height:48px;
   border:1px solid var(--edge); border-radius:12px; text-decoration:none; color:var(--fg);
@@ -418,6 +427,8 @@ sup.v { color:var(--accent); font:600 .58em system-ui,sans-serif;
   margin:0 .18em 0 .05em; user-select:none; vertical-align:.55em; }
 p.vv { margin:0 0 1.05em; text-align:justify; hyphens:auto; }
 .poetry { margin:0 0 1.05em 1.3em; text-indent:-1.3em; white-space:pre-wrap; }
+/* a Psalm's title, above the psalm and smaller, as printed Bibles set it */
+.ptitle { margin:0 0 1em; font-style:italic; font-size:.9em; color:var(--muted); }
 .notes { margin-top:2.4rem; padding:1rem 1.2rem; background:var(--card);
   border:1px solid var(--border); border-radius:10px;
   font:calc(14px * var(--ui))/1.6 system-ui,sans-serif; color:var(--muted); }
@@ -605,15 +616,15 @@ p.ov { margin:0 0 .6em; }
 .cmp .row .txt { white-space:pre-wrap; }
 /* Each script keeps the leading it needs, but as a multiple of the reader's
    chosen line spacing rather than a fixed number, or the spacing control would
-   do nothing at all in Chinese, Thai, Korean or Uyghur. */
-[lang="zh"], [lang="ja"] { font-family:Georgia, "Noto Serif CJK SC", "Noto Serif CJK JP", "Source Han Serif", "Yu Mincho", "MS Mincho", "SimSun", "Songti SC", serif; line-height:calc(var(--lh) * 1.134); }
-[lang="th"] { font-family:"Noto Serif Thai", "Leelawadee UI", "Tahoma", sans-serif; line-height:calc(var(--lh) * 1.163); }
-[lang="ksw"] { font-family:"Noto Serif Myanmar", "Noto Sans Myanmar", "Padauk", "Myanmar Text", "Pyidaungsu", sans-serif; line-height:calc(var(--lh) * 1.25); }
+   do nothing at all in Chinese, Thai, Korean or Burmese. |= takes in our own
+   translation kept beside a published Bible (th-mt), which is the same script. */
+[lang|="zh"], [lang|="ja"] { font-family:Georgia, "Noto Serif CJK SC", "Noto Serif CJK JP", "Source Han Serif", "Yu Mincho", "MS Mincho", "SimSun", "Songti SC", serif; line-height:calc(var(--lh) * 1.134); }
+[lang|="th"] { font-family:"Noto Serif Thai", "Leelawadee UI", "Tahoma", sans-serif; line-height:calc(var(--lh) * 1.163); }
+[lang|="my"], [lang="ksw"], [lang="shn"] { font-family:"Noto Serif Myanmar", "Noto Sans Myanmar", "Padauk", "Myanmar Text", "Pyidaungsu", sans-serif; line-height:calc(var(--lh) * 1.25); }
 [lang="yue"], [lang="nan"], [lang="hak"] { font-family:Georgia, "Noto Serif CJK TC", "Source Han Serif TC", "PMingLiU", "Microsoft JhengHei", "Songti TC", serif; line-height:calc(var(--lh) * 1.134); }
 [lang="ja-easy"] { font-family:Georgia, "Noto Serif CJK JP", "Source Han Serif", "Yu Mincho", "MS Mincho", serif; line-height:calc(var(--lh) * 1.337); }
 ruby rt { font-size:.55em; color:var(--muted); letter-spacing:0; }
 [lang="ko"] { font-family:"Noto Serif KR", "Batang", "Malgun Gothic", "Apple SD Gothic Neo", serif; line-height:calc(var(--lh) * 1.105); }
-[lang="ug"] { font-family:"Noto Naskh Arabic", "Microsoft Uighur", "UKIJ Tuz Tom", "Segoe UI", "Tahoma", serif; line-height:calc(var(--lh) * 1.221); font-size:1.06em; }
 [dir="rtl"] { text-align:right; }
 /* ---------- what a phone shows, and what it does not ---------- */
 @media (max-width:760px){
@@ -871,9 +882,11 @@ try {
 const DATA = __DATA__;
 const ORDER = __ORDER__;
 const LANGS = __LANGS__;
-// {code: {name, native}} in canonical order. Alone on its line, as DATA is: the
-// Download tray finds both by their line when it cuts the page (CUT_ANCHORS).
+// {code: {name, native, group?, menu?}} in the menus' order (scripts/lang_menu.py),
+// which every list of languages on the page walks. Alone on its line, as DATA
+// is: the Download tray finds both by their line when it cuts the page (CUT_ANCHORS).
 const TARGETS = __TARGETS__;
+const LANGGROUPS = __LANGGROUPS__;    // {heading: its name in its own language}
 /* The chapters read aloud by a voice made for the language, where no phone or
    computer has one (scripts/build_audio.py): {lang: {"John|1": [[verse, start,
    end], ...]}}, the recording beside the page at audio/<lang>/John_01.ogg. */
@@ -896,7 +909,81 @@ const allBooks = Object.keys(ORDER).sort((a,b) => ORDER[a]-ORDER[b]);
 const srcBooks = allBooks.filter(b => DATA[b]);                          // navigable
 const chapterList = book => Object.keys(DATA[book]).map(Number).sort((a,b)=>a-b);
 const trOf = (b, c) => (DATA[b] && DATA[b][c] && DATA[b][c].tr) || {};
-const haveTargets = Object.keys(TARGETS).filter(t => srcBooks.some(b => Object.values(DATA[b]).some(c => c.tr && c.tr[t])));
+/* ---------- King James numbering ----------
+   DATA is numbered as its source is: the Hebrew in the Old Testament, the
+   Greek in the New. A reader with a printed Bible looks for Joel 2:28 and
+   Psalm 51:1, which in Hebrew are Joel 3:1 and Psalm 51:3, and someone
+   switching languages to compare expects every Bible to agree. So the page
+   shows the King James numbers - the NIV's, and nearly every printed Bible's -
+   wherever a reference is read, typed or copied (scripts/versify.py makes the
+   map). Underneath, each verse keeps its source reference: the element ids,
+   the held verses, the recordings, the word tags and search all go on using
+   it, so none of them had to change. VERS lists only the King James chapters
+   that are not simply the source chapter of the same number:
+   {book: {kc: [[c, v, label], ...]}}, a label "title" being a Psalm title. */
+const VERS = __VERS__;
+const VTO = {};
+function vto(b){
+  if (VTO[b]) return VTO[b];
+  const m = {};
+  for (const kc in (VERS[b] || {})) for (const [c, v, lab] of VERS[b][kc]) m[c + ":" + v] = [+kc, lab];
+  return VTO[b] = m;
+}
+const toEng = (b, c, v) => vto(b)[c + ":" + v] || [+c, String(v)];       // -> [King James chapter, label]
+const labNum = lab => { const m = String(lab).match(/\d+/); return m ? +m[0] : 0; };
+const engRef = (b, c, v) => { const [kc, lab] = toEng(b, c, v); return lab === "title" ? `${kc}, ${t('title')}` : `${kc}:${lab}`; };
+function srcVerses(b, c){
+  const d = DATA[b] && DATA[b][c]; if (!d) return [];
+  const s = d.src || ((d.tr && Object.values(d.tr)[0]) || {}).verses || {};
+  return Object.keys(s).filter(k => !k.startsWith("_")).map(Number).sort((x, y) => x - y);
+}
+function unitsOf(b, kc){                     // the source verses King James chapter kc is made of: [[c, v, label], ...]
+  const m = VERS[b] && VERS[b][kc];
+  if (m) return m.filter(([c]) => DATA[b] && DATA[b][c]);
+  return srcVerses(b, kc).map(v => [+kc, v, String(v)]);
+}
+const ENGCH = {};
+function engChapters(b){
+  if (!ENGCH[b]) {
+    const all = new Set([...Object.keys(DATA[b] || {}), ...Object.keys(VERS[b] || {})].map(Number));
+    ENGCH[b] = [...all].filter(kc => unitsOf(b, kc).length).sort((x, y) => x - y);
+  }
+  return ENGCH[b];
+}
+function fromEng(b, kc, kv){                 // a King James reference -> the source [c, v] that holds it
+  for (const [c, v, lab] of unitsOf(b, kc)) {
+    const n = (lab.match(/\d+/g) || []).map(Number);
+    if (n.length && n[0] <= kv && kv <= n[n.length - 1]) return [c, v];
+  }
+  return [+kc, +kv];
+}
+// The King James chapter most of a source chapter is read in (Joel 3 is in 2).
+const engCh = (b, c) => { const vs = srcVerses(b, c); return vs.length ? toEng(b, c, vs[vs.length >> 1])[0] : +c; };
+// A King James chapter is translated when every source chapter it draws on is.
+const trK = (b, kc) => { const cs = [...new Set(unitsOf(b, kc).map(u => u[0]))]; return cs.length > 0 && cs.every(c => trOf(b, c)[tl]); };
+/* Verses of one source chapter written "3-5" or "3", as the layers write
+   them, in King James numbers; withCh puts the chapter in front. */
+function engSpan(b, c, vv, withCh){
+  const n = String(vv).match(/\d+/g); if (!n) return String(vv);
+  const [kc, a] = toEng(b, c, +n[0]), z = n.length > 1 ? toEng(b, c, +n[n.length - 1]) : null;
+  const span = z ? (z[0] === kc ? `${a}–${z[1]}` : `${a}–${z[0]}:${z[1]}`) : a;
+  return withCh ? `${kc}:${span}` : span;
+}
+// The address a reader sees, for a source reference.
+function hashOf(b, c, v){
+  if (v == null || v === "") return `#${b}/${engCh(b, c)}`;
+  const [kc, lab] = toEng(b, c, +v);
+  return lab === "title" ? `#${b}/${kc}` : `#${b}/${kc}/${labNum(lab)}`;
+}
+const allTargets = Object.keys(TARGETS).filter(t => srcBooks.some(b => Object.values(DATA[b]).some(c => c.tr && c.tr[t])));
+/* The languages on offer. On the PC that is every one with a chapter to its
+   name, finished or not: the chapter list shows what is done. The dashboard's
+   mobile preview narrows it to the ones an APK carries (phonePreview, below),
+   which are the finished ones and no others - the preview used to offer a
+   Vietnamese that stops at Psalms on a "phone" that would never be given it. */
+let PREVIEWLANGS = null, PREVIEWTL = null;
+const carried = t => !PREVIEWLANGS || PREVIEWLANGS.has(t);
+let haveTargets = allTargets;
 const booksWith = t => srcBooks.filter(b => Object.values(DATA[b]).some(c => c.tr && c.tr[t]));
 
 /* ---------- the two languages, and the view (persisted) ----------
@@ -918,11 +1005,35 @@ function firstRunLang(list){
   if (!d) return null;
   return list.includes(d) ? d : (list.find(x => x.split("-")[0] === d) || null);
 }
+/* The menus list the languages in the order TARGETS comes in (scripts/
+   lang_menu.py lays it out), and a run of languages under one heading - the
+   Chinese ones - is drawn as a group by `wrap`. A heading over a single
+   language says nothing the row does not, so a build that carries only one of
+   a group shows it as a row like any other. */
+function inGroups(codes, row, wrap){
+  let h = "";
+  for (let i = 0; i < codes.length; ) {
+    const g = (TARGETS[codes[i]] || {}).group;
+    let j = i + 1;
+    if (g) while (j < codes.length && (TARGETS[codes[j]] || {}).group === g) j++;
+    const rows = codes.slice(i, j).map(row).join("");
+    h += g && j - i > 1 ? wrap(g, rows) : rows;
+    i = j;
+  }
+  return h;
+}
+/* In its own language and in English, as each row is, since a reader looking
+   for Chinese does not know what it is called in the language on the screen. */
+const groupLabel = g => LANGGROUPS[g] && LANGGROUPS[g] !== t(g) ? `${LANGGROUPS[g]} · ${t(g)}` : t(g);
 let tl = localStorage.getItem("tl");
 if (!haveTargets.includes(tl)) tl = firstRunLang(haveTargets) || haveTargets[0] || "en";
 /* English is always offered: it is the language the page is written in, and
-   every string that has no translation falls back to it. */
-const haveDisplay = ["en", ...Object.keys(UI).filter(l => l !== "en").sort()];
+   every string that has no translation falls back to it. The rest come in the
+   order the reading languages do, so the two lists in the tray read alike.
+   A language with its books' names and no interface (Burmese) is not one: its
+   names still answer Go to, but its interface would be English throughout. */
+const hasUi = l => l !== "en" && UI[l] && UI[l].ui && Object.keys(UI[l].ui).length > 0;
+const haveDisplay = ["en", ...allTargets.filter(hasUi), ...Object.keys(UI).filter(l => hasUi(l) && !allTargets.includes(l)).sort()];
 let dl = localStorage.getItem("dl");
 if (!haveDisplay.includes(dl)) dl = firstRunLang(haveDisplay) || "en";
 /* The English string is its own key, so a string nobody has translated yet
@@ -953,20 +1064,30 @@ function setDl(d){
   if (!haveDisplay.includes(d) || d === dl) return;
   dl = d; localStorage.setItem("dl", d);
   document.documentElement.setAttribute("lang", d);
-  applyChrome(); route(); redrawSheet();
+  applyChrome(); fillTlSel(); route(); redrawSheet();      // the select's group heading is in the display language too
 }
 /* Every link to a reference goes through here. A theme, an entry or a list of
    hits is drawn over the chapter without changing the address, so a link back
    to the chapter already in the address would otherwise do nothing at all. */
-function goto(h){ if (location.hash === h) route(); else location.hash = h; }
+function goto(h){ gotoEng(srcHash(h)); }
+/* The links inside the page are written with source references, which is
+   what every layer is keyed by; goto() turns one into the King James address.
+   gotoEng() is for an address that is King James already: one typed, or a
+   chapter strip drawn from engChapters. */
+function srcHash(h){ const m = h.match(/^#([^/]+)\/(\d+)(?:\/(\d+))?$/); return m ? hashOf(m[1], +m[2], m[3]) : h; }
+function gotoEng(h){ if (location.hash === h) route(); else location.hash = h; }
 /* Choosing a translation while reading the original is asking to read it, so
    the view follows - and is remembered, or the next open was back in Hebrew. */
-function setTl(t){ tl = t; localStorage.setItem("tl", t); $("#tlSel").value = t; if (view === "orig") { view = "tr"; localStorage.setItem("view", view); } route(); rehear(); }
+function setTl(t){ PREVIEWTL = null; tl = t; localStorage.setItem("tl", t); $("#tlSel").value = t; if (view === "orig") { view = "tr"; localStorage.setItem("view", view); } route(); rehear(); }
 const tlSel = $("#tlSel");
-tlSel.innerHTML = haveTargets.map(t => `<option value="${t}">${TARGETS[t].native}</option>`).join("");
-tlSel.value = tl;
+function fillTlSel(){
+  tlSel.innerHTML = inGroups(haveTargets, t => `<option value="${t}">${TARGETS[t].native}</option>`,
+                             (g, rows) => `<optgroup label="${esc(groupLabel(g)).replace(/"/g, "&quot;")}">${rows}</optgroup>`);
+  tlSel.value = tl;
+  tlSel.style.display = haveTargets.length < 2 ? "none" : "";
+}
+fillTlSel();
 tlSel.addEventListener("change", e => setTl(e.target.value));
-if (haveTargets.length < 2) tlSel.style.display = "none";
 
 /* ---------- skins: a set of colour tokens on <html>, remembered, no reload ----------
    The swatch beside each name is drawn from that skin's own paper and accent,
@@ -1058,8 +1179,8 @@ function navRender(current) {
   for (const b of allBooks) {
     const part = ORDER[b] <= 39 ? t('Old Testament') : t('New Testament');
     if (part !== lastT) { html += `<div class="t">${esc(part)}</div>`; lastT = part; }
-    const nch = DATA[b] ? Object.keys(DATA[b]).length : 0;
-    const ntr = DATA[b] ? Object.values(DATA[b]).filter(c => c.tr && c.tr[tl]).length : 0;
+    const nch = DATA[b] ? engChapters(b).length : 0;
+    const ntr = DATA[b] ? engChapters(b).filter(c => trK(b, c)).length : 0;
     const ct = ntr && ntr < nch ? `<span class="ct">${ntr}/${nch}</span>` : (ntr ? `<span class="ct">✓</span>` : "");
     html += `<a href="#${b}/1" class="${DATA[b]?(ntr?'':'untr'):'missing'} ${b===current?'on':''}">${disp(b)}${ct}</a>`;
   }
@@ -1070,14 +1191,14 @@ function navRender(current) {
 }
 $("#bookSel").addEventListener("change", e => goto(`#${e.target.value}/1`));
 
-function neighbours(book, ch) {
-  const chs = chapterList(book);
+function neighbours(book, ch) {                         // in King James chapters, as the address is
+  const chs = engChapters(book);
   const i = chs.indexOf(+ch);
   let prev = i > 0 ? {b:book, c:chs[i-1]} : null;
   let next = i < chs.length-1 ? {b:book, c:chs[i+1]} : null;
   const bi = srcBooks.indexOf(book);
-  if (!prev && bi > 0) { const pb = srcBooks[bi-1]; prev = {b:pb, c:chapterList(pb).at(-1)}; }
-  if (!next && bi < srcBooks.length-1) { const nb = srcBooks[bi+1]; next = {b:nb, c:chapterList(nb)[0]}; }
+  if (!prev && bi > 0) { const pb = srcBooks[bi-1]; prev = {b:pb, c:engChapters(pb).at(-1)}; }
+  if (!next && bi < srcBooks.length-1) { const nb = srcBooks[bi+1]; next = {b:nb, c:engChapters(nb)[0]}; }
   return {prev, next};
 }
 
@@ -1126,7 +1247,7 @@ async function renderThemes(book, ch, head){
     const t = THEMES[id];
     const nm = themeName(t);
     html += `<div class="t"><b onclick="showTheme('${id}')">${nm ? `<span class="orig">${esc(nm)}</span> <span style="font-weight:400;color:var(--muted)">${esc(themeGloss(t))}</span>` : esc((t && t[0]) || label)}</b>
-      <span class="vv" onclick="goto('#${book}/${ch}${/^\d+$/.test(verses) ? "/" + verses : ""}')">${esc(verses || "")}</span>
+      <span class="vv" onclick="goto('#${book}/${ch}${/^\d+$/.test(verses) ? "/" + verses : ""}')">${esc(verses ? engSpan(book, ch, verses) : "")}</span>
       <div class="w">${esc(label && t && label !== t[0] ? "in this chapter: " + label : ((t && t[1]) || ""))}</div>
       ${t ? `<div class="w">${t[2].length} passage${t[2].length === 1 ? "" : "s"} in all</div>` : ""}</div>`;
   }
@@ -1145,7 +1266,7 @@ async function showTheme(id){
   html += `<div class="thm">` + t[2].map(([b, c, vv]) => {
     const bb = b.replace(/ /g, "_");
     const [txt] = verseText(bb, c, (String(vv).match(/\d+/) || [1])[0]);
-    return `<div class="t"><b onclick="goto('#${bb}/${c}')">${esc(b)} ${c}${vv ? ":" + esc(String(vv)) : ""}</b>
+    return `<div class="t"><b onclick="goto('#${bb}/${c}')">${esc(b)} ${vv ? esc(engSpan(bb, c, String(vv), true)) : engCh(bb, c)}</b>
       <div class="w">${esc(String(txt).slice(0, 170))}</div></div>`;
   }).join("") + `</div>`;
   if ((t[3] || []).length) {
@@ -1191,7 +1312,7 @@ async function renderChron(book, ch, head){
 }
 function chronRow(r, withRef){
   const [b, c, v, kind, who, n, unit, of, text] = r;
-  return `<div class="row"><b onclick="goto('#${b.replace(/ /g, "_")}/${c}/${v}')">${withRef ? esc(b) + " " : ""}${c}:${v}</b>
+  return `<div class="row"><b onclick="goto('#${b.replace(/ /g, "_")}/${c}/${v}')">${withRef ? esc(b) + " " : ""}${engRef(b.replace(/ /g, "_"), c, v)}</b>
     <span><span class="num">${n}</span> ${esc(unit)} — ${esc(KIND[kind] || kind)}${who ? " · " + esc(who) : ""}${of ? " · of " + esc(of) : ""}
     <div class="q">“${esc(text)}”</div></span></div>`;
 }
@@ -1206,7 +1327,7 @@ function synHtml(book, ch, v, i){
   if (role || cls) h += `<div class="syn">In the clause: <b>${esc(role || cls)}</b>${role && cls && role !== cls ? ` (${esc(cls)})` : ""}`;
   if (refTo) { const [b2, c2, v2, i2] = refTo.split("|");
     const t = (((SYN[dataKey(b2)] || {})[c2] || {})[v2] || [])[i2];
-    h += `${h ? " · " : `<div class="syn">`}refers to <a onclick="gotoWord('${b2.replace(/ /g, "_")}',${c2},${v2},${i2})">${esc((t && t[4]) || "the earlier word")} (${esc(b2)} ${c2}:${v2})</a>`; }
+    h += `${h ? " · " : `<div class="syn">`}refers to <a onclick="gotoWord('${b2.replace(/ /g, "_")}',${c2},${v2},${i2})">${esc((t && t[4]) || "the earlier word")} (${esc(b2)} ${engRef(b2.replace(/ /g, "_"), c2, v2)})</a>`; }
   if (h) h += `</div>`;
   return h;
 }
@@ -1316,8 +1437,12 @@ const parLoad = () => typeof PAR !== "undefined" ? Promise.resolve() : loadJs("m
 /* A button rather than a label, with the verse it stands for written on it:
    the same verse is numbered twice in the side-by-side views, and both copies
    have to show the same held state. */
-const vnum = (b, c, n) => `<sup class="v" role="button" tabindex="-1" aria-pressed="false"`
-  + ` data-v="${b}|${c}|${n}" aria-label="Verse ${n}">${n}</sup>`;
+/* It shows the King James number (toEng); data-v is the source reference,
+   which is what a held verse is. A Psalm title has no number in a printed
+   Bible, and its button is a dot. */
+const vnum = (b, c, n) => { const lab = toEng(b, c, n)[1], ti = lab === "title";
+  return `<sup class="v" role="button" tabindex="-1" aria-pressed="false"`
+    + ` data-v="${b}|${c}|${n}" aria-label="${ti ? esc(t('title')) : "Verse " + lab}">${ti ? "·" : lab}</sup>`; };
 function verseText(b, c, v){                            // the shown translation if there is one, else the original
   const d = DATA[b] && DATA[b][c]; if (!d) return ["", "en", "ltr"];
   const t = d.tr && (d.tr[tl] || d.tr[Object.keys(d.tr)[0]]);
@@ -1329,7 +1454,7 @@ const vpop = document.createElement("div"); vpop.id = "vpop"; vpop.hidden = true
 function hideRefs(){ vpop.hidden = true; }
 function refRow(b, c, v, end, note){
   const [txt, lang, dir] = verseText(b, c, v);
-  return `<div class="r" onclick="goto('#${b}/${c}/${v}');hideRefs()"><b>${disp(b)} ${c}:${v}${end && end > v ? "–" + end : ""}${note ? ` <span style="font-weight:400;color:var(--muted)">${note}</span>` : ""}</b><span lang="${lang}" dir="${dir}">${ruby(esc(txt))}</span></div>`;
+  return `<div class="r" onclick="goto('#${b}/${c}/${v}');hideRefs()"><b>${disp(b)} ${engRef(b, c, v)}${end && end > v ? "–" + toEng(b, c, end)[1] : ""}${note ? ` <span style="font-weight:400;color:var(--muted)">${note}</span>` : ""}</b><span lang="${lang}" dir="${dir}">${ruby(esc(txt))}</span></div>`;
 }
 async function showRefs(book, ch, v, ev){
   if (ev) ev.stopPropagation();
@@ -1337,7 +1462,7 @@ async function showRefs(book, ch, v, ev){
   await Promise.all([xrefLoad(book).catch(() => {}), parLoad().catch(() => {}), placesLoad().catch(() => {}), appLoad(book).catch(() => {})]);
   const xr = ((XREF[dataKey(book)] || {})[ch] || {})[v] || [];
   const pr = typeof PAR !== "undefined" ? (((PAR[dataKey(book)] || {})[ch] || {})[v] || []) : [];
-  let html = `<span class="cls" onclick="hideRefs()">✕</span><h4>${disp(book)} ${ch}:${v}</h4>`;
+  let html = `<span class="cls" onclick="hideRefs()">✕</span><h4>${disp(book)} ${engRef(book, ch, v)}</h4>`;
   const pls = (typeof PLACES !== "undefined" ? placesOf(book, ch, v).filter(n => PLACES[n]) : []);
   if (pls.length) html += `<div class="pl">Places: ${pls.map(n => `<a onclick="hideRefs();setView('map');setTimeout(()=>showPlace('${attr(n)}','${book}',${ch}),300)">${esc(n)}</a>`).join("")}</div>`;
   if (pr.length) html += `<h4>Parallel passages</h4>` + pr.map(r => refRow(r[0].replace(/ /g, "_"), r[1], r[2], 0, Math.round(r[3] * 100) + "% shared wording")).join("");
@@ -1380,12 +1505,12 @@ async function renderHarmony(book, ch, head, shown){    // the chapter beside it
     const cells = cols.map(cname => {
       if (cname === dataKey(book)) {
         const [txt, lang, dir] = verseText(book, ch, n);
-        return `<div><div class="lab" onclick="goto('#${book}/${ch}/${n}')">${disp(book)} ${ch}:${n}</div><div class="txt" lang="${lang}" dir="${dir}">${ruby(esc(txt))}</div></div>`;
+        return `<div><div class="lab" onclick="goto('#${book}/${ch}/${n}')">${disp(book)} ${engRef(book, ch, n)}</div><div class="txt" lang="${lang}" dir="${dir}">${ruby(esc(txt))}</div></div>`;
       }
       const h = hits.filter(r => r[0] === cname).sort((a, b) => b[3] - a[3])[0];
       if (!h) return `<div></div>`;
       const b2 = h[0].replace(/ /g, "_"), [txt, lang, dir] = verseText(b2, h[1], h[2]);
-      return `<div><div class="lab" onclick="goto('#${b2}/${h[1]}/${h[2]}')">${h[0]} ${h[1]}:${h[2]} <small>${Math.round(h[3] * 100)}%</small></div><div class="txt dim" lang="${lang}" dir="${dir}">${ruby(esc(txt))}</div></div>`;
+      return `<div><div class="lab" onclick="goto('#${b2}/${h[1]}/${h[2]}')">${h[0]} ${engRef(b2, h[1], h[2])} <small>${Math.round(h[3] * 100)}%</small></div><div class="txt dim" lang="${lang}" dir="${dir}">${ruby(esc(txt))}</div></div>`;
     }).join("");
     html += `<div class="harm" id="v-${book}-${ch}-${n}"><div class="vs" style="grid-template-columns:repeat(${cols.length},1fr)">${cells}</div></div>`;
   }
@@ -1532,7 +1657,7 @@ async function searchSource(form){                       // find a Hebrew or Gre
   main.innerHTML = `<h2><span class="orig">${esc(form)}</span><small class="lang">${ids.length} verse${ids.length === 1 ? "" : "s"} in the original</small></h2>`
     + `<div id="results">` + ids.slice(0, 400).map(id => {
         const b = byNumBook[Math.floor(id / 1000000)], c = Math.floor(id / 1000) % 1000, v = id % 1000;
-        return b ? `<div class="hit" onclick="goto('#${b}/${c}/${v}')"><div class="ref">${disp(b)} ${c}:${v}</div>${verseHtml(b, c, v, -1)}</div>` : "";
+        return b ? `<div class="hit" onclick="goto('#${b}/${c}/${v}')"><div class="ref">${disp(b)} ${engRef(b, c, v)}</div>${verseHtml(b, c, v, -1)}</div>` : "";
       }).join("") + `</div>`;
   window.scrollTo(0, 0);
 }
@@ -1641,7 +1766,7 @@ function hitsHtml(refs, cap){
     if (n++ >= cap) { html += `<p class="empty">… and ${refs.length - cap} more (narrow the search to see them)</p>`; break; }
     const b = byNum[bn]; if (!b) continue;
     if (b !== lastBook) { html += `<h3 style="font:600 calc(13px * var(--ui)) system-ui,sans-serif;color:var(--muted);margin:1rem 0 .3rem">${disp(b)}</h3>`; lastBook = b; }
-    html += `<div class="hit" onclick="goto('#${b}/${ch}/${v}')"><div class="ref">${disp(b)} ${ch}:${v}</div>${verseHtml(b, ch, v, i)}</div>`;
+    html += `<div class="hit" onclick="goto('#${b}/${ch}/${v}')"><div class="ref">${disp(b)} ${engRef(b, ch, v)}</div>${verseHtml(b, ch, v, i)}</div>`;
   }
   return html;
 }
@@ -1739,16 +1864,26 @@ const ruby = h => h.replace(/\{([^{}|\]]+)\|([^{}\]]+)[}\]]/g, "<ruby>$1<rt>$2</
 const flat = t => ruby(esc(t)).replace(/\n\n/g,"\n").trim();
 const tdir = t => (TARGETS[t] && TARGETS[t].dir) || "ltr";
 
+/* ch is a King James chapter and highlightVerse a King James verse, as the
+   address has them. The chapter is drawn from the source verses it is made
+   of (unitsOf), which can come from two source chapters - King James Exodus 8
+   opens with Hebrew 7:26-29 - and each verse is written with its source
+   reference as its id, so everything keyed by those goes on working. The
+   chapter-wide things (which translations there are, the Septuagint, the
+   notes' language) come from the source chapter of the same number, or the
+   first one drawn on where there is none (Malachi 4). */
 function renderChapter(book, ch, highlightVerse) {
-  const chData = DATA[book] && DATA[book][ch];
+  const units = DATA[book] ? unitsOf(book, ch) : [];
+  const mc = units.some(u => u[0] == ch) ? +ch : units.length ? units[0][0] : ch;
+  const chData = DATA[book] && DATA[book][mc];
   const main = $("#main");
   navRender(book);
-  if (!chData) { main.innerHTML = `<p class="empty">${disp(book)} ${ch} is not in the source texts.</p>`; return; }
+  if (!chData || !units.length) { main.innerHTML = `<p class="empty">${disp(book)} ${ch} is not in the source texts.</p>`; return; }
   const trs = chData.tr || {};
-  const avail = Object.keys(TARGETS).filter(t => trs[t]);
+  const avail = Object.keys(TARGETS).filter(t => trs[t] && carried(t));
   const shown = trs[tl] ? tl : avail[0];              // fall back to any translation this chapter has
   const tr = !!shown;
-  const chs = chapterList(book);
+  const chs = engChapters(book);
   const src = chData.src, lang = chData.lang || "hbo", L = LANGS[lang];
   const rtl = L.dir === "rtl", ocls = "orig " + L.script.toLowerCase();
   const lxx = src && src._lxx;
@@ -1783,7 +1918,7 @@ function renderChapter(book, ch, highlightVerse) {
      not only in a footer nobody scrolls to. */
   if (tr && v !== "orig" && v !== "lxx" && TARGETS[shown].caveat) html += `<div class="cav tl-cav" lang="en">${esc(TARGETS[shown].caveat)}</div>`;
   html += `<div class="chnav">` + chs.map(c =>
-    `<a href="#${book}/${c}" class="${c==ch?'on':''} ${trOf(book,c)[tl]?'':'untr'}">${c}</a>`).join("") + `</div>`;
+    `<a href="#${book}/${c}" class="${c==ch?'on':''} ${trK(book,c)?'':'untr'}">${c}</a>`).join("") + `</div>`;
   if (src && adv()) {
     html += `<div class="tabs"><a class="${v==='orig'?'on':''}" onclick="setView('orig')">${L.name}</a>`;
     if (lxx) html += `<a class="${v==='lxx'?'on':''}" onclick="setView('lxx')" title="Swete's Septuagint">${esc(t('Septuagint'))}</a><a class="${v==='hl'?'on':''}" onclick="setView('hl')" title="Hebrew and the Septuagint side by side">${esc(t('Hebrew · Septuagint'))}</a>`;
@@ -1830,71 +1965,86 @@ function renderChapter(book, ch, highlightVerse) {
   else if (shown !== tl && TARGETS[tl]) html += `<p class="empty" style="margin:0 0 1.2rem">`
     + `${esc(TARGETS[tl].native || TARGETS[tl].name)}: ${esc(t('not translated this far yet'))}`
     + ` · ${esc(t('showing'))}: ${esc(TARGETS[shown].native)}</p>`;
-  if (v === "harm") { renderHarmony(book, ch, html, shown); return; }
-  if (v === "map") { renderMap(book, ch, html); return; }
-  if (v === "chron") { renderChron(book, ch, html); return; }
-  if (v === "themes") { renderThemes(book, ch, html); return; }
+  if (v === "harm") { renderHarmony(book, mc, html, shown); return; }
+  if (v === "map") { renderMap(book, mc, html); return; }
+  if (v === "chron") { renderChron(book, mc, html); return; }
+  if (v === "themes") { renderThemes(book, mc, html); return; }
   if (!tr && v !== "orig" && v !== "lxx" && v !== "hl" && v !== "all") { main.innerHTML = html; return; }
-  const nums = Object.keys((v === "tr" || v === "pair") ? trs[shown].verses : src).filter(k => !k.startsWith("_")).map(Number).sort((a,b)=>a-b);
+  /* One row per source verse, each with its own chapter's text: S the
+     original, X the Septuagint, T the translations. */
+  const rows = units.map(([c, n, lab]) => {
+    const d = DATA[book][c] || {}, S = d.src || {};
+    return {c, n, lab, S, X: S._lxx || {}, T: d.tr || {}};
+  });
+  const trv = (r, x) => ((r.T[x] || {}).verses || {})[r.n];
+  const none = "<i style='color:var(--muted)'>— no aligned verse</i>", dash = "<i style='color:var(--muted)'>—</i>";
+  const vid = r => `v-${book}-${r.c}-${r.n}`, vn = r => vnum(book, r.c, r.n), os = r => vtag(r.S, r.n) + wrapSrc(r.S[r.n], book, r.c, r.n);
   if (v === "orig") {
-    for (const n of nums)
-      html += `<p class="ov ${ocls}" dir="${rtl?'rtl':'ltr'}" id="v-${book}-${ch}-${n}">${vnum(book,ch,n)}${vtag(src,n)}${wrapSrc(src[n], book, ch, n)}</p>`;
+    for (const r of rows)
+      html += `<p class="ov ${ocls}${r.lab === "title" ? " ptitle" : ""}" dir="${rtl?'rtl':'ltr'}" id="${vid(r)}">${vn(r)}${os(r)}</p>`;
   } else if (v === "lxx") {
-    for (const n of nums)
-      html += `<p class="ov orig greek" id="v-${book}-${ch}-${n}">${vnum(book,ch,n)}${lxx[n] ? esc(lxx[n]) : "<i style='color:var(--muted)'>— no aligned verse</i>"}</p>`;
+    for (const r of rows)
+      html += `<p class="ov orig greek" id="${vid(r)}">${vn(r)}${r.X[r.n] ? esc(r.X[r.n]) : none}</p>`;
   } else if (v === "hl") {                                   // Hebrew and Septuagint side by side
     html += `<div class="par">`;
-    for (const n of nums)
-      html += `<div class="o ${ocls}" dir="${rtl?'rtl':'ltr'}">${vnum(book,ch,n)}${vtag(src,n)}${wrapSrc(src[n], book, ch, n)}</div>
-        <div class="o orig greek" id="v-${book}-${ch}-${n}">${vnum(book,ch,n)}${lxx[n] ? esc(lxx[n]) : "<i style='color:var(--muted)'>— no aligned verse</i>"}</div>`;
+    for (const r of rows)
+      html += `<div class="o ${ocls}" dir="${rtl?'rtl':'ltr'}">${vn(r)}${os(r)}</div>
+        <div class="o orig greek" id="${vid(r)}">${vn(r)}${r.X[r.n] ? esc(r.X[r.n]) : none}</div>`;
     html += `</div>`;
   } else if (v === "par") {
     html += `<div class="par">`;
-    for (const n of nums) {
-      const e = trs[shown].verses[n];
-      html += `<div class="o ${ocls}" dir="${rtl?'rtl':'ltr'}">${vnum(book,ch,n)}${vtag(src,n)}${wrapSrc(src[n], book, ch, n)}</div>
-        <div class="e" lang="${shown}" dir="${tdir(shown)}" id="v-${book}-${ch}-${n}">${vnum(book,ch,n)}${e ? flat(e) : "<i style='color:var(--muted)'>—</i>"}</div>`;
+    for (const r of rows) {
+      const e = trv(r, shown);
+      html += `<div class="o ${ocls}" dir="${rtl?'rtl':'ltr'}">${vn(r)}${os(r)}</div>
+        <div class="e" lang="${shown}" dir="${tdir(shown)}" id="${vid(r)}">${vn(r)}${e ? flat(e) : dash}</div>`;
     }
     html += `</div>`;
   } else if (v === "pair") {                                 // the reading language and the English, verse by verse
     html += `<div class="par">`;
-    for (const n of nums) {
-      const a = trs[shown].verses[n], e = trs.en.verses[n];
-      html += `<div class="e a" lang="${shown}" dir="${tdir(shown)}" id="v-${book}-${ch}-${n}">${vnum(book,ch,n)}${a ? flat(a) : "<i style='color:var(--muted)'>—</i>"}</div>
-        <div class="e" lang="en" dir="ltr">${vnum(book,ch,n)}${e ? flat(e) : "<i style='color:var(--muted)'>—</i>"}</div>`;
+    for (const r of rows) {
+      const a = trv(r, shown), e = trv(r, "en");
+      html += `<div class="e a" lang="${shown}" dir="${tdir(shown)}" id="${vid(r)}">${vn(r)}${a ? flat(a) : dash}</div>
+        <div class="e" lang="en" dir="ltr">${vn(r)}${e ? flat(e) : dash}</div>`;
     }
     html += `</div>`;
   } else if (v === "all") {
-    for (const n of nums) {
-      html += `<div class="cmp" id="v-${book}-${ch}-${n}"><div class="row"><span class="lab">${L.name} ${vnum(book,ch,n)}</span><span class="txt ${ocls}" dir="${rtl?'rtl':'ltr'}">${vtag(src,n)}${wrapSrc(src[n], book, ch, n)}</span></div>`;
-      if (lxx && lxx[n]) html += `<div class="row"><span class="lab">LXX</span><span class="txt orig greek">${esc(lxx[n])}</span></div>`;
+    for (const r of rows) {
+      html += `<div class="cmp" id="${vid(r)}"><div class="row"><span class="lab">${L.name} ${vn(r)}</span><span class="txt ${ocls}" dir="${rtl?'rtl':'ltr'}">${os(r)}</span></div>`;
+      if (r.X[r.n]) html += `<div class="row"><span class="lab">LXX</span><span class="txt orig greek">${esc(r.X[r.n])}</span></div>`;
       for (const t of avail) {
-        const e = trs[t].verses[n];
-        html += `<div class="row"><span class="lab">${TARGETS[t].native}</span><span class="txt" lang="${t}" dir="${tdir(t)}">${e ? flat(e) : "<i style='color:var(--muted)'>—</i>"}</span></div>`;
+        const e = trv(r, t);
+        html += `<div class="row"><span class="lab">${TARGETS[t].native}</span><span class="txt" lang="${t}" dir="${tdir(t)}">${e ? flat(e) : dash}</span></div>`;
       }
       html += `</div>`;
     }
   } else {
     let para = [];
     const flush = () => { if (para.length) { html += `<p class="vv">${para.join(" ")}</p>`; para = []; } };
-    for (const n of nums) {
+    for (const r of rows) {
       /* A line break inside a verse is poetry, set line by line. A line break
          at the end of one is nothing: the model closes most Thai and Spanish
          verses with a newline, and until it was trimmed every one of them
          was set as a one-line poem, so a Thai reader never saw a paragraph. */
-      const t = (trs[shown].verses[n] || "").trim();
-      const vid = `v-${book}-${ch}-${n}`;
-      if (t.includes("\n")) {
+      const t = (trv(r, shown) || "").trim();
+      /* A Psalm's title stands above the psalm, unnumbered, as a printed
+         Bible sets it; Hebrew counts it as verse 1 (or 1 and 2). */
+      if (r.lab === "title") {
         flush();
-        html += `<div class="poetry" id="${vid}">${vnum(book,ch,n)}${ruby(esc(t)).replace(/\n\n/g,"\n").trimEnd()}</div>`;
+        html += `<p class="ptitle" id="${vid(r)}">${vn(r)}${ruby(esc(t.replace(/\n+/g, " ")))}</p>`;
+      } else if (t.includes("\n")) {
+        flush();
+        html += `<div class="poetry" id="${vid(r)}">${vn(r)}${ruby(esc(t)).replace(/\n\n/g,"\n").trimEnd()}</div>`;
       } else {
-        para.push(`<span id="${vid}">${vnum(book,ch,n)}${ruby(esc(t))}</span>`);
+        para.push(`<span id="${vid(r)}">${vn(r)}${ruby(esc(t))}</span>`);
       }
     }
     flush();
-    if (trs[shown].notes) {
-      html += `<div class="notes">${ruby(esc(trs[shown].notes)).replace(/^Notes:?/i,"<b>Translator's notes</b>").replace(/\n/g,"<br>")}</div>`;
-    }
+    /* The notes of each source chapter go with the King James chapter most of
+       it is read in, so Joel 3's (King James 2:28-32) are under Joel 2. */
+    const notes = [...new Set(units.map(u => u[0]))].filter(c => engCh(book, c) == ch)
+      .map(c => ((DATA[book][c].tr || {})[shown] || {}).notes).filter(Boolean);
+    for (const n of notes)
+      html += `<div class="notes">${ruby(esc(n)).replace(/^Notes:?/i,"<b>Translator's notes</b>").replace(/\n/g,"<br>")}</div>`;
   }
   const {prev, next} = neighbours(book, ch);
   html += `<div class="pn">
@@ -1903,7 +2053,8 @@ function renderChapter(book, ch, highlightVerse) {
   </div>`;
   main.innerHTML = html;
   if (highlightVerse) {
-    const el = document.getElementById(`v-${book}-${ch}-${highlightVerse}`);
+    const [hc, hv] = fromEng(book, ch, highlightVerse);
+    const el = document.getElementById(`v-${book}-${hc}-${hv}`);
     if (el) { el.scrollIntoView({block:"center"}); el.classList.add("flash"); }
   } else window.scrollTo(0,0);
 }
@@ -1933,7 +2084,8 @@ function goRef(input) {
   if (!m) return false;
   const book = bookFromName(m[1]);
   if (!book) return false;
-  goto(`#${book}/${m[2]||1}${m[3] ? "/"+m[3] : ""}`);
+  // typed as a printed Bible numbers it, which is how the address reads
+  gotoEng(`#${book}/${m[2]||1}${m[3] ? "/"+m[3] : ""}`);
   return true;
 }
 
@@ -2055,6 +2207,10 @@ async function diagnostics(){
                 ["Search by meaning, model", window.AndroidApp && AndroidApp.meaningState
                     ? `${modelLangs().join(", ") || "no languages"} · ${AndroidApp.meaningState()}${MODELWHY ? " · last error: " + MODELWHY : ""}`
                     : "not in this copy (the app carries it; a browser uses the table)"],
+                ["Voices made for this Bible", Object.keys(PHONEVOICE).length
+                    ? Object.keys(PHONEVOICE).join(", ") + " · " + (PHONEGEN ? "run by the app: " + PHONE.voiceState()
+                        : GENOK ? "run by the page" : "cannot run here (opened from a file)")
+                    : "none in this copy"],
                 ["Study layers", READER_ONLY ? "not in this build (the reader alone)"
                     : `${Object.keys(typeof MORPH === "undefined" ? {} : MORPH).length} books of word tags loaded`],
                 ["Settings storage", store], ["Browser", navigator.userAgent]];
@@ -2378,10 +2534,10 @@ async function search(q) {
     if (about.length >= 60) break;
   }
   const verse = h => `<div class="hit" lang="${tl}" dir="${tdir(tl)}"${h.id ? ` data-id="${h.id}"` : ""} onclick="goto('#${h.book}/${h.ch}/${h.v}')">
-      <div class="ref">${disp(h.book)} ${h.ch}:${h.v}</div>
+      <div class="ref">${disp(h.book)} ${engRef(h.book, h.ch, h.v)}</div>
       ${ruby(esc(apart(h.t)).replace(rx, m => `<mark>${m}</mark>`).normalize("NFC"))}${enLineOf(h.book, h.ch, h.v)}</div>`;
   const enVerse = h => `<div class="hit" lang="${tl}" dir="${tdir(tl)}" onclick="openPair('#${h.book}/${h.ch}/${h.v}')">
-      <div class="ref">${disp(h.book)} ${h.ch}:${h.v}</div>
+      <div class="ref">${disp(h.book)} ${engRef(h.book, h.ch, h.v)}</div>
       ${ruby(esc(h.own))}<small class="sectnote via" lang="en" dir="ltr">${esc(apart(h.t)).replace(enRx, m => `<mark>${m}</mark>`).normalize("NFC")}</small></div>`;
   const layers = !READER_ONLY;
   const waiting = layers && typeof ENTIDX === "undefined";
@@ -2658,7 +2814,7 @@ function askCard(h){
   const b = byNum[Math.floor(h.id / 1000000)], c = String(Math.floor(h.id / 1000) % 1000), v = String(h.id % 1000); if (!b) return "";
   const t = trOf(b, c)[tl], sv = t && t.verses[v];
   /* A verse this language has not reached yet is shown as it stands in the original, as the concordance does. */
-  return `<div class="hit" ${sv ? `lang="${tl}" dir="${tdir(tl)}"` : ""} onclick="goto('#${b}/${c}/${v}')"><div class="ref">${disp(b)} ${c}:${v}${h.n > 1 ? "–" + (+v + h.n - 1) : ""}</div>${sv ? ruby(esc(sv)) + enLineOf(b, c, v) : verseHtml(b, c, v)}`
+  return `<div class="hit" ${sv ? `lang="${tl}" dir="${tdir(tl)}"` : ""} onclick="goto('#${b}/${c}/${v}')"><div class="ref">${disp(b)} ${engRef(b, c, v)}${h.n > 1 ? "–" + toEng(b, c, +v + h.n - 1)[1] : ""}</div>${sv ? ruby(esc(sv)) + enLineOf(b, c, v) : verseHtml(b, c, v)}`
     + (h.n > 1 ? ` <small class="sectnote" lang="en" dir="ltr">… and the ${h.n - 1} verse${h.n === 2 ? "" : "s"} after it</small>` : "") + `</div>`;
 }
 async function askRun(fresh){
@@ -2764,7 +2920,7 @@ function origDraw(){
     const t = trOf(b, String(c))[tl], sv = t && t.verses[String(v)];
     /* Where the chosen language has not reached this verse yet, the verse is
        shown as it stands in the original, with the word marked. */
-    return `<div class="hit" ${sv ? `lang="${tl}" dir="${tdir(tl)}"` : ""} onclick="goto('#${b}/${c}/${v}')"><div class="ref">${disp(b)} ${c}:${v} · <span class="orig">${esc(entOfTag(w.tag)[2])}</span></div>${sv ? ruby(esc(sv)) + enLineOf(b, c, v) : verseHtml(b, c, v, r[3])}</div>`;
+    return `<div class="hit" ${sv ? `lang="${tl}" dir="${tdir(tl)}"` : ""} onclick="goto('#${b}/${c}/${v}')"><div class="ref">${disp(b)} ${engRef(b, c, v)} · <span class="orig">${esc(entOfTag(w.tag)[2])}</span></div>${sv ? ruby(esc(sv)) + enLineOf(b, c, v) : verseHtml(b, c, v, r[3])}</div>`;
   };
   h = `<div class="sect" id="s-orig">Other verses where the original has ${on.length === 1 ? "it" : "one of them"}<small>${ids.length}${s.whole ? " · the translation words these differently" : ""}</small></div>`;
   if (!ids.length) h += `<p class="sectnote">None: every verse with ${on.length === 1 ? "this word" : "these words"} is already above.</p>`;
@@ -2852,7 +3008,7 @@ function verseContent(r){                                // what is actually on 
   // the chosen language has not reached is shown in whatever language it has
   // (renderChapter), and what is copied or read out must be that, in that
   // language, not the Hebrew behind it.
-  const trs = d.tr || {}, lang = trs[tl] ? tl : Object.keys(TARGETS).find(t => trs[t]);
+  const trs = d.tr || {}, lang = trs[tl] ? tl : Object.keys(TARGETS).find(t => trs[t] && carried(t));
   const tr = lang && trs[lang];
   // Whatever is on the screen is what is copied and read aloud: in the views
   // that show only the originals, the translation is not there to be quoted.
@@ -2877,15 +3033,20 @@ function selContent(){
 /* One reference for however many verses are held: neighbours close up into a
    range, a gap starts a new one, and a second chapter says its name again. */
 function selRef(sel){
+  // in King James numbers, as the page shows them: a run is unbroken in those
   const runs = [];
   for (const {r} of sel) {
+    const [kc, lab] = toEng(r.book, r.ch, r.v);
+    if (lab === "title") continue;
+    const n = (lab.match(/\d+/g) || [0]).map(Number), lo = n[0], hi = n[n.length - 1];
     const last = runs[runs.length - 1];
-    if (last && last.book === r.book && last.ch === r.ch && r.v === last.to + 1) { last.to = r.v; continue; }
-    runs.push({book: r.book, ch: r.ch, from: r.v, to: r.v});
+    if (last && last.book === r.book && last.ch === kc && lo <= last.hi + 1) { last.to = lab; last.hi = Math.max(hi, last.hi); continue; }
+    runs.push({book: r.book, ch: kc, from: lab, to: lab, hi});
   }
+  if (!runs.length && sel.length) return `${disp(sel[0].r.book)} ${engRef(sel[0].r.book, sel[0].r.ch, sel[0].r.v)}`;
   let out = "", prev = null;
   for (const g of runs) {
-    const span = g.from + (g.to > g.from ? "\u2013" + g.to : "");
+    const span = g.from + (g.to !== g.from ? "\u2013" + g.to.replace(/^\d+[\u2013-]/, "") : "");
     if (prev && prev.book === g.book && prev.ch === g.ch) out += ", " + span;
     else { out += (out ? "; " : "") + disp(g.book) + " " + g.ch + ":" + span; prev = g; }
   }
@@ -2895,7 +3056,8 @@ function selRef(sel){
    read by someone who cannot see where it came from. More than one verse is
    numbered as it is quoted, so it can be followed against a printed Bible. */
 function selQuote(sel){
-  const body = sel.length === 1 ? sel[0].c.txt : sel.map(({r, c}) => r.v + " " + c.txt).join("\n");
+  const body = sel.length === 1 ? sel[0].c.txt
+    : sel.map(({r, c}) => { const lab = toEng(r.book, r.ch, r.v)[1]; return (lab === "title" ? "" : lab + " ") + c.txt; }).join("\n");
   return `\u201c${body}\u201d \u2014 ${selRef(sel)}`;
 }
 
@@ -2940,8 +3102,12 @@ const recCount = lang => Object.keys(RECORDED[lang] || {}).length;
    second or so a verse on one thread. A verse made this way is handed to the
    player as a recording would be (recUrl), so a reading goes on from verse to
    verse in the same way, the next made while this one plays. Not from a file:
-   a browser will not fetch the model or the runtime there. */
-const GENOK = /^https?:$/.test(location.protocol) && typeof WebAssembly === "object";
+   a browser will not fetch the model or the runtime there. The APK is a file,
+   so there the app runs the model instead (OwnVoice.java), with the ONNX Runtime
+   it carries for search: the page reads a verse's numbers as here and hands
+   them over, and gets back the WAV it would have made (phoneWav). */
+const PHONEGEN = !!(PHONE && PHONE.voiceVerse);
+const GENOK = PHONEGEN || (/^https?:$/.test(location.protocol) && typeof WebAssembly === "object");
 const GENSESS = {};
 window.VOICEIDS = window.VOICEIDS || {};
 function genFor(lang, r){
@@ -2968,6 +3134,7 @@ async function genWav(src){                               // "gen:nan:Genesis:1:
   if (!VOICEIDS[key]) await loadJs(`voice/${lang}/${book}.js`);
   const row = ((VOICEIDS[key] || {})[ch] || []).find(x => x[0] === +v);
   if (!row) throw new Error("this verse has no spoken form");
+  if (PHONEGEN) return phoneWav(lang, row[1], pv);
   const s = await genSession(lang), parts = [];
   for (const [b64, pause] of row[1]) {
     // the ids come a byte each, without the blank the model reads between every two
@@ -2981,6 +3148,30 @@ async function genWav(src){                               // "gen:nan:Genesis:1:
   }
   return URL.createObjectURL(wavBlob(parts, pv.sr));
 }
+/* The app's half (MainActivity.voiceVerse): each piece's numbers as plain
+   digits, the pieces split by ';', and the pauses after them; the answer comes
+   back by number to voiceMade, as search's does to meaningDone. */
+const PHONEWAITS = {};
+let PHONEWAVSEQ = 0;
+function phoneWav(lang, pieces, pv){
+  const ids = pieces.map(([b64]) => Array.from(atob(b64), c => c.charCodeAt(0)).join(",")).join(";");
+  const pauses = pieces.map(([, pause]) => pause).join(",");
+  return new Promise((ok, no) => {
+    const n = ++PHONEWAVSEQ;
+    PHONEWAITS[n] = {ok, no};
+    try { PHONE.voiceVerse(n, lang, ids, pauses, pv.blank, pv.scales.join(","), pv.sr); }
+    catch (e) { delete PHONEWAITS[n]; no(e); }
+  });
+}
+window.voiceMade = function(n, b64, why){
+  const w = PHONEWAITS[n];
+  if (!w) return;
+  delete PHONEWAITS[n];
+  if (!b64) { w.no(new Error(why || "the app could not read it")); return; }
+  const raw = atob(b64), bytes = new Uint8Array(raw.length);
+  for (let i = 0; i < raw.length; i++) bytes[i] = raw.charCodeAt(i);
+  w.ok(URL.createObjectURL(new Blob([bytes], {type: "audio/wav"})));
+};
 function wavBlob(parts, sr){                              // 16-bit mono, brought up to 0.9 of full scale as the PC's are
   const n = parts.reduce((k, p) => k + p.length, 0);
   let peak = 1e-9;
@@ -3005,7 +3196,12 @@ function wavBlob(parts, sr){                              // 16-bit mono, brough
    the APK carries, through a stand-in for the app's bridge, so the page's side
    of it can be tried and its errors seen here; and the PC's question to the big
    model is not offered. The device's own voices still read the other languages,
-   as a phone's do. Only the dashboard, serving the page at /reader, calls this. */
+   as a phone's do. And the languages are the APK's: the finished ones, by the
+   same count the APK is built on (scripts/finished.py, through /phone), so a
+   language still being translated is on the PC's list and not on this one. A
+   reader who was in such a language is moved to one the phone has, and put
+   back on leaving unless they chose another meanwhile. Only the dashboard,
+   serving the page at /reader, calls this. */
 function previewVoice(lang, r){
   const here = genFor(lang, r);                           // as the website does it, when the voices are beside the page
   if (here) return here;
@@ -3030,10 +3226,16 @@ if (ASKHERE) window.phonePreview = async on => {
     catch (e) { PREVIEWINFO = {}; }
   }
   PREVIEW = on;
+  PREVIEWLANGS = on && Array.isArray(PREVIEWINFO.langs) ? new Set(PREVIEWINFO.langs) : null;
+  haveTargets = allTargets.filter(carried);
+  if (on && haveTargets.length && !haveTargets.includes(tl)) { PREVIEWTL = tl; tl = firstRunLang(haveTargets) || haveTargets[0]; }
+  else if (!on && PREVIEWTL) { tl = PREVIEWTL; PREVIEWTL = null; }
+  fillTlSel();
   if (!PHONE) window.AndroidApp = on ? PREVIEWBRIDGE : undefined;   // read by modelLangs and askModel as they go
   MODELREADY = false; MODELWHY = "";
   document.documentElement.classList.toggle("phonepreview", on);
   if (!vbar.hidden) drawVbar();
+  route();                                                          // the chapter again, in a language this copy has
   redrawSheet();                                                    // the display tray says what can be heard
   if (SR) search(SR.q);                                             // a search on the page is asked again, as the phone asks it
 };
@@ -3129,7 +3331,7 @@ function playRecording(seg, id){
   const mine = () => hearing && hearing.seq === id;
   const fail = e => {
     if (!mine()) return;
-    toast(seg.gen ? `The ${langName(seg.lang)} voice could not read ${disp(seg.book)} ${seg.ch}:${seg.v}${e && e.message ? ": " + e.message : ""}.`
+    toast(seg.gen ? `The ${langName(seg.lang)} voice could not read ${disp(seg.book)} ${engRef(seg.book, seg.ch, seg.v)}${e && e.message ? ": " + e.message : ""}.`
                   : `The ${langName(seg.lang)} recording of ${disp(seg.book)} ${seg.ch} could not be played.`);
     speechDone(id, false);
   };
@@ -3443,15 +3645,19 @@ const row = (attrs, name, note, on) => `<button type="button" ${attrs} class="${
 function dlRows(){
   /* Every language is offered under its own name, because a reader looking for
      it does not know what it is called in the language on the screen. */
-  return haveDisplay.map(d => row(`data-dl="${d}"`, esc((TARGETS[d] || {}).native || d),
-                                  esc((TARGETS[d] || {}).name || d), d === dl)).join("");
+  return inGroups(haveDisplay.filter(d => d === "en" || d === dl || carried(d)),
+                  d => row(`data-dl="${d}"`, esc((TARGETS[d] || {}).native || d),
+                           esc((TARGETS[d] || {}).menu || (TARGETS[d] || {}).name || d), d === dl), langGroup);
 }
 function langRows(){
-  let h = "";
-  for (const t of haveTargets)
-    h += row(`data-lang="${t}"`, esc(TARGETS[t].native), esc(TARGETS[t].name), view !== "orig" && tl === t);
-  return h + row(`data-lang="__orig"`, esc(t('Original')), esc(t('Hebrew, Aramaic, Greek')), view === "orig");
+  return inGroups(haveTargets, x => row(`data-lang="${x}"`, esc(TARGETS[x].native), esc(TARGETS[x].menu || TARGETS[x].name),
+                                        view !== "orig" && tl === x), langGroup)
+    + row(`data-lang="__orig"`, esc(t('Original')), esc(t('Hebrew, Aramaic, Greek')), view === "orig");
 }
+/* A group of rows under its heading, set in like the rows that open onto more
+   rows, and named as a group for a screen reader. */
+const langGroup = (g, rows) => `<div class="lgrp" role="group" aria-label="${attr(groupLabel(g))}">`
+  + `<div class="lgh" aria-hidden="true">${esc(groupLabel(g))}</div><div class="sub">${rows}</div></div>`;
 /* Counted things are said with the number in front and the word after, in
    every language alike, so the word can be translated on its own. */
 const countChapters = n => `${n} ${t(n === 1 ? 'chapter' : 'chapters')}`;
@@ -3468,18 +3674,18 @@ function drawNav(){
     for (const bk of allBooks) {
       const part = ORDER[bk] <= 39 ? t('Old Testament') : t('New Testament');
       if (part !== lastT) { h += `<div class="shead">${esc(part)}</div>`; lastT = part; }
-      const nch = DATA[bk] ? Object.keys(DATA[bk]).length : 0;
+      const nch = DATA[bk] ? engChapters(bk).length : 0;
       if (!nch) { h += `<button type="button" class="missing" disabled><span class="nm">${disp(bk)}</span><span class="ct">${esc(t('not in the source texts'))}</span></button>`; continue; }
-      const ntr = Object.values(DATA[bk]).filter(c => c.tr && c.tr[tl]).length;
+      const ntr = engChapters(bk).filter(c => trK(bk, c)).length;
       const note = !ntr ? `${countChapters(nch)} · ${t('original only')}` : ntr < nch ? `${ntr} / ${nch} ${t('translated')}` : countChapters(nch);
       h += row(`data-book="${bk}"`, disp(bk), esc(note), bk === navBook);
     }
     h += `</div>`;
   } else {
-    const chs = DATA[navBook] ? chapterList(navBook) : [];
+    const chs = DATA[navBook] ? engChapters(navBook) : [];
     h += `<div class="shead">${esc(disp(navBook))} &middot; ${esc(countChapters(chs.length))}</div>`;
     h += `<div class="chgrid">` + chs.map(c =>
-      `<a href="#${navBook}/${c}" class="${navBook === curBook && c == curCh ? "on" : ""} ${trOf(navBook, c)[tl] ? "" : "untr"}"${navBook === curBook && c == curCh ? ' aria-current="page"' : ""}>${c}</a>`).join("") + `</div>`;
+      `<a href="#${navBook}/${c}" class="${navBook === curBook && c == curCh ? "on" : ""} ${trK(navBook, c) ? "" : "untr"}"${navBook === curBook && c == curCh ? ' aria-current="page"' : ""}>${c}</a>`).join("") + `</div>`;
     h += `<p class="hint">${esc((TARGETS[tl] || {}).native || tl)}: ${esc(t('a dashed outline marks a chapter not translated yet — the original is still there to read.'))}</p>`;
     const nb = neighbours(navBook, curBook === navBook ? curCh : chs[0]);
     h += `<div class="shead">${esc(t('Move on'))}</div><div class="rowlist">`;
@@ -3540,7 +3746,7 @@ function drawTools(){
   const cur = location.hash.slice(1).split("/"), book = cur[0], ch = cur[1];
   const d = DATA[book] && DATA[book][ch];
   const src = d && d.src, lxx = src && src._lxx, trs = (d && d.tr) || {};
-  const avail = Object.keys(TARGETS).filter(t => trs[t]);
+  const avail = Object.keys(TARGETS).filter(t => trs[t] && carried(t));
   const L = src ? LANGS[d.lang || "hbo"] : null;
   const B = (act, label, note, on, off) =>
     `<button type="button" data-act="${act}" aria-pressed="${!!on}"${off ? " disabled" : ""}>${esc(label)}<small>${esc(note)}</small></button>`;
@@ -3633,7 +3839,7 @@ const readJson = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ||
 let HEARD = readJson("who_heard", {}), EARNED = readJson("who_earned", {});
 function saveWho(){ try { localStorage.setItem("who_heard", JSON.stringify(HEARD)); localStorage.setItem("who_earned", JSON.stringify(EARNED)); } catch (e) {} }
 const storyKeys = s => { const out = []; for (let v = s.from; v <= s.to; v++) out.push(`${s.book}|${s.ch}|${v}`); return out; };
-const storyRef = s => `${disp(s.book)} ${s.ch}:${s.from}\u2013${s.to}`;
+const storyRef = s => `${disp(s.book)} ${engRef(s.book, s.ch, s.from)}\u2013${toEng(s.book, s.ch, s.to)[1]}`;
 function storyHas(s, t){                                  // every verse of it, in that language
   const tr = trOf(s.book, s.ch)[t]; if (!tr) return false;
   for (let v = s.from; v <= s.to; v++) if (!tr.verses[v]) return false;
@@ -3656,7 +3862,7 @@ function playStory(s){
     tl = alt; const sel = $("#tlSel"); if (sel) sel.value = alt;      // for now; the reader's saved choice is not overwritten
     toast(`Not in ${langName(was)} yet \u2014 reading it in ${langName(alt)}.`);
   }
-  landOn(`#${s.book}/${s.ch}/${s.from}`, () => {
+  landOn(hashOf(s.book, s.ch, s.from), () => {
     setSel(storyKeys(s));
     const sel = selContent();
     if (!sel.length) return;
@@ -3891,7 +4097,11 @@ function drawSettings(){
       <button type="button" data-pair="0" aria-pressed="${view !== "pair"}">${esc(TARGETS[tl].native)}</button>
       <button type="button" data-pair="1" aria-pressed="${view === "pair"}">${esc(TARGETS[tl].native)} · English</button></div>
     <p class="hint">${esc(t('For two readers of one page: every verse with the English beside it, and the search answered in either language. A verse found through the English opens this way.'))}</p>`;
-  h += `<div class="shead">${esc(t("Read aloud"))}</div><p class="hint">${PHONE
+  h += `<div class="shead">${esc(t("Read aloud"))}</div><p class="hint">${PHONEGEN && PHONEVOICE[tl]
+      ? esc(`${langName(tl)} is read by a voice made for this Bible, as no phone has one: taught from recordings made for it, `
+            + `and carried in this app. Tap a verse and choose Listen; the first takes a few seconds while the voice loads. `
+            + `${PHONEVOICE[tl].credit}.`)
+      : PHONE
       ? esc(t("Tap a verse and choose Listen. The voices are the phone's own, so whichever languages it has installed are the ones it can read; Hebrew and Greek are read with modern voices."))
       : PREVIEW && previewVoice(tl, {book: "John", ch: 1, v: 1})
       ? esc(`Phone preview: ${langName(tl)} is read by the phone's own voice, taught from the recordings and run here as a phone runs it (exported ${new Date(PREVIEWINFO.voice[tl].made * 1000).toLocaleString([], {month: "short", day: "numeric", hour: "2-digit", minute: "2-digit"})}). Tap a verse and choose Listen.`)
@@ -4022,8 +4232,9 @@ const APPLE_PHONE = /iPhone|iPad|iPod/i.test(navigator.userAgent) || (navigator.
 const CAN_DEFLATE = (() => { try { new CompressionStream("deflate-raw"); return true; } catch (e) { return false; } })();
 const mb = n => { const m = n / 1048576; return (m < 10 ? m.toFixed(1) : String(Math.round(m))) + " MB"; };
 /* The native name in its own script's font, the English name in the tray's. */
-const langLabel = c => !TARGETS[c] ? esc(c) : TARGETS[c].native && TARGETS[c].native !== TARGETS[c].name
-  ? `<span lang="${attr(c)}">${esc(TARGETS[c].native)}</span> · ${esc(TARGETS[c].name)}` : esc(TARGETS[c].name);
+/* A row in a list of languages: under the Chinese heading, zh is the Mandarin. */
+const langLabel = c => { const T = TARGETS[c]; if (!T) return esc(c); const nm = T.menu || T.name;
+  return T.native && T.native !== nm ? `<span lang="${attr(c)}">${esc(T.native)}</span> · ${esc(nm)}` : esc(nm); };
 const nativeName = c => TARGETS[c] ? `<span lang="${attr(c)}">${esc(TARGETS[c].native || TARGETS[c].name)}</span>` : esc(c);
 /* The app is picked in three parts - which language, English beside it or
    not, search by meaning or not - and the three answers name one of the APKs
@@ -4101,9 +4312,9 @@ function drawGet(){
     + `<p class="hint">${esc(t("This page to keep: one file and a folder beside it, opened in any web browser with no connection. It comes as a zip, made here in your browser from the parts you choose."))}</p>`
     + `<div class="shead">${esc(t("Languages"))}</div>`
     + `<div class="getopts" role="group" aria-label="${attr(t("Languages"))}">`
-    + Object.keys(DOWNLOADS.page.langs).map(c => `<label><input type="checkbox" data-getlang="${c}"${GET.langs.includes(c) ? " checked" : ""}${busy ? " disabled" : ""}>`
+    + inGroups(Object.keys(DOWNLOADS.page.langs), c => `<label><input type="checkbox" data-getlang="${c}"${GET.langs.includes(c) ? " checked" : ""}${busy ? " disabled" : ""}>`
         + `<span class="nm"><b>${langLabel(c)}</b></span>`
-        + `<span class="ct">${mb(DOWNLOADS.page.langs[c][CAN_DEFLATE ? "gz" : "raw"])}</span></label>`).join("")
+        + `<span class="ct">${mb(DOWNLOADS.page.langs[c][CAN_DEFLATE ? "gz" : "raw"])}</span></label>`, langGroup)
     + `</div><div class="getfixed"><span>${esc(t("Always included: the Hebrew, Aramaic and Greek, and the reader itself"))}</span><span class="ct">${mb(DOWNLOADS.page.base[CAN_DEFLATE ? "gz" : "raw"])}</span></div>`
     + `<div class="shead">${esc(t("With it"))}</div><div class="getopts" role="group" aria-label="${attr(t("With it"))}">`
     + opt("search", "Search the text", "Finds a word at once. Without it, search reads through the whole Bible and is slow.")
@@ -4155,7 +4366,7 @@ function drawApkPick(){
   h += `<div class="shead">${esc(t("Language"))}</div>`
     + `<div class="getopts" role="radiogroup" aria-label="${attr(t("Which language the app carries"))}">`
     + (every ? radio("", esc(t("Every language")), Object.keys(TARGETS).filter(c => langs.includes(c)).map(nativeName).join(", ")) : "")
-    + langs.map(c => radio(c, langLabel(c), "")).join("")
+    + inGroups(langs, c => radio(c, langLabel(c), ""), langGroup)
     + `</div><div class="getopts" role="group" aria-label="${attr(t("With it"))}" id="apkOpts"></div>`
     + `<a class="primary share" id="getApkGo" href="${attr(x.href)}">${BOOKMARK}<span id="getApkLb">${esc(t("Download the app"))} · ${mb(x.bytes)}</span></a>`
     + `<p class="hint">${esc(t("Open the file once it has arrived to install it. It is not from the Play Store, so the phone asks once to allow installs from this browser. After that it reads with no network."))}</p>`;
@@ -4239,9 +4450,12 @@ function cutPage(text, langs, readerOnly){
   return text.slice(0, i + at.length) + madeBy(langs) + text.slice(e);
 }
 function madeBy(langs){
-  const groups = new Map();
+  const groups = new Map(), printed = [];
   for (const c of langs) {
     const T = TARGETS[c]; if (!T || !T.engine) continue;
+    // A published Bible in a target's place is not a machine translation (see made_text).
+    const pub = DOWNLOADS.page.langs[c].published;
+    if (pub) { printed.push(`${T.name} is ${pub}, a published translation set to this Bible's verse numbers, not a translation by this project.`); continue; }
     const k = T.engine + "\u0000" + (DOWNLOADS.page.langs[c].mt ? 1 : 0);
     if (!groups.has(k)) groups.set(k, {engine: T.engine, mt: DOWNLOADS.page.langs[c].mt, names: []});
     groups.get(k).names.push(T.name);
@@ -4254,6 +4468,7 @@ function madeBy(langs){
       : `${who} ${one ? "was" : "were"} produced from the Hebrew, Aramaic and Greek above by ${engine}, `
         + `a language model run on the project's own machine, checked and corrected by the project.`;
   });
+  parts.push(...printed);
   return parts.length ? esc(parts.join(" ")).replace(/"/g, "&quot;") : "none are carried in this copy.";
 }
 
@@ -4390,8 +4605,11 @@ if (DOWNLOADS && !PHONE && DOWNLOADS.apks.length) {
 function tryVoice(){
   const h = location.hash.slice(1).split("/"), book = DATA[h[0]] ? h[0] : srcBooks[0];
   if (!DATA[book]) return;                 // nothing built into this copy to read from
-  const ch = DATA[book][h[1]] ? h[1] : Object.keys(DATA[book])[0];
-  const r = {book, ch: +ch, v: 1}, c = verseContent(r);
+  // the first numbered verse of the chapter on screen: a Psalm's verse 1 in Hebrew is its title
+  const kc = engChapters(book).includes(+h[1]) ? +h[1] : engChapters(book)[0];
+  const u = unitsOf(book, kc).find(x => x[2] !== "title") || unitsOf(book, kc)[0];
+  if (!u) return;
+  const r = {book, ch: u[0], v: u[1]}, c = verseContent(r);
   if (c) speakVerse(c.txt, c.lang);
 }
 
@@ -4506,16 +4724,22 @@ document.addEventListener("keydown", e => {
    The app loads the page that way every time it opens, so without this a
    reader was put back at Genesis 1 on every open. A place this copy does not
    have (a book left out of a smaller build) is passed over. */
+/* "place2": the place is a King James chapter now, and "place" was a source
+   one; read as King James, a reader of Joel 4 would have come back to nothing. */
 function lastPlace(){
-  const [b, c] = (localStorage.getItem("place") || "").split("/");
-  return DATA[b] && DATA[b][c] ? `${b}/${c}` : null;
+  const [b, c] = (localStorage.getItem("place2") || "").split("/");
+  return DATA[b] && engChapters(b).includes(+c) ? `${b}/${c}` : null;
 }
 function route() {
   const h = decodeURIComponent(location.hash.slice(1));
   if (!h) { const last = lastPlace(), b = booksWith(tl)[0] || srcBooks[0];
             if (last || b) location.hash = last ? `#${last}` : `#${b}/1`; return; }
   const [book, ch, v] = h.split("/");
-  if (DATA[book] && DATA[book][ch]) localStorage.setItem("place", `${book}/${ch}`);
+  /* A chapter the King James does not have but the source does is an address
+     from before the page numbered the King James way (Joel 4, Malachi 3:19):
+     it is read as the source reference it was, rather than turned away. */
+  if (DATA[book] && DATA[book][ch] && !engChapters(book).includes(+ch)) { location.replace(hashOf(book, ch, v)); return; }
+  if (DATA[book] && engChapters(book).includes(+ch)) localStorage.setItem("place2", `${book}/${ch}`);
   $("#q").value = "";
   const p = readPlace();
   trailPush(p.key, p.run);
@@ -4601,8 +4825,8 @@ document.addEventListener("keydown", e => {
   const h = location.hash.slice(1).split("/");
   if (h.length < 2 || !DATA[h[0]]) return;
   const {prev, next} = neighbours(h[0], h[1]);
-  if (e.key === "ArrowLeft" && prev) goto(`#${prev.b}/${prev.c}`);
-  if (e.key === "ArrowRight" && next) goto(`#${next.b}/${next.c}`);
+  if (e.key === "ArrowLeft" && prev) gotoEng(`#${prev.b}/${prev.c}`);
+  if (e.key === "ArrowRight" && next) gotoEng(`#${next.b}/${next.c}`);
 });
 window.addEventListener("hashchange", route);
 $("#sources").onclick = () => $("#credits").scrollIntoView({behavior:"smooth", block:"start"});
@@ -4642,10 +4866,16 @@ def made_text(targets, made):
     the day a second engine wrote one of them from the English instead of the
     originals. Now it is written from the chapter files at build time.
     """
-    groups = {}
+    groups, printed = {}, []
     for code, t in targets.items():
         engine = main_engine(made.get(code))
         if not engine:
+            continue
+        # A published Bible put in a target's place (Mason's, for Karen) is
+        # nobody's machine translation, and saying so would be false twice over.
+        if t.get("published"):
+            printed.append(f"{t['name']} is {t['published']}, a published translation set to this Bible's "
+                           f"verse numbers, not a translation by this project.")
             continue
         groups.setdefault((engine, bool(t.get("mt"))), []).append(t["name"])
     parts = []
@@ -4659,6 +4889,7 @@ def made_text(targets, made):
         else:
             parts.append(f"{who} {verb} produced from the Hebrew, Aramaic and Greek above by {engine}, "
                          f"a language model run on the project's own machine, checked and corrected by the project.")
+    parts += printed
     return html.escape(" ".join(parts)) if parts else "none are carried in this copy."
 
 
@@ -4678,6 +4909,11 @@ def ui_table(targets):
         return "{}"
     table = json.loads(UI_FILE.read_text(encoding="utf-8"))
     out = {c: v for c, v in table.items() if not c.startswith("_") and c in targets}
+    # Our own translation kept beside a published Bible (th-mt beside th) is
+    # in the same language, so it has the same interface.
+    for c, t in targets.items():
+        if t.get("of") and t["of"] in table and c not in out:
+            out[c] = table[t["of"]]
     return json.dumps(out, ensure_ascii=False, separators=(",", ":"))
 
 
@@ -4710,6 +4946,33 @@ CUT_ANCHORS = ("\nconst DATA = ", "\nconst TARGETS = ", "\nconst READER_ONLY = "
                '<span id="madeBy">')
 
 
+def kjv_table() -> dict:
+    """The King James chapters that are not simply the source chapter of the
+    same number, keyed as DATA is (scripts/versify.py)."""
+    if not versify.OUT.exists():
+        raise SystemExit("sources/versification/kjv.json is missing - run python scripts/versify.py")
+    return {slug(b): chs for b, chs in json.loads(versify.OUT.read_text(encoding="utf-8")).items()}
+
+
+NOTE_REF = re.compile(r"\b(vv?\.\s?)(\d+)(?:(\s?[-–]\s?)(\d+))?")
+
+
+def kjv_notes(book: str, ch: int, notes: str, verses: list) -> str:
+    """The translator's notes say "v. 26" in the source's numbering; the page
+    shows the King James one, so a note under King James Exodus 8 that said
+    "v. 26" of Hebrew 7:26 would point at nothing. Only the books the map
+    touches are rewritten, and a verse now in another chapter says which."""
+    # where the page shows these notes: the King James chapter most of this one is read in (engCh)
+    home = versify.to_kjv(book, ch, sorted(verses)[len(verses) // 2])[0]
+    def one(n):
+        kc, _, lab = versify.to_kjv(book, ch, int(n))
+        return lab if kc == home else f"{kc}:{lab}"
+    def sub(m):
+        pre, a, dash, z = m.groups()
+        return pre + one(a) + (dash + one(z) if z else "")
+    return NOTE_REF.sub(sub, notes)
+
+
 def deflated(b: bytes) -> int:
     """What a file comes to inside a zip: raw deflate, at the level a browser's
     CompressionStream uses. The tray shows these, not the sizes on disk, so the
@@ -4738,10 +5001,11 @@ def downloads_offer(page: str, data: dict, targets: dict, out_dir: Path, apks_fi
     whatever scripts/release_apks.py built and listed in apks.json.
     """
     langs = {}
-    for code in targets:
+    for code in lang_menu.order(targets):          # the tray lists them in this order
         part = {b: {c: e["tr"][code] for c, e in chs.items() if code in e["tr"]} for b, chs in data.items()}
         raw = json.dumps(part, ensure_ascii=False).encode("utf-8")
-        langs[code] = {"raw": len(raw), "gz": deflated(raw), "mt": bool(targets[code].get("mt"))}
+        langs[code] = {"raw": len(raw), "gz": deflated(raw), "mt": bool(targets[code].get("mt")),
+                       "published": targets[code].get("published", "")}
     whole = page.encode("utf-8")
     base = {"raw": len(whole) - sum(v["raw"] for v in langs.values()),
             "gz": deflated(whole) - sum(v["gz"] for v in langs.values())}
@@ -4806,13 +5070,17 @@ def main():
         for ch in sorted(json.loads(f.read_text(encoding="utf-8"))["chapters"], key=int):
             src, lang = source_chapter(key, ch)
             data.setdefault(key, {})[str(ch)] = {"src": src, "lang": lang, "tr": {}}
+    vers = kjv_table()
     counts, short, made = {}, {}, {}
     for code in TARGETS:
         for f in sorted((OUT_ROOT / code / "json").glob("*.json")):
             d = json.loads(f.read_text(encoding="utf-8"))
             key, ch = slug(d["book"]), str(d["chapter"])
             entry = data.setdefault(key, {}).setdefault(ch, {"src": None, "lang": None, "tr": {}})
-            entry["tr"][code] = {"verses": d["verses"], "notes": d.get("notes", "")}
+            notes = d.get("notes", "")
+            if notes and slug(d["book"]) in vers:
+                notes = kjv_notes(d["book"], int(ch), notes, [int(v) for v in d["verses"]])
+            entry["tr"][code] = {"verses": d["verses"], "notes": notes}
             # Which model wrote it. Every chapter file says (scripts/tag_engine.py
             # stamped the older ones), and the page tells its readers per language.
             engines = made.setdefault(code, {})
@@ -4822,8 +5090,10 @@ def main():
             # echoed the prompt back - still leaves a file behind, and counting
             # files once let a Chinese Bible with no Psalm 119 in it call
             # itself complete. The source is the authority on what is missing.
+            # The rule itself is in finished.py, which the dashboard asks too,
+            # so its APK menu and mobile preview offer what this carries.
             want = {v for v in (entry["src"] or {}) if not v.startswith("_")}
-            if want and want - set(d["verses"]):
+            if not whole_chapter(want, d["verses"]):
                 short.setdefault(code, []).append(f"{d['book']} {ch}")
             else:
                 counts[code] = counts.get(code, 0) + 1
@@ -4883,21 +5153,31 @@ def main():
             recorded[code] = {k: v for k, v in got.items()
                               if (audio / code / f"{k.split('|')[0]}_{int(k.split('|')[1]):02d}.ogg").exists()}
     # The phone voices are counted the same way, where the page is served from:
-    # the APK's staging folder has none, and the APK reads aloud with its own.
+    # site/voice/ for the website, and the APK's staging folder, where
+    # build_apk.py puts the same files for the app to run itself.
     voices = audio.parent / "voice" / "voices.json"
     phonevoice = {c: v for c, v in json.loads(voices.read_text(encoding="utf-8")).items() if c in targets} \
         if voices.exists() else {}
     page = (PAGE
             .replace("__DATA__", json.dumps(data, ensure_ascii=False))
             .replace("__ORDER__", json.dumps(ORDER))
+            .replace("__VERS__", json.dumps(vers, ensure_ascii=False, separators=(",", ":")))
             .replace("__LANGS__", json.dumps({**LANGS, "mixed": MIXED}))
             .replace("__RECORDED__", json.dumps(recorded, separators=(",", ":")))
             .replace("__PHONEVOICE__", json.dumps(phonevoice, ensure_ascii=False, separators=(",", ":")))
-            .replace("__TARGETS__", json.dumps({c: {"name": t["name"], "native": t["native"], "dir": t.get("dir", "ltr"),
+            # In the order the menus show them, which is not TARGETS' own.
+            # `targets` itself stays in TARGETS' order, and so does the build
+            # line below, which build_apk.py compares with finished.py's list.
+            .replace("__TARGETS__", json.dumps({c: {"name": targets[c]["name"], "native": targets[c]["native"],
+                                                     "dir": targets[c].get("dir", "ltr"),
                                                      "engine": main_engine(made.get(c)),
                                                      # a second-hand, machine-only translation says so above its text
-                                                     "caveat": t.get("note", "") if t.get("mt") else ""}
-                                                 for c, t in targets.items()}, ensure_ascii=False))
+                                                     # and so does our own, kept beside a published Bible (th-mt)
+                                                     "caveat": targets[c].get("note", "") if targets[c].get("mt") and not targets[c].get("published")
+                                                     else f"{targets[c]['note'][0].upper()}{targets[c]['note'][1:]}." if targets[c].get("kept") else "",
+                                                     **lang_menu.extra(c)}
+                                                 for c in lang_menu.order(targets)}, ensure_ascii=False))
+            .replace("__LANGGROUPS__", json.dumps(lang_menu.headings(), ensure_ascii=False))
             .replace("__MADE__", made_text(targets, made))
             .replace("__ABBREV__", json.dumps(
                 {k: v.replace(" ", "_") for k, v in ABBREV.items()}))

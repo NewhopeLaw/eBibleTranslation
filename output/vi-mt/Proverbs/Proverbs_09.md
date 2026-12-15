@@ -1,0 +1,10 @@
+# Proverbs 9
+
+¹ Khôn ngoan đã xây dựng ngôi nhà của mình, đúc các cột trụ bằng bảy loại đá. ² Nó đã dọn thịt nướng, ủ rượu trong chén, và bày sẵn bàn ăn. ³ Nó sai các thiếu nữ của mình ra kêu gọi, kêu to ở các ngọn đỉnh cao của vách đá. ⁴ Hỡi kẻ ngây thơ, hãy quay đến đây! Nó nói với người thiếu hiểu biết: ⁵ “Hãy đến, hãy ăn bánh của ta, hãy uống rượu ta đã pha chế.” ⁶ Hãy từ bỏ điều dại dột, và sống lâu dài; hãy đi theo con đường sáng suốt, và được thêm sự hiểu biết. ⁷ Người sửa dạy kẻ kiêu ngạo sẽ bị nhục nhã, người khiển trách kẻ gian ác sẽ bị chỉ trích. ⁸ Đừng khiển trách kẻ kiêu ngạo, kẻo nó ghét ngươi. Hãy khiển trách người khôn ngoan, và nó sẽ yêu mến ngươi. ⁹ Hãy cho người khôn ngoan, và nó sẽ thêm khôn ngoan hơn nữa. Hãy bày tỏ cho người công chính, và nó sẽ được thêm hiểu biết. ¹⁰ Đầu tiên của khôn ngoan là kính sợ Chúa, và sự hiểu biết của người thánh là sự sáng suốt. ¹¹ Vì nhờ tôi, những ngày của ngươi sẽ thêm dài, và ngươi sẽ được thêm nhiều năm sống. ¹² Nếu ngươi khôn ngoan, ngươi sẽ khôn ngoan cho chính mình; nếu ngươi đi xa, ngươi sẽ phải gánh vác một mình. ¹³ Người đàn bà ngốc nghếch, ngu ngơ, không biết xấu hổ. ¹⁴ Nó ngồi ở cửa nhà mình, trên ghế cao ở các ngả đường. ¹⁵ Gọi những người qua đường, những kẻ đi theo lối mòn của họ. ¹⁶ Hỡi kẻ ngốc nghếch nhất, hãy quay đến đây! Nó nói với người thiếu hiểu biết: ¹⁷ “Hãy nếm thử bánh giấu kín, hãy uống nước bị đánh cắp.” ¹⁸ Nó không biết rằng có cái chết đang kêu gọi từ vực sâu âm phủ.
+
+---
+
+Notes  
+- v. 12: Dịch theo nghĩa đen là “Nếu ngươi khôn ngoan, ngươi sẽ khôn ngoan cho chính ngươi, và nếu ngươi đi xa, ngươi sẽ phải gánh vác một mình.” Đây là một cách chơi chữ trong tiếng Hebrew giữa hai dạng của động từ “khôn ngoan” (חָכַם) và “đi xa” (לָצַץ), nhưng tiếng Việt không có cách chơi tương tự, nên giữ nguyên nghĩa mặt chữ.  
+- v. 17: “Nước bị đánh cắp” và “bánh giấu kín” là hình ảnh ẩn dụ cho lợi ích ngắn hạn, nhưng nguy hiểm, mà người ngốc nghếch bị lừa vào.  
+- v. 18: “Cái chết đang kêu gọi” là cách dịch tự nhiên của “רְפָאִים” ở đây, không dùng “ma quỷ” vì không rõ ngữ cảnh.

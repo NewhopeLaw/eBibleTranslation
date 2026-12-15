@@ -1,0 +1,16 @@
+{
+ "book": "Psalms",
+ "chapter": 1,
+ "lang": "vi",
+ "verses": {
+  "1": "Phúc thay người chẳng đi theo lời dối trá của kẻ gian ác, chẳng đứng trong đường lối của những người phạm tội, và chẳng ngồi vào chỗ họp của những kẻ khinh dể lẽ phải!\n",
+  "2": "Vì người ấy chỉ mong ước lời dạy của CHÚA, và suốt ngày đêm chuyên tâm suy gẫm Kinh Luật Ngài.\n",
+  "3": "Người ấy sẽ như cây cối được trồng bên dòng nước trong lành, quả của nó sẽ chín đúng mùa, lá của nó sẽ không bao giờ héo úa. Mọi việc người ấy làm sẽ thành công.\n",
+  "4": "Nhưng không phải như thế đối với những người gian ác; họ giống như cát bụi mà gió thổi tung ra khỏi mặt đất.\n",
+  "5": "Vì thế, kẻ gian ác sẽ không thể đứng vững trong phiên tòa, và phạm tội sẽ không thể vào được hội chúng của người công chính.\n",
+  "6": "Vì CHÚA biết đường lối của người công chính, nhưng đường lối của kẻ gian ác sẽ tiêu diệt.\n"
+ },
+ "notes": "Notes\n- v. 1: \"lời dối trá\" được chọn để dịch \"עֲצַת\" theo ngữ cảnh chỉ những lời khuyên dối trá, không đúng đạo đức.\n- v. 3: \"dòng nước trong lành\" dịch \"פַּלְגֵי מָיִם\" theo nghĩa tự nhiên và dễ hiểu nhất, không dịch theo nghĩa ẩn dụ phức tạp.\n- v. 6: \"tiêu diệt\" dịch \"תֹּאבֵד\" theo nghĩa mất đi vĩnh viễn, phù hợp với ngữ cảnh thần học.",
+ "raw": "[1] Phúc thay người chẳng đi theo lời dối trá của kẻ gian ác, chẳng đứng trong đường lối của những người phạm tội, và chẳng ngồi vào chỗ họp của những kẻ khinh dể lẽ phải!\n\n[2] Vì người ấy chỉ mong ước lời dạy của CHÚA, và suốt ngày đêm chuyên tâm suy gẫm Kinh Luật Ngài.\n\n[3] Người ấy sẽ như cây cối được trồng bên dòng nước trong lành, quả của nó sẽ chín đúng mùa, lá của nó sẽ không bao giờ héo úa. Mọi việc người ấy làm sẽ thành công.\n\n[4] Nhưng không phải như thế đối với những người gian ác; họ giống như cát bụi mà gió thổi tung ra khỏi mặt đất.\n\n[5] Vì thế, kẻ gian ác sẽ không thể đứng vững trong phiên tòa, và phạm tội sẽ không thể vào được hội chúng của người công chính.\n\n[6] Vì CHÚA biết đường lối của người công chính, nhưng đường lối của kẻ gian ác sẽ tiêu diệt.\n\n---\nNotes\n- v. 1: \"lời dối trá\" được chọn để dịch \"עֲצַת\" theo ngữ cảnh chỉ những lời khuyên dối trá, không đúng đạo đức.\n- v. 3: \"dòng nước trong lành\" dịch \"פַּלְגֵי מָיִם\" theo nghĩa tự nhiên và dễ hiểu nhất, không dịch theo nghĩa ẩn dụ phức tạp.\n- v. 6: \"tiêu diệt\" dịch \"תֹּאבֵד\" theo nghĩa mất đi vĩnh viễn, phù hợp với ngữ cảnh thần học.",
+ "engine": "qwen3:32b"
+}

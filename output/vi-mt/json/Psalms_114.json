@@ -1,0 +1,18 @@
+{
+ "book": "Psalms",
+ "chapter": 114,
+ "lang": "vi",
+ "verses": {
+  "1": "Khi dân Y-sơ-ra-ên ra khỏi Ê-díp-tô, khi nhà Gia-cốp rời khỏi dân ngoại,\n",
+  "2": "Giu-đa trở thành nơi thánh của Ngài, Y-sơ-ra-ên trở thành vương quốc của Ngài.\n",
+  "3": "Biển nhìn thấy và bỏ chạy, sông Giô-đanh quay ngược dòng lại.\n",
+  "4": "Những ngọn núi nhảy nhót như dê đực, những đỉnh đồi nhảy nhót như chiên con.\n",
+  "5": "Hỡi biển, vì sao ngươi bỏ chạy? Hỡi sông Giô-đanh, vì sao ngươi quay ngược dòng lại?\n",
+  "6": "Hỡi núi, vì sao ngươi nhảy nhót như dê đực? Hỡi đồi, vì sao ngươi nhảy nhót như chiên con?\n",
+  "7": "Trước mặt CHÚA, đất chấn động; trước mặt Đức Chúa Trời của Gia-cốp,\n",
+  "8": "Ngài làm cho tảng đá trở thành hồ nước, khiến đá nhọn trở thành nguồn nước trong.\n"
+ },
+ "notes": "Notes\n- v. 1: \"mִמִּצְרָיִם\" được hiểu theo nghĩa \"từ Ê-díp-tô\", không dịch theo nghĩa \"vào Ê-díp-tô\" như một số bản dịch khác.  \n- v. 5-6: Câu hỏi lặp lại giữa hai đoạn thơ nhằm nhấn mạnh sự kỳ diệu của sự kiện, được giữ nguyên trong cấu trúc tiếng Việt.  \n- v. 8: \"צּוּר\" và \"חַלָּמִישׁ\" được dịch theo nghĩa \"tảng đá\" và \"đá nhọn\", phản ánh hình ảnh tự nhiên trong văn cảnh.",
+ "raw": "[1] Khi dân Y-sơ-ra-ên ra khỏi Ê-díp-tô, khi nhà Gia-cốp rời khỏi dân ngoại,\n\n[2] Giu-đa trở thành nơi thánh của Ngài, Y-sơ-ra-ên trở thành vương quốc của Ngài.\n\n[3] Biển nhìn thấy và bỏ chạy, sông Giô-đanh quay ngược dòng lại.\n\n[4] Những ngọn núi nhảy nhót như dê đực, những đỉnh đồi nhảy nhót như chiên con.\n\n[5] Hỡi biển, vì sao ngươi bỏ chạy? Hỡi sông Giô-đanh, vì sao ngươi quay ngược dòng lại?\n\n[6] Hỡi núi, vì sao ngươi nhảy nhót như dê đực? Hỡi đồi, vì sao ngươi nhảy nhót như chiên con?\n\n[7] Trước mặt CHÚA, đất chấn động; trước mặt Đức Chúa Trời của Gia-cốp,\n\n[8] Ngài làm cho tảng đá trở thành hồ nước, khiến đá nhọn trở thành nguồn nước trong.\n\n---\nNotes\n- v. 1: \"mִמִּצְרָיִם\" được hiểu theo nghĩa \"từ Ê-díp-tô\", không dịch theo nghĩa \"vào Ê-díp-tô\" như một số bản dịch khác.  \n- v. 5-6: Câu hỏi lặp lại giữa hai đoạn thơ nhằm nhấn mạnh sự kỳ diệu của sự kiện, được giữ nguyên trong cấu trúc tiếng Việt.  \n- v. 8: \"צּוּר\" và \"חַלָּמִישׁ\" được dịch theo nghĩa \"tảng đá\" và \"đá nhọn\", phản ánh hình ảnh tự nhiên trong văn cảnh.",
+ "engine": "qwen3:32b"
+}

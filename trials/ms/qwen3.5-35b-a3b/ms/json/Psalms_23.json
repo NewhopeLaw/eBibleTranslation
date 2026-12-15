@@ -1,0 +1,16 @@
+{
+ "book": "Psalms",
+ "chapter": 23,
+ "lang": "ms",
+ "verses": {
+  "1": "Mazmur Daud: TUHAN adalah gembelaku, aku tidak kekurangan apa-apa.",
+  "2": "Ia membaringkan aku di padang rumput yang hijau; ia menuntunku ke air yang tenang.",
+  "3": "Ia memulihkan nyawaku; ia menuntunku di jalan kebenaran demi nama-Nya.",
+  "4": "Sekalipun aku berjalan melalui lembah kekelaman, aku tidak takut bahaya, karena Engkau menyertai aku; gada-Mu dan tongkat-Mu, itulah yang menghibur aku.",
+  "5": "Engkau menyediakan meja bagi saya di hadapan musuh-musuhku; Engkau meminyaki kepalaku dengan minyak, cawan-Ku penuh melimpah.",
+  "6": "Sesungguhnya, kasih setia dan rahmat akan mengejar aku sepanjang hari-hari hidupku, dan aku akan tinggal di rumah TUHAN selama-lamanya.\n"
+ },
+ "notes": "Notes\n- v. 1: \"רֹעִי\" diterjemahkan sebagai \"gembelaku\" (kata ganti orang kedua yang digunakan secara metafora untuk Tuhan).\n- v. 3: \"נַפְשִׁי\" diterjemahkan sebagai \"nyawaku\" dalam konteks pemulihan hidup, bukan \"jiwa\" dalam pengertian mistik.\n- v. 4: \"בְּגֵיא צַלְמָוֶת\" diterjemahkan sebagai \"lembah kekelaman\" untuk menangkap nuansa bahaya dan kegelapan tanpa terjemahan harfiah yang kaku (\"bayang-bayang maut\").\n- v. 5: \"רֹאשִׁי\" (kepala-Ku) diterjemahkan sebagai \"Kepala-Ku\" dalam konteks anugerah, namun frasa \"cawan-Ku penuh melimpah\" diambil dari \"כּוֹסִי רְוָיָה\" untuk menekankan kelimpahan berkat.\n- v. 6: \"יִרְדְּפוּנִי\" diterjemahkan sebagai \"akan mengejar aku\" dalam konteks positif (kasih setia yang mengikuti), bukan kejar-kejaran negatif.",
+ "raw": "[1] Mazmur Daud: TUHAN adalah gembelaku, aku tidak kekurangan apa-apa.\n[2] Ia membaringkan aku di padang rumput yang hijau; ia menuntunku ke air yang tenang.\n[3] Ia memulihkan nyawaku; ia menuntunku di jalan kebenaran demi nama-Nya.\n[4] Sekalipun aku berjalan melalui lembah kekelaman, aku tidak takut bahaya, karena Engkau menyertai aku; gada-Mu dan tongkat-Mu, itulah yang menghibur aku.\n[5] Engkau menyediakan meja bagi saya di hadapan musuh-musuhku; Engkau meminyaki kepalaku dengan minyak, cawan-Ku penuh melimpah.\n[6] Sesungguhnya, kasih setia dan rahmat akan mengejar aku sepanjang hari-hari hidupku, dan aku akan tinggal di rumah TUHAN selama-lamanya.\n\n---\nNotes\n- v. 1: \"רֹעִי\" diterjemahkan sebagai \"gembelaku\" (kata ganti orang kedua yang digunakan secara metafora untuk Tuhan).\n- v. 3: \"נַפְשִׁי\" diterjemahkan sebagai \"nyawaku\" dalam konteks pemulihan hidup, bukan \"jiwa\" dalam pengertian mistik.\n- v. 4: \"בְּגֵיא צַלְמָוֶת\" diterjemahkan sebagai \"lembah kekelaman\" untuk menangkap nuansa bahaya dan kegelapan tanpa terjemahan harfiah yang kaku (\"bayang-bayang maut\").\n- v. 5: \"רֹאשִׁי\" (kepala-Ku) diterjemahkan sebagai \"Kepala-Ku\" dalam konteks anugerah, namun frasa \"cawan-Ku penuh melimpah\" diambil dari \"כּוֹסִי רְוָיָה\" untuk menekankan kelimpahan berkat.\n- v. 6: \"יִרְדְּפוּנִי\" diterjemahkan sebagai \"akan mengejar aku\" dalam konteks positif (kasih setia yang mengikuti), bukan kejar-kejaran negatif.",
+ "engine": "qwen3.5:35b-a3b"
+}

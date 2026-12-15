@@ -1,0 +1,22 @@
+{
+ "book": "Psalms",
+ "chapter": 26,
+ "lang": "vi",
+ "verses": {
+  "1": "Cho Đa-vít. CHÚA ơi, xin xét xử con, vì con đã đi theo sự ngay thẳng; con đã trông cậy nơi CHÚA, con sẽ không lung lay.\n",
+  "2": "Xin thử thách con, CHÚA ơi, và hãy kiểm nghiệm con. Hãy nấu luyện thận lách và tim con.\n",
+  "3": "Vì lòng yêu thương của Ngài luôn trước mặt con, và con đã bước đi theo chân lý của Ngài.\n",
+  "4": "Con không ngồi trong hội những kẻ vô tích sự, con cũng sẽ không vào đường lối của những người gian dối.\n",
+  "5": "Con ghét hội những người làm điều ác; con sẽ không ngồi chung với bọn gian tà.\n",
+  "6": "Con sẽ rửa tay bằng nước trong sạch, và tiến xung quanh bàn thờ của Ngài, CHÚA ơi.\n",
+  "7": "Để được nghe tiếng ca tạ ơn và thuật lại mọi kỳ công của Ngài.\n",
+  "8": "CHÚA ơi, con yêu quý nơi thanh khiết của Ngài, yêu quý nơi yên nghỉ của vinh quang Ngài.\n",
+  "9": "Xin đừng gom con vào cùng bọn phạm tội, đừng để con chết chung với kẻ cầm máu.\n",
+  "10": "Những kẻ đó, tay đầy mưu toan gian ác, lòng đầy của hối lộ.\n",
+  "11": "Còn con, con sẽ đi theo sự ngay thẳng; xin cứu rỗi con và xin thương xót con.\n",
+  "12": "Chân con đã đứng trên đường ngay thẳng; trong hội chúng con sẽ tạ ơn CHÚA ơi.\n"
+ },
+ "notes": "Notes\n- v. 1: \"בְּתֻמִּי\" được hiểu theo nghĩa \"trong sự ngay thẳng\" thay vì một số bản dịch dùng \"vô tội\", vì \"תּוּם\" ở đây mang nghĩa đạo đức hơn là pháp lý.\n- v. 5: \"רְשָׁעִים\" dịch là \"bọn gian tà\" thay vì \"kẻ gian ác\" để giữ nhịp điệu ngôn ngữ và phù hợp với văn mạch.\n- v. 10: \"שֹׁחַד\" dịch là \"của hối lộ\" thay vì \"đầu cơ\" để phản ánh đúng nội dung kinh thánh.\n- v. 11: \"בְּתֻמִּי\" lặp lại, dịch lại theo ngữ cảnh để tránh lặp từ tiếng Việt.",
+ "raw": "[1] Cho Đa-vít. CHÚA ơi, xin xét xử con, vì con đã đi theo sự ngay thẳng; con đã trông cậy nơi CHÚA, con sẽ không lung lay.\n\n[2] Xin thử thách con, CHÚA ơi, và hãy kiểm nghiệm con. Hãy nấu luyện thận lách và tim con.\n\n[3] Vì lòng yêu thương của Ngài luôn trước mặt con, và con đã bước đi theo chân lý của Ngài.\n\n[4] Con không ngồi trong hội những kẻ vô tích sự, con cũng sẽ không vào đường lối của những người gian dối.\n\n[5] Con ghét hội những người làm điều ác; con sẽ không ngồi chung với bọn gian tà.\n\n[6] Con sẽ rửa tay bằng nước trong sạch, và tiến xung quanh bàn thờ của Ngài, CHÚA ơi.\n\n[7] Để được nghe tiếng ca tạ ơn và thuật lại mọi kỳ công của Ngài.\n\n[8] CHÚA ơi, con yêu quý nơi thanh khiết của Ngài, yêu quý nơi yên nghỉ của vinh quang Ngài.\n\n[9] Xin đừng gom con vào cùng bọn phạm tội, đừng để con chết chung với kẻ cầm máu.\n\n[10] Những kẻ đó, tay đầy mưu toan gian ác, lòng đầy của hối lộ.\n\n[11] Còn con, con sẽ đi theo sự ngay thẳng; xin cứu rỗi con và xin thương xót con.\n\n[12] Chân con đã đứng trên đường ngay thẳng; trong hội chúng con sẽ tạ ơn CHÚA ơi.\n\n---\nNotes\n- v. 1: \"בְּתֻמִּי\" được hiểu theo nghĩa \"trong sự ngay thẳng\" thay vì một số bản dịch dùng \"vô tội\", vì \"תּוּם\" ở đây mang nghĩa đạo đức hơn là pháp lý.\n- v. 5: \"רְשָׁעִים\" dịch là \"bọn gian tà\" thay vì \"kẻ gian ác\" để giữ nhịp điệu ngôn ngữ và phù hợp với văn mạch.\n- v. 10: \"שֹׁחַד\" dịch là \"của hối lộ\" thay vì \"đầu cơ\" để phản ánh đúng nội dung kinh thánh.\n- v. 11: \"בְּתֻמִּי\" lặp lại, dịch lại theo ngữ cảnh để tránh lặp từ tiếng Việt.",
+ "engine": "qwen3:32b"
+}

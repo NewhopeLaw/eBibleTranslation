@@ -1,0 +1,14 @@
+# Psalms 139
+
+¹ Dâng lên người chỉ huy, của Đa-vít. CHÚA đã khai thác tôi, Ngài đã hiểu tôi. ² Ngài biết tôi ngồi hay đứng, Ngài đã tạo nên tôi ngay từ xa. ³ Chỗ tôi đi lại, Ngài đã quan sát; mọi con đường của tôi Ngài đã biết. ⁴ Vì không lời nào trống rỗng trên lưỡi tôi, CHÚA ơi, Ngài đã biết hết thảy. ⁵ Ngài bao bọc tôi phía sau và phía trước, Ngài đặt tay lên tôi. ⁶ Sự hiểu biết của Ngài thật tuyệt diệu, vượt xa tôi, tôi không thể hiểu nổi. ⁷ Tôi sẽ đi đâu được khỏi Thần Ngài? Tôi sẽ trốn khỏi mặt Ngài ra sao? ⁸ Nếu tôi bay lên trời, Ngài ở đó; nếu tôi sống dưới âm phủ, Ngài cũng ở đó. ⁹ Nếu tôi cất cánh bay theo bình minh, và dừng chân ở tận cùng biển khơi, ¹⁰ thì ngay cả ở đó, tay Ngài vẫn dẫn dắt tôi, và tay hữu Ngài nắm giữ tôi. ¹¹ Tôi đã nghĩ: “Chắc bóng tối sẽ che phủ tôi, và đêm sẽ rạng sáng trên tôi.” ¹² Nhưng ngay cả bóng tối cũng không che giấu Ngài, và đêm vẫn sáng như ban ngày; bóng tối và ánh sáng đều như nhau đối với Ngài. ¹³ Vì chính Ngài đã tạo nên các tạng lục phủ tôi, Ngài đã bao bọc tôi khi tôi còn trong lòng mẹ. ¹⁴ Tôi sẽ tạ ơn Ngài, vì những điều kỳ diệu Ngài đã làm khiến tôi kinh ngạc; thật kỳ diệu những công việc của Ngài, và linh hồn tôi biết rõ điều đó. ¹⁵ Tôi không hề giấu kín xương cốt tôi khỏi mắt Ngài; những gì Ngài tạo nên tôi, Ngài đã dệt nên trong bụng mẹ, trong những nơi sâu thẳm dưới đất. ¹⁶ Đôi mắt Ngài đã thấy sự hình thành của tôi; và trên sách Ngài, tất cả các ngày tôi được ghi chép, từng ngày được định sẵn. ¹⁷ Đối với tôi, bạn hữu của Ngài thật quý giá, CHÚA ơi, thật hùng dũng những đầu của Ngài. ¹⁸ Tôi sẽ kể lại chúng, nhiều hơn cát biển. Tỉnh thức hay thức giấc, tôi vẫn ở với Ngài. ¹⁹ Hỡi Đức Chúa Trời, nếu Ngài diệt kẻ gian ác, xin hãy xa lánh tôi khỏi những kẻ đổ máu. ²⁰ Những kẻ nói dối, lừa gạt thành phố Ngài, tôi xin xa lánh họ. ²¹ CHÚA ơi, những kẻ ghét Ngài, tôi cũng ghét; và những kẻ chống lại Ngài, tôi sẽ truy đuổi. ²² Tôi hận chúng như hận thù, chúng trở thành kẻ thù của tôi. ²³ Đức Chúa Trời ơi, xin Ngài xét đoán tôi, xin Ngài hiểu lòng tôi; xin Ngài thử tôi, xin Ngài biết mọi suy nghĩ của tôi. ²⁴ Và xem thử có điều gian dối nào trong tôi không, và hãy dẫn dắt tôi theo con đường đời đời.
+
+---
+
+Notes
+- v. 1: "לַמְנַצֵּחַ" được dịch như một lời dâng lời cho người chỉ huy, không thêm bất kỳ giải thích nào khác.
+- v. 8: "שְּׁאוֹל" dịch là "âm phủ" theo danh mục tên và quy ước.
+- v. 10: "יְמִינֶֽךָ" dịch là "tay hữu Ngài" để giữ nguyên ý nghĩa tôn giáo và hình ảnh.
+- v. 16: "סִפְרְךָ" dịch là "trên sách Ngài" để truyền đạt hình ảnh về sự định trước một cách tự nhiên.
+- v. 18: "חוֹל" dịch là "cát" theo nghĩa quen thuộc, không thêm diễn giải.
+- v. 19: "רָשָׁע" dịch là "kẻ gian ác", "אַנְשֵׁי דָמִים" dịch là "những kẻ đổ máu" để truyền đạt rõ nghĩa.
+- v. 21–22: Từ "שְׂנֵאתִים" và "תַּכְלִית שִׂנְאָה" được dịch theo nghĩa trực tiếp để truyền đạt sự hận thù.

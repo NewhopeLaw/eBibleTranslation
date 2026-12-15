@@ -146,23 +146,38 @@ def lang_info(code) -> dict:
 # and Japanese ~0.5x; Thai ~1.5x.
 TARGETS = {
     "en": {"name": "English",  "native": "English", "latin": True,  "ratio": 0.8},
-    "zh": {"name": "Chinese",  "native": "中文",     "latin": False, "ratio": 0.2, "note": "Simplified script"},
+    # "published" on zh, ja, th, vi, ko and my: since 2026-12-08 these are a
+    # public-domain Bible set to our verse numbers (scripts/public_bibles.py),
+    # as Karen is Mason's, and no model writes them; this project's own
+    # translation of each is kept beside it as <code>-mt, at the end of TARGETS.
+    "zh": {"name": "Chinese",  "native": "中文",     "latin": False, "ratio": 0.2, "note": "Simplified script",
+           "published": "the Chinese Union Version (1919)"},
     "es": {"name": "Spanish",  "native": "Español", "latin": True,  "ratio": 0.8},
-    "ja": {"name": "Japanese", "native": "日本語",   "latin": False, "ratio": 0.25},
-    "th": {"name": "Thai",     "native": "ไทย",     "latin": False, "ratio": 0.6},
+    "ja": {"name": "Japanese", "native": "日本語",   "latin": False, "ratio": 0.25,
+           "published": "the Japanese Freedom Bible (public domain)"},
+    "th": {"name": "Thai",     "native": "ไทย",     "latin": False, "ratio": 0.6,
+           "published": "the Thai Freedom Bible (public domain)"},
     "yue": {"name": "Cantonese", "native": "粵語", "latin": False, "ratio": 0.2, "note": "written colloquial Cantonese, Traditional characters"},
     "nan": {"name": "Taiwanese Hokkien", "native": "台語", "latin": False, "ratio": 0.2, "note": "Han-character prose, MOE recommended characters"},
     "hak": {"name": "Hakka", "native": "客語", "latin": False, "ratio": 0.2, "note": "Han-character prose (Sixian), MOE recommended characters"},
-    "vi": {"name": "Vietnamese", "native": "Tiếng Việt", "latin": True, "ratio": 0.8},
-    "ko": {"name": "Korean", "native": "한국어", "latin": False, "ratio": 0.35},
-    # Uyghur, for the Turkic Muslim people of Xinjiang, in the Arabic script
-    # they read it in. Like Turkish, which it replaced, it writes every vowel
-    # and runs about twice the consonantal Hebrew.
-    "ug": {"name": "Uyghur", "native": "ئۇيغۇرچە", "latin": False, "ratio": 0.7, "dir": "rtl"},
-    "id": {"name": "Indonesian", "native": "Bahasa Indonesia", "latin": True, "ratio": 0.8},
-    "ms": {"name": "Malay", "native": "Bahasa Melayu", "latin": True, "ratio": 0.8},
+    "vi": {"name": "Vietnamese", "native": "Tiếng Việt", "latin": True, "ratio": 0.8,
+           "published": "the Vietnamese Bible of 1923/1934 (Kinh Thánh)"},
+    "ko": {"name": "Korean", "native": "한국어", "latin": False, "ratio": 0.35,
+           "published": "the Korean Revised Version (1952/1961)"},
+    # Indonesian, Malay, Lao and Khmer were set aside on 2026-12-10, before any
+    # of them had a chapter, so the work left could be finished first. Their
+    # entries are in git (041685ad) and their prompts, names and trial chapters
+    # stay under prompts/targets/, targets/ and trials/ for when they return.
+    # Written by Claude agents in a Claude Code session (scripts/session_chapter.py),
+    # not by the model on the GPU: the user asked for it to be done that way,
+    # fifty agents at once, rather than wait weeks for qwen on one card.
+    "tl": {"name": "Tagalog", "native": "Tagalog", "latin": True, "ratio": 0.9,
+           "note": "written by Claude agents from the Hebrew and Greek, not yet read by a Tagalog speaker"},
+    # Written the same way, twenty agents at a time, on 2026-12-10: the user asked
+    # for it, and furigana on every kanji outside a short list is a rule a
+    # checker can hold an agent to (session_chapter.py, save).
     "ja-easy": {"name": "Easy Japanese", "native": "やさしい日本語", "latin": False, "ratio": 0.3,
-                "note": "yasashii nihongo: short sentences, common words, furigana as {漢字|かんじ}"},
+                "note": "yasashii nihongo: short sentences, common words, furigana as {漢字|かんじ}; written by Claude agents from the Hebrew and Greek"},
     # Written by NLLB-200 from our English (scripts/mt_translate.py). A trial
     # of four chapters (scripts/trial_lang.py, trials/my/report.md) put it
     # well ahead of both Qwens, which wrote fluent Burmese that at times said
@@ -170,21 +185,46 @@ TARGETS = {
     # "trial": True on a target instead runs that trial and keeps the queue's
     # lexicon jobs off a language not yet decided on.
     "my": {"name": "Burmese", "native": "မြန်မာ", "latin": False, "ratio": 0.6, "mt": "mya_Mymr",
-           "note": "machine translation from the English (NLLB-200), not yet read by a Burmese speaker"},
-    # Written by a translation model from our English (scripts/
-    # mt_translate.py), not by the chat model from the originals: Qwen answers
-    # in Burmese, NLLB-200 has no Karen, and MADLAD-400's "ksw" is Shan (see
-    # README), so MADLAD was taught Karen from Mason's Karen Bible
-    # (scripts/train_karen.py) and that model wrote output/ksw. "mt" marks it
-    # as that kind of target; translate.py leaves it alone.
+           "published": "Judson's Burmese Bible (1840)",
+           "note": "Judson's Burmese Bible of 1840, set to this Bible's verse numbers; not translated by this project"},
+    # Mason's Karen Bible of 1853, set to our verse numbers (scripts/
+    # mason_karen.py). Qwen answers in Burmese, NLLB-200 has no Karen and
+    # MADLAD-400's "ksw" is Shan, so MADLAD was taught Karen from Mason
+    # (scripts/train_karen.py) and wrote output/ksw from our English; twenty
+    # Claude reviewers read it against Mason on 2026-12-06 and found two verses
+    # in three wrong - Solomon called Saul, negatives dropped - and in place of
+    # mending it verse by verse, Mason's own text replaced it. "published" says
+    # the text is a printed translation, not ours, and keeps mt_translate.py and
+    # the queue from writing over it; "mt" still keeps the chat model off it.
     "ksw": {"name": "Sgaw Karen", "native": "ကညီကျိာ်", "latin": False, "ratio": 0.6, "mt": "ksw",
-            "note": "machine translation from the English, not yet read by a Karen speaker"},
-    # Shan (Tai Yai), on trial: scripts/trial_lang.py has each candidate write
-    # four chapters before any of them is given the Bible. No "mt" code yet,
-    # because which model writes it is what the trial is for; once one is
-    # chosen, "trial" gives way to "mt" as it did for Burmese.
-    "shn": {"name": "Shan", "native": "တႆး", "latin": False, "ratio": 0.6, "trial": True,
-            "note": "Tai Yai, in Shan script; on trial, not yet read by a Shan speaker"},
+            "published": "Mason's Karen Bible (1853)",
+            "note": "Mason's Karen Bible of 1853, set to this Bible's verse numbers; not translated by this project"},
+    # Shan (Tai Yai). The trial (scripts/trial_lang.py, trials/shn/report.md)
+    # put NLLB-200 ahead on the one measure there was, how much of our English
+    # is left when the Shan is put back, and neither chat model here wrote Shan
+    # at all; so "trial" gave way to "mt" on 2026-11-22, as it did for Burmese.
+    # Genesis to 2 Samuel 13 were written earlier that day by Claude agents from
+    # the Hebrew (scripts/session_chapter.py) and are left as they are: each
+    # chapter's engine line says which wrote it.
+    "shn": {"name": "Shan", "native": "တႆး", "latin": False, "ratio": 0.6, "mt": "shn_Mymr",
+            "note": "Tai Yai, in Shan script; machine translation, not yet read by a Shan speaker"},
+    # This project's own translations of the languages that now carry a
+    # public-domain Bible under their own code, kept as far as they had got on
+    # 2026-12-08 (Vietnamese 942 chapters of 1189). "kept" says no job writes
+    # them any further; "of" is the language they are written in.
+    "zh-mt": {"name": "Chinese (AI translation)", "native": "中文（AI 翻译）", "latin": False, "ratio": 0.2,
+              "kept": True, "of": "zh", "note": "this project's translation from the Hebrew and Greek by qwen3:32b"},
+    "ja-mt": {"name": "Japanese (AI translation)", "native": "日本語（AI翻訳）", "latin": False, "ratio": 0.25,
+              "kept": True, "of": "ja", "note": "this project's translation from the Hebrew and Greek by qwen3:32b"},
+    "th-mt": {"name": "Thai (AI translation)", "native": "ไทย (แปลด้วย AI)", "latin": False, "ratio": 0.6,
+              "kept": True, "of": "th", "note": "this project's translation from the Hebrew and Greek by qwen3:32b"},
+    "my-mt": {"name": "Burmese (AI translation)", "native": "မြန်မာ (AI ဘာသာပြန်)", "latin": False, "ratio": 0.6,
+              "kept": True, "of": "my",
+              "note": "machine translation from the English (NLLB-200), not yet read by a Burmese speaker"},
+    "vi-mt": {"name": "Vietnamese (AI translation)", "native": "Tiếng Việt (bản dịch AI)", "latin": True, "ratio": 0.8,
+              "kept": True, "of": "vi", "note": "this project's translation from the Hebrew and Greek by qwen3:32b"},
+    "ko-mt": {"name": "Korean (AI translation)", "native": "한국어 (AI 번역)", "latin": False, "ratio": 0.35,
+              "kept": True, "of": "ko", "note": "this project's translation from the Hebrew and Greek by qwen3:32b"},
 }
 DEFAULT_TARGET = "en"
 

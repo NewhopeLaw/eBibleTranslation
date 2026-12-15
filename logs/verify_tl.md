@@ -1,0 +1,5751 @@
+# Verification report — Tagalog (tl)
+Chapters checked: 1189
+Flags: 5747
+
+- 1 Corinthians 10:2: SHORT — 61 chars vs 69 source (possible truncation)
+- 1 John 2:22: SHORT — 119 chars vs 135 source (possible truncation)
+- 2 Corinthians 3:2: SHORT — 92 chars vs 115 source (possible truncation)
+- Acts 2:9: SHORT — 104 chars vs 119 source (possible truncation)
+- Acts 4:5: SHORT — 93 chars vs 112 source (possible truncation)
+- Acts 4:11: SHORT — 80 chars vs 90 source (possible truncation)
+- Acts 4:15: SHORT — 65 chars vs 73 source (possible truncation)
+- Acts 7:23: SHORT — 110 chars vs 125 source (possible truncation)
+- Acts 11:22: SHORT — 104 chars vs 121 source (possible truncation)
+- Acts 15:37: SHORT — 60 chars vs 73 source (possible truncation)
+- Acts 20:37: SHORT — 66 chars vs 96 source (possible truncation)
+- Acts 23:13: SHORT — 45 chars vs 66 source (possible truncation)
+- Acts 27:36: SHORT — 49 chars vs 58 source (possible truncation)
+- Acts 27:37: SHORT — 52 chars vs 61 source (possible truncation)
+- Acts 28:9: SHORT — 80 chars vs 95 source (possible truncation)
+- Ephesians 3:14: SHORT — 42 chars vs 50 source (possible truncation)
+- Esther 9:8: SHORT — 25 chars vs 33 source (possible truncation)
+- Esther 9:9: SHORT — 37 chars vs 43 source (possible truncation)
+- Ezra 2:8: SHORT — 26 chars vs 31 source (possible truncation)
+- Ezra 2:15: SHORT — 26 chars vs 31 source (possible truncation)
+- Ezra 2:35: SHORT — 29 chars vs 35 source (possible truncation)
+- Galatians 1:22: SHORT — 63 chars vs 75 source (possible truncation)
+- Galatians 5:19: SHORT — 62 chars vs 77 source (possible truncation)
+- Genesis 5:23: SHORT — 36 chars vs 43 source (possible truncation)
+- John 1:20: SHORT — 67 chars vs 75 source (possible truncation)
+- John 2:1: SHORT — 79 chars vs 89 source (possible truncation)
+- John 3:6: SHORT — 78 chars vs 92 source (possible truncation)
+- John 3:9: SHORT — 51 chars vs 62 source (possible truncation)
+- John 3:10: SHORT — 73 chars vs 85 source (possible truncation)
+- John 3:24: SHORT — 36 chars vs 49 source (possible truncation)
+- John 4:3: SHORT — 49 chars vs 56 source (possible truncation)
+- John 4:4: SHORT — 37 chars vs 43 source (possible truncation)
+- John 4:28: SHORT — 74 chars vs 86 source (possible truncation)
+- John 5:5: SHORT — 62 chars vs 69 source (possible truncation)
+- John 5:9: SHORT — 94 chars vs 114 source (possible truncation)
+- John 6:29: SHORT — 92 chars vs 106 source (possible truncation)
+- John 6:66: SHORT — 83 chars vs 93 source (possible truncation)
+- John 9:20: SHORT — 91 chars vs 103 source (possible truncation)
+- John 11:5: SHORT — 56 chars vs 67 source (possible truncation)
+- John 12:20: SHORT — 54 chars vs 72 source (possible truncation)
+- John 19:1: SHORT — 47 chars vs 53 source (possible truncation)
+- John 20:10: SHORT — 29 chars vs 41 source (possible truncation)
+- Luke 1:7: SHORT — 80 chars vs 109 source (possible truncation)
+- Luke 1:43: SHORT — 49 chars vs 61 source (possible truncation)
+- Luke 2:6: SHORT — 61 chars vs 73 source (possible truncation)
+- Luke 2:18: SHORT — 70 chars vs 84 source (possible truncation)
+- Luke 2:28: SHORT — 53 chars vs 72 source (possible truncation)
+- Luke 2:33: SHORT — 63 chars vs 77 source (possible truncation)
+- Luke 6:12: SHORT — 107 chars vs 121 source (possible truncation)
+- Luke 6:20: SHORT — 114 chars vs 127 source (possible truncation)
+- Luke 8:26: SHORT — 65 chars vs 79 source (possible truncation)
+- Luke 12:2: SHORT — 74 chars vs 83 source (possible truncation)
+- Luke 17:17: SHORT — 63 chars vs 74 source (possible truncation)
+- Luke 19:27: SHORT — 110 chars vs 123 source (possible truncation)
+- Luke 22:3: SHORT — 79 chars vs 89 source (possible truncation)
+- Luke 22:28: SHORT — 54 chars vs 65 source (possible truncation)
+- Luke 23:12: SHORT — 98 chars vs 117 source (possible truncation)
+- Luke 24:14: SHORT — 54 chars vs 68 source (possible truncation)
+- Luke 24:51: SHORT — 78 chars vs 89 source (possible truncation)
+- Mark 1:33: SHORT — 40 chars vs 47 source (possible truncation)
+- Mark 3:18: SHORT — 116 chars vs 130 source (possible truncation)
+- Mark 6:42: SHORT — 31 chars vs 35 source (possible truncation)
+- Mark 6:44: SHORT — 41 chars vs 55 source (possible truncation)
+- Mark 6:51: SHORT — 89 chars vs 102 source (possible truncation)
+- Mark 7:30: SHORT — 88 chars vs 105 source (possible truncation)
+- Mark 8:29: SHORT — 92 chars vs 105 source (possible truncation)
+- Mark 10:7: SHORT — 86 chars vs 110 source (possible truncation)
+- Mark 11:19: SHORT — 42 chars vs 50 source (possible truncation)
+- Mark 14:46: SHORT — 36 chars vs 51 source (possible truncation)
+- Matthew 1:3: SHORT — 101 chars vs 115 source (possible truncation)
+- Matthew 1:4: SHORT — 88 chars vs 99 source (possible truncation)
+- Matthew 1:5: SHORT — 98 chars vs 114 source (possible truncation)
+- Matthew 1:15: SHORT — 84 chars vs 96 source (possible truncation)
+- Matthew 3:1: SHORT — 79 chars vs 93 source (possible truncation)
+- Matthew 4:1: SHORT — 75 chars vs 84 source (possible truncation)
+- Matthew 5:38: SHORT — 61 chars vs 68 source (possible truncation)
+- Matthew 7:28: SHORT — 81 chars vs 97 source (possible truncation)
+- Matthew 9:16: SHORT — 115 chars vs 133 source (possible truncation)
+- Matthew 10:12: SHORT — 42 chars vs 47 source (possible truncation)
+- Matthew 11:26: SHORT — 43 chars vs 54 source (possible truncation)
+- Matthew 13:37: SHORT — 67 chars vs 75 source (possible truncation)
+- Matthew 14:32: SHORT — 44 chars vs 52 source (possible truncation)
+- Matthew 14:35: SHORT — 125 chars vs 139 source (possible truncation)
+- Matthew 15:26: SHORT — 81 chars vs 93 source (possible truncation)
+- Matthew 17:18: SHORT — 98 chars vs 109 source (possible truncation)
+- Matthew 27:30: SHORT — 71 chars vs 79 source (possible truncation)
+- Nehemiah 7:13: SHORT — 26 chars vs 31 source (possible truncation)
+- Nehemiah 7:17: SHORT — 29 chars vs 35 source (possible truncation)
+- Nehemiah 7:38: SHORT — 29 chars vs 35 source (possible truncation)
+- Nehemiah 7:68: SHORT — 47 chars vs 59 source (possible truncation)
+- Revelation 11:16: SHORT — 120 chars vs 140 source (possible truncation)
+- Revelation 13:16: SHORT — 156 chars vs 205 source (possible truncation)
+- Revelation 14:16: SHORT — 78 chars vs 88 source (possible truncation)
+- Revelation 16:2: SHORT — 168 chars vs 192 source (possible truncation)
+- Revelation 19:19: SHORT — 146 chars vs 166 source (possible truncation)
+- Revelation 19:21: SHORT — 136 chars vs 157 source (possible truncation)
+- Romans 3:18: SHORT — 44 chars vs 49 source (possible truncation)
+- Romans 12:7: SHORT — 55 chars vs 64 source (possible truncation)
+- NAME? 'Aahon' (1x) vs 'Aaron' (17x) — same person/place spelled two ways?
+- NAME? 'Aaron' (17x) vs 'Ardon' (1x) — same person/place spelled two ways?
+- NAME? 'Aaron' (17x) vs 'Saron' (2x) — same person/place spelled two ways?
+- NAME? 'Abdi' (1x) vs 'Abdial' (1x) — same person/place spelled two ways?
+- NAME? 'Abdial' (1x) vs 'Abital' (1x) — same person/place spelled two ways?
+- NAME? 'Abdon' (4x) vs 'Ardon' (1x) — same person/place spelled two ways?
+- NAME? 'Abias' (5x) vs 'Abiasaf' (1x) — same person/place spelled two ways?
+- NAME? 'Abias' (5x) vs 'Abida' (1x) — same person/place spelled two ways?
+- NAME? 'Abias' (5x) vs 'Ahias' (4x) — same person/place spelled two ways?
+- NAME? 'Abiasaf' (1x) vs 'Ebiasaf' (2x) — same person/place spelled two ways?
+- NAME? 'Abida' (1x) vs 'Abiud' (1x) — same person/place spelled two ways?
+- NAME? 'Abiel' (1x) vs 'Abimael' (1x) — same person/place spelled two ways?
+- NAME? 'Abiel' (1x) vs 'Adiel' (3x) — same person/place spelled two ways?
+- NAME? 'Abiel' (1x) vs 'Asbel' (1x) — same person/place spelled two ways?
+- NAME? 'Abiel' (1x) vs 'Asiel' (1x) — same person/place spelled two ways?
+- NAME? 'Abiel' (1x) vs 'Aziel' (1x) — same person/place spelled two ways?
+- NAME? 'Abiezer' (3x) vs 'Ahiezer' (1x) — same person/place spelled two ways?
+- NAME? 'Abigail' (3x) vs 'Abihail' (2x) — same person/place spelled two ways?
+- NAME? 'Abimelech' (1x) vs 'Ahimelech' (3x) — same person/place spelled two ways?
+- NAME? 'Abinadab' (5x) vs 'Aminadab' (5x) — same person/place spelled two ways?
+- NAME? 'Abisai' (5x) vs 'Abisua' (4x) — same person/place spelled two ways?
+- NAME? 'Abisua' (4x) vs 'Abisur' (2x) — same person/place spelled two ways?
+- NAME? 'Abisua' (4x) vs 'Abiu' (3x) — same person/place spelled two ways?
+- NAME? 'Abisur' (2x) vs 'Abiu' (3x) — same person/place spelled two ways?
+- NAME? 'Abisur' (2x) vs 'Asur' (3x) — same person/place spelled two ways?
+- NAME? 'Abitob' (1x) vs 'Ahitob' (7x) — same person/place spelled two ways?
+- NAME? 'Abiu' (3x) vs 'Abiud' (1x) — same person/place spelled two ways?
+- NAME? 'Abiud' (1x) vs 'Ahiud' (1x) — same person/place spelled two ways?
+- NAME? 'Abner' (2x) vs 'Aner' (1x) — same person/place spelled two ways?
+- NAME? 'Abraham' (6x) vs 'Abram' (1x) — same person/place spelled two ways?
+- NAME? 'Abram' (1x) vs 'Amram' (6x) — same person/place spelled two ways?
+- NAME? 'Abram' (1x) vs 'Aram' (6x) — same person/place spelled two ways?
+- NAME? 'Adaias' (3x) vs 'Asaias' (5x) — same person/place spelled two ways?
+- NAME? 'Adiel' (3x) vs 'Asiel' (1x) — same person/place spelled two ways?
+- NAME? 'Adiel' (3x) vs 'Aziel' (1x) — same person/place spelled two ways?
+- NAME? 'Adina' (1x) vs 'Adna' (1x) — same person/place spelled two ways?
+- NAME? 'Adlai' (1x) vs 'Ahlai' (2x) — same person/place spelled two ways?
+- NAME? 'Adna' (1x) vs 'Ana' (3x) — same person/place spelled two ways?
+- NAME? 'Ahara' (1x) vs 'Atara' (1x) — same person/place spelled two ways?
+- NAME? 'Ahi' (2x) vs 'Ahio' (4x) — same person/place spelled two ways?
+- NAME? 'Ahiam' (1x) vs 'Ahian' (1x) — same person/place spelled two ways?
+- NAME? 'Ahiam' (1x) vs 'Ahias' (4x) — same person/place spelled two ways?
+- NAME? 'Ahiam' (1x) vs 'Ahinoam' (1x) — same person/place spelled two ways?
+- NAME? 'Ahiam' (1x) vs 'Aniam' (1x) — same person/place spelled two ways?
+- NAME? 'Ahian' (1x) vs 'Ahias' (4x) — same person/place spelled two ways?
+- NAME? 'Ahian' (1x) vs 'Ahiman' (1x) — same person/place spelled two ways?
+- NAME? 'Ahias' (4x) vs 'Ahimaas' (3x) — same person/place spelled two ways?
+- NAME? 'Ahilud' (1x) vs 'Ahiud' (1x) — same person/place spelled two ways?
+- NAME? 'Ahio' (4x) vs 'Ahitob' (7x) — same person/place spelled two ways?
+- NAME? 'Ain' (1x) vs 'Akin' (2x) — same person/place spelled two ways?
+- NAME? 'Ain' (1x) vs 'Asin' (1x) — same person/place spelled two ways?
+- NAME? 'Ajalon' (2x) vs 'Alon' (1x) — same person/place spelled two ways?
+- NAME? 'Akala' (1x) vs 'Aklat' (1x) — same person/place spelled two ways?
+- NAME? 'Akin' (2x) vs 'Aking' (19x) — same person/place spelled two ways?
+- NAME? 'Alam' (1x) vs 'Alamot' (1x) — same person/place spelled two ways?
+- NAME? 'Alamot' (1x) vs 'Alamoth' (1x) — same person/place spelled two ways?
+- NAME? 'Alemet' (1x) vs 'Alemeth' (2x) — same person/place spelled two ways?
+- NAME? 'Alva' (1x) vs 'Alvan' (1x) — same person/place spelled two ways?
+- NAME? 'Amal' (1x) vs 'Amalec' (2x) — same person/place spelled two ways?
+- NAME? 'Amarias' (7x) vs 'Amasias' (3x) — same person/place spelled two ways?
+- NAME? 'Amarias' (7x) vs 'Azarias' (12x) — same person/place spelled two ways?
+- NAME? 'Amarias' (7x) vs 'Semarias' (1x) — same person/place spelled two ways?
+- NAME? 'Amasa' (2x) vs 'Amasai' (4x) — same person/place spelled two ways?
+- NAME? 'Amasa' (2x) vs 'Amasi' (1x) — same person/place spelled two ways?
+- NAME? 'Amasa' (2x) vs 'Amasias' (3x) — same person/place spelled two ways?
+- NAME? 'Amasai' (4x) vs 'Amasi' (1x) — same person/place spelled two ways?
+- NAME? 'Amasi' (1x) vs 'Amasias' (3x) — same person/place spelled two ways?
+- NAME? 'Amihud' (1x) vs 'Ammiud' (1x) — same person/place spelled two ways?
+- NAME? 'Amnon' (2x) vs 'Amon' (1x) — same person/place spelled two ways?
+- NAME? 'Amram' (6x) vs 'Aram' (6x) — same person/place spelled two ways?
+- NAME? 'Ana' (3x) vs 'Anak' (2x) — same person/place spelled two ways?
+- NAME? 'Anamim' (1x) vs 'Anim' (3x) — same person/place spelled two ways?
+- NAME? 'Anani' (1x) vs 'Arnan' (1x) — same person/place spelled two ways?
+- NAME? 'Anathoth' (1x) vs 'Anatot' (1x) — same person/place spelled two ways?
+- NAME? 'Anathotita' (3x) vs 'Anthotias' (1x) — same person/place spelled two ways?
+- NAME? 'Aniam' (1x) vs 'Anim' (3x) — same person/place spelled two ways?
+- NAME? 'Ara' (2x) vs 'Arad' (1x) — same person/place spelled two ways?
+- NAME? 'Ara' (2x) vs 'Aram' (6x) — same person/place spelled two ways?
+- NAME? 'Ara' (2x) vs 'Aran' (1x) — same person/place spelled two ways?
+- NAME? 'Ara' (2x) vs 'Araw' (2x) — same person/place spelled two ways?
+- NAME? 'Araceo' (1x) vs 'Arameo' (13x) — same person/place spelled two ways?
+- NAME? 'Aram' (6x) vs 'Arameo' (13x) — same person/place spelled two ways?
+- NAME? 'Arameo' (13x) vs 'Arameong' (1x) — same person/place spelled two ways?
+- NAME? 'Aran' (1x) vs 'Arnan' (1x) — same person/place spelled two ways?
+- NAME? 'Arnan' (1x) vs 'Ornan' (10x) — same person/place spelled two ways?
+- NAME? 'Asa' (2x) vs 'Asaf' (16x) — same person/place spelled two ways?
+- NAME? 'Asa' (2x) vs 'Asan' (2x) — same person/place spelled two ways?
+- NAME? 'Asaias' (5x) vs 'Isaias' (1x) — same person/place spelled two ways?
+- NAME? 'Asareel' (1x) vs 'Asarela' (1x) — same person/place spelled two ways?
+- NAME? 'Asareel' (1x) vs 'Azareel' (1x) — same person/place spelled two ways?
+- NAME? 'Asarela' (1x) vs 'Jesarela' (1x) — same person/place spelled two ways?
+- NAME? 'Asbel' (1x) vs 'Asiel' (1x) — same person/place spelled two ways?
+- NAME? 'Asiel' (1x) vs 'Asriel' (1x) — same person/place spelled two ways?
+- NAME? 'Asiel' (1x) vs 'Aziel' (1x) — same person/place spelled two ways?
+- NAME? 'Asir' (3x) vs 'Asiria' (3x) — same person/place spelled two ways?
+- NAME? 'Asriel' (1x) vs 'Azriel' (2x) — same person/place spelled two ways?
+- NAME? 'Atai' (3x) vs 'Atalia' (1x) — same person/place spelled two ways?
+- NAME? 'Azareel' (1x) vs 'Azarel' (2x) — same person/place spelled two ways?
+- NAME? 'Azarel' (2x) vs 'Azel' (6x) — same person/place spelled two ways?
+- NAME? 'Azarel' (2x) vs 'Azriel' (2x) — same person/place spelled two ways?
+- NAME? 'Azarias' (12x) vs 'Azazias' (2x) — same person/place spelled two ways?
+- NAME? 'Azel' (6x) vs 'Aziel' (1x) — same person/place spelled two ways?
+- NAME? 'Azel' (6x) vs 'Azriel' (2x) — same person/place spelled two ways?
+- NAME? 'Aziel' (1x) vs 'Azriel' (2x) — same person/place spelled two ways?
+- NAME? 'Aziel' (1x) vs 'Uziel' (9x) — same person/place spelled two ways?
+- NAME? 'Baal' (11x) vs 'Baala' (1x) — same person/place spelled two ways?
+- NAME? 'Baala' (1x) vs 'Baana' (1x) — same person/place spelled two ways?
+- NAME? 'Baala' (1x) vs 'Maala' (1x) — same person/place spelled two ways?
+- NAME? 'Baana' (1x) vs 'Basan' (6x) — same person/place spelled two ways?
+- NAME? 'Baaseias' (1x) vs 'Maaseias' (2x) — same person/place spelled two ways?
+- NAME? 'Barias' (1x) vs 'Berias' (7x) — same person/place spelled two ways?
+- NAME? 'Bealias' (1x) vs 'Benaias' (15x) — same person/place spelled two ways?
+- NAME? 'Bealias' (1x) vs 'Beraias' (1x) — same person/place spelled two ways?
+- NAME? 'Bealias' (1x) vs 'Gedalias' (2x) — same person/place spelled two ways?
+- NAME? 'Bedad' (1x) vs 'Bedan' (1x) — same person/place spelled two ways?
+- NAME? 'Bedan' (1x) vs 'Dedan' (2x) — same person/place spelled two ways?
+- NAME? 'Bedan' (1x) vs 'Medan' (1x) — same person/place spelled two ways?
+- NAME? 'Beer' (1x) vs 'Beera' (3x) — same person/place spelled two ways?
+- NAME? 'Beer' (1x) vs 'Bequer' (3x) — same person/place spelled two ways?
+- NAME? 'Beer' (1x) vs 'Beser' (1x) — same person/place spelled two ways?
+- NAME? 'Beer' (1x) vs 'Bezer' (1x) — same person/place spelled two ways?
+- NAME? 'Beera' (3x) vs 'Beser' (1x) — same person/place spelled two ways?
+- NAME? 'Beera' (3x) vs 'Bezer' (1x) — same person/place spelled two ways?
+- NAME? 'Beera' (3x) vs 'Seera' (1x) — same person/place spelled two ways?
+- NAME? 'Ben' (3x) vs 'Beno' (2x) — same person/place spelled two ways?
+- NAME? 'Benaias' (15x) vs 'Beraias' (1x) — same person/place spelled two ways?
+- NAME? 'Benjamin' (15x) vs 'Benjamita' (1x) — same person/place spelled two ways?
+- NAME? 'Beraias' (1x) vs 'Berias' (7x) — same person/place spelled two ways?
+- NAME? 'Beraias' (1x) vs 'Seraias' (5x) — same person/place spelled two ways?
+- NAME? 'Beraias' (1x) vs 'Zeraias' (3x) — same person/place spelled two ways?
+- NAME? 'Bered' (1x) vs 'Mered' (3x) — same person/place spelled two ways?
+- NAME? 'Beri' (1x) vs 'Berias' (7x) — same person/place spelled two ways?
+- NAME? 'Berias' (7x) vs 'Betias' (1x) — same person/place spelled two ways?
+- NAME? 'Berias' (7x) vs 'Jerias' (4x) — same person/place spelled two ways?
+- NAME? 'Berias' (7x) vs 'Merias' (3x) — same person/place spelled two ways?
+- NAME? 'Beser' (1x) vs 'Bezer' (1x) — same person/place spelled two ways?
+- NAME? 'Beser' (1x) vs 'Jeser' (1x) — same person/place spelled two ways?
+- NAME? 'Betel' (1x) vs 'Betuel' (1x) — same person/place spelled two ways?
+- NAME? 'Bezer' (1x) vs 'Gezer' (2x) — same person/place spelled two ways?
+- NAME? 'Bezer' (1x) vs 'Jezer' (1x) — same person/place spelled two ways?
+- NAME? 'Bigyan' (2x) vs 'Binigyan' (4x) — same person/place spelled two ways?
+- NAME? 'Bilam' (1x) vs 'Bilga' (1x) — same person/place spelled two ways?
+- NAME? 'Bilam' (1x) vs 'Bilha' (2x) — same person/place spelled two ways?
+- NAME? 'Bilga' (1x) vs 'Bilha' (2x) — same person/place spelled two ways?
+- NAME? 'Bilha' (2x) vs 'Bilhan' (3x) — same person/place spelled two ways?
+- NAME? 'Binilang' (1x) vs 'Isinilang' (1x) — same person/place spelled two ways?
+- NAME? 'Cainan' (1x) vs 'Canaan' (3x) — same person/place spelled two ways?
+- NAME? 'Coat' (11x) vs 'Coath' (1x) — same person/place spelled two ways?
+- NAME? 'Coathita' (1x) vs 'Coatita' (2x) — same person/place spelled two ways?
+- NAME? 'Coatita' (2x) vs 'Zoratita' (2x) — same person/place spelled two ways?
+- NAME? 'Cus' (3x) vs 'Cusi' (1x) — same person/place spelled two ways?
+- NAME? 'Daniel' (1x) vs 'Haniel' (1x) — same person/place spelled two ways?
+- NAME? 'Dedan' (2x) vs 'Medan' (1x) — same person/place spelled two ways?
+- NAME? 'Delaias' (2x) vs 'Pelaias' (1x) — same person/place spelled two ways?
+- NAME? 'Delaias' (2x) vs 'Pelatias' (2x) — same person/place spelled two ways?
+- NAME? 'Dinaba' (1x) vs 'Dinala' (1x) — same person/place spelled two ways?
+- NAME? 'Disan' (2x) vs 'Dison' (3x) — same person/place spelled two ways?
+- NAME? 'Ebal' (2x) vs 'Esbaal' (2x) — same person/place spelled two ways?
+- NAME? 'Egla' (1x) vs 'Ela' (4x) — same person/place spelled two ways?
+- NAME? 'Ela' (4x) vs 'Elam' (3x) — same person/place spelled two ways?
+- NAME? 'Elada' (1x) vs 'Elasa' (4x) — same person/place spelled two ways?
+- NAME? 'Elada' (1x) vs 'Eldaa' (1x) — same person/place spelled two ways?
+- NAME? 'Elada' (1x) vs 'Elead' (1x) — same person/place spelled two ways?
+- NAME? 'Elada' (1x) vs 'Eliada' (1x) — same person/place spelled two ways?
+- NAME? 'Elam' (3x) vs 'Elnaam' (1x) — same person/place spelled two ways?
+- NAME? 'Elasa' (4x) vs 'Eldaa' (1x) — same person/place spelled two ways?
+- NAME? 'Elasa' (4x) vs 'Elias' (1x) — same person/place spelled two ways?
+- NAME? 'Elasa' (4x) vs 'Elisa' (1x) — same person/place spelled two ways?
+- NAME? 'Eliab' (6x) vs 'Eliaba' (1x) — same person/place spelled two ways?
+- NAME? 'Eliab' (6x) vs 'Elias' (1x) — same person/place spelled two ways?
+- NAME? 'Eliab' (6x) vs 'Eliasib' (2x) — same person/place spelled two ways?
+- NAME? 'Eliab' (6x) vs 'Elisa' (1x) — same person/place spelled two ways?
+- NAME? 'Eliaba' (1x) vs 'Eliada' (1x) — same person/place spelled two ways?
+- NAME? 'Eliaba' (1x) vs 'Eliata' (2x) — same person/place spelled two ways?
+- NAME? 'Eliada' (1x) vs 'Eliata' (2x) — same person/place spelled two ways?
+- NAME? 'Elias' (1x) vs 'Eliasib' (2x) — same person/place spelled two ways?
+- NAME? 'Elias' (1x) vs 'Elisa' (1x) — same person/place spelled two ways?
+- NAME? 'Elienai' (1x) vs 'Elioenai' (5x) — same person/place spelled two ways?
+- NAME? 'Elifal' (1x) vs 'Elifaz' (2x) — same person/place spelled two ways?
+- NAME? 'Elifelehu' (2x) vs 'Elifelet' (4x) — same person/place spelled two ways?
+- NAME? 'Elihu' (1x) vs 'Eliu' (2x) — same person/place spelled two ways?
+- NAME? 'Elisa' (1x) vs 'Elisama' (5x) — same person/place spelled two ways?
+- NAME? 'Elisa' (1x) vs 'Elisua' (1x) — same person/place spelled two ways?
+- NAME? 'Elisafan' (1x) vs 'Elisama' (5x) — same person/place spelled two ways?
+- NAME? 'Elisua' (1x) vs 'Eliu' (2x) — same person/place spelled two ways?
+- NAME? 'Etan' (6x) vs 'Etnan' (1x) — same person/place spelled two ways?
+- NAME? 'Gagawin' (2x) vs 'Gawin' (1x) — same person/place spelled two ways?
+- NAME? 'Gamul' (1x) vs 'Hamul' (1x) — same person/place spelled two ways?
+- NAME? 'Gazer' (2x) vs 'Gazez' (2x) — same person/place spelled two ways?
+- NAME? 'Gazer' (2x) vs 'Gezer' (2x) — same person/place spelled two ways?
+- NAME? 'Gazer' (2x) vs 'Jazer' (2x) — same person/place spelled two ways?
+- NAME? 'Gedalias' (2x) vs 'Jedaias' (3x) — same person/place spelled two ways?
+- NAME? 'Gedalias' (2x) vs 'Pedaias' (3x) — same person/place spelled two ways?
+- NAME? 'Gedera' (1x) vs 'Gederita' (1x) — same person/place spelled two ways?
+- NAME? 'Gedera' (1x) vs 'Gera' (4x) — same person/place spelled two ways?
+- NAME? 'Gederatita' (1x) vs 'Gederita' (1x) — same person/place spelled two ways?
+- NAME? 'Gersom' (10x) vs 'Gerson' (2x) — same person/place spelled two ways?
+- NAME? 'Gesan' (1x) vs 'Sesan' (5x) — same person/place spelled two ways?
+- NAME? 'Geteo' (2x) vs 'Geter' (1x) — same person/place spelled two ways?
+- NAME? 'Geteo' (2x) vs 'Heteo' (1x) — same person/place spelled two ways?
+- NAME? 'Geter' (1x) vs 'Gezer' (2x) — same person/place spelled two ways?
+- NAME? 'Geter' (1x) vs 'Jeter' (5x) — same person/place spelled two ways?
+- NAME? 'Gezer' (2x) vs 'Jezer' (1x) — same person/place spelled two ways?
+- NAME? 'Golan' (1x) vs 'Gozan' (1x) — same person/place spelled two ways?
+- NAME? 'Gomer' (2x) vs 'Somer' (1x) — same person/place spelled two ways?
+- NAME? 'Habor' (1x) vs 'Tabor' (1x) — same person/place spelled two ways?
+- NAME? 'Hacmoni' (2x) vs 'Hamon' (1x) — same person/place spelled two ways?
+- NAME? 'Hagit' (1x) vs 'Hagri' (1x) — same person/place spelled two ways?
+- NAME? 'Hagit' (1x) vs 'Hagrita' (1x) — same person/place spelled two ways?
+- NAME? 'Hagri' (1x) vs 'Hagrita' (1x) — same person/place spelled two ways?
+- NAME? 'Hagri' (1x) vs 'Hari' (2x) — same person/place spelled two ways?
+- NAME? 'Hagri' (1x) vs 'Harim' (1x) — same person/place spelled two ways?
+- NAME? 'Hagrita' (1x) vs 'Hararita' (3x) — same person/place spelled two ways?
+- NAME? 'Hagrita' (1x) vs 'Harufita' (1x) — same person/place spelled two ways?
+- NAME? 'Hai' (1x) vs 'Hari' (2x) — same person/place spelled two ways?
+- NAME? 'Hala' (1x) vs 'Havila' (2x) — same person/place spelled two ways?
+- NAME? 'Hamat' (3x) vs 'Hamateo' (1x) — same person/place spelled two ways?
+- NAME? 'Hamat' (3x) vs 'Hatat' (1x) — same person/place spelled two ways?
+- NAME? 'Hamran' (1x) vs 'Hara' (1x) — same person/place spelled two ways?
+- NAME? 'Hamran' (1x) vs 'Haran' (3x) — same person/place spelled two ways?
+- NAME? 'Hamuel' (1x) vs 'Hamul' (1x) — same person/place spelled two ways?
+- NAME? 'Hamuel' (1x) vs 'Samuel' (7x) — same person/place spelled two ways?
+- NAME? 'Hanan' (4x) vs 'Hanani' (2x) — same person/place spelled two ways?
+- NAME? 'Hanan' (4x) vs 'Hanapin' (1x) — same person/place spelled two ways?
+- NAME? 'Hanan' (4x) vs 'Hanun' (5x) — same person/place spelled two ways?
+- NAME? 'Hanan' (4x) vs 'Haran' (3x) — same person/place spelled two ways?
+- NAME? 'Hanani' (2x) vs 'Hananias' (5x) — same person/place spelled two ways?
+- NAME? 'Haniel' (1x) vs 'Haziel' (1x) — same person/place spelled two ways?
+- NAME? 'Hara' (1x) vs 'Haran' (3x) — same person/place spelled two ways?
+- NAME? 'Haref' (1x) vs 'Haroe' (1x) — same person/place spelled two ways?
+- NAME? 'Hari' (2x) vs 'Harim' (1x) — same person/place spelled two ways?
+- NAME? 'Hari' (2x) vs 'Haring' (16x) — same person/place spelled two ways?
+- NAME? 'Harim' (1x) vs 'Harum' (1x) — same person/place spelled two ways?
+- NAME? 'Hasabias' (6x) vs 'Hasadias' (1x) — same person/place spelled two ways?
+- NAME? 'Hasar' (1x) vs 'Hazar' (1x) — same person/place spelled two ways?
+- NAME? 'Hasub' (1x) vs 'Hasuba' (1x) — same person/place spelled two ways?
+- NAME? 'Hasub' (1x) vs 'Jasub' (1x) — same person/place spelled two ways?
+- NAME? 'Hasuba' (1x) vs 'Huba' (1x) — same person/place spelled two ways?
+- NAME? 'Havila' (2x) vs 'Hila' (1x) — same person/place spelled two ways?
+- NAME? 'Haziel' (1x) vs 'Jaziel' (1x) — same person/place spelled two ways?
+- NAME? 'Heber' (8x) vs 'Heberi' (1x) — same person/place spelled two ways?
+- NAME? 'Heber' (8x) vs 'Hefer' (1x) — same person/place spelled two ways?
+- NAME? 'Heber' (8x) vs 'Hever' (2x) — same person/place spelled two ways?
+- NAME? 'Heber' (8x) vs 'Seber' (1x) — same person/place spelled two ways?
+- NAME? 'Hebron' (18x) vs 'Hermon' (1x) — same person/place spelled two ways?
+- NAME? 'Hebron' (18x) vs 'Hesbon' (1x) — same person/place spelled two ways?
+- NAME? 'Hebron' (18x) vs 'Hesron' (9x) — same person/place spelled two ways?
+- NAME? 'Hefer' (1x) vs 'Hever' (2x) — same person/place spelled two ways?
+- NAME? 'Hela' (2x) vs 'Heldai' (1x) — same person/place spelled two ways?
+- NAME? 'Heled' (1x) vs 'Helem' (1x) — same person/place spelled two ways?
+- NAME? 'Heled' (1x) vs 'Heles' (2x) — same person/place spelled two ways?
+- NAME? 'Heled' (1x) vs 'Helez' (2x) — same person/place spelled two ways?
+- NAME? 'Heled' (1x) vs 'Seled' (2x) — same person/place spelled two ways?
+- NAME? 'Helem' (1x) vs 'Heles' (2x) — same person/place spelled two ways?
+- NAME? 'Helem' (1x) vs 'Helez' (2x) — same person/place spelled two ways?
+- NAME? 'Heles' (2x) vs 'Helez' (2x) — same person/place spelled two ways?
+- NAME? 'Heles' (2x) vs 'Heres' (1x) — same person/place spelled two ways?
+- NAME? 'Heles' (2x) vs 'Seles' (1x) — same person/place spelled two ways?
+- NAME? 'Heman' (12x) vs 'Homan' (1x) — same person/place spelled two ways?
+- NAME? 'Heman' (12x) vs 'Teman' (2x) — same person/place spelled two ways?
+- NAME? 'Heres' (1x) vs 'Peres' (2x) — same person/place spelled two ways?
+- NAME? 'Heres' (1x) vs 'Seres' (1x) — same person/place spelled two ways?
+- NAME? 'Hermon' (1x) vs 'Hesron' (9x) — same person/place spelled two ways?
+- NAME? 'Hesbon' (1x) vs 'Hesron' (9x) — same person/place spelled two ways?
+- NAME? 'Hesro' (1x) vs 'Hesron' (9x) — same person/place spelled two ways?
+- NAME? 'Heteo' (1x) vs 'Heveo' (1x) — same person/place spelled two ways?
+- NAME? 'Heveo' (1x) vs 'Hever' (2x) — same person/place spelled two ways?
+- NAME? 'Hilcias' (1x) vs 'Hilkias' (4x) — same person/place spelled two ways?
+- NAME? 'Hiram' (1x) vs 'Huram' (1x) — same person/place spelled two ways?
+- NAME? 'Hodavias' (3x) vs 'Hodias' (1x) — same person/place spelled two ways?
+- NAME? 'Homan' (1x) vs 'Horma' (1x) — same person/place spelled two ways?
+- NAME? 'Hosa' (4x) vs 'Hosama' (1x) — same person/place spelled two ways?
+- NAME? 'Humayo' (1x) vs 'Tumayo' (1x) — same person/place spelled two ways?
+- NAME? 'Hupim' (2x) vs 'Husim' (3x) — same person/place spelled two ways?
+- NAME? 'Hupim' (2x) vs 'Supim' (3x) — same person/place spelled two ways?
+- NAME? 'Hur' (5x) vs 'Huri' (1x) — same person/place spelled two ways?
+- NAME? 'Hurai' (1x) vs 'Huram' (1x) — same person/place spelled two ways?
+- NAME? 'Hurai' (1x) vs 'Huri' (1x) — same person/place spelled two ways?
+- NAME? 'Hurai' (1x) vs 'Husai' (1x) — same person/place spelled two ways?
+- NAME? 'Huram' (1x) vs 'Husam' (2x) — same person/place spelled two ways?
+- NAME? 'Husa' (1x) vs 'Husai' (1x) — same person/place spelled two ways?
+- NAME? 'Husa' (1x) vs 'Husam' (2x) — same person/place spelled two ways?
+- NAME? 'Husai' (1x) vs 'Husam' (2x) — same person/place spelled two ways?
+- NAME? 'Husai' (1x) vs 'Husim' (3x) — same person/place spelled two ways?
+- NAME? 'Husam' (2x) vs 'Husim' (3x) — same person/place spelled two ways?
+- NAME? 'Ibhar' (2x) vs 'Izhar' (5x) — same person/place spelled two ways?
+- NAME? 'Ibibigay' (1x) vs 'Ibigay' (1x) — same person/place spelled two ways?
+- NAME? 'Ibibigay' (1x) vs 'Ibinibigay' (2x) — same person/place spelled two ways?
+- NAME? 'Ibibigay' (1x) vs 'Ibinigay' (5x) — same person/place spelled two ways?
+- NAME? 'Ibigay' (1x) vs 'Ibinigay' (5x) — same person/place spelled two ways?
+- NAME? 'Ibinibigay' (2x) vs 'Ibinigay' (5x) — same person/place spelled two ways?
+- NAME? 'Ilalagay' (1x) vs 'Italaga' (1x) — same person/place spelled two ways?
+- NAME? 'Imra' (1x) vs 'Ira' (3x) — same person/place spelled two ways?
+- NAME? 'Imri' (1x) vs 'Iri' (2x) — same person/place spelled two ways?
+- NAME? 'Ipinatawag' (1x) vs 'Ipinaunawa' (1x) — same person/place spelled two ways?
+- NAME? 'Ira' (3x) vs 'Iram' (1x) — same person/place spelled two ways?
+- NAME? 'Iram' (1x) vs 'Itream' (1x) — same person/place spelled two ways?
+- NAME? 'Iri' (2x) vs 'Izri' (1x) — same person/place spelled two ways?
+- NAME? 'Isaac' (5x) vs 'Isbac' (2x) — same person/place spelled two ways?
+- NAME? 'Isaias' (1x) vs 'Isias' (5x) — same person/place spelled two ways?
+- NAME? 'Isaias' (1x) vs 'Ismaias' (2x) — same person/place spelled two ways?
+- NAME? 'Isang' (1x) vs 'Ispan' (1x) — same person/place spelled two ways?
+- NAME? 'Isi' (5x) vs 'Isvi' (1x) — same person/place spelled two ways?
+- NAME? 'Isias' (5x) vs 'Ismaias' (2x) — same person/place spelled two ways?
+- NAME? 'Isias' (5x) vs 'Izias' (1x) — same person/place spelled two ways?
+- NAME? 'Isma' (1x) vs 'Ismael' (5x) — same person/place spelled two ways?
+- NAME? 'Ismael' (5x) vs 'Israel' (108x) — same person/place spelled two ways?
+- NAME? 'Ismaelita' (2x) vs 'Israelita' (6x) — same person/place spelled two ways?
+- NAME? 'Ispa' (1x) vs 'Ispan' (1x) — same person/place spelled two ways?
+- NAME? 'Itamar' (8x) vs 'Itma' (1x) — same person/place spelled two ways?
+- NAME? 'Izias' (1x) vs 'Izlias' (1x) — same person/place spelled two ways?
+- NAME? 'Izias' (1x) vs 'Uzias' (3x) — same person/place spelled two ways?
+- NAME? 'Jaacoba' (1x) vs 'Jacob' (2x) — same person/place spelled two ways?
+- NAME? 'Jaasiel' (2x) vs 'Jaaziel' (1x) — same person/place spelled two ways?
+- NAME? 'Jaasiel' (2x) vs 'Jahaziel' (4x) — same person/place spelled two ways?
+- NAME? 'Jaazias' (2x) vs 'Maazias' (1x) — same person/place spelled two ways?
+- NAME? 'Jaaziel' (1x) vs 'Jahaziel' (4x) — same person/place spelled two ways?
+- NAME? 'Jaaziel' (1x) vs 'Jaziel' (1x) — same person/place spelled two ways?
+- NAME? 'Jabes' (6x) vs 'Jabez' (1x) — same person/place spelled two ways?
+- NAME? 'Jacan' (1x) vs 'Javan' (2x) — same person/place spelled two ways?
+- NAME? 'Jacim' (1x) vs 'Joacim' (3x) — same person/place spelled two ways?
+- NAME? 'Jada' (2x) vs 'Jahdai' (1x) — same person/place spelled two ways?
+- NAME? 'Jada' (2x) vs 'Joada' (2x) — same person/place spelled two ways?
+- NAME? 'Jada' (2x) vs 'Joiada' (6x) — same person/place spelled two ways?
+- NAME? 'Jahat' (7x) vs 'Jahaz' (1x) — same person/place spelled two ways?
+- NAME? 'Jahat' (7x) vs 'Jarha' (2x) — same person/place spelled two ways?
+- NAME? 'Jahat' (7x) vs 'Lahat' (15x) — same person/place spelled two ways?
+- NAME? 'Jahat' (7x) vs 'Mahat' (1x) — same person/place spelled two ways?
+- NAME? 'Jahat' (7x) vs 'Nahat' (2x) — same person/place spelled two ways?
+- NAME? 'Jahat' (7x) vs 'Tahat' (4x) — same person/place spelled two ways?
+- NAME? 'Jahaz' (1x) vs 'Jarha' (2x) — same person/place spelled two ways?
+- NAME? 'Jahaziel' (4x) vs 'Jahdiel' (1x) — same person/place spelled two ways?
+- NAME? 'Jahaziel' (4x) vs 'Jaziel' (1x) — same person/place spelled two ways?
+- NAME? 'Jair' (3x) vs 'Jattir' (1x) — same person/place spelled two ways?
+- NAME? 'Jamai' (1x) vs 'Jamin' (2x) — same person/place spelled two ways?
+- NAME? 'Jamai' (1x) vs 'Janai' (1x) — same person/place spelled two ways?
+- NAME? 'Japhet' (2x) vs 'Japhlet' (3x) — same person/place spelled two ways?
+- NAME? 'Jarha' (2x) vs 'Jaroa' (1x) — same person/place spelled two ways?
+- NAME? 'Jarib' (1x) vs 'Joiarib' (2x) — same person/place spelled two ways?
+- NAME? 'Jasobam' (2x) vs 'Jasobeam' (1x) — same person/place spelled two ways?
+- NAME? 'Jasub' (1x) vs 'Jasubi' (1x) — same person/place spelled two ways?
+- NAME? 'Jazer' (2x) vs 'Jazera' (1x) — same person/place spelled two ways?
+- NAME? 'Jazer' (2x) vs 'Jezer' (1x) — same person/place spelled two ways?
+- NAME? 'Jazera' (1x) vs 'Jera' (1x) — same person/place spelled two ways?
+- NAME? 'Jaziel' (1x) vs 'Jeziel' (1x) — same person/place spelled two ways?
+- NAME? 'Jebus' (2x) vs 'Jebuseo' (6x) — same person/place spelled two ways?
+- NAME? 'Jebus' (2x) vs 'Jeus' (6x) — same person/place spelled two ways?
+- NAME? 'Jecamam' (2x) vs 'Jecamias' (3x) — same person/place spelled two ways?
+- NAME? 'Jecamias' (3x) vs 'Jedaias' (3x) — same person/place spelled two ways?
+- NAME? 'Jecamias' (3x) vs 'Jesaias' (3x) — same person/place spelled two ways?
+- NAME? 'Jedaias' (3x) vs 'Jehdeias' (1x) — same person/place spelled two ways?
+- NAME? 'Jedaias' (3x) vs 'Jehedias' (1x) — same person/place spelled two ways?
+- NAME? 'Jedaias' (3x) vs 'Jesaias' (3x) — same person/place spelled two ways?
+- NAME? 'Jedaias' (3x) vs 'Nedabias' (1x) — same person/place spelled two ways?
+- NAME? 'Jedaias' (3x) vs 'Pedaias' (3x) — same person/place spelled two ways?
+- NAME? 'Jediael' (6x) vs 'Jeiel' (7x) — same person/place spelled two ways?
+- NAME? 'Jehdeias' (1x) vs 'Jehedias' (1x) — same person/place spelled two ways?
+- NAME? 'Jehdeias' (1x) vs 'Jehias' (1x) — same person/place spelled two ways?
+- NAME? 'Jehedias' (1x) vs 'Jehias' (1x) — same person/place spelled two ways?
+- NAME? 'Jehias' (1x) vs 'Jerias' (4x) — same person/place spelled two ways?
+- NAME? 'Jehiel' (6x) vs 'Jehieli' (2x) — same person/place spelled two ways?
+- NAME? 'Jehiel' (6x) vs 'Jeiel' (7x) — same person/place spelled two ways?
+- NAME? 'Jehiel' (6x) vs 'Jeriel' (1x) — same person/place spelled two ways?
+- NAME? 'Jehiel' (6x) vs 'Jeziel' (1x) — same person/place spelled two ways?
+- NAME? 'Jehieli' (2x) vs 'Jeiel' (7x) — same person/place spelled two ways?
+- NAME? 'Jeiel' (7x) vs 'Jeriel' (1x) — same person/place spelled two ways?
+- NAME? 'Jeiel' (7x) vs 'Jeuel' (1x) — same person/place spelled two ways?
+- NAME? 'Jeiel' (7x) vs 'Jeziel' (1x) — same person/place spelled two ways?
+- NAME? 'Jera' (1x) vs 'Jerias' (4x) — same person/place spelled two ways?
+- NAME? 'Jera' (1x) vs 'Jetran' (1x) — same person/place spelled two ways?
+- NAME? 'Jerameel' (7x) vs 'Jezreel' (2x) — same person/place spelled two ways?
+- NAME? 'Jeremias' (4x) vs 'Jerias' (4x) — same person/place spelled two ways?
+- NAME? 'Jeremoth' (2x) vs 'Jerimot' (2x) — same person/place spelled two ways?
+- NAME? 'Jeremoth' (2x) vs 'Jerimoth' (5x) — same person/place spelled two ways?
+- NAME? 'Jeremoth' (2x) vs 'Jerioth' (1x) — same person/place spelled two ways?
+- NAME? 'Jerias' (4x) vs 'Merias' (3x) — same person/place spelled two ways?
+- NAME? 'Jeriel' (1x) vs 'Jeziel' (1x) — same person/place spelled two ways?
+- NAME? 'Jerimot' (2x) vs 'Jerimoth' (5x) — same person/place spelled two ways?
+- NAME? 'Jerimot' (2x) vs 'Jerioth' (1x) — same person/place spelled two ways?
+- NAME? 'Jerimoth' (5x) vs 'Jerioth' (1x) — same person/place spelled two ways?
+- NAME? 'Jeroboam' (1x) vs 'Jeroham' (7x) — same person/place spelled two ways?
+- NAME? 'Jesaias' (3x) vs 'Jesohaia' (1x) — same person/place spelled two ways?
+- NAME? 'Jeser' (1x) vs 'Jesse' (5x) — same person/place spelled two ways?
+- NAME? 'Jeser' (1x) vs 'Jeter' (5x) — same person/place spelled two ways?
+- NAME? 'Jeser' (1x) vs 'Jezer' (1x) — same person/place spelled two ways?
+- NAME? 'Jeter' (5x) vs 'Jetur' (2x) — same person/place spelled two ways?
+- NAME? 'Jeter' (5x) vs 'Jezer' (1x) — same person/place spelled two ways?
+- NAME? 'Jeuel' (1x) vs 'Reuel' (3x) — same person/place spelled two ways?
+- NAME? 'Jezer' (1x) vs 'Joezer' (1x) — same person/place spelled two ways?
+- NAME? 'Jibsam' (1x) vs 'Mibsam' (3x) — same person/place spelled two ways?
+- NAME? 'Joa' (1x) vs 'Joab' (26x) — same person/place spelled two ways?
+- NAME? 'Joa' (1x) vs 'Joah' (2x) — same person/place spelled two ways?
+- NAME? 'Joa' (1x) vs 'Joas' (5x) — same person/place spelled two ways?
+- NAME? 'Joa' (1x) vs 'Joha' (1x) — same person/place spelled two ways?
+- NAME? 'Joa' (1x) vs 'Josa' (1x) — same person/place spelled two ways?
+- NAME? 'Joab' (26x) vs 'Jobab' (5x) — same person/place spelled two ways?
+- NAME? 'Joada' (2x) vs 'Joiada' (6x) — same person/place spelled two ways?
+- NAME? 'Joada' (2x) vs 'Josadac' (2x) — same person/place spelled two ways?
+- NAME? 'Joas' (5x) vs 'Josias' (2x) — same person/place spelled two ways?
+- NAME? 'Jobab' (5x) vs 'Sobab' (3x) — same person/place spelled two ways?
+- NAME? 'Jocsan' (2x) vs 'Joctan' (3x) — same person/place spelled two ways?
+- NAME? 'Jocsan' (2x) vs 'Josa' (1x) — same person/place spelled two ways?
+- NAME? 'Joel' (15x) vs 'Joela' (1x) — same person/place spelled two ways?
+- NAME? 'Joha' (1x) vs 'Jotham' (3x) — same person/place spelled two ways?
+- NAME? 'Jorai' (1x) vs 'Joram' (2x) — same person/place spelled two ways?
+- NAME? 'Joram' (2x) vs 'Jorcoam' (1x) — same person/place spelled two ways?
+- NAME? 'Josa' (1x) vs 'Josias' (2x) — same person/place spelled two ways?
+- NAME? 'Josabad' (3x) vs 'Jozabad' (1x) — same person/place spelled two ways?
+- NAME? 'Josafat' (1x) vs 'Josaphat' (3x) — same person/place spelled two ways?
+- NAME? 'Jose' (6x) vs 'Josue' (1x) — same person/place spelled two ways?
+- NAME? 'Josias' (2x) vs 'Josibias' (1x) — same person/place spelled two ways?
+- NAME? 'Kaban' (31x) vs 'Kabanal' (1x) — same person/place spelled two ways?
+- NAME? 'Kanya' (5x) vs 'Kanyang' (32x) — same person/place spelled two ways?
+- NAME? 'Kanya' (5x) vs 'Kaya' (36x) — same person/place spelled two ways?
+- NAME? 'Kasama' (8x) vs 'Masama' (1x) — same person/place spelled two ways?
+- NAME? 'Kay' (7x) vs 'Kaya' (36x) — same person/place spelled two ways?
+- NAME? 'Kay' (7x) vs 'Kayo' (1x) — same person/place spelled two ways?
+- NAME? 'Kidon' (1x) vs 'Sidon' (1x) — same person/place spelled two ways?
+- NAME? 'Kina' (1x) vs 'Kinuha' (4x) — same person/place spelled two ways?
+- NAME? 'Kung' (5x) vs 'Kusang' (1x) — same person/place spelled two ways?
+- NAME? 'Laada' (1x) vs 'Ladan' (7x) — same person/place spelled two ways?
+- NAME? 'Laada' (1x) vs 'Lahad' (1x) — same person/place spelled two ways?
+- NAME? 'Lahad' (1x) vs 'Lahat' (15x) — same person/place spelled two ways?
+- NAME? 'Lahat' (15x) vs 'Mahat' (1x) — same person/place spelled two ways?
+- NAME? 'Lahat' (15x) vs 'Nahat' (2x) — same person/place spelled two ways?
+- NAME? 'Lahat' (15x) vs 'Tahat' (4x) — same person/place spelled two ways?
+- NAME? 'Levi' (15x) vs 'Levita' (30x) — same person/place spelled two ways?
+- NAME? 'Levita' (30x) vs 'Levitang' (3x) — same person/place spelled two ways?
+- NAME? 'Libis' (2x) vs 'Libni' (3x) — same person/place spelled two ways?
+- NAME? 'Libna' (1x) vs 'Libni' (3x) — same person/place spelled two ways?
+- NAME? 'Lubha' (1x) vs 'Lubhang' (1x) — same person/place spelled two ways?
+- NAME? 'Maaca' (10x) vs 'Maala' (1x) — same person/place spelled two ways?
+- NAME? 'Maala' (1x) vs 'Magalak' (1x) — same person/place spelled two ways?
+- NAME? 'Maala' (1x) vs 'Mahal' (1x) — same person/place spelled two ways?
+- NAME? 'Maala' (1x) vs 'Masal' (1x) — same person/place spelled two ways?
+- NAME? 'Maaseias' (2x) vs 'Maazias' (1x) — same person/place spelled two ways?
+- NAME? 'Maaseias' (2x) vs 'Manases' (20x) — same person/place spelled two ways?
+- NAME? 'Maazias' (1x) vs 'Matanias' (3x) — same person/place spelled two ways?
+- NAME? 'Macbanai' (1x) vs 'Macbena' (1x) — same person/place spelled two ways?
+- NAME? 'Magalak' (1x) vs 'Nagalak' (1x) — same person/place spelled two ways?
+- NAME? 'Mahal' (1x) vs 'Mahat' (1x) — same person/place spelled two ways?
+- NAME? 'Mahal' (1x) vs 'Mahli' (9x) — same person/place spelled two ways?
+- NAME? 'Mahal' (1x) vs 'Masal' (1x) — same person/place spelled two ways?
+- NAME? 'Mahanaim' (1x) vs 'Maharai' (2x) — same person/place spelled two ways?
+- NAME? 'Maharai' (2x) vs 'Naharai' (1x) — same person/place spelled two ways?
+- NAME? 'Maharai' (2x) vs 'Naharaim' (1x) — same person/place spelled two ways?
+- NAME? 'Maharai' (2x) vs 'Saharaim' (1x) — same person/place spelled two ways?
+- NAME? 'Mahat' (1x) vs 'Manahat' (2x) — same person/place spelled two ways?
+- NAME? 'Mahat' (1x) vs 'Nahat' (2x) — same person/place spelled two ways?
+- NAME? 'Mahat' (1x) vs 'Tahat' (4x) — same person/place spelled two ways?
+- NAME? 'Malquias' (3x) vs 'Malquiram' (1x) — same person/place spelled two ways?
+- NAME? 'Malquias' (3x) vs 'Malquisua' (3x) — same person/place spelled two ways?
+- NAME? 'Manatili' (1x) vs 'Nanatili' (1x) — same person/place spelled two ways?
+- NAME? 'Maresa' (1x) vs 'Masa' (1x) — same person/place spelled two ways?
+- NAME? 'Maresa' (1x) vs 'Mesa' (2x) — same person/place spelled two ways?
+- NAME? 'Mas' (1x) vs 'Masa' (1x) — same person/place spelled two ways?
+- NAME? 'Masa' (1x) vs 'Masal' (1x) — same person/place spelled two ways?
+- NAME? 'Masa' (1x) vs 'Masama' (1x) — same person/place spelled two ways?
+- NAME? 'Masa' (1x) vs 'Measai' (1x) — same person/place spelled two ways?
+- NAME? 'Mataas' (1x) vs 'Matanias' (3x) — same person/place spelled two ways?
+- NAME? 'Matanias' (3x) vs 'Satanas' (1x) — same person/place spelled two ways?
+- NAME? 'Measai' (1x) vs 'Mesa' (2x) — same person/place spelled two ways?
+- NAME? 'Melec' (2x) vs 'Mesec' (2x) — same person/place spelled two ways?
+- NAME? 'Mibhar' (1x) vs 'Mibzar' (1x) — same person/place spelled two ways?
+- NAME? 'Mibsam' (3x) vs 'Misam' (1x) — same person/place spelled two ways?
+- NAME? 'Mibzar' (1x) vs 'Miza' (1x) — same person/place spelled two ways?
+- NAME? 'Mica' (9x) vs 'Mical' (1x) — same person/place spelled two ways?
+- NAME? 'Micri' (1x) vs 'Zicri' (6x) — same person/place spelled two ways?
+- NAME? 'Mirma' (1x) vs 'Misma' (3x) — same person/place spelled two ways?
+- NAME? 'Misam' (1x) vs 'Misma' (3x) — same person/place spelled two ways?
+- NAME? 'Misma' (3x) vs 'Mismana' (1x) — same person/place spelled two ways?
+- NAME? 'Muli' (1x) vs 'Muling' (1x) — same person/place spelled two ways?
+- NAME? 'Naam' (1x) vs 'Naaman' (2x) — same person/place spelled two ways?
+- NAME? 'Naam' (1x) vs 'Naham' (1x) — same person/place spelled two ways?
+- NAME? 'Naaman' (2x) vs 'Naaran' (1x) — same person/place spelled two ways?
+- NAME? 'Naaman' (2x) vs 'Nalaman' (1x) — same person/place spelled two ways?
+- NAME? 'Naara' (3x) vs 'Naarai' (1x) — same person/place spelled two ways?
+- NAME? 'Naara' (3x) vs 'Naaran' (1x) — same person/place spelled two ways?
+- NAME? 'Naara' (3x) vs 'Naharai' (1x) — same person/place spelled two ways?
+- NAME? 'Naarai' (1x) vs 'Naaran' (1x) — same person/place spelled two ways?
+- NAME? 'Naarai' (1x) vs 'Naharai' (1x) — same person/place spelled two ways?
+- NAME? 'Naarai' (1x) vs 'Naharaim' (1x) — same person/place spelled two ways?
+- NAME? 'Nadab' (7x) vs 'Nodab' (1x) — same person/place spelled two ways?
+- NAME? 'Nag' (2x) vs 'Nang' (20x) — same person/place spelled two ways?
+- NAME? 'Nagalak' (1x) vs 'Nagdala' (1x) — same person/place spelled two ways?
+- NAME? 'Nagdala' (1x) vs 'Nagpadala' (1x) — same person/place spelled two ways?
+- NAME? 'Naghari' (1x) vs 'Naharai' (1x) — same person/place spelled two ways?
+- NAME? 'Naghari' (1x) vs 'Naharaim' (1x) — same person/place spelled two ways?
+- NAME? 'Naging' (28x) vs 'Nang' (20x) — same person/place spelled two ways?
+- NAME? 'Naglagay' (2x) vs 'Nagtalaga' (1x) — same person/place spelled two ways?
+- NAME? 'Nagpatayo' (1x) vs 'Nagtayo' (1x) — same person/place spelled two ways?
+- NAME? 'Naham' (1x) vs 'Nahas' (2x) — same person/place spelled two ways?
+- NAME? 'Naham' (1x) vs 'Nahat' (2x) — same person/place spelled two ways?
+- NAME? 'Naham' (1x) vs 'Raham' (1x) — same person/place spelled two ways?
+- NAME? 'Naharai' (1x) vs 'Naharaim' (1x) — same person/place spelled two ways?
+- NAME? 'Naharai' (1x) vs 'Saharaim' (1x) — same person/place spelled two ways?
+- NAME? 'Naharaim' (1x) vs 'Saaraim' (1x) — same person/place spelled two ways?
+- NAME? 'Naharaim' (1x) vs 'Saharaim' (1x) — same person/place spelled two ways?
+- NAME? 'Nahas' (2x) vs 'Nahat' (2x) — same person/place spelled two ways?
+- NAME? 'Nahat' (2x) vs 'Tahat' (4x) — same person/place spelled two ways?
+- NAME? 'Nakakita' (1x) vs 'Nakita' (2x) — same person/place spelled two ways?
+- NAME? 'Nang' (20x) vs 'Niyang' (3x) — same person/place spelled two ways?
+- NAME? 'Napakarami' (1x) vs 'Napakaraming' (2x) — same person/place spelled two ways?
+- NAME? 'Nearias' (3x) vs 'Nedabias' (1x) — same person/place spelled two ways?
+- NAME? 'Nearias' (3x) vs 'Searias' (2x) — same person/place spelled two ways?
+- NAME? 'Nearias' (3x) vs 'Seharias' (1x) — same person/place spelled two ways?
+- NAME? 'Nearias' (3x) vs 'Semarias' (1x) — same person/place spelled two ways?
+- NAME? 'Nedabias' (1x) vs 'Pedaias' (3x) — same person/place spelled two ways?
+- NAME? 'Niya' (25x) vs 'Niyang' (3x) — same person/place spelled two ways?
+- NAME? 'Noon' (6x) vs 'Noong' (3x) — same person/place spelled two ways?
+- NAME? 'Obadias' (7x) vs 'Zebadias' (5x) — same person/place spelled two ways?
+- NAME? 'Onan' (1x) vs 'Ornan' (10x) — same person/place spelled two ways?
+- NAME? 'Otni' (1x) vs 'Otniel' (1x) — same person/place spelled two ways?
+- NAME? 'Otniel' (1x) vs 'Otoniel' (2x) — same person/place spelled two ways?
+- NAME? 'Pai' (1x) vs 'Pati' (2x) — same person/place spelled two ways?
+- NAME? 'Pasac' (2x) vs 'Sasac' (2x) — same person/place spelled two ways?
+- NAME? 'Pedaias' (3x) vs 'Pelaias' (1x) — same person/place spelled two ways?
+- NAME? 'Pedaias' (3x) vs 'Pelatias' (2x) — same person/place spelled two ways?
+- NAME? 'Pedaias' (3x) vs 'Petaias' (1x) — same person/place spelled two ways?
+- NAME? 'Pelaias' (1x) vs 'Pelatias' (2x) — same person/place spelled two ways?
+- NAME? 'Pelaias' (1x) vs 'Petaias' (1x) — same person/place spelled two ways?
+- NAME? 'Pelatias' (2x) vs 'Petaias' (1x) — same person/place spelled two ways?
+- NAME? 'Peleg' (2x) vs 'Pelet' (3x) — same person/place spelled two ways?
+- NAME? 'Pelet' (3x) vs 'Peleteo' (1x) — same person/place spelled two ways?
+- NAME? 'Peres' (2x) vs 'Perez' (3x) — same person/place spelled two ways?
+- NAME? 'Peres' (2x) vs 'Seres' (1x) — same person/place spelled two ways?
+- NAME? 'Pinon' (1x) vs 'Piton' (2x) — same person/place spelled two ways?
+- NAME? 'Pintuan' (1x) vs 'Pinutulan' (1x) — same person/place spelled two ways?
+- NAME? 'Raama' (2x) vs 'Raham' (1x) — same person/place spelled two ways?
+- NAME? 'Ramot' (2x) vs 'Samot' (1x) — same person/place spelled two ways?
+- NAME? 'Reaia' (2x) vs 'Refaias' (4x) — same person/place spelled two ways?
+- NAME? 'Reaia' (2x) vs 'Resia' (1x) — same person/place spelled two ways?
+- NAME? 'Reca' (1x) vs 'Recab' (1x) — same person/place spelled two ways?
+- NAME? 'Refa' (1x) vs 'Refael' (1x) — same person/place spelled two ways?
+- NAME? 'Refa' (1x) vs 'Refaim' (5x) — same person/place spelled two ways?
+- NAME? 'Refaias' (4x) vs 'Rehabias' (5x) — same person/place spelled two ways?
+- NAME? 'Refaias' (4x) vs 'Sefatias' (4x) — same person/place spelled two ways?
+- NAME? 'Rehob' (1x) vs 'Rehobot' (1x) — same person/place spelled two ways?
+- NAME? 'Rimon' (1x) vs 'Rimono' (1x) — same person/place spelled two ways?
+- NAME? 'Rimon' (1x) vs 'Simon' (1x) — same person/place spelled two ways?
+- NAME? 'Saaf' (2x) vs 'Saraf' (1x) — same person/place spelled two ways?
+- NAME? 'Saaraim' (1x) vs 'Saharaim' (1x) — same person/place spelled two ways?
+- NAME? 'Sabta' (1x) vs 'Sabteca' (1x) — same person/place spelled two ways?
+- NAME? 'Sacar' (3x) vs 'Salca' (1x) — same person/place spelled two ways?
+- NAME? 'Sacar' (3x) vs 'Zacar' (2x) — same person/place spelled two ways?
+- NAME? 'Safam' (1x) vs 'Safat' (3x) — same person/place spelled two ways?
+- NAME? 'Salca' (1x) vs 'Salma' (4x) — same person/place spelled two ways?
+- NAME? 'Salca' (1x) vs 'Samla' (2x) — same person/place spelled two ways?
+- NAME? 'Sallum' (11x) vs 'Salu' (1x) — same person/place spelled two ways?
+- NAME? 'Sallum' (11x) vs 'Salum' (1x) — same person/place spelled two ways?
+- NAME? 'Salma' (4x) vs 'Salum' (1x) — same person/place spelled two ways?
+- NAME? 'Salma' (4x) vs 'Sama' (1x) — same person/place spelled two ways?
+- NAME? 'Salma' (4x) vs 'Samla' (2x) — same person/place spelled two ways?
+- NAME? 'Salma' (4x) vs 'Samma' (2x) — same person/place spelled two ways?
+- NAME? 'Salu' (1x) vs 'Salum' (1x) — same person/place spelled two ways?
+- NAME? 'Sama' (1x) vs 'Samla' (2x) — same person/place spelled two ways?
+- NAME? 'Sama' (1x) vs 'Samma' (2x) — same person/place spelled two ways?
+- NAME? 'Sama' (1x) vs 'Sammai' (6x) — same person/place spelled two ways?
+- NAME? 'Sama' (1x) vs 'Sammua' (1x) — same person/place spelled two ways?
+- NAME? 'Samla' (2x) vs 'Samma' (2x) — same person/place spelled two ways?
+- NAME? 'Samma' (2x) vs 'Sammai' (6x) — same person/place spelled two ways?
+- NAME? 'Samma' (2x) vs 'Sammua' (1x) — same person/place spelled two ways?
+- NAME? 'Sammai' (6x) vs 'Sammua' (1x) — same person/place spelled two ways?
+- NAME? 'Sammot' (1x) vs 'Samot' (1x) — same person/place spelled two ways?
+- NAME? 'Samuel' (7x) vs 'Saul' (33x) — same person/place spelled two ways?
+- NAME? 'Sasac' (2x) vs 'Sausa' (1x) — same person/place spelled two ways?
+- NAME? 'Searias' (2x) vs 'Sebanias' (1x) — same person/place spelled two ways?
+- NAME? 'Searias' (2x) vs 'Secanias' (3x) — same person/place spelled two ways?
+- NAME? 'Searias' (2x) vs 'Sefatias' (4x) — same person/place spelled two ways?
+- NAME? 'Searias' (2x) vs 'Seharias' (1x) — same person/place spelled two ways?
+- NAME? 'Searias' (2x) vs 'Semaias' (12x) — same person/place spelled two ways?
+- NAME? 'Searias' (2x) vs 'Semarias' (1x) — same person/place spelled two ways?
+- NAME? 'Searias' (2x) vs 'Seraias' (5x) — same person/place spelled two ways?
+- NAME? 'Seba' (2x) vs 'Sheba' (3x) — same person/place spelled two ways?
+- NAME? 'Sebanias' (1x) vs 'Secanias' (3x) — same person/place spelled two ways?
+- NAME? 'Sebanias' (1x) vs 'Semaias' (12x) — same person/place spelled two ways?
+- NAME? 'Sebanias' (1x) vs 'Seraias' (5x) — same person/place spelled two ways?
+- NAME? 'Seber' (1x) vs 'Seera' (1x) — same person/place spelled two ways?
+- NAME? 'Seber' (1x) vs 'Semer' (2x) — same person/place spelled two ways?
+- NAME? 'Secanias' (3x) vs 'Semaias' (12x) — same person/place spelled two ways?
+- NAME? 'Secanias' (3x) vs 'Seraias' (5x) — same person/place spelled two ways?
+- NAME? 'Seera' (1x) vs 'Semer' (2x) — same person/place spelled two ways?
+- NAME? 'Seera' (1x) vs 'Sera' (1x) — same person/place spelled two ways?
+- NAME? 'Sefatias' (4x) vs 'Semaias' (12x) — same person/place spelled two ways?
+- NAME? 'Sefatias' (4x) vs 'Seraias' (5x) — same person/place spelled two ways?
+- NAME? 'Seharias' (1x) vs 'Semaias' (12x) — same person/place spelled two ways?
+- NAME? 'Seharias' (1x) vs 'Semarias' (1x) — same person/place spelled two ways?
+- NAME? 'Seharias' (1x) vs 'Seraias' (5x) — same person/place spelled two ways?
+- NAME? 'Seir' (2x) vs 'Semir' (1x) — same person/place spelled two ways?
+- NAME? 'Seir' (2x) vs 'Senir' (1x) — same person/place spelled two ways?
+- NAME? 'Sela' (5x) vs 'Sutela' (2x) — same person/place spelled two ways?
+- NAME? 'Seled' (2x) vs 'Selef' (1x) — same person/place spelled two ways?
+- NAME? 'Seled' (2x) vs 'Selek' (1x) — same person/place spelled two ways?
+- NAME? 'Seled' (2x) vs 'Seles' (1x) — same person/place spelled two ways?
+- NAME? 'Seled' (2x) vs 'Semed' (1x) — same person/place spelled two ways?
+- NAME? 'Selef' (1x) vs 'Selek' (1x) — same person/place spelled two ways?
+- NAME? 'Selef' (1x) vs 'Seles' (1x) — same person/place spelled two ways?
+- NAME? 'Selek' (1x) vs 'Seles' (1x) — same person/place spelled two ways?
+- NAME? 'Selemias' (1x) vs 'Semaias' (12x) — same person/place spelled two ways?
+- NAME? 'Seles' (1x) vs 'Seres' (1x) — same person/place spelled two ways?
+- NAME? 'Selomit' (6x) vs 'Selomot' (2x) — same person/place spelled two ways?
+- NAME? 'Sem' (3x) vs 'Sema' (4x) — same person/place spelled two ways?
+- NAME? 'Sema' (4x) vs 'Semaa' (1x) — same person/place spelled two ways?
+- NAME? 'Sema' (4x) vs 'Semida' (1x) — same person/place spelled two ways?
+- NAME? 'Semaa' (1x) vs 'Semaias' (12x) — same person/place spelled two ways?
+- NAME? 'Semaias' (12x) vs 'Semaquias' (1x) — same person/place spelled two ways?
+- NAME? 'Semaias' (12x) vs 'Semarias' (1x) — same person/place spelled two ways?
+- NAME? 'Semaias' (12x) vs 'Seraias' (5x) — same person/place spelled two ways?
+- NAME? 'Semaquias' (1x) vs 'Semarias' (1x) — same person/place spelled two ways?
+- NAME? 'Semarias' (1x) vs 'Seraias' (5x) — same person/place spelled two ways?
+- NAME? 'Semed' (1x) vs 'Semer' (2x) — same person/place spelled two ways?
+- NAME? 'Semer' (2x) vs 'Semir' (1x) — same person/place spelled two ways?
+- NAME? 'Semer' (2x) vs 'Somer' (1x) — same person/place spelled two ways?
+- NAME? 'Semir' (1x) vs 'Senir' (1x) — same person/place spelled two ways?
+- NAME? 'Sera' (1x) vs 'Sertai' (1x) — same person/place spelled two ways?
+- NAME? 'Seraias' (5x) vs 'Zeraias' (3x) — same person/place spelled two ways?
+- NAME? 'Seres' (1x) vs 'Seret' (1x) — same person/place spelled two ways?
+- NAME? 'Siclag' (3x) vs 'Sila' (25x) — same person/place spelled two ways?
+- NAME? 'Siclag' (3x) vs 'Silang' (2x) — same person/place spelled two ways?
+- NAME? 'Sidon' (1x) vs 'Sidonio' (1x) — same person/place spelled two ways?
+- NAME? 'Sidon' (1x) vs 'Simon' (1x) — same person/place spelled two ways?
+- NAME? 'Sidon' (1x) vs 'Sion' (1x) — same person/place spelled two ways?
+- NAME? 'Sila' (25x) vs 'Silang' (2x) — same person/place spelled two ways?
+- NAME? 'Sila' (25x) vs 'Silsa' (1x) — same person/place spelled two ways?
+- NAME? 'Siletai' (1x) vs 'Ziletai' (1x) — same person/place spelled two ways?
+- NAME? 'Silonita' (1x) vs 'Simeonita' (1x) — same person/place spelled two ways?
+- NAME? 'Simea' (6x) vs 'Simeam' (1x) — same person/place spelled two ways?
+- NAME? 'Simea' (6x) vs 'Simei' (14x) — same person/place spelled two ways?
+- NAME? 'Simei' (14x) vs 'Simri' (3x) — same person/place spelled two ways?
+- NAME? 'Simeon' (5x) vs 'Simon' (1x) — same person/place spelled two ways?
+- NAME? 'Simeon' (5x) vs 'Simron' (1x) — same person/place spelled two ways?
+- NAME? 'Simeon' (5x) vs 'Sion' (1x) — same person/place spelled two ways?
+- NAME? 'Simon' (1x) vs 'Simron' (1x) — same person/place spelled two ways?
+- NAME? 'Simon' (1x) vs 'Sion' (1x) — same person/place spelled two ways?
+- NAME? 'Simri' (3x) vs 'Zimri' (5x) — same person/place spelled two ways?
+- NAME? 'Simron' (1x) vs 'Sion' (1x) — same person/place spelled two ways?
+- NAME? 'Sina' (12x) vs 'Sinabi' (24x) — same person/place spelled two ways?
+- NAME? 'Sineo' (1x) vs 'Sino' (2x) — same person/place spelled two ways?
+- NAME? 'Sinumang' (1x) vs 'Sumang' (1x) — same person/place spelled two ways?
+- NAME? 'Soba' (4x) vs 'Sobab' (3x) — same person/place spelled two ways?
+- NAME? 'Soba' (4x) vs 'Sobal' (6x) — same person/place spelled two ways?
+- NAME? 'Sobab' (3x) vs 'Sobal' (6x) — same person/place spelled two ways?
+- NAME? 'Sofa' (2x) vs 'Sofac' (2x) — same person/place spelled two ways?
+- NAME? 'Sofa' (2x) vs 'Sofai' (1x) — same person/place spelled two ways?
+- NAME? 'Sofac' (2x) vs 'Sofai' (1x) — same person/place spelled two ways?
+- NAME? 'Sua' (5x) vs 'Sual' (1x) — same person/place spelled two ways?
+- NAME? 'Sual' (1x) vs 'Subael' (4x) — same person/place spelled two ways?
+- NAME? 'Tahan' (1x) vs 'Tahat' (4x) — same person/place spelled two ways?
+- NAME? 'Talmai' (1x) vs 'Tama' (1x) — same person/place spelled two ways?
+- NAME? 'Tama' (1x) vs 'Tamar' (2x) — same person/place spelled two ways?
+- NAME? 'Tarea' (1x) vs 'Tharea' (1x) — same person/place spelled two ways?
+- NAME? 'Tatlo' (6x) vs 'Tatlong' (2x) — same person/place spelled two ways?
+- NAME? 'Tecoa' (2x) vs 'Tecoita' (1x) — same person/place spelled two ways?
+- NAME? 'Tecoa' (2x) vs 'Tekoa' (1x) — same person/place spelled two ways?
+- NAME? 'Tema' (1x) vs 'Teman' (2x) — same person/place spelled two ways?
+- NAME? 'Tema' (1x) vs 'Temani' (1x) — same person/place spelled two ways?
+- NAME? 'Teman' (2x) vs 'Temani' (1x) — same person/place spelled two ways?
+- NAME? 'Temani' (1x) vs 'Temanita' (1x) — same person/place spelled two ways?
+- NAME? 'Tipan' (4x) vs 'Tipanan' (1x) — same person/place spelled two ways?
+- NAME? 'Tiras' (1x) vs 'Tirias' (1x) — same person/place spelled two ways?
+- NAME? 'Tirio' (1x) vs 'Tiro' (1x) — same person/place spelled two ways?
+- NAME? 'Toa' (1x) vs 'Tola' (3x) — same person/place spelled two ways?
+- NAME? 'Tola' (3x) vs 'Tolad' (1x) — same person/place spelled two ways?
+- NAME? 'Tola' (3x) vs 'Tolda' (3x) — same person/place spelled two ways?
+- NAME? 'Tolad' (1x) vs 'Tolda' (3x) — same person/place spelled two ways?
+- NAME? 'Tolda' (3x) vs 'Toldang' (1x) — same person/place spelled two ways?
+- NAME? 'Tumatayo' (1x) vs 'Tumayo' (1x) — same person/place spelled two ways?
+- NAME? 'Ula' (1x) vs 'Ulam' (4x) — same person/place spelled two ways?
+- NAME? 'Urias' (1x) vs 'Uzias' (3x) — same person/place spelled two ways?
+- NAME? 'Uriel' (3x) vs 'Uziel' (9x) — same person/place spelled two ways?
+- NAME? 'Uza' (6x) vs 'Uzal' (1x) — same person/place spelled two ways?
+- NAME? 'Wala' (1x) vs 'Walang' (2x) — same person/place spelled two ways?
+- NAME? 'Zabad' (4x) vs 'Zabdi' (2x) — same person/place spelled two ways?
+- NAME? 'Zabdi' (2x) vs 'Zabdiel' (1x) — same person/place spelled two ways?
+- NAME? 'Zacar' (2x) vs 'Zacur' (3x) — same person/place spelled two ways?
+- NAME? 'Zarita' (2x) vs 'Zorita' (1x) — same person/place spelled two ways?
+- NAME? 'Zebadias' (5x) vs 'Zeraias' (3x) — same person/place spelled two ways?
+- NAME? 'Zemira' (1x) vs 'Zera' (8x) — same person/place spelled two ways?
+- NAME? 'Zia' (1x) vs 'Zima' (2x) — same person/place spelled two ways?
+- NAME? 'Zia' (1x) vs 'Zina' (1x) — same person/place spelled two ways?
+- NAME? 'Zia' (1x) vs 'Ziza' (2x) — same person/place spelled two ways?
+- NAME? 'Zicri' (6x) vs 'Zimri' (5x) — same person/place spelled two ways?
+- NAME? 'Zima' (2x) vs 'Zimram' (1x) — same person/place spelled two ways?
+- NAME? 'Zoratita' (2x) vs 'Zorita' (1x) — same person/place spelled two ways?
+- 1 Chronicles 1: NAME — Hadrach is Hadrac in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 1: NAME — Horim is Horim in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 1: NAME — Mezah is Meza in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 2: NAME — Achai is Achai in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 2: NAME — Achbor is Achbor in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 2: NAME — Asbai is Asbai in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 2: NAME — Atrot is Atroth in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 2: NAME — Atzarah is Azara in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 2: NAME — Beit-Rakav is Bet-recab in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 2: NAME — Canaanite is Cananeo in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 2: NAME — Chalitz is Halitz in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 2: NAME — Darda is Darda in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 2: NAME — Efrayim is Efraim in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 2: NAME — Egypt is Egipto in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 2: NAME — Etay is Etai in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 2: NAME — Gazav is Gazav in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 2: NAME — Havot is Havot in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 2: NAME — Kinim is Kinim in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 2: NAME — Machati-Tsara is Maacateo in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 2: NAME — Motzav is Mosav in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 2: NAME — Oran is Oran in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 2: NAME — Otzi is Ozi in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 2: NAME — Rada is Rada in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 2: NAME — Shama is Sama in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 2: NAME — Sherer is Serer in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 2: NAME — Tir is Tiro in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 2: NAME — Tsara is Sora in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 2: NAME — Tsur is Sur in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 2: NAME — Yamim is Jamim in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 2: NAME — Yarko is Jarko in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 2: NAME — Yeshai is Isai in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 2: NAME — Zif is Ziv in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 3: NAME — Arnun is Arnon in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 3: NAME — Assir is Asir in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 3: NAME — Carmelite is Carmelita in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 3: NAME — Chatath is Hatat in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 3: NAME — Izzrahite is Izrahita in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 3: NAME — Japhia is Japhia in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 3: NAME — Jeconiah is Jechonias in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 3: NAME — Neve is Neve in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 3: NAME — Phalti is Palti in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 3: NAME — Shimeath is Simeat in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 3: NAME — Uzziah is Uzias in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 4: NAME — Abi is Abi in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 4: NAME — Abi-ezram is Abi-ezram in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 4: NAME — Anav is Anab in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 4: NAME — Antial is Antial in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 4: NAME — Ashbea is Asbea in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 4: NAME — Belah is Bela in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 4: NAME — Beth-abud is Bet-abud in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 4: NAME — Charash-uaal is Harasuaal in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 4: NAME — Esh-tuon is Estaol in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 4: NAME — Ethan is Etan in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 4: NAME — Hazzevah is Hazeva in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 4: NAME — Hethron is Hetron in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 4: NAME — Huruym is Hurum in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 4: NAME — Jebusite is Jebuseo in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 4: NAME — Naresh is Nares in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 4: NAME — Netav is Netav in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 4: NAME — Plishtim is Filisteo in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 4: NAME — Sarai is Sarai in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 4: NAME — Tahar is Tahar in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 4: NAME — Tsorach is Sora in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 4: NAME — Yishai is Isai in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 4: NAME — Zarhites is Zarita in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 5: NAME — Ephraim is Efraim in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 5: NAME — Jaad is Jaad in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 5: NAME — Zakkai is Zacai in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 6: NAME — Almoth is Alamoth in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 6: NAME — Anoth is Anoth in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 6: NAME — Gershon is Gerson in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 6: NAME — Levitical is Levitico in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 6: NAME — Machat is Maacat in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 6: NAME — Shemai is Semai in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 6: NAME — Taber is Taber in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 6: NAME — Tuch is Tuc in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 6: NAME — Yamkeh is Jamlech in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 6: NAME — Zarah is Zara in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 6: NAME — Zimrah is Zimram in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 7: NAME — Hananiah is Hananias in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 7: NAME — Helah is Hela in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 7: NAME — Jeriah is Jerias in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 8: NAME — Chanah is Ana in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 8: NAME — Eza is Eza in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 8: NAME — Mesham is Mesam in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 8: NAME — Miram is Miriam in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 8: NAME — Sheraiah is Seraias in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 8: NAME — Shima is Sima in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 8: NAME — Shupham is Sufam in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 8: NAME — Tiltai is Tiltai in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 8: NAME — Zebai is Zabai in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 8: NAME — Zeliyah is Zelias in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 9: NAME — Banaiyahu is Benaias in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 9: NAME — Chalal is Halal in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 9: NAME — Chanah is Ana in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 9: NAME — Jehu is Jehu in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 9: NAME — Levitical is Levitico in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 9: NAME — Rapha is Rafa in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 9: NAME — Sheraiah is Seraias in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 9: NAME — Shimam is Simam in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 9: NAME — Tsor is Tiro in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 11: NAME — Dammim is Damim in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 11: NAME — Dodai is Dodai in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 11: NAME — Hagar is Agar in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 11: NAME — Harenian is Hareniano in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 11: NAME — Heltai is Heltai in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 11: NAME — Iktanite is Iktanita in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 11: NAME — Jehdeiah is Jehedias in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 11: NAME — Joash is Joas in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 11: NAME — Merarite is Merarita in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 11: NAME — Obadiah is Obadias in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 11: NAME — Ozem is Ozem in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 11: NAME — Paltite is Paltita in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 11: NAME — Zia is Zia in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 12: NAME — Barzillai is Barzilai in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 12: NAME — Eliomoth is Elioenai in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 12: NAME — Ezra is Esdras in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 12: NAME — Gibeatite is Gibeatita in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 12: NAME — Kerachim is Querachim in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 12: NAME — Levites is Levita in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 12: NAME — Meichai is Mecai in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 12: NAME — Rodiel is Rodiel in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 12: NAME — Semethai is Simei in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 12: NAME — Tovzabad is Tobzabad in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 12: NAME — Yashav is Jasub in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 12: NAME — Zeizel is Zeizel in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 13: NAME — Edom is Edom in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 13: NAME — Nacon is Nacon in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 14: NAME — Eliada is Eliada in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 14: NAME — Perazim is Perasim in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 15: NAME — Edom is Edom in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 15: NAME — Eliyahu is Elias in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 15: NAME — Ozeiah is Ozias in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 15: NAME — Oziah is Ozias in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 16: NAME — Edom is Edom in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 18: NAME — Joram is Joram in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 18: NAME — Seraiah is Seraias in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 20: NAME — Jaare is Jaare in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 23: NAME — Adan is Addan in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 23: NAME — Adanites is Adanita in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 23: NAME — Micah is Mikas in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 24: NAME — Issacharite is Isacarita in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 24: NAME — Jechzekel is Ezequiel in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 24: NAME — Jediah is Jedidias in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 24: NAME — Jehiyadhu is Joiada in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 24: NAME — Samuel is Samuel in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 24: NAME — Yeqameam is Jecamean in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 25: NAME — Azariah is Azarias in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 25: NAME — Zachari is Zacarias in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 26: NAME — Asaeli is Asahel in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 26: NAME — Edom is Edom in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 26: NAME — Eleazar is Eleazar in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 26: NAME — Ethan is Etan in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 26: NAME — Laadan is Laadan in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 26: NAME — Laadani is Laadan in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 26: NAME — Meshullam is Mesulam in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 26: NAME — Obadiah is Obadias in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 26: NAME — Shubael is Subael in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 27: NAME — Aaronite is Aaronita in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 27: NAME — Ammari is Ammari in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 27: NAME — Azariah is Azarias in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 27: NAME — Balhan is Bilhan in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 27: NAME — Ben-Zabdiel is Ben-zabdiel in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 27: NAME — Danite is Danita in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 27: NAME — Eleazar is Eleazar in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 27: NAME — Ephraimite is Efraimita in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 27: NAME — Ethanaiel is Etanael in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 27: NAME — Hargite is Hargita in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 27: NAME — Issacharite is Isacarita in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 27: NAME — Jediah is Jedidias in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 27: NAME — Judahite is Judio in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 27: NAME — Kelo is Quelo in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 27: NAME — Levite is Levita in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 27: NAME — Mechai is Mecai in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 27: NAME — Naphtaliite is Neftalita in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 27: NAME — Perethite is Peleteo in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 27: NAME — Uzziel is Uziel in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 27: NAME — Yaasiah is Jaasias in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 27: NAME — Zabad is Zabad in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 27: NAME — Zebulunite is Zabulonita in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Akin' (2x) vs 'Aking' (2x) — same person/place spelled two ways?
+- NAME? 'Alin' (1x) vs 'Alipin' (1x) — same person/place spelled two ways?
+- NAME? 'Alin' (1x) vs 'Alisin' (1x) — same person/place spelled two ways?
+- NAME? 'Alipin' (1x) vs 'Alisin' (1x) — same person/place spelled two ways?
+- NAME? 'Balita' (10x) vs 'Balitang' (1x) — same person/place spelled two ways?
+- NAME? 'Crispo' (1x) vs 'Cristo' (62x) — same person/place spelled two ways?
+- NAME? 'Cristo' (62x) vs 'Cristong' (1x) — same person/place spelled two ways?
+- NAME? 'Espiritu' (25x) vs 'Espiritung' (1x) — same person/place spelled two ways?
+- NAME? 'Gaano' (1x) vs 'Paano' (1x) — same person/place spelled two ways?
+- NAME? 'Ganyan' (1x) vs 'Gaya' (1x) — same person/place spelled two ways?
+- NAME? 'Jesu' (2x) vs 'Jesus' (24x) — same person/place spelled two ways?
+- NAME? 'Kanya' (9x) vs 'Kanyang' (10x) — same person/place spelled two ways?
+- NAME? 'Kanya' (9x) vs 'Kaya' (33x) — same person/place spelled two ways?
+- NAME? 'Kay' (7x) vs 'Kaya' (33x) — same person/place spelled two ways?
+- NAME? 'Kay' (7x) vs 'Kayo' (3x) — same person/place spelled two ways?
+- NAME? 'Niya' (17x) vs 'Niyang' (2x) — same person/place spelled two ways?
+- NAME? 'Panginoon' (52x) vs 'Panginoong' (11x) — same person/place spelled two ways?
+- NAME? 'Pumunta' (1x) vs 'Pupunta' (2x) — same person/place spelled two ways?
+- NAME? 'Sino' (3x) vs 'Sinong' (1x) — same person/place spelled two ways?
+- NAME? 'Sumainyo' (2x) vs 'Sumpain' (1x) — same person/place spelled two ways?
+- NAME? 'Wala' (6x) vs 'Walang' (2x) — same person/place spelled two ways?
+- 1 Corinthians 2: NAME — Messiah is Mesias in the Bibles this language already reads; this chapter does not use it
+- 1 Corinthians 3: NAME — Messiah is Mesias in the Bibles this language already reads; this chapter does not use it
+- 1 Corinthians 4: NAME — Messiah is Mesias in the Bibles this language already reads; this chapter does not use it
+- 1 Corinthians 8: NAME — Jesus is Jesus in the Bibles this language already reads; this chapter does not use it
+- 1 Corinthians 10: NAME — Messiah is Mesias in the Bibles this language already reads; this chapter does not use it
+- 1 Corinthians 11: NAME — Messiah is Mesias in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Espiritu' (5x) vs 'Espiritung' (1x) — same person/place spelled two ways?
+- NAME? 'Isinulat' (2x) vs 'Isinusulat' (1x) — same person/place spelled two ways?
+- NAME? 'Kanya' (21x) vs 'Kanyang' (28x) — same person/place spelled two ways?
+- NAME? 'Kanya' (21x) vs 'Kaya' (3x) — same person/place spelled two ways?
+- NAME? 'Siya' (25x) vs 'Siyang' (1x) — same person/place spelled two ways?
+- NAME? 'Sumulat' (4x) vs 'Sumusulat' (3x) — same person/place spelled two ways?
+- NAME? 'Wala' (1x) vs 'Walang' (1x) — same person/place spelled two ways?
+- 1 John 1: NAME — Messiah is Mesias in the Bibles this language already reads; this chapter does not use it
+- 1 John 3: NAME — Messiah is Mesias in the Bibles this language already reads; this chapter does not use it
+- 1 John 4: NAME — Messiah is Mesias in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Aagawin' (1x) vs 'Gagawin' (4x) — same person/place spelled two ways?
+- NAME? 'Abiam' (1x) vs 'Abias' (5x) — same person/place spelled two ways?
+- NAME? 'Abiam' (1x) vs 'Abiram' (1x) — same person/place spelled two ways?
+- NAME? 'Abias' (5x) vs 'Ahias' (15x) — same person/place spelled two ways?
+- NAME? 'Abiram' (1x) vs 'Aram' (9x) — same person/place spelled two ways?
+- NAME? 'Abisalom' (2x) vs 'Absalom' (3x) — same person/place spelled two ways?
+- NAME? 'Achis' (2x) vs 'Ahias' (15x) — same person/place spelled two ways?
+- NAME? 'Adonias' (24x) vs 'Adoniram' (2x) — same person/place spelled two ways?
+- NAME? 'Adoniram' (2x) vs 'Adoram' (1x) — same person/place spelled two ways?
+- NAME? 'Adoram' (1x) vs 'Aram' (9x) — same person/place spelled two ways?
+- NAME? 'Ahias' (15x) vs 'Ahimaas' (1x) — same person/place spelled two ways?
+- NAME? 'Akin' (6x) vs 'Aking' (47x) — same person/place spelled two ways?
+- NAME? 'Aking' (47x) vs 'Akong' (1x) — same person/place spelled two ways?
+- NAME? 'Akong' (1x) vs 'Anong' (1x) — same person/place spelled two ways?
+- NAME? 'Anumang' (1x) vs 'Sinumang' (1x) — same person/place spelled two ways?
+- NAME? 'Apatnapu' (2x) vs 'Apatnapung' (2x) — same person/place spelled two ways?
+- NAME? 'Aram' (9x) vs 'Arameo' (8x) — same person/place spelled two ways?
+- NAME? 'Arsa' (1x) vs 'Asa' (26x) — same person/place spelled two ways?
+- NAME? 'Aser' (1x) vs 'Ashera' (5x) — same person/place spelled two ways?
+- NAME? 'Baal' (13x) vs 'Baala' (1x) — same person/place spelled two ways?
+- NAME? 'Baal' (13x) vs 'Banal' (2x) — same person/place spelled two ways?
+- NAME? 'Baala' (1x) vs 'Baana' (2x) — same person/place spelled two ways?
+- NAME? 'Baala' (1x) vs 'Baasa' (22x) — same person/place spelled two ways?
+- NAME? 'Baala' (1x) vs 'Banal' (2x) — same person/place spelled two ways?
+- NAME? 'Baana' (2x) vs 'Baasa' (22x) — same person/place spelled two ways?
+- NAME? 'Baana' (2x) vs 'Banal' (2x) — same person/place spelled two ways?
+- NAME? 'Baana' (2x) vs 'Basan' (2x) — same person/place spelled two ways?
+- NAME? 'Baasa' (22x) vs 'Basan' (2x) — same person/place spelled two ways?
+- NAME? 'Bibigyan' (1x) vs 'Bigyan' (1x) — same person/place spelled two ways?
+- NAME? 'Bibigyan' (1x) vs 'Binigyan' (4x) — same person/place spelled two ways?
+- NAME? 'Biglang' (1x) vs 'Binilang' (1x) — same person/place spelled two ways?
+- NAME? 'Bigyan' (1x) vs 'Binigyan' (4x) — same person/place spelled two ways?
+- NAME? 'Dalhan' (1x) vs 'Dalhin' (1x) — same person/place spelled two ways?
+- NAME? 'Darating' (1x) vs 'Dumarating' (1x) — same person/place spelled two ways?
+- NAME? 'Dumarating' (1x) vs 'Dumating' (10x) — same person/place spelled two ways?
+- NAME? 'Edomita' (2x) vs 'Edomitang' (1x) — same person/place spelled two ways?
+- NAME? 'Efrateo' (1x) vs 'Eufrates' (2x) — same person/place spelled two ways?
+- NAME? 'Ela' (6x) vs 'Elat' (1x) — same person/place spelled two ways?
+- NAME? 'Etan' (1x) vs 'Etanim' (1x) — same person/place spelled two ways?
+- NAME? 'Gagawin' (4x) vs 'Gawin' (4x) — same person/place spelled two ways?
+- NAME? 'Gayon' (2x) vs 'Gayong' (1x) — same person/place spelled two ways?
+- NAME? 'Geber' (1x) vs 'Gezer' (3x) — same person/place spelled two ways?
+- NAME? 'Genubat' (2x) vs 'Gubat' (3x) — same person/place spelled two ways?
+- NAME? 'Ginamit' (1x) vs 'Ginat' (2x) — same person/place spelled two ways?
+- NAME? 'Ginat' (2x) vs 'Ginto' (1x) — same person/place spelled two ways?
+- NAME? 'Ginawa' (13x) vs 'Ginawang' (1x) — same person/place spelled two ways?
+- NAME? 'Ginawa' (13x) vs 'Ginaya' (1x) — same person/place spelled two ways?
+- NAME? 'Ginawang' (1x) vs 'Tinawag' (1x) — same person/place spelled two ways?
+- NAME? 'Hagit' (3x) vs 'Higit' (4x) — same person/place spelled two ways?
+- NAME? 'Hahampasin' (1x) vs 'Hampasin' (2x) — same person/place spelled two ways?
+- NAME? 'Heteo' (4x) vs 'Heveo' (1x) — same person/place spelled two ways?
+- NAME? 'Hinipan' (1x) vs 'Hipan' (1x) — same person/place spelled two ways?
+- NAME? 'Hipan' (1x) vs 'Tipan' (1x) — same person/place spelled two ways?
+- NAME? 'Hiram' (17x) vs 'Huram' (4x) — same person/place spelled two ways?
+- NAME? 'Humayo' (8x) vs 'Tumayo' (2x) — same person/place spelled two ways?
+- NAME? 'Ibaba' (1x) vs 'Ibababa' (1x) — same person/place spelled two ways?
+- NAME? 'Ibibigay' (2x) vs 'Ibigay' (6x) — same person/place spelled two ways?
+- NAME? 'Ibibigay' (2x) vs 'Ibinigay' (1x) — same person/place spelled two ways?
+- NAME? 'Ibigay' (6x) vs 'Ibinigay' (1x) — same person/place spelled two ways?
+- NAME? 'Ihahanda' (1x) vs 'Ihanda' (1x) — same person/place spelled two ways?
+- NAME? 'Ihanda' (1x) vs 'Inihanda' (1x) — same person/place spelled two ways?
+- NAME? 'Iisa' (1x) vs 'Isa' (1x) — same person/place spelled two ways?
+- NAME? 'Ikatlong' (1x) vs 'Ikulong' (1x) — same person/place spelled two ways?
+- NAME? 'Ikatlong' (1x) vs 'Tatlong' (4x) — same person/place spelled two ways?
+- NAME? 'Ilagay' (1x) vs 'Inilagay' (6x) — same person/place spelled two ways?
+- NAME? 'Ilang' (1x) vs 'Isang' (7x) — same person/place spelled two ways?
+- NAME? 'Iniingatan' (1x) vs 'Iningatan' (1x) — same person/place spelled two ways?
+- NAME? 'Ipinagawa' (1x) vs 'Ipinanganak' (1x) — same person/place spelled two ways?
+- NAME? 'Ipinagawa' (1x) vs 'Ipinatawag' (3x) — same person/place spelled two ways?
+- NAME? 'Isaac' (1x) vs 'Isama' (4x) — same person/place spelled two ways?
+- NAME? 'Israelita' (21x) vs 'Israelitang' (1x) — same person/place spelled two ways?
+- NAME? 'Itinago' (1x) vs 'Itinayo' (6x) — same person/place spelled two ways?
+- NAME? 'Itinuro' (1x) vs 'Ituro' (1x) — same person/place spelled two ways?
+- NAME? 'Jezabel' (8x) vs 'Jezebel' (6x) — same person/place spelled two ways?
+- NAME? 'Jezebel' (6x) vs 'Jezreel' (5x) — same person/place spelled two ways?
+- NAME? 'Joas' (1x) vs 'Josias' (1x) — same person/place spelled two ways?
+- NAME? 'Jose' (1x) vs 'Josue' (1x) — same person/place spelled two ways?
+- NAME? 'Kaban' (2x) vs 'Kabanal' (3x) — same person/place spelled two ways?
+- NAME? 'Kami' (1x) vs 'Kaming' (1x) — same person/place spelled two ways?
+- NAME? 'Kanya' (2x) vs 'Kanyang' (27x) — same person/place spelled two ways?
+- NAME? 'Kanya' (2x) vs 'Kaya' (82x) — same person/place spelled two ways?
+- NAME? 'Kasama' (1x) vs 'Sasama' (1x) — same person/place spelled two ways?
+- NAME? 'Kay' (1x) vs 'Kaya' (82x) — same person/place spelled two ways?
+- NAME? 'Kukunin' (1x) vs 'Kunin' (3x) — same person/place spelled two ways?
+- NAME? 'Kumapit' (1x) vs 'Lumapit' (6x) — same person/place spelled two ways?
+- NAME? 'Laging' (1x) vs 'Naging' (3x) — same person/place spelled two ways?
+- NAME? 'Lalabas' (1x) vs 'Paglabas' (1x) — same person/place spelled two ways?
+- NAME? 'Lungsod' (4x) vs 'Lunsod' (2x) — same person/place spelled two ways?
+- NAME? 'Maaca' (4x) vs 'Macaz' (1x) — same person/place spelled two ways?
+- NAME? 'Magbabalatkayo' (1x) vs 'Nagbalatkayo' (2x) — same person/place spelled two ways?
+- NAME? 'Magbabangon' (1x) vs 'Nagbangon' (1x) — same person/place spelled two ways?
+- NAME? 'Magdadala' (1x) vs 'Magdala' (1x) — same person/place spelled two ways?
+- NAME? 'Magdadala' (1x) vs 'Nagdadala' (2x) — same person/place spelled two ways?
+- NAME? 'Maghanda' (1x) vs 'Naghanda' (1x) — same person/place spelled two ways?
+- NAME? 'Magkaroon' (1x) vs 'Nagkaroon' (6x) — same person/place spelled two ways?
+- NAME? 'Magpahayag' (1x) vs 'Nagpahayag' (1x) — same person/place spelled two ways?
+- NAME? 'Magtatayo' (1x) vs 'Magtayo' (1x) — same person/place spelled two ways?
+- NAME? 'Magtayo' (1x) vs 'Nagtayo' (6x) — same person/place spelled two ways?
+- NAME? 'Makikita' (1x) vs 'Nakikita' (1x) — same person/place spelled two ways?
+- NAME? 'Milcom' (2x) vs 'Milo' (3x) — same person/place spelled two ways?
+- NAME? 'Naama' (2x) vs 'Nagsama' (1x) — same person/place spelled two ways?
+- NAME? 'Nagdadala' (2x) vs 'Nagpadala' (3x) — same person/place spelled two ways?
+- NAME? 'Naghain' (1x) vs 'Naghanda' (1x) — same person/place spelled two ways?
+- NAME? 'Naghanda' (1x) vs 'Naghandog' (2x) — same person/place spelled two ways?
+- NAME? 'Naging' (3x) vs 'Nagising' (1x) — same person/place spelled two ways?
+- NAME? 'Naging' (3x) vs 'Nang' (51x) — same person/place spelled two ways?
+- NAME? 'Nagpagawa' (1x) vs 'Napangasawa' (1x) — same person/place spelled two ways?
+- NAME? 'Nagpakita' (1x) vs 'Nakakita' (1x) — same person/place spelled two ways?
+- NAME? 'Nagsalita' (2x) vs 'Nagsasalita' (1x) — same person/place spelled two ways?
+- NAME? 'Nagsitayo' (1x) vs 'Nagtayo' (6x) — same person/place spelled two ways?
+- NAME? 'Nagtayo' (6x) vs 'Nakatayo' (1x) — same person/place spelled two ways?
+- NAME? 'Nakakita' (1x) vs 'Nakikita' (1x) — same person/place spelled two ways?
+- NAME? 'Nakakita' (1x) vs 'Nakita' (4x) — same person/place spelled two ways?
+- NAME? 'Nakakita' (1x) vs 'Pagkakita' (1x) — same person/place spelled two ways?
+- NAME? 'Nakapatong' (1x) vs 'Nakarating' (1x) — same person/place spelled two ways?
+- NAME? 'Nakatayo' (1x) vs 'Namatay' (5x) — same person/place spelled two ways?
+- NAME? 'Nakikita' (1x) vs 'Nakita' (4x) — same person/place spelled two ways?
+- NAME? 'Nang' (51x) vs 'Niyang' (2x) — same person/place spelled two ways?
+- NAME? 'Napasa' (1x) vs 'Nasa' (2x) — same person/place spelled two ways?
+- NAME? 'Naroon' (2x) vs 'Noon' (5x) — same person/place spelled two ways?
+- NAME? 'Natakot' (1x) vs 'Natatakot' (1x) — same person/place spelled two ways?
+- NAME? 'Niya' (24x) vs 'Niyang' (2x) — same person/place spelled two ways?
+- NAME? 'Noon' (5x) vs 'Noong' (2x) — same person/place spelled two ways?
+- NAME? 'Paano' (3x) vs 'Paran' (2x) — same person/place spelled two ways?
+- NAME? 'Pahiran' (1x) vs 'Paran' (2x) — same person/place spelled two ways?
+- NAME? 'Pahiran' (1x) vs 'Pinahiran' (1x) — same person/place spelled two ways?
+- NAME? 'Pakinggan' (2x) vs 'Pinakinggan' (2x) — same person/place spelled two ways?
+- NAME? 'Panginoon' (5x) vs 'Panginoong' (2x) — same person/place spelled two ways?
+- NAME? 'Papatayin' (2x) vs 'Patayin' (1x) — same person/place spelled two ways?
+- NAME? 'Paran' (2x) vs 'Parua' (1x) — same person/place spelled two ways?
+- NAME? 'Parusahan' (1x) vs 'Pinarusahan' (1x) — same person/place spelled two ways?
+- NAME? 'Pinatay' (3x) vs 'Pinatibay' (1x) — same person/place spelled two ways?
+- NAME? 'Saan' (1x) vs 'Saang' (1x) — same person/place spelled two ways?
+- NAME? 'Sabihin' (8x) vs 'Sasabihin' (1x) — same person/place spelled two ways?
+- NAME? 'Safat' (2x) vs 'Tafat' (1x) — same person/place spelled two ways?
+- NAME? 'Sarepta' (2x) vs 'Saretan' (1x) — same person/place spelled two ways?
+- NAME? 'Saretan' (1x) vs 'Zaretan' (1x) — same person/place spelled two ways?
+- NAME? 'Sidon' (1x) vs 'Sidonio' (5x) — same person/place spelled two ways?
+- NAME? 'Sidon' (1x) vs 'Sion' (1x) — same person/place spelled two ways?
+- NAME? 'Sinabi' (76x) vs 'Sinasabi' (2x) — same person/place spelled two ways?
+- NAME? 'Sinumang' (1x) vs 'Sinunog' (1x) — same person/place spelled two ways?
+- NAME? 'Sisa' (1x) vs 'Sisac' (2x) — same person/place spelled two ways?
+- NAME? 'Soba' (2x) vs 'Sobra' (1x) — same person/place spelled two ways?
+- NAME? 'Tifsa' (1x) vs 'Tirsa' (10x) — same person/place spelled two ways?
+- NAME? 'Wala' (10x) vs 'Walang' (5x) — same person/place spelled two ways?
+- 1 Kings 2: NAME — Sheol is Sheol in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 2: NAME — Torah is Torah in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 4: NAME — Abinadav is Abinadab in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 4: NAME — Ahaloth is Ahaloth in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 4: NAME — Aviyatar is Abiatar in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 4: NAME — Deker is Decar in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 4: NAME — Gileadites is Galaadita in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 4: NAME — Hur is Hur in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 4: NAME — Jordan is Jordan in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 4: NAME — Lebo is Lebo in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 4: NAME — Lebo-Hamath is Lebo-hamat in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 4: NAME — Maktesh is Mactes in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 4: NAME — Shishai is Sisai in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 7: NAME — Tyrian is Tirio in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 13: NAME — Alas is Alas in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 13: NAME — Israelite is Israelita in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 16: NAME — Nabat is Nabat in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 18: NAME — Jezebel is Jezabel in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 19: NAME — Jezebel is Jezabel in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 21: NAME — Belial is Belial in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 22: NAME — Edomites is Edomita in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 22: NAME — Moabites is Moabita in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 22: NAME — Nabat is Nabat in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Kanya' (11x) vs 'Kanyang' (12x) — same person/place spelled two ways?
+- NAME? 'Kanya' (11x) vs 'Kaya' (9x) — same person/place spelled two ways?
+- NAME? 'Kayo' (2x) vs 'Kayong' (1x) — same person/place spelled two ways?
+- NAME? 'Panginoon' (6x) vs 'Panginoong' (1x) — same person/place spelled two ways?
+- NAME? 'Siya' (17x) vs 'Siyang' (1x) — same person/place spelled two ways?
+- 1 Peter 1: NAME — Jesus is Jesus in the Bibles this language already reads; this chapter does not use it
+- 1 Peter 1: NAME — Messiah is Mesias in the Bibles this language already reads; this chapter does not use it
+- 1 Peter 2: NAME — Jesus is Jesus in the Bibles this language already reads; this chapter does not use it
+- 1 Peter 3: NAME — Jesus is Jesus in the Bibles this language already reads; this chapter does not use it
+- 1 Peter 3: NAME — Messiah is Mesias in the Bibles this language already reads; this chapter does not use it
+- 1 Peter 4: NAME — Jesus is Jesus in the Bibles this language already reads; this chapter does not use it
+- 1 Peter 5: NAME — Messiah is Mesias in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Abias' (1x) vs 'Ahias' (2x) — same person/place spelled two ways?
+- NAME? 'Achis' (19x) vs 'Ahias' (2x) — same person/place spelled two ways?
+- NAME? 'Ahias' (2x) vs 'Ahimaas' (1x) — same person/place spelled two ways?
+- NAME? 'Akin' (8x) vs 'Aking' (17x) — same person/place spelled two ways?
+- NAME? 'Aking' (17x) vs 'Akong' (1x) — same person/place spelled two ways?
+- NAME? 'Akong' (1x) vs 'Anong' (1x) — same person/place spelled two ways?
+- NAME? 'Alam' (7x) vs 'Alamin' (4x) — same person/place spelled two ways?
+- NAME? 'Ana' (17x) vs 'Anak' (1x) — same person/place spelled two ways?
+- NAME? 'Astarot' (1x) vs 'Astarte' (1x) — same person/place spelled two ways?
+- NAME? 'Baal' (2x) vs 'Banal' (1x) — same person/place spelled two ways?
+- NAME? 'Bago' (1x) vs 'Bagong' (5x) — same person/place spelled two ways?
+- NAME? 'Balang' (1x) vs 'Walang' (9x) — same person/place spelled two ways?
+- NAME? 'Basta' (1x) vs 'Bata' (1x) — same person/place spelled two ways?
+- NAME? 'Bata' (1x) vs 'Binata' (1x) — same person/place spelled two ways?
+- NAME? 'Benjamin' (12x) vs 'Benjamita' (3x) — same person/place spelled two ways?
+- NAME? 'Bibigyan' (1x) vs 'Bigyan' (6x) — same person/place spelled two ways?
+- NAME? 'Bibigyan' (1x) vs 'Binigyan' (3x) — same person/place spelled two ways?
+- NAME? 'Bigyan' (6x) vs 'Binigyan' (3x) — same person/place spelled two ways?
+- NAME? 'Bilisan' (1x) vs 'Nilisan' (1x) — same person/place spelled two ways?
+- NAME? 'Binihag' (1x) vs 'Binilang' (2x) — same person/place spelled two ways?
+- NAME? 'Bumalik' (4x) vs 'Bumaling' (1x) — same person/place spelled two ways?
+- NAME? 'Bumaling' (1x) vs 'Dumaing' (2x) — same person/place spelled two ways?
+- NAME? 'Dalawa' (1x) vs 'Dalawang' (2x) — same person/place spelled two ways?
+- NAME? 'Dalhin' (10x) vs 'Dali' (4x) — same person/place spelled two ways?
+- NAME? 'Dinala' (6x) vs 'Dinalaw' (1x) — same person/place spelled two ways?
+- NAME? 'Dumaing' (2x) vs 'Dumating' (12x) — same person/place spelled two ways?
+- NAME? 'Eli' (38x) vs 'Eliu' (1x) — same person/place spelled two ways?
+- NAME? 'Filisteo' (144x) vs 'Filisteong' (8x) — same person/place spelled two ways?
+- NAME? 'Gaano' (1x) vs 'Paano' (3x) — same person/place spelled two ways?
+- NAME? 'Gagawin' (2x) vs 'Gawin' (5x) — same person/place spelled two ways?
+- NAME? 'Galim' (1x) vs 'Galit' (2x) — same person/place spelled two ways?
+- NAME? 'Habulin' (1x) vs 'Hahabulin' (1x) — same person/place spelled two ways?
+- NAME? 'Halika' (7x) vs 'Halikayo' (1x) — same person/place spelled two ways?
+- NAME? 'Hangga' (1x) vs 'Hanggang' (3x) — same person/place spelled two ways?
+- NAME? 'Hebreo' (6x) vs 'Hebreong' (2x) — same person/place spelled two ways?
+- NAME? 'Hebreo' (6x) vs 'Hebron' (1x) — same person/place spelled two ways?
+- NAME? 'Hebreong' (2x) vs 'Hebron' (1x) — same person/place spelled two ways?
+- NAME? 'Hinagkan' (1x) vs 'Hinalikan' (1x) — same person/place spelled two ways?
+- NAME? 'Hinahanap' (1x) vs 'Hinanap' (1x) — same person/place spelled two ways?
+- NAME? 'Hindi' (59x) vs 'Hinding' (1x) — same person/place spelled two ways?
+- NAME? 'Hinding' (1x) vs 'Hiningi' (1x) — same person/place spelled two ways?
+- NAME? 'Humanap' (1x) vs 'Humanay' (2x) — same person/place spelled two ways?
+- NAME? 'Humayo' (4x) vs 'Tumayo' (1x) — same person/place spelled two ways?
+- NAME? 'Ibalik' (1x) vs 'Ibinalik' (2x) — same person/place spelled two ways?
+- NAME? 'Ibibigay' (8x) vs 'Ibigay' (4x) — same person/place spelled two ways?
+- NAME? 'Ibibigay' (8x) vs 'Ibinigay' (3x) — same person/place spelled two ways?
+- NAME? 'Ibigay' (4x) vs 'Ibinigay' (3x) — same person/place spelled two ways?
+- NAME? 'Ibinalik' (2x) vs 'Ibinalita' (3x) — same person/place spelled two ways?
+- NAME? 'Ilagay' (2x) vs 'Inilagay' (1x) — same person/place spelled two ways?
+- NAME? 'Ililigtas' (1x) vs 'Iniligtas' (1x) — same person/place spelled two ways?
+- NAME? 'Iniingatan' (1x) vs 'Iningatan' (1x) — same person/place spelled two ways?
+- NAME? 'Ipakita' (1x) vs 'Ipinakita' (1x) — same person/place spelled two ways?
+- NAME? 'Ipanalangin' (1x) vs 'Nanalangin' (1x) — same person/place spelled two ways?
+- NAME? 'Isama' (1x) vs 'Isinama' (1x) — same person/place spelled two ways?
+- NAME? 'Isinakay' (1x) vs 'Isinama' (1x) — same person/place spelled two ways?
+- NAME? 'Isinukbit' (1x) vs 'Isukbit' (1x) — same person/place spelled two ways?
+- NAME? 'Israelita' (16x) vs 'Israelitang' (2x) — same person/place spelled two ways?
+- NAME? 'Isusugo' (1x) vs 'Isusuko' (3x) — same person/place spelled two ways?
+- NAME? 'Itinaboy' (2x) vs 'Itinaya' (2x) — same person/place spelled two ways?
+- NAME? 'Iyo' (2x) vs 'Iyon' (3x) — same person/place spelled two ways?
+- NAME? 'Iyon' (3x) vs 'Iyong' (9x) — same person/place spelled two ways?
+- NAME? 'Jerameelita' (2x) vs 'Jezreelita' (2x) — same person/place spelled two ways?
+- NAME? 'Kakausapin' (1x) vs 'Kausapin' (1x) — same person/place spelled two ways?
+- NAME? 'Kanino' (2x) vs 'Kaninong' (2x) — same person/place spelled two ways?
+- NAME? 'Kanya' (7x) vs 'Kanyang' (24x) — same person/place spelled two ways?
+- NAME? 'Kanya' (7x) vs 'Kaya' (144x) — same person/place spelled two ways?
+- NAME? 'Kapag' (10x) vs 'Kapwa' (1x) — same person/place spelled two ways?
+- NAME? 'Kasama' (3x) vs 'Masama' (1x) — same person/place spelled two ways?
+- NAME? 'Kasama' (3x) vs 'Sasama' (1x) — same person/place spelled two ways?
+- NAME? 'Kinuha' (11x) vs 'Kinukuha' (1x) — same person/place spelled two ways?
+- NAME? 'Kukunin' (6x) vs 'Kunin' (2x) — same person/place spelled two ways?
+- NAME? 'Kulang' (1x) vs 'Kung' (26x) — same person/place spelled two ways?
+- NAME? 'Labis' (2x) vs 'Lais' (1x) — same person/place spelled two ways?
+- NAME? 'Labis' (2x) vs 'Libis' (2x) — same person/place spelled two ways?
+- NAME? 'Lulusong' (1x) vs 'Lumusong' (1x) — same person/place spelled two ways?
+- NAME? 'Lumalapit' (1x) vs 'Lumapit' (8x) — same person/place spelled two ways?
+- NAME? 'Maaga' (2x) vs 'Maagang' (1x) — same person/place spelled two ways?
+- NAME? 'Maagang' (1x) vs 'Masayang' (1x) — same person/place spelled two ways?
+- NAME? 'Maagang' (1x) vs 'Talagang' (2x) — same person/place spelled two ways?
+- NAME? 'Magkakaroon' (1x) vs 'Nagkaroon' (2x) — same person/place spelled two ways?
+- NAME? 'Magmadali' (2x) vs 'Nagmadali' (1x) — same person/place spelled two ways?
+- NAME? 'Magmadali' (2x) vs 'Nagmamadali' (1x) — same person/place spelled two ways?
+- NAME? 'Magsalita' (2x) vs 'Nagsalita' (1x) — same person/place spelled two ways?
+- NAME? 'Magsalita' (2x) vs 'Nagsasalita' (1x) — same person/place spelled two ways?
+- NAME? 'Mahigit' (1x) vs 'Mahigpit' (1x) — same person/place spelled two ways?
+- NAME? 'Makikipagtipan' (1x) vs 'Makipagtipan' (1x) — same person/place spelled two ways?
+- NAME? 'Makikita' (1x) vs 'Nakikita' (1x) — same person/place spelled two ways?
+- NAME? 'Makinig' (3x) vs 'Nakinig' (1x) — same person/place spelled two ways?
+- NAME? 'Mamula' (1x) vs 'Mula' (8x) — same person/place spelled two ways?
+- NAME? 'Manatili' (1x) vs 'Nanatili' (2x) — same person/place spelled two ways?
+- NAME? 'Masama' (1x) vs 'Sasama' (1x) — same person/place spelled two ways?
+- NAME? 'Matakot' (1x) vs 'Natakot' (1x) — same person/place spelled two ways?
+- NAME? 'Matanda' (1x) vs 'Matandang' (1x) — same person/place spelled two ways?
+- NAME? 'Nabal' (20x) vs 'Nabali' (2x) — same person/place spelled two ways?
+- NAME? 'Nabal' (20x) vs 'Nabuwal' (1x) — same person/place spelled two ways?
+- NAME? 'Nabali' (2x) vs 'Nabawi' (1x) — same person/place spelled two ways?
+- NAME? 'Nabali' (2x) vs 'Naibalik' (2x) — same person/place spelled two ways?
+- NAME? 'Nag' (1x) vs 'Nang' (69x) — same person/place spelled two ways?
+- NAME? 'Nagalit' (1x) vs 'Nagsalita' (1x) — same person/place spelled two ways?
+- NAME? 'Naghain' (1x) vs 'Naghanap' (1x) — same person/place spelled two ways?
+- NAME? 'Nagkampo' (2x) vs 'Nakaupo' (1x) — same person/place spelled two ways?
+- NAME? 'Nagkasala' (5x) vs 'Nagsasalita' (1x) — same person/place spelled two ways?
+- NAME? 'Nagmadali' (1x) vs 'Nagmamadali' (1x) — same person/place spelled two ways?
+- NAME? 'Nagsalita' (1x) vs 'Nagsasalita' (1x) — same person/place spelled two ways?
+- NAME? 'Nagtanong' (9x) vs 'Nagtatanong' (1x) — same person/place spelled two ways?
+- NAME? 'Nagtayo' (1x) vs 'Nakatayo' (1x) — same person/place spelled two ways?
+- NAME? 'Nahirang' (1x) vs 'Pahiran' (1x) — same person/place spelled two ways?
+- NAME? 'Nakatayo' (1x) vs 'Namatay' (1x) — same person/place spelled two ways?
+- NAME? 'Nakikita' (1x) vs 'Nakita' (10x) — same person/place spelled two ways?
+- NAME? 'Nakinig' (1x) vs 'Nanginig' (1x) — same person/place spelled two ways?
+- NAME? 'Nakinig' (1x) vs 'Narinig' (6x) — same person/place spelled two ways?
+- NAME? 'Nanatili' (2x) vs 'Nanatiling' (1x) — same person/place spelled two ways?
+- NAME? 'Nang' (69x) vs 'Niyang' (2x) — same person/place spelled two ways?
+- NAME? 'Nanginig' (1x) vs 'Narinig' (6x) — same person/place spelled two ways?
+- NAME? 'Naniwala' (1x) vs 'Nawala' (2x) — same person/place spelled two ways?
+- NAME? 'Napakabata' (1x) vs 'Napakabigat' (1x) — same person/place spelled two ways?
+- NAME? 'Napakabata' (1x) vs 'Napakabuti' (1x) — same person/place spelled two ways?
+- NAME? 'Napakabata' (1x) vs 'Napakasama' (1x) — same person/place spelled two ways?
+- NAME? 'Napakarami' (1x) vs 'Napakasama' (1x) — same person/place spelled two ways?
+- NAME? 'Napakasama' (1x) vs 'Napakayaman' (1x) — same person/place spelled two ways?
+- NAME? 'Naparito' (2x) vs 'Narito' (16x) — same person/place spelled two ways?
+- NAME? 'Narinig' (6x) vs 'Naririnig' (1x) — same person/place spelled two ways?
+- NAME? 'Naroon' (6x) vs 'Noon' (7x) — same person/place spelled two ways?
+- NAME? 'Nasa' (3x) vs 'Nasaan' (1x) — same person/place spelled two ways?
+- NAME? 'Natakot' (1x) vs 'Natatakot' (1x) — same person/place spelled two ways?
+- NAME? 'Ngayon' (7x) vs 'Ngayong' (1x) — same person/place spelled two ways?
+- NAME? 'Niya' (34x) vs 'Niyang' (2x) — same person/place spelled two ways?
+- NAME? 'Niyang' (2x) vs 'Siyang' (2x) — same person/place spelled two ways?
+- NAME? 'Noon' (7x) vs 'Noong' (2x) — same person/place spelled two ways?
+- NAME? 'Paano' (3x) vs 'Paran' (1x) — same person/place spelled two ways?
+- NAME? 'Pabalikin' (1x) vs 'Pagbalik' (1x) — same person/place spelled two ways?
+- NAME? 'Pagpasok' (4x) vs 'Papasok' (1x) — same person/place spelled two ways?
+- NAME? 'Pahiran' (1x) vs 'Papahiran' (1x) — same person/place spelled two ways?
+- NAME? 'Pahiran' (1x) vs 'Paran' (1x) — same person/place spelled two ways?
+- NAME? 'Pahiran' (1x) vs 'Pinahiran' (1x) — same person/place spelled two ways?
+- NAME? 'Pakinggan' (2x) vs 'Pinakinggan' (1x) — same person/place spelled two ways?
+- NAME? 'Palti' (1x) vs 'Pati' (2x) — same person/place spelled two ways?
+- NAME? 'Pananagutin' (1x) vs 'Papanagutin' (1x) — same person/place spelled two ways?
+- NAME? 'Papatayin' (1x) vs 'Patayin' (1x) — same person/place spelled two ways?
+- NAME? 'Patay' (2x) vs 'Patayin' (1x) — same person/place spelled two ways?
+- NAME? 'Patay' (2x) vs 'Pumatay' (1x) — same person/place spelled two ways?
+- NAME? 'Pinahipan' (1x) vs 'Pinahiran' (1x) — same person/place spelled two ways?
+- NAME? 'Pinahipan' (1x) vs 'Pinahirapan' (1x) — same person/place spelled two ways?
+- NAME? 'Pinahiran' (1x) vs 'Pinahirapan' (1x) — same person/place spelled two ways?
+- NAME? 'Pinahiran' (1x) vs 'Pinaraan' (2x) — same person/place spelled two ways?
+- NAME? 'Pinunit' (1x) vs 'Punit' (1x) — same person/place spelled two ways?
+- NAME? 'Pinutol' (1x) vs 'Putol' (1x) — same person/place spelled two ways?
+- NAME? 'Pumunta' (6x) vs 'Pupunta' (1x) — same person/place spelled two ways?
+- NAME? 'Sabihin' (4x) vs 'Sasabihin' (2x) — same person/place spelled two ways?
+- NAME? 'Samuel' (133x) vs 'Saul' (309x) — same person/place spelled two ways?
+- NAME? 'Sela' (1x) vs 'Selsa' (1x) — same person/place spelled two ways?
+- NAME? 'Sen' (1x) vs 'Sene' (1x) — same person/place spelled two ways?
+- NAME? 'Shilo' (1x) vs 'Silo' (9x) — same person/place spelled two ways?
+- NAME? 'Siclag' (7x) vs 'Sila' (2x) — same person/place spelled two ways?
+- NAME? 'Sinabi' (142x) vs 'Sinasabi' (1x) — same person/place spelled two ways?
+- NAME? 'Sinamahan' (1x) vs 'Tinamaan' (1x) — same person/place spelled two ways?
+- NAME? 'Siya' (23x) vs 'Siyang' (2x) — same person/place spelled two ways?
+- NAME? 'Tinanggap' (1x) vs 'Tinangka' (1x) — same person/place spelled two ways?
+- NAME? 'Tiniyak' (1x) vs 'Tiyak' (5x) — same person/place spelled two ways?
+- NAME? 'Tipan' (4x) vs 'Tipanan' (1x) — same person/place spelled two ways?
+- NAME? 'Tiyak' (5x) vs 'Tiyakin' (1x) — same person/place spelled two ways?
+- NAME? 'Totoo' (1x) vs 'Totoong' (2x) — same person/place spelled two ways?
+- NAME? 'Tumigil' (1x) vs 'Tumingin' (1x) — same person/place spelled two ways?
+- NAME? 'Umaahon' (2x) vs 'Umahon' (5x) — same person/place spelled two ways?
+- NAME? 'Wala' (13x) vs 'Walang' (9x) — same person/place spelled two ways?
+- 1 Samuel 1: NAME — Zophim is Zofim in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 2: NAME — Belial is Belial in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 2: NAME — Sheol is Sheol in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 4: NAME — Egypt is Egipto in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 4: NAME — Ithamar is Itamar in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 4: NAME — Moreover is Moreover in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 6: NAME — Egypt is Egipto in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 6: NAME — Perizzites is Ferezeo in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 7: NAME — Car is Car in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 10: NAME — Belial is Belial in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 13: NAME — Ephraim is Efraim in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 14: NAME — Jishai is Jesse in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 17: NAME — Benjamite is Benjamita in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 17: NAME — Dammim is Damim in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 21: NAME — Almoni is Almoni in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 22: NAME — Ramah is Rama in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 23: NAME — Nachon is Nacon in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 26: NAME — Chalil is Halil in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 26: NAME — Nacon is Nacon in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 27: NAME — Sharon is Saron in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 28: NAME — Conjure is Conjure in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 30: NAME — Berach is Beraca in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 30: NAME — Carmel is Carmelo in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 30: NAME — Keilah is Keila in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Balita' (5x) vs 'Balitang' (1x) — same person/place spelled two ways?
+- NAME? 'Jesu' (5x) vs 'Jesus' (11x) — same person/place spelled two ways?
+- NAME? 'Panginoon' (13x) vs 'Panginoong' (11x) — same person/place spelled two ways?
+- NAME? 'Jesu' (2x) vs 'Jesus' (12x) — same person/place spelled two ways?
+- NAME? 'Kanya' (2x) vs 'Kanyang' (2x) — same person/place spelled two ways?
+- NAME? 'Kanya' (2x) vs 'Kaya' (4x) — same person/place spelled two ways?
+- NAME? 'Panginoon' (4x) vs 'Panginoong' (2x) — same person/place spelled two ways?
+- 1 Timothy 3: NAME — Moreover is Moreover in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Abias' (15x) vs 'Ahias' (2x) — same person/place spelled two ways?
+- NAME? 'Adaias' (1x) vs 'Asaias' (1x) — same person/place spelled two ways?
+- NAME? 'Adoraim' (1x) vs 'Adoram' (1x) — same person/place spelled two ways?
+- NAME? 'Adoram' (1x) vs 'Aram' (6x) — same person/place spelled two ways?
+- NAME? 'Akin' (3x) vs 'Aking' (27x) — same person/place spelled two ways?
+- NAME? 'Aking' (27x) vs 'Aming' (1x) — same person/place spelled two ways?
+- NAME? 'Amarias' (2x) vs 'Amasias' (20x) — same person/place spelled two ways?
+- NAME? 'Amarias' (2x) vs 'Azarias' (12x) — same person/place spelled two ways?
+- NAME? 'Amarias' (2x) vs 'Semarias' (1x) — same person/place spelled two ways?
+- NAME? 'Amasa' (1x) vs 'Amasai' (1x) — same person/place spelled two ways?
+- NAME? 'Amasa' (1x) vs 'Amasias' (20x) — same person/place spelled two ways?
+- NAME? 'Ammon' (3x) vs 'Amon' (6x) — same person/place spelled two ways?
+- NAME? 'Arabe' (3x) vs 'Arabeng' (1x) — same person/place spelled two ways?
+- NAME? 'Aram' (6x) vs 'Arameo' (1x) — same person/place spelled two ways?
+- NAME? 'Asa' (30x) vs 'Asaf' (6x) — same person/place spelled two ways?
+- NAME? 'Asaias' (1x) vs 'Isaias' (3x) — same person/place spelled two ways?
+- NAME? 'Aser' (1x) vs 'Ashera' (11x) — same person/place spelled two ways?
+- NAME? 'Atai' (1x) vs 'Atalia' (9x) — same person/place spelled two ways?
+- NAME? 'Azalias' (1x) vs 'Azarias' (12x) — same person/place spelled two ways?
+- NAME? 'Azalias' (1x) vs 'Azazias' (1x) — same person/place spelled two ways?
+- NAME? 'Azarias' (12x) vs 'Azazias' (1x) — same person/place spelled two ways?
+- NAME? 'Baal' (7x) vs 'Baalat' (1x) — same person/place spelled two ways?
+- NAME? 'Baal' (7x) vs 'Banal' (1x) — same person/place spelled two ways?
+- NAME? 'Bibigyan' (1x) vs 'Bigyan' (1x) — same person/place spelled two ways?
+- NAME? 'Bibigyan' (1x) vs 'Binigyan' (4x) — same person/place spelled two ways?
+- NAME? 'Bigyan' (1x) vs 'Binigyan' (4x) — same person/place spelled two ways?
+- NAME? 'Bilang' (1x) vs 'Binilang' (2x) — same person/place spelled two ways?
+- NAME? 'Bilang' (1x) vs 'Silang' (1x) — same person/place spelled two ways?
+- NAME? 'Binalaan' (1x) vs 'Binalutan' (4x) — same person/place spelled two ways?
+- NAME? 'Binihag' (2x) vs 'Binilang' (2x) — same person/place spelled two ways?
+- NAME? 'Dagat' (7x) vs 'Dapat' (1x) — same person/place spelled two ways?
+- NAME? 'Dako' (4x) vs 'Dakong' (1x) — same person/place spelled two ways?
+- NAME? 'Dalawampu' (8x) vs 'Dalawampung' (1x) — same person/place spelled two ways?
+- NAME? 'Dalawang' (1x) vs 'Ikalawang' (1x) — same person/place spelled two ways?
+- NAME? 'Dapat' (1x) vs 'Tapat' (1x) — same person/place spelled two ways?
+- NAME? 'Daraing' (1x) vs 'Maraming' (1x) — same person/place spelled two ways?
+- NAME? 'Dinala' (6x) vs 'Dinalang' (1x) — same person/place spelled two ways?
+- NAME? 'Eliab' (1x) vs 'Elias' (1x) — same person/place spelled two ways?
+- NAME? 'Elisafan' (1x) vs 'Elisafat' (1x) — same person/place spelled two ways?
+- NAME? 'Elisafan' (1x) vs 'Elisama' (1x) — same person/place spelled two ways?
+- NAME? 'Elisafat' (1x) vs 'Elisama' (1x) — same person/place spelled two ways?
+- NAME? 'Ginagawa' (1x) vs 'Ginawa' (27x) — same person/place spelled two ways?
+- NAME? 'Ginawa' (27x) vs 'Ginawang' (2x) — same person/place spelled two ways?
+- NAME? 'Hanani' (3x) vs 'Hananias' (1x) — same person/place spelled two ways?
+- NAME? 'Hari' (6x) vs 'Haring' (44x) — same person/place spelled two ways?
+- NAME? 'Heteo' (2x) vs 'Heveo' (1x) — same person/place spelled two ways?
+- NAME? 'Hinanap' (2x) vs 'Hinarap' (1x) — same person/place spelled two ways?
+- NAME? 'Hiram' (3x) vs 'Huram' (8x) — same person/place spelled two ways?
+- NAME? 'Humanay' (1x) vs 'Humanda' (1x) — same person/place spelled two ways?
+- NAME? 'Humanda' (1x) vs 'Tumanda' (1x) — same person/place spelled two ways?
+- NAME? 'Humayo' (2x) vs 'Tumayo' (10x) — same person/place spelled two ways?
+- NAME? 'Humingi' (1x) vs 'Tumingin' (1x) — same person/place spelled two ways?
+- NAME? 'Ibalik' (1x) vs 'Ibinalik' (2x) — same person/place spelled two ways?
+- NAME? 'Ibigay' (1x) vs 'Ibinigay' (8x) — same person/place spelled two ways?
+- NAME? 'Ihanda' (1x) vs 'Inihanda' (1x) — same person/place spelled two ways?
+- NAME? 'Ilabas' (2x) vs 'Inilabas' (1x) — same person/place spelled two ways?
+- NAME? 'Ilagay' (1x) vs 'Inilagay' (8x) — same person/place spelled two ways?
+- NAME? 'Ilang' (1x) vs 'Isang' (2x) — same person/place spelled two ways?
+- NAME? 'Ilayo' (1x) vs 'Itayo' (1x) — same person/place spelled two ways?
+- NAME? 'Inakay' (1x) vs 'Isinakay' (2x) — same person/place spelled two ways?
+- NAME? 'Inihanda' (1x) vs 'Inihandog' (1x) — same person/place spelled two ways?
+- NAME? 'Isinakay' (2x) vs 'Isinama' (1x) — same person/place spelled two ways?
+- NAME? 'Isinakay' (2x) vs 'Isinara' (2x) — same person/place spelled two ways?
+- NAME? 'Isinama' (1x) vs 'Isinara' (2x) — same person/place spelled two ways?
+- NAME? 'Ismael' (2x) vs 'Israel' (162x) — same person/place spelled two ways?
+- NAME? 'Israelita' (21x) vs 'Israelitang' (4x) — same person/place spelled two ways?
+- NAME? 'Itaas' (1x) vs 'Itinaas' (1x) — same person/place spelled two ways?
+- NAME? 'Itayo' (1x) vs 'Itinayo' (5x) — same person/place spelled two ways?
+- NAME? 'Itinayo' (5x) vs 'Itinayong' (2x) — same person/place spelled two ways?
+- NAME? 'Jahat' (1x) vs 'Lahat' (2x) — same person/place spelled two ways?
+- NAME? 'Jahat' (1x) vs 'Mahat' (2x) — same person/place spelled two ways?
+- NAME? 'Jahat' (1x) vs 'Nahat' (1x) — same person/place spelled two ways?
+- NAME? 'Jaquin' (1x) vs 'Joaquin' (2x) — same person/place spelled two ways?
+- NAME? 'Jehiel' (4x) vs 'Jeiel' (4x) — same person/place spelled two ways?
+- NAME? 'Jehohanan' (1x) vs 'Johanan' (2x) — same person/place spelled two ways?
+- NAME? 'Jeroboam' (21x) vs 'Jeroham' (1x) — same person/place spelled two ways?
+- NAME? 'Jerusa' (1x) vs 'Jeus' (1x) — same person/place spelled two ways?
+- NAME? 'Joa' (2x) vs 'Joah' (1x) — same person/place spelled two ways?
+- NAME? 'Joa' (2x) vs 'Joas' (16x) — same person/place spelled two ways?
+- NAME? 'Joacaz' (3x) vs 'Joachaz' (6x) — same person/place spelled two ways?
+- NAME? 'Joadan' (1x) vs 'Joiada' (21x) — same person/place spelled two ways?
+- NAME? 'Joadan' (1x) vs 'Jordan' (1x) — same person/place spelled two ways?
+- NAME? 'Joas' (16x) vs 'Josias' (17x) — same person/place spelled two ways?
+- NAME? 'Kaban' (12x) vs 'Kabanal' (4x) — same person/place spelled two ways?
+- NAME? 'Kanya' (10x) vs 'Kanyang' (45x) — same person/place spelled two ways?
+- NAME? 'Kanya' (10x) vs 'Kaya' (66x) — same person/place spelled two ways?
+- NAME? 'Kasama' (4x) vs 'Sasama' (1x) — same person/place spelled two ways?
+- NAME? 'Kinatay' (7x) vs 'Pinatay' (3x) — same person/place spelled two ways?
+- NAME? 'Kinatay' (7x) vs 'Pinatayo' (1x) — same person/place spelled two ways?
+- NAME? 'Kumapit' (1x) vs 'Lumapit' (1x) — same person/place spelled two ways?
+- NAME? 'Lahat' (2x) vs 'Mahat' (2x) — same person/place spelled two ways?
+- NAME? 'Lahat' (2x) vs 'Nahat' (1x) — same person/place spelled two ways?
+- NAME? 'Lakas' (1x) vs 'Lumakas' (1x) — same person/place spelled two ways?
+- NAME? 'Lalong' (2x) vs 'Walong' (3x) — same person/place spelled two ways?
+- NAME? 'Levita' (58x) vs 'Levitang' (7x) — same person/place spelled two ways?
+- NAME? 'Libio' (2x) vs 'Libis' (3x) — same person/place spelled two ways?
+- NAME? 'Lumabas' (8x) vs 'Lumakas' (1x) — same person/place spelled two ways?
+- NAME? 'Lumakad' (4x) vs 'Lumakas' (1x) — same person/place spelled two ways?
+- NAME? 'Lumakas' (1x) vs 'Tumakas' (1x) — same person/place spelled two ways?
+- NAME? 'Lungsod' (6x) vs 'Lunsod' (8x) — same person/place spelled two ways?
+- NAME? 'Maaca' (4x) vs 'Maaga' (1x) — same person/place spelled two ways?
+- NAME? 'Maaga' (1x) vs 'Maagang' (1x) — same person/place spelled two ways?
+- NAME? 'Maaseias' (4x) vs 'Manases' (19x) — same person/place spelled two ways?
+- NAME? 'Mabuhay' (1x) vs 'Nabuhay' (1x) — same person/place spelled two ways?
+- NAME? 'Magkaroon' (1x) vs 'Nagkaroon' (4x) — same person/place spelled two ways?
+- NAME? 'Magpakatatag' (2x) vs 'Nagpakatatag' (2x) — same person/place spelled two ways?
+- NAME? 'Magpapadala' (1x) vs 'Nagpadala' (1x) — same person/place spelled two ways?
+- NAME? 'Mahalat' (1x) vs 'Mahat' (2x) — same person/place spelled two ways?
+- NAME? 'Mahat' (2x) vs 'Nahat' (1x) — same person/place spelled two ways?
+- NAME? 'Makalipas' (1x) vs 'Pagkalipas' (1x) — same person/place spelled two ways?
+- NAME? 'Makikita' (1x) vs 'Makita' (1x) — same person/place spelled two ways?
+- NAME? 'Makita' (1x) vs 'Nakita' (2x) — same person/place spelled two ways?
+- NAME? 'Marami' (4x) vs 'Maraming' (1x) — same person/place spelled two ways?
+- NAME? 'Mataas' (2x) vs 'Matanias' (2x) — same person/place spelled two ways?
+- NAME? 'Matan' (1x) vs 'Natan' (2x) — same person/place spelled two ways?
+- NAME? 'Matapos' (1x) vs 'Natapos' (1x) — same person/place spelled two ways?
+- NAME? 'Nag' (3x) vs 'Nang' (49x) — same person/place spelled two ways?
+- NAME? 'Nagalak' (3x) vs 'Nagdala' (3x) — same person/place spelled two ways?
+- NAME? 'Nagalit' (2x) vs 'Nagsalita' (3x) — same person/place spelled two ways?
+- NAME? 'Nagbayad' (1x) vs 'Nagsaya' (2x) — same person/place spelled two ways?
+- NAME? 'Nagdala' (3x) vs 'Nagpadala' (1x) — same person/place spelled two ways?
+- NAME? 'Naghanda' (1x) vs 'Naghandog' (4x) — same person/place spelled two ways?
+- NAME? 'Naging' (3x) vs 'Nang' (49x) — same person/place spelled two ways?
+- NAME? 'Nagkatay' (1x) vs 'Nagtayo' (10x) — same person/place spelled two ways?
+- NAME? 'Nagkatay' (1x) vs 'Nakatayo' (2x) — same person/place spelled two ways?
+- NAME? 'Nagkatay' (1x) vs 'Namatay' (8x) — same person/place spelled two ways?
+- NAME? 'Naglagay' (5x) vs 'Nagtalaga' (1x) — same person/place spelled two ways?
+- NAME? 'Nagpagawa' (5x) vs 'Napangasawa' (1x) — same person/place spelled two ways?
+- NAME? 'Nagpasugo' (1x) vs 'Nagsugo' (1x) — same person/place spelled two ways?
+- NAME? 'Nagsugo' (1x) vs 'Nagsunog' (1x) — same person/place spelled two ways?
+- NAME? 'Nagtaksil' (1x) vs 'Pagtataksil' (2x) — same person/place spelled two ways?
+- NAME? 'Nagtayo' (10x) vs 'Nakatayo' (2x) — same person/place spelled two ways?
+- NAME? 'Nakakita' (1x) vs 'Nakita' (2x) — same person/place spelled two ways?
+- NAME? 'Nakatayo' (2x) vs 'Namatay' (8x) — same person/place spelled two ways?
+- NAME? 'Nang' (49x) vs 'Niyang' (3x) — same person/place spelled two ways?
+- NAME? 'Napakalaki' (1x) vs 'Napakarami' (4x) — same person/place spelled two ways?
+- NAME? 'Napakarami' (4x) vs 'Napakaraming' (3x) — same person/place spelled two ways?
+- NAME? 'Naroon' (3x) vs 'Noon' (3x) — same person/place spelled two ways?
+- NAME? 'Ngayon' (13x) vs 'Ngayong' (1x) — same person/place spelled two ways?
+- NAME? 'Niya' (24x) vs 'Niyang' (3x) — same person/place spelled two ways?
+- NAME? 'Niyang' (3x) vs 'Siyang' (1x) — same person/place spelled two ways?
+- NAME? 'Noon' (3x) vs 'Noong' (9x) — same person/place spelled two ways?
+- NAME? 'Obadias' (2x) vs 'Zebadias' (2x) — same person/place spelled two ways?
+- NAME? 'Padalhan' (1x) vs 'Pinadalhan' (1x) — same person/place spelled two ways?
+- NAME? 'Pagkalipas' (1x) vs 'Paglipas' (1x) — same person/place spelled two ways?
+- NAME? 'Paskuwa' (16x) vs 'Paskuwang' (3x) — same person/place spelled two ways?
+- NAME? 'Pinalabas' (1x) vs 'Pinalakas' (2x) — same person/place spelled two ways?
+- NAME? 'Pinangalanan' (1x) vs 'Pinarangalan' (1x) — same person/place spelled two ways?
+- NAME? 'Pinatay' (3x) vs 'Pinatayo' (1x) — same person/place spelled two ways?
+- NAME? 'Pinatay' (3x) vs 'Pinatibay' (2x) — same person/place spelled two ways?
+- NAME? 'Pinatayo' (1x) vs 'Pinatibay' (2x) — same person/place spelled two ways?
+- NAME? 'Pumunta' (9x) vs 'Pupunta' (1x) — same person/place spelled two ways?
+- NAME? 'Remalias' (1x) vs 'Semaias' (8x) — same person/place spelled two ways?
+- NAME? 'Saang' (1x) vs 'Safan' (8x) — same person/place spelled two ways?
+- NAME? 'Samaria' (8x) vs 'Semarias' (1x) — same person/place spelled two ways?
+- NAME? 'Secanias' (1x) vs 'Semaias' (8x) — same person/place spelled two ways?
+- NAME? 'Sefatias' (1x) vs 'Semaias' (8x) — same person/place spelled two ways?
+- NAME? 'Semaias' (8x) vs 'Semarias' (1x) — same person/place spelled two ways?
+- NAME? 'Sibia' (1x) vs 'Siria' (8x) — same person/place spelled two ways?
+- NAME? 'Silang' (1x) vs 'Siyang' (1x) — same person/place spelled two ways?
+- NAME? 'Simeon' (2x) vs 'Sion' (1x) — same person/place spelled two ways?
+- NAME? 'Sina' (3x) vs 'Sinabi' (30x) — same person/place spelled two ways?
+- NAME? 'Sinabi' (30x) vs 'Sinasabi' (1x) — same person/place spelled two ways?
+- NAME? 'Sinunod' (1x) vs 'Sinunog' (2x) — same person/place spelled two ways?
+- NAME? 'Siya' (27x) vs 'Siyang' (1x) — same person/place spelled two ways?
+- NAME? 'Takat' (1x) vs 'Tapat' (1x) — same person/place spelled two ways?
+- NAME? 'Tinulungan' (1x) vs 'Tulungan' (1x) — same person/place spelled two ways?
+- NAME? 'Tipan' (2x) vs 'Tipanan' (4x) — same person/place spelled two ways?
+- NAME? 'Tirio' (1x) vs 'Tiro' (2x) — same person/place spelled two ways?
+- NAME? 'Tumigil' (1x) vs 'Tumingin' (1x) — same person/place spelled two ways?
+- NAME? 'Uriel' (1x) vs 'Uziel' (1x) — same person/place spelled two ways?
+- NAME? 'Wala' (5x) vs 'Walang' (10x) — same person/place spelled two ways?
+- NAME? 'Walang' (10x) vs 'Walong' (3x) — same person/place spelled two ways?
+- NAME? 'Zicri' (3x) vs 'Zimri' (1x) — same person/place spelled two ways?
+- 2 Chronicles 3: NAME — Ophir is Ofir in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 5: NAME — Levitical is Levitico in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 8: NAME — Zobah is Soba in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 11: NAME — Baiah is Baias in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 11: NAME — Zechariah is Zacarias in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 11: NAME — Zeror is Zeror in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 12: NAME — Pharaoh is Faraon in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 13: NAME — Belial is Belial in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 13: NAME — Gibeon is Gabaon in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 15: NAME — David is David in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 17: NAME — Amasai is Amasai in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 17: NAME — Eliashib is Eliasib in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 17: NAME — Moreover is Moreover in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 18: NAME — Ammon is Ammon in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 19: NAME — Moreover is Moreover in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 21: NAME — Ahaziah is Ochozias in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 21: NAME — Jehieli is Jehieli in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 23: NAME — Jehoram is Joram in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 23: NAME — Levitical is Levitico in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 24: NAME — Sheva is Seva in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 24: NAME — Yir is Ir in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 24: NAME — Yisov is Isvi in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 25: NAME — David is David in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 25: NAME — Israelite is Israelita in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 25: NAME — Yeho is Jeho in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 28: NAME — Moreover is Moreover in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 28: NAME — Shaul is Saul in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 28: NAME — Zechariah is Zacarias in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 29: NAME — Jaaziah is Jaazias in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 29: NAME — Shemiramoth is Semiramot in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 31: NAME — Negev is Negeb in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 32: NAME — Judeans is Judio in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 32: NAME — Moreover is Moreover in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 34: NAME — Harhas is Harhas in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 35: NAME — Jediael is Jediael in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 35: NAME — Johanan is Johanan in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 35: NAME — Nethaniah is Nethanias in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 35: NAME — Pharaoh is Faraon in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Balita' (7x) vs 'Balitang' (1x) — same person/place spelled two ways?
+- NAME? 'Jesu' (6x) vs 'Jesus' (12x) — same person/place spelled two ways?
+- NAME? 'Kanya' (9x) vs 'Kanyang' (6x) — same person/place spelled two ways?
+- NAME? 'Kanya' (9x) vs 'Kaya' (29x) — same person/place spelled two ways?
+- NAME? 'Mabigat' (1x) vs 'Magbigay' (1x) — same person/place spelled two ways?
+- NAME? 'Macedonia' (6x) vs 'Macedonio' (2x) — same person/place spelled two ways?
+- NAME? 'Naging' (1x) vs 'Nang' (2x) — same person/place spelled two ways?
+- NAME? 'Panginoon' (20x) vs 'Panginoong' (6x) — same person/place spelled two ways?
+- NAME? 'Siya' (10x) vs 'Siyang' (1x) — same person/place spelled two ways?
+- 2 Corinthians 4: NAME — Messiah is Mesias in the Bibles this language already reads; this chapter does not use it
+- 2 Corinthians 7: NAME — Corinthians is Corinto in the Bibles this language already reads; this chapter does not use it
+- 2 Corinthians 8: NAME — Jesus is Jesus in the Bibles this language already reads; this chapter does not use it
+- 2 Corinthians 10: NAME — Messiah is Mesias in the Bibles this language already reads; this chapter does not use it
+- 2 Corinthians 11: NAME — Messiah is Mesias in the Bibles this language already reads; this chapter does not use it
+- 2 Corinthians 13: NAME — Jesus is Jesus in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Adaias' (1x) vs 'Asaias' (2x) — same person/place spelled two ways?
+- NAME? 'Akala' (2x) vs 'Aklat' (21x) — same person/place spelled two ways?
+- NAME? 'Akin' (6x) vs 'Aking' (18x) — same person/place spelled two ways?
+- NAME? 'Ammon' (1x) vs 'Amon' (5x) — same person/place spelled two ways?
+- NAME? 'Aram' (13x) vs 'Arameo' (17x) — same person/place spelled two ways?
+- NAME? 'Arameo' (17x) vs 'Arameong' (1x) — same person/place spelled two ways?
+- NAME? 'Asaias' (2x) vs 'Isaias' (14x) — same person/place spelled two ways?
+- NAME? 'Asera' (3x) vs 'Ashera' (8x) — same person/place spelled two ways?
+- NAME? 'Asin' (1x) vs 'Ayusin' (1x) — same person/place spelled two ways?
+- NAME? 'Azalias' (1x) vs 'Azarias' (8x) — same person/place spelled two ways?
+- NAME? 'Baal' (28x) vs 'Banal' (1x) — same person/place spelled two ways?
+- NAME? 'Baasa' (1x) vs 'Basan' (1x) — same person/place spelled two ways?
+- NAME? 'Baladan' (1x) vs 'Binalaan' (1x) — same person/place spelled two ways?
+- NAME? 'Bigyan' (1x) vs 'Binigyan' (2x) — same person/place spelled two ways?
+- NAME? 'Binati' (1x) vs 'Binawi' (1x) — same person/place spelled two ways?
+- NAME? 'Binuksan' (3x) vs 'Buksan' (1x) — same person/place spelled two ways?
+- NAME? 'Bumahin' (1x) vs 'Bumaling' (1x) — same person/place spelled two ways?
+- NAME? 'Bumalik' (9x) vs 'Bumaling' (1x) — same person/place spelled two ways?
+- NAME? 'Dagat' (2x) vs 'Dapat' (1x) — same person/place spelled two ways?
+- NAME? 'Dalawampu' (9x) vs 'Dalawampung' (1x) — same person/place spelled two ways?
+- NAME? 'Dalhan' (1x) vs 'Dinalhan' (1x) — same person/place spelled two ways?
+- NAME? 'Dapat' (1x) vs 'Tapat' (1x) — same person/place spelled two ways?
+- NAME? 'Dinala' (5x) vs 'Dinalang' (5x) — same person/place spelled two ways?
+- NAME? 'Dinala' (5x) vs 'Dinalhan' (1x) — same person/place spelled two ways?
+- NAME? 'Dinalang' (5x) vs 'Dinalhan' (1x) — same person/place spelled two ways?
+- NAME? 'Edomita' (2x) vs 'Edomitang' (1x) — same person/place spelled two ways?
+- NAME? 'Ela' (4x) vs 'Elat' (4x) — same person/place spelled two ways?
+- NAME? 'Gaano' (1x) vs 'Paano' (2x) — same person/place spelled two ways?
+- NAME? 'Gadi' (2x) vs 'Gadita' (1x) — same person/place spelled two ways?
+- NAME? 'Gagaling' (2x) vs 'Gagawin' (1x) — same person/place spelled two ways?
+- NAME? 'Gagawin' (1x) vs 'Gawin' (1x) — same person/place spelled two ways?
+- NAME? 'Gedalias' (5x) vs 'Pedaias' (1x) — same person/place spelled two ways?
+- NAME? 'Ginawa' (28x) vs 'Ginawang' (2x) — same person/place spelled two ways?
+- NAME? 'Ginawa' (28x) vs 'Ginaya' (1x) — same person/place spelled two ways?
+- NAME? 'Ginawang' (2x) vs 'Tinawag' (8x) — same person/place spelled two ways?
+- NAME? 'Habor' (2x) vs 'Hasor' (1x) — same person/place spelled two ways?
+- NAME? 'Hala' (2x) vs 'Halika' (1x) — same person/place spelled two ways?
+- NAME? 'Halika' (1x) vs 'Halikayo' (1x) — same person/place spelled two ways?
+- NAME? 'Hari' (17x) vs 'Haring' (26x) — same person/place spelled two ways?
+- NAME? 'Hawakan' (1x) vs 'Hinawakan' (2x) — same person/place spelled two ways?
+- NAME? 'Humayo' (11x) vs 'Tumayo' (2x) — same person/place spelled two ways?
+- NAME? 'Humingi' (1x) vs 'Tumingin' (1x) — same person/place spelled two ways?
+- NAME? 'Ibigay' (6x) vs 'Ibinigay' (3x) — same person/place spelled two ways?
+- NAME? 'Ibinaba' (1x) vs 'Ibinayad' (1x) — same person/place spelled two ways?
+- NAME? 'Ibinibigay' (1x) vs 'Ibinigay' (3x) — same person/place spelled two ways?
+- NAME? 'Ibinuhos' (1x) vs 'Ibuhos' (1x) — same person/place spelled two ways?
+- NAME? 'Ihulog' (1x) vs 'Ilog' (11x) — same person/place spelled two ways?
+- NAME? 'Ilabas' (1x) vs 'Inilabas' (3x) — same person/place spelled two ways?
+- NAME? 'Iniaabot' (1x) vs 'Iniabot' (1x) — same person/place spelled two ways?
+- NAME? 'Ipadala' (1x) vs 'Ipinadala' (1x) — same person/place spelled two ways?
+- NAME? 'Ipinapatay' (1x) vs 'Pinapatay' (1x) — same person/place spelled two ways?
+- NAME? 'Isalang' (1x) vs 'Isang' (6x) — same person/place spelled two ways?
+- NAME? 'Isandok' (1x) vs 'Isinandok' (1x) — same person/place spelled two ways?
+- NAME? 'Isinakay' (3x) vs 'Isinama' (2x) — same person/place spelled two ways?
+- NAME? 'Ismael' (2x) vs 'Israel' (151x) — same person/place spelled two ways?
+- NAME? 'Itinago' (1x) vs 'Itinapon' (1x) — same person/place spelled two ways?
+- NAME? 'Itinago' (1x) vs 'Itinayo' (1x) — same person/place spelled two ways?
+- NAME? 'Itinanong' (2x) vs 'Itinapon' (1x) — same person/place spelled two ways?
+- NAME? 'Itinanong' (2x) vs 'Tinanong' (5x) — same person/place spelled two ways?
+- NAME? 'Itinapon' (1x) vs 'Itinayo' (1x) — same person/place spelled two ways?
+- NAME? 'Joas' (36x) vs 'Jonas' (1x) — same person/place spelled two ways?
+- NAME? 'Joas' (36x) vs 'Josias' (13x) — same person/place spelled two ways?
+- NAME? 'Kanya' (4x) vs 'Kanyang' (22x) — same person/place spelled two ways?
+- NAME? 'Kanya' (4x) vs 'Kaya' (96x) — same person/place spelled two ways?
+- NAME? 'Kasama' (1x) vs 'Sasama' (3x) — same person/place spelled two ways?
+- NAME? 'Kumapit' (1x) vs 'Lumapit' (4x) — same person/place spelled two ways?
+- NAME? 'Maaga' (1x) vs 'Matagal' (1x) — same person/place spelled two ways?
+- NAME? 'Mabubuhay' (1x) vs 'Mabuhay' (1x) — same person/place spelled two ways?
+- NAME? 'Mabuhay' (1x) vs 'Nabuhay' (1x) — same person/place spelled two ways?
+- NAME? 'Magdala' (1x) vs 'Magpadala' (1x) — same person/place spelled two ways?
+- NAME? 'Magdala' (1x) vs 'Nagdala' (2x) — same person/place spelled two ways?
+- NAME? 'Magpadala' (1x) vs 'Magpapadala' (2x) — same person/place spelled two ways?
+- NAME? 'Magpadala' (1x) vs 'Nagpadala' (3x) — same person/place spelled two ways?
+- NAME? 'Magpapadala' (2x) vs 'Nagpadala' (3x) — same person/place spelled two ways?
+- NAME? 'Makikita' (2x) vs 'Nakikita' (1x) — same person/place spelled two ways?
+- NAME? 'Manirahan' (1x) vs 'Nanirahan' (1x) — same person/place spelled two ways?
+- NAME? 'Matan' (1x) vs 'Natan' (1x) — same person/place spelled two ways?
+- NAME? 'Medo' (2x) vs 'Megido' (3x) — same person/place spelled two ways?
+- NAME? 'Muli' (1x) vs 'Muling' (2x) — same person/place spelled two ways?
+- NAME? 'Naaman' (15x) vs 'Nasaan' (4x) — same person/place spelled two ways?
+- NAME? 'Nabat' (1x) vs 'Nabot' (3x) — same person/place spelled two ways?
+- NAME? 'Nabat' (1x) vs 'Nebat' (11x) — same person/place spelled two ways?
+- NAME? 'Nag' (1x) vs 'Nang' (66x) — same person/place spelled two ways?
+- NAME? 'Nagalit' (1x) vs 'Nagsalita' (1x) — same person/place spelled two ways?
+- NAME? 'Nagdala' (2x) vs 'Nagpadala' (3x) — same person/place spelled two ways?
+- NAME? 'Naghari' (7x) vs 'Nangyari' (3x) — same person/place spelled two ways?
+- NAME? 'Naging' (2x) vs 'Nang' (66x) — same person/place spelled two ways?
+- NAME? 'Nagpasugo' (1x) vs 'Nagsugo' (2x) — same person/place spelled two ways?
+- NAME? 'Nagtayo' (5x) vs 'Nakatayo' (1x) — same person/place spelled two ways?
+- NAME? 'Nakakita' (1x) vs 'Nakikita' (1x) — same person/place spelled two ways?
+- NAME? 'Nakakita' (1x) vs 'Nakita' (5x) — same person/place spelled two ways?
+- NAME? 'Nakatayo' (1x) vs 'Namatay' (16x) — same person/place spelled two ways?
+- NAME? 'Nakikita' (1x) vs 'Nakita' (5x) — same person/place spelled two ways?
+- NAME? 'Nang' (66x) vs 'Niyang' (2x) — same person/place spelled two ways?
+- NAME? 'Nasa' (2x) vs 'Nasaan' (4x) — same person/place spelled two ways?
+- NAME? 'Nehusta' (1x) vs 'Nehustan' (1x) — same person/place spelled two ways?
+- NAME? 'Niya' (28x) vs 'Niyang' (2x) — same person/place spelled two ways?
+- NAME? 'Noon' (10x) vs 'Noong' (6x) — same person/place spelled two ways?
+- NAME? 'Paano' (2x) vs 'Paanong' (1x) — same person/place spelled two ways?
+- NAME? 'Pababayaan' (1x) vs 'Pabayaan' (2x) — same person/place spelled two ways?
+- NAME? 'Pabalikin' (1x) vs 'Pagbalik' (1x) — same person/place spelled two ways?
+- NAME? 'Pakinggan' (4x) vs 'Pinakinggan' (1x) — same person/place spelled two ways?
+- NAME? 'Papatayin' (1x) vs 'Patayin' (2x) — same person/place spelled two ways?
+- NAME? 'Parusahan' (1x) vs 'Pinarusahan' (1x) — same person/place spelled two ways?
+- NAME? 'Paskuwa' (1x) vs 'Paskuwang' (2x) — same person/place spelled two ways?
+- NAME? 'Pasok' (1x) vs 'Pinasok' (1x) — same person/place spelled two ways?
+- NAME? 'Pasok' (1x) vs 'Pumasok' (6x) — same person/place spelled two ways?
+- NAME? 'Patay' (1x) vs 'Patayin' (2x) — same person/place spelled two ways?
+- NAME? 'Patay' (1x) vs 'Pinatay' (5x) — same person/place spelled two ways?
+- NAME? 'Pedaias' (1x) vs 'Pekaias' (3x) — same person/place spelled two ways?
+- NAME? 'Pinagdudurog' (1x) vs 'Pinagdurog' (1x) — same person/place spelled two ways?
+- NAME? 'Pinagdudurog' (1x) vs 'Pinagdurug' (1x) — same person/place spelled two ways?
+- NAME? 'Pinagdurog' (1x) vs 'Pinagdurug' (1x) — same person/place spelled two ways?
+- NAME? 'Pinapatay' (1x) vs 'Pinatay' (5x) — same person/place spelled two ways?
+- NAME? 'Pinihit' (1x) vs 'Pinilit' (2x) — same person/place spelled two ways?
+- NAME? 'Pintuan' (3x) vs 'Pintuang' (1x) — same person/place spelled two ways?
+- NAME? 'Saan' (3x) vs 'Saang' (1x) — same person/place spelled two ways?
+- NAME? 'Saan' (3x) vs 'Safan' (10x) — same person/place spelled two ways?
+- NAME? 'Saang' (1x) vs 'Safan' (10x) — same person/place spelled two ways?
+- NAME? 'Sabihin' (5x) vs 'Sasabihin' (1x) — same person/place spelled two ways?
+- NAME? 'Safan' (10x) vs 'Safat' (2x) — same person/place spelled two ways?
+- NAME? 'Sibia' (1x) vs 'Siria' (17x) — same person/place spelled two ways?
+- NAME? 'Sinundan' (2x) vs 'Sinunod' (4x) — same person/place spelled two ways?
+- NAME? 'Sinunod' (4x) vs 'Sinunog' (5x) — same person/place spelled two ways?
+- NAME? 'Sumama' (2x) vs 'Sumamba' (1x) — same person/place spelled two ways?
+- NAME? 'Sunamita' (2x) vs 'Sunamitang' (1x) — same person/place spelled two ways?
+- NAME? 'Talikuran' (1x) vs 'Tinalikuran' (2x) — same person/place spelled two ways?
+- NAME? 'Tartac' (1x) vs 'Tartan' (1x) — same person/place spelled two ways?
+- NAME? 'Tifsa' (1x) vs 'Tirsa' (2x) — same person/place spelled two ways?
+- NAME? 'Tinanggap' (1x) vs 'Tinanggihan' (1x) — same person/place spelled two ways?
+- NAME? 'Tipan' (1x) vs 'Tipang' (1x) — same person/place spelled two ways?
+- NAME? 'Totoo' (1x) vs 'Totoong' (1x) — same person/place spelled two ways?
+- NAME? 'Urias' (5x) vs 'Uzias' (4x) — same person/place spelled two ways?
+- NAME? 'Wala' (11x) vs 'Walang' (8x) — same person/place spelled two ways?
+- NAME? 'Walang' (8x) vs 'Walong' (1x) — same person/place spelled two ways?
+- 2 Kings 3: NAME — Alas is Alas in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 5: NAME — Beth-remopham is Bet-refam in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 5: NAME — Debir is Debir in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 5: NAME — Israelite is Israelita in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 7: NAME — Egyptians is Egipcio in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 9: NAME — Beth-hog is Bet-hogla in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 9: NAME — Ramah is Rama in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 10: NAME — Manasseh is Manases in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 10: NAME — Nabat is Nabat in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 12: NAME — Millo is Milo in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 14: NAME — Torah is Torah in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 17: NAME — Assyrian is Asirio in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 18: NAME — Assyrian is Asirio in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 18: NAME — Assyrians is Asirio in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 19: NAME — Carmel is Carmelo in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 21: NAME — Moreover is Moreover in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 22: NAME — Buzah is Buz in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 22: NAME — Torah is Torah in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Jesu' (8x) vs 'Jesus' (1x) — same person/place spelled two ways?
+- NAME? 'Kanya' (4x) vs 'Kanyang' (6x) — same person/place spelled two ways?
+- NAME? 'Kanya' (4x) vs 'Kaya' (6x) — same person/place spelled two ways?
+- NAME? 'Niya' (10x) vs 'Niyang' (1x) — same person/place spelled two ways?
+- NAME? 'Panginoon' (12x) vs 'Panginoong' (4x) — same person/place spelled two ways?
+- 2 Peter 2: NAME — Jesus is Jesus in the Bibles this language already reads; this chapter does not use it
+- 2 Peter 3: NAME — Jesus is Jesus in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Abimelech' (1x) vs 'Ahimelech' (1x) — same person/place spelled two ways?
+- NAME? 'Abital' (1x) vs 'Arbita' (2x) — same person/place spelled two ways?
+- NAME? 'Adoram' (1x) vs 'Aram' (3x) — same person/place spelled two ways?
+- NAME? 'Adriel' (1x) vs 'Ariel' (1x) — same person/place spelled two ways?
+- NAME? 'Ahiam' (1x) vs 'Ahinoam' (2x) — same person/place spelled two ways?
+- NAME? 'Ahio' (2x) vs 'Ahitob' (1x) — same person/place spelled two ways?
+- NAME? 'Alang' (1x) vs 'Ilang' (1x) — same person/place spelled two ways?
+- NAME? 'Anuman' (4x) vs 'Anumang' (1x) — same person/place spelled two ways?
+- NAME? 'Anumang' (1x) vs 'Sinumang' (1x) — same person/place spelled two ways?
+- NAME? 'Araceo' (4x) vs 'Arameo' (16x) — same person/place spelled two ways?
+- NAME? 'Aram' (3x) vs 'Arameo' (16x) — same person/place spelled two ways?
+- NAME? 'Arameo' (16x) vs 'Arameong' (1x) — same person/place spelled two ways?
+- NAME? 'Ararita' (1x) vs 'Hararita' (2x) — same person/place spelled two ways?
+- NAME? 'Baal' (3x) vs 'Baale' (1x) — same person/place spelled two ways?
+- NAME? 'Bato' (1x) vs 'Binato' (1x) — same person/place spelled two ways?
+- NAME? 'Beerotita' (1x) vs 'Berotita' (4x) — same person/place spelled two ways?
+- NAME? 'Benjamin' (10x) vs 'Benjamita' (3x) — same person/place spelled two ways?
+- NAME? 'Benjamita' (3x) vs 'Benjamitang' (1x) — same person/place spelled two ways?
+- NAME? 'Berita' (1x) vs 'Berotita' (4x) — same person/place spelled two ways?
+- NAME? 'Berita' (1x) vs 'Beta' (1x) — same person/place spelled two ways?
+- NAME? 'Berot' (1x) vs 'Berotai' (1x) — same person/place spelled two ways?
+- NAME? 'Berotai' (1x) vs 'Berotita' (4x) — same person/place spelled two ways?
+- NAME? 'Bibigyan' (2x) vs 'Binigyan' (2x) — same person/place spelled two ways?
+- NAME? 'Buhay' (1x) vs 'Buháy' (1x) — same person/place spelled two ways?
+- NAME? 'Dapat' (2x) vs 'Sapat' (1x) — same person/place spelled two ways?
+- NAME? 'Eliaba' (1x) vs 'Eliada' (1x) — same person/place spelled two ways?
+- NAME? 'Eliam' (2x) vs 'Elica' (1x) — same person/place spelled two ways?
+- NAME? 'Eliam' (2x) vs 'Elisama' (1x) — same person/place spelled two ways?
+- NAME? 'Gaano' (1x) vs 'Paano' (5x) — same person/place spelled two ways?
+- NAME? 'Gagawin' (4x) vs 'Gawin' (3x) — same person/place spelled two ways?
+- NAME? 'Gantihan' (1x) vs 'Ginantihan' (1x) — same person/place spelled two ways?
+- NAME? 'Geteo' (7x) vs 'Heteo' (8x) — same person/place spelled two ways?
+- NAME? 'Gilboa' (3x) vs 'Gilo' (1x) — same person/place spelled two ways?
+- NAME? 'Hari' (1x) vs 'Haring' (18x) — same person/place spelled two ways?
+- NAME? 'Heleb' (1x) vs 'Heles' (1x) — same person/place spelled two ways?
+- NAME? 'Heteo' (8x) vs 'Heveo' (1x) — same person/place spelled two ways?
+- NAME? 'Hidai' (1x) vs 'Hindi' (45x) — same person/place spelled two ways?
+- NAME? 'Hinagkan' (1x) vs 'Hinawakan' (2x) — same person/place spelled two ways?
+- NAME? 'Hinainan' (1x) vs 'Hinanap' (1x) — same person/place spelled two ways?
+- NAME? 'Hinainan' (1x) vs 'Hinipan' (2x) — same person/place spelled two ways?
+- NAME? 'Hinanap' (1x) vs 'Hinarap' (1x) — same person/place spelled two ways?
+- NAME? 'Humayo' (4x) vs 'Tumayo' (5x) — same person/place spelled two ways?
+- NAME? 'Ibaba' (1x) vs 'Ibinaba' (2x) — same person/place spelled two ways?
+- NAME? 'Ibabalik' (1x) vs 'Ibalik' (1x) — same person/place spelled two ways?
+- NAME? 'Ibabalik' (1x) vs 'Ibinabalik' (1x) — same person/place spelled two ways?
+- NAME? 'Ibibigay' (2x) vs 'Ibigay' (3x) — same person/place spelled two ways?
+- NAME? 'Ibibigay' (2x) vs 'Ibinigay' (6x) — same person/place spelled two ways?
+- NAME? 'Ibigay' (3x) vs 'Ibinigay' (6x) — same person/place spelled two ways?
+- NAME? 'Ilabas' (1x) vs 'Inilabas' (3x) — same person/place spelled two ways?
+- NAME? 'Ilagay' (1x) vs 'Inilagay' (1x) — same person/place spelled two ways?
+- NAME? 'Ilan' (1x) vs 'Ilang' (1x) — same person/place spelled two ways?
+- NAME? 'Ilang' (1x) vs 'Isang' (2x) — same person/place spelled two ways?
+- NAME? 'Iniligtas' (3x) vs 'Inililigtas' (1x) — same person/place spelled two ways?
+- NAME? 'Ipatawag' (1x) vs 'Ipinatawag' (3x) — same person/place spelled two ways?
+- NAME? 'Isama' (1x) vs 'Isinama' (1x) — same person/place spelled two ways?
+- NAME? 'Isinakay' (1x) vs 'Isinama' (1x) — same person/place spelled two ways?
+- NAME? 'Israelita' (7x) vs 'Israelitang' (1x) — same person/place spelled two ways?
+- NAME? 'Itinanong' (2x) vs 'Tinanong' (9x) — same person/place spelled two ways?
+- NAME? 'Itinataas' (1x) vs 'Itinatag' (1x) — same person/place spelled two ways?
+- NAME? 'Iyo' (3x) vs 'Iyon' (1x) — same person/place spelled two ways?
+- NAME? 'Iyon' (1x) vs 'Iyong' (32x) — same person/place spelled two ways?
+- NAME? 'Jasen' (1x) vs 'Jaser' (1x) — same person/place spelled two ways?
+- NAME? 'Jaser' (1x) vs 'Jazer' (1x) — same person/place spelled two ways?
+- NAME? 'Jose' (1x) vs 'Josheb' (1x) — same person/place spelled two ways?
+- NAME? 'Kanya' (4x) vs 'Kanyang' (22x) — same person/place spelled two ways?
+- NAME? 'Kanya' (4x) vs 'Kaya' (96x) — same person/place spelled two ways?
+- NAME? 'Kasama' (4x) vs 'Sasama' (2x) — same person/place spelled two ways?
+- NAME? 'Kayo' (1x) vs 'Kayong' (2x) — same person/place spelled two ways?
+- NAME? 'Kayong' (2x) vs 'Kong' (2x) — same person/place spelled two ways?
+- NAME? 'Kukunin' (1x) vs 'Kunin' (2x) — same person/place spelled two ways?
+- NAME? 'Labis' (3x) vs 'Lais' (1x) — same person/place spelled two ways?
+- NAME? 'Labis' (3x) vs 'Libis' (1x) — same person/place spelled two ways?
+- NAME? 'Lalo' (2x) vs 'Lalong' (2x) — same person/place spelled two ways?
+- NAME? 'Lumabas' (7x) vs 'Lumakas' (1x) — same person/place spelled two ways?
+- NAME? 'Lumabas' (7x) vs 'Lumayas' (2x) — same person/place spelled two ways?
+- NAME? 'Lumakas' (1x) vs 'Lumayas' (2x) — same person/place spelled two ways?
+- NAME? 'Lumakas' (1x) vs 'Tumakas' (4x) — same person/place spelled two ways?
+- NAME? 'Mabuti' (2x) vs 'Mabuting' (1x) — same person/place spelled two ways?
+- NAME? 'Mabuti' (2x) vs 'Minabuti' (1x) — same person/place spelled two ways?
+- NAME? 'Magbigay' (1x) vs 'Nagbigay' (2x) — same person/place spelled two ways?
+- NAME? 'Magpapadala' (1x) vs 'Nagpadala' (1x) — same person/place spelled two ways?
+- NAME? 'Magtanong' (1x) vs 'Nagtanong' (5x) — same person/place spelled two ways?
+- NAME? 'Mahanaim' (6x) vs 'Maharai' (1x) — same person/place spelled two ways?
+- NAME? 'Maharai' (1x) vs 'Naharai' (1x) — same person/place spelled two ways?
+- NAME? 'Makikipagtipan' (1x) vs 'Makipagtipan' (1x) — same person/place spelled two ways?
+- NAME? 'Manatili' (2x) vs 'Nanatili' (1x) — same person/place spelled two ways?
+- NAME? 'Mica' (1x) vs 'Mical' (7x) — same person/place spelled two ways?
+- NAME? 'Muli' (1x) vs 'Muling' (6x) — same person/place spelled two ways?
+- NAME? 'Nabal' (2x) vs 'Nabuwal' (1x) — same person/place spelled two ways?
+- NAME? 'Nag' (4x) vs 'Nang' (49x) — same person/place spelled two ways?
+- NAME? 'Naghari' (1x) vs 'Naharai' (1x) — same person/place spelled two ways?
+- NAME? 'Naghari' (1x) vs 'Nangyari' (1x) — same person/place spelled two ways?
+- NAME? 'Naging' (2x) vs 'Nang' (49x) — same person/place spelled two ways?
+- NAME? 'Nagkampo' (1x) vs 'Nakaupo' (2x) — same person/place spelled two ways?
+- NAME? 'Nagkasala' (1x) vs 'Nagpakawala' (1x) — same person/place spelled two ways?
+- NAME? 'Nagkataon' (1x) vs 'Nagkataong' (2x) — same person/place spelled two ways?
+- NAME? 'Nagkataon' (1x) vs 'Nakatayo' (1x) — same person/place spelled two ways?
+- NAME? 'Nagkataong' (2x) vs 'Nagtanong' (5x) — same person/place spelled two ways?
+- NAME? 'Naglabas' (1x) vs 'Naglakbay' (1x) — same person/place spelled two ways?
+- NAME? 'Naglagay' (3x) vs 'Naglakbay' (1x) — same person/place spelled two ways?
+- NAME? 'Nagpadala' (1x) vs 'Nagpakawala' (1x) — same person/place spelled two ways?
+- NAME? 'Nagpasugo' (2x) vs 'Nagsugo' (1x) — same person/place spelled two ways?
+- NAME? 'Nagtalukbong' (1x) vs 'Nakatalukbong' (1x) — same person/place spelled two ways?
+- NAME? 'Nagtayo' (2x) vs 'Nakatayo' (1x) — same person/place spelled two ways?
+- NAME? 'Naiwan' (1x) vs 'Nawa' (1x) — same person/place spelled two ways?
+- NAME? 'Nakakita' (1x) vs 'Nakita' (3x) — same person/place spelled two ways?
+- NAME? 'Nakasulat' (1x) vs 'Nakasuot' (2x) — same person/place spelled two ways?
+- NAME? 'Nakasuot' (2x) vs 'Nakaupo' (2x) — same person/place spelled two ways?
+- NAME? 'Nakatayo' (1x) vs 'Namatay' (1x) — same person/place spelled two ways?
+- NAME? 'Nanaig' (1x) vs 'Nang' (49x) — same person/place spelled two ways?
+- NAME? 'Nang' (49x) vs 'Niyang' (3x) — same person/place spelled two ways?
+- NAME? 'Napakaganda' (1x) vs 'Napakatanda' (1x) — same person/place spelled two ways?
+- NAME? 'Naroon' (3x) vs 'Noon' (3x) — same person/place spelled two ways?
+- NAME? 'Nasa' (1x) vs 'Nasaan' (3x) — same person/place spelled two ways?
+- NAME? 'Niya' (24x) vs 'Niyang' (3x) — same person/place spelled two ways?
+- NAME? 'Noon' (3x) vs 'Noong' (8x) — same person/place spelled two ways?
+- NAME? 'Paano' (5x) vs 'Paanong' (3x) — same person/place spelled two ways?
+- NAME? 'Pagpalain' (1x) vs 'Pangalan' (1x) — same person/place spelled two ways?
+- NAME? 'Palabasin' (1x) vs 'Palakasin' (1x) — same person/place spelled two ways?
+- NAME? 'Panginoon' (1x) vs 'Panginoong' (7x) — same person/place spelled two ways?
+- NAME? 'Patay' (6x) vs 'Patayin' (1x) — same person/place spelled two ways?
+- NAME? 'Patay' (6x) vs 'Pinatay' (7x) — same person/place spelled two ways?
+- NAME? 'Patayin' (1x) vs 'Patayuin' (1x) — same person/place spelled two ways?
+- NAME? 'Pinahiga' (1x) vs 'Pinahiran' (1x) — same person/place spelled two ways?
+- NAME? 'Pinatutulin' (1x) vs 'Pinutulan' (1x) — same person/place spelled two ways?
+- NAME? 'Punit' (1x) vs 'Punitin' (1x) — same person/place spelled two ways?
+- NAME? 'Samma' (4x) vs 'Samua' (1x) — same person/place spelled two ways?
+- NAME? 'Sefatias' (1x) vs 'Seraias' (1x) — same person/place spelled two ways?
+- NAME? 'Siclag' (2x) vs 'Sila' (1x) — same person/place spelled two ways?
+- NAME? 'Sidon' (1x) vs 'Sion' (1x) — same person/place spelled two ways?
+- NAME? 'Simea' (3x) vs 'Simei' (7x) — same person/place spelled two ways?
+- NAME? 'Sina' (2x) vs 'Sinabi' (96x) — same person/place spelled two ways?
+- NAME? 'Sinumang' (1x) vs 'Sinumpa' (1x) — same person/place spelled two ways?
+- NAME? 'Sinumpa' (1x) vs 'Sumpa' (2x) — same person/place spelled two ways?
+- NAME? 'Soba' (6x) vs 'Sobab' (1x) — same person/place spelled two ways?
+- NAME? 'Soba' (6x) vs 'Sobac' (2x) — same person/place spelled two ways?
+- NAME? 'Sobab' (1x) vs 'Sobac' (2x) — same person/place spelled two ways?
+- NAME? 'Sumainyo' (1x) vs 'Sumaiyo' (2x) — same person/place spelled two ways?
+- NAME? 'Sumpa' (2x) vs 'Sumumpa' (1x) — same person/place spelled two ways?
+- NAME? 'Tatlo' (6x) vs 'Tatlong' (1x) — same person/place spelled two ways?
+- NAME? 'Tatlumpu' (3x) vs 'Tatlumpung' (2x) — same person/place spelled two ways?
+- NAME? 'Tatlumpung' (2x) vs 'Walumpung' (1x) — same person/place spelled two ways?
+- NAME? 'Tecoa' (3x) vs 'Tecoita' (1x) — same person/place spelled two ways?
+- NAME? 'Umiiyak' (1x) vs 'Umiyak' (2x) — same person/place spelled two ways?
+- NAME? 'Yumukod' (2x) vs 'Yumuyukod' (1x) — same person/place spelled two ways?
+- 2 Samuel 1: NAME — Israelite is Israelita in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 2: NAME — Gibeah is Gibea in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 2: NAME — Israelites is Israelita in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 5: NAME — Bealiah is Bealias in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 5: NAME — Gibeon is Gabaon in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 5: NAME — Nepheg is Nepheg in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 5: NAME — Perazim is Perasim in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 6: NAME — Edom is Edom in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 6: NAME — Gibeah is Gibea in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 6: NAME — Hebron is Hebron in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 8: NAME — Baara is Baara in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 8: NAME — Mecca is Meca in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 8: NAME — Tou is Tou in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 14: NAME — Ahithophel is Ahitophel in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 15: NAME — Meron is Meron in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 18: NAME — Israelites is Israelita in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 19: NAME — Baal-hamon is Baal-hamon in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 20: NAME — Benjamin is Benjamin in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 20: NAME — Israelite is Israelita in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 20: NAME — Israelites is Israelita in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 21: NAME — Benob is Nob in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 21: NAME — Maon is Maon in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 22: NAME — Sheol is Sheol in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 23: NAME — Achoreite is Achorita in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 23: NAME — Gai is Gai in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 23: NAME — Husham is Husam in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 23: NAME — Irad is Irad in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 23: NAME — Shammoth is Sammot in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 24: NAME — Hodshi is Hodsi in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Balita' (1x) vs 'Balitang' (1x) — same person/place spelled two ways?
+- NAME? 'Kanya' (2x) vs 'Kanyang' (8x) — same person/place spelled two ways?
+- NAME? 'Kanya' (2x) vs 'Kaya' (4x) — same person/place spelled two ways?
+- NAME? 'Panginoon' (9x) vs 'Panginoong' (13x) — same person/place spelled two ways?
+- NAME? 'Sumainyo' (1x) vs 'Sumainyong' (2x) — same person/place spelled two ways?
+- 2 Thessalonians 3: NAME — Messiah is Mesias in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Balita' (3x) vs 'Balitang' (2x) — same person/place spelled two ways?
+- NAME? 'Dalmacia' (1x) vs 'Galacia' (1x) — same person/place spelled two ways?
+- NAME? 'Fileto' (1x) vs 'Mileto' (1x) — same person/place spelled two ways?
+- NAME? 'Kanya' (2x) vs 'Kanyang' (6x) — same person/place spelled two ways?
+- NAME? 'Kanya' (2x) vs 'Kaya' (4x) — same person/place spelled two ways?
+- NAME? 'Kay' (1x) vs 'Kaya' (4x) — same person/place spelled two ways?
+- NAME? 'Niya' (7x) vs 'Niyang' (2x) — same person/place spelled two ways?
+- NAME? 'Sumainyo' (1x) vs 'Sumaiyo' (2x) — same person/place spelled two ways?
+- NAME? 'Wala' (1x) vs 'Walang' (1x) — same person/place spelled two ways?
+- 2 Timothy 3: NAME — God-breathed is Kinasihan ng Diyos in the Bibles this language already reads; this chapter does not use it
+- 2 Timothy 4: NAME — Messiah is Mesias in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Aaron' (1x) vs 'Saron' (1x) — same person/place spelled two ways?
+- NAME? 'Akin' (8x) vs 'Aking' (16x) — same person/place spelled two ways?
+- NAME? 'Aking' (16x) vs 'Akong' (2x) — same person/place spelled two ways?
+- NAME? 'Akong' (2x) vs 'Anong' (1x) — same person/place spelled two ways?
+- NAME? 'Alejandria' (1x) vs 'Alejandrino' (3x) — same person/place spelled two ways?
+- NAME? 'Alejandria' (1x) vs 'Alejandro' (3x) — same person/place spelled two ways?
+- NAME? 'Alejandrino' (3x) vs 'Alejandro' (3x) — same person/place spelled two ways?
+- NAME? 'Anas' (1x) vs 'Atenas' (4x) — same person/place spelled two ways?
+- NAME? 'Atalia' (1x) vs 'Italia' (3x) — same person/place spelled two ways?
+- NAME? 'Balak' (1x) vs 'Binalak' (1x) — same person/place spelled two ways?
+- NAME? 'Binati' (1x) vs 'Binato' (1x) — same person/place spelled two ways?
+- NAME? 'Bukid' (1x) vs 'Bukod' (1x) — same person/place spelled two ways?
+- NAME? 'Bumangon' (2x) vs 'Bumaon' (1x) — same person/place spelled two ways?
+- NAME? 'Cesar' (10x) vs 'Cesarea' (16x) — same person/place spelled two ways?
+- NAME? 'Cirene' (1x) vs 'Cireneo' (3x) — same person/place spelled two ways?
+- NAME? 'Crispo' (1x) vs 'Cristo' (12x) — same person/place spelled two ways?
+- NAME? 'Daan' (5x) vs 'Daang' (1x) — same person/place spelled two ways?
+- NAME? 'Daan' (5x) vs 'Dumaan' (4x) — same person/place spelled two ways?
+- NAME? 'Dumaong' (2x) vs 'Dumating' (2x) — same person/place spelled two ways?
+- NAME? 'Felix' (9x) vs 'Fenix' (1x) — same person/place spelled two ways?
+- NAME? 'Galilea' (3x) vs 'Galileo' (3x) — same person/place spelled two ways?
+- NAME? 'Ginapos' (1x) vs 'Tinapos' (1x) — same person/place spelled two ways?
+- NAME? 'Griego' (10x) vs 'Griegong' (2x) — same person/place spelled two ways?
+- NAME? 'Gusto' (3x) vs 'Justo' (2x) — same person/place spelled two ways?
+- NAME? 'Handa' (2x) vs 'Humanda' (1x) — same person/place spelled two ways?
+- NAME? 'Humayo' (3x) vs 'Tumayo' (13x) — same person/place spelled two ways?
+- NAME? 'Humingi' (1x) vs 'Tumingin' (1x) — same person/place spelled two ways?
+- NAME? 'Ibibigay' (1x) vs 'Ibigay' (1x) — same person/place spelled two ways?
+- NAME? 'Idinilat' (1x) vs 'Iniulat' (1x) — same person/place spelled two ways?
+- NAME? 'Ilang' (1x) vs 'Isang' (4x) — same person/place spelled two ways?
+- NAME? 'Ililigtas' (1x) vs 'Iniligtas' (1x) — same person/place spelled two ways?
+- NAME? 'Iniwan' (1x) vs 'Iwan' (1x) — same person/place spelled two ways?
+- NAME? 'Inutusan' (1x) vs 'Inuutusan' (1x) — same person/place spelled two ways?
+- NAME? 'Ipatatawag' (1x) vs 'Ipinatawag' (5x) — same person/place spelled two ways?
+- NAME? 'Ipinaalam' (1x) vs 'Ipinadala' (1x) — same person/place spelled two ways?
+- NAME? 'Ipinaalam' (1x) vs 'Ipinakilala' (1x) — same person/place spelled two ways?
+- NAME? 'Ipinadala' (1x) vs 'Ipinakilala' (1x) — same person/place spelled two ways?
+- NAME? 'Ipinagawa' (1x) vs 'Ipinangaral' (2x) — same person/place spelled two ways?
+- NAME? 'Ipinagawa' (1x) vs 'Ipinatawag' (5x) — same person/place spelled two ways?
+- NAME? 'Isaac' (4x) vs 'Isama' (1x) — same person/place spelled two ways?
+- NAME? 'Isama' (1x) vs 'Isinama' (1x) — same person/place spelled two ways?
+- NAME? 'Italia' (3x) vs 'Italiano' (1x) — same person/place spelled two ways?
+- NAME? 'Itinaas' (1x) vs 'Itinakda' (1x) — same person/place spelled two ways?
+- NAME? 'Iyo' (1x) vs 'Iyon' (1x) — same person/place spelled two ways?
+- NAME? 'Iyon' (1x) vs 'Iyong' (17x) — same person/place spelled two ways?
+- NAME? 'Jesse' (1x) vs 'Jesus' (62x) — same person/place spelled two ways?
+- NAME? 'Jesu' (7x) vs 'Jesus' (62x) — same person/place spelled two ways?
+- NAME? 'Jose' (7x) vs 'Josue' (1x) — same person/place spelled two ways?
+- NAME? 'Judas' (8x) vs 'Judea' (12x) — same person/place spelled two ways?
+- NAME? 'Judas' (8x) vs 'Judia' (1x) — same person/place spelled two ways?
+- NAME? 'Judea' (12x) vs 'Judia' (1x) — same person/place spelled two ways?
+- NAME? 'Judia' (1x) vs 'Judio' (68x) — same person/place spelled two ways?
+- NAME? 'Judio' (68x) vs 'Judiong' (14x) — same person/place spelled two ways?
+- NAME? 'Judio' (68x) vs 'Julio' (2x) — same person/place spelled two ways?
+- NAME? 'Kabilang' (1x) vs 'Kailangan' (2x) — same person/place spelled two ways?
+- NAME? 'Kailangan' (2x) vs 'Kailangang' (2x) — same person/place spelled two ways?
+- NAME? 'Kailangan' (2x) vs 'Kailanman' (2x) — same person/place spelled two ways?
+- NAME? 'Kailangang' (2x) vs 'Kailanman' (2x) — same person/place spelled two ways?
+- NAME? 'Kailangang' (2x) vs 'Kinailangang' (1x) — same person/place spelled two ways?
+- NAME? 'Kanya' (14x) vs 'Kanyang' (27x) — same person/place spelled two ways?
+- NAME? 'Kanya' (14x) vs 'Kaya' (110x) — same person/place spelled two ways?
+- NAME? 'Kararating' (1x) vs 'Nakarating' (1x) — same person/place spelled two ways?
+- NAME? 'Kasulatan' (6x) vs 'Kasulatang' (1x) — same person/place spelled two ways?
+- NAME? 'Kay' (2x) vs 'Kaya' (110x) — same person/place spelled two ways?
+- NAME? 'Kay' (2x) vs 'Kayo' (6x) — same person/place spelled two ways?
+- NAME? 'Kayo' (6x) vs 'Kayong' (1x) — same person/place spelled two ways?
+- NAME? 'Kayong' (1x) vs 'Kong' (4x) — same person/place spelled two ways?
+- NAME? 'Kayong' (1x) vs 'Tayong' (1x) — same person/place spelled two ways?
+- NAME? 'Labing' (1x) vs 'Lasing' (1x) — same person/place spelled two ways?
+- NAME? 'Lalo' (1x) vs 'Lalong' (1x) — same person/place spelled two ways?
+- NAME? 'Libia' (1x) vs 'Licia' (1x) — same person/place spelled two ways?
+- NAME? 'Libia' (1x) vs 'Lidia' (2x) — same person/place spelled two ways?
+- NAME? 'Licaonia' (1x) vs 'Licaonio' (1x) — same person/place spelled two ways?
+- NAME? 'Licia' (1x) vs 'Lidia' (2x) — same person/place spelled two ways?
+- NAME? 'Lida' (3x) vs 'Lidia' (2x) — same person/place spelled two ways?
+- NAME? 'Lumabas' (2x) vs 'Lumakas' (1x) — same person/place spelled two ways?
+- NAME? 'Macedonia' (9x) vs 'Macedonio' (1x) — same person/place spelled two ways?
+- NAME? 'Macedonia' (9x) vs 'Macedoniong' (1x) — same person/place spelled two ways?
+- NAME? 'Macedonio' (1x) vs 'Macedoniong' (1x) — same person/place spelled two ways?
+- NAME? 'Magagandang' (1x) vs 'Magandang' (19x) — same person/place spelled two ways?
+- NAME? 'Magandang' (19x) vs 'Maghanda' (2x) — same person/place spelled two ways?
+- NAME? 'Maging' (2x) vs 'Naging' (1x) — same person/place spelled two ways?
+- NAME? 'Magpaligtas' (1x) vs 'Magsalita' (1x) — same person/place spelled two ways?
+- NAME? 'Magpaligtas' (1x) vs 'Tagapagligtas' (2x) — same person/place spelled two ways?
+- NAME? 'Magpapakita' (1x) vs 'Nagpakita' (1x) — same person/place spelled two ways?
+- NAME? 'Magsalita' (1x) vs 'Magsasalita' (2x) — same person/place spelled two ways?
+- NAME? 'Makalipas' (5x) vs 'Pagkalipas' (2x) — same person/place spelled two ways?
+- NAME? 'Makikinig' (1x) vs 'Nakikinig' (2x) — same person/place spelled two ways?
+- NAME? 'Malaki' (1x) vs 'Malaking' (1x) — same person/place spelled two ways?
+- NAME? 'Mangyari' (1x) vs 'Mangyayari' (1x) — same person/place spelled two ways?
+- NAME? 'Mangyari' (1x) vs 'Nangyari' (1x) — same person/place spelled two ways?
+- NAME? 'Marami' (6x) vs 'Maraming' (3x) — same person/place spelled two ways?
+- NAME? 'Matagal' (4x) vs 'Matiyaga' (1x) — same person/place spelled two ways?
+- NAME? 'Matindi' (1x) vs 'Matinding' (1x) — same person/place spelled two ways?
+- NAME? 'Mesias' (2x) vs 'Mesiyas' (11x) — same person/place spelled two ways?
+- NAME? 'Muli' (1x) vs 'Muling' (1x) — same person/place spelled two ways?
+- NAME? 'Naalala' (1x) vs 'Nakilala' (2x) — same person/place spelled two ways?
+- NAME? 'Naalala' (1x) vs 'Napalaya' (1x) — same person/place spelled two ways?
+- NAME? 'Naging' (1x) vs 'Nagising' (1x) — same person/place spelled two ways?
+- NAME? 'Naging' (1x) vs 'Nang' (109x) — same person/place spelled two ways?
+- NAME? 'Naging' (1x) vs 'Nanginig' (1x) — same person/place spelled two ways?
+- NAME? 'Nagising' (1x) vs 'Nagsiga' (1x) — same person/place spelled two ways?
+- NAME? 'Nagkaisa' (1x) vs 'Nakiisa' (1x) — same person/place spelled two ways?
+- NAME? 'Nagkataong' (1x) vs 'Nagtanong' (2x) — same person/place spelled two ways?
+- NAME? 'Nagpakita' (1x) vs 'Nakakita' (1x) — same person/place spelled two ways?
+- NAME? 'Nagpakita' (1x) vs 'Nakipagkita' (1x) — same person/place spelled two ways?
+- NAME? 'Nagsimula' (1x) vs 'Nagsimulang' (1x) — same person/place spelled two ways?
+- NAME? 'Nagtangka' (1x) vs 'Natangay' (1x) — same person/place spelled two ways?
+- NAME? 'Nagtipon' (1x) vs 'Nagtitipon' (1x) — same person/place spelled two ways?
+- NAME? 'Nakakita' (1x) vs 'Nakikita' (2x) — same person/place spelled two ways?
+- NAME? 'Nakakita' (1x) vs 'Nakita' (8x) — same person/place spelled two ways?
+- NAME? 'Nakakita' (1x) vs 'Pagkakita' (1x) — same person/place spelled two ways?
+- NAME? 'Nakatayo' (1x) vs 'Napatay' (1x) — same person/place spelled two ways?
+- NAME? 'Nakaupo' (1x) vs 'Naupo' (1x) — same person/place spelled two ways?
+- NAME? 'Nakiisa' (1x) vs 'Nakikita' (2x) — same person/place spelled two ways?
+- NAME? 'Nakiisa' (1x) vs 'Nakiusap' (1x) — same person/place spelled two ways?
+- NAME? 'Nakikinig' (2x) vs 'Nakinig' (1x) — same person/place spelled two ways?
+- NAME? 'Nakikita' (2x) vs 'Nakita' (8x) — same person/place spelled two ways?
+- NAME? 'Nakinig' (1x) vs 'Nanginig' (1x) — same person/place spelled two ways?
+- NAME? 'Nakinig' (1x) vs 'Narinig' (2x) — same person/place spelled two ways?
+- NAME? 'Nakipag' (2x) vs 'Napag' (1x) — same person/place spelled two ways?
+- NAME? 'Nakipagkita' (1x) vs 'Nakipagtalo' (1x) — same person/place spelled two ways?
+- NAME? 'Nakiusap' (1x) vs 'Pakiusap' (1x) — same person/place spelled two ways?
+- NAME? 'Nang' (109x) vs 'Niyang' (2x) — same person/place spelled two ways?
+- NAME? 'Nanginig' (1x) vs 'Narinig' (2x) — same person/place spelled two ways?
+- NAME? 'Napalaya' (1x) vs 'Napatay' (1x) — same person/place spelled two ways?
+- NAME? 'Naroon' (2x) vs 'Noon' (7x) — same person/place spelled two ways?
+- NAME? 'Natanaw' (1x) vs 'Natangay' (1x) — same person/place spelled two ways?
+- NAME? 'Nazareno' (4x) vs 'Nazaret' (4x) — same person/place spelled two ways?
+- NAME? 'Niya' (67x) vs 'Niyang' (2x) — same person/place spelled two ways?
+- NAME? 'Niyang' (2x) vs 'Siyang' (6x) — same person/place spelled two ways?
+- NAME? 'Noon' (7x) vs 'Noong' (5x) — same person/place spelled two ways?
+- NAME? 'Paano' (3x) vs 'Pasan' (1x) — same person/place spelled two ways?
+- NAME? 'Pablo' (170x) vs 'Pablong' (1x) — same person/place spelled two ways?
+- NAME? 'Pablo' (170x) vs 'Paulo' (1x) — same person/place spelled two ways?
+- NAME? 'Pagdaong' (1x) vs 'Pagdating' (17x) — same person/place spelled two ways?
+- NAME? 'Pagkasabi' (6x) vs 'Pakisabi' (1x) — same person/place spelled two ways?
+- NAME? 'Paglabas' (1x) vs 'Pinalabas' (1x) — same person/place spelled two ways?
+- NAME? 'Pagpasok' (2x) vs 'Pinapasok' (1x) — same person/place spelled two ways?
+- NAME? 'Pakikinggan' (1x) vs 'Pakinggan' (1x) — same person/place spelled two ways?
+- NAME? 'Palayain' (1x) vs 'Patayin' (1x) — same person/place spelled two ways?
+- NAME? 'Pamfilia' (5x) vs 'Pamilihan' (1x) — same person/place spelled two ways?
+- NAME? 'Panginoon' (81x) vs 'Panginoong' (17x) — same person/place spelled two ways?
+- NAME? 'Papatayin' (1x) vs 'Patayin' (1x) — same person/place spelled two ways?
+- NAME? 'Patuloy' (1x) vs 'Paulo' (1x) — same person/place spelled two ways?
+- NAME? 'Pinahihintulutan' (1x) vs 'Pinahintulutan' (1x) — same person/place spelled two ways?
+- NAME? 'Pinalabas' (1x) vs 'Pinalampas' (1x) — same person/place spelled two ways?
+- NAME? 'Pinaligiran' (1x) vs 'Pinaliguan' (1x) — same person/place spelled two ways?
+- NAME? 'Pinatay' (4x) vs 'Pinatayo' (1x) — same person/place spelled two ways?
+- NAME? 'Poncio' (1x) vs 'Porcio' (1x) — same person/place spelled two ways?
+- NAME? 'Roma' (6x) vs 'Romano' (13x) — same person/place spelled two ways?
+- NAME? 'Romano' (13x) vs 'Romanong' (1x) — same person/place spelled two ways?
+- NAME? 'Samuel' (2x) vs 'Saul' (28x) — same person/place spelled two ways?
+- NAME? 'Sang' (2x) vs 'Silang' (2x) — same person/place spelled two ways?
+- NAME? 'Sang' (2x) vs 'Siyang' (6x) — same person/place spelled two ways?
+- NAME? 'Sang' (2x) vs 'Sumang' (1x) — same person/place spelled two ways?
+- NAME? 'Sidon' (1x) vs 'Sidonio' (1x) — same person/place spelled two ways?
+- NAME? 'Sidon' (1x) vs 'Simon' (13x) — same person/place spelled two ways?
+- NAME? 'Sila' (4x) vs 'Silang' (2x) — same person/place spelled two ways?
+- NAME? 'Sila' (4x) vs 'Silas' (14x) — same person/place spelled two ways?
+- NAME? 'Silang' (2x) vs 'Siyang' (6x) — same person/place spelled two ways?
+- NAME? 'Simeon' (2x) vs 'Simon' (13x) — same person/place spelled two ways?
+- NAME? 'Simon' (13x) vs 'Timon' (1x) — same person/place spelled two ways?
+- NAME? 'Sina' (1x) vs 'Sinabi' (48x) — same person/place spelled two ways?
+- NAME? 'Sina' (1x) vs 'Sinai' (2x) — same person/place spelled two ways?
+- NAME? 'Sinabi' (48x) vs 'Sinai' (2x) — same person/place spelled two ways?
+- NAME? 'Sinabi' (48x) vs 'Sinasabi' (4x) — same person/place spelled two ways?
+- NAME? 'Sinugod' (1x) vs 'Sinunod' (1x) — same person/place spelled two ways?
+- NAME? 'Sinundan' (1x) vs 'Sinunod' (1x) — same person/place spelled two ways?
+- NAME? 'Siya' (47x) vs 'Siyang' (6x) — same person/place spelled two ways?
+- NAME? 'Ticio' (1x) vs 'Tirio' (1x) — same person/place spelled two ways?
+- NAME? 'Tinanggap' (4x) vs 'Tinangka' (1x) — same person/place spelled two ways?
+- NAME? 'Tirano' (1x) vs 'Tiro' (2x) — same person/place spelled two ways?
+- NAME? 'Tirio' (1x) vs 'Tiro' (2x) — same person/place spelled two ways?
+- NAME? 'Tomas' (1x) vs 'Troas' (4x) — same person/place spelled two ways?
+- NAME? 'Wala' (12x) vs 'Walang' (6x) — same person/place spelled two ways?
+- Acts 1: NAME — Galilee is Galilea in the Bibles this language already reads; this chapter does not use it
+- Acts 2: NAME — Messiah is Mesias in the Bibles this language already reads; this chapter does not use it
+- Acts 2: NAME — Sheol is Sheol in the Bibles this language already reads; this chapter does not use it
+- Acts 3: NAME — Messiah is Mesias in the Bibles this language already reads; this chapter does not use it
+- Acts 4: NAME — Messiah is Mesias in the Bibles this language already reads; this chapter does not use it
+- Acts 6: NAME — Greek-speaking is Nagsasalita ng Griego in the Bibles this language already reads; this chapter does not use it
+- Acts 13: NAME — God-fearing is Natatakot sa Diyos in the Bibles this language already reads; this chapter does not use it
+- Acts 15: NAME — Simon is Simon in the Bibles this language already reads; this chapter does not use it
+- Acts 17: NAME — Messiah is Mesias in the Bibles this language already reads; this chapter does not use it
+- Acts 18: NAME — Messiah is Mesias in the Bibles this language already reads; this chapter does not use it
+- Acts 21: NAME — Cypriot is Chipriota in the Bibles this language already reads; this chapter does not use it
+- Acts 21: NAME — Mnasseh is Manases in the Bibles this language already reads; this chapter does not use it
+- Acts 26: NAME — Messiah is Mesias in the Bibles this language already reads; this chapter does not use it
+- Acts 28: NAME — Alexandria is Alejandria in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Aalon' (1x) vs 'Ascalon' (1x) — same person/place spelled two ways?
+- NAME? 'Akin' (9x) vs 'Aking' (12x) — same person/place spelled two ways?
+- NAME? 'Aram' (1x) vs 'Arameo' (1x) — same person/place spelled two ways?
+- NAME? 'Dalhan' (1x) vs 'Dalhin' (1x) — same person/place spelled two ways?
+- NAME? 'Kayo' (1x) vs 'Kayong' (3x) — same person/place spelled two ways?
+- NAME? 'Kayong' (3x) vs 'Kong' (2x) — same person/place spelled two ways?
+- NAME? 'Panginoon' (4x) vs 'Panginoong' (21x) — same person/place spelled two ways?
+- NAME? 'Sinabi' (3x) vs 'Sinasabi' (1x) — same person/place spelled two ways?
+- NAME? 'Siya' (6x) vs 'Siyang' (1x) — same person/place spelled two ways?
+- NAME? 'Tahimik' (1x) vs 'Tumahimik' (1x) — same person/place spelled two ways?
+- NAME? 'Umungal' (1x) vs 'Umuungal' (1x) — same person/place spelled two ways?
+- NAME? 'Umungal' (1x) vs 'Uungal' (1x) — same person/place spelled two ways?
+- NAME? 'Umuungal' (1x) vs 'Uungal' (1x) — same person/place spelled two ways?
+- NAME? 'Wala' (1x) vs 'Walang' (1x) — same person/place spelled two ways?
+- Amos 1: NAME — Edin is Edin in the Bibles this language already reads; this chapter does not use it
+- Amos 3: NAME — Damascus is Damasco in the Bibles this language already reads; this chapter does not use it
+- Amos 3: NAME — Israelites is Israelita in the Bibles this language already reads; this chapter does not use it
+- Amos 4: NAME — Har-Moran is Har-moran in the Bibles this language already reads; this chapter does not use it
+- Amos 5: NAME — Alas is Alas in the Bibles this language already reads; this chapter does not use it
+- Amos 6: NAME — Ephraim is Efraim in the Bibles this language already reads; this chapter does not use it
+- Amos 9: NAME — Sheol is Sheol in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Balita' (1x) vs 'Balitang' (1x) — same person/place spelled two ways?
+- NAME? 'Jesu' (1x) vs 'Jesus' (5x) — same person/place spelled two ways?
+- NAME? 'Kanya' (11x) vs 'Kanyang' (10x) — same person/place spelled two ways?
+- NAME? 'Kanya' (11x) vs 'Kaya' (6x) — same person/place spelled two ways?
+- NAME? 'Panginoon' (11x) vs 'Panginoong' (3x) — same person/place spelled two ways?
+- NAME? 'Siya' (10x) vs 'Siyang' (1x) — same person/place spelled two ways?
+- NAME? 'Alam' (2x) vs 'Alamin' (1x) — same person/place spelled two ways?
+- NAME? 'Belsasar' (8x) vs 'Beltsasar' (10x) — same person/place spelled two ways?
+- NAME? 'Dadalhin' (1x) vs 'Dalhin' (1x) — same person/place spelled two ways?
+- NAME? 'Gaano' (1x) vs 'Paano' (1x) — same person/place spelled two ways?
+- NAME? 'Hari' (1x) vs 'Haring' (23x) — same person/place spelled two ways?
+- NAME? 'Humayo' (1x) vs 'Tumayo' (1x) — same person/place spelled two ways?
+- NAME? 'Ibibigay' (1x) vs 'Ibinibigay' (1x) — same person/place spelled two ways?
+- NAME? 'Ibibigay' (1x) vs 'Ibinigay' (1x) — same person/place spelled two ways?
+- NAME? 'Ibinibigay' (1x) vs 'Ibinigay' (1x) — same person/place spelled two ways?
+- NAME? 'Ipinaalam' (1x) vs 'Ipinadala' (1x) — same person/place spelled two ways?
+- NAME? 'Itaboy' (1x) vs 'Itataboy' (2x) — same person/place spelled two ways?
+- NAME? 'Itaboy' (1x) vs 'Itinaboy' (2x) — same person/place spelled two ways?
+- NAME? 'Itataboy' (2x) vs 'Itatayo' (1x) — same person/place spelled two ways?
+- NAME? 'Itinaas' (2x) vs 'Itinakda' (1x) — same person/place spelled two ways?
+- NAME? 'Itinaboy' (2x) vs 'Itinayo' (1x) — same person/place spelled two ways?
+- NAME? 'Kanya' (13x) vs 'Kanyang' (31x) — same person/place spelled two ways?
+- NAME? 'Kanya' (13x) vs 'Kaya' (42x) — same person/place spelled two ways?
+- NAME? 'Kay' (2x) vs 'Kaya' (42x) — same person/place spelled two ways?
+- NAME? 'Kay' (2x) vs 'Kayo' (6x) — same person/place spelled two ways?
+- NAME? 'Lalakas' (1x) vs 'Malakas' (1x) — same person/place spelled two ways?
+- NAME? 'Maganda' (1x) vs 'Magandang' (2x) — same person/place spelled two ways?
+- NAME? 'Maganda' (1x) vs 'Matanda' (3x) — same person/place spelled two ways?
+- NAME? 'Magpapakadakila' (1x) vs 'Nagpakadakila' (1x) — same person/place spelled two ways?
+- NAME? 'Magsalita' (1x) vs 'Magsasalita' (1x) — same person/place spelled two ways?
+- NAME? 'Magsalita' (1x) vs 'Nagsalita' (2x) — same person/place spelled two ways?
+- NAME? 'Magsasalita' (1x) vs 'Nagsalita' (2x) — same person/place spelled two ways?
+- NAME? 'Nag' (2x) vs 'Nang' (13x) — same person/place spelled two ways?
+- NAME? 'Nakikita' (1x) vs 'Nakita' (4x) — same person/place spelled two ways?
+- NAME? 'Nang' (13x) vs 'Niyang' (1x) — same person/place spelled two ways?
+- NAME? 'Niya' (22x) vs 'Niyang' (1x) — same person/place spelled two ways?
+- NAME? 'Panginoon' (15x) vs 'Panginoong' (1x) — same person/place spelled two ways?
+- NAME? 'Persa' (5x) vs 'Persia' (6x) — same person/place spelled two ways?
+- NAME? 'Wala' (1x) vs 'Walang' (9x) — same person/place spelled two ways?
+- Daniel 1: NAME — Babylonian is Babilonio in the Bibles this language already reads; this chapter does not use it
+- Daniel 1: NAME — Melzar is Melsar in the Bibles this language already reads; this chapter does not use it
+- Daniel 5: NAME — Parsin is Parsin in the Bibles this language already reads; this chapter does not use it
+- Daniel 5: NAME — Tekel is Tekel in the Bibles this language already reads; this chapter does not use it
+- Daniel 11: NAME — Cyrus is Ciro in the Bibles this language already reads; this chapter does not use it
+- Daniel 11: NAME — Greeks is Griego in the Bibles this language already reads; this chapter does not use it
+- Daniel 11: NAME — Sabians is Sabeo in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Aagawin' (1x) vs 'Gagawin' (5x) — same person/place spelled two ways?
+- NAME? 'Aahon' (1x) vs 'Aaron' (4x) — same person/place spelled two ways?
+- NAME? 'Aaron' (4x) vs 'Arnon' (6x) — same person/place spelled two ways?
+- NAME? 'Abiram' (1x) vs 'Aram' (1x) — same person/place spelled two ways?
+- NAME? 'Adma' (1x) vs 'Ama' (1x) — same person/place spelled two ways?
+- NAME? 'Akin' (14x) vs 'Aking' (25x) — same person/place spelled two ways?
+- NAME? 'Anac' (2x) vs 'Anaceo' (4x) — same person/place spelled two ways?
+- NAME? 'Aser' (3x) vs 'Ashera' (3x) — same person/place spelled two ways?
+- NAME? 'Baal' (2x) vs 'Bakal' (1x) — same person/place spelled two ways?
+- NAME? 'Baka' (7x) vs 'Bakal' (1x) — same person/place spelled two ways?
+- NAME? 'Bet' (1x) vs 'Beth' (2x) — same person/place spelled two ways?
+- NAME? 'Bubuksan' (1x) vs 'Lubusan' (1x) — same person/place spelled two ways?
+- NAME? 'Bumalik' (3x) vs 'Bumaling' (1x) — same person/place spelled two ways?
+- NAME? 'Bumili' (1x) vs 'Pumili' (1x) — same person/place spelled two ways?
+- NAME? 'Cades' (4x) vs 'Kades' (2x) — same person/place spelled two ways?
+- NAME? 'Caftor' (1x) vs 'Caftoreo' (1x) — same person/place spelled two ways?
+- NAME? 'Gagawan' (1x) vs 'Gagawin' (5x) — same person/place spelled two ways?
+- NAME? 'Gagawin' (5x) vs 'Gawin' (3x) — same person/place spelled two ways?
+- NAME? 'Ganyan' (2x) vs 'Gaya' (2x) — same person/place spelled two ways?
+- NAME? 'Heteo' (2x) vs 'Heveo' (2x) — same person/place spelled two ways?
+- NAME? 'Horeb' (9x) vs 'Horeo' (2x) — same person/place spelled two ways?
+- NAME? 'Humayo' (1x) vs 'Tumayo' (2x) — same person/place spelled two ways?
+- NAME? 'Ibibigay' (6x) vs 'Ibigay' (2x) — same person/place spelled two ways?
+- NAME? 'Ibibigay' (6x) vs 'Ibinigay' (7x) — same person/place spelled two ways?
+- NAME? 'Ibigay' (2x) vs 'Ibinigay' (7x) — same person/place spelled two ways?
+- NAME? 'Ibigin' (1x) vs 'Iibigin' (1x) — same person/place spelled two ways?
+- NAME? 'Ilagay' (1x) vs 'Ilalagay' (2x) — same person/place spelled two ways?
+- NAME? 'Ilalagay' (2x) vs 'Ilalayo' (1x) — same person/place spelled two ways?
+- NAME? 'Ilalagay' (2x) vs 'Italaga' (2x) — same person/place spelled two ways?
+- NAME? 'Ilibing' (1x) vs 'Inilibing' (1x) — same person/place spelled two ways?
+- NAME? 'Iniutos' (1x) vs 'Iniuutos' (1x) — same person/place spelled two ways?
+- NAME? 'Ipagdiwang' (1x) vs 'Magdiwang' (1x) — same person/place spelled two ways?
+- NAME? 'Ipinahahayag' (1x) vs 'Ipinahayag' (2x) — same person/place spelled two ways?
+- NAME? 'Isinulat' (3x) vs 'Isulat' (3x) — same person/place spelled two ways?
+- NAME? 'Isulat' (3x) vs 'Isusulat' (1x) — same person/place spelled two ways?
+- NAME? 'Italaga' (2x) vs 'Itinalaga' (1x) — same person/place spelled two ways?
+- NAME? 'Itanong' (1x) vs 'Itatanong' (1x) — same person/place spelled two ways?
+- NAME? 'Itatago' (1x) vs 'Itatatag' (1x) — same person/place spelled two ways?
+- NAME? 'Ituro' (3x) vs 'Ituturo' (1x) — same person/place spelled two ways?
+- NAME? 'Jose' (3x) vs 'Josue' (10x) — same person/place spelled two ways?
+- NAME? 'Kainin' (3x) vs 'Kakainin' (4x) — same person/place spelled two ways?
+- NAME? 'Kakain' (2x) vs 'Kakainin' (4x) — same person/place spelled two ways?
+- NAME? 'Kanya' (16x) vs 'Kanyang' (105x) — same person/place spelled two ways?
+- NAME? 'Kanya' (16x) vs 'Kaya' (51x) — same person/place spelled two ways?
+- NAME? 'Kukunin' (1x) vs 'Kunin' (1x) — same person/place spelled two ways?
+- NAME? 'Kundi' (1x) vs 'Kunin' (1x) — same person/place spelled two ways?
+- NAME? 'Lalapit' (1x) vs 'Malapit' (2x) — same person/place spelled two ways?
+- NAME? 'Levi' (6x) vs 'Levita' (15x) — same person/place spelled two ways?
+- NAME? 'Levita' (15x) vs 'Levitang' (2x) — same person/place spelled two ways?
+- NAME? 'Lilipulin' (2x) vs 'Lipulin' (1x) — same person/place spelled two ways?
+- NAME? 'Lubusan' (1x) vs 'Lubusin' (1x) — same person/place spelled two ways?
+- NAME? 'Lumabas' (3x) vs 'Tumabas' (1x) — same person/place spelled two ways?
+- NAME? 'Mabuti' (4x) vs 'Minabuti' (1x) — same person/place spelled two ways?
+- NAME? 'Magdadala' (1x) vs 'Magpadala' (1x) — same person/place spelled two ways?
+- NAME? 'Maghahandog' (1x) vs 'Maghandog' (1x) — same person/place spelled two ways?
+- NAME? 'Maghahandog' (1x) vs 'Naghandog' (1x) — same person/place spelled two ways?
+- NAME? 'Maghandog' (1x) vs 'Naghandog' (1x) — same person/place spelled two ways?
+- NAME? 'Magiging' (5x) vs 'Maging' (1x) — same person/place spelled two ways?
+- NAME? 'Maglagay' (1x) vs 'Maglalagay' (2x) — same person/place spelled two ways?
+- NAME? 'Magsasalita' (1x) vs 'Magsasaya' (1x) — same person/place spelled two ways?
+- NAME? 'Magsasaya' (1x) vs 'Magsaya' (2x) — same person/place spelled two ways?
+- NAME? 'Magtatayo' (1x) vs 'Magtayo' (1x) — same person/place spelled two ways?
+- NAME? 'Mapaghimagsik' (1x) vs 'Naghimagsik' (1x) — same person/place spelled two ways?
+- NAME? 'Mas' (2x) vs 'Masa' (3x) — same person/place spelled two ways?
+- NAME? 'Masa' (3x) vs 'Masdan' (1x) — same person/place spelled two ways?
+- NAME? 'Matakot' (1x) vs 'Matatakot' (2x) — same person/place spelled two ways?
+- NAME? 'Matakot' (1x) vs 'Natakot' (1x) — same person/place spelled two ways?
+- NAME? 'Nang' (23x) vs 'Niyang' (7x) — same person/place spelled two ways?
+- NAME? 'Ngayon' (3x) vs 'Ngayong' (1x) — same person/place spelled two ways?
+- NAME? 'Niya' (113x) vs 'Niyang' (7x) — same person/place spelled two ways?
+- NAME? 'Niyang' (7x) vs 'Siyang' (5x) — same person/place spelled two ways?
+- NAME? 'Paano' (2x) vs 'Paanong' (1x) — same person/place spelled two ways?
+- NAME? 'Paano' (2x) vs 'Paran' (2x) — same person/place spelled two ways?
+- NAME? 'Pagpalain' (2x) vs 'Pagpapalain' (6x) — same person/place spelled two ways?
+- NAME? 'Pakawalan' (1x) vs 'Pinakasalan' (1x) — same person/place spelled two ways?
+- NAME? 'Pakinggan' (2x) vs 'Pinakinggan' (1x) — same person/place spelled two ways?
+- NAME? 'Panginoon' (1x) vs 'Panginoong' (2x) — same person/place spelled two ways?
+- NAME? 'Peor' (1x) vs 'Petor' (1x) — same person/place spelled two ways?
+- NAME? 'Pisga' (4x) vs 'Pista' (6x) — same person/place spelled two ways?
+- NAME? 'Sabihin' (1x) vs 'Sasabihin' (3x) — same person/place spelled two ways?
+- NAME? 'Seir' (10x) vs 'Senir' (1x) — same person/place spelled two ways?
+- NAME? 'Simeon' (1x) vs 'Sion' (1x) — same person/place spelled two ways?
+- NAME? 'Sinabi' (20x) vs 'Sinai' (1x) — same person/place spelled two ways?
+- NAME? 'Sion' (1x) vs 'Sirion' (1x) — same person/place spelled two ways?
+- NAME? 'Siya' (41x) vs 'Siyam' (1x) — same person/place spelled two ways?
+- NAME? 'Siya' (41x) vs 'Siyang' (5x) — same person/place spelled two ways?
+- NAME? 'Sumpain' (12x) vs 'Susumpain' (4x) — same person/place spelled two ways?
+- NAME? 'Tanging' (1x) vs 'Tanungin' (1x) — same person/place spelled two ways?
+- NAME? 'Tatalikuran' (1x) vs 'Tinalikuran' (1x) — same person/place spelled two ways?
+- NAME? 'Tatawagin' (1x) vs 'Tawagin' (1x) — same person/place spelled two ways?
+- NAME? 'Tinatawag' (1x) vs 'Tinawag' (1x) — same person/place spelled two ways?
+- NAME? 'Wala' (6x) vs 'Walang' (9x) — same person/place spelled two ways?
+- Deuteronomy 3: NAME — Perizzites is Ferezeo in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 4: NAME — Torah is Torah in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 7: NAME — Egyptians is Egipcio in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 7: NAME — Moreover is Moreover in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 9: NAME — Meribah is Meriba in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 10: NAME — Yaakan is Jaacan in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 13: NAME — Israelite is Israelita in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 18: NAME — Israelites is Israelita in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 21: NAME — Levitical is Levitico in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 24: NAME — Levitical is Levitico in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 27: NAME — Levitical is Levitico in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 29: NAME — Israelites is Israelita in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 31: NAME — Levitical is Levitico in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 32: NAME — Sheol is Sheol in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 33: NAME — Shur is Shur in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 34: NAME — Arboth is Arboth in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Gayunma' (1x) vs 'Gayunman' (2x) — same person/place spelled two ways?
+- NAME? 'Kahangalan' (1x) vs 'Kahibangan' (1x) — same person/place spelled two ways?
+- NAME? 'Kanya' (2x) vs 'Kanyang' (4x) — same person/place spelled two ways?
+- NAME? 'Kanya' (2x) vs 'Kaya' (13x) — same person/place spelled two ways?
+- NAME? 'Mabuti' (1x) vs 'Mabuting' (1x) — same person/place spelled two ways?
+- NAME? 'Nang' (1x) vs 'Niyang' (2x) — same person/place spelled two ways?
+- NAME? 'Niya' (3x) vs 'Niyang' (2x) — same person/place spelled two ways?
+- NAME? 'Sinabi' (6x) vs 'Sinasabi' (1x) — same person/place spelled two ways?
+- NAME? 'Wala' (4x) vs 'Walang' (7x) — same person/place spelled two ways?
+- Ecclesiastes 3: NAME — Moreover is Moreover in the Bibles this language already reads; this chapter does not use it
+- Ecclesiastes 12: NAME — Moreover is Moreover in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Balita' (6x) vs 'Balitang' (1x) — same person/place spelled two ways?
+- NAME? 'Ipinaalam' (1x) vs 'Ipinailalim' (1x) — same person/place spelled two ways?
+- NAME? 'Jesu' (7x) vs 'Jesus' (13x) — same person/place spelled two ways?
+- NAME? 'Kanya' (16x) vs 'Kanyang' (32x) — same person/place spelled two ways?
+- NAME? 'Kanya' (16x) vs 'Kaya' (16x) — same person/place spelled two ways?
+- NAME? 'Kayo' (3x) vs 'Kayong' (4x) — same person/place spelled two ways?
+- NAME? 'Maging' (2x) vs 'Naging' (2x) — same person/place spelled two ways?
+- NAME? 'Naging' (2x) vs 'Nang' (1x) — same person/place spelled two ways?
+- NAME? 'Nang' (1x) vs 'Niyang' (1x) — same person/place spelled two ways?
+- NAME? 'Niya' (30x) vs 'Niyang' (1x) — same person/place spelled two ways?
+- NAME? 'Niyang' (1x) vs 'Siyang' (1x) — same person/place spelled two ways?
+- NAME? 'Panginoon' (17x) vs 'Panginoong' (7x) — same person/place spelled two ways?
+- NAME? 'Siya' (13x) vs 'Siyang' (1x) — same person/place spelled two ways?
+- Ephesians 1: NAME — Messiah is Mesias in the Bibles this language already reads; this chapter does not use it
+- Ephesians 4: NAME — Paul is Pablo in the Bibles this language already reads; this chapter does not use it
+- Ephesians 5: NAME — Jesus is Jesus in the Bibles this language already reads; this chapter does not use it
+- Ephesians 6: NAME — Jesus is Jesus in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Admatha' (1x) vs 'Aridatha' (1x) — same person/place spelled two ways?
+- NAME? 'Aridai' (1x) vs 'Arisai' (1x) — same person/place spelled two ways?
+- NAME? 'Assuero' (28x) vs 'Assuerong' (1x) — same person/place spelled two ways?
+- NAME? 'Bigta' (1x) vs 'Bigtan' (2x) — same person/place spelled two ways?
+- NAME? 'Bigta' (1x) vs 'Bizta' (1x) — same person/place spelled two ways?
+- NAME? 'Bigtan' (2x) vs 'Bigyan' (1x) — same person/place spelled two ways?
+- NAME? 'Bihisan' (1x) vs 'Bilisan' (1x) — same person/place spelled two ways?
+- NAME? 'Bihisan' (1x) vs 'Binihisan' (1x) — same person/place spelled two ways?
+- NAME? 'Carsena' (1x) vs 'Marsena' (1x) — same person/place spelled two ways?
+- NAME? 'Humayo' (1x) vs 'Tumayo' (1x) — same person/place spelled two ways?
+- NAME? 'Ibibigay' (3x) vs 'Ibigay' (1x) — same person/place spelled two ways?
+- NAME? 'Ibibigay' (3x) vs 'Ibinigay' (2x) — same person/place spelled two ways?
+- NAME? 'Ibigay' (1x) vs 'Ibinigay' (2x) — same person/place spelled two ways?
+- NAME? 'Judio' (52x) vs 'Judiong' (1x) — same person/place spelled two ways?
+- NAME? 'Maganda' (1x) vs 'Maghanap' (1x) — same person/place spelled two ways?
+- NAME? 'Maganda' (1x) vs 'Naghanda' (1x) — same person/place spelled two ways?
+- NAME? 'Meres' (1x) vs 'Teres' (2x) — same person/place spelled two ways?
+- NAME? 'Meres' (1x) vs 'Zeres' (4x) — same person/place spelled two ways?
+- NAME? 'Nagpahagis' (1x) vs 'Nagpahayag' (1x) — same person/place spelled two ways?
+- NAME? 'Nakaupo' (1x) vs 'Naupo' (1x) — same person/place spelled two ways?
+- NAME? 'Setar' (1x) vs 'Zetar' (1x) — same person/place spelled two ways?
+- NAME? 'Susa' (11x) vs 'Susan' (8x) — same person/place spelled two ways?
+- NAME? 'Tanong' (1x) vs 'Tinanong' (1x) — same person/place spelled two ways?
+- NAME? 'Teres' (2x) vs 'Zeres' (4x) — same person/place spelled two ways?
+- NAME? 'Wala' (1x) vs 'Walang' (3x) — same person/place spelled two ways?
+- Esther 2: NAME — Jacob is Jacob in the Bibles this language already reads; this chapter does not use it
+- Esther 3: NAME — Shushan is Susan in the Bibles this language already reads; this chapter does not use it
+- Esther 4: NAME — Shushan is Susan in the Bibles this language already reads; this chapter does not use it
+- Esther 5: NAME — Moreover is Moreover in the Bibles this language already reads; this chapter does not use it
+- Esther 8: NAME — Hodu is Hodu in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Aahon' (1x) vs 'Aaron' (119x) — same person/place spelled two ways?
+- NAME? 'Aalis' (2x) vs 'Aalisin' (1x) — same person/place spelled two ways?
+- NAME? 'Aalisin' (1x) vs 'Paalisin' (2x) — same person/place spelled two ways?
+- NAME? 'Akin' (42x) vs 'Aking' (39x) — same person/place spelled two ways?
+- NAME? 'Aking' (39x) vs 'Akong' (1x) — same person/place spelled two ways?
+- NAME? 'Aser' (1x) vs 'Ashera' (1x) — same person/place spelled two ways?
+- NAME? 'Baal' (2x) vs 'Banal' (5x) — same person/place spelled two ways?
+- NAME? 'Balang' (1x) vs 'Walang' (17x) — same person/place spelled two ways?
+- NAME? 'Bigyan' (1x) vs 'Binigyan' (2x) — same person/place spelled two ways?
+- NAME? 'Dadalhin' (6x) vs 'Dalhin' (7x) — same person/place spelled two ways?
+- NAME? 'Dala' (1x) vs 'Dinala' (4x) — same person/place spelled two ways?
+- NAME? 'Dalawampu' (1x) vs 'Dalawampung' (1x) — same person/place spelled two ways?
+- NAME? 'Dumaing' (2x) vs 'Dumating' (9x) — same person/place spelled two ways?
+- NAME? 'Gagawa' (10x) vs 'Ginagawa' (1x) — same person/place spelled two ways?
+- NAME? 'Gagawin' (12x) vs 'Gawin' (10x) — same person/place spelled two ways?
+- NAME? 'Gawan' (1x) vs 'Gawin' (10x) — same person/place spelled two ways?
+- NAME? 'Gersom' (2x) vs 'Gerson' (2x) — same person/place spelled two ways?
+- NAME? 'Ginagawa' (1x) vs 'Ginawa' (41x) — same person/place spelled two ways?
+- NAME? 'Habihin' (1x) vs 'Sabihin' (16x) — same person/place spelled two ways?
+- NAME? 'Hahampasin' (1x) vs 'Hampasin' (1x) — same person/place spelled two ways?
+- NAME? 'Hebreo' (13x) vs 'Hebreong' (1x) — same person/place spelled two ways?
+- NAME? 'Hebreo' (13x) vs 'Hebron' (1x) — same person/place spelled two ways?
+- NAME? 'Hebreong' (1x) vs 'Hebron' (1x) — same person/place spelled two ways?
+- NAME? 'Hebron' (1x) vs 'Hesron' (1x) — same person/place spelled two ways?
+- NAME? 'Heteo' (7x) vs 'Heveo' (7x) — same person/place spelled two ways?
+- NAME? 'Humayo' (8x) vs 'Lumayo' (1x) — same person/place spelled two ways?
+- NAME? 'Humayo' (8x) vs 'Tumayo' (3x) — same person/place spelled two ways?
+- NAME? 'Ibibigay' (3x) vs 'Ibinigay' (1x) — same person/place spelled two ways?
+- NAME? 'Ihagis' (2x) vs 'Inihagis' (4x) — same person/place spelled two ways?
+- NAME? 'Iingatan' (1x) vs 'Ingatan' (1x) — same person/place spelled two ways?
+- NAME? 'Iisang' (1x) vs 'Isang' (4x) — same person/place spelled two ways?
+- NAME? 'Ikabit' (1x) vs 'Ikinabit' (2x) — same person/place spelled two ways?
+- NAME? 'Ikabit' (1x) vs 'Isabit' (2x) — same person/place spelled two ways?
+- NAME? 'Ilabas' (1x) vs 'Ilalabas' (1x) — same person/place spelled two ways?
+- NAME? 'Ilabas' (1x) vs 'Inilabas' (1x) — same person/place spelled two ways?
+- NAME? 'Ilagay' (11x) vs 'Ilalagay' (7x) — same person/place spelled two ways?
+- NAME? 'Ilagay' (11x) vs 'Inilagay' (7x) — same person/place spelled two ways?
+- NAME? 'Ilalabas' (1x) vs 'Ipalaba' (1x) — same person/place spelled two ways?
+- NAME? 'Ilalabas' (1x) vs 'Lalabas' (1x) — same person/place spelled two ways?
+- NAME? 'Ilalagay' (7x) vs 'Italaga' (4x) — same person/place spelled two ways?
+- NAME? 'Inalalayan' (1x) vs 'Palalayain' (1x) — same person/place spelled two ways?
+- NAME? 'Iniunat' (9x) vs 'Iunat' (7x) — same person/place spelled two ways?
+- NAME? 'Inyong' (2x) vs 'Iyon' (1x) — same person/place spelled two ways?
+- NAME? 'Inyong' (2x) vs 'Iyong' (31x) — same person/place spelled two ways?
+- NAME? 'Ipagdiriwang' (3x) vs 'Ipagdiwang' (3x) — same person/place spelled two ways?
+- NAME? 'Ipanalangin' (1x) vs 'Manalangin' (2x) — same person/place spelled two ways?
+- NAME? 'Ipapasok' (2x) vs 'Ipasok' (2x) — same person/place spelled two ways?
+- NAME? 'Ipasok' (2x) vs 'Ipinasok' (3x) — same person/place spelled two ways?
+- NAME? 'Ipasusuot' (1x) vs 'Isusuot' (5x) — same person/place spelled two ways?
+- NAME? 'Isaac' (9x) vs 'Isama' (1x) — same person/place spelled two ways?
+- NAME? 'Isinugo' (3x) vs 'Isinuot' (4x) — same person/place spelled two ways?
+- NAME? 'Isinulat' (1x) vs 'Isinuot' (4x) — same person/place spelled two ways?
+- NAME? 'Isinulat' (1x) vs 'Isulat' (2x) — same person/place spelled two ways?
+- NAME? 'Isinuot' (4x) vs 'Isuot' (2x) — same person/place spelled two ways?
+- NAME? 'Isukbit' (1x) vs 'Iukit' (1x) — same person/place spelled two ways?
+- NAME? 'Isuot' (2x) vs 'Isusuot' (5x) — same person/place spelled two ways?
+- NAME? 'Isusugo' (1x) vs 'Isusuot' (5x) — same person/place spelled two ways?
+- NAME? 'Itaas' (1x) vs 'Itinaas' (1x) — same person/place spelled two ways?
+- NAME? 'Italaga' (4x) vs 'Itatalaga' (2x) — same person/place spelled two ways?
+- NAME? 'Italaga' (4x) vs 'Itinalaga' (1x) — same person/place spelled two ways?
+- NAME? 'Itatayo' (1x) vs 'Itayo' (1x) — same person/place spelled two ways?
+- NAME? 'Itayo' (1x) vs 'Itinayo' (2x) — same person/place spelled two ways?
+- NAME? 'Iukit' (1x) vs 'Iuukit' (1x) — same person/place spelled two ways?
+- NAME? 'Iyo' (1x) vs 'Iyon' (1x) — same person/place spelled two ways?
+- NAME? 'Iyon' (1x) vs 'Iyong' (31x) — same person/place spelled two ways?
+- NAME? 'Jose' (5x) vs 'Josue' (7x) — same person/place spelled two ways?
+- NAME? 'Kaban' (11x) vs 'Kabanal' (2x) — same person/place spelled two ways?
+- NAME? 'Kainin' (1x) vs 'Kakainin' (4x) — same person/place spelled two ways?
+- NAME? 'Kakausapin' (1x) vs 'Kausapin' (1x) — same person/place spelled two ways?
+- NAME? 'Kanya' (5x) vs 'Kanyang' (15x) — same person/place spelled two ways?
+- NAME? 'Kanya' (5x) vs 'Kaya' (70x) — same person/place spelled two ways?
+- NAME? 'Kasama' (3x) vs 'Masama' (1x) — same person/place spelled two ways?
+- NAME? 'Kukuha' (3x) vs 'Kumuha' (12x) — same person/place spelled two ways?
+- NAME? 'Kukunin' (2x) vs 'Kunin' (11x) — same person/place spelled two ways?
+- NAME? 'Laging' (1x) vs 'Maging' (1x) — same person/place spelled two ways?
+- NAME? 'Laging' (1x) vs 'Naging' (2x) — same person/place spelled two ways?
+- NAME? 'Lagyan' (3x) vs 'Lalagyan' (1x) — same person/place spelled two ways?
+- NAME? 'Lalabas' (1x) vs 'Paglabas' (3x) — same person/place spelled two ways?
+- NAME? 'Lalapit' (1x) vs 'Malapit' (2x) — same person/place spelled two ways?
+- NAME? 'Levi' (7x) vs 'Levita' (4x) — same person/place spelled two ways?
+- NAME? 'Lumabas' (1x) vs 'Tumabas' (1x) — same person/place spelled two ways?
+- NAME? 'Lumayo' (1x) vs 'Tumayo' (3x) — same person/place spelled two ways?
+- NAME? 'Maagang' (1x) vs 'Talagang' (1x) — same person/place spelled two ways?
+- NAME? 'Maghulma' (1x) vs 'Naghulma' (4x) — same person/place spelled two ways?
+- NAME? 'Magiging' (2x) vs 'Maging' (1x) — same person/place spelled two ways?
+- NAME? 'Maging' (1x) vs 'Naging' (2x) — same person/place spelled two ways?
+- NAME? 'Magkakaroon' (4x) vs 'Nagkaroon' (1x) — same person/place spelled two ways?
+- NAME? 'Magkampo' (1x) vs 'Nagkampo' (1x) — same person/place spelled two ways?
+- NAME? 'Maglalakbay' (1x) vs 'Malalakas' (1x) — same person/place spelled two ways?
+- NAME? 'Maglalakbay' (1x) vs 'Naglakbay' (2x) — same person/place spelled two ways?
+- NAME? 'Magpakita' (1x) vs 'Nagpakita' (2x) — same person/place spelled two ways?
+- NAME? 'Magpapadala' (2x) vs 'Magpapaulan' (1x) — same person/place spelled two ways?
+- NAME? 'Magpapaulan' (1x) vs 'Nagpaulan' (1x) — same person/place spelled two ways?
+- NAME? 'Mahal' (1x) vs 'Mahli' (1x) — same person/place spelled two ways?
+- NAME? 'Makikita' (1x) vs 'Nakikita' (1x) — same person/place spelled two ways?
+- NAME? 'Mamulot' (1x) vs 'Namulot' (1x) — same person/place spelled two ways?
+- NAME? 'Mananatili' (1x) vs 'Manatili' (2x) — same person/place spelled two ways?
+- NAME? 'Manatili' (2x) vs 'Nanatili' (4x) — same person/place spelled two ways?
+- NAME? 'Mas' (1x) vs 'Masa' (1x) — same person/place spelled two ways?
+- NAME? 'Masa' (1x) vs 'Masama' (1x) — same person/place spelled two ways?
+- NAME? 'Nag' (1x) vs 'Nang' (37x) — same person/place spelled two ways?
+- NAME? 'Nagalak' (1x) vs 'Nagdala' (1x) — same person/place spelled two ways?
+- NAME? 'Nagalit' (1x) vs 'Nagsalita' (6x) — same person/place spelled two ways?
+- NAME? 'Naging' (2x) vs 'Nang' (37x) — same person/place spelled two ways?
+- NAME? 'Naging' (2x) vs 'Nanginig' (1x) — same person/place spelled two ways?
+- NAME? 'Nagkasala' (2x) vs 'Nagsasalita' (1x) — same person/place spelled two ways?
+- NAME? 'Nagsalita' (6x) vs 'Nagsasalita' (1x) — same person/place spelled two ways?
+- NAME? 'Nakikipag' (1x) vs 'Nakikita' (1x) — same person/place spelled two ways?
+- NAME? 'Nakikita' (1x) vs 'Nakita' (10x) — same person/place spelled two ways?
+- NAME? 'Nakinig' (1x) vs 'Nanginig' (1x) — same person/place spelled two ways?
+- NAME? 'Nakinig' (1x) vs 'Narinig' (5x) — same person/place spelled two ways?
+- NAME? 'Nang' (37x) vs 'Niyang' (4x) — same person/place spelled two ways?
+- NAME? 'Nanginig' (1x) vs 'Narinig' (5x) — same person/place spelled two ways?
+- NAME? 'Ngayon' (9x) vs 'Ngayong' (2x) — same person/place spelled two ways?
+- NAME? 'Niya' (48x) vs 'Niyang' (4x) — same person/place spelled two ways?
+- NAME? 'Pabayaan' (1x) vs 'Payagan' (2x) — same person/place spelled two ways?
+- NAME? 'Pagdugtung' (1x) vs 'Pagdugtungin' (1x) — same person/place spelled two ways?
+- NAME? 'Pagdugtung' (1x) vs 'Pinagdugtong' (2x) — same person/place spelled two ways?
+- NAME? 'Pagkakalooban' (1x) vs 'Pinagkalooban' (2x) — same person/place spelled two ways?
+- NAME? 'Pagkatapos' (26x) vs 'Pagtatagpo' (8x) — same person/place spelled two ways?
+- NAME? 'Paglabas' (3x) vs 'Palakas' (1x) — same person/place spelled two ways?
+- NAME? 'Pahiran' (3x) vs 'Papahiran' (3x) — same person/place spelled two ways?
+- NAME? 'Palalayain' (1x) vs 'Palalayasin' (1x) — same person/place spelled two ways?
+- NAME? 'Papayaunin' (2x) vs 'Payaunin' (7x) — same person/place spelled two ways?
+- NAME? 'Payagan' (2x) vs 'Pinayagan' (1x) — same person/place spelled two ways?
+- NAME? 'Pinalo' (1x) vs 'Pinapalo' (1x) — same person/place spelled two ways?
+- NAME? 'Pua' (1x) vs 'Pula' (4x) — same person/place spelled two ways?
+- NAME? 'Pumunta' (4x) vs 'Pumupunta' (1x) — same person/place spelled two ways?
+- NAME? 'Raamses' (1x) vs 'Ramses' (1x) — same person/place spelled two ways?
+- NAME? 'Sabihin' (16x) vs 'Sasabihin' (2x) — same person/place spelled two ways?
+- NAME? 'Sasainyong' (1x) vs 'Sasaiyong' (1x) — same person/place spelled two ways?
+- NAME? 'Sasaiyo' (1x) vs 'Sasaiyong' (1x) — same person/place spelled two ways?
+- NAME? 'Sina' (1x) vs 'Sinabi' (121x) — same person/place spelled two ways?
+- NAME? 'Sina' (1x) vs 'Sinai' (13x) — same person/place spelled two ways?
+- NAME? 'Sinabi' (121x) vs 'Sinai' (13x) — same person/place spelled two ways?
+- NAME? 'Tama' (1x) vs 'Tamad' (2x) — same person/place spelled two ways?
+- NAME? 'Tinakpan' (2x) vs 'Tinapay' (4x) — same person/place spelled two ways?
+- NAME? 'Tingnan' (10x) vs 'Tiningnan' (1x) — same person/place spelled two ways?
+- NAME? 'Tipan' (1x) vs 'Tipanan' (26x) — same person/place spelled two ways?
+- NAME? 'Tiyak' (5x) vs 'Tiyakin' (1x) — same person/place spelled two ways?
+- NAME? 'Tolda' (8x) vs 'Toldang' (26x) — same person/place spelled two ways?
+- NAME? 'Tubusin' (1x) vs 'Tutubusin' (1x) — same person/place spelled two ways?
+- NAME? 'Tubusin' (1x) vs 'Uubusin' (1x) — same person/place spelled two ways?
+- NAME? 'Tumabas' (1x) vs 'Tumakas' (2x) — same person/place spelled two ways?
+- NAME? 'Tumigil' (1x) vs 'Tumingin' (1x) — same person/place spelled two ways?
+- NAME? 'Uri' (3x) vs 'Urim' (1x) — same person/place spelled two ways?
+- NAME? 'Wala' (3x) vs 'Walang' (17x) — same person/place spelled two ways?
+- Exodus 2: NAME — Levite is Levita in the Bibles this language already reads; this chapter does not use it
+- Exodus 14: NAME — Tzefon is Sefon in the Bibles this language already reads; this chapter does not use it
+- Exodus 18: NAME — God-fearing is Natatakot sa Diyos in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Aalisin' (4x) vs 'Alisin' (1x) — same person/place spelled two ways?
+- NAME? 'Ahola' (5x) vs 'Aholiba' (6x) — same person/place spelled two ways?
+- NAME? 'Akin' (41x) vs 'Aking' (156x) — same person/place spelled two ways?
+- NAME? 'Aking' (156x) vs 'Akong' (7x) — same person/place spelled two ways?
+- NAME? 'Araba' (1x) vs 'Arabia' (1x) — same person/place spelled two ways?
+- NAME? 'Asiria' (4x) vs 'Asirio' (4x) — same person/place spelled two ways?
+- NAME? 'Baal' (1x) vs 'Banal' (9x) — same person/place spelled two ways?
+- NAME? 'Bilang' (1x) vs 'Silang' (3x) — same person/place spelled two ways?
+- NAME? 'Bubuhos' (1x) vs 'Ibubuhos' (4x) — same person/place spelled two ways?
+- NAME? 'Caldea' (4x) vs 'Caldeo' (4x) — same person/place spelled two ways?
+- NAME? 'Dagat' (5x) vs 'Dapat' (2x) — same person/place spelled two ways?
+- NAME? 'Dako' (2x) vs 'Dakong' (8x) — same person/place spelled two ways?
+- NAME? 'Darating' (7x) vs 'Dumarating' (1x) — same person/place spelled two ways?
+- NAME? 'Dinudungisan' (1x) vs 'Dinungisan' (1x) — same person/place spelled two ways?
+- NAME? 'Dinungisan' (1x) vs 'Dungisan' (1x) — same person/place spelled two ways?
+- NAME? 'Dumaing' (2x) vs 'Dumating' (38x) — same person/place spelled two ways?
+- NAME? 'Dumarating' (1x) vs 'Dumating' (38x) — same person/place spelled two ways?
+- NAME? 'Ganyan' (2x) vs 'Gaya' (1x) — same person/place spelled two ways?
+- NAME? 'Gayunma' (3x) vs 'Gayunman' (4x) — same person/place spelled two ways?
+- NAME? 'Ginayakan' (1x) vs 'Hinayaan' (1x) — same person/place spelled two ways?
+- NAME? 'Guguho' (1x) vs 'Guho' (1x) — same person/place spelled two ways?
+- NAME? 'Gumala' (2x) vs 'Gumawa' (3x) — same person/place spelled two ways?
+- NAME? 'Hahanapin' (3x) vs 'Haharapin' (1x) — same person/place spelled two ways?
+- NAME? 'Haharap' (2x) vs 'Haharapin' (1x) — same person/place spelled two ways?
+- NAME? 'Halika' (1x) vs 'Halikayo' (1x) — same person/place spelled two ways?
+- NAME? 'Haran' (1x) vs 'Hauran' (2x) — same person/place spelled two ways?
+- NAME? 'Helbon' (1x) vs 'Hetlon' (2x) — same person/place spelled two ways?
+- NAME? 'Hinahamak' (1x) vs 'Hinamak' (2x) — same person/place spelled two ways?
+- NAME? 'Huhubaran' (2x) vs 'Huhubarin' (1x) — same person/place spelled two ways?
+- NAME? 'Humiga' (2x) vs 'Humiwa' (1x) — same person/place spelled two ways?
+- NAME? 'Huwad' (1x) vs 'Huwag' (7x) — same person/place spelled two ways?
+- NAME? 'Ibababa' (1x) vs 'Ibinababa' (1x) — same person/place spelled two ways?
+- NAME? 'Ibabalik' (3x) vs 'Ibabaling' (1x) — same person/place spelled two ways?
+- NAME? 'Ibabalik' (3x) vs 'Ibalik' (1x) — same person/place spelled two ways?
+- NAME? 'Ibibigay' (7x) vs 'Ibinibigay' (1x) — same person/place spelled two ways?
+- NAME? 'Ibibigay' (7x) vs 'Ibinigay' (8x) — same person/place spelled two ways?
+- NAME? 'Ibinibigay' (1x) vs 'Ibinigay' (8x) — same person/place spelled two ways?
+- NAME? 'Ibinuka' (1x) vs 'Ibuka' (1x) — same person/place spelled two ways?
+- NAME? 'Ihahandog' (3x) vs 'Maghahandog' (2x) — same person/place spelled two ways?
+- NAME? 'Ilabas' (2x) vs 'Ilalabas' (4x) — same person/place spelled two ways?
+- NAME? 'Ilabas' (2x) vs 'Inilabas' (5x) — same person/place spelled two ways?
+- NAME? 'Ilalaan' (1x) vs 'Ilalabas' (4x) — same person/place spelled two ways?
+- NAME? 'Ilalaan' (1x) vs 'Ilalagay' (4x) — same person/place spelled two ways?
+- NAME? 'Ilalaan' (1x) vs 'Ilalapat' (1x) — same person/place spelled two ways?
+- NAME? 'Ilalaan' (1x) vs 'Ilalatag' (1x) — same person/place spelled two ways?
+- NAME? 'Ilalabas' (4x) vs 'Lalabas' (1x) — same person/place spelled two ways?
+- NAME? 'Ilog' (11x) vs 'Inalog' (1x) — same person/place spelled two ways?
+- NAME? 'Inilantad' (1x) vs 'Inilatag' (2x) — same person/place spelled two ways?
+- NAME? 'Ipakikilala' (2x) vs 'Makikilala' (4x) — same person/place spelled two ways?
+- NAME? 'Isalang' (1x) vs 'Isang' (3x) — same person/place spelled two ways?
+- NAME? 'Israelita' (9x) vs 'Israelitang' (1x) — same person/place spelled two ways?
+- NAME? 'Itaas' (1x) vs 'Itataas' (1x) — same person/place spelled two ways?
+- NAME? 'Itaas' (1x) vs 'Itinaas' (8x) — same person/place spelled two ways?
+- NAME? 'Itapon' (1x) vs 'Itatapon' (2x) — same person/place spelled two ways?
+- NAME? 'Itataas' (1x) vs 'Itatatag' (2x) — same person/place spelled two ways?
+- NAME? 'Itinaas' (8x) vs 'Itinakda' (1x) — same person/place spelled two ways?
+- NAME? 'Iyon' (3x) vs 'Iyong' (1x) — same person/place spelled two ways?
+- NAME? 'Kakain' (3x) vs 'Kakainin' (2x) — same person/place spelled two ways?
+- NAME? 'Kakain' (3x) vs 'Kinakain' (1x) — same person/place spelled two ways?
+- NAME? 'Kakain' (3x) vs 'Kumakain' (2x) — same person/place spelled two ways?
+- NAME? 'Kanya' (1x) vs 'Kanyang' (3x) — same person/place spelled two ways?
+- NAME? 'Kanya' (1x) vs 'Kaya' (86x) — same person/place spelled two ways?
+- NAME? 'Kapag' (44x) vs 'Kapwa' (2x) — same person/place spelled two ways?
+- NAME? 'Kay' (1x) vs 'Kaya' (86x) — same person/place spelled two ways?
+- NAME? 'Kay' (1x) vs 'Kayo' (2x) — same person/place spelled two ways?
+- NAME? 'Kinain' (1x) vs 'Kinakain' (1x) — same person/place spelled two ways?
+- NAME? 'Kita' (12x) vs 'Kitang' (3x) — same person/place spelled two ways?
+- NAME? 'Kukuha' (2x) vs 'Kumuha' (7x) — same person/place spelled two ways?
+- NAME? 'Kukuha' (2x) vs 'Kumukuha' (1x) — same person/place spelled two ways?
+- NAME? 'Kukunin' (3x) vs 'Kunin' (2x) — same person/place spelled two ways?
+- NAME? 'Kulang' (3x) vs 'Kung' (14x) — same person/place spelled two ways?
+- NAME? 'Kumuha' (7x) vs 'Kumukuha' (1x) — same person/place spelled two ways?
+- NAME? 'Levi' (1x) vs 'Levita' (9x) — same person/place spelled two ways?
+- NAME? 'Lumakad' (1x) vs 'Lumalakad' (1x) — same person/place spelled two ways?
+- NAME? 'Lumalakad' (1x) vs 'Lumalapad' (1x) — same person/place spelled two ways?
+- NAME? 'Lumalapit' (1x) vs 'Lumapit' (1x) — same person/place spelled two ways?
+- NAME? 'Lumayo' (2x) vs 'Tumayo' (1x) — same person/place spelled two ways?
+- NAME? 'Mabubuhay' (1x) vs 'Mabuhay' (2x) — same person/place spelled two ways?
+- NAME? 'Mabuhay' (2x) vs 'Nabuhay' (1x) — same person/place spelled two ways?
+- NAME? 'Magbalik' (1x) vs 'Pagbalik' (2x) — same person/place spelled two ways?
+- NAME? 'Magdadala' (1x) vs 'Magpapadala' (3x) — same person/place spelled two ways?
+- NAME? 'Magkakadikit' (1x) vs 'Makakakita' (2x) — same person/place spelled two ways?
+- NAME? 'Magkakamukha' (1x) vs 'Makakukuha' (1x) — same person/place spelled two ways?
+- NAME? 'Magkakaroon' (4x) vs 'Nagkaroon' (1x) — same person/place spelled two ways?
+- NAME? 'Magpapadala' (3x) vs 'Magpapaulan' (1x) — same person/place spelled two ways?
+- NAME? 'Magsalita' (1x) vs 'Nagsalita' (1x) — same person/place spelled two ways?
+- NAME? 'Makakakita' (2x) vs 'Nakakakita' (1x) — same person/place spelled two ways?
+- NAME? 'Makatatagal' (1x) vs 'Makatatakas' (1x) — same person/place spelled two ways?
+- NAME? 'Makinig' (2x) vs 'Malaking' (5x) — same person/place spelled two ways?
+- NAME? 'Mananahan' (1x) vs 'Maninirahan' (4x) — same person/place spelled two ways?
+- NAME? 'Maririnig' (1x) vs 'Naririnig' (1x) — same person/place spelled two ways?
+- NAME? 'Naging' (3x) vs 'Nang' (23x) — same person/place spelled two ways?
+- NAME? 'Nagkasala' (1x) vs 'Nagpakasama' (2x) — same person/place spelled two ways?
+- NAME? 'Nakakakita' (1x) vs 'Nakakita' (1x) — same person/place spelled two ways?
+- NAME? 'Nakakita' (1x) vs 'Nakita' (8x) — same person/place spelled two ways?
+- NAME? 'Naparito' (1x) vs 'Narito' (36x) — same person/place spelled two ways?
+- NAME? 'Narinig' (4x) vs 'Naririnig' (1x) — same person/place spelled two ways?
+- NAME? 'Nasa' (9x) vs 'Nasaan' (1x) — same person/place spelled two ways?
+- NAME? 'Natuto' (2x) vs 'Natuyo' (1x) — same person/place spelled two ways?
+- NAME? 'Ngayon' (9x) vs 'Ngayong' (1x) — same person/place spelled two ways?
+- NAME? 'Padadaanin' (1x) vs 'Padadapuin' (1x) — same person/place spelled two ways?
+- NAME? 'Palalakarin' (1x) vs 'Palalakasin' (2x) — same person/place spelled two ways?
+- NAME? 'Panginoon' (5x) vs 'Panginoong' (217x) — same person/place spelled two ways?
+- NAME? 'Papatayin' (3x) vs 'Patayin' (1x) — same person/place spelled two ways?
+- NAME? 'Patitirahan' (1x) vs 'Patitirahin' (1x) — same person/place spelled two ways?
+- NAME? 'Persa' (1x) vs 'Persia' (1x) — same person/place spelled two ways?
+- NAME? 'Pinagnasaan' (2x) vs 'Pinapasan' (1x) — same person/place spelled two ways?
+- NAME? 'Pinalakas' (1x) vs 'Pinalaki' (2x) — same person/place spelled two ways?
+- NAME? 'Pinalaki' (2x) vs 'Pinalapit' (1x) — same person/place spelled two ways?
+- NAME? 'Pinapatay' (1x) vs 'Pinatay' (1x) — same person/place spelled two ways?
+- NAME? 'Pinatay' (1x) vs 'Pinatuyo' (1x) — same person/place spelled two ways?
+- NAME? 'Pinitas' (1x) vs 'Pipitas' (1x) — same person/place spelled two ways?
+- NAME? 'Pinong' (2x) vs 'Pitong' (4x) — same person/place spelled two ways?
+- NAME? 'Punuin' (1x) vs 'Pupunuin' (1x) — same person/place spelled two ways?
+- NAME? 'Pupunitin' (2x) vs 'Pupunuin' (1x) — same person/place spelled two ways?
+- NAME? 'Pupunuin' (1x) vs 'Puputulin' (1x) — same person/place spelled two ways?
+- NAME? 'Sabi' (2x) vs 'Sinabi' (45x) — same person/place spelled two ways?
+- NAME? 'Sabihin' (29x) vs 'Sasabihin' (3x) — same person/place spelled two ways?
+- NAME? 'Seir' (5x) vs 'Senir' (1x) — same person/place spelled two ways?
+- NAME? 'Sila' (12x) vs 'Silang' (3x) — same person/place spelled two ways?
+- NAME? 'Silang' (3x) vs 'Siyang' (3x) — same person/place spelled two ways?
+- NAME? 'Sinabi' (45x) vs 'Sinasabi' (6x) — same person/place spelled two ways?
+- NAME? 'Siya' (6x) vs 'Siyang' (3x) — same person/place spelled two ways?
+- NAME? 'Susundin' (1x) vs 'Susunugin' (2x) — same person/place spelled two ways?
+- NAME? 'Takpan' (1x) vs 'Tatakpan' (2x) — same person/place spelled two ways?
+- NAME? 'Tama' (1x) vs 'Tamar' (3x) — same person/place spelled two ways?
+- NAME? 'Tatangayin' (1x) vs 'Tatanggapin' (1x) — same person/place spelled two ways?
+- NAME? 'Tatawag' (1x) vs 'Tatawagin' (1x) — same person/place spelled two ways?
+- NAME? 'Tipunin' (1x) vs 'Titipunin' (4x) — same person/place spelled two ways?
+- NAME? 'Wala' (7x) vs 'Walang' (7x) — same person/place spelled two ways?
+- Ezekiel 6: NAME — Alas is Alas in the Bibles this language already reads; this chapter does not use it
+- Ezekiel 10: NAME — Galgal is Gilgal in the Bibles this language already reads; this chapter does not use it
+- Ezekiel 11: NAME — Pedaiah is Pedaias in the Bibles this language already reads; this chapter does not use it
+- Ezekiel 17: NAME — Canaan is Canaan in the Bibles this language already reads; this chapter does not use it
+- Ezekiel 17: NAME — Meri is Meri in the Bibles this language already reads; this chapter does not use it
+- Ezekiel 20: NAME — Moreover is Moreover in the Bibles this language already reads; this chapter does not use it
+- Ezekiel 27: NAME — Greece is Grecia in the Bibles this language already reads; this chapter does not use it
+- Ezekiel 27: NAME — Libyans is Libio in the Bibles this language already reads; this chapter does not use it
+- Ezekiel 27: NAME — Lydians is Lidio in the Bibles this language already reads; this chapter does not use it
+- Ezekiel 27: NAME — Maaleh is Maale in the Bibles this language already reads; this chapter does not use it
+- Ezekiel 27: NAME — Togarmah is Togarma in the Bibles this language already reads; this chapter does not use it
+- Ezekiel 31: NAME — Sheol is Sheol in the Bibles this language already reads; this chapter does not use it
+- Ezekiel 32: NAME — Sheol is Sheol in the Bibles this language already reads; this chapter does not use it
+- Ezekiel 44: NAME — Levitical is Levitico in the Bibles this language already reads; this chapter does not use it
+- Ezekiel 47: NAME — En-gannim is En-ganim in the Bibles this language already reads; this chapter does not use it
+- Ezekiel 48: NAME — En-gannim is En-ganim in the Bibles this language already reads; this chapter does not use it
+- Ezekiel 48: NAME — Levitical is Levitico in the Bibles this language already reads; this chapter does not use it
+- Ezekiel 48: NAME — Negev is Negeb in the Bibles this language already reads; this chapter does not use it
+- Ezekiel 48: NAME — Zedadah is Zedad in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Amarias' (2x) vs 'Azarias' (2x) — same person/place spelled two ways?
+- NAME? 'Amarias' (2x) vs 'Semarias' (2x) — same person/place spelled two ways?
+- NAME? 'Atai' (1x) vs 'Atalia' (1x) — same person/place spelled two ways?
+- NAME? 'Babilonia' (15x) vs 'Babilonio' (1x) — same person/place spelled two ways?
+- NAME? 'Bebai' (4x) vs 'Besai' (2x) — same person/place spelled two ways?
+- NAME? 'Elasa' (1x) vs 'Elias' (2x) — same person/place spelled two ways?
+- NAME? 'Elias' (2x) vs 'Eliasib' (4x) — same person/place spelled two ways?
+- NAME? 'Gedalias' (1x) vs 'Jedaias' (1x) — same person/place spelled two ways?
+- NAME? 'Habaias' (1x) vs 'Hananias' (1x) — same person/place spelled two ways?
+- NAME? 'Habaias' (1x) vs 'Hasabias' (2x) — same person/place spelled two ways?
+- NAME? 'Hacufa' (1x) vs 'Hasufa' (1x) — same person/place spelled two ways?
+- NAME? 'Hagab' (1x) vs 'Hagaba' (1x) — same person/place spelled two ways?
+- NAME? 'Hagab' (1x) vs 'Hagai' (2x) — same person/place spelled two ways?
+- NAME? 'Hanan' (1x) vs 'Hanani' (1x) — same person/place spelled two ways?
+- NAME? 'Hanani' (1x) vs 'Hananias' (1x) — same person/place spelled two ways?
+- NAME? 'Hatifa' (1x) vs 'Hatita' (1x) — same person/place spelled two ways?
+- NAME? 'Hayaan' (2x) vs 'Hayaang' (1x) — same person/place spelled two ways?
+- NAME? 'Isaias' (2x) vs 'Isias' (1x) — same person/place spelled two ways?
+- NAME? 'Ismael' (1x) vs 'Israel' (36x) — same person/place spelled two ways?
+- NAME? 'Israelita' (3x) vs 'Israelitang' (1x) — same person/place spelled two ways?
+- NAME? 'Itayong' (1x) vs 'Iyong' (4x) — same person/place spelled two ways?
+- NAME? 'Itinatayo' (1x) vs 'Itinayo' (1x) — same person/place spelled two ways?
+- NAME? 'Iyo' (1x) vs 'Iyon' (1x) — same person/place spelled two ways?
+- NAME? 'Iyon' (1x) vs 'Iyong' (4x) — same person/place spelled two ways?
+- NAME? 'Jarib' (2x) vs 'Joiarib' (1x) — same person/place spelled two ways?
+- NAME? 'Jehiel' (4x) vs 'Jeiel' (2x) — same person/place spelled two ways?
+- NAME? 'Jeremai' (1x) vs 'Jeremias' (1x) — same person/place spelled two ways?
+- NAME? 'Jeremoth' (2x) vs 'Meremot' (2x) — same person/place spelled two ways?
+- NAME? 'Jesua' (9x) vs 'Jesus' (1x) — same person/place spelled two ways?
+- NAME? 'Jose' (1x) vs 'Josue' (1x) — same person/place spelled two ways?
+- NAME? 'Judio' (7x) vs 'Judiong' (1x) — same person/place spelled two ways?
+- NAME? 'Kanya' (4x) vs 'Kanyang' (7x) — same person/place spelled two ways?
+- NAME? 'Kanya' (4x) vs 'Kaya' (25x) — same person/place spelled two ways?
+- NAME? 'Kay' (2x) vs 'Kaya' (25x) — same person/place spelled two ways?
+- NAME? 'Kay' (2x) vs 'Kayo' (2x) — same person/place spelled two ways?
+- NAME? 'Kina' (1x) vs 'Kinain' (1x) — same person/place spelled two ways?
+- NAME? 'Lahat' (1x) vs 'Pahat' (3x) — same person/place spelled two ways?
+- NAME? 'Levi' (2x) vs 'Levita' (20x) — same person/place spelled two ways?
+- NAME? 'Levita' (20x) vs 'Levitang' (2x) — same person/place spelled two ways?
+- NAME? 'Maaseias' (4x) vs 'Manases' (2x) — same person/place spelled two ways?
+- NAME? 'Nag' (5x) vs 'Nang' (10x) — same person/place spelled two ways?
+- NAME? 'Nang' (10x) vs 'Niyang' (1x) — same person/place spelled two ways?
+- NAME? 'Niya' (6x) vs 'Niyang' (1x) — same person/place spelled two ways?
+- NAME? 'Noon' (1x) vs 'Noong' (1x) — same person/place spelled two ways?
+- NAME? 'Obadias' (1x) vs 'Zebadias' (2x) — same person/place spelled two ways?
+- NAME? 'Perida' (1x) vs 'Persia' (13x) — same person/place spelled two ways?
+- NAME? 'Rama' (1x) vs 'Ramia' (1x) — same person/place spelled two ways?
+- NAME? 'Ramia' (1x) vs 'Reaia' (1x) — same person/place spelled two ways?
+- NAME? 'Samaria' (2x) vs 'Semarias' (2x) — same person/place spelled two ways?
+- NAME? 'Secanias' (3x) vs 'Semaias' (4x) — same person/place spelled two ways?
+- NAME? 'Secanias' (3x) vs 'Seraias' (2x) — same person/place spelled two ways?
+- NAME? 'Sefatias' (3x) vs 'Semaias' (4x) — same person/place spelled two ways?
+- NAME? 'Sefatias' (3x) vs 'Seraias' (2x) — same person/place spelled two ways?
+- NAME? 'Selemias' (2x) vs 'Semaias' (4x) — same person/place spelled two ways?
+- NAME? 'Semaias' (4x) vs 'Semarias' (2x) — same person/place spelled two ways?
+- NAME? 'Semaias' (4x) vs 'Seraias' (2x) — same person/place spelled two ways?
+- NAME? 'Semarias' (2x) vs 'Seraias' (2x) — same person/place spelled two ways?
+- NAME? 'Seraias' (2x) vs 'Serebias' (2x) — same person/place spelled two ways?
+- NAME? 'Seraias' (2x) vs 'Zeraias' (2x) — same person/place spelled two ways?
+- NAME? 'Siaa' (1x) vs 'Sisara' (1x) — same person/place spelled two ways?
+- NAME? 'Sina' (1x) vs 'Sinabi' (3x) — same person/place spelled two ways?
+- NAME? 'Sobai' (1x) vs 'Sotai' (1x) — same person/place spelled two ways?
+- NAME? 'Uali' (1x) vs 'Umalis' (1x) — same person/place spelled two ways?
+- NAME? 'Uri' (1x) vs 'Urim' (1x) — same person/place spelled two ways?
+- NAME? 'Urias' (1x) vs 'Uzias' (1x) — same person/place spelled two ways?
+- NAME? 'Wala' (1x) vs 'Walang' (1x) — same person/place spelled two ways?
+- NAME? 'Zabad' (3x) vs 'Zabai' (1x) — same person/place spelled two ways?
+- NAME? 'Zabai' (1x) vs 'Zacai' (1x) — same person/place spelled two ways?
+- NAME? 'Zebadias' (2x) vs 'Zeraias' (2x) — same person/place spelled two ways?
+- Ezra 1: NAME — Gesheni is Geseni in the Bibles this language already reads; this chapter does not use it
+- Ezra 2: NAME — Adon is Addon in the Bibles this language already reads; this chapter does not use it
+- Ezra 2: NAME — Hagar is Agar in the Bibles this language already reads; this chapter does not use it
+- Ezra 2: NAME — Hodia is Hodias in the Bibles this language already reads; this chapter does not use it
+- Ezra 2: NAME — Imad is Imad in the Bibles this language already reads; this chapter does not use it
+- Ezra 2: NAME — Jeroh is Jeroham in the Bibles this language already reads; this chapter does not use it
+- Ezra 2: NAME — Kohathite is Coatita in the Bibles this language already reads; this chapter does not use it
+- Ezra 2: NAME — Mehidad is Mehidad in the Bibles this language already reads; this chapter does not use it
+- Ezra 2: NAME — Melah is Mela in the Bibles this language already reads; this chapter does not use it
+- Ezra 2: NAME — Mer is Mer in the Bibles this language already reads; this chapter does not use it
+- Ezra 2: NAME — Moab is Moab in the Bibles this language already reads; this chapter does not use it
+- Ezra 2: NAME — Nebai is Nebai in the Bibles this language already reads; this chapter does not use it
+- Ezra 2: NAME — Nethiah is Nethias in the Bibles this language already reads; this chapter does not use it
+- Ezra 2: NAME — Tatman is Tatman in the Bibles this language already reads; this chapter does not use it
+- Ezra 2: NAME — Terah is Tera in the Bibles this language already reads; this chapter does not use it
+- Ezra 3: NAME — Joshua is Josue in the Bibles this language already reads; this chapter does not use it
+- Ezra 4: NAME — Apharsachtans is Apharsachita in the Bibles this language already reads; this chapter does not use it
+- Ezra 4: NAME — Joshua is Josue in the Bibles this language already reads; this chapter does not use it
+- Ezra 5: NAME — Joshua is Josue in the Bibles this language already reads; this chapter does not use it
+- Ezra 6: NAME — Judah is Juda in the Bibles this language already reads; this chapter does not use it
+- Ezra 7: NAME — Aramaic is Arameo in the Bibles this language already reads; this chapter does not use it
+- Ezra 8: NAME — Ben is Ben in the Bibles this language already reads; this chapter does not use it
+- Ezra 8: NAME — Enai is Enai in the Bibles this language already reads; this chapter does not use it
+- Ezra 8: NAME — Moab is Moab in the Bibles this language already reads; this chapter does not use it
+- Ezra 8: NAME — Yechiyah is Jehias in the Bibles this language already reads; this chapter does not use it
+- Ezra 10: NAME — Abdiel is Abdiel in the Bibles this language already reads; this chapter does not use it
+- Ezra 10: NAME — Eliel is Eliel in the Bibles this language already reads; this chapter does not use it
+- Ezra 10: NAME — Ichiah is Iquias in the Bibles this language already reads; this chapter does not use it
+- Ezra 10: NAME — Israelites is Israelita in the Bibles this language already reads; this chapter does not use it
+- Ezra 10: NAME — Jeremiah is Jeremias in the Bibles this language already reads; this chapter does not use it
+- Ezra 10: NAME — Kilei is Kilei in the Bibles this language already reads; this chapter does not use it
+- Ezra 10: NAME — Mattathai is Matatias in the Bibles this language already reads; this chapter does not use it
+- Ezra 10: NAME — Moab is Moab in the Bibles this language already reads; this chapter does not use it
+- Ezra 10: NAME — Nebai is Nebai in the Bibles this language already reads; this chapter does not use it
+- Ezra 10: NAME — Salum is Salum in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Balita' (8x) vs 'Balitang' (2x) — same person/place spelled two ways?
+- NAME? 'Ganyan' (2x) vs 'Gaya' (1x) — same person/place spelled two ways?
+- NAME? 'Ginagawa' (1x) vs 'Ginawa' (1x) — same person/place spelled two ways?
+- NAME? 'Jesu' (8x) vs 'Jesus' (8x) — same person/place spelled two ways?
+- NAME? 'Kanya' (4x) vs 'Kanyang' (6x) — same person/place spelled two ways?
+- NAME? 'Kanya' (4x) vs 'Kaya' (9x) — same person/place spelled two ways?
+- NAME? 'Kayo' (1x) vs 'Kayong' (1x) — same person/place spelled two ways?
+- NAME? 'Maganda' (1x) vs 'Magandang' (10x) — same person/place spelled two ways?
+- NAME? 'Naging' (1x) vs 'Nang' (3x) — same person/place spelled two ways?
+- NAME? 'Nasa' (1x) vs 'Nasaan' (1x) — same person/place spelled two ways?
+- NAME? 'Ngayon' (1x) vs 'Ngayong' (1x) — same person/place spelled two ways?
+- NAME? 'Panginoon' (2x) vs 'Panginoong' (3x) — same person/place spelled two ways?
+- NAME? 'Sumainyo' (1x) vs 'Sumpain' (2x) — same person/place spelled two ways?
+- NAME? 'Wala' (3x) vs 'Walang' (1x) — same person/place spelled two ways?
+- Galatians 1: NAME — Jesus is Jesus in the Bibles this language already reads; this chapter does not use it
+- Galatians 1: NAME — Messiah is Mesias in the Bibles this language already reads; this chapter does not use it
+- Galatians 6: NAME — Messiah is Mesias in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Abel' (9x) vs 'Adbeel' (1x) — same person/place spelled two ways?
+- NAME? 'Abel' (9x) vs 'Asbel' (1x) — same person/place spelled two ways?
+- NAME? 'Abraham' (133x) vs 'Abram' (68x) — same person/place spelled two ways?
+- NAME? 'Abram' (68x) vs 'Aram' (4x) — same person/place spelled two ways?
+- NAME? 'Ada' (8x) vs 'Adan' (8x) — same person/place spelled two ways?
+- NAME? 'Ada' (8x) vs 'Adma' (3x) — same person/place spelled two ways?
+- NAME? 'Adma' (3x) vs 'Ama' (2x) — same person/place spelled two ways?
+- NAME? 'Akin' (5x) vs 'Aking' (29x) — same person/place spelled two ways?
+- NAME? 'Aking' (29x) vs 'Ating' (1x) — same person/place spelled two ways?
+- NAME? 'Alisin' (1x) vs 'Asin' (1x) — same person/place spelled two ways?
+- NAME? 'Alva' (1x) vs 'Alvan' (1x) — same person/place spelled two ways?
+- NAME? 'Ana' (9x) vs 'Anak' (3x) — same person/place spelled two ways?
+- NAME? 'Araceo' (1x) vs 'Arameo' (5x) — same person/place spelled two ways?
+- NAME? 'Aram' (4x) vs 'Arameo' (5x) — same person/place spelled two ways?
+- NAME? 'Asur' (2x) vs 'Asurim' (1x) — same person/place spelled two ways?
+- NAME? 'Atin' (1x) vs 'Ating' (1x) — same person/place spelled two ways?
+- NAME? 'Aya' (1x) vs 'Ayan' (2x) — same person/place spelled two ways?
+- NAME? 'Basbasan' (2x) vs 'Binasbasan' (5x) — same person/place spelled two ways?
+- NAME? 'Beer' (3x) vs 'Beeri' (1x) — same person/place spelled two ways?
+- NAME? 'Beer' (3x) vs 'Bequer' (1x) — same person/place spelled two ways?
+- NAME? 'Bera' (1x) vs 'Berias' (2x) — same person/place spelled two ways?
+- NAME? 'Bered' (1x) vs 'Sered' (1x) — same person/place spelled two ways?
+- NAME? 'Betel' (13x) vs 'Betuel' (9x) — same person/place spelled two ways?
+- NAME? 'Bigla' (1x) vs 'Bilha' (9x) — same person/place spelled two ways?
+- NAME? 'Bigyan' (5x) vs 'Binigyan' (9x) — same person/place spelled two ways?
+- NAME? 'Bilha' (9x) vs 'Bilhan' (1x) — same person/place spelled two ways?
+- NAME? 'Bilhan' (1x) vs 'Bilhin' (1x) — same person/place spelled two ways?
+- NAME? 'Binuhusan' (1x) vs 'Binuksan' (1x) — same person/place spelled two ways?
+- NAME? 'Bumuhos' (1x) vs 'Bumuo' (1x) — same person/place spelled two ways?
+- NAME? 'Cades' (2x) vs 'Kades' (1x) — same person/place spelled two ways?
+- NAME? 'Cain' (17x) vs 'Cainan' (5x) — same person/place spelled two ways?
+- NAME? 'Cainan' (5x) vs 'Canaan' (46x) — same person/place spelled two ways?
+- NAME? 'Cenez' (3x) vs 'Cenezeo' (1x) — same person/place spelled two ways?
+- NAME? 'Cineo' (1x) vs 'Sineo' (1x) — same person/place spelled two ways?
+- NAME? 'Dagat' (2x) vs 'Dapat' (1x) — same person/place spelled two ways?
+- NAME? 'Dalawa' (1x) vs 'Dalawang' (3x) — same person/place spelled two ways?
+- NAME? 'Dalawampu' (1x) vs 'Dalawampung' (2x) — same person/place spelled two ways?
+- NAME? 'Dalhan' (2x) vs 'Dalhin' (5x) — same person/place spelled two ways?
+- NAME? 'Dalhin' (5x) vs 'Dali' (4x) — same person/place spelled two ways?
+- NAME? 'Dapat' (1x) vs 'Sapat' (2x) — same person/place spelled two ways?
+- NAME? 'Dapat' (1x) vs 'Tapat' (2x) — same person/place spelled two ways?
+- NAME? 'Dedan' (3x) vs 'Medan' (1x) — same person/place spelled two ways?
+- NAME? 'Dina' (10x) vs 'Dinaba' (1x) — same person/place spelled two ways?
+- NAME? 'Dina' (10x) vs 'Dinala' (7x) — same person/place spelled two ways?
+- NAME? 'Dinaba' (1x) vs 'Dinala' (7x) — same person/place spelled two ways?
+- NAME? 'Dinala' (7x) vs 'Dinalaw' (1x) — same person/place spelled two ways?
+- NAME? 'Disan' (4x) vs 'Dison' (3x) — same person/place spelled two ways?
+- NAME? 'Dison' (3x) vs 'Pison' (1x) — same person/place spelled two ways?
+- NAME? 'Dotan' (2x) vs 'Lotan' (4x) — same person/place spelled two ways?
+- NAME? 'Duma' (1x) vs 'Dumaan' (6x) — same person/place spelled two ways?
+- NAME? 'Duma' (1x) vs 'Dumami' (1x) — same person/place spelled two ways?
+- NAME? 'Ela' (1x) vs 'Elam' (3x) — same person/place spelled two ways?
+- NAME? 'Gaano' (1x) vs 'Paano' (15x) — same person/place spelled two ways?
+- NAME? 'Gagawan' (1x) vs 'Gagawin' (6x) — same person/place spelled two ways?
+- NAME? 'Gagawin' (6x) vs 'Gawin' (6x) — same person/place spelled two ways?
+- NAME? 'Gaham' (1x) vs 'Gatam' (2x) — same person/place spelled two ways?
+- NAME? 'Ganyan' (1x) vs 'Gaya' (2x) — same person/place spelled two ways?
+- NAME? 'Gera' (1x) vs 'Gerar' (8x) — same person/place spelled two ways?
+- NAME? 'Hadad' (3x) vs 'Hadar' (1x) — same person/place spelled two ways?
+- NAME? 'Hadad' (3x) vs 'Handa' (1x) — same person/place spelled two ways?
+- NAME? 'Hadar' (1x) vs 'Hagar' (10x) — same person/place spelled two ways?
+- NAME? 'Hadar' (1x) vs 'Handa' (1x) — same person/place spelled two ways?
+- NAME? 'Hahayaan' (1x) vs 'Hayaan' (6x) — same person/place spelled two ways?
+- NAME? 'Hai' (2x) vs 'Hari' (1x) — same person/place spelled two ways?
+- NAME? 'Halika' (3x) vs 'Halikayo' (5x) — same person/place spelled two ways?
+- NAME? 'Haran' (14x) vs 'Paran' (1x) — same person/place spelled two ways?
+- NAME? 'Hebreo' (6x) vs 'Hebron' (5x) — same person/place spelled two ways?
+- NAME? 'Hebron' (5x) vs 'Hesron' (2x) — same person/place spelled two ways?
+- NAME? 'Heteo' (9x) vs 'Heveo' (3x) — same person/place spelled two ways?
+- NAME? 'Hinainan' (1x) vs 'Hinalikan' (1x) — same person/place spelled two ways?
+- NAME? 'Hiwalay' (1x) vs 'Humiwalay' (1x) — same person/place spelled two ways?
+- NAME? 'Humayo' (1x) vs 'Tumayo' (4x) — same person/place spelled two ways?
+- NAME? 'Hupam' (1x) vs 'Husam' (2x) — same person/place spelled two ways?
+- NAME? 'Husam' (2x) vs 'Husim' (1x) — same person/place spelled two ways?
+- NAME? 'Ibalita' (1x) vs 'Ibinalita' (1x) — same person/place spelled two ways?
+- NAME? 'Ibibigay' (2x) vs 'Ibigay' (5x) — same person/place spelled two ways?
+- NAME? 'Ibibigay' (2x) vs 'Ibinibigay' (1x) — same person/place spelled two ways?
+- NAME? 'Ibibigay' (2x) vs 'Ibinigay' (5x) — same person/place spelled two ways?
+- NAME? 'Ibigay' (5x) vs 'Ibinigay' (5x) — same person/place spelled two ways?
+- NAME? 'Ibinalik' (3x) vs 'Ibinalita' (1x) — same person/place spelled two ways?
+- NAME? 'Ibinibigay' (1x) vs 'Ibinigay' (5x) — same person/place spelled two ways?
+- NAME? 'Iginapos' (1x) vs 'Tinapos' (1x) — same person/place spelled two ways?
+- NAME? 'Iisa' (3x) vs 'Isa' (1x) — same person/place spelled two ways?
+- NAME? 'Ikinuwento' (4x) vs 'Ikuwento' (1x) — same person/place spelled two ways?
+- NAME? 'Ilabas' (3x) vs 'Ilalabas' (1x) — same person/place spelled two ways?
+- NAME? 'Ilabas' (3x) vs 'Inilabas' (1x) — same person/place spelled two ways?
+- NAME? 'Ilagay' (3x) vs 'Inilagay' (3x) — same person/place spelled two ways?
+- NAME? 'Ilang' (1x) vs 'Isang' (6x) — same person/place spelled two ways?
+- NAME? 'Ilapit' (2x) vs 'Inilapit' (1x) — same person/place spelled two ways?
+- NAME? 'Ilibing' (4x) vs 'Inilibing' (3x) — same person/place spelled two ways?
+- NAME? 'Iligtas' (1x) vs 'Iniligtas' (1x) — same person/place spelled two ways?
+- NAME? 'Inalis' (2x) vs 'Inalisan' (1x) — same person/place spelled two ways?
+- NAME? 'Inalis' (2x) vs 'Inaliw' (1x) — same person/place spelled two ways?
+- NAME? 'Inilagay' (3x) vs 'Inilayo' (2x) — same person/place spelled two ways?
+- NAME? 'Iniuutos' (1x) vs 'Inuubos' (1x) — same person/place spelled two ways?
+- NAME? 'Ipagkatiwala' (1x) vs 'Ipinagkatiwala' (1x) — same person/place spelled two ways?
+- NAME? 'Ipagluto' (1x) vs 'Nagluto' (1x) — same person/place spelled two ways?
+- NAME? 'Ipakita' (1x) vs 'Ipinakita' (1x) — same person/place spelled two ways?
+- NAME? 'Ipinaalam' (1x) vs 'Ipinadala' (4x) — same person/place spelled two ways?
+- NAME? 'Ipinasan' (1x) vs 'Ipinasya' (1x) — same person/place spelled two ways?
+- NAME? 'Isa' (1x) vs 'Isca' (1x) — same person/place spelled two ways?
+- NAME? 'Isa' (1x) vs 'Isva' (1x) — same person/place spelled two ways?
+- NAME? 'Isaac' (88x) vs 'Isama' (4x) — same person/place spelled two ways?
+- NAME? 'Isaac' (88x) vs 'Isbac' (1x) — same person/place spelled two ways?
+- NAME? 'Isacar' (4x) vs 'Isca' (1x) — same person/place spelled two ways?
+- NAME? 'Isakay' (1x) vs 'Isinakay' (2x) — same person/place spelled two ways?
+- NAME? 'Isama' (4x) vs 'Isinama' (6x) — same person/place spelled two ways?
+- NAME? 'Isandaan' (2x) vs 'Isandaang' (1x) — same person/place spelled two ways?
+- NAME? 'Isandaan' (2x) vs 'Tandaan' (1x) — same person/place spelled two ways?
+- NAME? 'Isandaang' (1x) vs 'Sandaang' (1x) — same person/place spelled two ways?
+- NAME? 'Isinakay' (2x) vs 'Isinama' (6x) — same person/place spelled two ways?
+- NAME? 'Ismael' (17x) vs 'Israel' (43x) — same person/place spelled two ways?
+- NAME? 'Ismaelita' (3x) vs 'Ismaelitang' (1x) — same person/place spelled two ways?
+- NAME? 'Ismaelita' (3x) vs 'Israelita' (2x) — same person/place spelled two ways?
+- NAME? 'Ismaelitang' (1x) vs 'Israelita' (2x) — same person/place spelled two ways?
+- NAME? 'Itaas' (1x) vs 'Itinaas' (2x) — same person/place spelled two ways?
+- NAME? 'Itinabi' (1x) vs 'Itinaboy' (2x) — same person/place spelled two ways?
+- NAME? 'Itinabi' (1x) vs 'Itinawid' (1x) — same person/place spelled two ways?
+- NAME? 'Itinaboy' (2x) vs 'Itinayo' (1x) — same person/place spelled two ways?
+- NAME? 'Iyo' (3x) vs 'Iyon' (1x) — same person/place spelled two ways?
+- NAME? 'Iyon' (1x) vs 'Iyong' (5x) — same person/place spelled two ways?
+- NAME? 'Jabal' (1x) vs 'Jubal' (1x) — same person/place spelled two ways?
+- NAME? 'Jahleel' (1x) vs 'Jahzeel' (1x) — same person/place spelled two ways?
+- NAME? 'Jera' (1x) vs 'Jetran' (1x) — same person/place spelled two ways?
+- NAME? 'Jocsan' (2x) vs 'Joctan' (3x) — same person/place spelled two ways?
+- NAME? 'Jubal' (1x) vs 'Tubal' (3x) — same person/place spelled two ways?
+- NAME? 'Kakaunti' (1x) vs 'Kaunti' (2x) — same person/place spelled two ways?
+- NAME? 'Kalugdan' (1x) vs 'Kinalugdan' (1x) — same person/place spelled two ways?
+- NAME? 'Kami' (1x) vs 'Kaming' (1x) — same person/place spelled two ways?
+- NAME? 'Kanino' (1x) vs 'Kaninong' (2x) — same person/place spelled two ways?
+- NAME? 'Kanya' (2x) vs 'Kanyang' (16x) — same person/place spelled two ways?
+- NAME? 'Kanya' (2x) vs 'Kaya' (167x) — same person/place spelled two ways?
+- NAME? 'Kapag' (11x) vs 'Kapwa' (1x) — same person/place spelled two ways?
+- NAME? 'Kasama' (2x) vs 'Masama' (2x) — same person/place spelled two ways?
+- NAME? 'Kasama' (2x) vs 'Sasama' (2x) — same person/place spelled two ways?
+- NAME? 'Kataas' (4x) vs 'Mataas' (1x) — same person/place spelled two ways?
+- NAME? 'Kay' (2x) vs 'Kaya' (167x) — same person/place spelled two ways?
+- NAME? 'Kayong' (1x) vs 'Kong' (8x) — same person/place spelled two ways?
+- NAME? 'Kinumusta' (1x) vs 'Kumusta' (1x) — same person/place spelled two ways?
+- NAME? 'Kiriat' (1x) vs 'Kiryat' (1x) — same person/place spelled two ways?
+- NAME? 'Kita' (4x) vs 'Kitang' (3x) — same person/place spelled two ways?
+- NAME? 'Kukuha' (2x) vs 'Kumuha' (10x) — same person/place spelled two ways?
+- NAME? 'Kulang' (1x) vs 'Kung' (38x) — same person/place spelled two ways?
+- NAME? 'Labindalawa' (3x) vs 'Labindalawang' (1x) — same person/place spelled two ways?
+- NAME? 'Labis' (2x) vs 'Libis' (5x) — same person/place spelled two ways?
+- NAME? 'Lahat' (1x) vs 'Nahat' (2x) — same person/place spelled two ways?
+- NAME? 'Lubha' (1x) vs 'Lubhang' (2x) — same person/place spelled two ways?
+- NAME? 'Lumabas' (4x) vs 'Lumakas' (2x) — same person/place spelled two ways?
+- NAME? 'Lumakad' (2x) vs 'Lumakas' (2x) — same person/place spelled two ways?
+- NAME? 'Lumakas' (2x) vs 'Tumakas' (4x) — same person/place spelled two ways?
+- NAME? 'Lumipas' (1x) vs 'Lumipat' (1x) — same person/place spelled two ways?
+- NAME? 'Madian' (3x) vs 'Maiwan' (1x) — same person/place spelled two ways?
+- NAME? 'Magdala' (2x) vs 'Mangalap' (1x) — same person/place spelled two ways?
+- NAME? 'Magdala' (2x) vs 'Nagdala' (3x) — same person/place spelled two ways?
+- NAME? 'Magiging' (3x) vs 'Maging' (2x) — same person/place spelled two ways?
+- NAME? 'Maging' (2x) vs 'Naging' (9x) — same person/place spelled two ways?
+- NAME? 'Magkakaanak' (1x) vs 'Nagkaanak' (1x) — same person/place spelled two ways?
+- NAME? 'Magkaroon' (4x) vs 'Nagkaroon' (11x) — same person/place spelled two ways?
+- NAME? 'Maglabas' (1x) vs 'Naglabas' (1x) — same person/place spelled two ways?
+- NAME? 'Maglalaan' (1x) vs 'Maglalagay' (1x) — same person/place spelled two ways?
+- NAME? 'Magmadali' (2x) vs 'Nagmadali' (1x) — same person/place spelled two ways?
+- NAME? 'Magmadali' (2x) vs 'Nagmadaling' (1x) — same person/place spelled two ways?
+- NAME? 'Magpasok' (1x) vs 'Papasok' (1x) — same person/place spelled two ways?
+- NAME? 'Magsibol' (1x) vs 'Nagsibol' (1x) — same person/place spelled two ways?
+- NAME? 'Mahal' (2x) vs 'Mahalat' (1x) — same person/place spelled two ways?
+- NAME? 'Mahalat' (1x) vs 'Mamahala' (2x) — same person/place spelled two ways?
+- NAME? 'Makakakain' (1x) vs 'Makakakita' (1x) — same person/place spelled two ways?
+- NAME? 'Makikipamuhay' (1x) vs 'Makipamuhay' (1x) — same person/place spelled two ways?
+- NAME? 'Makikipamuhay' (1x) vs 'Nakipamuhay' (1x) — same person/place spelled two ways?
+- NAME? 'Makipamuhay' (1x) vs 'Nakipamuhay' (1x) — same person/place spelled two ways?
+- NAME? 'Malabo' (1x) vs 'Malayo' (4x) — same person/place spelled two ways?
+- NAME? 'Malaya' (1x) vs 'Malayo' (4x) — same person/place spelled two ways?
+- NAME? 'Malayo' (4x) vs 'Malayong' (2x) — same person/place spelled two ways?
+- NAME? 'Mamuhay' (1x) vs 'Namuhay' (1x) — same person/place spelled two ways?
+- NAME? 'Manatili' (4x) vs 'Nanatili' (1x) — same person/place spelled two ways?
+- NAME? 'Manirahan' (2x) vs 'Naninirahan' (1x) — same person/place spelled two ways?
+- NAME? 'Manirahan' (2x) vs 'Nanirahan' (7x) — same person/place spelled two ways?
+- NAME? 'Mapula' (1x) vs 'Mula' (12x) — same person/place spelled two ways?
+- NAME? 'Mas' (4x) vs 'Masa' (1x) — same person/place spelled two ways?
+- NAME? 'Masa' (1x) vs 'Masama' (2x) — same person/place spelled two ways?
+- NAME? 'Masama' (2x) vs 'Sasama' (2x) — same person/place spelled two ways?
+- NAME? 'Mibzar' (1x) vs 'Miza' (2x) — same person/place spelled two ways?
+- NAME? 'Miza' (2x) vs 'Mizpa' (1x) — same person/place spelled two ways?
+- NAME? 'Muli' (6x) vs 'Muling' (5x) — same person/place spelled two ways?
+- NAME? 'Naabutan' (1x) vs 'Nalagutan' (3x) — same person/place spelled two ways?
+- NAME? 'Naalala' (1x) vs 'Nakilala' (3x) — same person/place spelled two ways?
+- NAME? 'Naama' (1x) vs 'Naaman' (1x) — same person/place spelled two ways?
+- NAME? 'Naama' (1x) vs 'Nalaman' (1x) — same person/place spelled two ways?
+- NAME? 'Naama' (1x) vs 'Raama' (2x) — same person/place spelled two ways?
+- NAME? 'Naaman' (1x) vs 'Nalaman' (1x) — same person/place spelled two ways?
+- NAME? 'Naaman' (1x) vs 'Nasaan' (5x) — same person/place spelled two ways?
+- NAME? 'Nabuhay' (12x) vs 'Namuhay' (1x) — same person/place spelled two ways?
+- NAME? 'Nag' (7x) vs 'Nang' (97x) — same person/place spelled two ways?
+- NAME? 'Nagalit' (3x) vs 'Nagsalita' (1x) — same person/place spelled two ways?
+- NAME? 'Nagalit' (3x) vs 'Pagalit' (1x) — same person/place spelled two ways?
+- NAME? 'Nagdala' (3x) vs 'Nagdalang' (1x) — same person/place spelled two ways?
+- NAME? 'Nagdala' (3x) vs 'Nagpadala' (1x) — same person/place spelled two ways?
+- NAME? 'Nagdalang' (1x) vs 'Nagmadaling' (1x) — same person/place spelled two ways?
+- NAME? 'Naghanda' (1x) vs 'Naghandog' (1x) — same person/place spelled two ways?
+- NAME? 'Naghari' (1x) vs 'Naharaim' (1x) — same person/place spelled two ways?
+- NAME? 'Naghari' (1x) vs 'Nangyari' (1x) — same person/place spelled two ways?
+- NAME? 'Naging' (9x) vs 'Nagising' (1x) — same person/place spelled two ways?
+- NAME? 'Naging' (9x) vs 'Nang' (97x) — same person/place spelled two ways?
+- NAME? 'Naging' (9x) vs 'Nanginig' (1x) — same person/place spelled two ways?
+- NAME? 'Nagkaanak' (1x) vs 'Nanganak' (5x) — same person/place spelled two ways?
+- NAME? 'Nagkakasundo' (1x) vs 'Nagkasundo' (1x) — same person/place spelled two ways?
+- NAME? 'Naglabas' (1x) vs 'Naglakbay' (1x) — same person/place spelled two ways?
+- NAME? 'Nagmadali' (1x) vs 'Nagmadaling' (1x) — same person/place spelled two ways?
+- NAME? 'Nagpadaan' (1x) vs 'Nagpadala' (1x) — same person/place spelled two ways?
+- NAME? 'Nagpakita' (4x) vs 'Nakakita' (1x) — same person/place spelled two ways?
+- NAME? 'Nagpalipas' (1x) vs 'Pagkalipas' (1x) — same person/place spelled two ways?
+- NAME? 'Nagtayo' (8x) vs 'Nakatayo' (1x) — same person/place spelled two ways?
+- NAME? 'Nakakita' (1x) vs 'Nakikita' (2x) — same person/place spelled two ways?
+- NAME? 'Nakakita' (1x) vs 'Nakita' (16x) — same person/place spelled two ways?
+- NAME? 'Nakatayo' (1x) vs 'Namatay' (13x) — same person/place spelled two ways?
+- NAME? 'Nakikita' (2x) vs 'Nakita' (16x) — same person/place spelled two ways?
+- NAME? 'Nanaginip' (7x) vs 'Nanginig' (1x) — same person/place spelled two ways?
+- NAME? 'Nanaig' (1x) vs 'Nang' (97x) — same person/place spelled two ways?
+- NAME? 'Nang' (97x) vs 'Niyang' (4x) — same person/place spelled two ways?
+- NAME? 'Nanginig' (1x) vs 'Narinig' (6x) — same person/place spelled two ways?
+- NAME? 'Naninirahan' (1x) vs 'Nanirahan' (7x) — same person/place spelled two ways?
+- NAME? 'Naparito' (3x) vs 'Narito' (19x) — same person/place spelled two ways?
+- NAME? 'Nasa' (2x) vs 'Nasaan' (5x) — same person/place spelled two ways?
+- NAME? 'Natagpuan' (1x) vs 'Natakpan' (1x) — same person/place spelled two ways?
+- NAME? 'Ngayon' (20x) vs 'Ngayong' (2x) — same person/place spelled two ways?
+- NAME? 'Niya' (63x) vs 'Niyang' (4x) — same person/place spelled two ways?
+- NAME? 'Niyang' (4x) vs 'Siyang' (3x) — same person/place spelled two ways?
+- NAME? 'Noon' (2x) vs 'Noong' (4x) — same person/place spelled two ways?
+- NAME? 'Paano' (15x) vs 'Padan' (11x) — same person/place spelled two ways?
+- NAME? 'Paano' (15x) vs 'Paran' (1x) — same person/place spelled two ways?
+- NAME? 'Padan' (11x) vs 'Paran' (1x) — same person/place spelled two ways?
+- NAME? 'Pagalit' (1x) vs 'Pagbalik' (1x) — same person/place spelled two ways?
+- NAME? 'Pagalit' (1x) vs 'Pagsapit' (1x) — same person/place spelled two ways?
+- NAME? 'Pagpalain' (2x) vs 'Pagpapalain' (5x) — same person/place spelled two ways?
+- NAME? 'Palabasin' (1x) vs 'Palayasin' (1x) — same person/place spelled two ways?
+- NAME? 'Panginoon' (7x) vs 'Panginoong' (2x) — same person/place spelled two ways?
+- NAME? 'Patay' (2x) vs 'Patayin' (1x) — same person/place spelled two ways?
+- NAME? 'Patay' (2x) vs 'Pinatay' (2x) — same person/place spelled two ways?
+- NAME? 'Peniel' (1x) vs 'Penuel' (1x) — same person/place spelled two ways?
+- NAME? 'Pinanumpa' (1x) vs 'Pinasumpa' (2x) — same person/place spelled two ways?
+- NAME? 'Pinatay' (2x) vs 'Pinatira' (1x) — same person/place spelled two ways?
+- NAME? 'Pinatubo' (1x) vs 'Pinaupo' (1x) — same person/place spelled two ways?
+- NAME? 'Pinon' (1x) vs 'Pison' (1x) — same person/place spelled two ways?
+- NAME? 'Pitumpu' (1x) vs 'Pitumpung' (1x) — same person/place spelled two ways?
+- NAME? 'Potifar' (2x) vs 'Potifera' (3x) — same person/place spelled two ways?
+- NAME? 'Pumunta' (6x) vs 'Pupunta' (2x) — same person/place spelled two ways?
+- NAME? 'Sabihin' (6x) vs 'Sasabihin' (2x) — same person/place spelled two ways?
+- NAME? 'Sabta' (1x) vs 'Sabteca' (1x) — same person/place spelled two ways?
+- NAME? 'Salem' (1x) vs 'Silem' (1x) — same person/place spelled two ways?
+- NAME? 'Samla' (2x) vs 'Samma' (2x) — same person/place spelled two ways?
+- NAME? 'Sandaang' (1x) vs 'Tandaan' (1x) — same person/place spelled two ways?
+- NAME? 'Sapat' (2x) vs 'Tapat' (2x) — same person/place spelled two ways?
+- NAME? 'Sara' (37x) vs 'Sarai' (17x) — same person/place spelled two ways?
+- NAME? 'Seba' (2x) vs 'Sheba' (2x) — same person/place spelled two ways?
+- NAME? 'Sidon' (3x) vs 'Simon' (4x) — same person/place spelled two ways?
+- NAME? 'Simeon' (6x) vs 'Simon' (4x) — same person/place spelled two ways?
+- NAME? 'Simeon' (6x) vs 'Simron' (1x) — same person/place spelled two ways?
+- NAME? 'Simon' (4x) vs 'Simron' (1x) — same person/place spelled two ways?
+- NAME? 'Sina' (2x) vs 'Sinab' (1x) — same person/place spelled two ways?
+- NAME? 'Sina' (2x) vs 'Sinabi' (213x) — same person/place spelled two ways?
+- NAME? 'Sina' (2x) vs 'Sinang' (1x) — same person/place spelled two ways?
+- NAME? 'Sina' (2x) vs 'Sinar' (4x) — same person/place spelled two ways?
+- NAME? 'Sina' (2x) vs 'Sitna' (1x) — same person/place spelled two ways?
+- NAME? 'Sinab' (1x) vs 'Sinabi' (213x) — same person/place spelled two ways?
+- NAME? 'Sinab' (1x) vs 'Sinar' (4x) — same person/place spelled two ways?
+- NAME? 'Sinab' (1x) vs 'Sitna' (1x) — same person/place spelled two ways?
+- NAME? 'Sinang' (1x) vs 'Siyang' (3x) — same person/place spelled two ways?
+- NAME? 'Sinar' (4x) vs 'Sitna' (1x) — same person/place spelled two ways?
+- NAME? 'Sineo' (1x) vs 'Sino' (7x) — same person/place spelled two ways?
+- NAME? 'Sinipingan' (2x) vs 'Sipingan' (3x) — same person/place spelled two ways?
+- NAME? 'Siya' (20x) vs 'Siyang' (3x) — same person/place spelled two ways?
+- NAME? 'Sumiping' (4x) vs 'Sumpain' (3x) — same person/place spelled two ways?
+- NAME? 'Sumpa' (1x) vs 'Sumpain' (3x) — same person/place spelled two ways?
+- NAME? 'Sumpa' (1x) vs 'Sumumpa' (2x) — same person/place spelled two ways?
+- NAME? 'Sumumpa' (2x) vs 'Sumusumpa' (2x) — same person/place spelled two ways?
+- NAME? 'Taga' (1x) vs 'Talaga' (2x) — same person/place spelled two ways?
+- NAME? 'Talaga' (2x) vs 'Talagang' (2x) — same person/place spelled two ways?
+- NAME? 'Tao' (1x) vs 'Tayo' (2x) — same person/place spelled two ways?
+- NAME? 'Tatawagin' (1x) vs 'Tawagin' (1x) — same person/place spelled two ways?
+- NAME? 'Tatlumpu' (4x) vs 'Tatlumpung' (4x) — same person/place spelled two ways?
+- NAME? 'Tatlumpu' (4x) vs 'Walumpu' (1x) — same person/place spelled two ways?
+- NAME? 'Tayo' (2x) vs 'Tumayo' (4x) — same person/place spelled two ways?
+- NAME? 'Tema' (1x) vs 'Teman' (3x) — same person/place spelled two ways?
+- NAME? 'Tingnan' (8x) vs 'Tiningnan' (1x) — same person/place spelled two ways?
+- NAME? 'Tumakas' (4x) vs 'Tumatakas' (1x) — same person/place spelled two ways?
+- NAME? 'Wala' (10x) vs 'Walang' (5x) — same person/place spelled two ways?
+- NAME? 'Yumukod' (3x) vs 'Yumuyuko' (1x) — same person/place spelled two ways?
+- NAME? 'Zilla' (3x) vs 'Zilpa' (7x) — same person/place spelled two ways?
+- NAME? 'Zoar' (7x) vs 'Zohar' (3x) — same person/place spelled two ways?
+- Genesis 14: NAME — Hermon is Hermon in the Bibles this language already reads; this chapter does not use it
+- Genesis 14: NAME — Kiriathaim is Kiriataim in the Bibles this language already reads; this chapter does not use it
+- Genesis 14: NAME — Mishpat is Mispat in the Bibles this language already reads; this chapter does not use it
+- Genesis 16: NAME — Hagar is Agar in the Bibles this language already reads; this chapter does not use it
+- Genesis 23: NAME — Arba is Arba in the Bibles this language already reads; this chapter does not use it
+- Genesis 31: NAME — Sahadutha is Sahadutha in the Bibles this language already reads; this chapter does not use it
+- Genesis 35: NAME — Arba is Arba in the Bibles this language already reads; this chapter does not use it
+- Genesis 35: NAME — Edar is Edar in the Bibles this language already reads; this chapter does not use it
+- Genesis 35: NAME — Oni is Oni in the Bibles this language already reads; this chapter does not use it
+- Genesis 36: NAME — Horim is Horim in the Bibles this language already reads; this chapter does not use it
+- Genesis 36: NAME — Tsibyon is Sibeon in the Bibles this language already reads; this chapter does not use it
+- Genesis 36: NAME — Tzephah is Sefa in the Bibles this language already reads; this chapter does not use it
+- Genesis 37: NAME — Egyptian is Egipcio in the Bibles this language already reads; this chapter does not use it
+- Genesis 37: NAME — Sheol is Sheol in the Bibles this language already reads; this chapter does not use it
+- Genesis 42: NAME — Rachel is Raquel in the Bibles this language already reads; this chapter does not use it
+- Genesis 42: NAME — Sheol is Sheol in the Bibles this language already reads; this chapter does not use it
+- Genesis 43: NAME — Jacob is Jacob in the Bibles this language already reads; this chapter does not use it
+- Genesis 50: NAME — Israelites is Israelita in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Inilabas' (1x) vs 'Inilakas' (1x) — same person/place spelled two ways?
+- NAME? 'Kanya' (1x) vs 'Kanyang' (7x) — same person/place spelled two ways?
+- NAME? 'Kanya' (1x) vs 'Kaya' (3x) — same person/place spelled two ways?
+- NAME? 'Madian' (1x) vs 'Masdan' (2x) — same person/place spelled two ways?
+- NAME? 'Niya' (4x) vs 'Niyang' (1x) — same person/place spelled two ways?
+- NAME? 'Akin' (3x) vs 'Aking' (4x) — same person/place spelled two ways?
+- NAME? 'Sinabi' (2x) vs 'Sinasabi' (1x) — same person/place spelled two ways?
+- NAME? 'Akin' (4x) vs 'Aking' (16x) — same person/place spelled two ways?
+- NAME? 'Aking' (16x) vs 'Akong' (1x) — same person/place spelled two ways?
+- NAME? 'Ginagawa' (1x) vs 'Ginawa' (3x) — same person/place spelled two ways?
+- NAME? 'Hindi' (14x) vs 'Hinding' (3x) — same person/place spelled two ways?
+- NAME? 'Jesu' (1x) vs 'Jesus' (15x) — same person/place spelled two ways?
+- NAME? 'Jose' (2x) vs 'Josue' (1x) — same person/place spelled two ways?
+- NAME? 'Kanya' (21x) vs 'Kanyang' (39x) — same person/place spelled two ways?
+- NAME? 'Kanya' (21x) vs 'Kaya' (38x) — same person/place spelled two ways?
+- NAME? 'Kay' (2x) vs 'Kaya' (38x) — same person/place spelled two ways?
+- NAME? 'Levi' (2x) vs 'Levita' (1x) — same person/place spelled two ways?
+- NAME? 'Naging' (1x) vs 'Nang' (4x) — same person/place spelled two ways?
+- NAME? 'Nang' (4x) vs 'Niyang' (13x) — same person/place spelled two ways?
+- NAME? 'Naroon' (1x) vs 'Noon' (1x) — same person/place spelled two ways?
+- NAME? 'Niya' (47x) vs 'Niyang' (13x) — same person/place spelled two ways?
+- NAME? 'Niyang' (13x) vs 'Siyang' (6x) — same person/place spelled two ways?
+- NAME? 'Noon' (1x) vs 'Noong' (2x) — same person/place spelled two ways?
+- NAME? 'Panginoon' (5x) vs 'Panginoong' (1x) — same person/place spelled two ways?
+- NAME? 'Pari' (9x) vs 'Paring' (1x) — same person/place spelled two ways?
+- NAME? 'Pinatotohanan' (1x) vs 'Pinatototohanan' (1x) — same person/place spelled two ways?
+- NAME? 'Siya' (42x) vs 'Siyang' (6x) — same person/place spelled two ways?
+- NAME? 'Tiyak' (1x) vs 'Tiyakin' (1x) — same person/place spelled two ways?
+- NAME? 'Wala' (1x) vs 'Walang' (3x) — same person/place spelled two ways?
+- Hebrews 6: NAME — Messiah is Mesias in the Bibles this language already reads; this chapter does not use it
+- Hebrews 7: NAME — Levitical is Levitico in the Bibles this language already reads; this chapter does not use it
+- Hebrews 12: NAME — Moreover is Moreover in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Aalis' (2x) vs 'Aalisin' (1x) — same person/place spelled two ways?
+- NAME? 'Aalisin' (1x) vs 'Alisin' (2x) — same person/place spelled two ways?
+- NAME? 'Akin' (24x) vs 'Aking' (31x) — same person/place spelled two ways?
+- NAME? 'Aking' (31x) vs 'Akong' (2x) — same person/place spelled two ways?
+- NAME? 'Aking' (31x) vs 'Aming' (1x) — same person/place spelled two ways?
+- NAME? 'Baal' (7x) vs 'Banal' (2x) — same person/place spelled two ways?
+- NAME? 'Babaliin' (2x) vs 'Babalik' (1x) — same person/place spelled two ways?
+- NAME? 'Babaliin' (2x) vs 'Babalutin' (1x) — same person/place spelled two ways?
+- NAME? 'Bigyan' (3x) vs 'Binigyan' (1x) — same person/place spelled two ways?
+- NAME? 'Darating' (1x) vs 'Dumaraing' (1x) — same person/place spelled two ways?
+- NAME? 'Dumaraing' (1x) vs 'Dumating' (1x) — same person/place spelled two ways?
+- NAME? 'Kakain' (1x) vs 'Kumakain' (1x) — same person/place spelled two ways?
+- NAME? 'Kanya' (3x) vs 'Kanyang' (4x) — same person/place spelled two ways?
+- NAME? 'Kanya' (3x) vs 'Kaya' (14x) — same person/place spelled two ways?
+- NAME? 'Kinalimutan' (1x) vs 'Pinalibutan' (1x) — same person/place spelled two ways?
+- NAME? 'Manumbalik' (1x) vs 'Nanunumbalik' (1x) — same person/place spelled two ways?
+- NAME? 'Mawawasak' (1x) vs 'Nawawasak' (1x) — same person/place spelled two ways?
+- NAME? 'Nag' (2x) vs 'Nang' (4x) — same person/place spelled two ways?
+- NAME? 'Naging' (1x) vs 'Nang' (4x) — same person/place spelled two ways?
+- NAME? 'Nasa' (1x) vs 'Nasaan' (4x) — same person/place spelled two ways?
+- NAME? 'Rama' (1x) vs 'Ruhama' (1x) — same person/place spelled two ways?
+- NAME? 'Sabihin' (2x) vs 'Sasabihin' (2x) — same person/place spelled two ways?
+- NAME? 'Susundan' (1x) vs 'Susunod' (1x) — same person/place spelled two ways?
+- Hosea 5: NAME — Jareb is Jareb in the Bibles this language already reads; this chapter does not use it
+- Hosea 6: NAME — Gilgal is Gilgal in the Bibles this language already reads; this chapter does not use it
+- Hosea 11: NAME — Sepharim is Sefarvaim in the Bibles this language already reads; this chapter does not use it
+- Hosea 12: NAME — Gilgalites is Gilgalita in the Bibles this language already reads; this chapter does not use it
+- Hosea 13: NAME — Assyria is Asiria in the Bibles this language already reads; this chapter does not use it
+- Hosea 13: NAME — Sheol is Sheol in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Aalisin' (1x) vs 'Alisin' (3x) — same person/place spelled two ways?
+- NAME? 'Akin' (54x) vs 'Aking' (153x) — same person/place spelled two ways?
+- NAME? 'Aking' (153x) vs 'Akong' (6x) — same person/place spelled two ways?
+- NAME? 'Aking' (153x) vs 'Aming' (1x) — same person/place spelled two ways?
+- NAME? 'Akong' (6x) vs 'Anong' (2x) — same person/place spelled two ways?
+- NAME? 'Alam' (1x) vs 'Alamo' (1x) — same person/place spelled two ways?
+- NAME? 'Alisin' (3x) vs 'Aliwin' (1x) — same person/place spelled two ways?
+- NAME? 'Amin' (1x) vs 'Aming' (1x) — same person/place spelled two ways?
+- NAME? 'Anong' (2x) vs 'Arnon' (1x) — same person/place spelled two ways?
+- NAME? 'Arab' (1x) vs 'Arabia' (2x) — same person/place spelled two ways?
+- NAME? 'Aram' (1x) vs 'Arameo' (1x) — same person/place spelled two ways?
+- NAME? 'Asiria' (40x) vs 'Asirio' (4x) — same person/place spelled two ways?
+- NAME? 'Babalik' (2x) vs 'Ibabalik' (1x) — same person/place spelled two ways?
+- NAME? 'Bago' (4x) vs 'Bagong' (1x) — same person/place spelled two ways?
+- NAME? 'Bagong' (1x) vs 'Batong' (1x) — same person/place spelled two ways?
+- NAME? 'Bakit' (10x) vs 'Bayit' (1x) — same person/place spelled two ways?
+- NAME? 'Basan' (2x) vs 'Bayan' (1x) — same person/place spelled two ways?
+- NAME? 'Bato' (3x) vs 'Batong' (1x) — same person/place spelled two ways?
+- NAME? 'Binibigkisan' (1x) vs 'Binibigyan' (1x) — same person/place spelled two ways?
+- NAME? 'Binibigyan' (1x) vs 'Binigyan' (1x) — same person/place spelled two ways?
+- NAME? 'Binuksan' (1x) vs 'Buksan' (1x) — same person/place spelled two ways?
+- NAME? 'Bumalik' (2x) vs 'Bumaling' (1x) — same person/place spelled two ways?
+- NAME? 'Daan' (1x) vs 'Dalhan' (1x) — same person/place spelled two ways?
+- NAME? 'Daan' (1x) vs 'Daraan' (1x) — same person/place spelled two ways?
+- NAME? 'Daan' (1x) vs 'Dumaan' (1x) — same person/place spelled two ways?
+- NAME? 'Dadalawin' (1x) vs 'Dadalhin' (1x) — same person/place spelled two ways?
+- NAME? 'Dadalhin' (1x) vs 'Dalhin' (1x) — same person/place spelled two ways?
+- NAME? 'Dalhan' (1x) vs 'Dalhin' (1x) — same person/place spelled two ways?
+- NAME? 'Darating' (6x) vs 'Dumarating' (3x) — same person/place spelled two ways?
+- NAME? 'Darating' (6x) vs 'Narating' (1x) — same person/place spelled two ways?
+- NAME? 'Dibon' (1x) vs 'Dimon' (2x) — same person/place spelled two ways?
+- NAME? 'Duma' (1x) vs 'Dumaan' (1x) — same person/place spelled two ways?
+- NAME? 'Duma' (1x) vs 'Dumapa' (1x) — same person/place spelled two ways?
+- NAME? 'Dumaan' (1x) vs 'Dumapa' (1x) — same person/place spelled two ways?
+- NAME? 'Dumarating' (3x) vs 'Dumating' (1x) — same person/place spelled two ways?
+- NAME? 'Eglaim' (1x) vs 'Elam' (3x) — same person/place spelled two ways?
+- NAME? 'Gagawa' (2x) vs 'Ginagawa' (3x) — same person/place spelled two ways?
+- NAME? 'Gagawin' (12x) vs 'Gawin' (1x) — same person/place spelled two ways?
+- NAME? 'Ganyan' (3x) vs 'Gaya' (14x) — same person/place spelled two ways?
+- NAME? 'Ginagawa' (3x) vs 'Ginawa' (5x) — same person/place spelled two ways?
+- NAME? 'Habaan' (1x) vs 'Habang' (1x) — same person/place spelled two ways?
+- NAME? 'Habaan' (1x) vs 'Hayaan' (2x) — same person/place spelled two ways?
+- NAME? 'Hahanapin' (1x) vs 'Hanapin' (2x) — same person/place spelled two ways?
+- NAME? 'Halika' (1x) vs 'Halikayo' (4x) — same person/place spelled two ways?
+- NAME? 'Hari' (4x) vs 'Haring' (7x) — same person/place spelled two ways?
+- NAME? 'Hinahamak' (1x) vs 'Hinamak' (1x) — same person/place spelled two ways?
+- NAME? 'Humayo' (6x) vs 'Tumayo' (3x) — same person/place spelled two ways?
+- NAME? 'Humihingi' (1x) vs 'Humingi' (1x) — same person/place spelled two ways?
+- NAME? 'Humingi' (1x) vs 'Tumingin' (4x) — same person/place spelled two ways?
+- NAME? 'Ibabalik' (1x) vs 'Ibabaling' (1x) — same person/place spelled two ways?
+- NAME? 'Ibabalik' (1x) vs 'Ibalik' (1x) — same person/place spelled two ways?
+- NAME? 'Ibibigay' (3x) vs 'Ibigay' (1x) — same person/place spelled two ways?
+- NAME? 'Ibibigay' (3x) vs 'Ibinibigay' (1x) — same person/place spelled two ways?
+- NAME? 'Ibibigay' (3x) vs 'Ibinigay' (1x) — same person/place spelled two ways?
+- NAME? 'Ibigay' (1x) vs 'Ibinigay' (1x) — same person/place spelled two ways?
+- NAME? 'Ibinibigay' (1x) vs 'Ibinigay' (1x) — same person/place spelled two ways?
+- NAME? 'Ihahayag' (1x) vs 'Ipahayag' (4x) — same person/place spelled two ways?
+- NAME? 'Ihahayag' (1x) vs 'Mahahayag' (1x) — same person/place spelled two ways?
+- NAME? 'Ihahayag' (1x) vs 'Pahayag' (8x) — same person/place spelled two ways?
+- NAME? 'Iharap' (2x) vs 'Iniharap' (1x) — same person/place spelled two ways?
+- NAME? 'Iingatan' (1x) vs 'Ingatan' (1x) — same person/place spelled two ways?
+- NAME? 'Iiwan' (2x) vs 'Iwan' (1x) — same person/place spelled two ways?
+- NAME? 'Iligtas' (1x) vs 'Ililigtas' (3x) — same person/place spelled two ways?
+- NAME? 'Inilalapit' (1x) vs 'Inilalatag' (1x) — same person/place spelled two ways?
+- NAME? 'Ipahayag' (4x) vs 'Ipinahayag' (1x) — same person/place spelled two ways?
+- NAME? 'Ipahayag' (4x) vs 'Pahayag' (8x) — same person/place spelled two ways?
+- NAME? 'Ipinahayag' (1x) vs 'Ipinapahayag' (1x) — same person/place spelled two ways?
+- NAME? 'Isinugo' (1x) vs 'Isinuot' (1x) — same person/place spelled two ways?
+- NAME? 'Isinugo' (1x) vs 'Isinusugo' (1x) — same person/place spelled two ways?
+- NAME? 'Isinuot' (1x) vs 'Isuot' (1x) — same person/place spelled two ways?
+- NAME? 'Isuot' (1x) vs 'Isusuot' (1x) — same person/place spelled two ways?
+- NAME? 'Itatapon' (1x) vs 'Itatayo' (2x) — same person/place spelled two ways?
+- NAME? 'Itinalaga' (2x) vs 'Itinatag' (1x) — same person/place spelled two ways?
+- NAME? 'Itinataas' (1x) vs 'Itinatag' (1x) — same person/place spelled two ways?
+- NAME? 'Kami' (2x) vs 'Kaming' (1x) — same person/place spelled two ways?
+- NAME? 'Kaming' (1x) vs 'Kang' (1x) — same person/place spelled two ways?
+- NAME? 'Kang' (1x) vs 'Kayong' (4x) — same person/place spelled two ways?
+- NAME? 'Kanya' (23x) vs 'Kanyang' (143x) — same person/place spelled two ways?
+- NAME? 'Kanya' (23x) vs 'Kaya' (59x) — same person/place spelled two ways?
+- NAME? 'Kasama' (1x) vs 'Kasamaan' (1x) — same person/place spelled two ways?
+- NAME? 'Kasamaan' (1x) vs 'Kasayahan' (1x) — same person/place spelled two ways?
+- NAME? 'Kay' (2x) vs 'Kaya' (59x) — same person/place spelled two ways?
+- NAME? 'Kay' (2x) vs 'Kayo' (5x) — same person/place spelled two ways?
+- NAME? 'Kayo' (5x) vs 'Kayong' (4x) — same person/place spelled two ways?
+- NAME? 'Kayong' (4x) vs 'Kong' (11x) — same person/place spelled two ways?
+- NAME? 'Kayong' (4x) vs 'Tayong' (1x) — same person/place spelled two ways?
+- NAME? 'Kukunin' (1x) vs 'Kunin' (1x) — same person/place spelled two ways?
+- NAME? 'Kundi' (5x) vs 'Kunin' (1x) — same person/place spelled two ways?
+- NAME? 'Lagi' (1x) vs 'Laging' (1x) — same person/place spelled two ways?
+- NAME? 'Laging' (1x) vs 'Lasing' (1x) — same person/place spelled two ways?
+- NAME? 'Laging' (1x) vs 'Maging' (2x) — same person/place spelled two ways?
+- NAME? 'Laging' (1x) vs 'Naging' (4x) — same person/place spelled two ways?
+- NAME? 'Lalapit' (2x) vs 'Malapit' (3x) — same person/place spelled two ways?
+- NAME? 'Leviatan' (2x) vs 'Levita' (1x) — same person/place spelled two ways?
+- NAME? 'Lumabas' (7x) vs 'Lumayas' (1x) — same person/place spelled two ways?
+- NAME? 'Lungsod' (4x) vs 'Lunsod' (2x) — same person/place spelled two ways?
+- NAME? 'Madian' (3x) vs 'Masdan' (4x) — same person/place spelled two ways?
+- NAME? 'Magagalak' (2x) vs 'Magalak' (1x) — same person/place spelled two ways?
+- NAME? 'Magagalak' (2x) vs 'Magbalak' (1x) — same person/place spelled two ways?
+- NAME? 'Magagalak' (2x) vs 'Magmamalaki' (1x) — same person/place spelled two ways?
+- NAME? 'Magalak' (1x) vs 'Magbalak' (1x) — same person/place spelled two ways?
+- NAME? 'Magalak' (1x) vs 'Magpatak' (1x) — same person/place spelled two ways?
+- NAME? 'Magbibigay' (1x) vs 'Magbigay' (2x) — same person/place spelled two ways?
+- NAME? 'Maghihintay' (1x) vs 'Naghintay' (1x) — same person/place spelled two ways?
+- NAME? 'Magiging' (7x) vs 'Maging' (2x) — same person/place spelled two ways?
+- NAME? 'Magiging' (7x) vs 'Nagiging' (1x) — same person/place spelled two ways?
+- NAME? 'Maging' (2x) vs 'Manginig' (1x) — same person/place spelled two ways?
+- NAME? 'Maging' (2x) vs 'Naging' (4x) — same person/place spelled two ways?
+- NAME? 'Maglalabas' (1x) vs 'Maglalagay' (2x) — same person/place spelled two ways?
+- NAME? 'Magmadali' (1x) vs 'Magmamalaki' (1x) — same person/place spelled two ways?
+- NAME? 'Magmamataas' (1x) vs 'Magtataas' (2x) — same person/place spelled two ways?
+- NAME? 'Magpadala' (1x) vs 'Magpapadala' (1x) — same person/place spelled two ways?
+- NAME? 'Magpadala' (1x) vs 'Nagpadala' (1x) — same person/place spelled two ways?
+- NAME? 'Magpahayag' (1x) vs 'Mahahayag' (1x) — same person/place spelled two ways?
+- NAME? 'Magpakita' (1x) vs 'Magpatak' (1x) — same person/place spelled two ways?
+- NAME? 'Magpapadala' (1x) vs 'Magpapadaloy' (1x) — same person/place spelled two ways?
+- NAME? 'Magpapadala' (1x) vs 'Magpapakilala' (1x) — same person/place spelled two ways?
+- NAME? 'Magpapadala' (1x) vs 'Mapapalad' (1x) — same person/place spelled two ways?
+- NAME? 'Magpapadala' (1x) vs 'Nagpadala' (1x) — same person/place spelled two ways?
+- NAME? 'Magsalita' (1x) vs 'Magsasalita' (1x) — same person/place spelled two ways?
+- NAME? 'Magsalita' (1x) vs 'Nagsalita' (1x) — same person/place spelled two ways?
+- NAME? 'Magsasalita' (1x) vs 'Nagsalita' (1x) — same person/place spelled two ways?
+- NAME? 'Magtaas' (2x) vs 'Magtataas' (2x) — same person/place spelled two ways?
+- NAME? 'Magtaas' (2x) vs 'Matalas' (1x) — same person/place spelled two ways?
+- NAME? 'Magtataas' (2x) vs 'Nagtataas' (1x) — same person/place spelled two ways?
+- NAME? 'Magtatagpo' (1x) vs 'Magtatayo' (1x) — same person/place spelled two ways?
+- NAME? 'Magtipon' (4x) vs 'Magtitipon' (1x) — same person/place spelled two ways?
+- NAME? 'Magtitinginan' (1x) vs 'Manginginain' (3x) — same person/place spelled two ways?
+- NAME? 'Magtiwala' (1x) vs 'Nagtitiwala' (1x) — same person/place spelled two ways?
+- NAME? 'Magtiwala' (1x) vs 'Nagtiwala' (1x) — same person/place spelled two ways?
+- NAME? 'Makapangyarihan' (5x) vs 'Makapangyarihang' (2x) — same person/place spelled two ways?
+- NAME? 'Makikilala' (1x) vs 'Makikisama' (1x) — same person/place spelled two ways?
+- NAME? 'Makinig' (16x) vs 'Manginig' (1x) — same person/place spelled two ways?
+- NAME? 'Managhoy' (4x) vs 'Mananaghoy' (1x) — same person/place spelled two ways?
+- NAME? 'Mananahan' (1x) vs 'Maninirahan' (1x) — same person/place spelled two ways?
+- NAME? 'Mananahan' (1x) vs 'Nananahan' (1x) — same person/place spelled two ways?
+- NAME? 'Manginginain' (3x) vs 'Manginginig' (1x) — same person/place spelled two ways?
+- NAME? 'Manginginig' (1x) vs 'Nanginginig' (2x) — same person/place spelled two ways?
+- NAME? 'Manlulumo' (1x) vs 'Manlumo' (1x) — same person/place spelled two ways?
+- NAME? 'Manlulupaypay' (1x) vs 'Nanlupaypay' (1x) — same person/place spelled two ways?
+- NAME? 'Manumbalik' (2x) vs 'Manunumbalik' (1x) — same person/place spelled two ways?
+- NAME? 'Mapalad' (2x) vs 'Mapapalad' (1x) — same person/place spelled two ways?
+- NAME? 'Matuto' (1x) vs 'Matutuyo' (1x) — same person/place spelled two ways?
+- NAME? 'Matuto' (1x) vs 'Matuyo' (1x) — same person/place spelled two ways?
+- NAME? 'Matutuyo' (1x) vs 'Matuyo' (1x) — same person/place spelled two ways?
+- NAME? 'Matutuyo' (1x) vs 'Natutuyo' (2x) — same person/place spelled two ways?
+- NAME? 'Muli' (1x) vs 'Muling' (3x) — same person/place spelled two ways?
+- NAME? 'Nag' (1x) vs 'Nang' (10x) — same person/place spelled two ways?
+- NAME? 'Nagalit' (1x) vs 'Nagsalita' (1x) — same person/place spelled two ways?
+- NAME? 'Nagiging' (1x) vs 'Naging' (4x) — same person/place spelled two ways?
+- NAME? 'Naging' (4x) vs 'Nang' (10x) — same person/place spelled two ways?
+- NAME? 'Nagpagod' (1x) vs 'Napagod' (3x) — same person/place spelled two ways?
+- NAME? 'Nagtataas' (1x) vs 'Nagtataksil' (1x) — same person/place spelled two ways?
+- NAME? 'Nagtayo' (1x) vs 'Nakatayo' (1x) — same person/place spelled two ways?
+- NAME? 'Nagtitiwala' (1x) vs 'Nagtiwala' (1x) — same person/place spelled two ways?
+- NAME? 'Nang' (10x) vs 'Niyang' (8x) — same person/place spelled two ways?
+- NAME? 'Napakaikli' (1x) vs 'Napakaliit' (1x) — same person/place spelled two ways?
+- NAME? 'Narating' (1x) vs 'Narinig' (2x) — same person/place spelled two ways?
+- NAME? 'Nasa' (1x) vs 'Nasaan' (11x) — same person/place spelled two ways?
+- NAME? 'Niya' (118x) vs 'Niyang' (8x) — same person/place spelled two ways?
+- NAME? 'Niyang' (8x) vs 'Siyang' (2x) — same person/place spelled two ways?
+- NAME? 'Niyurakan' (1x) vs 'Niyuyurakan' (1x) — same person/place spelled two ways?
+- NAME? 'Niyuyurakan' (1x) vs 'Yuyurakan' (1x) — same person/place spelled two ways?
+- NAME? 'Pababayaan' (1x) vs 'Pinabayaan' (3x) — same person/place spelled two ways?
+- NAME? 'Pagpagin' (1x) vs 'Pagpalain' (1x) — same person/place spelled two ways?
+- NAME? 'Pagtigil' (1x) vs 'Pinatigil' (1x) — same person/place spelled two ways?
+- NAME? 'Palakasin' (1x) vs 'Palalakasin' (1x) — same person/place spelled two ways?
+- NAME? 'Palalakasin' (1x) vs 'Pinalalakas' (1x) — same person/place spelled two ways?
+- NAME? 'Panginoon' (29x) vs 'Panginoong' (25x) — same person/place spelled two ways?
+- NAME? 'Papasok' (1x) vs 'Pumapasok' (1x) — same person/place spelled two ways?
+- NAME? 'Patabain' (1x) vs 'Patayin' (1x) — same person/place spelled two ways?
+- NAME? 'Pumapasok' (1x) vs 'Pumasok' (1x) — same person/place spelled two ways?
+- NAME? 'Pumunta' (1x) vs 'Pupunta' (1x) — same person/place spelled two ways?
+- NAME? 'Sabihin' (7x) vs 'Sasabihin' (5x) — same person/place spelled two ways?
+- NAME? 'Sargon' (1x) vs 'Saron' (3x) — same person/place spelled two ways?
+- NAME? 'Sasakay' (1x) vs 'Sasaktan' (1x) — same person/place spelled two ways?
+- NAME? 'Sasangguni' (1x) vs 'Sumangguni' (1x) — same person/place spelled two ways?
+- NAME? 'Seba' (2x) vs 'Sebna' (5x) — same person/place spelled two ways?
+- NAME? 'Sidon' (3x) vs 'Sion' (47x) — same person/place spelled two ways?
+- NAME? 'Sinabi' (24x) vs 'Sinasabi' (6x) — same person/place spelled two ways?
+- NAME? 'Sino' (39x) vs 'Sinugo' (1x) — same person/place spelled two ways?
+- NAME? 'Sisigaw' (1x) vs 'Sumisigaw' (2x) — same person/place spelled two ways?
+- NAME? 'Siya' (75x) vs 'Siyang' (2x) — same person/place spelled two ways?
+- NAME? 'Sumigaw' (7x) vs 'Sumisigaw' (2x) — same person/place spelled two ways?
+- NAME? 'Tagapagpaputi' (1x) vs 'Tagapagsauli' (1x) — same person/place spelled two ways?
+- NAME? 'Tahimik' (1x) vs 'Tumahimik' (2x) — same person/place spelled two ways?
+- NAME? 'Tatagpasin' (1x) vs 'Tatangayin' (1x) — same person/place spelled two ways?
+- NAME? 'Tatakas' (2x) vs 'Tatakpan' (1x) — same person/place spelled two ways?
+- NAME? 'Tatakpan' (1x) vs 'Tatapakan' (1x) — same person/place spelled two ways?
+- NAME? 'Tatangayin' (1x) vs 'Tatanungin' (1x) — same person/place spelled two ways?
+- NAME? 'Tinatawag' (1x) vs 'Tinawag' (1x) — same person/place spelled two ways?
+- NAME? 'Tinutulungan' (1x) vs 'Tinuturuan' (1x) — same person/place spelled two ways?
+- NAME? 'Titingin' (1x) vs 'Titipunin' (1x) — same person/place spelled two ways?
+- NAME? 'Tumigil' (1x) vs 'Tumingin' (4x) — same person/place spelled two ways?
+- NAME? 'Umaasa' (2x) vs 'Umasa' (1x) — same person/place spelled two ways?
+- NAME? 'Umaga' (1x) vs 'Umasa' (1x) — same person/place spelled two ways?
+- NAME? 'Urias' (1x) vs 'Uzias' (3x) — same person/place spelled two ways?
+- NAME? 'Wala' (9x) vs 'Walang' (19x) — same person/place spelled two ways?
+- NAME? 'Yumuyukod' (1x) vs 'Yuyukod' (1x) — same person/place spelled two ways?
+- Isaiah 2: NAME — Canaanite is Cananeo in the Bibles this language already reads; this chapter does not use it
+- Isaiah 3: NAME — Alas is Alas in the Bibles this language already reads; this chapter does not use it
+- Isaiah 7: NAME — Assyrian is Asirio in the Bibles this language already reads; this chapter does not use it
+- Isaiah 7: NAME — Euphrates is Eufrates in the Bibles this language already reads; this chapter does not use it
+- Isaiah 7: NAME — Jashub is Jasub in the Bibles this language already reads; this chapter does not use it
+- Isaiah 9: NAME — Philistia is Filistia in the Bibles this language already reads; this chapter does not use it
+- Isaiah 11: NAME — Euphrates is Eufrates in the Bibles this language already reads; this chapter does not use it
+- Isaiah 14: NAME — Philistines is Filisteo in the Bibles this language already reads; this chapter does not use it
+- Isaiah 14: NAME — Sheol is Sheol in the Bibles this language already reads; this chapter does not use it
+- Isaiah 17: NAME — Amorites is Amorreo in the Bibles this language already reads; this chapter does not use it
+- Isaiah 17: NAME — Aramaeans is Arameo in the Bibles this language already reads; this chapter does not use it
+- Isaiah 20: NAME — Tartan is Tartan in the Bibles this language already reads; this chapter does not use it
+- Isaiah 25: NAME — Zion is Sion in the Bibles this language already reads; this chapter does not use it
+- Isaiah 29: NAME — Carmel is Carmelo in the Bibles this language already reads; this chapter does not use it
+- Isaiah 29: NAME — Jerusalem is Jerusalem in the Bibles this language already reads; this chapter does not use it
+- Isaiah 29: NAME — Moab is Moab in the Bibles this language already reads; this chapter does not use it
+- Isaiah 32: NAME — Carmel is Carmelo in the Bibles this language already reads; this chapter does not use it
+- Isaiah 32: NAME — Zion is Sion in the Bibles this language already reads; this chapter does not use it
+- Isaiah 36: NAME — Hittite is Heteo in the Bibles this language already reads; this chapter does not use it
+- Isaiah 36: NAME — Moreover is Moreover in the Bibles this language already reads; this chapter does not use it
+- Isaiah 37: NAME — Hittite is Heteo in the Bibles this language already reads; this chapter does not use it
+- Isaiah 37: NAME — Samaria is Samaria in the Bibles this language already reads; this chapter does not use it
+- Isaiah 38: NAME — Sheol is Sheol in the Bibles this language already reads; this chapter does not use it
+- Isaiah 39: NAME — Moreover is Moreover in the Bibles this language already reads; this chapter does not use it
+- Isaiah 43: NAME — Sabeans is Sabeo in the Bibles this language already reads; this chapter does not use it
+- Isaiah 45: NAME — Alas is Alas in the Bibles this language already reads; this chapter does not use it
+- Isaiah 60: NAME — Dedan is Dedan in the Bibles this language already reads; this chapter does not use it
+- Isaiah 66: NAME — Mosoch is Mosoc in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Hukbo' (1x) vs 'Hukom' (2x) — same person/place spelled two ways?
+- NAME? 'Humayo' (1x) vs 'Tumayo' (1x) — same person/place spelled two ways?
+- NAME? 'Ibig' (1x) vs 'Ibigin' (1x) — same person/place spelled two ways?
+- NAME? 'Kanya' (3x) vs 'Kanyang' (2x) — same person/place spelled two ways?
+- NAME? 'Kanya' (3x) vs 'Kaya' (9x) — same person/place spelled two ways?
+- NAME? 'Kasulatan' (3x) vs 'Kasulatang' (1x) — same person/place spelled two ways?
+- NAME? 'Kayo' (1x) vs 'Kayong' (1x) — same person/place spelled two ways?
+- NAME? 'Niya' (4x) vs 'Niyang' (1x) — same person/place spelled two ways?
+- NAME? 'Panginoon' (12x) vs 'Panginoong' (2x) — same person/place spelled two ways?
+- NAME? 'Wala' (1x) vs 'Walang' (1x) — same person/place spelled two ways?
+- James 1: NAME — Jesus is Jesus in the Bibles this language already reads; this chapter does not use it
+- James 2: NAME — Jesus is Jesus in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Acbor' (1x) vs 'Achbor' (1x) — same person/place spelled two ways?
+- NAME? 'Akin' (44x) vs 'Aking' (162x) — same person/place spelled two ways?
+- NAME? 'Aking' (162x) vs 'Akong' (7x) — same person/place spelled two ways?
+- NAME? 'Aking' (162x) vs 'Aming' (1x) — same person/place spelled two ways?
+- NAME? 'Aking' (162x) vs 'Ating' (1x) — same person/place spelled two ways?
+- NAME? 'Akong' (7x) vs 'Anong' (2x) — same person/place spelled two ways?
+- NAME? 'Alam' (3x) vs 'Alamin' (1x) — same person/place spelled two ways?
+- NAME? 'Alipin' (1x) vs 'Alisin' (2x) — same person/place spelled two ways?
+- NAME? 'Aming' (1x) vs 'Ating' (1x) — same person/place spelled two ways?
+- NAME? 'Ammon' (5x) vs 'Amon' (3x) — same person/place spelled two ways?
+- NAME? 'Anong' (2x) vs 'Arnon' (1x) — same person/place spelled two ways?
+- NAME? 'Araba' (2x) vs 'Arabia' (1x) — same person/place spelled two ways?
+- NAME? 'Baal' (13x) vs 'Baalis' (1x) — same person/place spelled two ways?
+- NAME? 'Baal' (13x) vs 'Banal' (3x) — same person/place spelled two ways?
+- NAME? 'Baasa' (1x) vs 'Basan' (2x) — same person/place spelled two ways?
+- NAME? 'Babaliin' (1x) vs 'Babalik' (3x) — same person/place spelled two ways?
+- NAME? 'Babaliin' (1x) vs 'Babalutin' (1x) — same person/place spelled two ways?
+- NAME? 'Babalik' (3x) vs 'Ibabalik' (5x) — same person/place spelled two ways?
+- NAME? 'Babalik' (3x) vs 'Magbalik' (1x) — same person/place spelled two ways?
+- NAME? 'Babantayan' (1x) vs 'Binabantayan' (1x) — same person/place spelled two ways?
+- NAME? 'Bago' (1x) vs 'Bagong' (2x) — same person/place spelled two ways?
+- NAME? 'Basahin' (1x) vs 'Basan' (2x) — same person/place spelled two ways?
+- NAME? 'Bibigyan' (3x) vs 'Bibinga' (1x) — same person/place spelled two ways?
+- NAME? 'Bibigyan' (3x) vs 'Bigyan' (1x) — same person/place spelled two ways?
+- NAME? 'Bibigyan' (3x) vs 'Binibigyan' (1x) — same person/place spelled two ways?
+- NAME? 'Bosor' (1x) vs 'Bosra' (2x) — same person/place spelled two ways?
+- NAME? 'Bumaba' (3x) vs 'Tumaba' (1x) — same person/place spelled two ways?
+- NAME? 'Caldea' (3x) vs 'Caldeo' (40x) — same person/place spelled two ways?
+- NAME? 'Caldeo' (40x) vs 'Caldeong' (3x) — same person/place spelled two ways?
+- NAME? 'Cus' (1x) vs 'Cusi' (1x) — same person/place spelled two ways?
+- NAME? 'Cusi' (1x) vs 'Cusita' (4x) — same person/place spelled two ways?
+- NAME? 'Dadalhin' (5x) vs 'Dadalhing' (1x) — same person/place spelled two ways?
+- NAME? 'Dadalhin' (5x) vs 'Dalhin' (3x) — same person/place spelled two ways?
+- NAME? 'Dagat' (1x) vs 'Dapat' (3x) — same person/place spelled two ways?
+- NAME? 'Daraing' (1x) vs 'Darating' (10x) — same person/place spelled two ways?
+- NAME? 'Daraing' (1x) vs 'Maraming' (2x) — same person/place spelled two ways?
+- NAME? 'Darating' (10x) vs 'Dumarating' (2x) — same person/place spelled two ways?
+- NAME? 'Dinadaya' (1x) vs 'Dinaya' (2x) — same person/place spelled two ways?
+- NAME? 'Dinala' (3x) vs 'Dinaya' (2x) — same person/place spelled two ways?
+- NAME? 'Dumarating' (2x) vs 'Dumating' (15x) — same person/place spelled two ways?
+- NAME? 'Efai' (1x) vs 'Efraim' (7x) — same person/place spelled two ways?
+- NAME? 'Gaano' (1x) vs 'Paano' (6x) — same person/place spelled two ways?
+- NAME? 'Gagantihan' (1x) vs 'Gantihan' (1x) — same person/place spelled two ways?
+- NAME? 'Gagawin' (11x) vs 'Gawin' (4x) — same person/place spelled two ways?
+- NAME? 'Ganyan' (3x) vs 'Gaya' (9x) — same person/place spelled two ways?
+- NAME? 'Gemarias' (5x) vs 'Semaias' (6x) — same person/place spelled two ways?
+- NAME? 'Ginagawa' (1x) vs 'Ginawa' (5x) — same person/place spelled two ways?
+- NAME? 'Gumagawa' (2x) vs 'Gumawa' (2x) — same person/place spelled two ways?
+- NAME? 'Gumulong' (1x) vs 'Gumumon' (1x) — same person/place spelled two ways?
+- NAME? 'Hanamel' (4x) vs 'Hananel' (1x) — same person/place spelled two ways?
+- NAME? 'Hanan' (1x) vs 'Hananel' (1x) — same person/place spelled two ways?
+- NAME? 'Hangarin' (1x) vs 'Hangin' (1x) — same person/place spelled two ways?
+- NAME? 'Hari' (6x) vs 'Haring' (19x) — same person/place spelled two ways?
+- NAME? 'Hebrea' (1x) vs 'Hebreo' (2x) — same person/place spelled two ways?
+- NAME? 'Hinom' (5x) vs 'Iinom' (1x) — same person/place spelled two ways?
+- NAME? 'Humayo' (7x) vs 'Tumayo' (8x) — same person/place spelled two ways?
+- NAME? 'Huwad' (1x) vs 'Huwag' (51x) — same person/place spelled two ways?
+- NAME? 'Ibabalik' (5x) vs 'Ibabaling' (1x) — same person/place spelled two ways?
+- NAME? 'Ibabalik' (5x) vs 'Ibalik' (1x) — same person/place spelled two ways?
+- NAME? 'Ibalita' (2x) vs 'Ibinalita' (1x) — same person/place spelled two ways?
+- NAME? 'Ibibigay' (7x) vs 'Ibinigay' (2x) — same person/place spelled two ways?
+- NAME? 'Ibubuhos' (1x) vs 'Ibuhos' (2x) — same person/place spelled two ways?
+- NAME? 'Ilagay' (1x) vs 'Ilalagay' (4x) — same person/place spelled two ways?
+- NAME? 'Ilagay' (1x) vs 'Inilagay' (2x) — same person/place spelled two ways?
+- NAME? 'Ilalagay' (4x) vs 'Inilalagay' (1x) — same person/place spelled two ways?
+- NAME? 'Inabutan' (1x) vs 'Ingatan' (1x) — same person/place spelled two ways?
+- NAME? 'Inilagay' (2x) vs 'Inilalagay' (1x) — same person/place spelled two ways?
+- NAME? 'Iniwan' (4x) vs 'Iwan' (3x) — same person/place spelled two ways?
+- NAME? 'Ipaalam' (1x) vs 'Ipinaalam' (1x) — same person/place spelled two ways?
+- NAME? 'Ipagtatanggol' (1x) vs 'Ipinagtanggol' (1x) — same person/place spelled two ways?
+- NAME? 'Ipahahayag' (1x) vs 'Ipahayag' (5x) — same person/place spelled two ways?
+- NAME? 'Ipanalangin' (2x) vs 'Ipananalangin' (1x) — same person/place spelled two ways?
+- NAME? 'Ipasakop' (1x) vs 'Nasakop' (1x) — same person/place spelled two ways?
+- NAME? 'Ipatawag' (1x) vs 'Ipinatawag' (1x) — same person/place spelled two ways?
+- NAME? 'Ipatawag' (1x) vs 'Tatawag' (1x) — same person/place spelled two ways?
+- NAME? 'Ipinaalam' (1x) vs 'Ipinadala' (1x) — same person/place spelled two ways?
+- NAME? 'Irias' (2x) vs 'Urias' (3x) — same person/place spelled two ways?
+- NAME? 'Isaac' (1x) vs 'Isama' (1x) — same person/place spelled two ways?
+- NAME? 'Isama' (1x) vs 'Isinama' (1x) — same person/place spelled two ways?
+- NAME? 'Isinulat' (3x) vs 'Isulat' (1x) — same person/place spelled two ways?
+- NAME? 'Ismael' (21x) vs 'Israel' (125x) — same person/place spelled two ways?
+- NAME? 'Itaas' (3x) vs 'Itala' (1x) — same person/place spelled two ways?
+- NAME? 'Itataboy' (2x) vs 'Itatayo' (1x) — same person/place spelled two ways?
+- NAME? 'Itatakwil' (1x) vs 'Itinatakwil' (1x) — same person/place spelled two ways?
+- NAME? 'Itatalaga' (1x) vs 'Magtatalaga' (2x) — same person/place spelled two ways?
+- NAME? 'Itatanong' (1x) vs 'Itatapon' (1x) — same person/place spelled two ways?
+- NAME? 'Itatanong' (1x) vs 'Itatayong' (1x) — same person/place spelled two ways?
+- NAME? 'Itatapon' (1x) vs 'Itatayo' (1x) — same person/place spelled two ways?
+- NAME? 'Itatapon' (1x) vs 'Itatayong' (1x) — same person/place spelled two ways?
+- NAME? 'Itatayo' (1x) vs 'Itatayong' (1x) — same person/place spelled two ways?
+- NAME? 'Itinakwil' (3x) vs 'Itinatakwil' (1x) — same person/place spelled two ways?
+- NAME? 'Jaazanias' (1x) vs 'Jezanias' (2x) — same person/place spelled two ways?
+- NAME? 'Jahaz' (1x) vs 'Jahaza' (1x) — same person/place spelled two ways?
+- NAME? 'Judio' (8x) vs 'Judiong' (2x) — same person/place spelled two ways?
+- NAME? 'Kabayo' (1x) vs 'Kayo' (4x) — same person/place spelled two ways?
+- NAME? 'Kahihiyan' (2x) vs 'Nahihiya' (1x) — same person/place spelled two ways?
+- NAME? 'Kailangan' (1x) vs 'Kailangang' (1x) — same person/place spelled two ways?
+- NAME? 'Kailangan' (1x) vs 'Silangan' (1x) — same person/place spelled two ways?
+- NAME? 'Kang' (2x) vs 'Kayong' (2x) — same person/place spelled two ways?
+- NAME? 'Kanya' (4x) vs 'Kanyang' (64x) — same person/place spelled two ways?
+- NAME? 'Kanya' (4x) vs 'Kaya' (119x) — same person/place spelled two ways?
+- NAME? 'Kapag' (10x) vs 'Kapwa' (1x) — same person/place spelled two ways?
+- NAME? 'Kasama' (1x) vs 'Masama' (1x) — same person/place spelled two ways?
+- NAME? 'Kay' (2x) vs 'Kaya' (119x) — same person/place spelled two ways?
+- NAME? 'Kay' (2x) vs 'Kayo' (4x) — same person/place spelled two ways?
+- NAME? 'Kayo' (4x) vs 'Kayong' (2x) — same person/place spelled two ways?
+- NAME? 'Kayong' (2x) vs 'Kong' (25x) — same person/place spelled two ways?
+- NAME? 'Kukunin' (3x) vs 'Kunin' (4x) — same person/place spelled two ways?
+- NAME? 'Kundi' (2x) vs 'Kunin' (4x) — same person/place spelled two ways?
+- NAME? 'Laban' (3x) vs 'Lalaban' (1x) — same person/place spelled two ways?
+- NAME? 'Labis' (1x) vs 'Libis' (1x) — same person/place spelled two ways?
+- NAME? 'Lalaban' (1x) vs 'Lalabas' (1x) — same person/place spelled two ways?
+- NAME? 'Lalasingin' (1x) vs 'Lasingin' (1x) — same person/place spelled two ways?
+- NAME? 'Levita' (1x) vs 'Levitang' (1x) — same person/place spelled two ways?
+- NAME? 'Maaalis' (1x) vs 'Mababali' (1x) — same person/place spelled two ways?
+- NAME? 'Maaseias' (5x) vs 'Maasias' (2x) — same person/place spelled two ways?
+- NAME? 'Maaseias' (5x) vs 'Manases' (1x) — same person/place spelled two ways?
+- NAME? 'Mabubuwal' (3x) vs 'Mabuwal' (1x) — same person/place spelled two ways?
+- NAME? 'Magiging' (6x) vs 'Maging' (4x) — same person/place spelled two ways?
+- NAME? 'Maging' (4x) vs 'Naging' (5x) — same person/place spelled two ways?
+- NAME? 'Magkampo' (1x) vs 'Nagkampo' (1x) — same person/place spelled two ways?
+- NAME? 'Maglagay' (1x) vs 'Maglalagay' (1x) — same person/place spelled two ways?
+- NAME? 'Maglagay' (1x) vs 'Magtalaga' (1x) — same person/place spelled two ways?
+- NAME? 'Maglagay' (1x) vs 'Naglagay' (3x) — same person/place spelled two ways?
+- NAME? 'Maglalagay' (1x) vs 'Magtalaga' (1x) — same person/place spelled two ways?
+- NAME? 'Maglilingkod' (1x) vs 'Maglingkod' (1x) — same person/place spelled two ways?
+- NAME? 'Magpadala' (1x) vs 'Magpapadala' (1x) — same person/place spelled two ways?
+- NAME? 'Magpadala' (1x) vs 'Nagpadala' (1x) — same person/place spelled two ways?
+- NAME? 'Magpapadala' (1x) vs 'Nagpadala' (1x) — same person/place spelled two ways?
+- NAME? 'Magsama' (1x) vs 'Masama' (1x) — same person/place spelled two ways?
+- NAME? 'Magtalaga' (1x) vs 'Magtatalaga' (2x) — same person/place spelled two ways?
+- NAME? 'Magtatayo' (1x) vs 'Magtayo' (1x) — same person/place spelled two ways?
+- NAME? 'Magtayo' (1x) vs 'Nagtayo' (2x) — same person/place spelled two ways?
+- NAME? 'Makarinig' (1x) vs 'Makinig' (3x) — same person/place spelled two ways?
+- NAME? 'Makarinig' (1x) vs 'Marinig' (1x) — same person/place spelled two ways?
+- NAME? 'Makarinig' (1x) vs 'Nakarinig' (1x) — same person/place spelled two ways?
+- NAME? 'Makikipag' (1x) vs 'Makikita' (1x) — same person/place spelled two ways?
+- NAME? 'Makikipagtipan' (1x) vs 'Nakipagtipan' (1x) — same person/place spelled two ways?
+- NAME? 'Makinig' (3x) vs 'Marinig' (1x) — same person/place spelled two ways?
+- NAME? 'Makinig' (3x) vs 'Nakinig' (1x) — same person/place spelled two ways?
+- NAME? 'Mamamatay' (4x) vs 'Nakamamatay' (1x) — same person/place spelled two ways?
+- NAME? 'Maninirahan' (1x) vs 'Manirahan' (1x) — same person/place spelled two ways?
+- NAME? 'Maninirahan' (1x) vs 'Naninirahan' (1x) — same person/place spelled two ways?
+- NAME? 'Manirahan' (1x) vs 'Naninirahan' (1x) — same person/place spelled two ways?
+- NAME? 'Mapahiya' (1x) vs 'Mapapahiya' (4x) — same person/place spelled two ways?
+- NAME? 'Mapahiya' (1x) vs 'Napahiya' (6x) — same person/place spelled two ways?
+- NAME? 'Mapapahamak' (1x) vs 'Napahamak' (1x) — same person/place spelled two ways?
+- NAME? 'Mapapasa' (1x) vs 'Mapasa' (2x) — same person/place spelled two ways?
+- NAME? 'Mapupuksa' (1x) vs 'Pinapupuksa' (1x) — same person/place spelled two ways?
+- NAME? 'Maraming' (2x) vs 'Marinig' (1x) — same person/place spelled two ways?
+- NAME? 'Marinig' (1x) vs 'Narinig' (10x) — same person/place spelled two ways?
+- NAME? 'Matakot' (1x) vs 'Matatakot' (1x) — same person/place spelled two ways?
+- NAME? 'Matatakot' (1x) vs 'Natatakot' (1x) — same person/place spelled two ways?
+- NAME? 'Matulad' (1x) vs 'Matupad' (1x) — same person/place spelled two ways?
+- NAME? 'Muli' (4x) vs 'Muling' (4x) — same person/place spelled two ways?
+- NAME? 'Nagalit' (1x) vs 'Nagsalita' (1x) — same person/place spelled two ways?
+- NAME? 'Nagalit' (1x) vs 'Nangalat' (1x) — same person/place spelled two ways?
+- NAME? 'Nagdala' (1x) vs 'Nagpadala' (1x) — same person/place spelled two ways?
+- NAME? 'Nagdala' (1x) vs 'Nangalat' (1x) — same person/place spelled two ways?
+- NAME? 'Naging' (5x) vs 'Nang' (13x) — same person/place spelled two ways?
+- NAME? 'Nahihiya' (1x) vs 'Nahiya' (3x) — same person/place spelled two ways?
+- NAME? 'Nahiya' (3x) vs 'Napahiya' (6x) — same person/place spelled two ways?
+- NAME? 'Nahiya' (3x) vs 'Niya' (39x) — same person/place spelled two ways?
+- NAME? 'Nakarinig' (1x) vs 'Nakinig' (1x) — same person/place spelled two ways?
+- NAME? 'Nakarinig' (1x) vs 'Narinig' (10x) — same person/place spelled two ways?
+- NAME? 'Nakinig' (1x) vs 'Narinig' (10x) — same person/place spelled two ways?
+- NAME? 'Nanlulupaypay' (2x) vs 'Nanlupaypay' (1x) — same person/place spelled two ways?
+- NAME? 'Napakadakila' (1x) vs 'Napakakilabot' (1x) — same person/place spelled two ways?
+- NAME? 'Narinig' (10x) vs 'Naririnig' (1x) — same person/place spelled two ways?
+- NAME? 'Naroon' (1x) vs 'Noon' (5x) — same person/place spelled two ways?
+- NAME? 'Nawala' (1x) vs 'Nawawala' (1x) — same person/place spelled two ways?
+- NAME? 'Nawasak' (2x) vs 'Pagwasak' (1x) — same person/place spelled two ways?
+- NAME? 'Ngayon' (3x) vs 'Ngayong' (1x) — same person/place spelled two ways?
+- NAME? 'Nilalamon' (1x) vs 'Nilamon' (3x) — same person/place spelled two ways?
+- NAME? 'Noon' (5x) vs 'Noong' (7x) — same person/place spelled two ways?
+- NAME? 'Paano' (6x) vs 'Paanong' (7x) — same person/place spelled two ways?
+- NAME? 'Panginoon' (1x) vs 'Panginoong' (14x) — same person/place spelled two ways?
+- NAME? 'Papasok' (1x) vs 'Pumapasok' (1x) — same person/place spelled two ways?
+- NAME? 'Papatayin' (1x) vs 'Patayin' (2x) — same person/place spelled two ways?
+- NAME? 'Patayan' (2x) vs 'Patayin' (2x) — same person/place spelled two ways?
+- NAME? 'Patayin' (2x) vs 'Patibayin' (1x) — same person/place spelled two ways?
+- NAME? 'Pinagpala' (1x) vs 'Pinangalat' (1x) — same person/place spelled two ways?
+- NAME? 'Pinapupuksa' (1x) vs 'Pinupuksa' (1x) — same person/place spelled two ways?
+- NAME? 'Pumapasok' (1x) vs 'Pumasok' (3x) — same person/place spelled two ways?
+- NAME? 'Pumunta' (7x) vs 'Pupunta' (6x) — same person/place spelled two ways?
+- NAME? 'Punuin' (1x) vs 'Pupunuin' (2x) — same person/place spelled two ways?
+- NAME? 'Pupunuin' (2x) vs 'Puputulin' (1x) — same person/place spelled two ways?
+- NAME? 'Rabmag' (2x) vs 'Rama' (2x) — same person/place spelled two ways?
+- NAME? 'Saan' (1x) vs 'Safan' (11x) — same person/place spelled two ways?
+- NAME? 'Sabi' (1x) vs 'Sinabi' (41x) — same person/place spelled two ways?
+- NAME? 'Sabihin' (18x) vs 'Sasabihin' (1x) — same person/place spelled two ways?
+- NAME? 'Saka' (1x) vs 'Sakuna' (1x) — same person/place spelled two ways?
+- NAME? 'Sallum' (1x) vs 'Salum' (2x) — same person/place spelled two ways?
+- NAME? 'Sama' (1x) vs 'Samgar' (1x) — same person/place spelled two ways?
+- NAME? 'Sefatias' (1x) vs 'Semaias' (6x) — same person/place spelled two ways?
+- NAME? 'Sefatias' (1x) vs 'Seraias' (6x) — same person/place spelled two ways?
+- NAME? 'Selemias' (5x) vs 'Semaias' (6x) — same person/place spelled two ways?
+- NAME? 'Semaias' (6x) vs 'Seraias' (6x) — same person/place spelled two ways?
+- NAME? 'Sidon' (3x) vs 'Sion' (17x) — same person/place spelled two ways?
+- NAME? 'Sigaw' (1x) vs 'Sisigaw' (3x) — same person/place spelled two ways?
+- NAME? 'Sigaw' (1x) vs 'Sumigaw' (3x) — same person/place spelled two ways?
+- NAME? 'Sila' (3x) vs 'Silang' (2x) — same person/place spelled two ways?
+- NAME? 'Silang' (2x) vs 'Silangan' (1x) — same person/place spelled two ways?
+- NAME? 'Silang' (2x) vs 'Siyang' (1x) — same person/place spelled two ways?
+- NAME? 'Sinabi' (41x) vs 'Sinasabi' (4x) — same person/place spelled two ways?
+- NAME? 'Sinunod' (1x) vs 'Sinunog' (4x) — same person/place spelled two ways?
+- NAME? 'Siya' (14x) vs 'Siyang' (1x) — same person/place spelled two ways?
+- NAME? 'Sumugod' (1x) vs 'Sumunod' (4x) — same person/place spelled two ways?
+- NAME? 'Sundin' (3x) vs 'Susundin' (1x) — same person/place spelled two ways?
+- NAME? 'Susuguin' (1x) vs 'Susunugin' (1x) — same person/place spelled two ways?
+- NAME? 'Susundin' (1x) vs 'Susunugin' (1x) — same person/place spelled two ways?
+- NAME? 'Talikuran' (1x) vs 'Tinalikuran' (2x) — same person/place spelled two ways?
+- NAME? 'Tatawag' (1x) vs 'Tatawagin' (1x) — same person/place spelled two ways?
+- NAME? 'Tayo' (1x) vs 'Tumayo' (8x) — same person/place spelled two ways?
+- NAME? 'Tema' (1x) vs 'Teman' (2x) — same person/place spelled two ways?
+- NAME? 'Tinuruan' (1x) vs 'Turuan' (1x) — same person/place spelled two ways?
+- NAME? 'Tipunin' (1x) vs 'Titipunin' (2x) — same person/place spelled two ways?
+- NAME? 'Tuparin' (2x) vs 'Tutuparin' (1x) — same person/place spelled two ways?
+- NAME? 'Wala' (15x) vs 'Walang' (22x) — same person/place spelled two ways?
+- Jeremiah 2: NAME — Carmel is Carmelo in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 2: NAME — Naphtali is Neftali in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 4: NAME — Alas is Alas in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 4: NAME — Carmel is Carmelo in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 10: NAME — Alas is Alas in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 10: NAME — Aramaic is Arameo in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 15: NAME — Alas is Alas in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 21: NAME — Sela is Sela in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 22: NAME — Babylonian is Babilonio in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 22: NAME — Jehucam is Jecamam in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 25: NAME — Amur is Amur in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 25: NAME — Babel is Babel in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 25: NAME — Negev is Negeb in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 27: NAME — Jehoiachin is Joaquin in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 31: NAME — Migdol is Migdol in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 34: NAME — Alas is Alas in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 35: NAME — Cephaiah is Cefaias in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 36: NAME — Azariah is Azarias in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 36: NAME — Elashem is Elasem in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 36: NAME — Nathan is Natan in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 37: NAME — Seraiah is Seraias in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 38: NAME — Johakim is Joacim in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 39: NAME — Babylonian is Babilonio in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 39: NAME — Sarai is Sarai in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 39: NAME — Sharezer is Sarezer in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 40: NAME — Moreover is Moreover in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 40: NAME — Zephaniah is Sofonias in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 41: NAME — Babylonians is Babilonio in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 41: NAME — Judah is Juda in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 42: NAME — Ishmael is Ismael in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 42: NAME — Nethaniah is Nethanias in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 45: NAME — Alas is Alas in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 46: NAME — Ammon is Ammon in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 46: NAME — Emowed is Emowed in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 47: NAME — Ashdod is Asdod in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 47: NAME — Gath is Gat in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 48: NAME — Alas is Alas in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 48: NAME — Carmel is Carmelo in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 48: NAME — Debathaim is Diblataim in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 48: NAME — Gamul is Gamul in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 48: NAME — Meishor is Misor in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 48: NAME — Shaoan is Saoan in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 49: NAME — Arnon is Arnon in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 49: NAME — Kirjathaim is Kiriataim in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 50: NAME — Arnon is Arnon in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 50: NAME — Greek is Griego in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 51: NAME — Marduk is Merodac in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Akin' (4x) vs 'Aking' (7x) — same person/place spelled two ways?
+- NAME? 'Balita' (1x) vs 'Bata' (1x) — same person/place spelled two ways?
+- NAME? 'Bigyan' (1x) vs 'Binigyan' (2x) — same person/place spelled two ways?
+- NAME? 'Binabali' (1x) vs 'Binabalot' (1x) — same person/place spelled two ways?
+- NAME? 'Binabalot' (1x) vs 'Ibinabalot' (1x) — same person/place spelled two ways?
+- NAME? 'Binibigyan' (1x) vs 'Binigyan' (2x) — same person/place spelled two ways?
+- NAME? 'Dumaraan' (1x) vs 'Dumaraing' (1x) — same person/place spelled two ways?
+- NAME? 'Dumaraing' (1x) vs 'Dumating' (1x) — same person/place spelled two ways?
+- NAME? 'Gaano' (3x) vs 'Paano' (4x) — same person/place spelled two ways?
+- NAME? 'Ganyan' (2x) vs 'Gaya' (5x) — same person/place spelled two ways?
+- NAME? 'Gayunma' (3x) vs 'Gayunman' (3x) — same person/place spelled two ways?
+- NAME? 'Ginagawa' (1x) vs 'Ginawa' (1x) — same person/place spelled two ways?
+- NAME? 'Gumagawa' (1x) vs 'Gumawa' (1x) — same person/place spelled two ways?
+- NAME? 'Hinahamak' (1x) vs 'Hinahampas' (1x) — same person/place spelled two ways?
+- NAME? 'Ibibigay' (1x) vs 'Ibinigay' (2x) — same person/place spelled two ways?
+- NAME? 'Ibinabalot' (1x) vs 'Ibinabato' (1x) — same person/place spelled two ways?
+- NAME? 'Iligtas' (2x) vs 'Ililigtas' (1x) — same person/place spelled two ways?
+- NAME? 'Inaagaw' (1x) vs 'Inagaw' (1x) — same person/place spelled two ways?
+- NAME? 'Inaalis' (1x) vs 'Inaalisan' (2x) — same person/place spelled two ways?
+- NAME? 'Inaalis' (1x) vs 'Pinaalis' (1x) — same person/place spelled two ways?
+- NAME? 'Iniiwan' (1x) vs 'Iniwan' (1x) — same person/place spelled two ways?
+- NAME? 'Iniladlad' (1x) vs 'Inilalantad' (1x) — same person/place spelled two ways?
+- NAME? 'Ipapanalangin' (1x) vs 'Mananalangin' (2x) — same person/place spelled two ways?
+- NAME? 'Itaas' (1x) vs 'Itinaas' (1x) — same person/place spelled two ways?
+- NAME? 'Itinaas' (1x) vs 'Itinataas' (2x) — same person/place spelled two ways?
+- NAME? 'Itinataboy' (3x) vs 'Itinatayo' (1x) — same person/place spelled two ways?
+- NAME? 'Itinuturing' (2x) vs 'Ituturing' (1x) — same person/place spelled two ways?
+- NAME? 'Kailan' (1x) vs 'Kakila' (1x) — same person/place spelled two ways?
+- NAME? 'Kalilimutan' (1x) vs 'Malilimutan' (1x) — same person/place spelled two ways?
+- NAME? 'Kanya' (54x) vs 'Kanyang' (89x) — same person/place spelled two ways?
+- NAME? 'Kanya' (54x) vs 'Kaya' (29x) — same person/place spelled two ways?
+- NAME? 'Kasama' (1x) vs 'Masama' (1x) — same person/place spelled two ways?
+- NAME? 'Kay' (1x) vs 'Kaya' (29x) — same person/place spelled two ways?
+- NAME? 'Kinakahig' (1x) vs 'Kinakain' (2x) — same person/place spelled two ways?
+- NAME? 'Laging' (1x) vs 'Maging' (3x) — same person/place spelled two ways?
+- NAME? 'Laging' (1x) vs 'Naging' (5x) — same person/place spelled two ways?
+- NAME? 'Lumabo' (1x) vs 'Lumayo' (3x) — same person/place spelled two ways?
+- NAME? 'Lumalakad' (1x) vs 'Lumalakas' (1x) — same person/place spelled two ways?
+- NAME? 'Lumayo' (3x) vs 'Tumayo' (1x) — same person/place spelled two ways?
+- NAME? 'Magiging' (1x) vs 'Maging' (3x) — same person/place spelled two ways?
+- NAME? 'Maging' (3x) vs 'Naging' (5x) — same person/place spelled two ways?
+- NAME? 'Magkakadikit' (2x) vs 'Magkakakabit' (1x) — same person/place spelled two ways?
+- NAME? 'Magsasalita' (4x) vs 'Nagsalita' (1x) — same person/place spelled two ways?
+- NAME? 'Magsasalita' (4x) vs 'Nagsasalita' (5x) — same person/place spelled two ways?
+- NAME? 'Mahihiga' (1x) vs 'Mahihila' (1x) — same person/place spelled two ways?
+- NAME? 'Makapangyarihan' (30x) vs 'Makapangyarihang' (2x) — same person/place spelled two ways?
+- NAME? 'Makikipaglaro' (1x) vs 'Makikipagtalo' (3x) — same person/place spelled two ways?
+- NAME? 'Makikipagtalo' (3x) vs 'Makikipagtipan' (1x) — same person/place spelled two ways?
+- NAME? 'Makikipagtipan' (1x) vs 'Nakipagtipan' (1x) — same person/place spelled two ways?
+- NAME? 'Makinig' (4x) vs 'Nakinig' (1x) — same person/place spelled two ways?
+- NAME? 'Makita' (1x) vs 'Nakita' (2x) — same person/place spelled two ways?
+- NAME? 'Malalagyan' (1x) vs 'Malalaman' (3x) — same person/place spelled two ways?
+- NAME? 'Malalagyan' (1x) vs 'Nilalagyan' (1x) — same person/place spelled two ways?
+- NAME? 'Malapit' (1x) vs 'Malupit' (1x) — same person/place spelled two ways?
+- NAME? 'Matapos' (1x) vs 'Natapos' (1x) — same person/place spelled two ways?
+- NAME? 'Nag' (7x) vs 'Nang' (3x) — same person/place spelled two ways?
+- NAME? 'Nagdadala' (1x) vs 'Nagdadalang' (1x) — same person/place spelled two ways?
+- NAME? 'Naging' (5x) vs 'Nang' (3x) — same person/place spelled two ways?
+- NAME? 'Nagkasala' (1x) vs 'Nagsasalita' (5x) — same person/place spelled two ways?
+- NAME? 'Nagsalita' (1x) vs 'Nagsasalita' (5x) — same person/place spelled two ways?
+- NAME? 'Nakasusuklam' (1x) vs 'Nasusuklam' (1x) — same person/place spelled two ways?
+- NAME? 'Nakikinig' (1x) vs 'Nakinig' (1x) — same person/place spelled two ways?
+- NAME? 'Nakikita' (1x) vs 'Nakita' (2x) — same person/place spelled two ways?
+- NAME? 'Nakinig' (1x) vs 'Narinig' (1x) — same person/place spelled two ways?
+- NAME? 'Namamatay' (3x) vs 'Namatay' (1x) — same person/place spelled two ways?
+- NAME? 'Nang' (3x) vs 'Niyang' (4x) — same person/place spelled two ways?
+- NAME? 'Nanginginig' (1x) vs 'Nangingitim' (1x) — same person/place spelled two ways?
+- NAME? 'Nasa' (6x) vs 'Nasaan' (7x) — same person/place spelled two ways?
+- NAME? 'Natatahimik' (1x) vs 'Patatahimikin' (1x) — same person/place spelled two ways?
+- NAME? 'Natatakan' (1x) vs 'Tinatatakan' (1x) — same person/place spelled two ways?
+- NAME? 'Nayayanig' (1x) vs 'Niyayanig' (1x) — same person/place spelled two ways?
+- NAME? 'Niya' (159x) vs 'Niyang' (4x) — same person/place spelled two ways?
+- NAME? 'Pinalalabas' (1x) vs 'Pinalalakad' (2x) — same person/place spelled two ways?
+- NAME? 'Pinalalakad' (2x) vs 'Pinalalaki' (1x) — same person/place spelled two ways?
+- NAME? 'Pinipigil' (1x) vs 'Pinipili' (1x) — same person/place spelled two ways?
+- NAME? 'Sabihin' (2x) vs 'Sasabihin' (2x) — same person/place spelled two ways?
+- NAME? 'Sinabi' (13x) vs 'Sinasabi' (4x) — same person/place spelled two ways?
+- NAME? 'Sino' (30x) vs 'Sinong' (1x) — same person/place spelled two ways?
+- NAME? 'Tanggapin' (1x) vs 'Tatanggapin' (1x) — same person/place spelled two ways?
+- NAME? 'Tatawag' (2x) vs 'Tinatawag' (1x) — same person/place spelled two ways?
+- NAME? 'Tatawanan' (1x) vs 'Tatawaran' (1x) — same person/place spelled two ways?
+- NAME? 'Tinatakpan' (2x) vs 'Tinatatakan' (1x) — same person/place spelled two ways?
+- NAME? 'Tumakas' (1x) vs 'Tumataas' (1x) — same person/place spelled two ways?
+- NAME? 'Turuan' (1x) vs 'Tuturuan' (1x) — same person/place spelled two ways?
+- NAME? 'Umuunga' (1x) vs 'Umuungal' (1x) — same person/place spelled two ways?
+- NAME? 'Wala' (9x) vs 'Walang' (10x) — same person/place spelled two ways?
+- Job 6: NAME — Teman is Teman in the Bibles this language already reads; this chapter does not use it
+- Job 14: NAME — Sheol is Sheol in the Bibles this language already reads; this chapter does not use it
+- Job 17: NAME — Sheol is Sheol in the Bibles this language already reads; this chapter does not use it
+- Job 20: NAME — Almighty is Makapangyarihan in the Bibles this language already reads; this chapter does not use it
+- Job 21: NAME — Shaddai is Shaddai in the Bibles this language already reads; this chapter does not use it
+- Job 21: NAME — Sheol is Sheol in the Bibles this language already reads; this chapter does not use it
+- Job 41: NAME — Lebanon is Libano in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Akin' (2x) vs 'Aking' (13x) — same person/place spelled two ways?
+- NAME? 'Ipagbibili' (1x) vs 'Ipinagbili' (1x) — same person/place spelled two ways?
+- NAME? 'Kayong' (1x) vs 'Kong' (2x) — same person/place spelled two ways?
+- NAME? 'Sidon' (1x) vs 'Sion' (7x) — same person/place spelled two ways?
+- Joel 1: NAME — Alas is Alas in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Akin' (32x) vs 'Aking' (20x) — same person/place spelled two ways?
+- NAME? 'Aking' (20x) vs 'Akong' (5x) — same person/place spelled two ways?
+- NAME? 'Akong' (5x) vs 'Anong' (1x) — same person/place spelled two ways?
+- NAME? 'Betania' (4x) vs 'Betsaida' (2x) — same person/place spelled two ways?
+- NAME? 'Betesda' (1x) vs 'Betsaida' (2x) — same person/place spelled two ways?
+- NAME? 'Binibigyan' (1x) vs 'Binigyan' (2x) — same person/place spelled two ways?
+- NAME? 'Binulag' (1x) vs 'Bulag' (1x) — same person/place spelled two ways?
+- NAME? 'Cefas' (1x) vs 'Cleofas' (1x) — same person/place spelled two ways?
+- NAME? 'Darating' (2x) vs 'Dumarating' (1x) — same person/place spelled two ways?
+- NAME? 'Dumarating' (1x) vs 'Dumating' (7x) — same person/place spelled two ways?
+- NAME? 'Fariseo' (19x) vs 'Fariseong' (1x) — same person/place spelled two ways?
+- NAME? 'Gabbatha' (1x) vs 'Sabbath' (6x) — same person/place spelled two ways?
+- NAME? 'Gagawin' (1x) vs 'Gawin' (2x) — same person/place spelled two ways?
+- NAME? 'Galilea' (17x) vs 'Galileo' (1x) — same person/place spelled two ways?
+- NAME? 'Ganito' (3x) vs 'Ganitong' (1x) — same person/place spelled two ways?
+- NAME? 'Gayunma' (2x) vs 'Gayunman' (8x) — same person/place spelled two ways?
+- NAME? 'Gumagawa' (1x) vs 'Gumawa' (1x) — same person/place spelled two ways?
+- NAME? 'Halika' (1x) vs 'Halikayo' (3x) — same person/place spelled two ways?
+- NAME? 'Halika' (1x) vs 'Halina' (1x) — same person/place spelled two ways?
+- NAME? 'Hangga' (1x) vs 'Hanggang' (2x) — same person/place spelled two ways?
+- NAME? 'Hayaan' (1x) vs 'Hayagan' (1x) — same person/place spelled two ways?
+- NAME? 'Humayo' (2x) vs 'Tumayo' (2x) — same person/place spelled two ways?
+- NAME? 'Iaalay' (2x) vs 'Iniaalay' (1x) — same person/place spelled two ways?
+- NAME? 'Ihulog' (1x) vs 'Ilog' (3x) — same person/place spelled two ways?
+- NAME? 'Iisa' (1x) vs 'Isa' (1x) — same person/place spelled two ways?
+- NAME? 'Inakala' (2x) vs 'Iniaalay' (1x) — same person/place spelled two ways?
+- NAME? 'Inibig' (1x) vs 'Iniibig' (1x) — same person/place spelled two ways?
+- NAME? 'Inyo' (4x) vs 'Iyo' (14x) — same person/place spelled two ways?
+- NAME? 'Ipako' (3x) vs 'Ipapako' (1x) — same person/place spelled two ways?
+- NAME? 'Itinanong' (1x) vs 'Tinanong' (10x) — same person/place spelled two ways?
+- NAME? 'Iyo' (14x) vs 'Iyon' (1x) — same person/place spelled two ways?
+- NAME? 'Iyon' (1x) vs 'Iyong' (15x) — same person/place spelled two ways?
+- NAME? 'Jesu' (1x) vs 'Jesus' (265x) — same person/place spelled two ways?
+- NAME? 'Judas' (11x) vs 'Judea' (7x) — same person/place spelled two ways?
+- NAME? 'Judio' (66x) vs 'Judiong' (5x) — same person/place spelled two ways?
+- NAME? 'Kailangan' (3x) vs 'Kailangang' (1x) — same person/place spelled two ways?
+- NAME? 'Kailangan' (3x) vs 'Kailanman' (1x) — same person/place spelled two ways?
+- NAME? 'Kailangan' (3x) vs 'Kalagan' (1x) — same person/place spelled two ways?
+- NAME? 'Kailangan' (3x) vs 'Kinailangan' (1x) — same person/place spelled two ways?
+- NAME? 'Kailangang' (1x) vs 'Kailanman' (1x) — same person/place spelled two ways?
+- NAME? 'Kailangang' (1x) vs 'Kinailangan' (1x) — same person/place spelled two ways?
+- NAME? 'Kailanman' (1x) vs 'Kinailangan' (1x) — same person/place spelled two ways?
+- NAME? 'Kang' (1x) vs 'Kayong' (1x) — same person/place spelled two ways?
+- NAME? 'Kanya' (98x) vs 'Kanyang' (101x) — same person/place spelled two ways?
+- NAME? 'Kanya' (98x) vs 'Kaya' (99x) — same person/place spelled two ways?
+- NAME? 'Kasama' (2x) vs 'Sasama' (1x) — same person/place spelled two ways?
+- NAME? 'Kayo' (18x) vs 'Kayong' (1x) — same person/place spelled two ways?
+- NAME? 'Kayong' (1x) vs 'Kong' (5x) — same person/place spelled two ways?
+- NAME? 'Kumuha' (1x) vs 'Lumuha' (1x) — same person/place spelled two ways?
+- NAME? 'Latin' (1x) vs 'Natin' (2x) — same person/place spelled two ways?
+- NAME? 'Luluwalhatiin' (1x) vs 'Luwalhatiin' (1x) — same person/place spelled two ways?
+- NAME? 'Mabigat' (1x) vs 'Magbigay' (1x) — same person/place spelled two ways?
+- NAME? 'Magdala' (1x) vs 'Magdalena' (3x) — same person/place spelled two ways?
+- NAME? 'Malulungkot' (1x) vs 'Nalungkot' (1x) — same person/place spelled two ways?
+- NAME? 'Marami' (5x) vs 'Maraming' (7x) — same person/place spelled two ways?
+- NAME? 'Maria' (17x) vs 'Marta' (9x) — same person/place spelled two ways?
+- NAME? 'Matapos' (1x) vs 'Natapos' (1x) — same person/place spelled two ways?
+- NAME? 'Mesias' (13x) vs 'Mesiyas' (3x) — same person/place spelled two ways?
+- NAME? 'Muli' (5x) vs 'Muling' (8x) — same person/place spelled two ways?
+- NAME? 'Nakakakita' (1x) vs 'Nakakita' (1x) — same person/place spelled two ways?
+- NAME? 'Nakakita' (1x) vs 'Nakikita' (1x) — same person/place spelled two ways?
+- NAME? 'Nakakita' (1x) vs 'Nakita' (9x) — same person/place spelled two ways?
+- NAME? 'Nakatayo' (3x) vs 'Namatay' (2x) — same person/place spelled two ways?
+- NAME? 'Nakikita' (1x) vs 'Nakita' (9x) — same person/place spelled two ways?
+- NAME? 'Nang' (37x) vs 'Niyang' (14x) — same person/place spelled two ways?
+- NAME? 'Naparito' (1x) vs 'Narito' (7x) — same person/place spelled two ways?
+- NAME? 'Narito' (7x) vs 'Nito' (1x) — same person/place spelled two ways?
+- NAME? 'Naroon' (2x) vs 'Noon' (1x) — same person/place spelled two ways?
+- NAME? 'Nasa' (4x) vs 'Nasaan' (4x) — same person/place spelled two ways?
+- NAME? 'Nazareno' (2x) vs 'Nazaret' (2x) — same person/place spelled two ways?
+- NAME? 'Ngayon' (7x) vs 'Ngayong' (1x) — same person/place spelled two ways?
+- NAME? 'Ninyo' (4x) vs 'Ninyong' (3x) — same person/place spelled two ways?
+- NAME? 'Niya' (131x) vs 'Niyang' (14x) — same person/place spelled two ways?
+- NAME? 'Niyang' (14x) vs 'Siyang' (5x) — same person/place spelled two ways?
+- NAME? 'Noon' (1x) vs 'Noong' (1x) — same person/place spelled two ways?
+- NAME? 'Paano' (16x) vs 'Paanong' (1x) — same person/place spelled two ways?
+- NAME? 'Paano' (16x) vs 'Pasan' (1x) — same person/place spelled two ways?
+- NAME? 'Paanong' (1x) vs 'Pagdaong' (1x) — same person/place spelled two ways?
+- NAME? 'Pagdaong' (1x) vs 'Pagdating' (4x) — same person/place spelled two ways?
+- NAME? 'Pinaniniwalaan' (1x) vs 'Pinaniwalaan' (1x) — same person/place spelled two ways?
+- NAME? 'Pumunta' (5x) vs 'Pupunta' (1x) — same person/place spelled two ways?
+- NAME? 'Rabi' (8x) vs 'Raboni' (1x) — same person/place spelled two ways?
+- NAME? 'Simon' (26x) vs 'Sion' (1x) — same person/place spelled two ways?
+- NAME? 'Sinabi' (127x) vs 'Sinasabi' (3x) — same person/place spelled two ways?
+- NAME? 'Sinasabi' (3x) vs 'Sinasamba' (1x) — same person/place spelled two ways?
+- NAME? 'Sino' (14x) vs 'Sinugo' (1x) — same person/place spelled two ways?
+- NAME? 'Siya' (124x) vs 'Siyang' (5x) — same person/place spelled two ways?
+- NAME? 'Sumampalataya' (1x) vs 'Sumasampalataya' (4x) — same person/place spelled two ways?
+- NAME? 'Sumigaw' (1x) vs 'Sumisigaw' (1x) — same person/place spelled two ways?
+- NAME? 'Sumunod' (2x) vs 'Sumusunod' (1x) — same person/place spelled two ways?
+- NAME? 'Tanong' (1x) vs 'Tinanong' (10x) — same person/place spelled two ways?
+- NAME? 'Totoo' (1x) vs 'Totoong' (18x) — same person/place spelled two ways?
+- NAME? 'Wala' (16x) vs 'Walang' (8x) — same person/place spelled two ways?
+- John 5: NAME — Bethsaida is Betsaida in the Bibles this language already reads; this chapter does not use it
+- John 11: NAME — Messiah is Mesias in the Bibles this language already reads; this chapter does not use it
+- John 12: NAME — Messiah is Mesias in the Bibles this language already reads; this chapter does not use it
+- John 17: NAME — Messiah is Mesias in the Bibles this language already reads; this chapter does not use it
+- John 19: NAME — Nazareth is Nazaret in the Bibles this language already reads; this chapter does not use it
+- John 20: NAME — Magdala is Magdala in the Bibles this language already reads; this chapter does not use it
+- John 20: NAME — Messiah is Mesias in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Nang' (3x) vs 'Niyang' (1x) — same person/place spelled two ways?
+- NAME? 'Niya' (3x) vs 'Niyang' (1x) — same person/place spelled two ways?
+- NAME? 'Aaron' (6x) vs 'Arnon' (4x) — same person/place spelled two ways?
+- NAME? 'Abdon' (1x) vs 'Adoni' (2x) — same person/place spelled two ways?
+- NAME? 'Achzib' (1x) vs 'Aczib' (1x) — same person/place spelled two ways?
+- NAME? 'Adada' (1x) vs 'Adama' (1x) — same person/place spelled two ways?
+- NAME? 'Adam' (1x) vs 'Adama' (1x) — same person/place spelled two ways?
+- NAME? 'Adam' (1x) vs 'Adami' (1x) — same person/place spelled two ways?
+- NAME? 'Adama' (1x) vs 'Adami' (1x) — same person/place spelled two ways?
+- NAME? 'Afec' (3x) vs 'Afeca' (1x) — same person/place spelled two ways?
+- NAME? 'Afeca' (1x) vs 'Azeca' (3x) — same person/place spelled two ways?
+- NAME? 'Ain' (3x) vs 'Asin' (3x) — same person/place spelled two ways?
+- NAME? 'Aklat' (1x) vs 'Alat' (3x) — same person/place spelled two ways?
+- NAME? 'Alisin' (1x) vs 'Asin' (3x) — same person/place spelled two ways?
+- NAME? 'Almon' (1x) vs 'Ammon' (1x) — same person/place spelled two ways?
+- NAME? 'Almon' (1x) vs 'Azmon' (1x) — same person/place spelled two ways?
+- NAME? 'Ammon' (1x) vs 'Azmon' (1x) — same person/place spelled two ways?
+- NAME? 'Anac' (4x) vs 'Anaceo' (5x) — same person/place spelled two ways?
+- NAME? 'Apatnapu' (1x) vs 'Apatnapung' (2x) — same person/place spelled two ways?
+- NAME? 'Arab' (1x) vs 'Araba' (10x) — same person/place spelled two ways?
+- NAME? 'Araba' (10x) vs 'Arba' (3x) — same person/place spelled two ways?
+- NAME? 'Asdod' (3x) vs 'Asdodeo' (1x) — same person/place spelled two ways?
+- NAME? 'Astaroth' (4x) vs 'Ataroth' (4x) — same person/place spelled two ways?
+- NAME? 'Baal' (3x) vs 'Baala' (4x) — same person/place spelled two ways?
+- NAME? 'Baal' (3x) vs 'Baalat' (2x) — same person/place spelled two ways?
+- NAME? 'Baala' (4x) vs 'Baalat' (2x) — same person/place spelled two ways?
+- NAME? 'Baala' (4x) vs 'Bala' (1x) — same person/place spelled two ways?
+- NAME? 'Baala' (4x) vs 'Balac' (2x) — same person/place spelled two ways?
+- NAME? 'Baala' (4x) vs 'Balat' (1x) — same person/place spelled two ways?
+- NAME? 'Baala' (4x) vs 'Maala' (1x) — same person/place spelled two ways?
+- NAME? 'Baalat' (2x) vs 'Bala' (1x) — same person/place spelled two ways?
+- NAME? 'Baalat' (2x) vs 'Balat' (1x) — same person/place spelled two ways?
+- NAME? 'Bala' (1x) vs 'Balaam' (3x) — same person/place spelled two ways?
+- NAME? 'Bala' (1x) vs 'Balac' (2x) — same person/place spelled two ways?
+- NAME? 'Bala' (1x) vs 'Balang' (2x) — same person/place spelled two ways?
+- NAME? 'Bala' (1x) vs 'Balat' (1x) — same person/place spelled two ways?
+- NAME? 'Balac' (2x) vs 'Balat' (1x) — same person/place spelled two ways?
+- NAME? 'Balac' (2x) vs 'Halac' (2x) — same person/place spelled two ways?
+- NAME? 'Balang' (2x) vs 'Walang' (11x) — same person/place spelled two ways?
+- NAME? 'Balat' (1x) vs 'Bawat' (3x) — same person/place spelled two ways?
+- NAME? 'Bamot' (1x) vs 'Hamot' (1x) — same person/place spelled two ways?
+- NAME? 'Bamot' (1x) vs 'Ramot' (2x) — same person/place spelled two ways?
+- NAME? 'Bato' (1x) vs 'Batong' (1x) — same person/place spelled two ways?
+- NAME? 'Beer' (1x) vs 'Beerot' (2x) — same person/place spelled two ways?
+- NAME? 'Beer' (1x) vs 'Beser' (2x) — same person/place spelled two ways?
+- NAME? 'Ben' (1x) vs 'Bene' (1x) — same person/place spelled two ways?
+- NAME? 'Betel' (10x) vs 'Beten' (1x) — same person/place spelled two ways?
+- NAME? 'Betel' (10x) vs 'Betul' (1x) — same person/place spelled two ways?
+- NAME? 'Bigyan' (2x) vs 'Binigyan' (2x) — same person/place spelled two ways?
+- NAME? 'Binibigyan' (1x) vs 'Binigyan' (2x) — same person/place spelled two ways?
+- NAME? 'Bumaba' (6x) vs 'Bumababa' (2x) — same person/place spelled two ways?
+- NAME? 'Bumalik' (2x) vs 'Bumaling' (2x) — same person/place spelled two ways?
+- NAME? 'Bumaling' (2x) vs 'Dumaing' (1x) — same person/place spelled two ways?
+- NAME? 'Cades' (1x) vs 'Cedes' (5x) — same person/place spelled two ways?
+- NAME? 'Cades' (1x) vs 'Kades' (3x) — same person/place spelled two ways?
+- NAME? 'Cana' (3x) vs 'Canaan' (8x) — same person/place spelled two ways?
+- NAME? 'Cananeo' (14x) vs 'Cananeong' (1x) — same person/place spelled two ways?
+- NAME? 'Carca' (1x) vs 'Carta' (1x) — same person/place spelled two ways?
+- NAME? 'Carta' (1x) vs 'Cartan' (1x) — same person/place spelled two ways?
+- NAME? 'Carta' (1x) vs 'Catat' (1x) — same person/place spelled two ways?
+- NAME? 'Cenez' (1x) vs 'Cenezeo' (2x) — same person/place spelled two ways?
+- NAME? 'Dan' (7x) vs 'Dana' (1x) — same person/place spelled two ways?
+- NAME? 'Dimna' (1x) vs 'Dimona' (1x) — same person/place spelled two ways?
+- NAME? 'Dimna' (1x) vs 'Timna' (3x) — same person/place spelled two ways?
+- NAME? 'Dumaing' (1x) vs 'Dumating' (2x) — same person/place spelled two ways?
+- NAME? 'Ebron' (1x) vs 'Ecron' (5x) — same person/place spelled two ways?
+- NAME? 'Ebron' (1x) vs 'Efron' (1x) — same person/place spelled two ways?
+- NAME? 'Ecron' (5x) vs 'Efron' (1x) — same person/place spelled two ways?
+- NAME? 'Eglon' (8x) vs 'Elon' (1x) — same person/place spelled two ways?
+- NAME? 'Ferezeo' (5x) vs 'Perezeo' (1x) — same person/place spelled two ways?
+- NAME? 'Gagawin' (2x) vs 'Gawin' (2x) — same person/place spelled two ways?
+- NAME? 'Gazer' (2x) vs 'Gezer' (3x) — same person/place spelled two ways?
+- NAME? 'Gazer' (2x) vs 'Jazer' (2x) — same person/place spelled two ways?
+- NAME? 'Geder' (1x) vs 'Gedera' (1x) — same person/place spelled two ways?
+- NAME? 'Geder' (1x) vs 'Gederot' (1x) — same person/place spelled two ways?
+- NAME? 'Geder' (1x) vs 'Gedor' (1x) — same person/place spelled two ways?
+- NAME? 'Geder' (1x) vs 'Gezer' (3x) — same person/place spelled two ways?
+- NAME? 'Gesur' (1x) vs 'Gesureo' (4x) — same person/place spelled two ways?
+- NAME? 'Geteo' (1x) vs 'Heteo' (6x) — same person/place spelled two ways?
+- NAME? 'Gibea' (2x) vs 'Gibeat' (1x) — same person/place spelled two ways?
+- NAME? 'Habulin' (2x) vs 'Hahabulin' (1x) — same person/place spelled two ways?
+- NAME? 'Hafaraim' (1x) vs 'Saaraim' (1x) — same person/place spelled two ways?
+- NAME? 'Hai' (34x) vs 'Hali' (1x) — same person/place spelled two ways?
+- NAME? 'Hamat' (1x) vs 'Hamot' (1x) — same person/place spelled two ways?
+- NAME? 'Hamat' (1x) vs 'Ramat' (1x) — same person/place spelled two ways?
+- NAME? 'Hamon' (1x) vs 'Hamor' (1x) — same person/place spelled two ways?
+- NAME? 'Hamon' (1x) vs 'Hamot' (1x) — same person/place spelled two ways?
+- NAME? 'Hamor' (1x) vs 'Hamot' (1x) — same person/place spelled two ways?
+- NAME? 'Hamor' (1x) vs 'Hasor' (4x) — same person/place spelled two ways?
+- NAME? 'Hamor' (1x) vs 'Hazor' (6x) — same person/place spelled two ways?
+- NAME? 'Hamot' (1x) vs 'Ramot' (2x) — same person/place spelled two ways?
+- NAME? 'Hasar' (4x) vs 'Hasor' (4x) — same person/place spelled two ways?
+- NAME? 'Hasor' (4x) vs 'Hazor' (6x) — same person/place spelled two ways?
+- NAME? 'Hebron' (15x) vs 'Hermon' (6x) — same person/place spelled two ways?
+- NAME? 'Hebron' (15x) vs 'Hesbon' (9x) — same person/place spelled two ways?
+- NAME? 'Hebron' (15x) vs 'Hesron' (1x) — same person/place spelled two ways?
+- NAME? 'Helec' (1x) vs 'Helef' (1x) — same person/place spelled two ways?
+- NAME? 'Hermon' (6x) vs 'Hesmon' (1x) — same person/place spelled two ways?
+- NAME? 'Hermon' (6x) vs 'Hesron' (1x) — same person/place spelled two ways?
+- NAME? 'Hesbon' (9x) vs 'Hesmon' (1x) — same person/place spelled two ways?
+- NAME? 'Hesbon' (9x) vs 'Hesron' (1x) — same person/place spelled two ways?
+- NAME? 'Hesmon' (1x) vs 'Hesron' (1x) — same person/place spelled two ways?
+- NAME? 'Heteo' (6x) vs 'Heveo' (7x) — same person/place spelled two ways?
+- NAME? 'Hoham' (1x) vs 'Horam' (1x) — same person/place spelled two ways?
+- NAME? 'Horam' (1x) vs 'Horem' (1x) — same person/place spelled two ways?
+- NAME? 'Horam' (1x) vs 'Horma' (3x) — same person/place spelled two ways?
+- NAME? 'Horem' (1x) vs 'Horma' (3x) — same person/place spelled two ways?
+- NAME? 'Humayo' (3x) vs 'Tumayo' (2x) — same person/place spelled two ways?
+- NAME? 'Ilabas' (1x) vs 'Inilabas' (2x) — same person/place spelled two ways?
+- NAME? 'Inilaan' (4x) vs 'Inilabas' (2x) — same person/place spelled two ways?
+- NAME? 'Iniunat' (1x) vs 'Iunat' (1x) — same person/place spelled two ways?
+- NAME? 'Iniutos' (2x) vs 'Iutos' (1x) — same person/place spelled two ways?
+- NAME? 'Isaac' (2x) vs 'Isama' (1x) — same person/place spelled two ways?
+- NAME? 'Isinulat' (1x) vs 'Isulat' (1x) — same person/place spelled two ways?
+- NAME? 'Itinaboy' (2x) vs 'Itinayo' (1x) — same person/place spelled two ways?
+- NAME? 'Jahaz' (1x) vs 'Jahaza' (1x) — same person/place spelled two ways?
+- NAME? 'Jair' (1x) vs 'Jatir' (2x) — same person/place spelled two ways?
+- NAME? 'Janoa' (2x) vs 'Zanoa' (2x) — same person/place spelled two ways?
+- NAME? 'Jarmut' (2x) vs 'Jarmuth' (4x) — same person/place spelled two ways?
+- NAME? 'Jocdeam' (1x) vs 'Jocneam' (3x) — same person/place spelled two ways?
+- NAME? 'Jose' (12x) vs 'Josue' (170x) — same person/place spelled two ways?
+- NAME? 'Kanya' (3x) vs 'Kanyang' (8x) — same person/place spelled two ways?
+- NAME? 'Kanya' (3x) vs 'Kaya' (65x) — same person/place spelled two ways?
+- NAME? 'Kay' (2x) vs 'Kaya' (65x) — same person/place spelled two ways?
+- NAME? 'Kay' (2x) vs 'Kayo' (1x) — same person/place spelled two ways?
+- NAME? 'Kayo' (1x) vs 'Kayong' (1x) — same person/place spelled two ways?
+- NAME? 'Kayong' (1x) vs 'Kong' (2x) — same person/place spelled two ways?
+- NAME? 'Kiriat' (16x) vs 'Kiriot' (1x) — same person/place spelled two ways?
+- NAME? 'Kulang' (1x) vs 'Kung' (13x) — same person/place spelled two ways?
+- NAME? 'Lebaot' (1x) vs 'Lebo' (1x) — same person/place spelled two ways?
+- NAME? 'Levi' (3x) vs 'Levita' (11x) — same person/place spelled two ways?
+- NAME? 'Levita' (11x) vs 'Levitang' (2x) — same person/place spelled two ways?
+- NAME? 'Libano' (5x) vs 'Libanong' (1x) — same person/place spelled two ways?
+- NAME? 'Lumabas' (5x) vs 'Lumalabas' (3x) — same person/place spelled two ways?
+- NAME? 'Maacat' (1x) vs 'Maacateo' (3x) — same person/place spelled two ways?
+- NAME? 'Maacat' (1x) vs 'Maarat' (1x) — same person/place spelled two ways?
+- NAME? 'Maala' (1x) vs 'Maale' (1x) — same person/place spelled two ways?
+- NAME? 'Maala' (1x) vs 'Magdala' (1x) — same person/place spelled two ways?
+- NAME? 'Maala' (1x) vs 'Marala' (1x) — same person/place spelled two ways?
+- NAME? 'Mababalitaan' (1x) vs 'Nabalitaan' (3x) — same person/place spelled two ways?
+- NAME? 'Madon' (2x) vs 'Maon' (1x) — same person/place spelled two ways?
+- NAME? 'Maghanda' (1x) vs 'Matanda' (3x) — same person/place spelled two ways?
+- NAME? 'Maglagay' (1x) vs 'Magtalaga' (1x) — same person/place spelled two ways?
+- NAME? 'Maglagay' (1x) vs 'Naglagay' (1x) — same person/place spelled two ways?
+- NAME? 'Magtago' (1x) vs 'Magtayo' (1x) — same person/place spelled two ways?
+- NAME? 'Magtayo' (1x) vs 'Nagtayo' (2x) — same person/place spelled two ways?
+- NAME? 'Makinig' (1x) vs 'Malaking' (6x) — same person/place spelled two ways?
+- NAME? 'Maninirahan' (1x) vs 'Naninirahan' (1x) — same person/place spelled two ways?
+- NAME? 'Marala' (1x) vs 'Tarala' (1x) — same person/place spelled two ways?
+- NAME? 'Naama' (1x) vs 'Naara' (1x) — same person/place spelled two ways?
+- NAME? 'Nag' (1x) vs 'Nang' (37x) — same person/place spelled two ways?
+- NAME? 'Namatay' (1x) vs 'Napatay' (1x) — same person/place spelled two ways?
+- NAME? 'Nanlulumo' (1x) vs 'Nanlumo' (1x) — same person/place spelled two ways?
+- NAME? 'Panginoon' (3x) vs 'Panginoong' (1x) — same person/place spelled two ways?
+- NAME? 'Racat' (1x) vs 'Ramat' (1x) — same person/place spelled two ways?
+- NAME? 'Rama' (4x) vs 'Ramat' (1x) — same person/place spelled two ways?
+- NAME? 'Ramat' (1x) vs 'Ramot' (2x) — same person/place spelled two ways?
+- NAME? 'Saananim' (1x) vs 'Saaraim' (1x) — same person/place spelled two ways?
+- NAME? 'Saaraim' (1x) vs 'Semaraim' (1x) — same person/place spelled two ways?
+- NAME? 'Saka' (2x) vs 'Saklaw' (3x) — same person/place spelled two ways?
+- NAME? 'Sebarim' (1x) vs 'Semaraim' (1x) — same person/place spelled two ways?
+- NAME? 'Seir' (4x) vs 'Ser' (1x) — same person/place spelled two ways?
+- NAME? 'Sema' (1x) vs 'Semida' (1x) — same person/place spelled two ways?
+- NAME? 'Siclag' (2x) vs 'Sila' (1x) — same person/place spelled two ways?
+- NAME? 'Sicron' (1x) vs 'Simron' (3x) — same person/place spelled two ways?
+- NAME? 'Sicron' (1x) vs 'Sion' (1x) — same person/place spelled two ways?
+- NAME? 'Sidim' (1x) vs 'Sitim' (2x) — same person/place spelled two ways?
+- NAME? 'Sidon' (2x) vs 'Sidonio' (2x) — same person/place spelled two ways?
+- NAME? 'Sidon' (2x) vs 'Sion' (1x) — same person/place spelled two ways?
+- NAME? 'Sihor' (2x) vs 'Sior' (1x) — same person/place spelled two ways?
+- NAME? 'Simeon' (7x) vs 'Simron' (3x) — same person/place spelled two ways?
+- NAME? 'Simeon' (7x) vs 'Sion' (1x) — same person/place spelled two ways?
+- NAME? 'Simron' (3x) vs 'Sion' (1x) — same person/place spelled two ways?
+- NAME? 'Sino' (1x) vs 'Sinugo' (1x) — same person/place spelled two ways?
+- NAME? 'Siya' (12x) vs 'Siyang' (4x) — same person/place spelled two ways?
+- NAME? 'Taanac' (3x) vs 'Taanat' (1x) — same person/place spelled two ways?
+- NAME? 'Tabor' (1x) vs 'Tambo' (1x) — same person/place spelled two ways?
+- NAME? 'Tatakas' (1x) vs 'Tumatakas' (1x) — same person/place spelled two ways?
+- NAME? 'Timna' (3x) vs 'Timnat' (2x) — same person/place spelled two ways?
+- NAME? 'Tumatalikod' (1x) vs 'Tumatawid' (2x) — same person/place spelled two ways?
+- NAME? 'Tumatawid' (2x) vs 'Tumawid' (3x) — same person/place spelled two ways?
+- NAME? 'Umaabot' (1x) vs 'Umabot' (2x) — same person/place spelled two ways?
+- NAME? 'Umaahon' (4x) vs 'Umahon' (6x) — same person/place spelled two ways?
+- NAME? 'Wala' (10x) vs 'Walang' (11x) — same person/place spelled two ways?
+- Joshua 2: NAME — Hebrew is Hebreo in the Bibles this language already reads; this chapter does not use it
+- Joshua 2: NAME — Notes is Mga Tala in the Bibles this language already reads; this chapter does not use it
+- Joshua 3: NAME — Levitical is Levitico in the Bibles this language already reads; this chapter does not use it
+- Joshua 4: NAME — Egypt is Egipto in the Bibles this language already reads; this chapter does not use it
+- Joshua 7: NAME — Alas is Alas in the Bibles this language already reads; this chapter does not use it
+- Joshua 8: NAME — Jordan is Jordan in the Bibles this language already reads; this chapter does not use it
+- Joshua 10: NAME — Lebo is Lebo in the Bibles this language already reads; this chapter does not use it
+- Joshua 10: NAME — Lebo-hamath is Lebo-hamat in the Bibles this language already reads; this chapter does not use it
+- Joshua 12: NAME — Acharon is Acaron in the Bibles this language already reads; this chapter does not use it
+- Joshua 12: NAME — Armoth is Armoth in the Bibles this language already reads; this chapter does not use it
+- Joshua 12: NAME — Ashdod is Asdod in the Bibles this language already reads; this chapter does not use it
+- Joshua 12: NAME — Meron is Meron in the Bibles this language already reads; this chapter does not use it
+- Joshua 12: NAME — Naphtali is Neftali in the Bibles this language already reads; this chapter does not use it
+- Joshua 13: NAME — Gileadites is Galaadita in the Bibles this language already reads; this chapter does not use it
+- Joshua 13: NAME — Heshimoth is Hesimot in the Bibles this language already reads; this chapter does not use it
+- Joshua 13: NAME — Maarat is Maarat in the Bibles this language already reads; this chapter does not use it
+- Joshua 13: NAME — Mizpeh is Mizpa in the Bibles this language already reads; this chapter does not use it
+- Joshua 13: NAME — Nimrah is Nimra in the Bibles this language already reads; this chapter does not use it
+- Joshua 13: NAME — Shahar is Sahar in the Bibles this language already reads; this chapter does not use it
+- Joshua 13: NAME — Teman is Teman in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Akarabim is Acrabim in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Anoth is Anoth in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Benjamin is Benjamin in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Benjaminites is Benjamita in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Daggon is Dagon in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Esnan is Esnan in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Ezek is Esec in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Gadad is Gidgad in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Hadattah is Hadata in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Hagerah is Hagera in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Hagganah is Hagana in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Hara is Hara in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Hazeroth is Haserot in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Nophoth is Nofot in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Palat is Pelet in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Sanah is Senaa in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Sefer is Sefer in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Shamer is Semer in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Shual is Sual in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Tsur is Sur in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Yakde is Jakde in the Bibles this language already reads; this chapter does not use it
+- Joshua 16: NAME — Adar is Adar in the Bibles this language already reads; this chapter does not use it
+- Joshua 16: NAME — Michmash is Micmas in the Bibles this language already reads; this chapter does not use it
+- Joshua 17: NAME — Gath is Gat in the Bibles this language already reads; this chapter does not use it
+- Joshua 17: NAME — Gath-rimmon is Gat-rimon in the Bibles this language already reads; this chapter does not use it
+- Joshua 17: NAME — Naphtali is Neftali in the Bibles this language already reads; this chapter does not use it
+- Joshua 17: NAME — Noah is Noe in the Bibles this language already reads; this chapter does not use it
+- Joshua 18: NAME — Achor is Achor in the Bibles this language already reads; this chapter does not use it
+- Joshua 18: NAME — Beth-haccerem is Bet-haquerem in the Bibles this language already reads; this chapter does not use it
+- Joshua 18: NAME — Efrath is Efrata in the Bibles this language already reads; this chapter does not use it
+- Joshua 18: NAME — Kephirah is Cephira in the Bibles this language already reads; this chapter does not use it
+- Joshua 18: NAME — Maaleh is Maale in the Bibles this language already reads; this chapter does not use it
+- Joshua 19: NAME — Adam is Adan in the Bibles this language already reads; this chapter does not use it
+- Joshua 19: NAME — Beer-ramath is Ramat-negeb in the Bibles this language already reads; this chapter does not use it
+- Joshua 19: NAME — Berak is Beraca in the Bibles this language already reads; this chapter does not use it
+- Joshua 19: NAME — Ezibbah is Hepsiba in the Bibles this language already reads; this chapter does not use it
+- Joshua 19: NAME — Gipton is Gipton in the Bibles this language already reads; this chapter does not use it
+- Joshua 19: NAME — Gittah is Gita in the Bibles this language already reads; this chapter does not use it
+- Joshua 19: NAME — Halal is Halal in the Bibles this language already reads; this chapter does not use it
+- Joshua 19: NAME — Hammat-rakkath is Hamat-racat in the Bibles this language already reads; this chapter does not use it
+- Joshua 19: NAME — Harsamah is Harsama in the Bibles this language already reads; this chapter does not use it
+- Joshua 19: NAME — Harshal is Harsal in the Bibles this language already reads; this chapter does not use it
+- Joshua 19: NAME — Harumah is Haruma in the Bibles this language already reads; this chapter does not use it
+- Joshua 19: NAME — Ittah is Ita in the Bibles this language already reads; this chapter does not use it
+- Joshua 19: NAME — Katsin is Casin in the Bibles this language already reads; this chapter does not use it
+- Joshua 19: NAME — Lebah is Leba in the Bibles this language already reads; this chapter does not use it
+- Joshua 19: NAME — Mitzpeh is Mizpa in the Bibles this language already reads; this chapter does not use it
+- Joshua 19: NAME — Mitzpeh-Tsur is Mizpa-sur in the Bibles this language already reads; this chapter does not use it
+- Joshua 19: NAME — Sidonians is Sidonio in the Bibles this language already reads; this chapter does not use it
+- Joshua 19: NAME — Tsur is Sur in the Bibles this language already reads; this chapter does not use it
+- Joshua 20: NAME — Arba is Arba in the Bibles this language already reads; this chapter does not use it
+- Joshua 21: NAME — Anakites is Anaceo in the Bibles this language already reads; this chapter does not use it
+- Joshua 21: NAME — Gat-Ramoth is Gat-ramot in the Bibles this language already reads; this chapter does not use it
+- Joshua 21: NAME — Gibeah is Gibea in the Bibles this language already reads; this chapter does not use it
+- Joshua 21: NAME — Merarites is Merarita in the Bibles this language already reads; this chapter does not use it
+- Joshua 21: NAME — Yahweh is Yahweh in the Bibles this language already reads; this chapter does not use it
+- Joshua 21: NAME — Yakan is Jaacan in the Bibles this language already reads; this chapter does not use it
+- Joshua 21: NAME — Yitr is Jeter in the Bibles this language already reads; this chapter does not use it
+- Joshua 22: NAME — Shechem is Siquem in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Jesu' (6x) vs 'Jesus' (1x) — same person/place spelled two ways?
+- NAME? 'Kanya' (2x) vs 'Kanyang' (2x) — same person/place spelled two ways?
+- NAME? 'Panginoon' (5x) vs 'Panginoong' (2x) — same person/place spelled two ways?
+- Jude 1: NAME — Messiah is Mesias in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Aakitin' (1x) vs 'Akitin' (1x) — same person/place spelled two ways?
+- NAME? 'Aaron' (1x) vs 'Arnon' (5x) — same person/place spelled two ways?
+- NAME? 'Abdon' (2x) vs 'Adoni' (3x) — same person/place spelled two ways?
+- NAME? 'Akin' (2x) vs 'Aking' (3x) — same person/place spelled two ways?
+- NAME? 'Akin' (2x) vs 'Akitin' (1x) — same person/place spelled two ways?
+- NAME? 'Anong' (1x) vs 'Arnon' (5x) — same person/place spelled two ways?
+- NAME? 'Aser' (5x) vs 'Ashera' (5x) — same person/place spelled two ways?
+- NAME? 'Balac' (1x) vs 'Barac' (13x) — same person/place spelled two ways?
+- NAME? 'Benjamin' (41x) vs 'Benjamita' (3x) — same person/place spelled two ways?
+- NAME? 'Benjaminita' (3x) vs 'Benjaminitang' (1x) — same person/place spelled two ways?
+- NAME? 'Benjaminita' (3x) vs 'Benjamita' (3x) — same person/place spelled two ways?
+- NAME? 'Bet' (4x) vs 'Beth' (5x) — same person/place spelled two ways?
+- NAME? 'Bibigyan' (2x) vs 'Bigyan' (1x) — same person/place spelled two ways?
+- NAME? 'Bibigyan' (2x) vs 'Binigyan' (2x) — same person/place spelled two ways?
+- NAME? 'Bigyan' (1x) vs 'Binigyan' (2x) — same person/place spelled two ways?
+- NAME? 'Bumangon' (2x) vs 'Bumaon' (1x) — same person/place spelled two ways?
+- NAME? 'Cades' (2x) vs 'Cedes' (4x) — same person/place spelled two ways?
+- NAME? 'Cananeo' (10x) vs 'Cananeong' (6x) — same person/place spelled two ways?
+- NAME? 'Dagat' (1x) vs 'Dapat' (2x) — same person/place spelled two ways?
+- NAME? 'Dalawampu' (1x) vs 'Dalawampung' (2x) — same person/place spelled two ways?
+- NAME? 'Dalhin' (2x) vs 'Dali' (1x) — same person/place spelled two ways?
+- NAME? 'Dali' (1x) vs 'Dalila' (6x) — same person/place spelled two ways?
+- NAME? 'Dumaing' (3x) vs 'Dumating' (16x) — same person/place spelled two ways?
+- NAME? 'Eglon' (6x) vs 'Elon' (2x) — same person/place spelled two ways?
+- NAME? 'Filisteo' (33x) vs 'Filisteong' (1x) — same person/place spelled two ways?
+- NAME? 'Hamat' (1x) vs 'Ramat' (1x) — same person/place spelled two ways?
+- NAME? 'Hamor' (1x) vs 'Hazor' (2x) — same person/place spelled two ways?
+- NAME? 'Hebron' (4x) vs 'Hesbon' (2x) — same person/place spelled two ways?
+- NAME? 'Heteo' (2x) vs 'Heveo' (1x) — same person/place spelled two ways?
+- NAME? 'Heveo' (1x) vs 'Heveong' (1x) — same person/place spelled two ways?
+- NAME? 'Heveo' (1x) vs 'Hever' (5x) — same person/place spelled two ways?
+- NAME? 'Humayo' (6x) vs 'Tumayo' (6x) — same person/place spelled two ways?
+- NAME? 'Ibinalik' (2x) vs 'Ibinalita' (2x) — same person/place spelled two ways?
+- NAME? 'Ilabas' (2x) vs 'Ilalabas' (1x) — same person/place spelled two ways?
+- NAME? 'Ilalabas' (1x) vs 'Lalabas' (2x) — same person/place spelled two ways?
+- NAME? 'Ismaelita' (1x) vs 'Israelita' (42x) — same person/place spelled two ways?
+- NAME? 'Ismaelita' (1x) vs 'Israelitang' (1x) — same person/place spelled two ways?
+- NAME? 'Israelita' (42x) vs 'Israelitang' (1x) — same person/place spelled two ways?
+- NAME? 'Itinaboy' (1x) vs 'Itinayo' (1x) — same person/place spelled two ways?
+- NAME? 'Itinuro' (1x) vs 'Ituro' (1x) — same person/place spelled two ways?
+- NAME? 'Iyo' (2x) vs 'Iyon' (1x) — same person/place spelled two ways?
+- NAME? 'Iyon' (1x) vs 'Iyong' (5x) — same person/place spelled two ways?
+- NAME? 'Jebus' (2x) vs 'Jebuseo' (3x) — same person/place spelled two ways?
+- NAME? 'Jebuseo' (3x) vs 'Jebuseong' (1x) — same person/place spelled two ways?
+- NAME? 'Jose' (3x) vs 'Josue' (7x) — same person/place spelled two ways?
+- NAME? 'Kagaya' (1x) vs 'Kaya' (94x) — same person/place spelled two ways?
+- NAME? 'Kang' (1x) vs 'Kayong' (2x) — same person/place spelled two ways?
+- NAME? 'Kanya' (5x) vs 'Kanyang' (3x) — same person/place spelled two ways?
+- NAME? 'Kanya' (5x) vs 'Kaya' (94x) — same person/place spelled two ways?
+- NAME? 'Kasama' (3x) vs 'Sasama' (3x) — same person/place spelled two ways?
+- NAME? 'Kayo' (2x) vs 'Kayong' (2x) — same person/place spelled two ways?
+- NAME? 'Kinalimutan' (1x) vs 'Pinalibutan' (2x) — same person/place spelled two ways?
+- NAME? 'Kukuha' (1x) vs 'Kumuha' (5x) — same person/place spelled two ways?
+- NAME? 'Labis' (1x) vs 'Lais' (4x) — same person/place spelled two ways?
+- NAME? 'Levita' (11x) vs 'Levitang' (1x) — same person/place spelled two ways?
+- NAME? 'Maaga' (1x) vs 'Maagang' (1x) — same person/place spelled two ways?
+- NAME? 'Maagang' (1x) vs 'Talagang' (2x) — same person/place spelled two ways?
+- NAME? 'Maghihintay' (1x) vs 'Maghintay' (1x) — same person/place spelled two ways?
+- NAME? 'Maghihintay' (1x) vs 'Naghintay' (1x) — same person/place spelled two ways?
+- NAME? 'Maghintay' (1x) vs 'Naghintay' (1x) — same person/place spelled two ways?
+- NAME? 'Maging' (1x) vs 'Naging' (1x) — same person/place spelled two ways?
+- NAME? 'Mamatay' (1x) vs 'Namatay' (6x) — same person/place spelled two ways?
+- NAME? 'Manatili' (1x) vs 'Nanatili' (2x) — same person/place spelled two ways?
+- NAME? 'Muli' (3x) vs 'Muling' (5x) — same person/place spelled two ways?
+- NAME? 'Nag' (2x) vs 'Nang' (54x) — same person/place spelled two ways?
+- NAME? 'Naging' (1x) vs 'Nagising' (1x) — same person/place spelled two ways?
+- NAME? 'Naging' (1x) vs 'Nang' (54x) — same person/place spelled two ways?
+- NAME? 'Nagkaanak' (1x) vs 'Nanganak' (1x) — same person/place spelled two ways?
+- NAME? 'Nagpakita' (3x) vs 'Nakakita' (1x) — same person/place spelled two ways?
+- NAME? 'Nagtanong' (4x) vs 'Nagtanungan' (1x) — same person/place spelled two ways?
+- NAME? 'Nakakita' (1x) vs 'Nakita' (6x) — same person/place spelled two ways?
+- NAME? 'Nakarating' (1x) vs 'Nakatingin' (1x) — same person/place spelled two ways?
+- NAME? 'Naroon' (2x) vs 'Noon' (5x) — same person/place spelled two ways?
+- NAME? 'Nasa' (1x) vs 'Nasaan' (2x) — same person/place spelled two ways?
+- NAME? 'Nasa' (1x) vs 'Nasawi' (1x) — same person/place spelled two ways?
+- NAME? 'Noon' (5x) vs 'Noong' (1x) — same person/place spelled two ways?
+- NAME? 'Pakinggan' (3x) vs 'Pinakinggan' (1x) — same person/place spelled two ways?
+- NAME? 'Panginoon' (2x) vs 'Panginoong' (2x) — same person/place spelled two ways?
+- NAME? 'Pinatay' (6x) vs 'Pinatayo' (1x) — same person/place spelled two ways?
+- NAME? 'Pinatulog' (1x) vs 'Pinatuloy' (1x) — same person/place spelled two ways?
+- NAME? 'Pua' (1x) vs 'Pula' (1x) — same person/place spelled two ways?
+- NAME? 'Pua' (1x) vs 'Pura' (2x) — same person/place spelled two ways?
+- NAME? 'Rama' (2x) vs 'Ramat' (1x) — same person/place spelled two ways?
+- NAME? 'Salmon' (1x) vs 'Samson' (43x) — same person/place spelled two ways?
+- NAME? 'Samantala' (2x) vs 'Samantalang' (1x) — same person/place spelled two ways?
+- NAME? 'Sasaiyo' (1x) vs 'Sumasaiyo' (1x) — same person/place spelled two ways?
+- NAME? 'Seir' (1x) vs 'Seirat' (1x) — same person/place spelled two ways?
+- NAME? 'Shibolet' (1x) vs 'Sibolet' (1x) — same person/place spelled two ways?
+- NAME? 'Sidon' (3x) vs 'Sidonio' (4x) — same person/place spelled two ways?
+- NAME? 'Sina' (1x) vs 'Sinabi' (99x) — same person/place spelled two ways?
+- NAME? 'Sina' (1x) vs 'Sinai' (1x) — same person/place spelled two ways?
+- NAME? 'Sinabi' (99x) vs 'Sinai' (1x) — same person/place spelled two ways?
+- NAME? 'Sinumang' (1x) vs 'Sinunog' (1x) — same person/place spelled two ways?
+- NAME? 'Sumaiyo' (1x) vs 'Sumasaiyo' (1x) — same person/place spelled two ways?
+- NAME? 'Sumunod' (3x) vs 'Sumusunod' (1x) — same person/place spelled two ways?
+- NAME? 'Tabak' (1x) vs 'Tabat' (1x) — same person/place spelled two ways?
+- NAME? 'Tayo' (1x) vs 'Tumayo' (6x) — same person/place spelled two ways?
+- NAME? 'Timna' (4x) vs 'Timnat' (1x) — same person/place spelled two ways?
+- NAME? 'Tumuloy' (1x) vs 'Tutuloy' (1x) — same person/place spelled two ways?
+- NAME? 'Wala' (8x) vs 'Walang' (4x) — same person/place spelled two ways?
+- NAME? 'Walang' (4x) vs 'Walong' (2x) — same person/place spelled two ways?
+- Judges 1: NAME — Arba is Arba in the Bibles this language already reads; this chapter does not use it
+- Judges 1: NAME — Horam is Horam in the Bibles this language already reads; this chapter does not use it
+- Judges 1: NAME — Maaleh is Maale in the Bibles this language already reads; this chapter does not use it
+- Judges 1: NAME — Napheth is Nafat in the Bibles this language already reads; this chapter does not use it
+- Judges 1: NAME — Sepher is Sefer in the Bibles this language already reads; this chapter does not use it
+- Judges 3: NAME — Hermon is Hermon in the Bibles this language already reads; this chapter does not use it
+- Judges 5: NAME — Jabin is Jabin in the Bibles this language already reads; this chapter does not use it
+- Judges 7: NAME — En-hazor is En-hasor in the Bibles this language already reads; this chapter does not use it
+- Judges 7: NAME — Galilee is Galilea in the Bibles this language already reads; this chapter does not use it
+- Judges 7: NAME — Israelites is Israelita in the Bibles this language already reads; this chapter does not use it
+- Judges 8: NAME — Berith is Berit in the Bibles this language already reads; this chapter does not use it
+- Judges 8: NAME — Zephath is Sephat in the Bibles this language already reads; this chapter does not use it
+- Judges 9: NAME — Berith is Berit in the Bibles this language already reads; this chapter does not use it
+- Judges 9: NAME — Bethel is Betel in the Bibles this language already reads; this chapter does not use it
+- Judges 9: NAME — Israelites is Israelita in the Bibles this language already reads; this chapter does not use it
+- Judges 9: NAME — Tarmah is Tarma in the Bibles this language already reads; this chapter does not use it
+- Judges 10: NAME — Egypt is Egipto in the Bibles this language already reads; this chapter does not use it
+- Judges 11: NAME — Alas is Alas in the Bibles this language already reads; this chapter does not use it
+- Judges 11: NAME — Keramim is Queramim in the Bibles this language already reads; this chapter does not use it
+- Judges 12: NAME — Zephath is Sephat in the Bibles this language already reads; this chapter does not use it
+- Judges 14: NAME — Coax is Coax in the Bibles this language already reads; this chapter does not use it
+- Judges 15: NAME — Hakkore is Hakore in the Bibles this language already reads; this chapter does not use it
+- Judges 18: NAME — Lebo is Lebo in the Bibles this language already reads; this chapter does not use it
+- Judges 18: NAME — Lebo-hamath is Lebo-hamat in the Bibles this language already reads; this chapter does not use it
+- Judges 19: NAME — Cheer is Cheer in the Bibles this language already reads; this chapter does not use it
+- Judges 20: NAME — Belial is Belial in the Bibles this language already reads; this chapter does not use it
+- Judges 20: NAME — Gedem is Gedem in the Bibles this language already reads; this chapter does not use it
+- Judges 20: NAME — Marah is Mara in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Dumaing' (1x) vs 'Dumaraing' (1x) — same person/place spelled two ways?
+- NAME? 'Dumaing' (1x) vs 'Dumating' (1x) — same person/place spelled two ways?
+- NAME? 'Dumaraing' (1x) vs 'Dumating' (1x) — same person/place spelled two ways?
+- NAME? 'Iniunat' (1x) vs 'Iniuunat' (1x) — same person/place spelled two ways?
+- NAME? 'Ipinatapon' (1x) vs 'Ipinatong' (1x) — same person/place spelled two ways?
+- NAME? 'Kanya' (4x) vs 'Kanyang' (30x) — same person/place spelled two ways?
+- NAME? 'Kanya' (4x) vs 'Kaya' (2x) — same person/place spelled two ways?
+- NAME? 'Kumapit' (1x) vs 'Lumapit' (1x) — same person/place spelled two ways?
+- NAME? 'Maging' (1x) vs 'Naging' (5x) — same person/place spelled two ways?
+- NAME? 'Nag' (3x) vs 'Nang' (1x) — same person/place spelled two ways?
+- NAME? 'Naging' (5x) vs 'Nang' (1x) — same person/place spelled two ways?
+- NAME? 'Nang' (1x) vs 'Niyang' (2x) — same person/place spelled two ways?
+- NAME? 'Nasa' (2x) vs 'Nasaan' (1x) — same person/place spelled two ways?
+- NAME? 'Niya' (47x) vs 'Niyang' (2x) — same person/place spelled two ways?
+- NAME? 'Pinatay' (1x) vs 'Pinatira' (1x) — same person/place spelled two ways?
+- NAME? 'Tinawag' (2x) vs 'Tinawagan' (1x) — same person/place spelled two ways?
+- NAME? 'Wala' (4x) vs 'Walang' (2x) — same person/place spelled two ways?
+- NAME? 'Akin' (6x) vs 'Aking' (36x) — same person/place spelled two ways?
+- NAME? 'Babaliin' (1x) vs 'Babalik' (1x) — same person/place spelled two ways?
+- NAME? 'Babaliin' (1x) vs 'Babaling' (1x) — same person/place spelled two ways?
+- NAME? 'Babalik' (1x) vs 'Babaling' (1x) — same person/place spelled two ways?
+- NAME? 'Bibigyan' (1x) vs 'Bibiyakin' (1x) — same person/place spelled two ways?
+- NAME? 'Bibilang' (2x) vs 'Bibilangin' (1x) — same person/place spelled two ways?
+- NAME? 'Dapat' (2x) vs 'Tapat' (1x) — same person/place spelled two ways?
+- NAME? 'Haharap' (1x) vs 'Ihaharap' (1x) — same person/place spelled two ways?
+- NAME? 'Ibibigay' (2x) vs 'Ibinigay' (1x) — same person/place spelled two ways?
+- NAME? 'Ihahandog' (9x) vs 'Ihandog' (1x) — same person/place spelled two ways?
+- NAME? 'Ihahandog' (9x) vs 'Maghahandog' (1x) — same person/place spelled two ways?
+- NAME? 'Ihandog' (1x) vs 'Inihandog' (2x) — same person/place spelled two ways?
+- NAME? 'Ilabas' (1x) vs 'Ilalabas' (1x) — same person/place spelled two ways?
+- NAME? 'Ilalabas' (1x) vs 'Lalabas' (1x) — same person/place spelled two ways?
+- NAME? 'Ipapatong' (9x) vs 'Ipatong' (1x) — same person/place spelled two ways?
+- NAME? 'Isaac' (1x) vs 'Isama' (1x) — same person/place spelled two ways?
+- NAME? 'Itataas' (1x) vs 'Itatakda' (1x) — same person/place spelled two ways?
+- NAME? 'Kakain' (1x) vs 'Kakainin' (9x) — same person/place spelled two ways?
+- NAME? 'Kakain' (1x) vs 'Kumakain' (1x) — same person/place spelled two ways?
+- NAME? 'Kukuha' (13x) vs 'Kumuha' (2x) — same person/place spelled two ways?
+- NAME? 'Kukunin' (5x) vs 'Kunin' (1x) — same person/place spelled two ways?
+- NAME? 'Lalabas' (1x) vs 'Lalabhan' (3x) — same person/place spelled two ways?
+- NAME? 'Lalabas' (1x) vs 'Paglabas' (1x) — same person/place spelled two ways?
+- NAME? 'Magdadala' (1x) vs 'Magpapadala' (1x) — same person/place spelled two ways?
+- NAME? 'Maghahandog' (1x) vs 'Naghandog' (1x) — same person/place spelled two ways?
+- NAME? 'Maglalaba' (2x) vs 'Maglalagay' (1x) — same person/place spelled two ways?
+- NAME? 'Nag' (1x) vs 'Nang' (3x) — same person/place spelled two ways?
+- NAME? 'Pagkatapos' (29x) vs 'Pagtatagpo' (1x) — same person/place spelled two ways?
+- NAME? 'Pagpuputul' (1x) vs 'Pinagputul' (1x) — same person/place spelled two ways?
+- NAME? 'Sila' (3x) vs 'Silang' (2x) — same person/place spelled two ways?
+- NAME? 'Sinabi' (21x) vs 'Sinai' (5x) — same person/place spelled two ways?
+- NAME? 'Tolda' (1x) vs 'Toldang' (42x) — same person/place spelled two ways?
+- NAME? 'Akin' (23x) vs 'Aking' (17x) — same person/place spelled two ways?
+- NAME? 'Aking' (17x) vs 'Akong' (1x) — same person/place spelled two ways?
+- NAME? 'Akong' (1x) vs 'Anong' (2x) — same person/place spelled two ways?
+- NAME? 'Alin' (1x) vs 'Alisin' (1x) — same person/place spelled two ways?
+- NAME? 'Ana' (1x) vs 'Anak' (43x) — same person/place spelled two ways?
+- NAME? 'Ana' (1x) vs 'Anas' (1x) — same person/place spelled two ways?
+- NAME? 'Babalik' (1x) vs 'Nagbalik' (1x) — same person/place spelled two ways?
+- NAME? 'Babalik' (1x) vs 'Pagbalik' (4x) — same person/place spelled two ways?
+- NAME? 'Balita' (8x) vs 'Bata' (1x) — same person/place spelled two ways?
+- NAME? 'Bata' (1x) vs 'Binata' (1x) — same person/place spelled two ways?
+- NAME? 'Betania' (2x) vs 'Betsaida' (2x) — same person/place spelled two ways?
+- NAME? 'Bigyan' (3x) vs 'Binigyan' (1x) — same person/place spelled two ways?
+- NAME? 'Binasa' (1x) vs 'Binata' (1x) — same person/place spelled two ways?
+- NAME? 'Bumalik' (7x) vs 'Bumaling' (1x) — same person/place spelled two ways?
+- NAME? 'Dalawa' (1x) vs 'Dalawang' (1x) — same person/place spelled two ways?
+- NAME? 'Dalhin' (1x) vs 'Dali' (1x) — same person/place spelled two ways?
+- NAME? 'Dinadakila' (1x) vs 'Dinadala' (1x) — same person/place spelled two ways?
+- NAME? 'Dinadala' (1x) vs 'Dinala' (3x) — same person/place spelled two ways?
+- NAME? 'Dinadala' (1x) vs 'Dinalaw' (1x) — same person/place spelled two ways?
+- NAME? 'Dinala' (3x) vs 'Dinalaw' (1x) — same person/place spelled two ways?
+- NAME? 'Dumaong' (1x) vs 'Dumating' (16x) — same person/place spelled two ways?
+- NAME? 'Eli' (1x) vs 'Esli' (1x) — same person/place spelled two ways?
+- NAME? 'Fariseo' (26x) vs 'Fariseong' (1x) — same person/place spelled two ways?
+- NAME? 'Gaano' (1x) vs 'Paano' (5x) — same person/place spelled two ways?
+- NAME? 'Galilea' (13x) vs 'Galileo' (4x) — same person/place spelled two ways?
+- NAME? 'Galileo' (4x) vs 'Galileong' (1x) — same person/place spelled two ways?
+- NAME? 'Ganyan' (3x) vs 'Gaya' (1x) — same person/place spelled two ways?
+- NAME? 'Gusto' (1x) vs 'Gustong' (1x) — same person/place spelled two ways?
+- NAME? 'Halika' (2x) vs 'Halikayo' (1x) — same person/place spelled two ways?
+- NAME? 'Hawak' (1x) vs 'Hawakan' (1x) — same person/place spelled two ways?
+- NAME? 'Herodes' (13x) vs 'Herodias' (1x) — same person/place spelled two ways?
+- NAME? 'Hinahanap' (1x) vs 'Hinanap' (1x) — same person/place spelled two ways?
+- NAME? 'Humayo' (7x) vs 'Lumayo' (3x) — same person/place spelled two ways?
+- NAME? 'Humayo' (7x) vs 'Tumayo' (9x) — same person/place spelled two ways?
+- NAME? 'Humihingi' (1x) vs 'Humingi' (1x) — same person/place spelled two ways?
+- NAME? 'Humingi' (1x) vs 'Tumingin' (2x) — same person/place spelled two ways?
+- NAME? 'Ibibigay' (3x) vs 'Ibigay' (1x) — same person/place spelled two ways?
+- NAME? 'Ibibigay' (3x) vs 'Ibinigay' (2x) — same person/place spelled two ways?
+- NAME? 'Ibigay' (1x) vs 'Ibinigay' (2x) — same person/place spelled two ways?
+- NAME? 'Ilang' (1x) vs 'Isang' (10x) — same person/place spelled two ways?
+- NAME? 'Iligtas' (1x) vs 'Iniligtas' (2x) — same person/place spelled two ways?
+- NAME? 'Iniunat' (2x) vs 'Iunat' (1x) — same person/place spelled two ways?
+- NAME? 'Inyo' (4x) vs 'Inyong' (3x) — same person/place spelled two ways?
+- NAME? 'Inyo' (4x) vs 'Iyo' (10x) — same person/place spelled two ways?
+- NAME? 'Inyong' (3x) vs 'Iyong' (11x) — same person/place spelled two ways?
+- NAME? 'Ipaghanda' (1x) vs 'Naghanda' (1x) — same person/place spelled two ways?
+- NAME? 'Ipakita' (1x) vs 'Ipapakita' (2x) — same person/place spelled two ways?
+- NAME? 'Ipakita' (1x) vs 'Ipinakita' (1x) — same person/place spelled two ways?
+- NAME? 'Ipinatawag' (1x) vs 'Tinatawag' (1x) — same person/place spelled two ways?
+- NAME? 'Isinakay' (1x) vs 'Isinama' (2x) — same person/place spelled two ways?
+- NAME? 'Isinugo' (5x) vs 'Isinusugo' (1x) — same person/place spelled two ways?
+- NAME? 'Isinugo' (5x) vs 'Isugo' (1x) — same person/place spelled two ways?
+- NAME? 'Isinusugo' (1x) vs 'Isusugo' (1x) — same person/place spelled two ways?
+- NAME? 'Isugo' (1x) vs 'Isusugo' (1x) — same person/place spelled two ways?
+- NAME? 'Itanim' (1x) vs 'Itinanim' (1x) — same person/place spelled two ways?
+- NAME? 'Janna' (1x) vs 'Joana' (1x) — same person/place spelled two ways?
+- NAME? 'Janna' (1x) vs 'Juana' (2x) — same person/place spelled two ways?
+- NAME? 'Jesse' (1x) vs 'Jesus' (221x) — same person/place spelled two ways?
+- NAME? 'Joana' (1x) vs 'Jonan' (1x) — same person/place spelled two ways?
+- NAME? 'Joana' (1x) vs 'Jonas' (4x) — same person/place spelled two ways?
+- NAME? 'Joana' (1x) vs 'Juana' (2x) — same person/place spelled two ways?
+- NAME? 'Joda' (1x) vs 'Jordan' (2x) — same person/place spelled two ways?
+- NAME? 'Jonan' (1x) vs 'Jonas' (4x) — same person/place spelled two ways?
+- NAME? 'Jose' (8x) vs 'Josech' (1x) — same person/place spelled two ways?
+- NAME? 'Juan' (35x) vs 'Juana' (2x) — same person/place spelled two ways?
+- NAME? 'Juda' (3x) vs 'Judas' (5x) — same person/place spelled two ways?
+- NAME? 'Juda' (3x) vs 'Judea' (10x) — same person/place spelled two ways?
+- NAME? 'Judas' (5x) vs 'Judea' (10x) — same person/place spelled two ways?
+- NAME? 'Kailangan' (3x) vs 'Kailangang' (2x) — same person/place spelled two ways?
+- NAME? 'Kailangan' (3x) vs 'Kalagan' (1x) — same person/place spelled two ways?
+- NAME? 'Kalagan' (1x) vs 'Talagang' (2x) — same person/place spelled two ways?
+- NAME? 'Kamangha' (1x) vs 'Namangha' (4x) — same person/place spelled two ways?
+- NAME? 'Kanya' (47x) vs 'Kanyang' (60x) — same person/place spelled two ways?
+- NAME? 'Kanya' (47x) vs 'Kaya' (57x) — same person/place spelled two ways?
+- NAME? 'Kapag' (18x) vs 'Kapwa' (1x) — same person/place spelled two ways?
+- NAME? 'Kapag' (18x) vs 'Mapag' (1x) — same person/place spelled two ways?
+- NAME? 'Kautusan' (20x) vs 'Uutusan' (1x) — same person/place spelled two ways?
+- NAME? 'Kay' (2x) vs 'Kaya' (57x) — same person/place spelled two ways?
+- NAME? 'Kay' (2x) vs 'Kayo' (12x) — same person/place spelled two ways?
+- NAME? 'Kayo' (12x) vs 'Kayong' (4x) — same person/place spelled two ways?
+- NAME? 'Kayong' (4x) vs 'Kong' (2x) — same person/place spelled two ways?
+- NAME? 'Kinuha' (2x) vs 'Kinukuha' (1x) — same person/place spelled two ways?
+- NAME? 'Kinukuha' (1x) vs 'Kinukutya' (1x) — same person/place spelled two ways?
+- NAME? 'Kumain' (2x) vs 'Kumakain' (1x) — same person/place spelled two ways?
+- NAME? 'Kumalat' (1x) vs 'Pumalaot' (1x) — same person/place spelled two ways?
+- NAME? 'Levi' (5x) vs 'Levita' (1x) — same person/place spelled two ways?
+- NAME? 'Lumalapit' (1x) vs 'Lumapit' (8x) — same person/place spelled two ways?
+- NAME? 'Lumayo' (3x) vs 'Tumayo' (9x) — same person/place spelled two ways?
+- NAME? 'Maagang' (1x) vs 'Magaling' (1x) — same person/place spelled two ways?
+- NAME? 'Maagang' (1x) vs 'Masamang' (1x) — same person/place spelled two ways?
+- NAME? 'Maagang' (1x) vs 'Talagang' (2x) — same person/place spelled two ways?
+- NAME? 'Maat' (1x) vs 'Matat' (2x) — same person/place spelled two ways?
+- NAME? 'Maat' (1x) vs 'Matata' (1x) — same person/place spelled two ways?
+- NAME? 'Mabuti' (2x) vs 'Mabuting' (1x) — same person/place spelled two ways?
+- NAME? 'Magalak' (2x) vs 'Makigalak' (2x) — same person/place spelled two ways?
+- NAME? 'Magaling' (1x) vs 'Maging' (3x) — same person/place spelled two ways?
+- NAME? 'Magiging' (1x) vs 'Maging' (3x) — same person/place spelled two ways?
+- NAME? 'Magkakaroon' (3x) vs 'Nagkaroon' (2x) — same person/place spelled two ways?
+- NAME? 'Magsalita' (1x) vs 'Nagsasalita' (2x) — same person/place spelled two ways?
+- NAME? 'Makakita' (1x) vs 'Pagkakita' (1x) — same person/place spelled two ways?
+- NAME? 'Makalipas' (1x) vs 'Pagkalipas' (2x) — same person/place spelled two ways?
+- NAME? 'Manatili' (1x) vs 'Nanatili' (1x) — same person/place spelled two ways?
+- NAME? 'Marami' (6x) vs 'Maraming' (3x) — same person/place spelled two ways?
+- NAME? 'Maria' (17x) vs 'Marta' (4x) — same person/place spelled two ways?
+- NAME? 'Marta' (4x) vs 'Matat' (2x) — same person/place spelled two ways?
+- NAME? 'Matat' (2x) vs 'Matata' (1x) — same person/place spelled two ways?
+- NAME? 'Matata' (1x) vs 'Matatias' (2x) — same person/place spelled two ways?
+- NAME? 'Matatagalan' (1x) vs 'Patatagalin' (1x) — same person/place spelled two ways?
+- NAME? 'Mesias' (4x) vs 'Mesiyas' (8x) — same person/place spelled two ways?
+- NAME? 'Muli' (1x) vs 'Muling' (1x) — same person/place spelled two ways?
+- NAME? 'Naaayon' (1x) vs 'Nakatayo' (2x) — same person/place spelled two ways?
+- NAME? 'Naaman' (1x) vs 'Nasaan' (3x) — same person/place spelled two ways?
+- NAME? 'Nag' (6x) vs 'Nang' (86x) — same person/place spelled two ways?
+- NAME? 'Nagai' (1x) vs 'Nagalit' (2x) — same person/place spelled two ways?
+- NAME? 'Nagai' (1x) vs 'Nagsabi' (1x) — same person/place spelled two ways?
+- NAME? 'Nagalit' (2x) vs 'Nagbalik' (1x) — same person/place spelled two ways?
+- NAME? 'Nagbalik' (1x) vs 'Pagbalik' (4x) — same person/place spelled two ways?
+- NAME? 'Naghahanap' (1x) vs 'Paghahanda' (1x) — same person/place spelled two ways?
+- NAME? 'Nagkataong' (1x) vs 'Nagtanong' (1x) — same person/place spelled two ways?
+- NAME? 'Nagsimula' (3x) vs 'Nagsimulang' (3x) — same person/place spelled two ways?
+- NAME? 'Nagtaas' (1x) vs 'Nagtaka' (1x) — same person/place spelled two ways?
+- NAME? 'Nagtatayo' (1x) vs 'Nakatayo' (2x) — same person/place spelled two ways?
+- NAME? 'Nakatayo' (2x) vs 'Namatay' (1x) — same person/place spelled two ways?
+- NAME? 'Nakikita' (1x) vs 'Nakita' (4x) — same person/place spelled two ways?
+- NAME? 'Nakikiusap' (1x) vs 'Nakiusap' (4x) — same person/place spelled two ways?
+- NAME? 'Nakiusap' (4x) vs 'Pakiusap' (2x) — same person/place spelled two ways?
+- NAME? 'Nang' (86x) vs 'Niyang' (4x) — same person/place spelled two ways?
+- NAME? 'Naparito' (2x) vs 'Narito' (4x) — same person/place spelled two ways?
+- NAME? 'Naroon' (4x) vs 'Noon' (5x) — same person/place spelled two ways?
+- NAME? 'Nasa' (4x) vs 'Nasaan' (3x) — same person/place spelled two ways?
+- NAME? 'Nazareno' (2x) vs 'Nazaret' (6x) — same person/place spelled two ways?
+- NAME? 'Ngayon' (9x) vs 'Ngayong' (3x) — same person/place spelled two ways?
+- NAME? 'Niya' (115x) vs 'Niyang' (4x) — same person/place spelled two ways?
+- NAME? 'Niyang' (4x) vs 'Siyang' (13x) — same person/place spelled two ways?
+- NAME? 'Noon' (5x) vs 'Noong' (1x) — same person/place spelled two ways?
+- NAME? 'Pagalingin' (1x) vs 'Pinagaling' (1x) — same person/place spelled two ways?
+- NAME? 'Pagtayo' (1x) vs 'Patay' (1x) — same person/place spelled two ways?
+- NAME? 'Panginoon' (82x) vs 'Panginoong' (2x) — same person/place spelled two ways?
+- NAME? 'Patay' (1x) vs 'Patayin' (2x) — same person/place spelled two ways?
+- NAME? 'Pinakasalan' (1x) vs 'Pinakawalan' (1x) — same person/place spelled two ways?
+- NAME? 'Pinatatawad' (1x) vs 'Pinatawad' (1x) — same person/place spelled two ways?
+- NAME? 'Sabihin' (4x) vs 'Sasabihin' (1x) — same person/place spelled two ways?
+- NAME? 'Samaritano' (2x) vs 'Samaritanong' (1x) — same person/place spelled two ways?
+- NAME? 'Sidon' (4x) vs 'Simon' (17x) — same person/place spelled two ways?
+- NAME? 'Simeon' (4x) vs 'Simon' (17x) — same person/place spelled two ways?
+- NAME? 'Sinabi' (110x) vs 'Sinasabi' (20x) — same person/place spelled two ways?
+- NAME? 'Sinidlan' (1x) vs 'Sinimulan' (1x) — same person/place spelled two ways?
+- NAME? 'Sinikap' (2x) vs 'Sinisikap' (1x) — same person/place spelled two ways?
+- NAME? 'Sino' (15x) vs 'Sinong' (1x) — same person/place spelled two ways?
+- NAME? 'Siria' (1x) vs 'Sirio' (1x) — same person/place spelled two ways?
+- NAME? 'Siya' (99x) vs 'Siyang' (13x) — same person/place spelled two ways?
+- NAME? 'Sumabay' (1x) vs 'Sumakay' (2x) — same person/place spelled two ways?
+- NAME? 'Sumunod' (3x) vs 'Sumusunod' (2x) — same person/place spelled two ways?
+- NAME? 'Sumunod' (3x) vs 'Susunod' (2x) — same person/place spelled two ways?
+- NAME? 'Sumusunod' (2x) vs 'Susunod' (2x) — same person/place spelled two ways?
+- NAME? 'Tao' (25x) vs 'Tayo' (2x) — same person/place spelled two ways?
+- NAME? 'Tayo' (2x) vs 'Tumayo' (9x) — same person/place spelled two ways?
+- NAME? 'Tinatawag' (1x) vs 'Tinawag' (2x) — same person/place spelled two ways?
+- NAME? 'Tingnan' (7x) vs 'Tiningnan' (1x) — same person/place spelled two ways?
+- NAME? 'Tinugtugan' (1x) vs 'Tinulungan' (1x) — same person/place spelled two ways?
+- NAME? 'Tumigil' (1x) vs 'Tumingin' (2x) — same person/place spelled two ways?
+- NAME? 'Wala' (13x) vs 'Walang' (12x) — same person/place spelled two ways?
+- Luke 3: NAME — Christ is Cristo in the Bibles this language already reads; this chapter does not use it
+- Luke 3: NAME — Reu is Reu in the Bibles this language already reads; this chapter does not use it
+- Luke 4: NAME — Messiah is Mesias in the Bibles this language already reads; this chapter does not use it
+- Luke 22: NAME — Christ is Cristo in the Bibles this language already reads; this chapter does not use it
+- Luke 23: NAME — Messiah is Mesias in the Bibles this language already reads; this chapter does not use it
+- Luke 24: NAME — Christ is Cristo in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Kanya' (1x) vs 'Kanyang' (5x) — same person/place spelled two ways?
+- NAME? 'Kanya' (1x) vs 'Kaya' (5x) — same person/place spelled two ways?
+- NAME? 'Sinabi' (1x) vs 'Sinasabi' (1x) — same person/place spelled two ways?
+- NAME? 'Subukan' (1x) vs 'Subukin' (1x) — same person/place spelled two ways?
+- NAME? 'Sumpa' (1x) vs 'Sumpain' (1x) — same person/place spelled two ways?
+- NAME? 'Wala' (1x) vs 'Walang' (1x) — same person/place spelled two ways?
+- NAME? 'Aba' (1x) vs 'Abba' (1x) — same person/place spelled two ways?
+- NAME? 'Akin' (26x) vs 'Aking' (27x) — same person/place spelled two ways?
+- NAME? 'Aking' (27x) vs 'Akong' (2x) — same person/place spelled two ways?
+- NAME? 'Akong' (2x) vs 'Anong' (1x) — same person/place spelled two ways?
+- NAME? 'Balita' (8x) vs 'Talita' (1x) — same person/place spelled two ways?
+- NAME? 'Betania' (4x) vs 'Betsaida' (2x) — same person/place spelled two ways?
+- NAME? 'Binakuran' (1x) vs 'Tinalikuran' (1x) — same person/place spelled two ways?
+- NAME? 'Bumili' (1x) vs 'Pumili' (1x) — same person/place spelled two ways?
+- NAME? 'Cesar' (4x) vs 'Cesarea' (1x) — same person/place spelled two ways?
+- NAME? 'Dalhan' (1x) vs 'Dalhin' (1x) — same person/place spelled two ways?
+- NAME? 'Dinadala' (1x) vs 'Dinala' (6x) — same person/place spelled two ways?
+- NAME? 'Fariseo' (11x) vs 'Fariseong' (1x) — same person/place spelled two ways?
+- NAME? 'Gaano' (1x) vs 'Paano' (3x) — same person/place spelled two ways?
+- NAME? 'Hangga' (1x) vs 'Hanggang' (2x) — same person/place spelled two ways?
+- NAME? 'Hayaan' (2x) vs 'Hayagan' (1x) — same person/place spelled two ways?
+- NAME? 'Herodes' (8x) vs 'Herodias' (3x) — same person/place spelled two ways?
+- NAME? 'Herodiano' (2x) vs 'Herodias' (3x) — same person/place spelled two ways?
+- NAME? 'Hinahanap' (2x) vs 'Hinanap' (1x) — same person/place spelled two ways?
+- NAME? 'Humayo' (6x) vs 'Lumayo' (2x) — same person/place spelled two ways?
+- NAME? 'Humayo' (6x) vs 'Tumayo' (4x) — same person/place spelled two ways?
+- NAME? 'Humingi' (1x) vs 'Tumingin' (1x) — same person/place spelled two ways?
+- NAME? 'Igagalang' (1x) vs 'Igalang' (1x) — same person/place spelled two ways?
+- NAME? 'Igalang' (1x) vs 'Ilang' (2x) — same person/place spelled two ways?
+- NAME? 'Ilan' (1x) vs 'Ilang' (2x) — same person/place spelled two ways?
+- NAME? 'Ilang' (2x) vs 'Isang' (3x) — same person/place spelled two ways?
+- NAME? 'Ilayo' (1x) vs 'Inilayo' (1x) — same person/place spelled two ways?
+- NAME? 'Iniunat' (1x) vs 'Iunat' (1x) — same person/place spelled two ways?
+- NAME? 'Inyo' (1x) vs 'Inyong' (2x) — same person/place spelled two ways?
+- NAME? 'Inyo' (1x) vs 'Iyo' (8x) — same person/place spelled two ways?
+- NAME? 'Inyong' (2x) vs 'Iyong' (9x) — same person/place spelled two ways?
+- NAME? 'Jesu' (1x) vs 'Jesus' (195x) — same person/place spelled two ways?
+- NAME? 'Jose' (3x) vs 'Joses' (3x) — same person/place spelled two ways?
+- NAME? 'Judas' (5x) vs 'Judea' (4x) — same person/place spelled two ways?
+- NAME? 'Kabilang' (1x) vs 'Kailangan' (1x) — same person/place spelled two ways?
+- NAME? 'Kailangan' (1x) vs 'Kailangang' (1x) — same person/place spelled two ways?
+- NAME? 'Kailangan' (1x) vs 'Kalagan' (1x) — same person/place spelled two ways?
+- NAME? 'Kalagan' (1x) vs 'Talagang' (1x) — same person/place spelled two ways?
+- NAME? 'Kang' (1x) vs 'Kayong' (3x) — same person/place spelled two ways?
+- NAME? 'Kang' (1x) vs 'Kusang' (1x) — same person/place spelled two ways?
+- NAME? 'Kanya' (87x) vs 'Kanyang' (71x) — same person/place spelled two ways?
+- NAME? 'Kanya' (87x) vs 'Kaya' (30x) — same person/place spelled two ways?
+- NAME? 'Kay' (1x) vs 'Kaya' (30x) — same person/place spelled two ways?
+- NAME? 'Kay' (1x) vs 'Kayo' (5x) — same person/place spelled two ways?
+- NAME? 'Kayo' (5x) vs 'Kayong' (3x) — same person/place spelled two ways?
+- NAME? 'Kayong' (3x) vs 'Kong' (2x) — same person/place spelled two ways?
+- NAME? 'Kinagabihan' (1x) vs 'Pinagsabihan' (1x) — same person/place spelled two ways?
+- NAME? 'Kung' (17x) vs 'Kusang' (1x) — same person/place spelled two ways?
+- NAME? 'Lumabas' (5x) vs 'Lumalabas' (1x) — same person/place spelled two ways?
+- NAME? 'Lumago' (1x) vs 'Lumayo' (2x) — same person/place spelled two ways?
+- NAME? 'Lumayo' (2x) vs 'Tumayo' (4x) — same person/place spelled two ways?
+- NAME? 'Mabuti' (2x) vs 'Mabuting' (2x) — same person/place spelled two ways?
+- NAME? 'Magkakaroon' (1x) vs 'Magkaroon' (1x) — same person/place spelled two ways?
+- NAME? 'Manatili' (1x) vs 'Nanatili' (1x) — same person/place spelled two ways?
+- NAME? 'Marami' (6x) vs 'Maraming' (3x) — same person/place spelled two ways?
+- NAME? 'Mayroon' (2x) vs 'Mayroong' (1x) — same person/place spelled two ways?
+- NAME? 'Mesias' (3x) vs 'Mesiyas' (2x) — same person/place spelled two ways?
+- NAME? 'Muli' (5x) vs 'Muling' (9x) — same person/place spelled two ways?
+- NAME? 'Naaayon' (1x) vs 'Nakatayo' (1x) — same person/place spelled two ways?
+- NAME? 'Nag' (4x) vs 'Nang' (41x) — same person/place spelled two ways?
+- NAME? 'Nagdatingan' (1x) vs 'Pagdating' (3x) — same person/place spelled two ways?
+- NAME? 'Naghahanap' (1x) vs 'Paghahanda' (1x) — same person/place spelled two ways?
+- NAME? 'Naging' (1x) vs 'Nang' (41x) — same person/place spelled two ways?
+- NAME? 'Naglakas' (1x) vs 'Nagtaka' (3x) — same person/place spelled two ways?
+- NAME? 'Nagsimula' (2x) vs 'Nagsimulang' (2x) — same person/place spelled two ways?
+- NAME? 'Nakikita' (3x) vs 'Nakita' (3x) — same person/place spelled two ways?
+- NAME? 'Namamangha' (1x) vs 'Namangha' (2x) — same person/place spelled two ways?
+- NAME? 'Nang' (41x) vs 'Niyang' (19x) — same person/place spelled two ways?
+- NAME? 'Napakarami' (1x) vs 'Napakaraming' (2x) — same person/place spelled two ways?
+- NAME? 'Naparito' (1x) vs 'Narito' (4x) — same person/place spelled two ways?
+- NAME? 'Naroon' (1x) vs 'Noon' (2x) — same person/place spelled two ways?
+- NAME? 'Nasa' (1x) vs 'Nasaan' (1x) — same person/place spelled two ways?
+- NAME? 'Nazareno' (2x) vs 'Nazarenong' (1x) — same person/place spelled two ways?
+- NAME? 'Nazareno' (2x) vs 'Nazaret' (2x) — same person/place spelled two ways?
+- NAME? 'Niya' (161x) vs 'Niyang' (19x) — same person/place spelled two ways?
+- NAME? 'Niyang' (19x) vs 'Siyang' (31x) — same person/place spelled two ways?
+- NAME? 'Pagbaba' (2x) vs 'Pagkababa' (1x) — same person/place spelled two ways?
+- NAME? 'Pagbaba' (2x) vs 'Paglabas' (1x) — same person/place spelled two ways?
+- NAME? 'Paglapit' (1x) vs 'Pagsapit' (4x) — same person/place spelled two ways?
+- NAME? 'Panginoon' (11x) vs 'Panginoong' (1x) — same person/place spelled two ways?
+- NAME? 'Pilato' (11x) vs 'Pito' (2x) — same person/place spelled two ways?
+- NAME? 'Pumunta' (3x) vs 'Pupunta' (1x) — same person/place spelled two ways?
+- NAME? 'Rabi' (3x) vs 'Rabuni' (1x) — same person/place spelled two ways?
+- NAME? 'Saanman' (1x) vs 'Saanmang' (1x) — same person/place spelled two ways?
+- NAME? 'Sidon' (2x) vs 'Simon' (10x) — same person/place spelled two ways?
+- NAME? 'Sinabi' (62x) vs 'Sinasabi' (5x) — same person/place spelled two ways?
+- NAME? 'Sinasaniban' (1x) vs 'Sinasapian' (1x) — same person/place spelled two ways?
+- NAME? 'Sinundan' (1x) vs 'Sundan' (1x) — same person/place spelled two ways?
+- NAME? 'Siya' (144x) vs 'Siyang' (31x) — same person/place spelled two ways?
+- NAME? 'Tingnan' (7x) vs 'Tiningnan' (3x) — same person/place spelled two ways?
+- NAME? 'Tumigil' (1x) vs 'Tumingin' (1x) — same person/place spelled two ways?
+- NAME? 'Umaakyat' (1x) vs 'Umakyat' (2x) — same person/place spelled two ways?
+- NAME? 'Wala' (9x) vs 'Walang' (9x) — same person/place spelled two ways?
+- Mark 1: NAME — Baptist is Bautista in the Bibles this language already reads; this chapter does not use it
+- Mark 1: NAME — Messiah is Mesias in the Bibles this language already reads; this chapter does not use it
+- Mark 10: NAME — Rabbi is Rabi in the Bibles this language already reads; this chapter does not use it
+- Mark 14: NAME — Christ is Cristo in the Bibles this language already reads; this chapter does not use it
+- Mark 14: NAME — Galilean is Galileo in the Bibles this language already reads; this chapter does not use it
+- Mark 15: NAME — Messiah is Mesias in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Akin' (37x) vs 'Aking' (39x) — same person/place spelled two ways?
+- NAME? 'Aking' (39x) vs 'Akong' (6x) — same person/place spelled two ways?
+- NAME? 'Akong' (6x) vs 'Anong' (2x) — same person/place spelled two ways?
+- NAME? 'Akong' (6x) vs 'Ayokong' (1x) — same person/place spelled two ways?
+- NAME? 'Alin' (4x) vs 'Alisin' (1x) — same person/place spelled two ways?
+- NAME? 'Amang' (1x) vs 'Anumang' (1x) — same person/place spelled two ways?
+- NAME? 'Babalik' (1x) vs 'Pagbalik' (2x) — same person/place spelled two ways?
+- NAME? 'Balang' (1x) vs 'Balitang' (2x) — same person/place spelled two ways?
+- NAME? 'Balang' (1x) vs 'Walang' (8x) — same person/place spelled two ways?
+- NAME? 'Balita' (3x) vs 'Balitang' (2x) — same person/place spelled two ways?
+- NAME? 'Betania' (2x) vs 'Betsaida' (1x) — same person/place spelled two ways?
+- NAME? 'Bigyan' (5x) vs 'Binigyan' (1x) — same person/place spelled two ways?
+- NAME? 'Cesar' (4x) vs 'Cesarea' (1x) — same person/place spelled two ways?
+- NAME? 'Dadalhin' (1x) vs 'Dalhin' (2x) — same person/place spelled two ways?
+- NAME? 'Dapat' (1x) vs 'Sapat' (2x) — same person/place spelled two ways?
+- NAME? 'Dumayo' (1x) vs 'Humayo' (7x) — same person/place spelled two ways?
+- NAME? 'Dumayo' (1x) vs 'Lumayo' (4x) — same person/place spelled two ways?
+- NAME? 'Dumayo' (1x) vs 'Tumayo' (7x) — same person/place spelled two ways?
+- NAME? 'Gaano' (1x) vs 'Paano' (4x) — same person/place spelled two ways?
+- NAME? 'Ginagawa' (1x) vs 'Ginawa' (1x) — same person/place spelled two ways?
+- NAME? 'Habag' (2x) vs 'Habang' (20x) — same person/place spelled two ways?
+- NAME? 'Habag' (2x) vs 'Labag' (1x) — same person/place spelled two ways?
+- NAME? 'Halika' (2x) vs 'Halikayo' (3x) — same person/place spelled two ways?
+- NAME? 'Hari' (4x) vs 'Haring' (3x) — same person/place spelled two ways?
+- NAME? 'Herodes' (14x) vs 'Herodias' (2x) — same person/place spelled two ways?
+- NAME? 'Herodiano' (1x) vs 'Herodias' (2x) — same person/place spelled two ways?
+- NAME? 'Humayo' (7x) vs 'Lumayo' (4x) — same person/place spelled two ways?
+- NAME? 'Humayo' (7x) vs 'Tumayo' (7x) — same person/place spelled two ways?
+- NAME? 'Ibibigay' (2x) vs 'Ibigay' (1x) — same person/place spelled two ways?
+- NAME? 'Ibibigay' (2x) vs 'Ibinigay' (3x) — same person/place spelled two ways?
+- NAME? 'Ibigay' (1x) vs 'Ibinigay' (3x) — same person/place spelled two ways?
+- NAME? 'Igagalang' (1x) vs 'Igalang' (1x) — same person/place spelled two ways?
+- NAME? 'Igagalang' (1x) vs 'Iginagalang' (1x) — same person/place spelled two ways?
+- NAME? 'Igalang' (1x) vs 'Ilang' (2x) — same person/place spelled two ways?
+- NAME? 'Iisa' (1x) vs 'Isa' (2x) — same person/place spelled two ways?
+- NAME? 'Ilan' (1x) vs 'Ilang' (2x) — same person/place spelled two ways?
+- NAME? 'Ilang' (2x) vs 'Isang' (4x) — same person/place spelled two ways?
+- NAME? 'Inilapag' (1x) vs 'Inilatag' (1x) — same person/place spelled two ways?
+- NAME? 'Iniunat' (2x) vs 'Iunat' (1x) — same person/place spelled two ways?
+- NAME? 'Inyo' (5x) vs 'Inyong' (6x) — same person/place spelled two ways?
+- NAME? 'Inyo' (5x) vs 'Iyo' (3x) — same person/place spelled two ways?
+- NAME? 'Inyong' (6x) vs 'Iyong' (16x) — same person/place spelled two ways?
+- NAME? 'Ipinatawag' (1x) vs 'Tinatawag' (1x) — same person/place spelled two ways?
+- NAME? 'Jesse' (2x) vs 'Jesus' (201x) — same person/place spelled two ways?
+- NAME? 'Juda' (4x) vs 'Judas' (6x) — same person/place spelled two ways?
+- NAME? 'Juda' (4x) vs 'Judea' (8x) — same person/place spelled two ways?
+- NAME? 'Judas' (6x) vs 'Judea' (8x) — same person/place spelled two ways?
+- NAME? 'Kabilang' (1x) vs 'Kailan' (2x) — same person/place spelled two ways?
+- NAME? 'Kabilang' (1x) vs 'Kailangan' (1x) — same person/place spelled two ways?
+- NAME? 'Kahabag' (8x) vs 'Nahabag' (1x) — same person/place spelled two ways?
+- NAME? 'Kailangan' (1x) vs 'Kailanman' (2x) — same person/place spelled two ways?
+- NAME? 'Kailangan' (1x) vs 'Kalagan' (1x) — same person/place spelled two ways?
+- NAME? 'Kalagan' (1x) vs 'Talagang' (1x) — same person/place spelled two ways?
+- NAME? 'Kamamatay' (1x) vs 'Mamamatay' (1x) — same person/place spelled two ways?
+- NAME? 'Kang' (1x) vs 'Kayong' (3x) — same person/place spelled two ways?
+- NAME? 'Kanino' (2x) vs 'Kaninong' (1x) — same person/place spelled two ways?
+- NAME? 'Kanya' (80x) vs 'Kanyang' (71x) — same person/place spelled two ways?
+- NAME? 'Kanya' (80x) vs 'Kaya' (76x) — same person/place spelled two ways?
+- NAME? 'Kasama' (4x) vs 'Masama' (1x) — same person/place spelled two ways?
+- NAME? 'Kautusan' (26x) vs 'Uutusan' (1x) — same person/place spelled two ways?
+- NAME? 'Kay' (3x) vs 'Kaya' (76x) — same person/place spelled two ways?
+- NAME? 'Kay' (3x) vs 'Kayo' (17x) — same person/place spelled two ways?
+- NAME? 'Kayo' (17x) vs 'Kayong' (3x) — same person/place spelled two ways?
+- NAME? 'Kayong' (3x) vs 'Kong' (8x) — same person/place spelled two ways?
+- NAME? 'Kundi' (1x) vs 'Kunin' (4x) — same person/place spelled two ways?
+- NAME? 'Labindalawa' (2x) vs 'Labindalawang' (1x) — same person/place spelled two ways?
+- NAME? 'Lumabas' (9x) vs 'Lumayas' (1x) — same person/place spelled two ways?
+- NAME? 'Lumalapastangan' (1x) vs 'Lumapastangan' (1x) — same person/place spelled two ways?
+- NAME? 'Lumayo' (4x) vs 'Tumayo' (7x) — same person/place spelled two ways?
+- NAME? 'Maawa' (2x) vs 'Naawa' (2x) — same person/place spelled two ways?
+- NAME? 'Mabuti' (4x) vs 'Mabuting' (1x) — same person/place spelled two ways?
+- NAME? 'Magadan' (1x) vs 'Magandang' (6x) — same person/place spelled two ways?
+- NAME? 'Magtatanong' (1x) vs 'Nagtanong' (1x) — same person/place spelled two ways?
+- NAME? 'Makaririnig' (1x) vs 'Makikinig' (1x) — same person/place spelled two ways?
+- NAME? 'Makaririnig' (1x) vs 'Naririnig' (1x) — same person/place spelled two ways?
+- NAME? 'Makikinig' (1x) vs 'Makinig' (4x) — same person/place spelled two ways?
+- NAME? 'Mangyari' (4x) vs 'Nangyari' (4x) — same person/place spelled two ways?
+- NAME? 'Marami' (3x) vs 'Maraming' (1x) — same person/place spelled two ways?
+- NAME? 'Masama' (1x) vs 'Masamang' (1x) — same person/place spelled two ways?
+- NAME? 'Mata' (1x) vs 'Matan' (2x) — same person/place spelled two ways?
+- NAME? 'Mesias' (4x) vs 'Mesiyas' (10x) — same person/place spelled two ways?
+- NAME? 'Muli' (6x) vs 'Muling' (2x) — same person/place spelled two ways?
+- NAME? 'Naalala' (1x) vs 'Naglala' (1x) — same person/place spelled two ways?
+- NAME? 'Naalala' (1x) vs 'Nakilala' (1x) — same person/place spelled two ways?
+- NAME? 'Nag' (5x) vs 'Nang' (81x) — same person/place spelled two ways?
+- NAME? 'Naging' (2x) vs 'Nang' (81x) — same person/place spelled two ways?
+- NAME? 'Nagkasala' (1x) vs 'Nagsasalita' (2x) — same person/place spelled two ways?
+- NAME? 'Nagkasala' (1x) vs 'Nakasalalay' (1x) — same person/place spelled two ways?
+- NAME? 'Naglahad' (2x) vs 'Naglala' (1x) — same person/place spelled two ways?
+- NAME? 'Naglala' (1x) vs 'Nakilala' (1x) — same person/place spelled two ways?
+- NAME? 'Nahabag' (1x) vs 'Nahahabag' (1x) — same person/place spelled two ways?
+- NAME? 'Nakakita' (1x) vs 'Nakatay' (1x) — same person/place spelled two ways?
+- NAME? 'Nakakita' (1x) vs 'Nakikita' (1x) — same person/place spelled two ways?
+- NAME? 'Nakakita' (1x) vs 'Nakita' (1x) — same person/place spelled two ways?
+- NAME? 'Nakikita' (1x) vs 'Nakita' (1x) — same person/place spelled two ways?
+- NAME? 'Nang' (81x) vs 'Niyang' (9x) — same person/place spelled two ways?
+- NAME? 'Naparito' (1x) vs 'Narito' (10x) — same person/place spelled two ways?
+- NAME? 'Narinig' (7x) vs 'Naririnig' (1x) — same person/place spelled two ways?
+- NAME? 'Naroon' (6x) vs 'Noon' (3x) — same person/place spelled two ways?
+- NAME? 'Nasa' (1x) vs 'Nasaan' (1x) — same person/place spelled two ways?
+- NAME? 'Nazareno' (2x) vs 'Nazaret' (3x) — same person/place spelled two ways?
+- NAME? 'Ngayon' (1x) vs 'Ngayong' (1x) — same person/place spelled two ways?
+- NAME? 'Nilibot' (2x) vs 'Nililibot' (1x) — same person/place spelled two ways?
+- NAME? 'Niya' (120x) vs 'Niyang' (9x) — same person/place spelled two ways?
+- NAME? 'Niyang' (9x) vs 'Siyang' (14x) — same person/place spelled two ways?
+- NAME? 'Pagalingin' (1x) vs 'Pinagaling' (2x) — same person/place spelled two ways?
+- NAME? 'Pagpuputul' (1x) vs 'Pinagputul' (1x) — same person/place spelled two ways?
+- NAME? 'Pilato' (9x) vs 'Pito' (1x) — same person/place spelled two ways?
+- NAME? 'Pumunta' (7x) vs 'Pupunta' (1x) — same person/place spelled two ways?
+- NAME? 'Sabi' (2x) vs 'Sinabi' (76x) — same person/place spelled two ways?
+- NAME? 'Sidon' (3x) vs 'Simon' (9x) — same person/place spelled two ways?
+- NAME? 'Sidon' (3x) vs 'Sion' (1x) — same person/place spelled two ways?
+- NAME? 'Simon' (9x) vs 'Sion' (1x) — same person/place spelled two ways?
+- NAME? 'Sinabi' (76x) vs 'Sinasabi' (17x) — same person/place spelled two ways?
+- NAME? 'Sinundan' (1x) vs 'Sinunod' (1x) — same person/place spelled two ways?
+- NAME? 'Siya' (134x) vs 'Siyang' (14x) — same person/place spelled two ways?
+- NAME? 'Tama' (1x) vs 'Tamar' (1x) — same person/place spelled two ways?
+- NAME? 'Tatawagin' (1x) vs 'Tawagin' (1x) — same person/place spelled two ways?
+- NAME? 'Tinatawag' (1x) vs 'Tinawag' (6x) — same person/place spelled two ways?
+- NAME? 'Tiyak' (1x) vs 'Tiyakin' (3x) — same person/place spelled two ways?
+- NAME? 'Totoo' (24x) vs 'Totoong' (1x) — same person/place spelled two ways?
+- NAME? 'Urias' (1x) vs 'Uzias' (2x) — same person/place spelled two ways?
+- NAME? 'Wala' (8x) vs 'Walang' (8x) — same person/place spelled two ways?
+- Matthew 1: NAME — Babylonian is Babilonio in the Bibles this language already reads; this chapter does not use it
+- Matthew 1: NAME — Messiah is Mesias in the Bibles this language already reads; this chapter does not use it
+- Matthew 2: NAME — Messiah is Mesias in the Bibles this language already reads; this chapter does not use it
+- Matthew 8: NAME — Gerasenes is Geraseno in the Bibles this language already reads; this chapter does not use it
+- Matthew 24: NAME — Messiah is Mesias in the Bibles this language already reads; this chapter does not use it
+- Matthew 26: NAME — Christ is Cristo in the Bibles this language already reads; this chapter does not use it
+- Matthew 26: NAME — Galilean is Galileo in the Bibles this language already reads; this chapter does not use it
+- Matthew 27: NAME — Christ is Cristo in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Akin' (1x) vs 'Aking' (5x) — same person/place spelled two ways?
+- NAME? 'Aking' (5x) vs 'Akong' (1x) — same person/place spelled two ways?
+- NAME? 'Hahatol' (1x) vs 'Humahatol' (1x) — same person/place spelled two ways?
+- NAME? 'Ilalaan' (1x) vs 'Ilalabas' (1x) — same person/place spelled two ways?
+- NAME? 'Ilalabas' (1x) vs 'Lalabas' (1x) — same person/place spelled two ways?
+- NAME? 'Kanya' (2x) vs 'Kanyang' (11x) — same person/place spelled two ways?
+- NAME? 'Kanya' (2x) vs 'Kaya' (9x) — same person/place spelled two ways?
+- NAME? 'Kayong' (1x) vs 'Kong' (5x) — same person/place spelled two ways?
+- NAME? 'Panginoon' (2x) vs 'Panginoong' (1x) — same person/place spelled two ways?
+- NAME? 'Silang' (1x) vs 'Siyang' (1x) — same person/place spelled two ways?
+- NAME? 'Siya' (4x) vs 'Siyang' (1x) — same person/place spelled two ways?
+- NAME? 'Wala' (1x) vs 'Walang' (1x) — same person/place spelled two ways?
+- Micah 1: NAME — Aijalon is Ajalon in the Bibles this language already reads; this chapter does not use it
+- Micah 1: NAME — Beth-horon is Bet-horon in the Bibles this language already reads; this chapter does not use it
+- Micah 1: NAME — Laish is Lais in the Bibles this language already reads; this chapter does not use it
+- Micah 1: NAME — Shepharam is Sefaram in the Bibles this language already reads; this chapter does not use it
+- Micah 7: NAME — Alas is Alas in the Bibles this language already reads; this chapter does not use it
+- Micah 7: NAME — Carmel is Carmelo in the Bibles this language already reads; this chapter does not use it
+- Micah 7: NAME — Milo is Milo in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Kanya' (1x) vs 'Kanyang' (9x) — same person/place spelled two ways?
+- NAME? 'Nasa' (1x) vs 'Nasaan' (1x) — same person/place spelled two ways?
+- NAME? 'Niya' (8x) vs 'Niyang' (1x) — same person/place spelled two ways?
+- NAME? 'Wala' (1x) vs 'Walang' (2x) — same person/place spelled two ways?
+- NAME? 'Abias' (3x) vs 'Ahias' (1x) — same person/place spelled two ways?
+- NAME? 'Abraham' (1x) vs 'Abram' (1x) — same person/place spelled two ways?
+- NAME? 'Adaias' (2x) vs 'Anaias' (2x) — same person/place spelled two ways?
+- NAME? 'Adaias' (2x) vs 'Ataias' (1x) — same person/place spelled two ways?
+- NAME? 'Adonias' (1x) vs 'Adonicam' (1x) — same person/place spelled two ways?
+- NAME? 'Akin' (1x) vs 'Aking' (2x) — same person/place spelled two ways?
+- NAME? 'Amarias' (4x) vs 'Azarias' (6x) — same person/place spelled two ways?
+- NAME? 'Amasai' (1x) vs 'Amasi' (1x) — same person/place spelled two ways?
+- NAME? 'Anaias' (2x) vs 'Ananias' (2x) — same person/place spelled two ways?
+- NAME? 'Anaias' (2x) vs 'Ataias' (1x) — same person/place spelled two ways?
+- NAME? 'Ananias' (2x) vs 'Azanias' (1x) — same person/place spelled two ways?
+- NAME? 'Ananias' (2x) vs 'Hananias' (6x) — same person/place spelled two ways?
+- NAME? 'Ara' (2x) vs 'Araw' (2x) — same person/place spelled two ways?
+- NAME? 'Asdod' (2x) vs 'Asdodeo' (1x) — same person/place spelled two ways?
+- NAME? 'Azanias' (1x) vs 'Azarias' (6x) — same person/place spelled two ways?
+- NAME? 'Azareel' (1x) vs 'Azarel' (1x) — same person/place spelled two ways?
+- NAME? 'Baana' (3x) vs 'Basan' (1x) — same person/place spelled two ways?
+- NAME? 'Bebai' (2x) vs 'Besai' (3x) — same person/place spelled two ways?
+- NAME? 'Bebai' (2x) vs 'Nebai' (1x) — same person/place spelled two ways?
+- NAME? 'Beer' (2x) vs 'Beerot' (1x) — same person/place spelled two ways?
+- NAME? 'Bet' (3x) vs 'Beth' (2x) — same person/place spelled two ways?
+- NAME? 'Betel' (1x) vs 'Bethel' (1x) — same person/place spelled two ways?
+- NAME? 'Beth' (2x) vs 'Bethel' (1x) — same person/place spelled two ways?
+- NAME? 'Bigvai' (3x) vs 'Bilgai' (1x) — same person/place spelled two ways?
+- NAME? 'Bilga' (2x) vs 'Bilgai' (1x) — same person/place spelled two ways?
+- NAME? 'Calai' (1x) vs 'Salai' (2x) — same person/place spelled two ways?
+- NAME? 'Delaias' (2x) vs 'Melatias' (1x) — same person/place spelled two ways?
+- NAME? 'Delaias' (2x) vs 'Pelaias' (2x) — same person/place spelled two ways?
+- NAME? 'Delaias' (2x) vs 'Pelalias' (1x) — same person/place spelled two ways?
+- NAME? 'Delaias' (2x) vs 'Pelatias' (1x) — same person/place spelled two ways?
+- NAME? 'Gabai' (1x) vs 'Zabai' (1x) — same person/place spelled two ways?
+- NAME? 'Galal' (1x) vs 'Palal' (1x) — same person/place spelled two ways?
+- NAME? 'Gesam' (1x) vs 'Gesem' (3x) — same person/place spelled two ways?
+- NAME? 'Gilalai' (1x) vs 'Milalai' (1x) — same person/place spelled two ways?
+- NAME? 'Habaias' (1x) vs 'Hacalias' (2x) — same person/place spelled two ways?
+- NAME? 'Habaias' (1x) vs 'Hananias' (6x) — same person/place spelled two ways?
+- NAME? 'Habaias' (1x) vs 'Harhaias' (1x) — same person/place spelled two ways?
+- NAME? 'Habaias' (1x) vs 'Hasabias' (6x) — same person/place spelled two ways?
+- NAME? 'Habaias' (1x) vs 'Hazaias' (1x) — same person/place spelled two ways?
+- NAME? 'Hacalias' (2x) vs 'Hazaias' (1x) — same person/place spelled two ways?
+- NAME? 'Hacufa' (1x) vs 'Hasufa' (1x) — same person/place spelled two ways?
+- NAME? 'Hai' (1x) vs 'Hari' (1x) — same person/place spelled two ways?
+- NAME? 'Halika' (1x) vs 'Halikayo' (1x) — same person/place spelled two ways?
+- NAME? 'Hanan' (6x) vs 'Hananel' (1x) — same person/place spelled two ways?
+- NAME? 'Hanan' (6x) vs 'Hanani' (3x) — same person/place spelled two ways?
+- NAME? 'Hanan' (6x) vs 'Hanun' (2x) — same person/place spelled two ways?
+- NAME? 'Hananeel' (1x) vs 'Hananel' (1x) — same person/place spelled two ways?
+- NAME? 'Hanani' (3x) vs 'Hananias' (6x) — same person/place spelled two ways?
+- NAME? 'Hananias' (6x) vs 'Hasabnias' (2x) — same person/place spelled two ways?
+- NAME? 'Hananias' (6x) vs 'Hazaias' (1x) — same person/place spelled two ways?
+- NAME? 'Harem' (2x) vs 'Harim' (4x) — same person/place spelled two ways?
+- NAME? 'Harhaias' (1x) vs 'Hazaias' (1x) — same person/place spelled two ways?
+- NAME? 'Hari' (1x) vs 'Harif' (2x) — same person/place spelled two ways?
+- NAME? 'Hari' (1x) vs 'Harim' (4x) — same person/place spelled two ways?
+- NAME? 'Hari' (1x) vs 'Haring' (2x) — same person/place spelled two ways?
+- NAME? 'Harif' (2x) vs 'Harim' (4x) — same person/place spelled two ways?
+- NAME? 'Hasabias' (6x) vs 'Hasabna' (1x) — same person/place spelled two ways?
+- NAME? 'Hasabias' (6x) vs 'Hasabnias' (2x) — same person/place spelled two ways?
+- NAME? 'Hasabias' (6x) vs 'Hazaias' (1x) — same person/place spelled two ways?
+- NAME? 'Hasabias' (6x) vs 'Hosaias' (1x) — same person/place spelled two ways?
+- NAME? 'Hasabna' (1x) vs 'Hasabnias' (2x) — same person/place spelled two ways?
+- NAME? 'Hasenaa' (1x) vs 'Hasenua' (1x) — same person/place spelled two ways?
+- NAME? 'Hasub' (4x) vs 'Hasum' (3x) — same person/place spelled two ways?
+- NAME? 'Hatil' (1x) vs 'Hatit' (1x) — same person/place spelled two ways?
+- NAME? 'Hazar' (1x) vs 'Hazor' (1x) — same person/place spelled two ways?
+- NAME? 'Hilcias' (2x) vs 'Hilkias' (2x) — same person/place spelled two ways?
+- NAME? 'Hodavias' (1x) vs 'Hodias' (5x) — same person/place spelled two ways?
+- NAME? 'Hodavias' (1x) vs 'Hosaias' (1x) — same person/place spelled two ways?
+- NAME? 'Humayo' (1x) vs 'Tumayo' (5x) — same person/place spelled two ways?
+- NAME? 'Ibabalik' (1x) vs 'Ibalik' (2x) — same person/place spelled two ways?
+- NAME? 'Ipinahahayag' (1x) vs 'Ipinahayag' (1x) — same person/place spelled two ways?
+- NAME? 'Isa' (1x) vs 'Isda' (2x) — same person/place spelled two ways?
+- NAME? 'Isandaan' (1x) vs 'Sandaan' (1x) — same person/place spelled two ways?
+- NAME? 'Itinapon' (1x) vs 'Itinayo' (3x) — same person/place spelled two ways?
+- NAME? 'Jadon' (1x) vs 'Padon' (1x) — same person/place spelled two ways?
+- NAME? 'Jedaias' (6x) vs 'Jedidias' (1x) — same person/place spelled two ways?
+- NAME? 'Jedaias' (6x) vs 'Pedaias' (4x) — same person/place spelled two ways?
+- NAME? 'Jose' (1x) vs 'Josue' (1x) — same person/place spelled two ways?
+- NAME? 'Judio' (8x) vs 'Judiong' (3x) — same person/place spelled two ways?
+- NAME? 'Kailangan' (1x) vs 'Silangan' (1x) — same person/place spelled two ways?
+- NAME? 'Kanya' (1x) vs 'Kanyang' (4x) — same person/place spelled two ways?
+- NAME? 'Kanya' (1x) vs 'Kaya' (26x) — same person/place spelled two ways?
+- NAME? 'Labis' (3x) vs 'Libis' (3x) — same person/place spelled two ways?
+- NAME? 'Levi' (1x) vs 'Levita' (43x) — same person/place spelled two ways?
+- NAME? 'Levita' (43x) vs 'Levitang' (2x) — same person/place spelled two ways?
+- NAME? 'Maadias' (1x) vs 'Maaseias' (8x) — same person/place spelled two ways?
+- NAME? 'Maadias' (1x) vs 'Maazias' (1x) — same person/place spelled two ways?
+- NAME? 'Maadias' (1x) vs 'Matanias' (6x) — same person/place spelled two ways?
+- NAME? 'Maadias' (1x) vs 'Moadias' (1x) — same person/place spelled two ways?
+- NAME? 'Maai' (1x) vs 'Malaki' (1x) — same person/place spelled two ways?
+- NAME? 'Maai' (1x) vs 'Marami' (1x) — same person/place spelled two ways?
+- NAME? 'Maaseias' (8x) vs 'Maazias' (1x) — same person/place spelled two ways?
+- NAME? 'Maazias' (1x) vs 'Matanias' (6x) — same person/place spelled two ways?
+- NAME? 'Maglagay' (1x) vs 'Naglagay' (2x) — same person/place spelled two ways?
+- NAME? 'Malaki' (1x) vs 'Malaking' (1x) — same person/place spelled two ways?
+- NAME? 'Manghihina' (1x) vs 'Nanghihina' (1x) — same person/place spelled two ways?
+- NAME? 'Marami' (1x) vs 'Maraming' (1x) — same person/place spelled two ways?
+- NAME? 'Melatias' (1x) vs 'Meraias' (1x) — same person/place spelled two ways?
+- NAME? 'Melatias' (1x) vs 'Pelaias' (2x) — same person/place spelled two ways?
+- NAME? 'Melatias' (1x) vs 'Pelatias' (1x) — same person/place spelled two ways?
+- NAME? 'Meraias' (1x) vs 'Seraias' (4x) — same person/place spelled two ways?
+- NAME? 'Mesezabeel' (2x) vs 'Mesezabel' (1x) — same person/place spelled two ways?
+- NAME? 'Mica' (3x) vs 'Micmas' (2x) — same person/place spelled two ways?
+- NAME? 'Mijamin' (2x) vs 'Miniamin' (2x) — same person/place spelled two ways?
+- NAME? 'Moadias' (1x) vs 'Noadias' (1x) — same person/place spelled two ways?
+- NAME? 'Nababalitaan' (1x) vs 'Nabalitaan' (1x) — same person/place spelled two ways?
+- NAME? 'Nagkatipon' (1x) vs 'Nagtipon' (1x) — same person/place spelled two ways?
+- NAME? 'Naglaan' (1x) vs 'Naglagay' (2x) — same person/place spelled two ways?
+- NAME? 'Naglaan' (1x) vs 'Nalaman' (1x) — same person/place spelled two ways?
+- NAME? 'Nahamani' (1x) vs 'Nalaman' (1x) — same person/place spelled two ways?
+- NAME? 'Nakikita' (1x) vs 'Nakita' (1x) — same person/place spelled two ways?
+- NAME? 'Natahimik' (1x) vs 'Pinatahimik' (1x) — same person/place spelled two ways?
+- NAME? 'Noon' (2x) vs 'Noong' (4x) — same person/place spelled two ways?
+- NAME? 'Pasac' (1x) vs 'Pasea' (1x) — same person/place spelled two ways?
+- NAME? 'Pedaias' (4x) vs 'Pelaias' (2x) — same person/place spelled two ways?
+- NAME? 'Pedaias' (4x) vs 'Pelalias' (1x) — same person/place spelled two ways?
+- NAME? 'Pedaias' (4x) vs 'Pelatias' (1x) — same person/place spelled two ways?
+- NAME? 'Pedaias' (4x) vs 'Petahias' (1x) — same person/place spelled two ways?
+- NAME? 'Pedaias' (4x) vs 'Petaias' (1x) — same person/place spelled two ways?
+- NAME? 'Pelaias' (2x) vs 'Pelalias' (1x) — same person/place spelled two ways?
+- NAME? 'Pelaias' (2x) vs 'Pelatias' (1x) — same person/place spelled two ways?
+- NAME? 'Pelaias' (2x) vs 'Petahias' (1x) — same person/place spelled two ways?
+- NAME? 'Pelaias' (2x) vs 'Petaias' (1x) — same person/place spelled two ways?
+- NAME? 'Pelalias' (1x) vs 'Pelatias' (1x) — same person/place spelled two ways?
+- NAME? 'Pelalias' (1x) vs 'Petaias' (1x) — same person/place spelled two ways?
+- NAME? 'Pelatias' (1x) vs 'Petaias' (1x) — same person/place spelled two ways?
+- NAME? 'Petahias' (1x) vs 'Petaias' (1x) — same person/place spelled two ways?
+- NAME? 'Reaia' (1x) vs 'Refaias' (1x) — same person/place spelled two ways?
+- NAME? 'Refaias' (1x) vs 'Sefatias' (3x) — same person/place spelled two ways?
+- NAME? 'Sabetai' (1x) vs 'Sabtai' (1x) — same person/place spelled two ways?
+- NAME? 'Salai' (2x) vs 'Salmai' (1x) — same person/place spelled two ways?
+- NAME? 'Sallum' (2x) vs 'Salu' (2x) — same person/place spelled two ways?
+- NAME? 'Sallum' (2x) vs 'Salum' (1x) — same person/place spelled two ways?
+- NAME? 'Salu' (2x) vs 'Salum' (1x) — same person/place spelled two ways?
+- NAME? 'Sammua' (1x) vs 'Samua' (1x) — same person/place spelled two ways?
+- NAME? 'Sebanias' (6x) vs 'Secanias' (3x) — same person/place spelled two ways?
+- NAME? 'Sebanias' (6x) vs 'Semaias' (10x) — same person/place spelled two ways?
+- NAME? 'Sebanias' (6x) vs 'Seraias' (4x) — same person/place spelled two ways?
+- NAME? 'Secanias' (3x) vs 'Semaias' (10x) — same person/place spelled two ways?
+- NAME? 'Secanias' (3x) vs 'Seraias' (4x) — same person/place spelled two ways?
+- NAME? 'Sefatias' (3x) vs 'Semaias' (10x) — same person/place spelled two ways?
+- NAME? 'Sefatias' (3x) vs 'Seraias' (4x) — same person/place spelled two ways?
+- NAME? 'Selemias' (2x) vs 'Semaias' (10x) — same person/place spelled two ways?
+- NAME? 'Semaias' (10x) vs 'Seraias' (4x) — same person/place spelled two ways?
+- NAME? 'Seraias' (4x) vs 'Serebias' (6x) — same person/place spelled two ways?
+- NAME? 'Sia' (1x) vs 'Sila' (6x) — same person/place spelled two ways?
+- NAME? 'Sia' (1x) vs 'Sina' (3x) — same person/place spelled two ways?
+- NAME? 'Siclag' (1x) vs 'Sila' (6x) — same person/place spelled two ways?
+- NAME? 'Sina' (3x) vs 'Sinabi' (23x) — same person/place spelled two ways?
+- NAME? 'Sina' (3x) vs 'Sinai' (1x) — same person/place spelled two ways?
+- NAME? 'Sinabi' (23x) vs 'Sinai' (1x) — same person/place spelled two ways?
+- NAME? 'Sobai' (1x) vs 'Sotai' (1x) — same person/place spelled two ways?
+- NAME? 'Urias' (3x) vs 'Uzias' (1x) — same person/place spelled two ways?
+- NAME? 'Uza' (1x) vs 'Uzai' (1x) — same person/place spelled two ways?
+- NAME? 'Uzai' (1x) vs 'Uzi' (3x) — same person/place spelled two ways?
+- NAME? 'Wala' (2x) vs 'Walang' (2x) — same person/place spelled two ways?
+- NAME? 'Zabai' (1x) vs 'Zabdi' (1x) — same person/place spelled two ways?
+- NAME? 'Zabai' (1x) vs 'Zacai' (1x) — same person/place spelled two ways?
+- NAME? 'Zabdi' (1x) vs 'Zabdiel' (1x) — same person/place spelled two ways?
+- Nehemiah 3: NAME — Bashaiah is Basaias in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 3: NAME — Binuiah is Binuias in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 3: NAME — Harapim is Harapim in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 3: NAME — Harhania is Harhanias in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 3: NAME — Hassenuah is Hasenua in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 3: NAME — Kallash is Calas in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 3: NAME — Mattan is Matan in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 3: NAME — Mattaniah is Matanias in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 3: NAME — Moab is Moab in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 7: NAME — Ammon is Ammon in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 7: NAME — Athar is Atar in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 7: NAME — Bezeth is Bezeth in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 7: NAME — Daron is Daron in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 7: NAME — Moab is Moab in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 7: NAME — Nethinim is Nethineo in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 7: NAME — Nob is Nob in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 7: NAME — Tirshatha is Tirsata in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 8: NAME — Tirshatha is Tirsata in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 9: NAME — Ezra is Esdras in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 9: NAME — Joshua is Josue in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 10: NAME — Kaliyth is Calit in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 10: NAME — Levitical is Levitico in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 10: NAME — Maiman is Maiman in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 10: NAME — Moab is Moab in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 10: NAME — Tirshatha is Tirsata in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 10: NAME — Torah is Torah in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 11: NAME — Arba is Arba in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 11: NAME — Biktza is Bizta in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 11: NAME — Esdrayel is Esdraelon in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 11: NAME — Hasloni is Hasloni in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 11: NAME — Hozeh is Hozeh in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 11: NAME — Kallakhzeh is Calaj in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 11: NAME — Mikah is Mikas in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 11: NAME — Mikay is Micaias in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 11: NAME — Palest is Palestina in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 11: NAME — Shammay is Sammai in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 11: NAME — Sheva is Seva in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 11: NAME — Tsvo is Sobo in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 11: NAME — Yeshua is Josue in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 12: NAME — Ashpot is Aspot in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 12: NAME — Buni is Buni in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 12: NAME — Gilgal is Gilgal in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 12: NAME — Molad is Molada in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 12: NAME — Oni is Oni in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 13: NAME — Ashdodite is Asdodeo in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 13: NAME — Levitical is Levitico in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 13: NAME — Tyrians is Tirio in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Aaron' (102x) vs 'Arnon' (7x) — same person/place spelled two ways?
+- NAME? 'Abarim' (3x) vs 'Atarim' (1x) — same person/place spelled two ways?
+- NAME? 'Abel' (1x) vs 'Asbel' (1x) — same person/place spelled two ways?
+- NAME? 'Abidan' (3x) vs 'Abiedan' (2x) — same person/place spelled two ways?
+- NAME? 'Abiram' (8x) vs 'Ahiram' (1x) — same person/place spelled two ways?
+- NAME? 'Abiram' (8x) vs 'Aram' (1x) — same person/place spelled two ways?
+- NAME? 'Ahira' (3x) vs 'Ahirai' (2x) — same person/place spelled two ways?
+- NAME? 'Ahira' (3x) vs 'Ahiram' (1x) — same person/place spelled two ways?
+- NAME? 'Ahirai' (2x) vs 'Ahiram' (1x) — same person/place spelled two ways?
+- NAME? 'Ahiram' (1x) vs 'Aram' (1x) — same person/place spelled two ways?
+- NAME? 'Ahiramita' (1x) vs 'Amramita' (1x) — same person/place spelled two ways?
+- NAME? 'Ahiud' (1x) vs 'Amiud' (2x) — same person/place spelled two ways?
+- NAME? 'Ain' (1x) vs 'Akin' (28x) — same person/place spelled two ways?
+- NAME? 'Akin' (28x) vs 'Aking' (18x) — same person/place spelled two ways?
+- NAME? 'Aking' (18x) vs 'Akong' (1x) — same person/place spelled two ways?
+- NAME? 'Aklat' (1x) vs 'Alat' (2x) — same person/place spelled two ways?
+- NAME? 'Almon' (2x) vs 'Asmon' (2x) — same person/place spelled two ways?
+- NAME? 'Amisaddai' (2x) vs 'Ammisaddai' (3x) — same person/place spelled two ways?
+- NAME? 'Amiud' (2x) vs 'Ammiud' (5x) — same person/place spelled two ways?
+- NAME? 'Amorreo' (12x) vs 'Amorreong' (1x) — same person/place spelled two ways?
+- NAME? 'Amram' (4x) vs 'Aram' (1x) — same person/place spelled two ways?
+- NAME? 'Anuman' (1x) vs 'Anumang' (1x) — same person/place spelled two ways?
+- NAME? 'Arad' (2x) vs 'Ard' (2x) — same person/place spelled two ways?
+- NAME? 'Ard' (2x) vs 'Arod' (1x) — same person/place spelled two ways?
+- NAME? 'Ardita' (1x) vs 'Arodita' (1x) — same person/place spelled two ways?
+- NAME? 'Areli' (1x) vs 'Arelita' (1x) — same person/place spelled two ways?
+- NAME? 'Arelita' (1x) vs 'Asbelita' (1x) — same person/place spelled two ways?
+- NAME? 'Arelita' (1x) vs 'Asrielita' (1x) — same person/place spelled two ways?
+- NAME? 'Asbelita' (1x) vs 'Asrielita' (1x) — same person/place spelled two ways?
+- NAME? 'Ataroth' (2x) vs 'Atroth' (1x) — same person/place spelled two ways?
+- NAME? 'Baal' (4x) vs 'Banal' (2x) — same person/place spelled two ways?
+- NAME? 'Beer' (1x) vs 'Bequer' (1x) — same person/place spelled two ways?
+- NAME? 'Belaita' (1x) vs 'Beriaita' (1x) — same person/place spelled two ways?
+- NAME? 'Belaita' (1x) vs 'Selanita' (1x) — same person/place spelled two ways?
+- NAME? 'Bibigyan' (1x) vs 'Bigyan' (3x) — same person/place spelled two ways?
+- NAME? 'Bibigyan' (1x) vs 'Binigyan' (1x) — same person/place spelled two ways?
+- NAME? 'Biglang' (1x) vs 'Bilangin' (11x) — same person/place spelled two ways?
+- NAME? 'Biglang' (1x) vs 'Binilang' (2x) — same person/place spelled two ways?
+- NAME? 'Bigyan' (3x) vs 'Binigyan' (1x) — same person/place spelled two ways?
+- NAME? 'Binihag' (1x) vs 'Binilang' (2x) — same person/place spelled two ways?
+- NAME? 'Bumalik' (5x) vs 'Bumaling' (1x) — same person/place spelled two ways?
+- NAME? 'Bumuka' (2x) vs 'Bumukal' (1x) — same person/place spelled two ways?
+- NAME? 'Cades' (1x) vs 'Kades' (9x) — same person/place spelled two ways?
+- NAME? 'Cananeo' (6x) vs 'Cananeong' (1x) — same person/place spelled two ways?
+- NAME? 'Carmi' (1x) vs 'Carmita' (1x) — same person/place spelled two ways?
+- NAME? 'Coat' (14x) vs 'Coath' (1x) — same person/place spelled two ways?
+- NAME? 'Cusita' (2x) vs 'Musita' (2x) — same person/place spelled two ways?
+- NAME? 'Daan' (2x) vs 'Dan' (12x) — same person/place spelled two ways?
+- NAME? 'Daan' (2x) vs 'Datan' (8x) — same person/place spelled two ways?
+- NAME? 'Dadalhin' (1x) vs 'Dalhin' (2x) — same person/place spelled two ways?
+- NAME? 'Dagat' (9x) vs 'Dapat' (2x) — same person/place spelled two ways?
+- NAME? 'Deuel' (4x) vs 'Geuel' (1x) — same person/place spelled two ways?
+- NAME? 'Deuel' (4x) vs 'Reuel' (2x) — same person/place spelled two ways?
+- NAME? 'Edisur' (2x) vs 'Elisur' (5x) — same person/place spelled two ways?
+- NAME? 'Eldad' (2x) vs 'Elidad' (1x) — same person/place spelled two ways?
+- NAME? 'Eliasaf' (6x) vs 'Elisafan' (2x) — same person/place spelled two ways?
+- NAME? 'Elisafan' (2x) vs 'Elisama' (5x) — same person/place spelled two ways?
+- NAME? 'Eranita' (1x) vs 'Erita' (1x) — same person/place spelled two ways?
+- NAME? 'Gaano' (2x) vs 'Paano' (2x) — same person/place spelled two ways?
+- NAME? 'Gaddi' (1x) vs 'Gaddiel' (1x) — same person/place spelled two ways?
+- NAME? 'Gagawin' (6x) vs 'Gawin' (1x) — same person/place spelled two ways?
+- NAME? 'Ganyan' (1x) vs 'Gaya' (1x) — same person/place spelled two ways?
+- NAME? 'Gedeoni' (2x) vs 'Gideoni' (3x) — same person/place spelled two ways?
+- NAME? 'Geuel' (1x) vs 'Reuel' (2x) — same person/place spelled two ways?
+- NAME? 'Gunita' (1x) vs 'Sunita' (1x) — same person/place spelled two ways?
+- NAME? 'Hagui' (1x) vs 'Haguita' (1x) — same person/place spelled two ways?
+- NAME? 'Haguita' (1x) vs 'Hamulita' (1x) — same person/place spelled two ways?
+- NAME? 'Haharap' (1x) vs 'Ihaharap' (1x) — same person/place spelled two ways?
+- NAME? 'Halika' (2x) vs 'Halikayo' (1x) — same person/place spelled two ways?
+- NAME? 'Hamulita' (1x) vs 'Saulita' (1x) — same person/place spelled two ways?
+- NAME? 'Haserot' (2x) vs 'Haseroth' (3x) — same person/place spelled two ways?
+- NAME? 'Heber' (2x) vs 'Hefer' (3x) — same person/place spelled two ways?
+- NAME? 'Heberita' (1x) vs 'Hebronita' (2x) — same person/place spelled two ways?
+- NAME? 'Heberita' (1x) vs 'Heferita' (1x) — same person/place spelled two ways?
+- NAME? 'Hebron' (3x) vs 'Hesbon' (8x) — same person/place spelled two ways?
+- NAME? 'Hebron' (3x) vs 'Hesron' (2x) — same person/place spelled two ways?
+- NAME? 'Hebronita' (2x) vs 'Hesronita' (2x) — same person/place spelled two ways?
+- NAME? 'Hefer' (3x) vs 'Sefer' (2x) — same person/place spelled two ways?
+- NAME? 'Hesbon' (8x) vs 'Hesron' (2x) — same person/place spelled two ways?
+- NAME? 'Hor' (13x) vs 'Hori' (1x) — same person/place spelled two ways?
+- NAME? 'Huling' (1x) vs 'Muling' (3x) — same person/place spelled two ways?
+- NAME? 'Ibibigay' (2x) vs 'Ibigay' (4x) — same person/place spelled two ways?
+- NAME? 'Ibibigay' (2x) vs 'Ibinibigay' (3x) — same person/place spelled two ways?
+- NAME? 'Ibibigay' (2x) vs 'Ibinigay' (3x) — same person/place spelled two ways?
+- NAME? 'Ibigay' (4x) vs 'Ibinigay' (3x) — same person/place spelled two ways?
+- NAME? 'Ibinibigay' (3x) vs 'Ibinigay' (3x) — same person/place spelled two ways?
+- NAME? 'Ibubukod' (1x) vs 'Ibukod' (2x) — same person/place spelled two ways?
+- NAME? 'Ihahandog' (6x) vs 'Ihandog' (4x) — same person/place spelled two ways?
+- NAME? 'Ihaharap' (1x) vs 'Iharap' (1x) — same person/place spelled two ways?
+- NAME? 'Ihandog' (4x) vs 'Inihandog' (1x) — same person/place spelled two ways?
+- NAME? 'Iharap' (1x) vs 'Iniharap' (1x) — same person/place spelled two ways?
+- NAME? 'Iisa' (1x) vs 'Iisang' (3x) — same person/place spelled two ways?
+- NAME? 'Iisa' (1x) vs 'Isa' (1x) — same person/place spelled two ways?
+- NAME? 'Iisang' (3x) vs 'Isang' (4x) — same person/place spelled two ways?
+- NAME? 'Ikinalat' (1x) vs 'Itinala' (1x) — same person/place spelled two ways?
+- NAME? 'Ilagay' (1x) vs 'Ilalagay' (2x) — same person/place spelled two ways?
+- NAME? 'Ilagay' (1x) vs 'Inilagay' (1x) — same person/place spelled two ways?
+- NAME? 'Ilalagay' (2x) vs 'Italaga' (1x) — same person/place spelled two ways?
+- NAME? 'Ilalapit' (1x) vs 'Malapit' (1x) — same person/place spelled two ways?
+- NAME? 'Inihanda' (1x) vs 'Inihandog' (1x) — same person/place spelled two ways?
+- NAME? 'Ipagtayo' (2x) vs 'Magtayo' (1x) — same person/place spelled two ways?
+- NAME? 'Ipagtayo' (2x) vs 'Nagtayo' (1x) — same person/place spelled two ways?
+- NAME? 'Isaac' (1x) vs 'Isama' (3x) — same person/place spelled two ways?
+- NAME? 'Isama' (3x) vs 'Isinama' (2x) — same person/place spelled two ways?
+- NAME? 'Isinulat' (1x) vs 'Isulat' (1x) — same person/place spelled two ways?
+- NAME? 'Israelita' (169x) vs 'Israelitang' (5x) — same person/place spelled two ways?
+- NAME? 'Isulat' (1x) vs 'Isusulat' (1x) — same person/place spelled two ways?
+- NAME? 'Italaga' (1x) vs 'Itatalaga' (1x) — same person/place spelled two ways?
+- NAME? 'Itinaas' (1x) vs 'Itinala' (1x) — same person/place spelled two ways?
+- NAME? 'Itinayo' (1x) vs 'Itinayong' (2x) — same person/place spelled two ways?
+- NAME? 'Ituring' (2x) vs 'Ituturing' (1x) — same person/place spelled two ways?
+- NAME? 'Iyo' (3x) vs 'Iyon' (3x) — same person/place spelled two ways?
+- NAME? 'Iyon' (3x) vs 'Iyong' (5x) — same person/place spelled two ways?
+- NAME? 'Jahleel' (1x) vs 'Jahzeel' (1x) — same person/place spelled two ways?
+- NAME? 'Jahleelita' (1x) vs 'Jahzeelita' (1x) — same person/place spelled two ways?
+- NAME? 'Jaminita' (1x) vs 'Jaquinita' (1x) — same person/place spelled two ways?
+- NAME? 'Jazer' (4x) vs 'Jezer' (2x) — same person/place spelled two ways?
+- NAME? 'Jose' (12x) vs 'Josue' (11x) — same person/place spelled two ways?
+- NAME? 'Kanya' (9x) vs 'Kanyang' (7x) — same person/place spelled two ways?
+- NAME? 'Kanya' (9x) vs 'Kaya' (57x) — same person/place spelled two ways?
+- NAME? 'Kay' (5x) vs 'Kaya' (57x) — same person/place spelled two ways?
+- NAME? 'Kay' (5x) vs 'Kayo' (3x) — same person/place spelled two ways?
+- NAME? 'Kitim' (1x) vs 'Sitim' (1x) — same person/place spelled two ways?
+- NAME? 'Kukuha' (5x) vs 'Kumuha' (3x) — same person/place spelled two ways?
+- NAME? 'Kukunin' (3x) vs 'Kunin' (7x) — same person/place spelled two ways?
+- NAME? 'Lalagyan' (1x) vs 'Lalatagan' (2x) — same person/place spelled two ways?
+- NAME? 'Levi' (15x) vs 'Levita' (57x) — same person/place spelled two ways?
+- NAME? 'Levita' (57x) vs 'Levitang' (3x) — same person/place spelled two ways?
+- NAME? 'Libna' (2x) vs 'Libni' (1x) — same person/place spelled two ways?
+- NAME? 'Libna' (2x) vs 'Libnita' (2x) — same person/place spelled two ways?
+- NAME? 'Libni' (1x) vs 'Libnita' (2x) — same person/place spelled two ways?
+- NAME? 'Lumayo' (3x) vs 'Tumayo' (4x) — same person/place spelled two ways?
+- NAME? 'Mababalitaan' (1x) vs 'Nabalitaan' (3x) — same person/place spelled two ways?
+- NAME? 'Madianita' (5x) vs 'Madianitang' (1x) — same person/place spelled two ways?
+- NAME? 'Maghandog' (18x) vs 'Naghandog' (2x) — same person/place spelled two ways?
+- NAME? 'Magiging' (2x) vs 'Maging' (1x) — same person/place spelled two ways?
+- NAME? 'Maglalakbay' (1x) vs 'Naglakbay' (1x) — same person/place spelled two ways?
+- NAME? 'Magpadala' (1x) vs 'Nagpadala' (4x) — same person/place spelled two ways?
+- NAME? 'Magpapatuloy' (1x) vs 'Nagpatuloy' (2x) — same person/place spelled two ways?
+- NAME? 'Magsugo' (2x) vs 'Nagsugo' (1x) — same person/place spelled two ways?
+- NAME? 'Magtatayo' (1x) vs 'Magtayo' (1x) — same person/place spelled two ways?
+- NAME? 'Magtayo' (1x) vs 'Nagtayo' (1x) — same person/place spelled two ways?
+- NAME? 'Mahli' (1x) vs 'Mahlita' (2x) — same person/place spelled two ways?
+- NAME? 'Makinig' (2x) vs 'Malaking' (2x) — same person/place spelled two ways?
+- NAME? 'Malquielita' (1x) vs 'Maquirita' (1x) — same person/place spelled two ways?
+- NAME? 'Mamamatay' (1x) vs 'Mamatay' (1x) — same person/place spelled two ways?
+- NAME? 'Mamatay' (1x) vs 'Namatay' (2x) — same person/place spelled two ways?
+- NAME? 'Mapapahamak' (2x) vs 'Napahamak' (1x) — same person/place spelled two ways?
+- NAME? 'Maqui' (1x) vs 'Maquir' (6x) — same person/place spelled two ways?
+- NAME? 'Medad' (2x) vs 'Zedad' (1x) — same person/place spelled two ways?
+- NAME? 'Merari' (13x) vs 'Merarita' (1x) — same person/place spelled two ways?
+- NAME? 'Milca' (3x) vs 'Mitca' (2x) — same person/place spelled two ways?
+- NAME? 'Muli' (1x) vs 'Muling' (3x) — same person/place spelled two ways?
+- NAME? 'Musi' (1x) vs 'Musita' (2x) — same person/place spelled two ways?
+- NAME? 'Nag' (9x) vs 'Nang' (30x) — same person/place spelled two ways?
+- NAME? 'Nagalit' (1x) vs 'Nagsalita' (19x) — same person/place spelled two ways?
+- NAME? 'Nagdala' (1x) vs 'Nagpadala' (4x) — same person/place spelled two ways?
+- NAME? 'Naglagay' (1x) vs 'Naglakbay' (1x) — same person/place spelled two ways?
+- NAME? 'Nagtayo' (1x) vs 'Naitayo' (1x) — same person/place spelled two ways?
+- NAME? 'Nakikita' (1x) vs 'Nakita' (5x) — same person/place spelled two ways?
+- NAME? 'Nakipagtagpo' (2x) vs 'Nakipagtalo' (1x) — same person/place spelled two ways?
+- NAME? 'Nang' (30x) vs 'Niyang' (1x) — same person/place spelled two ways?
+- NAME? 'Naroon' (1x) vs 'Noon' (1x) — same person/place spelled two ways?
+- NAME? 'Niya' (28x) vs 'Niyang' (1x) — same person/place spelled two ways?
+- NAME? 'Noa' (2x) vs 'Noba' (2x) — same person/place spelled two ways?
+- NAME? 'Noa' (2x) vs 'Nofa' (1x) — same person/place spelled two ways?
+- NAME? 'Noon' (1x) vs 'Noong' (2x) — same person/place spelled two ways?
+- NAME? 'Ozni' (1x) vs 'Oznita' (1x) — same person/place spelled two ways?
+- NAME? 'Paano' (2x) vs 'Paran' (4x) — same person/place spelled two ways?
+- NAME? 'Pagkatapos' (33x) vs 'Pagtatagpo' (8x) — same person/place spelled two ways?
+- NAME? 'Pakinggan' (1x) vs 'Pinakinggan' (1x) — same person/place spelled two ways?
+- NAME? 'Palti' (1x) vs 'Paltiel' (1x) — same person/place spelled two ways?
+- NAME? 'Papatayin' (1x) vs 'Patatayuin' (1x) — same person/place spelled two ways?
+- NAME? 'Papatayin' (1x) vs 'Patayin' (1x) — same person/place spelled two ways?
+- NAME? 'Papatayin' (1x) vs 'Patayuin' (2x) — same person/place spelled two ways?
+- NAME? 'Patatawarin' (3x) vs 'Patawarin' (1x) — same person/place spelled two ways?
+- NAME? 'Patatayuin' (1x) vs 'Patayuin' (2x) — same person/place spelled two ways?
+- NAME? 'Patayin' (1x) vs 'Patayuin' (2x) — same person/place spelled two ways?
+- NAME? 'Peor' (6x) vs 'Petor' (1x) — same person/place spelled two ways?
+- NAME? 'Pisga' (2x) vs 'Pista' (1x) — same person/place spelled two ways?
+- NAME? 'Pua' (1x) vs 'Pula' (3x) — same person/place spelled two ways?
+- NAME? 'Pumunta' (2x) vs 'Pupunta' (1x) — same person/place spelled two ways?
+- NAME? 'Sabihin' (20x) vs 'Sasabihin' (1x) — same person/place spelled two ways?
+- NAME? 'Samuel' (1x) vs 'Saul' (1x) — same person/place spelled two ways?
+- NAME? 'Sebam' (1x) vs 'Sefam' (2x) — same person/place spelled two ways?
+- NAME? 'Sefam' (2x) vs 'Sufam' (1x) — same person/place spelled two ways?
+- NAME? 'Sela' (1x) vs 'Sutela' (2x) — same person/place spelled two ways?
+- NAME? 'Selanita' (1x) vs 'Sutelaita' (1x) — same person/place spelled two ways?
+- NAME? 'Sered' (1x) vs 'Zered' (1x) — same person/place spelled two ways?
+- NAME? 'Sila' (14x) vs 'Silang' (1x) — same person/place spelled two ways?
+- NAME? 'Silemita' (1x) vs 'Simeita' (1x) — same person/place spelled two ways?
+- NAME? 'Silemita' (1x) vs 'Siquemita' (1x) — same person/place spelled two ways?
+- NAME? 'Simei' (1x) vs 'Simeita' (1x) — same person/place spelled two ways?
+- NAME? 'Simeita' (1x) vs 'Simeonita' (1x) — same person/place spelled two ways?
+- NAME? 'Simeon' (11x) vs 'Simron' (1x) — same person/place spelled two ways?
+- NAME? 'Simeonita' (1x) vs 'Simronita' (1x) — same person/place spelled two ways?
+- NAME? 'Sina' (2x) vs 'Sinabi' (85x) — same person/place spelled two ways?
+- NAME? 'Sina' (2x) vs 'Sinai' (12x) — same person/place spelled two ways?
+- NAME? 'Sinabi' (85x) vs 'Sinai' (12x) — same person/place spelled two ways?
+- NAME? 'Sinunod' (1x) vs 'Sinunog' (1x) — same person/place spelled two ways?
+- NAME? 'Sufa' (1x) vs 'Sufam' (1x) — same person/place spelled two ways?
+- NAME? 'Sufam' (1x) vs 'Suham' (1x) — same person/place spelled two ways?
+- NAME? 'Sufamita' (1x) vs 'Suhamita' (2x) — same person/place spelled two ways?
+- NAME? 'Suni' (1x) vs 'Sunita' (1x) — same person/place spelled two ways?
+- NAME? 'Tabera' (1x) vs 'Tara' (2x) — same person/place spelled two ways?
+- NAME? 'Tahan' (1x) vs 'Tahat' (2x) — same person/place spelled two ways?
+- NAME? 'Talmai' (1x) vs 'Tama' (2x) — same person/place spelled two ways?
+- NAME? 'Tingnan' (4x) vs 'Tiningnan' (1x) — same person/place spelled two ways?
+- NAME? 'Tipan' (2x) vs 'Tipanan' (32x) — same person/place spelled two ways?
+- NAME? 'Tiyak' (1x) vs 'Tiyakin' (2x) — same person/place spelled two ways?
+- NAME? 'Tola' (1x) vs 'Tolda' (14x) — same person/place spelled two ways?
+- NAME? 'Tolda' (14x) vs 'Toldang' (32x) — same person/place spelled two ways?
+- NAME? 'Umiiyak' (1x) vs 'Umiyak' (1x) — same person/place spelled two ways?
+- NAME? 'Umuwi' (1x) vs 'Uuwi' (1x) — same person/place spelled two ways?
+- NAME? 'Wala' (5x) vs 'Walang' (8x) — same person/place spelled two ways?
+- NAME? 'Yumuko' (1x) vs 'Yumukod' (1x) — same person/place spelled two ways?
+- NAME? 'Zuar' (5x) vs 'Zur' (2x) — same person/place spelled two ways?
+- NAME? 'Zurisadai' (2x) vs 'Zurisaddai' (3x) — same person/place spelled two ways?
+- Numbers 3: NAME — Levitical is Levitico in the Bibles this language already reads; this chapter does not use it
+- Numbers 7: NAME — Echran is Esban in the Bibles this language already reads; this chapter does not use it
+- Numbers 10: NAME — Kehath is Coath in the Bibles this language already reads; this chapter does not use it
+- Numbers 11: NAME — Hattaavah is Hataava in the Bibles this language already reads; this chapter does not use it
+- Numbers 13: NAME — Anakites is Anaceo in the Bibles this language already reads; this chapter does not use it
+- Numbers 13: NAME — Sinai is Sinai in the Bibles this language already reads; this chapter does not use it
+- Numbers 16: NAME — Sheol is Sheol in the Bibles this language already reads; this chapter does not use it
+- Numbers 17: NAME — Merari is Merari in the Bibles this language already reads; this chapter does not use it
+- Numbers 21: NAME — Bnot is Benot in the Bibles this language already reads; this chapter does not use it
+- Numbers 21: NAME — Eglah is Egla in the Bibles this language already reads; this chapter does not use it
+- Numbers 21: NAME — Nachal-Ohalab is Nahal-Ohalab in the Bibles this language already reads; this chapter does not use it
+- Numbers 21: NAME — Naharaim is Naharaim in the Bibles this language already reads; this chapter does not use it
+- Numbers 22: NAME — Huzoth is Husot in the Bibles this language already reads; this chapter does not use it
+- Numbers 24: NAME — Alas is Alas in the Bibles this language already reads; this chapter does not use it
+- Numbers 27: NAME — Noah is Noe in the Bibles this language already reads; this chapter does not use it
+- Numbers 32: NAME — Atroth-Shophan is Atroth-Sofan in the Bibles this language already reads; this chapter does not use it
+- Numbers 32: NAME — Bven is Ben in the Bibles this language already reads; this chapter does not use it
+- Numbers 32: NAME — Haran is Haran in the Bibles this language already reads; this chapter does not use it
+- Numbers 33: NAME — Avraham is Abraham in the Bibles this language already reads; this chapter does not use it
+- Numbers 33: NAME — Cheshbon-rah is Hesbon-rabim in the Bibles this language already reads; this chapter does not use it
+- Numbers 33: NAME — Hattaavah is Hataava in the Bibles this language already reads; this chapter does not use it
+- Numbers 33: NAME — Lebo is Lebo in the Bibles this language already reads; this chapter does not use it
+- Numbers 33: NAME — Lebo-hamath is Lebo-hamat in the Bibles this language already reads; this chapter does not use it
+- Numbers 33: NAME — Mitzpeh is Mizpa in the Bibles this language already reads; this chapter does not use it
+- Numbers 33: NAME — Reseph is Resef in the Bibles this language already reads; this chapter does not use it
+- Numbers 33: NAME — Zephon is Zephon in the Bibles this language already reads; this chapter does not use it
+- Numbers 34: NAME — Arad is Arad in the Bibles this language already reads; this chapter does not use it
+- Numbers 34: NAME — Canaanites is Cananeo in the Bibles this language already reads; this chapter does not use it
+- Numbers 36: NAME — Noah is Noe in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Jesu' (2x) vs 'Jesus' (4x) — same person/place spelled two ways?
+- NAME? 'Panginoon' (2x) vs 'Panginoong' (3x) — same person/place spelled two ways?
+- NAME? 'Sumainyo' (1x) vs 'Sumainyong' (1x) — same person/place spelled two ways?
+- NAME? 'Jesu' (7x) vs 'Jesus' (14x) — same person/place spelled two ways?
+- NAME? 'Kanya' (6x) vs 'Kanyang' (8x) — same person/place spelled two ways?
+- NAME? 'Kanya' (6x) vs 'Kaya' (11x) — same person/place spelled two ways?
+- NAME? 'Panginoon' (11x) vs 'Panginoong' (4x) — same person/place spelled two ways?
+- NAME? 'Siya' (4x) vs 'Siyang' (1x) — same person/place spelled two ways?
+- NAME? 'Sumainyo' (1x) vs 'Sumainyong' (1x) — same person/place spelled two ways?
+- Philippians 3: NAME — Moreover is Moreover in the Bibles this language already reads; this chapter does not use it
+- Philippians 4: NAME — Philippians is Filipense in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Alam' (1x) vs 'Alamin' (1x) — same person/place spelled two ways?
+- NAME? 'Dapat' (1x) vs 'Tapat' (2x) — same person/place spelled two ways?
+- NAME? 'Ganyan' (1x) vs 'Gaya' (29x) — same person/place spelled two ways?
+- NAME? 'Halika' (1x) vs 'Halikayo' (1x) — same person/place spelled two ways?
+- NAME? 'Ibinubuka' (1x) vs 'Ibinubuwal' (1x) — same person/place spelled two ways?
+- NAME? 'Ibinubulalas' (1x) vs 'Ibinubuwal' (1x) — same person/place spelled two ways?
+- NAME? 'Ilawan' (1x) vs 'Iwan' (1x) — same person/place spelled two ways?
+- NAME? 'Iligtas' (2x) vs 'Ililigtas' (1x) — same person/place spelled two ways?
+- NAME? 'Iwan' (1x) vs 'Iwasan' (1x) — same person/place spelled two ways?
+- NAME? 'Kaaya' (1x) vs 'Kanya' (10x) — same person/place spelled two ways?
+- NAME? 'Kaaya' (1x) vs 'Kaya' (8x) — same person/place spelled two ways?
+- NAME? 'Kahangalan' (1x) vs 'Karangalan' (2x) — same person/place spelled two ways?
+- NAME? 'Kahangalan' (1x) vs 'Parangalan' (1x) — same person/place spelled two ways?
+- NAME? 'Kanlungan' (1x) vs 'Karunungan' (2x) — same person/place spelled two ways?
+- NAME? 'Kanya' (10x) vs 'Kanyang' (12x) — same person/place spelled two ways?
+- NAME? 'Kanya' (10x) vs 'Kaya' (8x) — same person/place spelled two ways?
+- NAME? 'Karangalan' (2x) vs 'Parangalan' (1x) — same person/place spelled two ways?
+- NAME? 'Korona' (1x) vs 'Koronang' (1x) — same person/place spelled two ways?
+- NAME? 'Malalalim' (2x) vs 'Malalim' (1x) — same person/place spelled two ways?
+- NAME? 'Marami' (3x) vs 'Maraming' (2x) — same person/place spelled two ways?
+- NAME? 'Mas' (9x) vs 'Masa' (1x) — same person/place spelled two ways?
+- NAME? 'Masa' (1x) vs 'Masama' (1x) — same person/place spelled two ways?
+- NAME? 'Minamasdan' (1x) vs 'Pinagmasdan' (1x) — same person/place spelled two ways?
+- NAME? 'Nabibigo' (1x) vs 'Nagbibiro' (1x) — same person/place spelled two ways?
+- NAME? 'Nag' (3x) vs 'Nang' (2x) — same person/place spelled two ways?
+- NAME? 'Naghahanap' (2x) vs 'Naghahangad' (1x) — same person/place spelled two ways?
+- NAME? 'Nakakita' (3x) vs 'Nakikita' (3x) — same person/place spelled two ways?
+- NAME? 'Tinuruan' (1x) vs 'Turuan' (2x) — same person/place spelled two ways?
+- NAME? 'Wala' (2x) vs 'Walang' (6x) — same person/place spelled two ways?
+- Proverbs 21: NAME — Zed is Zed in the Bibles this language already reads; this chapter does not use it
+- Proverbs 23: NAME — Sheol is Sheol in the Bibles this language already reads; this chapter does not use it
+- Proverbs 27: NAME — Abaddon is Abaddon in the Bibles this language already reads; this chapter does not use it
+- Proverbs 27: NAME — Sheol is Sheol in the Bibles this language already reads; this chapter does not use it
+- Proverbs 30: NAME — Sheol is Sheol in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Aalalayan' (1x) vs 'Alalayan' (1x) — same person/place spelled two ways?
+- NAME? 'Aalalayan' (1x) vs 'Inaalalayan' (2x) — same person/place spelled two ways?
+- NAME? 'Aawit' (4x) vs 'Aawitin' (3x) — same person/place spelled two ways?
+- NAME? 'Aawit' (4x) vs 'Awit' (45x) — same person/place spelled two ways?
+- NAME? 'Aawitin' (3x) vs 'Awitin' (1x) — same person/place spelled two ways?
+- NAME? 'Abimelech' (1x) vs 'Ahimelec' (1x) — same person/place spelled two ways?
+- NAME? 'Abiram' (1x) vs 'Aram' (2x) — same person/place spelled two ways?
+- NAME? 'Akayin' (4x) vs 'Akin' (18x) — same person/place spelled two ways?
+- NAME? 'Akin' (18x) vs 'Aking' (59x) — same person/place spelled two ways?
+- NAME? 'Aking' (59x) vs 'Akong' (2x) — same person/place spelled two ways?
+- NAME? 'Alam' (6x) vs 'Alamin' (1x) — same person/place spelled two ways?
+- NAME? 'Alam' (6x) vs 'Alamot' (1x) — same person/place spelled two ways?
+- NAME? 'Alisin' (3x) vs 'Asin' (1x) — same person/place spelled two ways?
+- NAME? 'Awit' (45x) vs 'Awitan' (2x) — same person/place spelled two ways?
+- NAME? 'Awit' (45x) vs 'Awitin' (1x) — same person/place spelled two ways?
+- NAME? 'Awitan' (2x) vs 'Awitin' (1x) — same person/place spelled two ways?
+- NAME? 'Baal' (1x) vs 'Banal' (6x) — same person/place spelled two ways?
+- NAME? 'Babalik' (2x) vs 'Bumabalik' (2x) — same person/place spelled two ways?
+- NAME? 'Babalik' (2x) vs 'Ibabalik' (1x) — same person/place spelled two ways?
+- NAME? 'Babangon' (1x) vs 'Bumabangon' (1x) — same person/place spelled two ways?
+- NAME? 'Babantayan' (1x) vs 'Bantayan' (2x) — same person/place spelled two ways?
+- NAME? 'Bago' (3x) vs 'Binago' (1x) — same person/place spelled two ways?
+- NAME? 'Bibigyan' (2x) vs 'Bigyan' (3x) — same person/place spelled two ways?
+- NAME? 'Bibigyan' (2x) vs 'Binibigyan' (5x) — same person/place spelled two ways?
+- NAME? 'Binibigyan' (5x) vs 'Binibilang' (1x) — same person/place spelled two ways?
+- NAME? 'Binibilang' (1x) vs 'Binilang' (1x) — same person/place spelled two ways?
+- NAME? 'Binilang' (1x) vs 'Ibinilang' (2x) — same person/place spelled two ways?
+- NAME? 'Binubuksan' (1x) vs 'Binuksan' (1x) — same person/place spelled two ways?
+- NAME? 'Binubuksan' (1x) vs 'Bubuksan' (1x) — same person/place spelled two ways?
+- NAME? 'Binuka' (1x) vs 'Binuksan' (1x) — same person/place spelled two ways?
+- NAME? 'Binuksan' (1x) vs 'Buksan' (2x) — same person/place spelled two ways?
+- NAME? 'Bubuksan' (1x) vs 'Buksan' (2x) — same person/place spelled two ways?
+- NAME? 'Bubusugin' (1x) vs 'Busugin' (1x) — same person/place spelled two ways?
+- NAME? 'Bukang' (1x) vs 'Buksan' (2x) — same person/place spelled two ways?
+- NAME? 'Bumabalik' (2x) vs 'Bumalik' (6x) — same person/place spelled two ways?
+- NAME? 'Bumabangon' (1x) vs 'Bumangon' (11x) — same person/place spelled two ways?
+- NAME? 'Bumalik' (6x) vs 'Bumaling' (3x) — same person/place spelled two ways?
+- NAME? 'Bumaling' (3x) vs 'Dumaing' (6x) — same person/place spelled two ways?
+- NAME? 'Bumuka' (1x) vs 'Bumukal' (1x) — same person/place spelled two ways?
+- NAME? 'Buong' (11x) vs 'Busog' (1x) — same person/place spelled two ways?
+- NAME? 'Dadakilain' (2x) vs 'Dakilain' (4x) — same person/place spelled two ways?
+- NAME? 'Dadamitan' (2x) vs 'Damitan' (1x) — same person/place spelled two ways?
+- NAME? 'Dadamitan' (2x) vs 'Madamtan' (1x) — same person/place spelled two ways?
+- NAME? 'Dagdagan' (2x) vs 'Daragdagan' (1x) — same person/place spelled two ways?
+- NAME? 'Dakila' (11x) vs 'Dakilain' (4x) — same person/place spelled two ways?
+- NAME? 'Dakila' (11x) vs 'Kakila' (1x) — same person/place spelled two ways?
+- NAME? 'Damitan' (1x) vs 'Datan' (1x) — same person/place spelled two ways?
+- NAME? 'Darating' (3x) vs 'Dumarating' (1x) — same person/place spelled two ways?
+- NAME? 'Datan' (1x) vs 'Natan' (1x) — same person/place spelled two ways?
+- NAME? 'Dinggin' (4x) vs 'Diringgin' (1x) — same person/place spelled two ways?
+- NAME? 'Dinudurog' (3x) vs 'Dinurog' (3x) — same person/place spelled two ways?
+- NAME? 'Dumaan' (1x) vs 'Dumaraan' (1x) — same person/place spelled two ways?
+- NAME? 'Dumaing' (6x) vs 'Dumating' (6x) — same person/place spelled two ways?
+- NAME? 'Dumarating' (1x) vs 'Dumating' (6x) — same person/place spelled two ways?
+- NAME? 'Gaano' (1x) vs 'Gawan' (2x) — same person/place spelled two ways?
+- NAME? 'Gaano' (1x) vs 'Paano' (4x) — same person/place spelled two ways?
+- NAME? 'Gagawin' (1x) vs 'Gawin' (2x) — same person/place spelled two ways?
+- NAME? 'Gantihan' (2x) vs 'Ginantihan' (2x) — same person/place spelled two ways?
+- NAME? 'Gawan' (2x) vs 'Gawin' (2x) — same person/place spelled two ways?
+- NAME? 'Gayunma' (4x) vs 'Gayunman' (4x) — same person/place spelled two ways?
+- NAME? 'Ginagantihan' (1x) vs 'Ginantihan' (2x) — same person/place spelled two ways?
+- NAME? 'Ginagawa' (4x) vs 'Ginawa' (16x) — same person/place spelled two ways?
+- NAME? 'Ginugunita' (1x) vs 'Gugunitain' (1x) — same person/place spelled two ways?
+- NAME? 'Gising' (1x) vs 'Gumising' (6x) — same person/place spelled two ways?
+- NAME? 'Gumagala' (1x) vs 'Gumagawa' (2x) — same person/place spelled two ways?
+- NAME? 'Gumagawa' (2x) vs 'Gumawa' (3x) — same person/place spelled two ways?
+- NAME? 'Hahatulan' (5x) vs 'Hatulan' (4x) — same person/place spelled two ways?
+- NAME? 'Hari' (20x) vs 'Haring' (2x) — same person/place spelled two ways?
+- NAME? 'Higgaion' (1x) vs 'Shiggaion' (1x) — same person/place spelled two ways?
+- NAME? 'Hindi' (54x) vs 'Hinding' (1x) — same person/place spelled two ways?
+- NAME? 'Hugasan' (1x) vs 'Huhugasan' (1x) — same person/place spelled two ways?
+- NAME? 'Hukbo' (4x) vs 'Hukom' (2x) — same person/place spelled two ways?
+- NAME? 'Humingi' (4x) vs 'Tumingin' (2x) — same person/place spelled two ways?
+- NAME? 'Ibabalik' (1x) vs 'Ibalik' (2x) — same person/place spelled two ways?
+- NAME? 'Ibabalik' (1x) vs 'Ibinabalik' (1x) — same person/place spelled two ways?
+- NAME? 'Ibalik' (2x) vs 'Ibinalik' (1x) — same person/place spelled two ways?
+- NAME? 'Ibibigay' (1x) vs 'Ibigay' (5x) — same person/place spelled two ways?
+- NAME? 'Ibibigay' (1x) vs 'Ibinigay' (10x) — same person/place spelled two ways?
+- NAME? 'Ibigay' (5x) vs 'Ibinigay' (10x) — same person/place spelled two ways?
+- NAME? 'Ibinabalik' (1x) vs 'Ibinalik' (1x) — same person/place spelled two ways?
+- NAME? 'Ibinubo' (1x) vs 'Ibinuhos' (1x) — same person/place spelled two ways?
+- NAME? 'Ibinubuhos' (2x) vs 'Ibinuhos' (1x) — same person/place spelled two ways?
+- NAME? 'Ibinubuka' (2x) vs 'Ibinuka' (1x) — same person/place spelled two ways?
+- NAME? 'Ibinuhos' (1x) vs 'Ibuhos' (2x) — same person/place spelled two ways?
+- NAME? 'Ibinuka' (1x) vs 'Ibuka' (1x) — same person/place spelled two ways?
+- NAME? 'Ihilig' (1x) vs 'Inihilig' (1x) — same person/place spelled two ways?
+- NAME? 'Iingatan' (6x) vs 'Ingatan' (6x) — same person/place spelled two ways?
+- NAME? 'Iingatan' (6x) vs 'Iniingatan' (9x) — same person/place spelled two ways?
+- NAME? 'Ikikiling' (1x) vs 'Ikiling' (3x) — same person/place spelled two ways?
+- NAME? 'Ilabas' (2x) vs 'Inilabas' (4x) — same person/place spelled two ways?
+- NAME? 'Ilayo' (3x) vs 'Inilayo' (2x) — same person/place spelled two ways?
+- NAME? 'Iligtas' (16x) vs 'Iniligtas' (4x) — same person/place spelled two ways?
+- NAME? 'Inaalala' (3x) vs 'Inalala' (2x) — same person/place spelled two ways?
+- NAME? 'Inaalala' (3x) vs 'Ipaaalala' (1x) — same person/place spelled two ways?
+- NAME? 'Inaalala' (3x) vs 'Naalala' (1x) — same person/place spelled two ways?
+- NAME? 'Inabot' (1x) vs 'Iniabot' (1x) — same person/place spelled two ways?
+- NAME? 'Inibig' (1x) vs 'Iniibig' (5x) — same person/place spelled two ways?
+- NAME? 'Inihahagis' (1x) vs 'Inihahatid' (1x) — same person/place spelled two ways?
+- NAME? 'Inihanda' (2x) vs 'Inihandog' (1x) — same person/place spelled two ways?
+- NAME? 'Inihilig' (1x) vs 'Iniibig' (5x) — same person/place spelled two ways?
+- NAME? 'Inilagay' (3x) vs 'Inilayo' (2x) — same person/place spelled two ways?
+- NAME? 'Iniunat' (1x) vs 'Iniuunat' (1x) — same person/place spelled two ways?
+- NAME? 'Iniunat' (1x) vs 'Iunat' (1x) — same person/place spelled two ways?
+- NAME? 'Iniuunat' (1x) vs 'Iuunat' (1x) — same person/place spelled two ways?
+- NAME? 'Ipaaalala' (1x) vs 'Maaalala' (1x) — same person/place spelled two ways?
+- NAME? 'Ipaaalala' (1x) vs 'Naaalala' (4x) — same person/place spelled two ways?
+- NAME? 'Ipadadala' (1x) vs 'Ipadala' (1x) — same person/place spelled two ways?
+- NAME? 'Ipagkatiwala' (1x) vs 'Ipinagkatiwala' (1x) — same person/place spelled two ways?
+- NAME? 'Ipagtatapat' (1x) vs 'Ipinagtapat' (1x) — same person/place spelled two ways?
+- NAME? 'Ipahahayag' (3x) vs 'Ipahayag' (1x) — same person/place spelled two ways?
+- NAME? 'Ipahahayag' (3x) vs 'Ipinahahayag' (3x) — same person/place spelled two ways?
+- NAME? 'Ipahahayag' (3x) vs 'Ipinahayag' (1x) — same person/place spelled two ways?
+- NAME? 'Ipahayag' (1x) vs 'Ipinahayag' (1x) — same person/place spelled two ways?
+- NAME? 'Ipakilala' (1x) vs 'Ipinakilala' (2x) — same person/place spelled two ways?
+- NAME? 'Ipakilala' (1x) vs 'Makilala' (1x) — same person/place spelled two ways?
+- NAME? 'Ipakilala' (1x) vs 'Nakilala' (1x) — same person/place spelled two ways?
+- NAME? 'Ipakita' (2x) vs 'Ipinakita' (2x) — same person/place spelled two ways?
+- NAME? 'Ipanalangin' (1x) vs 'Panalangin' (4x) — same person/place spelled two ways?
+- NAME? 'Iparinig' (2x) vs 'Narinig' (5x) — same person/place spelled two ways?
+- NAME? 'Ipinabihag' (1x) vs 'Ipinahayag' (1x) — same person/place spelled two ways?
+- NAME? 'Ipinagpalit' (1x) vs 'Ipinagtapat' (1x) — same person/place spelled two ways?
+- NAME? 'Ipinagtapat' (1x) vs 'Itinatapat' (1x) — same person/place spelled two ways?
+- NAME? 'Ipinahahayag' (3x) vs 'Ipinahayag' (1x) — same person/place spelled two ways?
+- NAME? 'Ipinakikilala' (1x) vs 'Ipinakilala' (2x) — same person/place spelled two ways?
+- NAME? 'Ipinakilala' (2x) vs 'Ipinakita' (2x) — same person/place spelled two ways?
+- NAME? 'Isasalaysay' (1x) vs 'Isinalaysay' (1x) — same person/place spelled two ways?
+- NAME? 'Isasalaysay' (1x) vs 'Isinasalaysay' (2x) — same person/place spelled two ways?
+- NAME? 'Isinalaysay' (1x) vs 'Isinasalaysay' (2x) — same person/place spelled two ways?
+- NAME? 'Isinugo' (2x) vs 'Isinuot' (1x) — same person/place spelled two ways?
+- NAME? 'Isinugo' (2x) vs 'Isinusugo' (3x) — same person/place spelled two ways?
+- NAME? 'Isinusugo' (3x) vs 'Isinusuko' (1x) — same person/place spelled two ways?
+- NAME? 'Itaas' (5x) vs 'Itataas' (2x) — same person/place spelled two ways?
+- NAME? 'Itaas' (5x) vs 'Itinaas' (2x) — same person/place spelled two ways?
+- NAME? 'Itataas' (2x) vs 'Itatala' (1x) — same person/place spelled two ways?
+- NAME? 'Itataas' (2x) vs 'Itinataas' (1x) — same person/place spelled two ways?
+- NAME? 'Itatakuwil' (1x) vs 'Itinatakwil' (1x) — same person/place spelled two ways?
+- NAME? 'Itinaas' (2x) vs 'Itinakda' (1x) — same person/place spelled two ways?
+- NAME? 'Itinaas' (2x) vs 'Itinataas' (1x) — same person/place spelled two ways?
+- NAME? 'Itinaas' (2x) vs 'Itinatag' (2x) — same person/place spelled two ways?
+- NAME? 'Itinaboy' (2x) vs 'Itinayo' (2x) — same person/place spelled two ways?
+- NAME? 'Itinakwil' (3x) vs 'Itinatakwil' (1x) — same person/place spelled two ways?
+- NAME? 'Itinataas' (1x) vs 'Itinatag' (2x) — same person/place spelled two ways?
+- NAME? 'Itinataas' (1x) vs 'Itinatapat' (1x) — same person/place spelled two ways?
+- NAME? 'Itinatag' (2x) vs 'Itinatago' (1x) — same person/place spelled two ways?
+- NAME? 'Itinatag' (2x) vs 'Itinatayo' (1x) — same person/place spelled two ways?
+- NAME? 'Itinatago' (1x) vs 'Itinatayo' (1x) — same person/place spelled two ways?
+- NAME? 'Itinatago' (1x) vs 'Itinatayong' (1x) — same person/place spelled two ways?
+- NAME? 'Itinatayo' (1x) vs 'Itinatayong' (1x) — same person/place spelled two ways?
+- NAME? 'Itinatayo' (1x) vs 'Itinayo' (2x) — same person/place spelled two ways?
+- NAME? 'Iunat' (1x) vs 'Iuunat' (1x) — same person/place spelled two ways?
+- NAME? 'Jeduthun' (1x) vs 'Jedutun' (2x) — same person/place spelled two ways?
+- NAME? 'Kahanga' (1x) vs 'Kamangha' (1x) — same person/place spelled two ways?
+- NAME? 'Kailan' (4x) vs 'Kakila' (1x) — same person/place spelled two ways?
+- NAME? 'Kakain' (2x) vs 'Kakainin' (1x) — same person/place spelled two ways?
+- NAME? 'Kakain' (2x) vs 'Kumakain' (1x) — same person/place spelled two ways?
+- NAME? 'Kalilimutan' (1x) vs 'Kinalimutan' (2x) — same person/place spelled two ways?
+- NAME? 'Kalilimutan' (1x) vs 'Nalimutan' (1x) — same person/place spelled two ways?
+- NAME? 'Kalilimutan' (1x) vs 'Palilibutan' (1x) — same person/place spelled two ways?
+- NAME? 'Kang' (21x) vs 'Kayong' (9x) — same person/place spelled two ways?
+- NAME? 'Kang' (21x) vs 'Kitang' (2x) — same person/place spelled two ways?
+- NAME? 'Kang' (21x) vs 'Kusang' (2x) — same person/place spelled two ways?
+- NAME? 'Kanya' (91x) vs 'Kanyang' (388x) — same person/place spelled two ways?
+- NAME? 'Kanya' (91x) vs 'Kaya' (28x) — same person/place spelled two ways?
+- NAME? 'Kasama' (1x) vs 'Kasamaan' (1x) — same person/place spelled two ways?
+- NAME? 'Kasama' (1x) vs 'Masama' (1x) — same person/place spelled two ways?
+- NAME? 'Kasamaan' (1x) vs 'Kayamanan' (1x) — same person/place spelled two ways?
+- NAME? 'Kataas' (21x) vs 'Mataas' (2x) — same person/place spelled two ways?
+- NAME? 'Kay' (28x) vs 'Kaya' (28x) — same person/place spelled two ways?
+- NAME? 'Kay' (28x) vs 'Kayo' (1x) — same person/place spelled two ways?
+- NAME? 'Kayo' (1x) vs 'Kayong' (9x) — same person/place spelled two ways?
+- NAME? 'Kayong' (9x) vs 'Kong' (3x) — same person/place spelled two ways?
+- NAME? 'Kinalimutan' (2x) vs 'Nalimutan' (1x) — same person/place spelled two ways?
+- NAME? 'Kinalimutan' (2x) vs 'Pinalibutan' (6x) — same person/place spelled two ways?
+- NAME? 'Kita' (23x) vs 'Kitang' (2x) — same person/place spelled two ways?
+- NAME? 'Kumain' (2x) vs 'Kumakain' (1x) — same person/place spelled two ways?
+- NAME? 'Kumakain' (1x) vs 'Kumakapit' (2x) — same person/place spelled two ways?
+- NAME? 'Kung' (30x) vs 'Kusang' (2x) — same person/place spelled two ways?
+- NAME? 'Lagi' (1x) vs 'Laging' (3x) — same person/place spelled two ways?
+- NAME? 'Laging' (3x) vs 'Maging' (14x) — same person/place spelled two ways?
+- NAME? 'Laging' (3x) vs 'Naging' (4x) — same person/place spelled two ways?
+- NAME? 'Lagutin' (1x) vs 'Sagutin' (5x) — same person/place spelled two ways?
+- NAME? 'Lilipulin' (1x) vs 'Lipulin' (2x) — same person/place spelled two ways?
+- NAME? 'Lumalabas' (1x) vs 'Lumalabo' (1x) — same person/place spelled two ways?
+- NAME? 'Lumalabas' (1x) vs 'Lumalala' (1x) — same person/place spelled two ways?
+- NAME? 'Lumalapit' (1x) vs 'Lumapit' (2x) — same person/place spelled two ways?
+- NAME? 'Lumubog' (1x) vs 'Lumulubog' (1x) — same person/place spelled two ways?
+- NAME? 'Maaalala' (1x) vs 'Naaalala' (4x) — same person/place spelled two ways?
+- NAME? 'Maaalala' (1x) vs 'Naalala' (1x) — same person/place spelled two ways?
+- NAME? 'Mabubusog' (1x) vs 'Nabubusog' (1x) — same person/place spelled two ways?
+- NAME? 'Mabuti' (5x) vs 'Mabuting' (2x) — same person/place spelled two ways?
+- NAME? 'Mabuwal' (1x) vs 'Nabuwal' (1x) — same person/place spelled two ways?
+- NAME? 'Madalas' (1x) vs 'Magdala' (1x) — same person/place spelled two ways?
+- NAME? 'Madian' (1x) vs 'Masdan' (3x) — same person/place spelled two ways?
+- NAME? 'Magagalak' (4x) vs 'Magalak' (7x) — same person/place spelled two ways?
+- NAME? 'Magagalak' (4x) vs 'Magpagala' (1x) — same person/place spelled two ways?
+- NAME? 'Magagalak' (4x) vs 'Nagagalak' (1x) — same person/place spelled two ways?
+- NAME? 'Magagalit' (2x) vs 'Magsasalita' (2x) — same person/place spelled two ways?
+- NAME? 'Magalak' (7x) vs 'Magdala' (1x) — same person/place spelled two ways?
+- NAME? 'Magalak' (7x) vs 'Nagalak' (1x) — same person/place spelled two ways?
+- NAME? 'Magdiriwang' (2x) vs 'Magdiwang' (2x) — same person/place spelled two ways?
+- NAME? 'Maghahari' (1x) vs 'Maghari' (3x) — same person/place spelled two ways?
+- NAME? 'Maghahari' (1x) vs 'Naghahari' (2x) — same person/place spelled two ways?
+- NAME? 'Magiging' (1x) vs 'Maging' (14x) — same person/place spelled two ways?
+- NAME? 'Maging' (14x) vs 'Manginig' (2x) — same person/place spelled two ways?
+- NAME? 'Maging' (14x) vs 'Naging' (4x) — same person/place spelled two ways?
+- NAME? 'Magkasama' (1x) vs 'Makakasama' (1x) — same person/place spelled two ways?
+- NAME? 'Magmadali' (1x) vs 'Magmamadali' (1x) — same person/place spelled two ways?
+- NAME? 'Magmadali' (1x) vs 'Nagmadali' (1x) — same person/place spelled two ways?
+- NAME? 'Magmamadali' (1x) vs 'Nagmadali' (1x) — same person/place spelled two ways?
+- NAME? 'Magmula' (1x) vs 'Magsimula' (1x) — same person/place spelled two ways?
+- NAME? 'Magpagala' (1x) vs 'Magpapadala' (1x) — same person/place spelled two ways?
+- NAME? 'Magpagala' (1x) vs 'Magpapaulan' (1x) — same person/place spelled two ways?
+- NAME? 'Magpagala' (1x) vs 'Nagpapagala' (1x) — same person/place spelled two ways?
+- NAME? 'Magpapadala' (1x) vs 'Magpapaulan' (1x) — same person/place spelled two ways?
+- NAME? 'Magpapadala' (1x) vs 'Nagpadala' (5x) — same person/place spelled two ways?
+- NAME? 'Magpapadala' (1x) vs 'Nagpapagala' (1x) — same person/place spelled two ways?
+- NAME? 'Magpapasalamat' (3x) vs 'Magpasalamat' (14x) — same person/place spelled two ways?
+- NAME? 'Magpapasalamat' (3x) vs 'Nagpapasalamat' (1x) — same person/place spelled two ways?
+- NAME? 'Magpapaulan' (1x) vs 'Pagpapalain' (2x) — same person/place spelled two ways?
+- NAME? 'Magpasalamat' (14x) vs 'Nagpapasalamat' (1x) — same person/place spelled two ways?
+- NAME? 'Magsasalita' (2x) vs 'Nagsalita' (6x) — same person/place spelled two ways?
+- NAME? 'Magsasalita' (2x) vs 'Nagsasalita' (1x) — same person/place spelled two ways?
+- NAME? 'Magtalaga' (1x) vs 'Mahalaga' (1x) — same person/place spelled two ways?
+- NAME? 'Magtatago' (1x) vs 'Matatag' (4x) — same person/place spelled two ways?
+- NAME? 'Magtatago' (1x) vs 'Nagtatag' (1x) — same person/place spelled two ways?
+- NAME? 'Magtitiwala' (1x) vs 'Magtiwala' (2x) — same person/place spelled two ways?
+- NAME? 'Mahabag' (1x) vs 'Mahabagin' (1x) — same person/place spelled two ways?
+- NAME? 'Mahabag' (1x) vs 'Mahahabag' (1x) — same person/place spelled two ways?
+- NAME? 'Mahabag' (1x) vs 'Mahalaga' (1x) — same person/place spelled two ways?
+- NAME? 'Mahal' (1x) vs 'Mahalat' (1x) — same person/place spelled two ways?
+- NAME? 'Mahalaga' (1x) vs 'Mahalat' (1x) — same person/place spelled two ways?
+- NAME? 'Mahulog' (1x) vs 'Nahulog' (1x) — same person/place spelled two ways?
+- NAME? 'Makikita' (4x) vs 'Makita' (2x) — same person/place spelled two ways?
+- NAME? 'Makikita' (4x) vs 'Nakikita' (2x) — same person/place spelled two ways?
+- NAME? 'Makilala' (1x) vs 'Nakilala' (1x) — same person/place spelled two ways?
+- NAME? 'Makinig' (4x) vs 'Makinis' (1x) — same person/place spelled two ways?
+- NAME? 'Makinig' (4x) vs 'Malaking' (1x) — same person/place spelled two ways?
+- NAME? 'Makinig' (4x) vs 'Manginig' (2x) — same person/place spelled two ways?
+- NAME? 'Makita' (2x) vs 'Nakita' (11x) — same person/place spelled two ways?
+- NAME? 'Malaki' (1x) vs 'Malaking' (1x) — same person/place spelled two ways?
+- NAME? 'Mamanata' (1x) vs 'Mapanatag' (1x) — same person/place spelled two ways?
+- NAME? 'Mapahiya' (9x) vs 'Mapapahiya' (1x) — same person/place spelled two ways?
+- NAME? 'Marami' (8x) vs 'Maraming' (1x) — same person/place spelled two ways?
+- NAME? 'Matagal' (2x) vs 'Matiyaga' (1x) — same person/place spelled two ways?
+- NAME? 'Matakot' (3x) vs 'Matatakot' (1x) — same person/place spelled two ways?
+- NAME? 'Matatag' (4x) vs 'Nagtatag' (1x) — same person/place spelled two ways?
+- NAME? 'Matatagpuan' (1x) vs 'Natagpuan' (1x) — same person/place spelled two ways?
+- NAME? 'Matatakot' (1x) vs 'Natatakot' (1x) — same person/place spelled two ways?
+- NAME? 'Matatalas' (2x) vs 'Pinatatalas' (1x) — same person/place spelled two ways?
+- NAME? 'Minsan' (1x) vs 'Minsang' (1x) — same person/place spelled two ways?
+- NAME? 'Naaalala' (4x) vs 'Naalala' (1x) — same person/place spelled two ways?
+- NAME? 'Naalala' (1x) vs 'Nakilala' (1x) — same person/place spelled two ways?
+- NAME? 'Nag' (4x) vs 'Nang' (11x) — same person/place spelled two ways?
+- NAME? 'Nagagalak' (1x) vs 'Nagalak' (1x) — same person/place spelled two ways?
+- NAME? 'Nagagalak' (1x) vs 'Nagbabalak' (3x) — same person/place spelled two ways?
+- NAME? 'Nagagalak' (1x) vs 'Nagpapagala' (1x) — same person/place spelled two ways?
+- NAME? 'Nagbibigay' (3x) vs 'Nagbigay' (2x) — same person/place spelled two ways?
+- NAME? 'Naghahanap' (1x) vs 'Naghahanda' (1x) — same person/place spelled two ways?
+- NAME? 'Naghihintay' (2x) vs 'Nanghihina' (1x) — same person/place spelled two ways?
+- NAME? 'Naging' (4x) vs 'Nang' (11x) — same person/place spelled two ways?
+- NAME? 'Nagkaisa' (1x) vs 'Nagkasala' (1x) — same person/place spelled two ways?
+- NAME? 'Nagkasala' (1x) vs 'Nagsasalita' (1x) — same person/place spelled two ways?
+- NAME? 'Naglagay' (4x) vs 'Naglalagay' (1x) — same person/place spelled two ways?
+- NAME? 'Naglatag' (2x) vs 'Nagtatag' (1x) — same person/place spelled two ways?
+- NAME? 'Nagpadala' (5x) vs 'Nagpapagala' (1x) — same person/place spelled two ways?
+- NAME? 'Nagsalita' (6x) vs 'Nagsasalita' (1x) — same person/place spelled two ways?
+- NAME? 'Nagsasalita' (1x) vs 'Nagsasama' (1x) — same person/place spelled two ways?
+- NAME? 'Nagtaas' (1x) vs 'Nagtatag' (1x) — same person/place spelled two ways?
+- NAME? 'Nakadikit' (1x) vs 'Nakakita' (1x) — same person/place spelled two ways?
+- NAME? 'Nakadikit' (1x) vs 'Nakikita' (2x) — same person/place spelled two ways?
+- NAME? 'Nakakita' (1x) vs 'Nakikita' (2x) — same person/place spelled two ways?
+- NAME? 'Nakakita' (1x) vs 'Nakita' (11x) — same person/place spelled two ways?
+- NAME? 'Nakalimot' (1x) vs 'Nakalimutan' (1x) — same person/place spelled two ways?
+- NAME? 'Nakalimutan' (1x) vs 'Nalimutan' (1x) — same person/place spelled two ways?
+- NAME? 'Nakikilala' (1x) vs 'Nakilala' (1x) — same person/place spelled two ways?
+- NAME? 'Nakikita' (2x) vs 'Nakita' (11x) — same person/place spelled two ways?
+- NAME? 'Nang' (11x) vs 'Niyang' (23x) — same person/place spelled two ways?
+- NAME? 'Napuno' (1x) vs 'Napupuno' (1x) — same person/place spelled two ways?
+- NAME? 'Naroon' (2x) vs 'Noon' (3x) — same person/place spelled two ways?
+- NAME? 'Nasa' (9x) vs 'Nasaan' (5x) — same person/place spelled two ways?
+- NAME? 'Natagpuan' (1x) vs 'Natakpan' (1x) — same person/place spelled two ways?
+- NAME? 'Natutunaw' (2x) vs 'Natutuwa' (1x) — same person/place spelled two ways?
+- NAME? 'Natutuwa' (1x) vs 'Natuwa' (2x) — same person/place spelled two ways?
+- NAME? 'Natuwa' (2x) vs 'Nawa' (3x) — same person/place spelled two ways?
+- NAME? 'Nayanig' (1x) vs 'Niyanig' (1x) — same person/place spelled two ways?
+- NAME? 'Ngayo' (1x) vs 'Ngayon' (2x) — same person/place spelled two ways?
+- NAME? 'Niya' (314x) vs 'Niyang' (23x) — same person/place spelled two ways?
+- NAME? 'Niyang' (23x) vs 'Niyanig' (1x) — same person/place spelled two ways?
+- NAME? 'Niyang' (23x) vs 'Siyang' (1x) — same person/place spelled two ways?
+- NAME? 'Noo' (1x) vs 'Noon' (3x) — same person/place spelled two ways?
+- NAME? 'Noon' (3x) vs 'Noong' (2x) — same person/place spelled two ways?
+- NAME? 'Pagalakin' (2x) vs 'Pagpalain' (4x) — same person/place spelled two ways?
+- NAME? 'Pagalakin' (2x) vs 'Pagpapalain' (2x) — same person/place spelled two ways?
+- NAME? 'Pagalakin' (2x) vs 'Pangalatin' (1x) — same person/place spelled two ways?
+- NAME? 'Pagpalain' (4x) vs 'Pagpapalain' (2x) — same person/place spelled two ways?
+- NAME? 'Pagpalain' (4x) vs 'Pangalatin' (1x) — same person/place spelled two ways?
+- NAME? 'Pagpapalain' (2x) vs 'Pinagpapala' (2x) — same person/place spelled two ways?
+- NAME? 'Pakaingatan' (1x) vs 'Pakinggan' (13x) — same person/place spelled two ways?
+- NAME? 'Pakikinggan' (1x) vs 'Pakinggan' (13x) — same person/place spelled two ways?
+- NAME? 'Palibutan' (1x) vs 'Palilibutan' (1x) — same person/place spelled two ways?
+- NAME? 'Palibutan' (1x) vs 'Pinalibutan' (6x) — same person/place spelled two ways?
+- NAME? 'Palilibutan' (1x) vs 'Palilitawin' (1x) — same person/place spelled two ways?
+- NAME? 'Palilibutan' (1x) vs 'Pinalibutan' (6x) — same person/place spelled two ways?
+- NAME? 'Palilibutan' (1x) vs 'Pinalilibutan' (1x) — same person/place spelled two ways?
+- NAME? 'Panalangin' (4x) vs 'Pangalatin' (1x) — same person/place spelled two ways?
+- NAME? 'Panatag' (1x) vs 'Pumanatag' (1x) — same person/place spelled two ways?
+- NAME? 'Panginoon' (54x) vs 'Panginoong' (7x) — same person/place spelled two ways?
+- NAME? 'Pansinin' (1x) vs 'Papansinin' (1x) — same person/place spelled two ways?
+- NAME? 'Pastol' (1x) vs 'Pinastol' (1x) — same person/place spelled two ways?
+- NAME? 'Patatagin' (1x) vs 'Patatatagin' (2x) — same person/place spelled two ways?
+- NAME? 'Pinabayaan' (2x) vs 'Pinatnubayan' (4x) — same person/place spelled two ways?
+- NAME? 'Pinagpala' (3x) vs 'Pinagpapala' (2x) — same person/place spelled two ways?
+- NAME? 'Pinagtibay' (1x) vs 'Pinatitibay' (1x) — same person/place spelled two ways?
+- NAME? 'Pinahina' (1x) vs 'Pinahiran' (1x) — same person/place spelled two ways?
+- NAME? 'Pinahiran' (1x) vs 'Pinahirapan' (1x) — same person/place spelled two ways?
+- NAME? 'Pinaiilanlang' (1x) vs 'Pumailanlang' (1x) — same person/place spelled two ways?
+- NAME? 'Pinaikli' (1x) vs 'Pinili' (3x) — same person/place spelled two ways?
+- NAME? 'Pinalibutan' (6x) vs 'Pinalilibutan' (1x) — same person/place spelled two ways?
+- NAME? 'Pinapatay' (1x) vs 'Pinatay' (2x) — same person/place spelled two ways?
+- NAME? 'Pinupuno' (1x) vs 'Pinuputol' (1x) — same person/place spelled two ways?
+- NAME? 'Pupurihin' (9x) vs 'Purihin' (67x) — same person/place spelled two ways?
+- NAME? 'Puputulin' (1x) vs 'Putulin' (1x) — same person/place spelled two ways?
+- NAME? 'Saan' (2x) vs 'Sagana' (1x) — same person/place spelled two ways?
+- NAME? 'Saan' (2x) vs 'Saktan' (1x) — same person/place spelled two ways?
+- NAME? 'Sabihin' (5x) vs 'Sasabihin' (5x) — same person/place spelled two ways?
+- NAME? 'Salem' (1x) vs 'Salmo' (15x) — same person/place spelled two ways?
+- NAME? 'Salmo' (15x) vs 'Salmon' (1x) — same person/place spelled two ways?
+- NAME? 'Samuel' (1x) vs 'Saul' (5x) — same person/place spelled two ways?
+- NAME? 'Seba' (1x) vs 'Sheba' (2x) — same person/place spelled two ways?
+- NAME? 'Sila' (4x) vs 'Silang' (1x) — same person/place spelled two ways?
+- NAME? 'Silang' (1x) vs 'Siyang' (1x) — same person/place spelled two ways?
+- NAME? 'Sinabi' (16x) vs 'Sinai' (2x) — same person/place spelled two ways?
+- NAME? 'Sinabi' (16x) vs 'Sinasabi' (8x) — same person/place spelled two ways?
+- NAME? 'Sinamsaman' (1x) vs 'Sinasakmal' (1x) — same person/place spelled two ways?
+- NAME? 'Sinasanay' (1x) vs 'Sinasaway' (1x) — same person/place spelled two ways?
+- NAME? 'Sinasaway' (1x) vs 'Sinaway' (2x) — same person/place spelled two ways?
+- NAME? 'Sinira' (1x) vs 'Sinisira' (1x) — same person/place spelled two ways?
+- NAME? 'Sino' (25x) vs 'Sinong' (1x) — same person/place spelled two ways?
+- NAME? 'Sinong' (1x) vs 'Sion' (38x) — same person/place spelled two ways?
+- NAME? 'Sinuri' (2x) vs 'Sinusuri' (2x) — same person/place spelled two ways?
+- NAME? 'Sion' (38x) vs 'Sirion' (1x) — same person/place spelled two ways?
+- NAME? 'Sisigaw' (2x) vs 'Sumisigaw' (1x) — same person/place spelled two ways?
+- NAME? 'Siya' (157x) vs 'Siyang' (1x) — same person/place spelled two ways?
+- NAME? 'Sumainyo' (1x) vs 'Sumaiyo' (1x) — same person/place spelled two ways?
+- NAME? 'Sumigaw' (5x) vs 'Sumisigaw' (1x) — same person/place spelled two ways?
+- NAME? 'Tatawag' (1x) vs 'Tatawagin' (1x) — same person/place spelled two ways?
+- NAME? 'Tatawag' (1x) vs 'Tinatawag' (1x) — same person/place spelled two ways?
+- NAME? 'Tatawag' (1x) vs 'Tumatawag' (6x) — same person/place spelled two ways?
+- NAME? 'Tinakpan' (1x) vs 'Tinatakpan' (1x) — same person/place spelled two ways?
+- NAME? 'Tinubos' (1x) vs 'Tinutubos' (1x) — same person/place spelled two ways?
+- NAME? 'Tubusin' (1x) vs 'Tutubusin' (1x) — same person/place spelled two ways?
+- NAME? 'Tumatawag' (6x) vs 'Tumawag' (2x) — same person/place spelled two ways?
+- NAME? 'Tumigil' (1x) vs 'Tumingin' (2x) — same person/place spelled two ways?
+- NAME? 'Tuparin' (2x) vs 'Tutuparin' (2x) — same person/place spelled two ways?
+- NAME? 'Turuan' (3x) vs 'Tuturuan' (1x) — same person/place spelled two ways?
+- NAME? 'Umaakyat' (1x) vs 'Umakyat' (2x) — same person/place spelled two ways?
+- NAME? 'Umungal' (1x) vs 'Umuungal' (1x) — same person/place spelled two ways?
+- NAME? 'Wakasan' (1x) vs 'Winakasan' (1x) — same person/place spelled two ways?
+- NAME? 'Wala' (8x) vs 'Walang' (14x) — same person/place spelled two ways?
+- NAME? 'Yumukod' (2x) vs 'Yuyukod' (2x) — same person/place spelled two ways?
+- Psalms 6: NAME — Sheol is Sheol in the Bibles this language already reads; this chapter does not use it
+- Psalms 7: NAME — Bennai is Binui in the Bibles this language already reads; this chapter does not use it
+- Psalms 9: NAME — Sheol is Sheol in the Bibles this language already reads; this chapter does not use it
+- Psalms 110: NAME — Adonai is Adonai in the Bibles this language already reads; this chapter does not use it
+- Psalms 116: NAME — Sheol is Sheol in the Bibles this language already reads; this chapter does not use it
+- Psalms 124: NAME — Sheol is Sheol in the Bibles this language already reads; this chapter does not use it
+- Psalms 139: NAME — Sheol is Sheol in the Bibles this language already reads; this chapter does not use it
+- Psalms 141: NAME — Sheol is Sheol in the Bibles this language already reads; this chapter does not use it
+- Psalms 16: NAME — Sheol is Sheol in the Bibles this language already reads; this chapter does not use it
+- Psalms 18: NAME — Sheol is Sheol in the Bibles this language already reads; this chapter does not use it
+- Psalms 30: NAME — Sheol is Sheol in the Bibles this language already reads; this chapter does not use it
+- Psalms 31: NAME — Sheol is Sheol in the Bibles this language already reads; this chapter does not use it
+- Psalms 49: NAME — Sheol is Sheol in the Bibles this language already reads; this chapter does not use it
+- Psalms 51: NAME — Abiamelech is Abiamelech in the Bibles this language already reads; this chapter does not use it
+- Psalms 52: NAME — Abimelech is Abimelech in the Bibles this language already reads; this chapter does not use it
+- Psalms 55: NAME — Sheol is Sheol in the Bibles this language already reads; this chapter does not use it
+- Psalms 56: NAME — Far-off is Bet-merhac in the Bibles this language already reads; this chapter does not use it
+- Psalms 60: NAME — Philistines is Filisteo in the Bibles this language already reads; this chapter does not use it
+- Psalms 67: NAME — Mizmor is Mizmor in the Bibles this language already reads; this chapter does not use it
+- Psalms 72: NAME — Cushites is Cusita in the Bibles this language already reads; this chapter does not use it
+- Psalms 73: NAME — Zion is Sion in the Bibles this language already reads; this chapter does not use it
+- Psalms 87: NAME — Korahites is Coreita in the Bibles this language already reads; this chapter does not use it
+- Psalms 88: NAME — Sheol is Sheol in the Bibles this language already reads; this chapter does not use it
+- Psalms 89: NAME — Sheol is Sheol in the Bibles this language already reads; this chapter does not use it
+- Psalms 98: NAME — Jacob is Jacob in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Akin' (2x) vs 'Aking' (28x) — same person/place spelled two ways?
+- NAME? 'Aking' (28x) vs 'Akong' (3x) — same person/place spelled two ways?
+- NAME? 'Akong' (3x) vs 'Anong' (1x) — same person/place spelled two ways?
+- NAME? 'Balita' (1x) vs 'Balitang' (1x) — same person/place spelled two ways?
+- NAME? 'Balita' (1x) vs 'Salita' (1x) — same person/place spelled two ways?
+- NAME? 'Bibigyan' (2x) vs 'Binigyan' (6x) — same person/place spelled two ways?
+- NAME? 'Dakila' (1x) vs 'Dala' (2x) — same person/place spelled two ways?
+- NAME? 'Dala' (2x) vs 'Dinala' (2x) — same person/place spelled two ways?
+- NAME? 'Gayunma' (1x) vs 'Gayunman' (2x) — same person/place spelled two ways?
+- NAME? 'Halika' (9x) vs 'Halikayo' (1x) — same person/place spelled two ways?
+- NAME? 'Humayo' (2x) vs 'Tumayo' (1x) — same person/place spelled two ways?
+- NAME? 'Isulat' (4x) vs 'Isusulat' (1x) — same person/place spelled two ways?
+- NAME? 'Jesu' (3x) vs 'Jesus' (11x) — same person/place spelled two ways?
+- NAME? 'Kabilang' (1x) vs 'Kailangan' (1x) — same person/place spelled two ways?
+- NAME? 'Kabilang' (1x) vs 'Kanilang' (1x) — same person/place spelled two ways?
+- NAME? 'Kailangan' (1x) vs 'Kalagan' (1x) — same person/place spelled two ways?
+- NAME? 'Kailangan' (1x) vs 'Kanilang' (1x) — same person/place spelled two ways?
+- NAME? 'Kalagan' (1x) vs 'Kinalagan' (1x) — same person/place spelled two ways?
+- NAME? 'Kanilang' (1x) vs 'Kanyang' (58x) — same person/place spelled two ways?
+- NAME? 'Kanya' (14x) vs 'Kanyang' (58x) — same person/place spelled two ways?
+- NAME? 'Kanya' (14x) vs 'Kaya' (15x) — same person/place spelled two ways?
+- NAME? 'Kapag' (4x) vs 'Kapwa' (3x) — same person/place spelled two ways?
+- NAME? 'Kordero' (27x) vs 'Korderong' (2x) — same person/place spelled two ways?
+- NAME? 'Maging' (1x) vs 'Naging' (3x) — same person/place spelled two ways?
+- NAME? 'Nabubuhay' (1x) vs 'Nabuhay' (1x) — same person/place spelled two ways?
+- NAME? 'Naganap' (2x) vs 'Naghanda' (1x) — same person/place spelled two ways?
+- NAME? 'Naging' (3x) vs 'Nang' (13x) — same person/place spelled two ways?
+- NAME? 'Nahati' (1x) vs 'Nahawi' (1x) — same person/place spelled two ways?
+- NAME? 'Nakasulat' (1x) vs 'Nakasuot' (1x) — same person/place spelled two ways?
+- NAME? 'Nakasuot' (1x) vs 'Nakaupo' (2x) — same person/place spelled two ways?
+- NAME? 'Nang' (13x) vs 'Niyang' (1x) — same person/place spelled two ways?
+- NAME? 'Napasa' (1x) vs 'Napaso' (1x) — same person/place spelled two ways?
+- NAME? 'Napasa' (1x) vs 'Nasa' (1x) — same person/place spelled two ways?
+- NAME? 'Niya' (24x) vs 'Niyang' (1x) — same person/place spelled two ways?
+- NAME? 'Niyang' (1x) vs 'Siyang' (4x) — same person/place spelled two ways?
+- NAME? 'Panginoon' (12x) vs 'Panginoong' (11x) — same person/place spelled two ways?
+- NAME? 'Papaitin' (1x) vs 'Papatayin' (1x) — same person/place spelled two ways?
+- NAME? 'Sambahin' (1x) vs 'Sasambahin' (1x) — same person/place spelled two ways?
+- NAME? 'Sasabihin' (1x) vs 'Sasambahin' (1x) — same person/place spelled two ways?
+- NAME? 'Sila' (7x) vs 'Simula' (2x) — same person/place spelled two ways?
+- NAME? 'Simeon' (1x) vs 'Sion' (1x) — same person/place spelled two ways?
+- NAME? 'Sinabi' (12x) vs 'Sinasabi' (4x) — same person/place spelled two ways?
+- NAME? 'Siya' (20x) vs 'Siyang' (4x) — same person/place spelled two ways?
+- NAME? 'Sumigaw' (6x) vs 'Sumisigaw' (1x) — same person/place spelled two ways?
+- NAME? 'Sumunod' (2x) vs 'Sumusunod' (1x) — same person/place spelled two ways?
+- NAME? 'Wala' (5x) vs 'Walang' (4x) — same person/place spelled two ways?
+- Revelation 1: NAME — Messiah is Mesias in the Bibles this language already reads; this chapter does not use it
+- Revelation 11: NAME — Messiah is Mesias in the Bibles this language already reads; this chapter does not use it
+- Revelation 12: NAME — Messiah is Mesias in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Akin' (5x) vs 'Aking' (8x) — same person/place spelled two ways?
+- NAME? 'Aking' (8x) vs 'Akong' (1x) — same person/place spelled two ways?
+- NAME? 'Baal' (1x) vs 'Banal' (5x) — same person/place spelled two ways?
+- NAME? 'Balita' (9x) vs 'Balitang' (2x) — same person/place spelled two ways?
+- NAME? 'Bigyang' (1x) vs 'Binigyan' (1x) — same person/place spelled two ways?
+- NAME? 'Espiritu' (24x) vs 'Espiritung' (3x) — same person/place spelled two ways?
+- NAME? 'Gagawin' (1x) vs 'Gawin' (2x) — same person/place spelled two ways?
+- NAME? 'Hermas' (1x) vs 'Hermes' (1x) — same person/place spelled two ways?
+- NAME? 'Hindi' (23x) vs 'Hinding' (5x) — same person/place spelled two ways?
+- NAME? 'Ibig' (2x) vs 'Ibigay' (1x) — same person/place spelled two ways?
+- NAME? 'Ibig' (2x) vs 'Ibigin' (1x) — same person/place spelled two ways?
+- NAME? 'Ibig' (2x) vs 'Inibig' (1x) — same person/place spelled two ways?
+- NAME? 'Ipinakikilala' (1x) vs 'Ipinakikita' (1x) — same person/place spelled two ways?
+- NAME? 'Jesse' (1x) vs 'Jesus' (20x) — same person/place spelled two ways?
+- NAME? 'Jesu' (15x) vs 'Jesus' (20x) — same person/place spelled two ways?
+- NAME? 'Kanya' (16x) vs 'Kanyang' (43x) — same person/place spelled two ways?
+- NAME? 'Kanya' (16x) vs 'Kaya' (40x) — same person/place spelled two ways?
+- NAME? 'Kasuklaman' (1x) vs 'Kasulatan' (5x) — same person/place spelled two ways?
+- NAME? 'Kay' (1x) vs 'Kaya' (40x) — same person/place spelled two ways?
+- NAME? 'Magalak' (2x) vs 'Makigalak' (1x) — same person/place spelled two ways?
+- NAME? 'Magiging' (1x) vs 'Maging' (1x) — same person/place spelled two ways?
+- NAME? 'Nang' (1x) vs 'Niyang' (2x) — same person/place spelled two ways?
+- NAME? 'Niya' (36x) vs 'Niyang' (2x) — same person/place spelled two ways?
+- NAME? 'Niyang' (2x) vs 'Siyang' (1x) — same person/place spelled two ways?
+- NAME? 'Panginoon' (28x) vs 'Panginoong' (10x) — same person/place spelled two ways?
+- NAME? 'Siya' (19x) vs 'Siyang' (1x) — same person/place spelled two ways?
+- NAME? 'Wala' (2x) vs 'Walang' (3x) — same person/place spelled two ways?
+- Romans 1: NAME — God-haters is Napopoot sa Diyos in the Bibles this language already reads; this chapter does not use it
+- Romans 5: NAME — Jesus is Jesus in the Bibles this language already reads; this chapter does not use it
+- Romans 13: NAME — Jesus is Jesus in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Gagawin' (2x) vs 'Gawin' (1x) — same person/place spelled two ways?
+- NAME? 'Nag' (1x) vs 'Nang' (5x) — same person/place spelled two ways?
+- NAME? 'Ngayon' (1x) vs 'Ngayong' (1x) — same person/place spelled two ways?
+- NAME? 'Animnapu' (1x) vs 'Animnapung' (1x) — same person/place spelled two ways?
+- NAME? 'Babangon' (1x) vs 'Mabango' (1x) — same person/place spelled two ways?
+- NAME? 'Nagalit' (1x) vs 'Nagsalita' (1x) — same person/place spelled two ways?
+- NAME? 'Pagbuksan' (1x) vs 'Pinagbuksan' (1x) — same person/place spelled two ways?
+- Song of Songs 8: NAME — Sheol is Sheol in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Kanya' (1x) vs 'Kanyang' (5x) — same person/place spelled two ways?
+- NAME? 'Kanya' (1x) vs 'Kaya' (1x) — same person/place spelled two ways?
+- NAME? 'Kay' (1x) vs 'Kaya' (1x) — same person/place spelled two ways?
+- NAME? 'Niya' (4x) vs 'Niyang' (1x) — same person/place spelled two ways?
+- NAME? 'Akin' (4x) vs 'Aking' (24x) — same person/place spelled two ways?
+- NAME? 'Hari' (3x) vs 'Haring' (1x) — same person/place spelled two ways?
+- NAME? 'Humingi' (1x) vs 'Tumingin' (4x) — same person/place spelled two ways?
+- NAME? 'Ipakikita' (1x) vs 'Makikita' (2x) — same person/place spelled two ways?
+- NAME? 'Jose' (1x) vs 'Josue' (7x) — same person/place spelled two ways?
+- NAME? 'Kanya' (1x) vs 'Kanyang' (11x) — same person/place spelled two ways?
+- NAME? 'Kanya' (1x) vs 'Kaya' (15x) — same person/place spelled two ways?
+- NAME? 'Magagalak' (1x) vs 'Magalak' (1x) — same person/place spelled two ways?
+- NAME? 'Muli' (3x) vs 'Muling' (2x) — same person/place spelled two ways?
+- NAME? 'Nag' (1x) vs 'Nang' (1x) — same person/place spelled two ways?
+- NAME? 'Nagtayo' (1x) vs 'Nakatayo' (1x) — same person/place spelled two ways?
+- NAME? 'Nang' (1x) vs 'Niyang' (1x) — same person/place spelled two ways?
+- NAME? 'Niya' (6x) vs 'Niyang' (1x) — same person/place spelled two ways?
+- NAME? 'Paglabas' (1x) vs 'Pinalabas' (1x) — same person/place spelled two ways?
+- NAME? 'Panginoon' (3x) vs 'Panginoong' (1x) — same person/place spelled two ways?
+- NAME? 'Pintuan' (1x) vs 'Pintuang' (2x) — same person/place spelled two ways?
+- NAME? 'Saan' (2x) vs 'Saktan' (1x) — same person/place spelled two ways?
+- NAME? 'Sabi' (2x) vs 'Sinabi' (13x) — same person/place spelled two ways?
+- NAME? 'Sabihin' (2x) vs 'Sasabihin' (1x) — same person/place spelled two ways?
+- NAME? 'Sidon' (1x) vs 'Sion' (8x) — same person/place spelled two ways?
+- NAME? 'Tatawag' (1x) vs 'Tatawagin' (1x) — same person/place spelled two ways?
+- NAME? 'Titingin' (1x) vs 'Titipunin' (1x) — same person/place spelled two ways?
+- NAME? 'Wala' (1x) vs 'Walang' (1x) — same person/place spelled two ways?
+- Zechariah 1: NAME — Moreover is Moreover in the Bibles this language already reads; this chapter does not use it
+- Zechariah 9: NAME — Sedir is Sedeur in the Bibles this language already reads; this chapter does not use it
+- NAME? 'Akin' (4x) vs 'Aking' (9x) — same person/place spelled two ways?
+- NAME? 'Ammon' (2x) vs 'Amon' (1x) — same person/place spelled two ways?
+- NAME? 'Cus' (1x) vs 'Cusi' (1x) — same person/place spelled two ways?
+- NAME? 'Cusi' (1x) vs 'Cusita' (1x) — same person/place spelled two ways?
+- NAME? 'Kanya' (3x) vs 'Kanyang' (5x) — same person/place spelled two ways?
+- NAME? 'Kanya' (3x) vs 'Kaya' (2x) — same person/place spelled two ways?
+- NAME? 'Niya' (9x) vs 'Niyang' (1x) — same person/place spelled two ways?
+- Zephaniah 1: NAME — Canaan is Canaan in the Bibles this language already reads; this chapter does not use it
+- Zephaniah 2: NAME — Crete is Creta in the Bibles this language already reads; this chapter does not use it

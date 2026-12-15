@@ -46,6 +46,17 @@ def lexeme_total(min_count=2):
     return sum(1 for v in conc.values() if len(v) >= min_count)
 
 
+def sortable_total():
+    """The lexemes the fields job can sort: concordance tags with a description
+    in lex.js or in our own lexicon. Counting every concordance tag owed it
+    tags nothing describes, and the bar stopped at 99.8%."""
+    from build_domains import sortable
+    try:
+        return len(sortable(1)[0])
+    except (OSError, ValueError):            # conc.js or lex.js not built yet
+        return lexeme_total(1)
+
+
 # The TTS processing jobs: Hakka and Taiwanese made from our Mandarin and read
 # aloud, and the Sgaw Karen voice being taught. The dashboard starts and stops
 # them in a section of their own, and the queue leaves them alone: an
@@ -237,7 +248,7 @@ def jobs():
          count_lines(LEX / "entries.jsonl"), lexeme_total(2),
          [sys.executable, str(S / "build_lexicon.py"), "--min-count", "2"]),
         ("domains", "sort every lexeme into this project's fields of meaning",
-         count_lines(LEX / "domains.jsonl"), lexeme_total(1),
+         count_lines(LEX / "domains.jsonl"), sortable_total(),
          [sys.executable, str(S / "build_domains.py")]),
     ]
     out.append(("themes", "read every chapter and say what it is about",
@@ -269,8 +280,8 @@ def jobs():
             out.append((f"trial-{code}", f"try the candidate models on a few {t['name']} chapters and score them",
                         done, total, [sys.executable, str(S / "trial_lang.py"), "--lang", code]))
     for code in TARGETS:
-        if code == "en" or TARGETS[code].get("mt") or TARGETS[code].get("trial"):
-            continue                                        # mt: the chat model does not write it (README)
+        if code == "en" or TARGETS[code].get("mt") or TARGETS[code].get("trial") or TARGETS[code].get("kept"):
+            continue                                        # mt: the chat model does not write it (README); kept: its language has one
         out.append((f"lexicon-{code}", f"translate the lexicon into {TARGETS[code]['name']}",
                     count_lines(LEX / f"{code}.jsonl"), count_lines(LEX / "entries.jsonl"),
                     [sys.executable, str(S / "translate_lexicon.py"), "--lang", code]))
@@ -280,7 +291,8 @@ def jobs():
     # and its progress is the chapters on disk, as for any translation.
     english = len(list((ROOT / "output" / "en" / "json").glob("*.json")))
     for code, t in TARGETS.items():
-        model = default_model(code) if t.get("mt") else None
+        # A published Bible stands in for a target (Mason's, for Karen): no model writes it.
+        model = default_model(code) if t.get("mt") and not t.get("published") else None
         # Karen's fallback, MADLAD as it comes, writes Shan: only a taught model is queued.
         if not model or (code == "ksw" and not Path(model).exists()):
             continue

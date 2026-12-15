@@ -1,0 +1,3 @@
+# Psalms 124
+
+¹ Y-sơ-ra-ên đáng nói: Nếu Đức Giê-hô-va chẳng binh vực chúng ta, ² Khi loài người dấy nghịch chúng ta, Khi cơn giận họ nổi lên cùng chúng ta, ³ Nếu Đức Giê-hô-va không binh vực chúng ta, Aét chúng nó đã nuốt sống chúng ta rồi; ⁴ Nước chắt đánh chìm chúng ta, Dòng tràn qua ngập linh hồn chúng ta, ⁵ Và những lượn sóng kiêu ngạo Đã trôi trác linh hồn chúng ta rồi. ⁶ Đáng ngợi khen Đức Giê-hô-va thay, Ngài không phó chúng ta làm mồi cho răng chúng nó! ⁷ Linh hồn chúng ta thoát khỏi như chim thoát khỏi rập kẻ đánh chim; Rập đã dứt, chúng ta bèn thoát khỏi. ⁸ Sự tiếp trợ chúng ta ở trong danh Đức Giê-hô-va, Là Đấng đã dựng nên trời và đất.

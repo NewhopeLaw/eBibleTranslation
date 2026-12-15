@@ -40,6 +40,12 @@ consultation at divergences. The OT keeps Masoretic chapter/verse divisions
 (so e.g. Joel has 4 chapters and some Psalm numbers shift by one against
 English convention).
 
+The SBLGNT leaves the doxology, Romans 16:25-27, out of its text, because the
+manuscripts divide over where it stands. Every Bible set beside ours prints it,
+so since 2026-12-12 it is in the source too, in the Greek of STEPBible's TAGNT
+(`NT_ADDED` in `scripts/normalize.py`), and in every finished language. The
+word-study layers have nothing for those three verses.
+
 ## Model
 
 Runs against any Ollama endpoint; configured in `config.json`.
@@ -445,25 +451,30 @@ described once in `TARGETS` in `scripts/books.py`:
 | code | language | prompt rules | glossary + names | output |
 |---|---|---|---|---|
 | `en` | English | `prompts/targets/en.txt` | `targets/en/` | `output/en/` |
-| `zh` | Chinese (Simplified) | `prompts/targets/zh.txt` | `targets/zh/` | `output/zh/` |
+| `zh` | Chinese (Simplified) — the Chinese Union Version (1919), see below; ours is `zh-mt` | `prompts/targets/zh.txt` | `targets/zh/` | `output/zh/` |
 | `es` | Spanish | `prompts/targets/es.txt` | `targets/es/` | `output/es/` |
-| `ja` | Japanese | `prompts/targets/ja.txt` | `targets/ja/` | `output/ja/` |
-| `th` | Thai | `prompts/targets/th.txt` | `targets/th/` | `output/th/` |
+| `ja` | Japanese — the Japanese Freedom Bible, see below; ours is `ja-mt` | `prompts/targets/ja.txt` | `targets/ja/` | `output/ja/` |
+| `th` | Thai — the Thai Freedom Bible, see below; ours is `th-mt` | `prompts/targets/th.txt` | `targets/th/` | `output/th/` |
 | `yue` | Cantonese, written colloquial (Traditional characters) | `prompts/targets/yue.txt` | `targets/yue/` | `output/yue/` |
 | `nan` | Taiwanese Hokkien, Han-character prose (MOE characters) | `prompts/targets/nan.txt` | `targets/nan/` | `output/nan/` |
 | `hak` | Hakka, Han-character prose (Sixian, MOE characters) | `prompts/targets/hak.txt` | `targets/hak/` | `output/hak/` |
-| `vi` | Vietnamese | `prompts/targets/vi.txt` | `targets/vi/` | `output/vi/` |
-| `ko` | Korean | `prompts/targets/ko.txt` | `targets/ko/` | `output/ko/` |
-| `ug` | Uyghur (Arabic script, right-to-left) | `prompts/targets/ug.txt` | `targets/ug/` | `output/ug/` |
-| `id` | Indonesian | `prompts/targets/id.txt` | `targets/id/` | `output/id/` |
-| `ms` | Malay | `prompts/targets/ms.txt` | `targets/ms/` | `output/ms/` |
+| `vi` | Vietnamese — Kinh Thánh of 1923/1934, see below; ours is `vi-mt` | `prompts/targets/vi.txt` | `targets/vi/` | `output/vi/` |
+| `ko` | Korean — the Korean Revised Version (1952/1961), see below; ours is `ko-mt` | `prompts/targets/ko.txt` | `targets/ko/` | `output/ko/` |
 | `ja-easy` | やさしい日本語 (Easy Japanese: short sentences, furigana on all but the most basic kanji) | `prompts/targets/ja-easy.txt` | `targets/ja-easy/` | `output/ja-easy/` |
-| `ksw` | Sgaw Karen — machine-translated from our English by MADLAD-400, see below | — | `targets/ksw/` (names only) | `output/ksw/` |
-| `my` | Burmese — machine-translated from our English by NLLB-200, see below | — | `targets/my/` | `output/my/` |
+| `ksw` | Sgaw Karen — Mason's Karen Bible of 1853, set to our verse numbers, see below | — | `targets/ksw/` (names only) | `output/ksw/` |
+| `my` | Burmese — Judson's Bible of 1840, see below; ours (NLLB-200 from our English) is `my-mt` | — | `targets/my/` | `output/my/` |
+| `zh-mt` `ja-mt` `th-mt` `my-mt` `vi-mt` `ko-mt` | this project's own translations of those six, kept as far as they had got | — | — | `output/<code>-mt/` |
 
 Easy Japanese writes furigana as `{漢字|かんじ}`; the reader and dashboard
-render it as ruby text, the markdown output as 漢字（かんじ）. Uyghur is
-right-to-left: `"dir": "rtl"` in `TARGETS` sets the direction of its columns.
+render it as ruby text, the markdown output as 漢字（かんじ）. The whole of it
+was written on 2026-12-10 by Claude agents, twenty at a time, from the Hebrew
+and Greek through `scripts/session_chapter.py`, whose `save` refuses a chapter
+while any kanji outside the basic list in `prompts/targets/ja-easy.txt` lacks
+its reading. Names follow `targets/ja-easy/names.json`, and where it is silent,
+the published Japanese.
+
+Indonesian, Malay, Lao and Khmer were set aside on 2026-12-10, before any had a
+chapter; their prompts, names and trial chapters are kept for their return.
 
 `prompts/system_prompt.txt` is the language-neutral core (the absolute rules,
 the notes format, the output shape); the per-target file supplies STYLE and
@@ -491,9 +502,25 @@ on held-out chapters, 34.9 after a pass over the mined name table,
 target marked with an `mt` code (a language put through a translation model
 from our *English*, never from the originals; `translate.py` leaves those
 alone), then wrote all 1,189 chapters with it - fluent Karen in Mason's
-register with the meaning right roughly two times in three, a draft for a
-Karen reader to correct, and every chapter and the reader's footer say so.
-No phone or computer ships a Sgaw Karen voice, so the reader's Listen is not
+register with the meaning right, it was thought, roughly two times in three.
+
+It was worse than that. On 2026-12-06 twenty Claude reviewers read the whole
+of it verse by verse against our English and Mason's verse beside it, and
+flagged two verses in three: Solomon called Saul through 1 Kings, the
+Philistines "Pharaoh's people", negatives dropped, one word standing in for
+praise, salvation, statutes and wisdom alike. The corrections they offered
+were, nineteen times in twenty, Mason's own verse. So `output/ksw` is now
+Mason's Bible itself, set to our verse numbers by `scripts/mason_karen.py`:
+the standard Hebrew/English differences (Malachi 3:19-24 is Mason's 4:1-6 and
+so on), each of which an alignment of the two Karen texts by shared letters
+also found; the Psalm titles, which Mason keeps as a heading and Hebrew counts
+as verse 1 or 1-2; and six places where one side divides a verse and the
+other does not, cut by hand at a clause. Mason translated the King James's text, so a verse
+can say what the KJV says where our English, from the Hebrew and Greek, says
+something else; and his module sometimes puts a clause one verse early or
+late (Genesis 1:1-2, Acts 1:1-2), which is most of what the verifier's SHORT
+flags are. TARGETS marks Karen `published`, and the reader's footer names it as
+Mason's, not this project's. No phone or computer ships a Sgaw Karen voice, so the reader's Listen is not
 offered for it; the voice work is in `NGAW KAREN TTS/`.
 
 Burmese goes the same way for a different reason. The chat models write it
@@ -502,8 +529,58 @@ report in `trials/my/report.md`) they now and then said the opposite of the
 text, and the verifier cannot tell. NLLB-200 scored well ahead of both against
 two published Burmese Bibles, so `my` is an `mt` target too, written from our
 English by `mt_translate.py`, which keeps it out of Zawgyi and closes up
-syllable spacing. It is part-way through (see Status) and, like the Karen, has
-not been read by a speaker.
+syllable spacing. Like the Karen, it was never read by a speaker.
+
+### Public-domain Bibles in six languages' places
+
+On 2026-12-08 our Chinese, Japanese, Thai, Vietnamese and Burmese were each
+set beside the public-domain Bible of the language on eBible.org and both
+scored, by meaning, against an English neither was made from (the Berean
+Standard Bible), and read side by side. The published Bibles were as near or
+nearer and made none of the slips ours did (Saul as Paul in Japanese, Psalm
+77's clouds as talking waves in Thai, Burmese that was our English through
+NLLB). Each is now the text under its language's own code, set to our verse
+numbers by `scripts/public_bibles.py` through `scripts/versify.py`'s King James
+map: the Chinese Union Version (1919), the Japanese and Thai Freedom Bibles,
+the Vietnamese Kinh Thánh of 1923/1934 and Judson's Burmese of 1840. TARGETS
+marks them `published`, so no model writes them and the reader credits them.
+
+Where one of their verses is two of ours it is cut at the punctuation that
+divides it as our English does, and the chapter's notes say so (most are the
+Union Version's printed "29-30" pairs). Where an edition has no verse - the
+Vietnamese prints no Psalm titles, Judson's text on eBible lacks about a
+hundred verses - ours fills it, and the notes say that too. Judson marks a
+verse he folded into its neighbour with a bare "-", which is kept.
+
+Our own translations are kept beside them as `zh-mt`, `ja-mt`, `th-mt`,
+`my-mt` and `vi-mt` (`kept` in TARGETS: no job writes them further), and the
+reader offers each under its language, with a line saying whose it is.
+Vietnamese stopped at 942 chapters, so `vi-mt` is left out of a complete-only
+build.
+
+The editions end Romans differently: the Freedom Bibles print the doxology
+after 14:23, and the Chinese and Vietnamese give Erastus' greeting the number
+24. The importer sets both to our verses, and the grace (16:24) that the latter
+two then lack is written by hand in `targets/zh/hand.json` and
+`targets/vi/hand.json`. (Chinese takes our own translation's where there is one.)
+
+Korean followed on 2026-12-10. eBible's Korean is damaged as packaged - whole
+runs a verse late, verses folded into their neighbours behind bracketed English
+references - so the text is CrossWire's SWORD module of the same Korean Revised
+Version (개역성경, 1952/1961), taken from Wikisource and public domain. It is
+laid out on the NRSV's verses, which part from the King James's in 3 John and 2
+Corinthians 13, and the importer puts those right. Where Korean word order runs
+two verses into one sentence, the Revised Version prints them joined; the
+importer divides them where the words allow (Isaiah 30:2 begins "그들이 바로의")
+and by length where they have been reordered (Numbers 25:19 and 26:1, 1
+Chronicles 12:4-5, Acts 15:25-26), and the notes say which. Romans
+16:24 is "(없음)", not in the text, in the Revised Version; it is written by hand
+in the Revised Version's own wording of that blessing (2 Thessalonians 3:18),
+from `targets/ko/hand.json`. Read against our English, one run of verses in
+1,189 chapters leans to a neighbour, against 27 in eBible's copy and 13 in our
+own. Our 185 chapters are kept as `ko-mt`, left out of a complete-only build.
+Taiwanese and Hakka are made from
+`output/zh`, so a new run of either now starts from the Union Version.
 
 Shan (Tai Yai, `shn`) is on trial; the trial was run on 2026-11-22 and nothing
 has been written to `output/`. NLLB-200 and
@@ -637,6 +714,35 @@ everything go. From a keyboard the chapter's numbers are a single stop on the
 way through the page - arrows move between them, space or enter takes one -
 because a hundred and seventy-six tab stops in Psalm 119 would be no kindness.
 
+**Chapter and verse numbers are the King James ones**, which the NIV and
+nearly every printed Bible share, in every language. Someone holding a Bible
+looks for Joel 2:28, Malachi 4:5 and Psalm 51:1, and someone switching
+languages to compare expects every one to agree. The text itself is stored
+as its source numbers it - the Hebrew in the Old Testament (Joel 3:1, Malachi
+3:23, Psalm 51:3) and the Greek in the New - because that is what every
+script, recording, word tag and search index here is built on, and moving
+verses between files would break all of them. `scripts/versify.py` reads the
+map off STEPBible's word-by-word references (each Hebrew word carries its
+English reference beside it where the two differ) into
+`sources/versification/kjv.json`, and checks it against the rules
+`scripts/mason_karen.py` uses to set Mason's King James-numbered Karen; the
+reader draws each King James chapter from the source verses it is made of
+and labels them. A Psalm's title stands above the psalm unnumbered, as it is
+printed; where the Greek holds two King James verses in one, the number says
+so (Acts 19:40–41); verses the Greek text leaves out (Matthew 17:21) are
+numbers skipped, as in the NIV. Addresses, typed references, copied
+quotations, search hits and cross-references all use the King James numbers;
+`build_refs.py` and `build_places.py` turn OpenBible's King James references
+into source ones as they build. Translator's notes say "v. 26" in the
+source's numbering, and the build rewrites them where the two differ.
+
+The text has to sit under the right number for this to land anywhere: a run
+that followed the numbering of a Bible the model remembers puts every verse
+of a chapter one off and leaves every count right. `scripts/align.py` reads
+each language against the English by meaning, and English against the
+translations made from the Hebrew and Greek (`--english`), and reports
+`logs/align_<lang>.md`.
+
 ### Android app
 
 `android/` is a WebView around the reader (see `android/README.md`). There are
@@ -743,20 +849,29 @@ model, reading and building APKs do not.
 
 - [x] Sources fetched and normalized (66 books, 31,102 verses)
 - [x] Prompt, glossary, name table, driver, verifier, site builder
-- [x] The whole Bible, 1,189 chapters with every verse present, in seven
-  languages (counted against the source on 22 November 2026, the way
-  `build_site.py --complete-only` counts):
-  - English, Chinese, Spanish, Thai — `qwen3:32b`, from the Hebrew and Greek
-  - Taiwanese, Hakka — from our Mandarin: word table, then `qwen3.5:35b-a3b`
-  - Sgaw Karen — the MADLAD model taught on Mason's Karen Bible, from our English
-- [ ] Burmese — 630 of 1,189 chapters (NLLB-200, from our English)
-- [ ] Japanese — 208 of 1,189 chapters
-- [ ] Cantonese, Easy Japanese — one chapter each, as a test of the rules
-- [ ] Shan — on trial (`work.py` job `trial-shn`), run 2026-11-22: NLLB-200 is
-      the best that runs here, both chat models fail, and Claude Opus's four
-      chapters are a placeholder for them; no candidate read by a Shan speaker
-- [ ] Vietnamese, Korean, Uyghur, Indonesian, Malay — declared in
-  `TARGETS`, nothing translated
+- [x] The whole Bible, 1,189 chapters with every verse present, in ten
+  languages (counted on this PC on 2 December 2026 by `scripts/finished.py`,
+  the one list the APK, the dashboard's language menu and its mobile preview
+  all read):
+  - English, Spanish — `qwen3:32b`, from the Hebrew and Greek
+  - Chinese, Japanese, Thai, Vietnamese, Burmese, Korean — public-domain Bibles set to
+    our verse numbers (`scripts/public_bibles.py`); our own translations of
+    the first four are kept beside them, finished (`zh-mt`, `ja-mt`, `th-mt`,
+    `my-mt`), and Vietnamese and Korean as far as they got (`vi-mt`, 942
+    chapters; `ko-mt`, 185)
+  - Taiwanese, Hakka — from our Mandarin: word table, then `qwen3.5:35b-a3b`;
+    both read aloud by voices made for them (`docs/taiwanese-student.md`,
+    `docs/hakka-student.md`), on the PC and in the APK
+  - Tagalog, Easy Japanese — written by Claude agents from the Hebrew and Greek
+  - Sgaw Karen — Mason's Karen Bible (1853) itself, set to our verse numbers
+    (`scripts/mason_karen.py`); the MADLAD draft it replaced was two-thirds wrong
+  - Shan — NLLB-200 from our English, after a trial (`trials/shn/report.md`);
+    Genesis to 2 Samuel 13 by Claude agents from the Hebrew
+- [ ] Cantonese — every chapter written and, since 2026-12-12, all in
+  Traditional characters (7,953 verses were not); the 764 worst verses, in
+  Mandarin, cut short or invented, were written again by `qwen3.5:35b-a3b`. The
+  rest is still a loose paraphrase in places, and scoring does not catch it:
+  it wants writing again whole, and a speaker
 - [ ] A verifier report over every chapter of every finished language.
   `logs/verify_<lang>.md` covers all 1,189 chapters for English, Spanish, Thai
   and Karen, and those reports still carry flags to be read (mostly SHORT, a

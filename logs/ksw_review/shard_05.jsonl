@@ -1,0 +1,857 @@
+{"ref": "Joshua 15:1", "kind": "name", "severity": "high", "note": "'wilderness of Zin' rendered with the word for Aram/Syria (စူၤရံ); clans rendered as fathers"}
+{"ref": "Joshua 15:3", "kind": "name", "severity": "low", "note": "Zin, Kadesh Barnea, Hazeroth, Karka garbled against Mason's spellings"}
+{"ref": "Joshua 15:4", "kind": "meaning", "severity": "medium", "note": "'exits to the west' and 'boundary to the south' both rendered as east (မုၢ်ထီၣ်)"}
+{"ref": "Joshua 15:5", "kind": "meaning", "severity": "medium", "note": "north boundary rendered as a second east boundary; Jordan spelled ယၤဒၤ not ယၢ်ဒ့ၣ်"}
+{"ref": "Joshua 15:6", "kind": "meaning", "severity": "medium", "note": "'stone of Reuben' lost; boundary 'went down to Benjamin, Mr Reuben's ...' ; 'went up' became 'came down'"}
+{"ref": "Joshua 15:8", "kind": "meaning", "severity": "medium", "note": "'on the west' and 'to the north' both rendered east; Jerusalem misspelled ယရူၤၡယၤ, Jebusites ယဘၤဧၤ"}
+{"ref": "Joshua 15:10", "kind": "meaning", "severity": "medium", "note": "'to the west' rendered east (မုၢ်ထီၣ်)"}
+{"ref": "Joshua 15:11", "kind": "meaning", "severity": "medium", "note": "'to the north' and 'to the west' both rendered east"}
+{"ref": "Joshua 15:13", "kind": "name", "severity": "low", "note": "Joshua spelled ယၤရှူၤ (Mason ယိၤရှူ); towns Kiriath Arba and Hebron given the personal honorific စီၤ"}
+{"ref": "Joshua 15:14", "kind": "loop", "severity": "high", "note": "list of the three Anakim repeated four times and cut off; 'drove out' rendered as 'brought'", "fix": "ဒီးစီၤကၤလ့းဟီထီၣ်ကွံာ်ပှၤဧနးအဖိခွါသၢဂၤ, စီၤရှ့ၡဲ, စီၤအဃံမ့ၣ်, ဒီးစီၤတးလမဲ, စီၤဧနးအစၢဲၣ်စၢ်တဖၣ်လီၤ."}
+{"ref": "Joshua 15:15", "kind": "meaning", "severity": "low", "note": "'formerly named' rendered as 'to this day people say'"}
+{"ref": "Joshua 15:16", "kind": "meaning", "severity": "high", "note": "'my daughter Achsah' rendered 'my son (ဖိခွါ) Mr Achsah'"}
+{"ref": "Joshua 15:17", "kind": "meaning", "severity": "high", "note": "Kenaz made the subject, Othniel garbled, 'Caleb's brother' rendered 'Caleb's father', 'daughter' rendered 'son'"}
+{"ref": "Joshua 15:18", "kind": "meaning", "severity": "medium", "note": "'ask for a field' rendered as asking for a road (ကျဲ); she persuades her father, not her husband; Caleb misspelled"}
+{"ref": "Joshua 15:19", "kind": "meaning", "severity": "medium", "note": "'upper and lower springs' rendered as 'above the spring' twice; lower lost"}
+{"ref": "Joshua 15:22", "kind": "name", "severity": "low", "note": "town names given the personal honorific စီၤ (systematic in this list)"}
+{"ref": "Joshua 15:23", "kind": "name", "severity": "low", "note": "towns given honorific စီၤ"}
+{"ref": "Joshua 15:26", "kind": "name", "severity": "low", "note": "towns given honorific စီၤ"}
+{"ref": "Joshua 15:28", "kind": "name", "severity": "low", "note": "towns given honorific စီၤ; Beer Sheba garbled"}
+{"ref": "Joshua 15:29", "kind": "name", "severity": "low", "note": "towns given honorific စီၤ"}
+{"ref": "Joshua 15:30", "kind": "name", "severity": "low", "note": "towns given honorific စီၤ"}
+{"ref": "Joshua 15:32", "kind": "name", "severity": "low", "note": "towns given honorific စီၤ; count phrase 'Mr Pa twenty-nine lands' garbled, villages rendered as 'its land'"}
+{"ref": "Joshua 15:33", "kind": "name", "severity": "low", "note": "towns given honorific စီၤ"}
+{"ref": "Joshua 15:34", "kind": "name", "severity": "low", "note": "towns given honorific စီၤ"}
+{"ref": "Joshua 15:35", "kind": "name", "severity": "low", "note": "towns given honorific စီၤ"}
+{"ref": "Joshua 15:36", "kind": "name", "severity": "low", "note": "towns given honorific စီၤ; 'Mr Pa fourteen' garbled"}
+{"ref": "Joshua 15:38", "kind": "name", "severity": "low", "note": "towns given honorific စီၤ"}
+{"ref": "Joshua 15:39", "kind": "name", "severity": "low", "note": "towns given honorific စီၤ; Lachish garbled"}
+{"ref": "Joshua 15:41", "kind": "meaning", "severity": "medium", "note": "'sixteen' rendered twelve (တဆံခံ)"}
+{"ref": "Joshua 15:42", "kind": "name", "severity": "low", "note": "towns given honorific စီၤ"}
+{"ref": "Joshua 15:43", "kind": "name", "severity": "low", "note": "towns given honorific စီၤ"}
+{"ref": "Joshua 15:44", "kind": "name", "severity": "low", "note": "towns given honorific စီၤ; 'nine' rendered ကထိ not ခွံ"}
+{"ref": "Joshua 15:47", "kind": "name", "severity": "high", "note": "'brook of Egypt' rendered 'mountain of Israel'; 'and the boundary' lost"}
+{"ref": "Joshua 15:48", "kind": "name", "severity": "low", "note": "towns given honorific စီၤ"}
+{"ref": "Joshua 15:50", "kind": "name", "severity": "low", "note": "towns given honorific စီၤ"}
+{"ref": "Joshua 15:51", "kind": "meaning", "severity": "medium", "note": "'eleven' rendered 'ten ten' (တဆံတဆံ)"}
+{"ref": "Joshua 15:52", "kind": "name", "severity": "low", "note": "towns given honorific စီၤ"}
+{"ref": "Joshua 15:53", "kind": "name", "severity": "low", "note": "towns given honorific စီၤ; Beth Tappuah garbled"}
+{"ref": "Joshua 15:54", "kind": "name", "severity": "low", "note": "towns incl. Hebron given honorific စီၤ"}
+{"ref": "Joshua 15:55", "kind": "name", "severity": "low", "note": "towns given honorific စီၤ"}
+{"ref": "Joshua 15:56", "kind": "name", "severity": "low", "note": "towns given honorific စီၤ"}
+{"ref": "Joshua 15:57", "kind": "name", "severity": "low", "note": "towns given honorific စီၤ"}
+{"ref": "Joshua 15:58", "kind": "name", "severity": "low", "note": "towns given honorific စီၤ"}
+{"ref": "Joshua 15:59", "kind": "meaning", "severity": "medium", "note": "'six' rendered as garbled ကီၢ်ဃံကီၢ်ဃၣ်; towns given honorific စီၤ"}
+{"ref": "Joshua 15:62", "kind": "meaning", "severity": "medium", "note": "'six' rendered four (လွံၢ်)"}
+{"ref": "Joshua 15:63", "kind": "name", "severity": "low", "note": "Jerusalem misspelled ယရူၤၡၣ် (Mason ယရူၤၡလ့ၣ်); Jebusites ယဘၤ"}
+{"done": "Joshua 15", "verses": 63, "flagged": 46}
+{"ref": "Joshua 16:1", "kind": "name", "severity": "high", "note": "Jordan and Jericho both rendered as Jerusalem (ယရူၤၡယၤ); Joseph garbled ယၤစူၤၡၢ် (Mason ယိၤသး); 'descendants' rendered 'fathers'"}
+{"ref": "Joshua 16:3", "kind": "meaning", "severity": "medium", "note": "'exits were to the west' rendered south"}
+{"ref": "Joshua 16:4", "kind": "name", "severity": "high", "note": "Manasseh replaced by a garbled Joseph form; says Ephraim are Joseph's fathers"}
+{"ref": "Joshua 16:6", "kind": "meaning", "severity": "medium", "note": "'westward' rendered east; 'from the north' lost"}
+{"ref": "Joshua 16:7", "kind": "name", "severity": "high", "note": "Jericho rendered Jerusalem; Jordan garbled ယံးဒယၣ်"}
+{"ref": "Joshua 16:8", "kind": "meaning", "severity": "medium", "note": "'westward' and 'to the west' rendered east; Ephraim misspelled အၤဖရိၤ with honorific"}
+{"ref": "Joshua 16:9", "kind": "meaning", "severity": "high", "note": "invented speech 'Mr Pa Ephraim said'; cities set apart for Ephraim inside Manasseh's inheritance not conveyed"}
+{"ref": "Joshua 16:10", "kind": "meaning", "severity": "medium", "note": "'not driven out' rendered 'did not kill'; forced labour rendered as တၢ်လုၢ်တၢ်အဒိၣ် (reads as priest/great offering); Canaanite misspelled ကယၤနး second time"}
+{"ref": "Joshua 17:1", "kind": "meaning", "severity": "medium", "note": "'for he was the firstborn of Joseph' garbled to 'and said, Mr Joseph's elder father'; Manasseh spelled မၤနၡါ"}
+{"ref": "Joshua 17:3", "kind": "meaning", "severity": "high", "note": "'only daughters' rendered 'one daughter'; the daughters' names introduced as sons and given male honorific စီၤ"}
+{"ref": "Joshua 17:4", "kind": "loop", "severity": "high", "note": "'the LORD said' repeated; inheritance rendered as priesthood (တၢ်လုၢ်အဒိၣ်); 'gave them' becomes 'gave him Judah'; brothers rendered fathers"}
+{"ref": "Joshua 17:5", "kind": "meaning", "severity": "medium", "note": "'apart from the land of Gilead and Bashan' rendered as 'is in Gilead and Bashan'; Jordan garbled"}
+{"ref": "Joshua 17:6", "kind": "meaning", "severity": "high", "note": "daughters rendered sons (ဖိခွါ) in first clause; Gilead said to remain with the daughters instead of the remaining descendants"}
+{"ref": "Joshua 17:7", "kind": "missing", "severity": "medium", "note": "Michmeth and 'opposite Shechem' lost; begins at Shechem"}
+{"ref": "Joshua 17:8", "kind": "meaning", "severity": "medium", "note": "inheritance rendered as priesthood (တၢ်လုၢ်တၢ်ဒိၣ်); towns given honorific စီၤ"}
+{"ref": "Joshua 17:9", "kind": "meaning", "severity": "medium", "note": "'ran north along the stream' rendered 'to the mountain'; 'exits to the west' rendered east"}
+{"ref": "Joshua 17:10", "kind": "meaning", "severity": "medium", "note": "'north for Manasseh' rendered east; 'on the north ... Asher' rendered south"}
+{"ref": "Joshua 17:13", "kind": "meaning", "severity": "medium", "note": "'grew strong' rendered 'gathered'"}
+{"ref": "Joshua 17:14", "kind": "meaning", "severity": "high", "note": "speaker is 'Mr Joshua Mr Mr Joshua' instead of the sons of Joseph; 'whom the LORD has blessed' rendered 'the LORD wronged us' (မၤကမၣ်)"}
+{"ref": "Joshua 17:15", "kind": "meaning", "severity": "medium", "note": "'forest' rendered hill; 'clear it' and 'too narrow for you' garbled"}
+{"ref": "Joshua 17:16", "kind": "missing", "severity": "high", "note": "'iron chariots' lost; hill country rendered with ကစူၤရံ (Syria); valley phrase repeated"}
+{"ref": "Joshua 17:17", "kind": "meaning", "severity": "high", "note": "'great power' rendered 'many hearts'; 'you will not have one allotment only' rendered 'you must not command yourselves wrongly'"}
+{"ref": "Joshua 17:18", "kind": "meaning", "severity": "high", "note": "forest rendered mountain; 'they have iron chariots and you are strong' replaced by 'so you make them rest, you must do good'"}
+{"done": "Joshua 16", "verses": 10, "flagged": 8}
+{"done": "Joshua 17", "verses": 18, "flagged": 15}
+{"ref": "Joshua 18:1", "kind": "meaning", "severity": "medium", "note": "'tent of meeting' rendered with the blessing/portion word (တၢ်အုၣ်က့ၤခီၣ်က့ၤ); 'Mr Pa Israel'; Shiloh ၡၤလၤ vs Mason ၡံလိၤ"}
+{"ref": "Joshua 18:3", "kind": "meaning", "severity": "medium", "note": "'how long will you delay to go in and possess' rendered 'will you return the land... where will you rest'"}
+{"ref": "Joshua 18:4", "kind": "meaning", "severity": "medium", "note": "'three men for each tribe' rendered 'three men from the land'; 'choose' rendered 'bring'"}
+{"ref": "Joshua 18:5", "kind": "name", "severity": "low", "note": "Joseph spelled ယၤစိာ် (Mason ယိၤသး)"}
+{"ref": "Joshua 18:6", "kind": "meaning", "severity": "high", "note": "'cast lots for you' rendered ဒုးထီဒါ (make war against you); 'write the land' rendered 'write yourselves into the wilderness'"}
+{"ref": "Joshua 18:7", "kind": "name", "severity": "high", "note": "Moses rendered 'the LORD's father Mr Shisha' (ၡံၡါ); 'half-tribe' rendered 'ten clans'; Reuben garbled; Jordan garbled"}
+{"ref": "Joshua 18:8", "kind": "meaning", "severity": "high", "note": "men 'carrying the land'; Joshua's command to survey garbled; 'cast lots' again rendered as making war against you"}
+{"ref": "Joshua 18:9", "kind": "meaning", "severity": "low", "note": "'seven portions in a book' rendered 'seven books'; camp rendered land"}
+{"ref": "Joshua 18:10", "kind": "meaning", "severity": "medium", "note": "'cast lots' and 'divided' rendered မၤဃူ (unite/gather)"}
+{"ref": "Joshua 18:11", "kind": "name", "severity": "low", "note": "Benjamin ဘံၣ်ယၤမ့ၤ, Joseph ယၤစိာ် misspelled"}
+{"ref": "Joshua 18:12", "kind": "name", "severity": "high", "note": "Jordan rendered Jerusalem; Jericho lost; north and west all rendered east"}
+{"ref": "Joshua 18:15", "kind": "meaning", "severity": "medium", "note": "'boundary at the south' and 'westward' rendered east"}
+{"ref": "Joshua 18:16", "kind": "meaning", "severity": "medium", "note": "Ben-hinnom garbled 'Mr Hinnom Mr Mu'; northward and south rendered east"}
+{"ref": "Joshua 18:17", "kind": "name", "severity": "low", "note": "'sons of Reuben' rendered 'Mr Pa Reuben's children'"}
+{"ref": "Joshua 18:18", "kind": "meaning", "severity": "medium", "note": "'northward' rendered east"}
+{"ref": "Joshua 18:19", "kind": "meaning", "severity": "medium", "note": "Salt Sea rendered 'hot sea'; 'in the south' and 'boundary of the south' rendered north"}
+{"ref": "Joshua 18:20", "kind": "name", "severity": "low", "note": "Jordan given honorific 'Mr' and garbled; inheritance rendered 'affairs'"}
+{"ref": "Joshua 18:21", "kind": "name", "severity": "high", "note": "Jericho rendered Jerusalem"}
+{"ref": "Joshua 18:26", "kind": "name", "severity": "low", "note": "towns given honorific စီၤ"}
+{"ref": "Joshua 18:27", "kind": "name", "severity": "low", "note": "towns given honorific စီၤ"}
+{"done": "Joshua 18", "verses": 28, "flagged": 20}
+{"ref": "Joshua 19:1", "kind": "name", "severity": "low", "note": "Simeon spelled ၡံမ့လး (Mason စူၤမ့းအိၣ်); inheritance rendered တၢ်မၤအသး (affairs), as throughout these chapters"}
+{"ref": "Joshua 19:3", "kind": "name", "severity": "low", "note": "towns given honorific စီၤ"}
+{"ref": "Joshua 19:7", "kind": "name", "severity": "low", "note": "towns given honorific စီၤ / 'Mr Pa'"}
+{"ref": "Joshua 19:8", "kind": "name", "severity": "high", "note": "Simeon rendered as Syria (စူၤရံ)"}
+{"ref": "Joshua 19:9", "kind": "meaning", "severity": "medium", "note": "comparison reversed: says Simeon had more than Judah, not that Judah's portion was too large; Simeon spelled စၤမ့ၤယၣ်"}
+{"ref": "Joshua 19:10", "kind": "meaning", "severity": "medium", "note": "'third lot' rendered 'ten ten' (တဆံတဆံ); Zebulun misspelled"}
+{"ref": "Joshua 19:14", "kind": "missing", "severity": "low", "note": "'toward the north' lost"}
+{"ref": "Joshua 19:17", "kind": "meaning", "severity": "medium", "note": "'fourth lot' rendered 'ten ten'"}
+{"ref": "Joshua 19:22", "kind": "meaning", "severity": "medium", "note": "'sixteen' rendered 'Mr Pa twelve'"}
+{"ref": "Joshua 19:23", "kind": "name", "severity": "high", "note": "Issachar rendered 'Mr Yizkael, Mr Pa Israel's fathers'; villages rendered houses"}
+{"ref": "Joshua 19:24", "kind": "meaning", "severity": "medium", "note": "'fifth lot' rendered with garbled number ဃံဂၤ (persons)"}
+{"ref": "Joshua 19:26", "kind": "name", "severity": "low", "note": "towns given honorific စီၤ"}
+{"ref": "Joshua 19:32", "kind": "meaning", "severity": "low", "note": "'sixth lot' rendered ဃံဂၤ, same garbled number as the fifth"}
+{"ref": "Joshua 19:34", "kind": "meaning", "severity": "medium", "note": "'Asher from the sea' rendered 'Asher to this day'"}
+{"ref": "Joshua 19:36", "kind": "name", "severity": "low", "note": "towns given honorific စီၤ"}
+{"ref": "Joshua 19:42", "kind": "name", "severity": "low", "note": "towns given honorific စီၤ"}
+{"ref": "Joshua 19:43", "kind": "name", "severity": "low", "note": "towns given honorific စီၤ"}
+{"ref": "Joshua 19:45", "kind": "name", "severity": "medium", "note": "town Jehud rendered 'Mr Judah'; 'sons of Berak' rendered 'Mr Barak'"}
+{"ref": "Joshua 19:47", "kind": "meaning", "severity": "medium", "note": "'renamed Leshem Dan after their father' garbled to 'said Leshem and Mr Dan, as the father's tribe'; 'went up' rendered 'came'"}
+{"ref": "Joshua 19:49", "kind": "meaning", "severity": "medium", "note": "'completed dividing the land by its boundaries' garbled; Nun rendered နိအၤ (Noah-like) with honorific"}
+{"ref": "Joshua 19:51", "kind": "name", "severity": "high", "note": "Eleazar the priest rendered 'the priest Mr Israel'; 'divided by lot' lost; 'entrance of the tent of meeting' rendered 'road of the house'; final clause cut off"}
+{"done": "Joshua 19", "verses": 51, "flagged": 21}
+{"ref": "Joshua 20:1", "kind": "meaning", "severity": "high", "note": "speaker swapped: 'Joshua said, the LORD said' instead of the LORD speaking to Joshua"}
+{"ref": "Joshua 20:2", "kind": "name", "severity": "high", "note": "Moses rendered Jacob (ယၤကိာ်); 'cities of refuge' rendered 'cities you will return to'"}
+{"ref": "Joshua 20:3", "kind": "meaning", "severity": "high", "note": "'by accident, without intent' rendered 'unjustly' (တတီတလိၤ), the opposite sense"}
+{"ref": "Joshua 20:4", "kind": "meaning", "severity": "medium", "note": "the one who flees rendered 'stranger'; city gate rendered 'Mr Pa's gate'; city elders rendered 'Mr Pa's fathers'"}
+{"ref": "Joshua 20:5", "kind": "meaning", "severity": "high", "note": "'struck his neighbor' rendered 'killed his father'; avenger 'pursues' rendered 'brings'; 'not hostile before or after' garbled to 'now not, now not'"}
+{"ref": "Joshua 20:6", "kind": "meaning", "severity": "high", "note": "'stands before the assembly for judgment' rendered 'stays in the wilderness to know justice'; 'until the high priest dies' rendered 'so that the priest will die'"}
+{"ref": "Joshua 20:7", "kind": "name", "severity": "high", "note": "Galilee rendered ကံၣ်စရ့လး (Israel-like); Mason ကၤလံၤလါ"}
+{"ref": "Joshua 20:8", "kind": "name", "severity": "high", "note": "Jordan and Jericho rendered Jerusalem, phrase repeated; Reuben rendered ရူၤၡယၤ"}
+{"ref": "Joshua 20:9", "kind": "extra", "severity": "high", "note": "ends 'they shall bring him out to the wilderness and kill him', contradicting the verse; 'by accident' again rendered 'unjustly'; 'cities of refuge' lost; 'until he stands before the assembly' lost"}
+{"done": "Joshua 20", "verses": 9, "flagged": 9}
+{"ref": "Joshua 21:1", "kind": "name", "severity": "high", "note": "Eleazar the priest rendered 'Mr Pa Israel'; Nun rendered နိအၤ"}
+{"ref": "Joshua 21:2", "kind": "name", "severity": "high", "note": "Moses rendered Jacob (ယၤကိာ်); 'at Shiloh in the land of Canaan' lost"}
+{"ref": "Joshua 21:3", "kind": "meaning", "severity": "medium", "note": "'from their inheritance' rendered 'from the priesthood' (တၢ်လုၢ်တၢ်အဒိၣ်)"}
+{"ref": "Joshua 21:4", "kind": "meaning", "severity": "medium", "note": "Kehathites and Aaron run together as 'Mr Kahas Mr Aaron Mr Mr Levi's fathers'; 'thirteen' rendered twelve; 'by lot' lost"}
+{"ref": "Joshua 21:5", "kind": "name", "severity": "high", "note": "tribe of Ephraim rendered Israel; 'half the tribe' and 'thirteen' both rendered 'ten ten'"}
+{"ref": "Joshua 21:6", "kind": "meaning", "severity": "medium", "note": "'half the tribe' rendered ten; 'thirteen' rendered 'ten ten'; 'by lot' rendered 'by opposing' (ထီဒါ); Naphtali spelled like Ephraim"}
+{"ref": "Joshua 21:8", "kind": "name", "severity": "high", "note": "Moses rendered Jacob; 'by lot' rendered 'by opposing'"}
+{"ref": "Joshua 21:9", "kind": "missing", "severity": "medium", "note": "'calling them by name' reduced to 'and said,'; Simeon misspelled"}
+{"ref": "Joshua 21:10", "kind": "loop", "severity": "low", "note": "'it is the first share' said twice"}
+{"ref": "Joshua 21:12", "kind": "meaning", "severity": "medium", "note": "'given to Caleb in his inheritance' rendered 'Caleb placed it like the priesthood'; 'Mr Mr' and 'Mr Pa' noise"}
+{"ref": "Joshua 21:13", "kind": "name", "severity": "high", "note": "'sons of Aaron the priest' rendered 'sons of Mr Aaron Mr Shishan, Mr Pa Israel's fathers'; Libnah given honorific"}
+{"ref": "Joshua 21:14", "kind": "name", "severity": "low", "note": "towns given honorific စီၤ"}
+{"ref": "Joshua 21:16", "kind": "meaning", "severity": "low", "note": "'these two tribes' rendered 'these two Mr Pa'; nine as ကထိ"}
+{"ref": "Joshua 21:17", "kind": "name", "severity": "medium", "note": "Gibeah and Gibeon both rendered ဃံးဘဧၤ; Gibeon lost"}
+{"ref": "Joshua 21:18", "kind": "name", "severity": "low", "note": "towns given honorific စီၤ"}
+{"ref": "Joshua 21:21", "kind": "meaning", "severity": "high", "note": "Shechem, city of refuge and pasturelands lost; replaced by 'gave him Mr Pa Aaron, Mr Ephraim, Mr Gezer, Mr Gezer in Syria Israel'"}
+{"ref": "Joshua 21:23", "kind": "name", "severity": "low", "note": "Dan and Gibbethon given honorific စီၤ"}
+{"ref": "Joshua 21:26", "kind": "meaning", "severity": "low", "note": "'remaining' lost; phrase repeated"}
+{"ref": "Joshua 21:27", "kind": "name", "severity": "high", "note": "Golan rendered 'Mr Pa Gershon'; 'half the tribe' rendered 'ten clans'; city of refuge garbled; 'two cities' rendered 'two Mr Pa'"}
+{"ref": "Joshua 21:29", "kind": "name", "severity": "low", "note": "towns given honorific စီၤ"}
+{"ref": "Joshua 21:32", "kind": "name", "severity": "medium", "note": "Galilee rendered ကံၣ်စရ့လး; Kedesh given 'Mr Pa'; 'the killer' repeated"}
+{"ref": "Joshua 21:36", "kind": "name", "severity": "low", "note": "Jahzah given honorific; Reuben spelled ရူၤၡၣ်"}
+{"ref": "Joshua 21:37", "kind": "name", "severity": "low", "note": "towns given honorific စီၤ"}
+{"ref": "Joshua 21:38", "kind": "missing", "severity": "low", "note": "'city of refuge' and pasturelands lost; towns given 'Mr Pa'"}
+{"ref": "Joshua 21:39", "kind": "name", "severity": "low", "note": "towns given honorific စီၤ"}
+{"ref": "Joshua 21:41", "kind": "meaning", "severity": "medium", "note": "'forty-eight' rendered 'forty-four houses'"}
+{"ref": "Joshua 21:42", "kind": "extra", "severity": "high", "note": "invented 'Mr Pa commanded thus, and Mr Aaron said'"}
+{"ref": "Joshua 21:43", "kind": "extra", "severity": "high", "note": "invented 'Mr Aaron said'; 'took possession' rendered 'made them gather'"}
+{"ref": "Joshua 21:44", "kind": "extra", "severity": "high", "note": "invented 'Mr Shishash said'; 'kept them safe' rendered 'hid them'; 'no one stood against them' rendered 'no one gathered with them'"}
+{"done": "Joshua 21", "verses": 45, "flagged": 29}
+{"ref": "Joshua 22:2", "kind": "name", "severity": "high", "note": "Moses rendered Jacob (ယၤကိာ်); 'kept all that he commanded' rendered 'placed yourselves as he placed'"}
+{"ref": "Joshua 22:3", "kind": "meaning", "severity": "low", "note": "'for many days until now' rendered 'today now'; brothers rendered fathers"}
+{"ref": "Joshua 22:4", "kind": "name", "severity": "high", "note": "Moses rendered 'Mr Shidan' (ၡံဒၣ်); Jordan rendered ယၤဒၣ်"}
+{"ref": "Joshua 22:5", "kind": "name", "severity": "high", "note": "Moses rendered 'Mr Shishay' (ၡံၡး); 'hold fast to Him' rendered 'command him'; 'all your being' rendered heart again"}
+{"ref": "Joshua 22:6", "kind": "meaning", "severity": "medium", "note": "'blessed them' rendered လုၢ်ထီၣ် (offered them up)"}
+{"ref": "Joshua 22:7", "kind": "name", "severity": "high", "note": "Moses rendered 'Mr Shishan'; 'to the west' rendered with the south word"}
+{"ref": "Joshua 22:8", "kind": "meaning", "severity": "high", "note": "goods/herds/silver/gold/garments list garbled (stones, donkeys, 'great offering'); 'divide the spoil of your enemies' rendered 'gather your enemies with your brothers'"}
+{"ref": "Joshua 22:9", "kind": "name", "severity": "high", "note": "Moses rendered 'Mr Shechem'; half-tribe rendered 'ten clans'; inheritance rendered 'land they commanded'"}
+{"ref": "Joshua 22:10", "kind": "meaning", "severity": "medium", "note": "half-tribe of Manasseh rendered 'ten clans'"}
+{"ref": "Joshua 22:11", "kind": "meaning", "severity": "medium", "note": "half-tribe rendered 'ten clans'; 'at the border' lost"}
+{"ref": "Joshua 22:14", "kind": "meaning", "severity": "medium", "note": "'ten leaders' rendered 'Mr Pa ten ten'"}
+{"ref": "Joshua 22:17", "kind": "meaning", "severity": "medium", "note": "'a plague struck the congregation' rendered 'the enemy of the earth came to the LORD's house'; Peor garbled"}
+{"ref": "Joshua 22:18", "kind": "meaning", "severity": "medium", "note": "'tomorrow His anger will flare' rendered 'today'"}
+{"ref": "Joshua 22:19", "kind": "meaning", "severity": "high", "note": "'do not rebel against the LORD/us' rendered 'you must not kill the LORD, must not kill us'"}
+{"ref": "Joshua 22:20", "kind": "meaning", "severity": "high", "note": "'taking devoted things' lost; 'anger fell on the congregation' rendered 'brought out all Israel'; 'he alone bore his guilt' lost"}
+{"ref": "Joshua 22:21", "kind": "meaning", "severity": "medium", "note": "half-tribe rendered 'ten ten'; 'answered' rendered 'said'"}
+{"ref": "Joshua 22:22", "kind": "meaning", "severity": "medium", "note": "'do not let Him spare us today' rendered 'let us not wrong people today'"}
+{"ref": "Joshua 22:23", "kind": "meaning", "severity": "medium", "note": "'let the LORD Himself require it' rendered 'let the LORD say, let him return'; grain and peace offerings garbled"}
+{"ref": "Joshua 22:24", "kind": "meaning", "severity": "medium", "note": "'out of concern, fearing' rendered 'so that you do not know'; 'tomorrow' rendered today; 'what have you to do with' rendered 'what do you do'"}
+{"ref": "Joshua 22:25", "kind": "meaning", "severity": "medium", "note": "Jordan lost (ယံၤဒၣ်); 'no share in the LORD' rendered 'do not please the LORD'; 'cease from fearing' rendered 'not know'"}
+{"ref": "Joshua 22:26", "kind": "meaning", "severity": "low", "note": "'sacrifices' rendered 'blessing'"}
+{"ref": "Joshua 22:27", "kind": "meaning", "severity": "medium", "note": "'witness' and 'sacrifices/peace offerings' rendered 'blessing'; 'tomorrow' rendered today"}
+{"ref": "Joshua 22:28", "kind": "meaning", "severity": "high", "note": "'what is this altar' rendered 'what is this blessing, who is it'; 'replica of the altar' rendered 'the glory of the LORD'; witness rendered commandment"}
+{"ref": "Joshua 22:29", "kind": "meaning", "severity": "medium", "note": "offerings list garbled and repeated; 'that stands before His tabernacle' rendered 'in the place of the earth'"}
+{"ref": "Joshua 22:30", "kind": "meaning", "severity": "high", "note": "'it was good in their sight' rendered 'they wronged him' (မၤကမၣ်အီၤ)"}
+{"ref": "Joshua 22:31", "kind": "name", "severity": "high", "note": "Phinehas rendered 'Mr Israel Mr Phinehas'; 'son of Eleazar the priest' lost"}
+{"ref": "Joshua 22:32", "kind": "name", "severity": "high", "note": "'Mr Pa Israel Mr Phinehas'; Eleazar lost; 'sons of Israel' rendered ပှၤအီၣ်လဲၣ်ဖိ"}
+{"ref": "Joshua 22:33", "kind": "meaning", "severity": "high", "note": "'the matter was good in their sight' rendered 'Israel said'; 'go up in battle to destroy the land' rendered 'bring the land'"}
+{"ref": "Joshua 22:34", "kind": "meaning", "severity": "medium", "note": "'called the altar' rendered 'said'; witness rendered blessing"}
+{"done": "Joshua 22", "verses": 34, "flagged": 29}
+{"ref": "Joshua 23:1", "kind": "meaning", "severity": "medium", "note": "'Joshua was old in years' rendered 'Joshua was lifted up on one day'; 'given rest from enemies' rendered 'placed Israel among enemies'"}
+{"ref": "Joshua 23:2", "kind": "meaning", "severity": "medium", "note": "'I am old, advanced in days' rendered 'I have rested, today I have rested'; judges rendered 'Mr Pa'"}
+{"ref": "Joshua 23:3", "kind": "meaning", "severity": "medium", "note": "'who has fought for you' rendered 'who gathered for you'"}
+{"ref": "Joshua 23:4", "kind": "meaning", "severity": "high", "note": "'from the Jordan ... to the great sea' rendered 'in Judah and in Israel'; 'nations I have destroyed' and inheritance lost"}
+{"ref": "Joshua 23:6", "kind": "name", "severity": "high", "note": "Moses rendered Jacob; Teaching rendered blessing; 'to the left' rendered 'to the Syria hand' (စုစူၤရံ)"}
+{"ref": "Joshua 23:7", "kind": "meaning", "severity": "medium", "note": "negation dropped on 'mention the names of their gods'; 'bow down' rendered 'turn away from'"}
+{"ref": "Joshua 23:9", "kind": "meaning", "severity": "high", "note": "'great and strong nations' rendered 'many people and great priests'; 'drive out' rendered 'bring'; 'no one has stood before you' rendered 'no one gathered among you'"}
+{"ref": "Joshua 23:12", "kind": "extra", "severity": "medium", "note": "inserted 'the LORD said'; 'intermarry' rendered 'act like them'"}
+{"ref": "Joshua 23:13", "kind": "meaning", "severity": "medium", "note": "'no longer drive out' rendered 'will not bring nations to you'; snare/trap/scourge list garbled (donkey, oath)"}
+{"ref": "Joshua 23:14", "kind": "meaning", "severity": "medium", "note": "'not one word has failed, all have come' rendered 'all people came to you, not one person'"}
+{"ref": "Joshua 23:15", "kind": "meaning", "severity": "high", "note": "'all the evil words' rendered 'all the good things'; 'destroyed you from the good land' rendered 'kill you on the earth'"}
+{"ref": "Joshua 23:16", "kind": "meaning", "severity": "medium", "note": "'bow down to them' rendered 'clean it away'; 'swiftly' lost"}
+{"done": "Joshua 23", "verses": 16, "flagged": 12}
+{"ref": "Joshua 24:2", "kind": "meaning", "severity": "medium", "note": "'beyond the river' rendered 'in the water'; 'other gods' rendered 'all gods'; Abraham garbled အၤဘရိၤ"}
+{"ref": "Joshua 24:3", "kind": "name", "severity": "high", "note": "Abraham rendered Aaron (အၤဟရိၣ်); 'beyond the river' rendered 'from the water'; 'multiplied his offspring' rendered 'gathered his blood'; Isaac garbled"}
+{"ref": "Joshua 24:4", "kind": "name", "severity": "high", "note": "Jacob's descent to Egypt rendered as 'Jacob and Esau's sons returned to Israel'; Isaac garbled; Seir garbled"}
+{"ref": "Joshua 24:5", "kind": "name", "severity": "high", "note": "'I struck Egypt' rendered 'I destroyed Israel'"}
+{"ref": "Joshua 24:6", "kind": "name", "severity": "high", "note": "'out of Egypt' rendered 'into Israel'; Red Sea rendered 'north to Pinzaru'; chariots rendered 'Mr Pa', horses rendered valley"}
+{"ref": "Joshua 24:7", "kind": "name", "severity": "high", "note": "Egyptians rendered Israelites twice; 'covered them' rendered 'heated them'"}
+{"ref": "Joshua 24:8", "kind": "meaning", "severity": "low", "note": "'they fought against you' rendered 'went to you'; Amorites spelled ဧၤမ့ၤ (Mason အမိၢ်); Jordan garbled"}
+{"ref": "Joshua 24:9", "kind": "name", "severity": "high", "note": "Moab rendered ယၤဘံၣ်; 'to curse you' rendered 'to pray for you'"}
+{"ref": "Joshua 24:10", "kind": "meaning", "severity": "high", "note": "'I did not listen to Balaam' rendered 'I did not kill Balaam'; 'rescued you' rendered 'set you up'"}
+{"ref": "Joshua 24:11", "kind": "name", "severity": "high", "note": "'crossed the Jordan and came to Jericho' rendered 'came up to Jerusalem'; men of Jericho rendered men of Jerusalem"}
+{"ref": "Joshua 24:12", "kind": "meaning", "severity": "medium", "note": "hornet unclear (ကလူးဖိ); 'bow' rendered mountain"}
+{"ref": "Joshua 24:13", "kind": "meaning", "severity": "medium", "note": "vineyards and olive groves rendered 'wine water and olive water'; 'you eat from them' rendered 'you rest in them'"}
+{"ref": "Joshua 24:14", "kind": "name", "severity": "high", "note": "'in Egypt' rendered 'in Israel'; 'fear the LORD' rendered 'love'; 'beyond the river' rendered 'in the water'"}
+{"ref": "Joshua 24:15", "kind": "meaning", "severity": "medium", "note": "conditional 'if it is evil in your eyes to serve' garbled to 'you must serve the LORD, if your heart is troubled'; 'the gods your ancestors served' reduced to 'your ancestors'"}
+{"ref": "Joshua 24:16", "kind": "meaning", "severity": "high", "note": "speaker rendered 'the king (Mr Pa)'; 'far be it from us to abandon the LORD' garbled to 'let us wrong the LORD and serve gods'"}
+{"ref": "Joshua 24:17", "kind": "name", "severity": "high", "note": "Egypt rendered Israel; 'house of slavery' rendered 'house of trouble'; 'great signs' rendered 'blessings in our happiness'"}
+{"ref": "Joshua 24:18", "kind": "name", "severity": "high", "note": "subject 'the LORD drove out' rendered 'Mr Amarin (the Amorite) drove out'"}
+{"ref": "Joshua 24:19", "kind": "meaning", "severity": "high", "note": "'You cannot serve the LORD' lost its negation; 'jealous' garbled; 'will not bear your sins' rendered 'let you not hide your sins'"}
+{"ref": "Joshua 24:20", "kind": "meaning", "severity": "medium", "note": "'consume you after He has done good' rendered 'kill you, and do good to you, and wrong you'"}
+{"ref": "Joshua 24:24", "kind": "meaning", "severity": "medium", "note": "'obey His voice' rendered 'command his death' (မၤလိာ်အသံ)"}
+{"ref": "Joshua 24:25", "kind": "meaning", "severity": "low", "note": "'law and judgment' rendered 'covenant and blessing'"}
+{"ref": "Joshua 24:26", "kind": "meaning", "severity": "medium", "note": "'wrote these words' rendered 'said'; 'large stone' rendered 'many stones'; terebinth rendered 'water pool'; book rendered 'blessing of God book'"}
+{"ref": "Joshua 24:27", "kind": "meaning", "severity": "high", "note": "'lest you deny your God' rendered 'lest you kill your God'; witness rendered blessing"}
+{"ref": "Joshua 24:28", "kind": "meaning", "severity": "medium", "note": "'sent the people away to their inheritance' rendered 'brought the people to their priesthood'"}
+{"ref": "Joshua 24:29", "kind": "meaning", "severity": "high", "note": "'servant of the LORD' rendered 'the LORD's father'; '110 years' rendered 'ten ten'; Nun garbled"}
+{"ref": "Joshua 24:30", "kind": "meaning", "severity": "high", "note": "'buried him' rendered 'killed him' (မၤသံကွံာ်); inheritance rendered priesthood; 'north of Mount Gaash' rendered 'on top of'"}
+{"ref": "Joshua 24:31", "kind": "meaning", "severity": "medium", "note": "'the elders who outlived Joshua' rendered 'Joshua who lived in Joshua's years'; Joshua spelled ယဟိၤရှူ"}
+{"ref": "Joshua 24:32", "kind": "meaning", "severity": "high", "note": "Joseph's bones 'buried' rendered 'killed'; Egypt rendered Israel; 'hundred pieces of silver' rendered 'hundred donkeys'; inheritance rendered priesthood"}
+{"ref": "Joshua 24:33", "kind": "meaning", "severity": "high", "note": "'buried him' rendered 'killed him'; Ephraim garbled အၤဖၤရၤ"}
+{"done": "Joshua 24", "verses": 33, "flagged": 27}
+{"ref": "Judges 1:1", "kind": "meaning", "severity": "medium", "note": "'asked the LORD' rendered 'knew the LORD'; 'who will go up first to fight' rendered 'who will return to our places to the Canaanites'"}
+{"ref": "Judges 1:2", "kind": "meaning", "severity": "low", "note": "'will go up' rendered 'will come down'"}
+{"ref": "Judges 1:3", "kind": "name", "severity": "high", "note": "Simeon rendered Syria (စူၤရံ); 'brother' lost"}
+{"ref": "Judges 1:4", "kind": "meaning", "severity": "medium", "note": "'ten thousand' rendered one thousand (တကထိ)"}
+{"ref": "Judges 1:5", "kind": "meaning", "severity": "low", "note": "'fought with him' rendered 'went with him'"}
+{"ref": "Judges 1:6", "kind": "meaning", "severity": "medium", "note": "'fled' rendered 'went'; 'pursued and captured' rendered 'brought and put down'; toes lost (hand repeated)"}
+{"ref": "Judges 1:7", "kind": "meaning", "severity": "high", "note": "'gather scraps under my table' rendered 'brought trouble in my Syria (စူၤရံ)'"}
+{"ref": "Judges 1:8", "kind": "extra", "severity": "medium", "note": "'captured it, struck it with the sword' lost; adds 'burned the king with fire'"}
+{"ref": "Judges 1:9", "kind": "meaning", "severity": "medium", "note": "'went down to fight' rendered 'returned to kill'; Negev rendered 'seven lands'; lowland rendered north"}
+{"ref": "Judges 1:11", "kind": "meaning", "severity": "low", "note": "'whose name earlier was' rendered 'the head of the house of Debir is'"}
+{"ref": "Judges 1:12", "kind": "meaning", "severity": "high", "note": "'my daughter Acsah' rendered 'my son Mr Acsah'"}
+{"ref": "Judges 1:13", "kind": "meaning", "severity": "high", "note": "Kenaz made the subject; 'Caleb's younger brother' rendered 'Caleb's father'; 'Caleb gave his daughter' rendered 'the LORD gave him his son'"}
+{"ref": "Judges 1:14", "kind": "meaning", "severity": "medium", "note": "'urged him to ask her father for a field' rendered 'give her father the land'"}
+{"ref": "Judges 1:15", "kind": "extra", "severity": "medium", "note": "inserted 'O LORD'; 'upper and lower springs' rendered 'on the water' twice"}
+{"ref": "Judges 1:16", "kind": "meaning", "severity": "medium", "note": "Kenite/brother-in-law rendered 'Moses Mr Kenaz'; 'city of palm trees' rendered 'hot land'; desert rendered road"}
+{"ref": "Judges 1:17", "kind": "name", "severity": "high", "note": "Simeon rendered Syria; 'renamed it Horam' rendered 'said Mr Pa Ara'"}
+{"ref": "Judges 1:18", "kind": "missing", "severity": "low", "note": "'its territory' lost three times"}
+{"ref": "Judges 1:19", "kind": "meaning", "severity": "high", "note": "'the LORD was with Judah' rendered 'Judah acted like the LORD'; 'could not dispossess ... iron chariots' rendered 'did not gather people ... with donkeys'"}
+{"ref": "Judges 1:20", "kind": "name", "severity": "high", "note": "Moses rendered 'Mr Shisha' (ၡံၡါ); Hebron given honorific; 'dispossessed' rendered 'brought'"}
+{"ref": "Judges 1:22", "kind": "name", "severity": "low", "note": "Joseph rendered ယၤစိာ် and 'Joseph's fathers'"}
+{"ref": "Judges 1:23", "kind": "meaning", "severity": "medium", "note": "'captured' rendered 'carried'; 'earlier was Luz' rendered 'today is Luz'"}
+{"ref": "Judges 1:24", "kind": "meaning", "severity": "high", "note": "'saw a man going out' lost; 'show us the entrance' garbled; 'we will be kind to you' rendered 'we will wrong you'"}
+{"ref": "Judges 1:26", "kind": "meaning", "severity": "low", "note": "'built a city' rendered 'made a city-person'; 'that name remains' half lost"}
+{"ref": "Judges 1:27", "kind": "name", "severity": "low", "note": "towns given honorific စီၤ; land rendered wilderness"}
+{"ref": "Judges 1:28", "kind": "meaning", "severity": "medium", "note": "'became strong' rendered 'gathered'; forced labour rendered priesthood (တၢ်လုၢ်တၢ်အဒိၣ်)"}
+{"ref": "Judges 1:29", "kind": "meaning", "severity": "low", "note": "'in Gezer among them' rendered 'in the mountain'"}
+{"ref": "Judges 1:30", "kind": "meaning", "severity": "medium", "note": "'forced laborers' rendered 'commanders' (ပှၤမၤလိာ်တၢ်)"}
+{"ref": "Judges 1:31", "kind": "name", "severity": "low", "note": "cities given honorific စီၤ as if persons"}
+{"ref": "Judges 1:34", "kind": "meaning", "severity": "medium", "note": "'did not let them come down to the lowlands' rendered 'did not let them return to the hill country'"}
+{"ref": "Judges 1:35", "kind": "meaning", "severity": "medium", "note": "'house of Joseph grew strong and they became forced laborers' rendered 'Joseph's fathers commanded him and returned into his hand'"}
+{"done": "Judges 1", "verses": 36, "flagged": 30}
+{"ref": "Judges 2:1", "kind": "name", "severity": "high", "note": "'brought you up from Egypt' rendered 'from Israel'; 'came up' rendered 'came down'; Bochim garbled"}
+{"ref": "Judges 2:3", "kind": "meaning", "severity": "medium", "note": "'drive them out' rendered 'kill'; 'thorns and snares' rendered 'trouble, will bring you'"}
+{"ref": "Judges 2:4", "kind": "meaning", "severity": "medium", "note": "'cried with a loud voice and wept' rendered 'brought things and begged, begged'; people rendered 'Mr Pa Israel'"}
+{"ref": "Judges 2:5", "kind": "meaning", "severity": "high", "note": "'offered sacrifices to the LORD' rendered 'did wrong there' (မၤကမၣ်)"}
+{"ref": "Judges 2:6", "kind": "extra", "severity": "medium", "note": "adds 'Mr Joshua went to his land'; inheritance rendered fathers' land"}
+{"ref": "Judges 2:7", "kind": "meaning", "severity": "medium", "note": "'the elders who outlived Joshua' rendered as Joshua living in Joshua's years (same garble as Joshua 24:31); Joshua spelled ယဟိၤရှူ"}
+{"ref": "Judges 2:8", "kind": "meaning", "severity": "medium", "note": "'110' rendered 'ten ten'"}
+{"ref": "Judges 2:9", "kind": "meaning", "severity": "high", "note": "'they buried him' rendered 'they killed him' (မၤသံကွံာ်)"}
+{"ref": "Judges 2:10", "kind": "meaning", "severity": "medium", "note": "'that generation gathered to their ancestors, a new generation arose' rendered 'today many people gathered with their fathers ... gathered with him'"}
+{"ref": "Judges 2:12", "kind": "name", "severity": "high", "note": "Egypt rendered Israel; 'bowed down' rendered 'cleaned away'; 'provoked the LORD' rendered 'destroyed the LORD'"}
+{"ref": "Judges 2:14", "kind": "meaning", "severity": "medium", "note": "raiders rendered killers; 'could no longer stand against enemies' garbled to 'killed him in the enemy's hand'"}
+{"ref": "Judges 2:15", "kind": "extra", "severity": "high", "note": "inserted 'Mr Saul said'; 'great distress' kept"}
+{"ref": "Judges 2:16", "kind": "extra", "severity": "high", "note": "inserted 'Mr Shishay said'; judges rendered witnesses; 'rescued' rendered 'set up'"}
+{"ref": "Judges 2:17", "kind": "meaning", "severity": "medium", "note": "'did not listen to their judges' rendered 'were not troubled by their kings'; 'in obedience to the commandments' rendered 'heard the covenant'"}
+{"ref": "Judges 2:18", "kind": "meaning", "severity": "medium", "note": "'rescued the people from enemies' rendered 'set up people from the enemies'"}
+{"ref": "Judges 2:19", "kind": "meaning", "severity": "medium", "note": "judge rendered priest; 'do worse than their ancestors' rendered 'did wrong like their ancestors'"}
+{"ref": "Judges 2:20", "kind": "extra", "severity": "high", "note": "inserted 'Mr Aaron said'; 'not listened to my voice' rendered 'not heard my death' (သံ)"}
+{"ref": "Judges 2:21", "kind": "meaning", "severity": "medium", "note": "'nations Joshua left behind' rendered 'nations Joshua brought'"}
+{"ref": "Judges 2:22", "kind": "meaning", "severity": "low", "note": "'test' rendered 'know'; 'keep the way' rendered 'set up the way'"}
+{"ref": "Judges 2:23", "kind": "extra", "severity": "high", "note": "inserted 'Mr Joshua said'; 'left the nations, not driving them out quickly' rendered 'made them gather and did not make them gather'"}
+{"done": "Judges 2", "verses": 23, "flagged": 20}
+{"ref": "Judges 3:1", "kind": "meaning", "severity": "medium", "note": "'to test' rendered 'to know'; 'wars of the Canaanites' rendered 'way of the Canaanites'"}
+{"ref": "Judges 3:2", "kind": "meaning", "severity": "medium", "note": "'for the sake of the generations' rendered 'because of Israel's twenty years'"}
+{"ref": "Judges 3:3", "kind": "name", "severity": "high", "note": "Philistines rendered Pharaoh's people (ဖၤရိၤ); 'five' garbled; Hivites lost"}
+{"ref": "Judges 3:4", "kind": "meaning", "severity": "high", "note": "'whether they would obey the commandments' rendered 'whether they would wrong the LORD's ...'"}
+{"ref": "Judges 3:6", "kind": "meaning", "severity": "high", "note": "daughters rendered sons throughout: 'gave their own daughters to their sons' rendered 'gave their sons'"}
+{"ref": "Judges 3:8", "kind": "extra", "severity": "high", "note": "'Mr Aaron said' inserted twice; 'anger of the LORD burned' rendered 'Israel wronged people'; 'eight years' rendered four"}
+{"ref": "Judges 3:9", "kind": "meaning", "severity": "medium", "note": "'younger brother of Caleb' rendered 'Caleb's father'; 'rescued them' rendered 'set him up'"}
+{"ref": "Judges 3:10", "kind": "meaning", "severity": "high", "note": "'he judged Israel' rendered 'he wronged Israel'; 'hand was strong against' rendered 'hand gathered for'"}
+{"ref": "Judges 3:12", "kind": "meaning", "severity": "medium", "note": "'strengthened Eglon against Israel' rendered 'made Eglon good for Israel'; 'because they had done evil' rendered 'so he would wrong the LORD'; Moab spelled မါဘၤ (Mason မိၤအး)"}
+{"ref": "Judges 3:13", "kind": "meaning", "severity": "medium", "note": "'struck Israel' rendered 'killed'; 'took the city of palms' rendered 'gathered the hot land'; Ammon/Amalek garbled"}
+{"ref": "Judges 3:14", "kind": "meaning", "severity": "medium", "note": "'eighteen' rendered twelve; Moab rendered မံၣ်, Eglon ဧၤဃံၣ်"}
+{"ref": "Judges 3:15", "kind": "name", "severity": "high", "note": "Ehud named with Eglon's form (ဧၤဃံၣ်); 'left-handed' rendered 'Syria-handed' (စုစူၤရံ); present rendered with the deliverance word"}
+{"ref": "Judges 3:16", "kind": "meaning", "severity": "high", "note": "'a sword with two edges' rendered 'twenty swords'; 'on his right thigh under his clothing' garbled"}
+{"ref": "Judges 3:17", "kind": "meaning", "severity": "high", "note": "'a very fat/strong man' rendered 'a great priest'; present rendered deliverance word"}
+{"ref": "Judges 3:18", "kind": "meaning", "severity": "medium", "note": "'sent away the people' rendered 'brought the people'"}
+{"ref": "Judges 3:19", "kind": "meaning", "severity": "medium", "note": "carved pillars rendered pillow; 'secret word' rendered 'word of glory'; 'went out' rendered 'returned'"}
+{"ref": "Judges 3:20", "kind": "meaning", "severity": "medium", "note": "'sitting alone in the summer chamber' rendered 'Ehud gathered in the dry season'; 'rose from his throne' rendered 'went down'"}
+{"ref": "Judges 3:21", "kind": "meaning", "severity": "high", "note": "'left hand' lost; 'right thigh' and 'belly' rendered pillow"}
+{"ref": "Judges 3:23", "kind": "meaning", "severity": "medium", "note": "'closed the doors and locked' rendered 'guards were angry and valley'd him'; porch rendered house"}
+{"ref": "Judges 3:24", "kind": "meaning", "severity": "medium", "note": "servants rendered fathers; 'relieving himself' rendered 'happy in the upper room'"}
+{"ref": "Judges 3:25", "kind": "meaning", "severity": "high", "note": "'waited until ashamed' rendered 'he destroyed him'; key lost; master rendered father"}
+{"ref": "Judges 3:26", "kind": "meaning", "severity": "medium", "note": "'escaped while they were in confusion' rendered 'brought, came valley'; carved pillars lost; Seirah garbled"}
+{"ref": "Judges 3:27", "kind": "meaning", "severity": "medium", "note": "'sounded the trumpet' rendered ပျၢ်ထးခိၣ် (unclear); 'went down' rendered 'came'; 'he was before them' rendered 'went to his head'"}
+{"ref": "Judges 3:28", "kind": "meaning", "severity": "medium", "note": "'Follow me' rendered 'bring me'; 'captured the fords' rendered 'set up'; 'no one let anyone cross' rendered 'did not bring people'"}
+{"ref": "Judges 3:29", "kind": "meaning", "severity": "high", "note": "'no one escaped' rendered 'killed not one'; 'ten thousand' rendered a thousand"}
+{"ref": "Judges 3:30", "kind": "meaning", "severity": "medium", "note": "'eighty years' rendered forty; 'Moab was subdued' rendered 'Mr Moab united it'"}
+{"ref": "Judges 3:31", "kind": "meaning", "severity": "high", "note": "'he also rescued Israel' rendered 'destroyed Israel'; 'six hundred' rendered four hundred; Shamgar called a Philistine's father; oxgoad lost"}
+{"done": "Judges 3", "verses": 31, "flagged": 27}
+{"ref": "Judges 4:1", "kind": "name", "severity": "low", "note": "Ehud spelled ဧၤဃူး (Mason အ့ဟူာ်); 'continued to' lost"}
+{"ref": "Judges 4:3", "kind": "meaning", "severity": "medium", "note": "'nine hundred iron chariots' rendered 'oil (သိ) a thousand'"}
+{"ref": "Judges 4:4", "kind": "meaning", "severity": "high", "note": "'was judging Israel' rendered 'was wronging Israel' (မၤကမၣ်); Deborah given male honorific စီၤ"}
+{"ref": "Judges 4:5", "kind": "meaning", "severity": "high", "note": "'judged' and 'came for judgment' rendered 'wronged' and 'came to do wrong'; palm tree rendered mountain"}
+{"ref": "Judges 4:6", "kind": "missing", "severity": "high", "note": "'she sent and called Barak son of Abinoam from Kedesh in Naphtali, and said to him' lost; 'ten thousand' rendered a thousand"}
+{"ref": "Judges 4:7", "kind": "meaning", "severity": "medium", "note": "'ten thousand' rendered 'thousand thousand'; 'his chariots and his people' lost; Jabin spelled ယၤဘ့လး"}
+{"ref": "Judges 4:8", "kind": "meaning", "severity": "high", "note": "'I will not go' lost its negation (ယကဟဲဘၣ် without တ), so both clauses say 'I will go'", "fix": "ဒီးစီၤဘါရးစံးဝဲဒၣ်, နမ့ၢ်လဲၤဒီးယၤဒီး, ယကလဲၤလီၤ. မ့မ့ၢ်နမ့ၢ်တလဲၤဘၣ်ဒီးယၤဘၣ်ဒီး, ယတလဲၤဘၣ်."}
+{"ref": "Judges 4:9", "kind": "meaning", "severity": "high", "note": "'into the hands of a woman' rendered 'into the hands of fathers' (ပၢ်ဖိ)"}
+{"ref": "Judges 4:10", "kind": "meaning", "severity": "medium", "note": "'ten thousand' rendered 'thousand thousand'"}
+{"ref": "Judges 4:11", "kind": "name", "severity": "high", "note": "Hobab the brother-in-law of Moses rendered 'Mr Jacob's mother, Mr Heber's fathers'; 'separated' lost"}
+{"ref": "Judges 4:12", "kind": "missing", "severity": "medium", "note": "'the news was told to Sisera' reduced to 'said'"}
+{"ref": "Judges 4:13", "kind": "meaning", "severity": "medium", "note": "'nine hundred iron chariots' rendered 'mountain thousand thousand'"}
+{"ref": "Judges 4:14", "kind": "meaning", "severity": "medium", "note": "'Get up' rendered 'go down'; 'has gone out ahead of you' rendered 'returned before you'; 'ten thousand' rendered a thousand"}
+{"ref": "Judges 4:15", "kind": "meaning", "severity": "medium", "note": "'threw into confusion' rendered 'killed'; chariots rendered mountains; 'dismounted and fled on foot' rendered 'returned from his strike and went by road'"}
+{"ref": "Judges 4:16", "kind": "meaning", "severity": "high", "note": "'pursued the chariots' rendered 'brought the north'; 'fell by the sword' rendered 'rested at the sword's head'"}
+{"ref": "Judges 4:17", "kind": "meaning", "severity": "medium", "note": "'there was peace between Jabin and Hever' rendered 'Jabin was angry ... rested'; Hazor lost; Jael given honorific"}
+{"ref": "Judges 4:18", "kind": "meaning", "severity": "medium", "note": "'covered him with a cloak' rendered 'heated him with a ship' (ကဘီ); 'meet' rendered 'brought'"}
+{"ref": "Judges 4:19", "kind": "meaning", "severity": "medium", "note": "'a little water' rendered 'ten ten water'; 'skin of milk' lost"}
+{"ref": "Judges 4:21", "kind": "loop", "severity": "high", "note": "tent peg and hammer lost; 'drove the peg into his temple' lost; ends 'died, seven, seven, died' (နွံဝဲ repeated)"}
+{"ref": "Judges 4:22", "kind": "meaning", "severity": "high", "note": "'came to pursue Sisera' rendered 'returned Sisera'; 'tent peg in his temple' rendered 'mountain in his anger'"}
+{"ref": "Judges 4:23", "kind": "meaning", "severity": "medium", "note": "'subdued Jabin' rendered 'hid Jabin'"}
+{"ref": "Judges 4:24", "kind": "meaning", "severity": "medium", "note": "'grew stronger and stronger against' rendered 'gathered for'"}
+{"done": "Judges 4", "verses": 24, "flagged": 22}
+{"ref": "Judges 5:1", "kind": "meaning", "severity": "low", "note": "'sang' rendered 'said'"}
+{"ref": "Judges 5:2", "kind": "meaning", "severity": "high", "note": "'the people who volunteered' rendered 'the people who did wrong'; 'delivered' rendered 'set up'"}
+{"ref": "Judges 5:3", "kind": "meaning", "severity": "high", "note": "'I will sing to the LORD' rendered 'I will kill the LORD' (ယကမၤသံယွၤ), twice; 'listen' rendered 'be troubled'"}
+{"ref": "Judges 5:4", "kind": "meaning", "severity": "high", "note": "'the earth trembled' rendered 'people killed the earth'; 'heavens poured' rendered 'heavens were vain'; Seir garbled"}
+{"ref": "Judges 5:5", "kind": "meaning", "severity": "low", "note": "'quaked' rendered 'rose up'; Sinai spelled ၡံယၤ"}
+{"ref": "Judges 5:6", "kind": "meaning", "severity": "low", "note": "'highways were deserted' rendered 'roads rested'; Shamgar garbled with honorifics"}
+{"ref": "Judges 5:7", "kind": "meaning", "severity": "high", "note": "'a mother in Israel' rendered 'my father in Israel'; 'warriors disappeared' rendered 'many soldiers returned'"}
+{"ref": "Judges 5:8", "kind": "meaning", "severity": "high", "note": "'they chose new gods' lost; shield and spear rendered mountain; 'forty thousand' rendered 'four thousand and four thousand'"}
+{"ref": "Judges 5:9", "kind": "meaning", "severity": "high", "note": "'those who volunteer' rendered 'those who do wrong'"}
+{"ref": "Judges 5:10", "kind": "meaning", "severity": "medium", "note": "donkeys and saddle-rams rendered 'valley' twice"}
+{"ref": "Judges 5:11", "kind": "meaning", "severity": "medium", "note": "'among the sound of those who crush, between the streams' garbled"}
+{"ref": "Judges 5:12", "kind": "meaning", "severity": "medium", "note": "'Arise' rendered 'put down' (ပာ်လီၤ) throughout; 'take your captives' garbled"}
+{"ref": "Judges 5:13", "kind": "meaning", "severity": "medium", "note": "'remnant descended against the mighty' rendered 'the gathered came to the great priests'; 'people of the LORD' rendered 'the LORD's king'"}
+{"ref": "Judges 5:14", "kind": "name", "severity": "high", "note": "Machir rendered Jacob (ယၤကိာ်); 'scribe's staff' rendered deliverance word"}
+{"ref": "Judges 5:15", "kind": "meaning", "severity": "low", "note": "Issachar with honorific; valley rendered mountain"}
+{"ref": "Judges 5:16", "kind": "meaning", "severity": "low", "note": "'listening to the sound of the herds' rendered 'milk's voice'; divisions rendered house"}
+{"ref": "Judges 5:17", "kind": "name", "severity": "low", "note": "'across the Jordan' rendered ယံၤဒၣ် (far)"}
+{"ref": "Judges 5:18", "kind": "meaning", "severity": "medium", "note": "'despised death' rendered 'who kill death'"}
+{"ref": "Judges 5:19", "kind": "meaning", "severity": "medium", "note": "'they fought the kings of Canaan' rendered 'like the kings of Canaan'; 'no silver for our spoil' rendered 'did not wrong with oil'"}
+{"ref": "Judges 5:20", "kind": "meaning", "severity": "high", "note": "'from the heavens the stars fought' rendered 'kings went from the wilderness'"}
+{"ref": "Judges 5:21", "kind": "name", "severity": "high", "note": "torrent of Kishon rendered 'mountain Kishon, Syria Kishon, Syria's head'; 'be strong in might' rendered 'become deliverance'"}
+{"ref": "Judges 5:22", "kind": "missing", "severity": "medium", "note": "horses' hooves lost; replaced by 'the mountain's head turned'"}
+{"ref": "Judges 5:23", "kind": "meaning", "severity": "high", "note": "'Cursed be' rendered 'let him carry' (မၤစိာ်); 'help the LORD' rendered 'lift up the LORD'"}
+{"ref": "Judges 5:24", "kind": "meaning", "severity": "high", "note": "women rendered sons (ဖိခွါ); Jael given honorific; blessed rendered deliverance word"}
+{"ref": "Judges 5:25", "kind": "meaning", "severity": "high", "note": "milk rendered sword (နး); 'butter in a noble vessel' rendered 'trouble in vain'"}
+{"ref": "Judges 5:26", "kind": "name", "severity": "high", "note": "Sisera rendered 'Mr Shisha'; tent peg and hammer rendered valley; 'pierced his temple' garbled"}
+{"ref": "Judges 5:27", "kind": "meaning", "severity": "medium", "note": "'between her feet' lost; 'killed him and put him to the land' invented"}
+{"ref": "Judges 5:28", "kind": "meaning", "severity": "high", "note": "'mother of Sisera' rendered father; window rendered water; chariot rendered pillow"}
+{"ref": "Judges 5:29", "kind": "extra", "severity": "high", "note": "verse replaced by 'Mr Aaron said, Mr Amashe is Mr Eshai, and Mr Ashai is Mr Yishai' - nonsense names"}
+{"ref": "Judges 5:30", "kind": "loop", "severity": "high", "note": "'two mothers' rendered 'two fathers like Mr Israel's head'; 'dyed colors' rendered 'food and drink thick thick' repeated"}
+{"ref": "Judges 5:31", "kind": "meaning", "severity": "low", "note": "'as the sun in its might' rendered 'like the great-priest sun'"}
+{"done": "Judges 5", "verses": 31, "flagged": 29}
+{"ref": "Judges 6:2", "kind": "meaning", "severity": "medium", "note": "'power of Midian was oppressive' rendered 'Midian's hand rested Israel'; 'dug caves' rendered 'made trouble in the mountains', mountain repeated three times"}
+{"ref": "Judges 6:4", "kind": "meaning", "severity": "medium", "note": "'camp against them' rendered 'gathered with them'; 'destroy the produce' rendered 'wronged the land's head'"}
+{"ref": "Judges 6:5", "kind": "missing", "severity": "medium", "note": "livestock and 'camels could not be numbered' lost; 'destroy' rendered 'kill'"}
+{"ref": "Judges 6:6", "kind": "meaning", "severity": "medium", "note": "'greatly impoverished' rendered 'rested and sank'"}
+{"ref": "Judges 6:7", "kind": "meaning", "severity": "low", "note": "'cried out' rendered 'troubled'; Midian given honorific"}
+{"ref": "Judges 6:8", "kind": "name", "severity": "high", "note": "'from the land of Egypt' rendered 'from the land of Israel'; 'house of slavery' rendered 'trouble'"}
+{"ref": "Judges 6:9", "kind": "name", "severity": "high", "note": "'from the hand of Egypt' rendered 'from the hand of the Israelites'; 'rescued' and 'drove out' rendered 'set up'; oppressors lost"}
+{"ref": "Judges 6:10", "kind": "meaning", "severity": "medium", "note": "'did not listen to my voice' rendered 'did not hear my death'; 'do not fear' rendered 'do not look at'"}
+{"ref": "Judges 6:11", "kind": "meaning", "severity": "medium", "note": "'sat under the terebinth' rendered 'gathered'; 'to escape from Midian' rendered 'to return from king Midian'"}
+{"ref": "Judges 6:12", "kind": "meaning", "severity": "high", "note": "'warrior of valor' rendered 'great priest'"}
+{"ref": "Judges 6:13", "kind": "name", "severity": "high", "note": "'bring us up from Egypt' rendered 'from Israel'; 'he has abandoned us' rendered 'killed us'; 'my lord' rendered 'my father'"}
+{"ref": "Judges 6:14", "kind": "meaning", "severity": "medium", "note": "'save Israel' rendered 'hide Israel'; 'in this strength' rendered 'in this heart'; 'Have I not sent you' rendered 'did I bring you'"}
+{"ref": "Judges 6:15", "kind": "meaning", "severity": "high", "note": "'save Israel' rendered 'destroy Israel'; 'weakest' and 'least' both rendered 'greatest'"}
+{"ref": "Judges 6:16", "kind": "meaning", "severity": "medium", "note": "'you will strike Midian' rendered 'you will turn back Midian'"}
+{"ref": "Judges 6:17", "kind": "meaning", "severity": "medium", "note": "'found favor in your sight' rendered 'if you look at my face'; sign rendered deliverance word"}
+{"ref": "Judges 6:18", "kind": "meaning", "severity": "medium", "note": "'I will wait until you return' rendered 'I will not come until you return'"}
+{"ref": "Judges 6:19", "kind": "meaning", "severity": "high", "note": "'kid from the goats', 'unleavened bread', meat and broth garbled into 'pound pound', 'rice' and 'trouble'"}
+{"ref": "Judges 6:20", "kind": "meaning", "severity": "medium", "note": "meat rendered rice; 'pour out the broth' garbled"}
+{"ref": "Judges 6:21", "kind": "loop", "severity": "medium", "note": "'touched the meat and bread' phrase repeated; 'fire consumed' rendered 'killed it'; 'vanished from his sight' rendered 'returned in his heart'"}
+{"ref": "Judges 6:22", "kind": "meaning", "severity": "low", "note": "'face to face' rendered 'on him'; 'my lord' rendered 'my father'"}
+{"ref": "Judges 6:23", "kind": "meaning", "severity": "low", "note": "'Peace be with you' rendered with the deliverance word; 'do not fear' rendered 'be happy'"}
+{"ref": "Judges 6:24", "kind": "meaning", "severity": "high", "note": "altar name 'The LORD Peace' rendered 'the LORD did wrong'"}
+{"ref": "Judges 6:25", "kind": "meaning", "severity": "high", "note": "bulls rendered pillows ('pillow seven years twenty'); 'tear down the altar of Baal' rendered 'kill Baal'; 'cut down the Asherah' rendered 'kill'"}
+{"ref": "Judges 6:26", "kind": "meaning", "severity": "medium", "note": "'top of this stronghold' rendered 'this land'; second bull lost; 'with the wood of the Asherah' rendered 'on the Asherah you set up'"}
+{"ref": "Judges 6:27", "kind": "missing", "severity": "medium", "note": "'as he feared his father's house and the people of the city' lost; servants rendered 'hand-children'"}
+{"ref": "Judges 6:28", "kind": "meaning", "severity": "medium", "note": "'rose in the morning' rendered 'the land's fathers gathered today'; 'second bull offered' rendered 'two cattle destroyed'"}
+{"ref": "Judges 6:30", "kind": "meaning", "severity": "medium", "note": "'torn down the altar' and 'cut down' rendered 'killed'; people of the city rendered the land's fathers"}
+{"ref": "Judges 6:31", "kind": "meaning", "severity": "high", "note": "'contend for Baal' rendered 'do wrong for Baal'; 'save him' rendered 'destroy him'; 'by morning' rendered today"}
+{"ref": "Judges 6:32", "kind": "name", "severity": "medium", "note": "the name Jerubbaal lost; 'contend' rendered 'do wrong'; altar 'killed'"}
+{"ref": "Judges 6:33", "kind": "meaning", "severity": "medium", "note": "'people of the east' rendered 'trouble people'; 'crossed over and camped' rendered 'brought and gathered'; Jezreel garbled with စူၤရံ"}
+{"ref": "Judges 6:34", "kind": "meaning", "severity": "medium", "note": "'the spirit of the LORD clothed Gideon' rendered 'Gideon made himself the LORD's heart'; 'blew the trumpet' rendered 'bronze bronze'"}
+{"ref": "Judges 6:35", "kind": "missing", "severity": "low", "note": "'he himself called out' lost; 'came up to meet him' rendered 'returned with him'"}
+{"ref": "Judges 6:36", "kind": "meaning", "severity": "high", "note": "'save Israel' rendered 'destroy Israel'"}
+{"ref": "Judges 6:37", "kind": "meaning", "severity": "high", "note": "'fleece of wool on the floor' rendered 'Israel's pillow at dawn'; dew/dry contrast lost; 'save' rendered 'set up'"}
+{"ref": "Judges 6:38", "kind": "loop", "severity": "medium", "note": "'wrung the fleece... filling a vessel' replaced by 'vain' (ကလီကလီ) repeated five times"}
+{"ref": "Judges 6:39", "kind": "meaning", "severity": "medium", "note": "'test with the fleece' rendered 'know this once'; dryness and dew both rendered 'trouble'"}
+{"ref": "Judges 6:40", "kind": "meaning", "severity": "medium", "note": "'dryness on the fleece, dew on the ground' rendered 'hot on the fleece, hot on all the ground'"}
+{"done": "Judges 6", "verses": 40, "flagged": 37}
+{"ref": "Judges 7:2", "kind": "meaning", "severity": "high", "note": "speaker swapped: 'Gideon said' instead of 'the LORD said to Gideon'; 'my own hand has saved me' rendered 'my hand destroyed me'"}
+{"ref": "Judges 7:3", "kind": "meaning", "severity": "medium", "note": "'twenty-two thousand' rendered 'two thousand two thousand', 'twelve thousand' rendered 'one thousand two thousand'; 'hill of Galilee' rendered 'the mountain'"}
+{"ref": "Judges 7:4", "kind": "meaning", "severity": "high", "note": "speaker swapped to Gideon; 'test' rendered 'know'; 'go with you' rendered 'return with you'; 'kneels to drink' rendered 'troubled'"}
+{"ref": "Judges 7:5", "kind": "meaning", "severity": "high", "note": "'the LORD said to Gideon' rendered 'Gideon said to Gideon'; 'like a dog' rendered 'like a sheep'; 'leave him' rendered 'No, no'"}
+{"ref": "Judges 7:6", "kind": "meaning", "severity": "medium", "note": "contrast lost: the rest who knelt rendered as also drinking from their hands"}
+{"ref": "Judges 7:7", "kind": "meaning", "severity": "high", "note": "speaker swapped to Gideon; 'I will save you' rendered 'I will hide you'"}
+{"ref": "Judges 7:8", "kind": "meaning", "severity": "medium", "note": "'took the provisions in their hands' rendered 'sent back the Israelites in their hand'; Midian's camp 'below them in the valley' rendered 'gathered with him in the mountain'"}
+{"ref": "Judges 7:9", "kind": "meaning", "severity": "medium", "note": "'Rise, go down into the camp' rendered 'gather and bring to the house'; 'the LORD said' repeated"}
+{"ref": "Judges 7:10", "kind": "meaning", "severity": "medium", "note": "'if you are afraid' rendered 'if you want'"}
+{"ref": "Judges 7:11", "kind": "meaning", "severity": "medium", "note": "'listen to what they say' rendered 'you must be troubled'; 'his servant Purah' rendered 'Mr Purah and his father Mr Purah'"}
+{"ref": "Judges 7:12", "kind": "meaning", "severity": "medium", "note": "camels rendered mountains; 'people of the east' rendered 'troubled people'; 'like the sand on the seashore' rendered 'like a field in the sea, not'"}
+{"ref": "Judges 7:13", "kind": "meaning", "severity": "high", "note": "dream rendered 'trouble'; barley bread rendered 'rice blood'; 'knocked it down... collapsed' rendered 'set it up, set it up'; Midian garbled"}
+{"ref": "Judges 7:14", "kind": "meaning", "severity": "medium", "note": "speaker 'his companion' rendered 'Mr Joash said'; 'this can mean nothing else' lost"}
+{"ref": "Judges 7:15", "kind": "meaning", "severity": "medium", "note": "dream and interpretation rendered deliverance word; camp rendered road; 'Arise' rendered 'gather'"}
+{"ref": "Judges 7:16", "kind": "meaning", "severity": "medium", "note": "empty jars rendered 'bronze vain'; torches rendered sheep (သိ)"}
+{"ref": "Judges 7:19", "kind": "meaning", "severity": "medium", "note": "'hundred men' garbled; 'middle watch' rendered dawn; 'raised the sentries' rendered 'brought pressers'; jars rendered ships"}
+{"ref": "Judges 7:20", "kind": "meaning", "severity": "high", "note": "inserted 'Mr Yi-Dae said'; 'three companies' rendered 'three persons'; 'blew trumpets' rendered 'threw swords'; torches rendered 'vain'; left hand lost"}
+{"ref": "Judges 7:21", "kind": "meaning", "severity": "medium", "note": "'stood in place' rendered 'gathered'; 'ran, shouting and fleeing' rendered 'brought, died, brought'"}
+{"ref": "Judges 7:22", "kind": "meaning", "severity": "medium", "note": "'a sword against his companion' rendered 'sword in his hand, one to his hand'; 'fled' rendered 'brought'"}
+{"ref": "Judges 7:23", "kind": "meaning", "severity": "medium", "note": "'pursued them' rendered 'brought them'"}
+{"ref": "Judges 7:24", "kind": "meaning", "severity": "medium", "note": "'come down to meet Midian and seize the water' rendered 'come to Midian and set up the water'; men of Ephraim rendered 'Mr Ephraim's fathers'"}
+{"ref": "Judges 7:25", "kind": "name", "severity": "high", "note": "Or/Oreb and Zeeb rendered 'Mr Ahayan' and 'Mr Saeh' (Mason ဧိရ့ာ်, စအ့ာ်); 'captured' rendered 'made happen'; 'across the Jordan' rendered 'far'"}
+{"done": "Judges 7", "verses": 25, "flagged": 22}
+{"ref": "Judges 8:1", "kind": "meaning", "severity": "medium", "note": "'quarreled with him' rendered 'did wrong with him'"}
+{"ref": "Judges 8:2", "kind": "meaning", "severity": "low", "note": "harvest/gleaning rendered ကူးတရံး; Ephraim spelled အၤဖရိၤ"}
+{"ref": "Judges 8:3", "kind": "meaning", "severity": "high", "note": "'their anger subsided' rendered 'their heart grew hot'; Oreb and Zeeb rendered 'Mr Ara, Mr Sheba'"}
+{"ref": "Judges 8:4", "kind": "meaning", "severity": "high", "note": "'tired and weary' rendered 'happy and compassionate'"}
+{"ref": "Judges 8:5", "kind": "meaning", "severity": "high", "note": "'give bread' rendered 'give trouble'; 'they are exhausted' rendered 'their heart grew hot'; 'chasing' rendered 'bring'"}
+{"ref": "Judges 8:6", "kind": "meaning", "severity": "medium", "note": "'when they are at war' rendered 'people gather'; taunt about Zebah and Zalmunna's hands lost"}
+{"ref": "Judges 8:7", "kind": "meaning", "severity": "medium", "note": "'flay your skin over the thorns' rendered 'sow yourselves on the pillow of the land'"}
+{"ref": "Judges 8:9", "kind": "meaning", "severity": "medium", "note": "'tear down this tower' rendered 'kill this mountain'; 'in peace' rendered 'surely'"}
+{"ref": "Judges 8:10", "kind": "loop", "severity": "high", "note": "'Zebah and Zalmunna were in Karkor' repeated six times; camp, fifteen thousand and twenty thousand fallen lost"}
+{"ref": "Judges 8:11", "kind": "meaning", "severity": "medium", "note": "'attacked the camp' rendered 'went to the gathering'"}
+{"ref": "Judges 8:12", "kind": "meaning", "severity": "high", "note": "'fled' rendered 'rested'; 'capturing' rendered 'killed'; 'thrown into panic' rendered 'rested'"}
+{"ref": "Judges 8:14", "kind": "missing", "severity": "medium", "note": "'questioned him' and 'wrote down the names' lost ('said, said'); elders rendered fathers"}
+{"ref": "Judges 8:15", "kind": "meaning", "severity": "medium", "note": "'whom you mocked' rendered 'whom you wronged'; 'bread to the tired men' rendered 'trouble to vain people'"}
+{"ref": "Judges 8:16", "kind": "meaning", "severity": "medium", "note": "elders rendered 'king's heads'; thorns and brambles rendered mountains; 'flayed to punish' rendered 'destroy'"}
+{"ref": "Judges 8:17", "kind": "meaning", "severity": "low", "note": "tower rendered with an unclear word; 'tore down' rendered 'put down'"}
+{"ref": "Judges 8:18", "kind": "meaning", "severity": "medium", "note": "'as handsome as a royal son' rendered 'troubled like a king's son'"}
+{"ref": "Judges 8:19", "kind": "meaning", "severity": "medium", "note": "'my brothers, the sons of my mother' rendered 'my father's fathers'"}
+{"ref": "Judges 8:20", "kind": "meaning", "severity": "high", "note": "'he was afraid' rendered 'he was happy'; 'eldest' lost; 'kill them' rendered 'bring him'"}
+{"ref": "Judges 8:21", "kind": "meaning", "severity": "medium", "note": "'you are as strong as a man' rendered 'O LORD, your heart is like a man's'; camels' necks rendered pillows; Zalmunna spelled ၡၤမါနါ"}
+{"ref": "Judges 8:22", "kind": "meaning", "severity": "low", "note": "'saved us' rendered 'set us up'"}
+{"ref": "Judges 8:23", "kind": "meaning", "severity": "high", "note": "negations lost (ယကကဲ...ဘၣ် without တ): reads 'I will be king over you, my son must be king'", "fix": "ဒီးစီၤကံးဒဧိၣ်စံးဝဲဒၣ်, ယတပၢဘၣ်သုဘၣ်, ဒီးယဖိခွါတပၢဘၣ်သုဘၣ်, ယွၤကပၢသုလီၤ."}
+{"ref": "Judges 8:24", "kind": "name", "severity": "high", "note": "Ishmaelites rendered Israelites; 'ask you for one thing' rendered 'look at you one person'; earrings lost"}
+{"ref": "Judges 8:25", "kind": "meaning", "severity": "medium", "note": "'spread out a robe' rendered 'trouble'; earrings rendered pillows"}
+{"ref": "Judges 8:26", "kind": "meaning", "severity": "medium", "note": "'1700 shekels of gold' rendered 'Syria gold seventeen hundred'; pendants, robes, camels garbled"}
+{"ref": "Judges 8:27", "kind": "meaning", "severity": "medium", "note": "'all Israel went after it there' rendered 'brought it'; snare rendered oath; ephod garbled အၤဖၤ"}
+{"ref": "Judges 8:30", "kind": "meaning", "severity": "medium", "note": "'had seventy sons born of his loins' rendered 'was Mr seventy sons from his hand'; 'many wives' rendered 'many who'"}
+{"ref": "Judges 8:31", "kind": "name", "severity": "high", "note": "concubine lost, rendered 'Mr Shechem's son'; Abimelech rendered 'Mr Abiya'"}
+{"ref": "Judges 8:32", "kind": "meaning", "severity": "high", "note": "'buried' rendered 'killed'; tomb rendered pillow; 'Joash Israel'"}
+{"ref": "Judges 8:33", "kind": "meaning", "severity": "low", "note": "'followed the Baals' rendered 'brought the Baals'"}
+{"ref": "Judges 8:34", "kind": "meaning", "severity": "medium", "note": "'they did not remember' rendered 'you did not know'; 'rescued' rendered 'put down'"}
+{"done": "Judges 8", "verses": 35, "flagged": 30}
+{"ref": "Judges 9:1", "kind": "meaning", "severity": "medium", "note": "'his brothers' rendered 'his fathers'; mother's family lost; extra 'Abimelech said'"}
+{"ref": "Judges 9:2", "kind": "meaning", "severity": "medium", "note": "'ruled by seventy or by one man' question garbled; 'flesh' rendered 'sheep'"}
+{"ref": "Judges 9:3", "kind": "name", "severity": "medium", "note": "subject 'his (mother's) brothers' rendered 'Mr Aba'; Abimelech rendered 'Mr Abama'"}
+{"ref": "Judges 9:4", "kind": "meaning", "severity": "medium", "note": "seventy pieces of silver rendered 'seventy sheep'; 'hired reckless men' rendered 'made idle people rest'"}
+{"ref": "Judges 9:5", "kind": "meaning", "severity": "high", "note": "brothers rendered fathers and 'daughters'; Jotham survived by hiding rendered 'killed him', repeated twice"}
+{"ref": "Judges 9:8", "kind": "meaning", "severity": "medium", "note": "trees rendered 'roads'; anoint and olive tree lost"}
+{"ref": "Judges 9:9", "kind": "meaning", "severity": "medium", "note": "olive tree rendered 'Mount Olive'; oil rendered 'carry'; trees rendered 'carry'"}
+{"ref": "Judges 9:10", "kind": "missing", "severity": "medium", "note": "fig tree lost; addressee missing"}
+{"ref": "Judges 9:11", "kind": "meaning", "severity": "medium", "note": "fig tree rendered 'mountain'; sweetness and fruit rendered 'picture' and 'straightness'"}
+{"ref": "Judges 9:13", "kind": "meaning", "severity": "medium", "note": "'God and people' rendered 'God and wrongdoers'; trees rendered waters"}
+{"ref": "Judges 9:14", "kind": "meaning", "severity": "medium", "note": "trees rendered roads; bramble lost"}
+{"ref": "Judges 9:15", "kind": "meaning", "severity": "high", "note": "bramble rendered 'fire'; 'if not' rendered 'if so' (negation lost); cedars rendered 'water of Lebanon'"}
+{"ref": "Judges 9:17", "kind": "meaning", "severity": "medium", "note": "'risked his life' rendered 'did wrong for you'; 'deliver' rendered 'put away'"}
+{"ref": "Judges 9:18", "kind": "meaning", "severity": "high", "note": "seventy sons rendered 'his fathers'; 'Abimelech son of his concubine' rendered 'Israel, Israel's father'"}
+{"ref": "Judges 9:20", "kind": "meaning", "severity": "medium", "note": "'if not' rendered 'if so' (negation lost); 'consume' rendered 'kill'"}
+{"ref": "Judges 9:21", "kind": "meaning", "severity": "high", "note": "'fled and lived in fear of his brother' rendered 'gathered together with his father Abimelech'"}
+{"ref": "Judges 9:23", "kind": "extra", "severity": "medium", "note": "invented speaker 'Abimelech said'; spirit of discord rendered 'fear'; acted treacherously rendered 'wronged'"}
+{"ref": "Judges 9:24", "kind": "meaning", "severity": "medium", "note": "Abimelech rendered 'King Abari'; leaders 'supported him in killing' rendered 'killed his fathers'"}
+{"ref": "Judges 9:25", "kind": "meaning", "severity": "medium", "note": "ambushes on the mountain tops rendered 'put him on the great fig mountain'"}
+{"ref": "Judges 9:26", "kind": "meaning", "severity": "medium", "note": "'Gaal son of Ebed' rendered 'Mr Ebed Mr Gaal'; brothers rendered fathers; 'trusted' rendered 'knew'"}
+{"ref": "Judges 9:27", "kind": "meaning", "severity": "medium", "note": "'gathered grapes' rendered 'killed their wines, killed him'; temple rendered 'their lord's house'"}
+{"ref": "Judges 9:28", "kind": "meaning", "severity": "medium", "note": "'Is he not the son of Jerubbaal?' lost; Zebul made king; Hamor's men garbled"}
+{"ref": "Judges 9:31", "kind": "meaning", "severity": "medium", "note": "Abimelech rendered 'Mr Abama'; 'secretly' lost; 'surrounding the city' rendered 'tie the neck of the land'"}
+{"ref": "Judges 9:32", "kind": "meaning", "severity": "high", "note": "'set an ambush in the field' lost; invented vocatives 'O Mr Silu, O my father Mr Aharon'"}
+{"ref": "Judges 9:33", "kind": "meaning", "severity": "low", "note": "'in the morning' rendered 'today'; 'attack the city' rendered 'come into the land'"}
+{"ref": "Judges 9:34", "kind": "meaning", "severity": "medium", "note": "'set an ambush in four groups' rendered 'killed four people'"}
+{"ref": "Judges 9:35", "kind": "meaning", "severity": "medium", "note": "'came out from the ambush' rendered 'came out of killing him'"}
+{"ref": "Judges 9:36", "kind": "meaning", "severity": "low", "note": "'shadow of the hills' rendered 'blood of the hills'; Zebul misspelled"}
+{"ref": "Judges 9:37", "kind": "meaning", "severity": "low", "note": "'by the terebinth trees' rendered 'by the water'"}
+{"ref": "Judges 9:38", "kind": "meaning", "severity": "medium", "note": "'Is it not this people you despised?' rendered 'Who is this people?'"}
+{"ref": "Judges 9:39", "kind": "meaning", "severity": "medium", "note": "'fought against Abimelech' rendered 'went to Abimelech'"}
+{"ref": "Judges 9:40", "kind": "meaning", "severity": "medium", "note": "'pursued' rendered 'brought'; 'he fled' lost"}
+{"ref": "Judges 9:41", "kind": "loop", "severity": "medium", "note": "'Mr Gaal, Mr Shaka' repeated; 'drove out' rendered 'brought'; 'no longer live' rendered 'gathered there'; brothers lost"}
+{"ref": "Judges 9:42", "kind": "missing", "severity": "low", "note": "'the news' lost; 'next day' rendered 'today'"}
+{"ref": "Judges 9:43", "kind": "meaning", "severity": "medium", "note": "'set an ambush in the field' rendered 'set them up in the land'"}
+{"ref": "Judges 9:44", "kind": "meaning", "severity": "low", "note": "'two groups' rendered 'two persons'; 'in the field' rendered 'to the earth'"}
+{"ref": "Judges 9:45", "kind": "meaning", "severity": "low", "note": "'capturing' rendered 'set up'; 'destroyed the city' rendered 'killed the land'"}
+{"ref": "Judges 9:46", "kind": "meaning", "severity": "medium", "note": "towers rendered 'mountain'; 'stronghold of El-Berith' rendered 'the saviour at Bethel'"}
+{"ref": "Judges 9:47", "kind": "meaning", "severity": "low", "note": "'said, said' repetition; towers rendered mountain"}
+{"ref": "Judges 9:48", "kind": "meaning", "severity": "medium", "note": "axe and wood rendered 'hot picture'; 'act quickly' lost"}
+{"ref": "Judges 9:49", "kind": "meaning", "severity": "high", "note": "invented 'King Israel said'; 'set the stronghold on fire' rendered 'set fire in the earth'; 'a thousand men and women' garbled as names"}
+{"ref": "Judges 9:51", "kind": "meaning", "severity": "medium", "note": "'men, women' rendered 'king, king's son, king's fathers'; tower rendered 'compassionate mountain'"}
+{"ref": "Judges 9:52", "kind": "meaning", "severity": "low", "note": "'fought against it' rendered 'killed it'"}
+{"ref": "Judges 9:53", "kind": "missing", "severity": "high", "note": "woman and millstone lost; reads as Abimelech's head killing itself"}
+{"ref": "Judges 9:54", "kind": "meaning", "severity": "high", "note": "armour-bearer lost; 'a woman killed him' rendered 'a boy killed him'; extra 'kill him'"}
+{"ref": "Judges 9:56", "kind": "meaning", "severity": "high", "note": "'God repaid the evil' rendered 'Abimelech did good to his father'; brothers rendered fathers; God lost"}
+{"ref": "Judges 9:57", "kind": "name", "severity": "high", "note": "men of Shechem rendered 'Syrians'; invented 'Jerubbaal said'"}
+{"done": "Judges 9", "verses": 57, "flagged": 47}
+{"ref": "Judges 10:1", "kind": "meaning", "severity": "high", "note": "'rose up to deliver Israel' rendered 'gathered to set up Egypt'; genealogy scrambled (Issachar spelled as person, 'Israelite'); 'twenty years' inserted"}
+{"ref": "Judges 10:2", "kind": "meaning", "severity": "high", "note": "'buried' rendered 'killed' (he died and they killed him); 'judged' rendered 'set as head'"}
+{"ref": "Judges 10:3", "kind": "meaning", "severity": "high", "note": "'judged Israel' rendered 'wronged Israel'; 'rose up' rendered 'gathered'"}
+{"ref": "Judges 10:4", "kind": "meaning", "severity": "high", "note": "whole verse replaced by a list of invented names ending 'King Israel'; thirty sons, donkeys, cities lost"}
+{"ref": "Judges 10:5", "kind": "meaning", "severity": "low", "note": "'buried' rendered with an unclear verb (dug up?)"}
+{"ref": "Judges 10:6", "kind": "missing", "severity": "low", "note": "'again' and 'in the sight of' lost; Moab rendered 'Shama'; Sidon misspelled"}
+{"ref": "Judges 10:7", "kind": "meaning", "severity": "high", "note": "invented speaker 'Mr Aaron said'; 'handed them over' lost; 'against Israel' lost"}
+{"ref": "Judges 10:8", "kind": "meaning", "severity": "medium", "note": "'across the Jordan' rendered 'in Yadayan'; 'eighteen years' rendered 'twelve years'; 'that year' rendered 'that day'"}
+{"ref": "Judges 10:9", "kind": "meaning", "severity": "medium", "note": "'crossed the Jordan' rendered 'carried Yandah'; 'greatly distressed' rendered 'were idle'"}
+{"ref": "Judges 10:10", "kind": "meaning", "severity": "medium", "note": "'abandoned our God' rendered 'put down our God'; 'cried out to the LORD' lost"}
+{"ref": "Judges 10:11", "kind": "meaning", "severity": "high", "note": "speaker the LORD rendered 'Mr Aaron'; Egypt rendered Israel; 'deliver' rendered 'put down'; peoples given personal honorific"}
+{"ref": "Judges 10:12", "kind": "meaning", "severity": "medium", "note": "'I rescued you' rendered 'I will put you away'"}
+{"ref": "Judges 10:13", "kind": "meaning", "severity": "high", "note": "'abandoned me' rendered 'killed me'"}
+{"ref": "Judges 10:14", "kind": "meaning", "severity": "low", "note": "'cry out' rendered 'trouble'"}
+{"ref": "Judges 10:15", "kind": "meaning", "severity": "low", "note": "'deliver us today' rendered 'do (it) to us today'; 'to the LORD' lost"}
+{"ref": "Judges 10:16", "kind": "meaning", "severity": "medium", "note": "'removed the foreign gods' rendered 'brought the foreign gods'"}
+{"ref": "Judges 10:17", "kind": "meaning", "severity": "low", "note": "'encamped' rendered 'gathered' twice"}
+{"done": "Judges 10", "verses": 18, "flagged": 17}
+{"ref": "Judges 11:1", "kind": "meaning", "severity": "high", "note": "'son of a prostitute' rendered 'son of Mr Yama'; 'Gilead fathered' rendered 'Gilead sowed'"}
+{"ref": "Judges 11:2", "kind": "meaning", "severity": "high", "note": "'bore him sons' rendered 'sowed Ya'; 'drove out' rendered 'brought'; 'must not inherit' rendered 'must not do wrong'; 'son of another woman' rendered 'a daughter'"}
+{"ref": "Judges 11:3", "kind": "meaning", "severity": "medium", "note": "'fled from his brothers' rendered 'brought away his fathers'; outcasts rendered 'resting people'"}
+{"ref": "Judges 11:5", "kind": "meaning", "severity": "low", "note": "'at war' rendered 'gathered with Israel'; elders rendered kings"}
+{"ref": "Judges 11:7", "kind": "meaning", "severity": "high", "note": "'hate me' rendered 'have compassion on me'; 'in trouble' rendered 'idle'"}
+{"ref": "Judges 11:8", "kind": "meaning", "severity": "low", "note": "'fight against' rendered 'show'; elders rendered kings"}
+{"ref": "Judges 11:9", "kind": "meaning", "severity": "medium", "note": "'hands them over to me' rendered 'puts him away from me'; 'fight' rendered 'kill'"}
+{"ref": "Judges 11:10", "kind": "meaning", "severity": "medium", "note": "'bear witness' rendered 'consent'; 'we will certainly do as you say' inverted to condition on Jephthah"}
+{"ref": "Judges 11:12", "kind": "meaning", "severity": "low", "note": "'fight against me' rendered 'kill me'; question garbled"}
+{"ref": "Judges 11:13", "kind": "meaning", "severity": "high", "note": "'took my land when they came up from Egypt' rendered 'Israel brought back my land from Israel'; Egypt rendered Israel; Jabbok and Jordan misspelled; 'in peace' lost"}
+{"ref": "Judges 11:15", "kind": "name", "severity": "low", "note": "'did not take' rendered 'did not go to'; Moab rendered 'Myi'"}
+{"ref": "Judges 11:16", "kind": "name", "severity": "high", "note": "'came up from Egypt' rendered 'came down from Israel'"}
+{"ref": "Judges 11:17", "kind": "meaning", "severity": "medium", "note": "'king of Moab refused; Israel stayed in Kadesh' replaced by repeated 'Let me come into your land'"}
+{"ref": "Judges 11:18", "kind": "meaning", "severity": "medium", "note": "Edom rendered 'Ada'; Arnon was 'boundary of Moab' rendered 'land of Mabi'; Moab spelled Mabi/Myi"}
+{"ref": "Judges 11:19", "kind": "meaning", "severity": "low", "note": "Heshbon given honorific; 'let me cross' rendered 'let me carry your land to mine'"}
+{"ref": "Judges 11:20", "kind": "meaning", "severity": "low", "note": "'trust' rendered 'know'; 'his people' rendered 'his kings'"}
+{"ref": "Judges 11:21", "kind": "meaning", "severity": "medium", "note": "'handed over to Israel' rendered 'set up ... on Israel'; 'took possession' rendered 'set up the Amorites'"}
+{"ref": "Judges 11:22", "kind": "meaning", "severity": "medium", "note": "'took possession' rendered 'put away'; Ammonites for Amorites"}
+{"ref": "Judges 11:23", "kind": "meaning", "severity": "medium", "note": "'you are to inherit it' rendered 'you will put it away'; 'from before' rendered 'behind'"}
+{"ref": "Judges 11:25", "kind": "meaning", "severity": "high", "note": "'are you better than Balak' rendered 'you must wrong Balak'; Balak 'son of Zippor' made two people; Moab misspelled"}
+{"ref": "Judges 11:26", "kind": "meaning", "severity": "medium", "note": "'why did you not deliver/recover them' rendered 'why did you not set it up'; Ar Moab garbled"}
+{"ref": "Judges 11:27", "kind": "meaning", "severity": "high", "note": "'the LORD, the Judge' rendered 'the LORD, the saviour'; 'judge between' rendered 'give counsel to King Israel'"}
+{"ref": "Judges 11:28", "kind": "meaning", "severity": "low", "note": "'did not listen' rendered 'did not know'"}
+{"ref": "Judges 11:29", "kind": "missing", "severity": "high", "note": "'the Spirit of the LORD came upon Jephthah' lost; Mizpah rendered hill"}
+{"ref": "Judges 11:30", "kind": "missing", "severity": "medium", "note": "'made a vow to the LORD' lost"}
+{"ref": "Judges 11:31", "kind": "meaning", "severity": "low", "note": "'whoever comes out to meet me' rendered 'whoever comes back'; 'in peace' lost"}
+{"ref": "Judges 11:32", "kind": "meaning", "severity": "medium", "note": "'went to fight against' rendered 'brought'; 'handed them' rendered 'put him'"}
+{"ref": "Judges 11:33", "kind": "meaning", "severity": "medium", "note": "'were subdued' rendered 'rested'"}
+{"ref": "Judges 11:34", "kind": "meaning", "severity": "high", "note": "'his daughter' rendered 'his father-daughter'; 'only child' rendered 'his only son'; 'no other son or daughter' rendered 'Jephthah had no Mr Yapha'; tambourines rendered 'made trouble'"}
+{"ref": "Judges 11:35", "kind": "meaning", "severity": "high", "note": "'my daughter' rendered 'my son'; 'I have made a vow' rendered 'I will trouble myself'; 'I cannot return' rendered 'I do not come back'"}
+{"ref": "Judges 11:36", "kind": "meaning", "severity": "medium", "note": "'His daughter' rendered 'the son'; 'you have made a vow' lost; vengeance rendered deliverance"}
+{"ref": "Judges 11:37", "kind": "meaning", "severity": "high", "note": "'two months' rendered 'two years'; 'weep on the hills' rendered 'kill me on the hills'; 'I am a virgin' rendered 'I am a wife'"}
+{"ref": "Judges 11:38", "kind": "meaning", "severity": "high", "note": "'two months' rendered 'two years'; 'wept on the hills' rendered 'died on the hills'; virginity lost"}
+{"ref": "Judges 11:39", "kind": "meaning", "severity": "medium", "note": "'two months' rendered 'two years'; 'regulation' rendered 'deliverance'"}
+{"ref": "Judges 11:40", "kind": "meaning", "severity": "high", "note": "'daughters of Israel' rendered 'sons'; 'four days each year to lament' rendered 'came back ... four years'"}
+{"done": "Judges 11", "verses": 40, "flagged": 35}
+{"ref": "Judges 12:1", "kind": "meaning", "severity": "medium", "note": "'raised a shout/crossed' rendered 'brought'; 'without calling us' rendered 'did not bring us'; threat 'we will burn your house' rendered 'your house killed it'; Jephthah as addressee lost"}
+{"ref": "Judges 12:2", "kind": "meaning", "severity": "medium", "note": "'I and my people' rendered 'I, my father, my king'; 'bitter quarrel' rendered 'troubled'"}
+{"ref": "Judges 12:3", "kind": "meaning", "severity": "low", "note": "'gave them into my hand' rendered 'put them away from my hand'"}
+{"ref": "Judges 12:4", "kind": "meaning", "severity": "high", "note": "victor reversed: 'Gilead struck Ephraim' rendered 'Ephraim killed the Gileadites'; 'fugitives of Ephraim' lost"}
+{"ref": "Judges 12:5", "kind": "meaning", "severity": "medium", "note": "'captured the fords' rendered 'set up the cord of Yandah'; 'Ephraimites killed him' inserted"}
+{"ref": "Judges 12:6", "kind": "meaning", "severity": "high", "note": "Shibboleth/Sibboleth contrast lost (same word twice); 'forty-two thousand' rendered 'forty-two hundred? (four ten-thousands two thousands garbled)'; 'at that time' rendered 'that day'"}
+{"ref": "Judges 12:7", "kind": "meaning", "severity": "high", "note": "'buried' rendered 'killed'; 'judged' rendered 'set as head'"}
+{"ref": "Judges 12:8", "kind": "meaning", "severity": "high", "note": "'judged Israel' rendered 'wronged Israel'; Bethlehem rendered 'Beth-Israel'"}
+{"ref": "Judges 12:9", "kind": "meaning", "severity": "high", "note": "thirty daughters rendered sons; marriages garbled; 'judged' rendered 'wronged'"}
+{"ref": "Judges 12:10", "kind": "meaning", "severity": "low", "note": "'buried' rendered unclear verb; Bethlehem misspelled"}
+{"ref": "Judges 12:11", "kind": "meaning", "severity": "high", "note": "'judged Israel' rendered 'killed Israel'; 'years' lost"}
+{"ref": "Judges 12:12", "kind": "meaning", "severity": "medium", "note": "'was buried' rendered 'was hot-hearted'"}
+{"ref": "Judges 12:13", "kind": "loop", "severity": "medium", "note": "'son of Hillel' rendered as two Mr-names, repeated twice; 'judged' rendered 'set as head'"}
+{"ref": "Judges 12:14", "kind": "meaning", "severity": "medium", "note": "'thirty grandsons' rendered 'forty sons'; donkeys rendered 'mountains'; 'eight years' rendered 'ten'"}
+{"ref": "Judges 12:15", "kind": "meaning", "severity": "high", "note": "'buried' rendered 'killed'; name pair repeated"}
+{"done": "Judges 12", "verses": 15, "flagged": 15}
+{"ref": "Judges 13:1", "kind": "missing", "severity": "low", "note": "'kept doing evil in the eyes of' rendered 'wronged the LORD'; subject of 'handed over' lost"}
+{"ref": "Judges 13:2", "kind": "meaning", "severity": "high", "note": "'his name was Manoah' rendered 'his father was Mr Yana'; 'barren' rendered 'his wife was not right'"}
+{"ref": "Judges 13:3", "kind": "meaning", "severity": "medium", "note": "'appeared to the woman' rendered 'brought her'; 'barren' rendered 'you are not well'; 'conceive' rendered 'sleep'"}
+{"ref": "Judges 13:4", "kind": "meaning", "severity": "high", "note": "negation lost: 'do not drink wine or strong drink' rendered 'drink wine and drink ...' (no တ); 'eat unclean' rendered 'drink unclean'"}
+{"ref": "Judges 13:5", "kind": "meaning", "severity": "high", "note": "'from the womb' rendered 'from the father's hand'; 'razor' rendered 'hot sheep'; 'deliver Israel' rendered 'carry Israel'; Philistines rendered 'Pinesrael'"}
+{"ref": "Judges 13:6", "kind": "meaning", "severity": "medium", "note": "'the woman' rendered 'Mr Ama'; 'very terrifying' rendered 'vain'; 'his name' rendered 'his nation'"}
+{"ref": "Judges 13:7", "kind": "meaning", "severity": "high", "note": "negation lost on 'drink wine'; 'conceive' rendered 'heart grows hot'; 'death' kept but 'from the womb' lost"}
+{"ref": "Judges 13:8", "kind": "meaning", "severity": "low", "note": "'prayed' lost; 'teach us' rendered 'know us'; 'again' rendered 'once'"}
+{"ref": "Judges 13:9", "kind": "meaning", "severity": "medium", "note": "invented vocative 'O Mr Yana'; 'the woman' rendered 'Mr Shama'; 'sitting in the field' rendered 'gathered on the earth'"}
+{"ref": "Judges 13:10", "kind": "meaning", "severity": "low", "note": "'hurried and ran to tell her husband' rendered 'a child brought, brought'; 'the other day' rendered 'today'"}
+{"ref": "Judges 13:11", "kind": "meaning", "severity": "low", "note": "'the woman' rendered 'this one person'"}
+{"ref": "Judges 13:12", "kind": "meaning", "severity": "medium", "note": "'judgment of the boy' rendered 'salvation of the boy'"}
+{"ref": "Judges 13:13", "kind": "meaning", "severity": "medium", "note": "'what I told the woman' rendered 'what I told Manoah'"}
+{"ref": "Judges 13:14", "kind": "meaning", "severity": "high", "note": "final negation 'must not eat/drink unclean' preserved but 'eat' rendered 'drink'; 'from the vine' rendered 'from wine'; 'strong drink' rendered 'hot troubled drink'"}
+{"ref": "Judges 13:15", "kind": "meaning", "severity": "high", "note": "'prepare a young goat for you' rendered 'set up a little child for you'"}
+{"ref": "Judges 13:16", "kind": "meaning", "severity": "high", "note": "negation lost: 'I will not eat your bread' rendered 'I will eat your bread'; burnt offering rendered 'deliverance'"}
+{"ref": "Judges 13:17", "kind": "meaning", "severity": "medium", "note": "'your name' rendered 'your nation'; 'honor you' rendered 'set you in vain'"}
+{"ref": "Judges 13:18", "kind": "meaning", "severity": "medium", "note": "'Why do you ask ... wonderful?' rendered 'you said my nation, did you not?'; 'wonderful' lost"}
+{"ref": "Judges 13:19", "kind": "meaning", "severity": "medium", "note": "'young goat' rendered 'water child'; 'offered on the rock' rendered 'brought into the rock'; Manoah misspelled"}
+{"ref": "Judges 13:20", "kind": "meaning", "severity": "high", "note": "'flame went up from the altar toward heaven' rendered 'came down to the earth'; ascension inverted; 'his wife' rendered 'Mr Ama'; 'fell on faces' rendered 'struck themselves'"}
+{"ref": "Judges 13:21", "kind": "meaning", "severity": "low", "note": "'realized' rendered 'said'; 'again' lost"}
+{"ref": "Judges 13:22", "kind": "missing", "severity": "low", "note": "'to his wife' and 'surely' lost"}
+{"ref": "Judges 13:23", "kind": "meaning", "severity": "high", "note": "'would not have accepted' rendered 'let them not set up'; 'what we have heard' rendered 'what we noted'; offering rendered deliverance"}
+{"ref": "Judges 13:24", "kind": "meaning", "severity": "high", "note": "'the woman' rendered 'Mr Shama'; 'named him' rendered 'said'; 'strengthened the boy' rendered 'Mr God exchanged the daughter'"}
+{"ref": "Judges 13:25", "kind": "meaning", "severity": "medium", "note": "Zorah and Eshtaol given honorific; 'began to move him' rendered 'gathered with him'; camp rendered house"}
+{"done": "Judges 13", "verses": 25, "flagged": 24}
+{"ref": "Judges 14:1", "kind": "meaning", "severity": "high", "note": "'a woman, one of the daughters' rendered 'a son'"}
+{"ref": "Judges 14:2", "kind": "missing", "severity": "medium", "note": "'told his father and mother' lost; 'get her' rendered 'bring her'"}
+{"ref": "Judges 14:3", "kind": "name", "severity": "high", "note": "'his father and mother' rendered 'Mr Aaron and Mr Ama'; question about relatives' daughters lost", "fix": "ဒီးအမိၢ်အပၢ်စံးဘၣ်အီၤ, မ့ၢ်ပိာ်မုၣ်လၢနဒီပုၢ်ဝဲၢ်အဖိမုၣ်အကျါ, လၢယပှၤတကလုာ်အကျါန့ၣ်တအိၣ်ဘၣ်ဒီး, နလဲၤမၤန့ၢ်နမါလၢပှၤတဒိးဘၣ်တၢ်ကူးတရံး, ပှၤဖလ့ၡသးဖိအကျါန့ၣ်ဧါ."}
+{"ref": "Judges 14:4", "kind": "meaning", "severity": "high", "note": "father and mother rendered 'Mr Aaron's father, Israel's father'; 'the LORD seeking an occasion' rendered 'the LORD did wrong'", "fix": "ဒီးစီၤၡံၣ်ၡိၣ်စံးဘၣ်အပၢ်, မၤန့ၢ်အီၤလၢယဂီၢ်တက့ၢ်. အဂ့ၢ်ဒ်အံၤ, ဘၣ်မးယသးလၢအီၤလီၤ. ဘၣ်ဆၣ်ဒီးအမိၢ်အပၢ်တသ့ၣ်ညါဘၣ်လၢတၢ်တမံၤန့ၣ်ဟဲလၢယွၤ, လၢအဃုအလီၢ်လၢပှၤဖလ့ၡသးဖိန့ၣ်ဘၣ်. ဒီးအကတီၢ်ဖဲန့ၣ်ပှၤဖလ့ၡသးဖိပၢအံၣ်စရ့လးလီၤ."}
+{"ref": "Judges 14:5", "kind": "meaning", "severity": "high", "note": "'his mother' rendered 'his wife'; 'young lion roared' rendered 'tiger cub was troubled'"}
+{"ref": "Judges 14:6", "kind": "meaning", "severity": "high", "note": "lion rendered 'Aram/Syria'; 'mother' rendered 'wife'; 'nothing in his hand' rendered 'my hand'"}
+{"ref": "Judges 14:7", "kind": "meaning", "severity": "high", "note": "'spoke to the woman and she pleased him' replaced by 'Mr Ebra is a priest'"}
+{"ref": "Judges 14:8", "kind": "meaning", "severity": "medium", "note": "bees and honey rendered 'sheep'; carcass rendered skull; 'take her' rendered 'set her'"}
+{"ref": "Judges 14:9", "kind": "meaning", "severity": "medium", "note": "honey rendered 'mountain'; 'father and mother' rendered 'father and father'; lion's body rendered 'Daya's hand'"}
+{"ref": "Judges 14:10", "kind": "meaning", "severity": "medium", "note": "'went down to the woman' rendered 'to Samson's father'; 'held a feast' rendered 'made trouble'"}
+{"ref": "Judges 14:11", "kind": "meaning", "severity": "medium", "note": "'thirty companions' rendered 'twenty hands'"}
+{"ref": "Judges 14:12", "kind": "meaning", "severity": "medium", "note": "riddle rendered 'vain thing'; 'seven days of the feast' rendered 'seven years'; linen garments and clothing rendered 'vain'"}
+{"ref": "Judges 14:13", "kind": "meaning", "severity": "medium", "note": "'thirty' rendered 'ten'; garments rendered 'hot clothes and ten sheep'; riddle rendered 'truth'"}
+{"ref": "Judges 14:14", "kind": "meaning", "severity": "medium", "note": "'sweetness' rendered 'picture'; 'three days' rendered 'three years'; riddle rendered truth"}
+{"ref": "Judges 14:15", "kind": "meaning", "severity": "medium", "note": "addressee Samson's wife lost ('coax your wife'); 'burn you' rendered 'kill you'; invitation question garbled"}
+{"ref": "Judges 14:16", "kind": "meaning", "severity": "high", "note": "'wept' rendered 'died'; 'you hate me' rendered 'you love me'; 'men of my people' rendered 'my father's fathers'; 'mother' rendered 'father'"}
+{"ref": "Judges 14:17", "kind": "meaning", "severity": "high", "note": "'her weeping' rendered 'killing seven years'; told riddle rendered 'said the truth'"}
+{"ref": "Judges 14:18", "kind": "meaning", "severity": "medium", "note": "honey rendered 'blood'; lion rendered 'sheep'; heifer rendered 'my sheep child'; men of the city rendered 'householders'"}
+{"ref": "Judges 14:19", "kind": "name", "severity": "high", "note": "'the Spirit of the LORD' rendered 'Mr Silu'; garments rendered 'hands'"}
+{"ref": "Judges 14:20", "kind": "meaning", "severity": "low", "note": "'companion' rendered 'one he pitied'"}
+{"done": "Judges 14", "verses": 20, "flagged": 20}
+{"ref": "Judges 15:1", "kind": "meaning", "severity": "medium", "note": "'wheat harvest' lost; young goat rendered 'child'; 'her father' rendered 'Samson's father'"}
+{"ref": "Judges 15:2", "kind": "meaning", "severity": "medium", "note": "'I thought you hated her' rendered 'I told you that you pitied her'; younger sister rendered 'her daughter on her'"}
+{"ref": "Judges 15:3", "kind": "meaning", "severity": "medium", "note": "'I will take vengeance' lost; reads 'I will not make the Philistines unjust'"}
+{"ref": "Judges 15:4", "kind": "meaning", "severity": "medium", "note": "jackals rendered 'sheep'; torches tied between 'two fires' hands'; tails lost"}
+{"ref": "Judges 15:5", "kind": "meaning", "severity": "medium", "note": "crops rendered 'water'; grain stacks rendered 'sheep's place'; olive groves garbled"}
+{"ref": "Judges 15:6", "kind": "meaning", "severity": "high", "note": "'gave her to his friend' rendered 'to his father'; Philistines rendered 'Phinesrael'"}
+{"ref": "Judges 15:7", "kind": "meaning", "severity": "medium", "note": "conditional vengeance garbled: 'do this to me ... I do not make myself'"}
+{"ref": "Judges 15:8", "kind": "meaning", "severity": "low", "note": "'thigh on thigh' rendered 'head by head'; cleft of the rock rendered 'in the rock'"}
+{"ref": "Judges 15:9", "kind": "meaning", "severity": "low", "note": "'encamped' rendered 'rested'; 'spread out' rendered 'cast away'"}
+{"ref": "Judges 15:13", "kind": "meaning", "severity": "high", "note": "'we will not kill you' lost; 'two new ropes' rendered 'two sheep's posts'"}
+{"ref": "Judges 15:14", "kind": "meaning", "severity": "medium", "note": "ropes rendered 'ships'; 'bindings burned away' rendered 'died'; Philistines rendered 'Phinesrael'"}
+{"ref": "Judges 15:15", "kind": "missing", "severity": "medium", "note": "'found a fresh jawbone of a donkey' lost"}
+{"ref": "Judges 15:16", "kind": "meaning", "severity": "medium", "note": "'donkey's jawbone' rendered 'a messenger's hand'"}
+{"ref": "Judges 15:17", "kind": "meaning", "severity": "low", "note": "jawbone rendered 'head'; 'named' rendered 'said'"}
+{"ref": "Judges 15:18", "kind": "meaning", "severity": "medium", "note": "'thirsty' rendered 'troubled'; 'uncircumcised' rendered 'those not troubled'; 'called to the LORD' lost"}
+{"ref": "Judges 15:19", "kind": "loop", "severity": "medium", "note": "'Samson drank and revived' repeated with invented 'Samson said'; water from the jawbone rendered 'from his hand'"}
+{"done": "Judges 15", "verses": 20, "flagged": 16}
+{"ref": "Judges 16:1", "kind": "meaning", "severity": "medium", "note": "'a prostitute' rendered with an unclear word ('a self-doing person')"}
+{"ref": "Judges 16:2", "kind": "meaning", "severity": "medium", "note": "'all night' rendered 'that day'; 'when morning light comes' rendered 'when night comes'"}
+{"ref": "Judges 16:3", "kind": "meaning", "severity": "medium", "note": "'lay until midnight' rendered 'was hard at night'; doorposts rendered 'shoulders'; Hebron misspelled"}
+{"ref": "Judges 16:4", "kind": "meaning", "severity": "medium", "note": "woman rendered 'another person'; Delilah given male honorific; Sorek Valley rendered a mountain"}
+{"ref": "Judges 16:5", "kind": "meaning", "severity": "high", "note": "'eleven hundred shekels of silver each' rendered 'Syria ten thousand ten ten'; 'seduce him' rendered 'bring him'"}
+{"ref": "Judges 16:6", "kind": "name", "severity": "low", "note": "Delilah given male honorific; 'subdue' rendered 'destroy'"}
+{"ref": "Judges 16:7", "kind": "meaning", "severity": "high", "note": "'seven fresh ropes' rendered 'seventy sheep'; 'I will weaken' rendered 'I will be hot'"}
+{"ref": "Judges 16:8", "kind": "meaning", "severity": "high", "note": "'seven ropes' rendered 'seventy sheep'; 'she bound him' lost"}
+{"ref": "Judges 16:9", "kind": "meaning", "severity": "medium", "note": "ropes rendered 'ships'; 'no one knew his strength' rendered 'his anger was not known'"}
+{"ref": "Judges 16:10", "kind": "meaning", "severity": "low", "note": "'tricked me' rendered 'wronged me'; Delilah given male honorific"}
+{"ref": "Judges 16:11", "kind": "meaning", "severity": "medium", "note": "'new ropes' rendered 'sheep'"}
+{"ref": "Judges 16:12", "kind": "meaning", "severity": "high", "note": "'he tore the ropes from his arms' rendered 'Delilah killed him from his hand'; ambush rendered 'killers'"}
+{"ref": "Judges 16:13", "kind": "meaning", "severity": "medium", "note": "'seven strands' rendered 'seventy'; loom rendered 'sowing'; pin in the wall rendered 'skull'", "fix": "ဒီးနီၢ်ဒလံလၤစံးဘၣ်စီၤၡံၣ်ၡိၣ်, တုၤခဲကနံၣ်အံၤနမၤတရီတပါယၤ, ဒီးကတိၤတၢ်ကဘျံးကဘျၣ်လီၤ. ဒုးနဲၣ်ယၤလၢတၢ်လၢပှၤကစၢဃာ်နၤတမံၤန့ၣ်တက့ၢ်. ဒီးစံးဘၣ်အီၤ, နမ့ၢ်ထါယခိၣ်သူအဘိၣ်နွံဘိၣ်လၢထၣ်ပူၤ, ဒီးပျၤနုာ်ဃၣ်အီၤလၢနီၣ်ပျၤဒီး, ယဂံၢ်ယဘါကစၢ်လီၤ, ဒီးယကကဲထီၣ်ဒ်ပှၤကညီအဂၤအသိးန့ၣ်လီၤ."}
+{"ref": "Judges 16:14", "kind": "meaning", "severity": "medium", "note": "'seven strands' rendered 'seventy'; 'woke from sleep' rendered 'came back'; pin and loom garbled with repetition", "fix": "ဒီးတုၤစီၤၡံၣ်ၡိၣ်မံဝဲဒီး, နီၢ်ဒလံလၤဟံးန့ၢ်အခိၣ်သူအဘိၣ်နွံဘိၣ်, ဒီးထါအီၤလၢထၣ်ပူၤ, ဒီးပျၤနုာ်ဃၣ်နီၣ်ပျၤ, ဒီးစံးဘၣ်အီၤ, ပှၤဖလ့ၡသးဖိအိၣ်ဝဲလၢနဖီခိၣ်, စီၤၡံၣ်ၡိၣ်ဧၢ. ဒီးဖုသံနီၣ်ထီၣ်, ဒီးထုးထီၣ်ကွံာ်နီၣ်ပျၤဒီးထၣ်န့ၣ်လီၤ."}
+{"ref": "Judges 16:15", "kind": "meaning", "severity": "medium", "note": "'three times' rendered 'three years'; 'where your great strength lies' rendered 'my heart is holy'"}
+{"ref": "Judges 16:16", "kind": "meaning", "severity": "high", "note": "'weary to the point of death' rendered 'he died'; 'pressed him day after day' garbled", "fix": "ဒီးအမၤဆူၣ်အီၤကိးနံၤဒဲးလၢအတၢ်ကတိၤတဖၣ်, ဒီးထိၣ်ဂဲၤအီၤ, ဒီးမၤကိၢ်အသးတုၤအကသံတ့ၢ်လီၤ."}
+{"ref": "Judges 16:17", "kind": "meaning", "severity": "high", "note": "'from my mother's womb' rendered 'from my father'; Nazirite rendered 'n-Syria'; 'my strength will leave' rendered 'my heart will leave'; razor rendered 'cut neck'"}
+{"ref": "Judges 16:18", "kind": "meaning", "severity": "medium", "note": "'saw that he had told her' rendered 'look'; silver rendered 'sheep'"}
+{"ref": "Judges 16:19", "kind": "meaning", "severity": "medium", "note": "'on her knees' rendered 'into her hand'; 'seven strands' rendered 'seventy'; man called to shave lost"}
+{"ref": "Judges 16:20", "kind": "meaning", "severity": "high", "note": "'the LORD had departed from him' rendered 'the LORD returned with him'; 'I will shake myself free' rendered 'I will kill myself'; 'he did not know' rendered 'you did not know'"}
+{"ref": "Judges 16:21", "kind": "meaning", "severity": "medium", "note": "bronze shackles rendered 'a sheep circle'; 'grinder in the prison' rendered 'hot-hearted man on the mountain'"}
+{"ref": "Judges 16:22", "kind": "meaning", "severity": "low", "note": "'hair began to grow again after shaving' rendered a circular phrase"}
+{"ref": "Judges 16:23", "kind": "meaning", "severity": "medium", "note": "'great sacrifice/feast to Dagon' rendered 'gathered in Dagon'; 'rejoice' rendered 'pity'"}
+{"ref": "Judges 16:24", "kind": "meaning", "severity": "medium", "note": "'the people' rendered 'the king'; 'praised their god' lost; 'ruined our land' rendered 'killed our land'"}
+{"ref": "Judges 16:25", "kind": "meaning", "severity": "medium", "note": "'merry' rendered 'pitied'; prison rendered 'mountain'; pillars rendered 'skulls'"}
+{"ref": "Judges 16:26", "kind": "meaning", "severity": "medium", "note": "'the young man who held his hand' lost; speaker repeated; pillars rendered 'skulls'"}
+{"ref": "Judges 16:27", "kind": "meaning", "severity": "high", "note": "'about three thousand men and women' rendered 'ten-thousand children' three times; 'amuse' rendered 'did wrong'; house full lost"}
+{"ref": "Judges 16:28", "kind": "meaning", "severity": "medium", "note": "'remember me' rendered 'know me'; 'just this once' rendered 'now'; 'my two eyes' rendered 'my two hearts'"}
+{"ref": "Judges 16:29", "kind": "meaning", "severity": "medium", "note": "pillars rendered 'skulls'; 'leaned' rendered 'sat'; right/left hands rendered 'one hand-tip'"}
+{"ref": "Judges 16:30", "kind": "meaning", "severity": "medium", "note": "'with great strength he pushed the house down' rendered 'brought out the house'; comparison of the dead garbled"}
+{"ref": "Judges 16:31", "kind": "meaning", "severity": "high", "note": "'his brothers and his father's household' rendered a list of invented names; 'buried' and tomb lost; 'judged Israel' rendered 'killed Israel'"}
+{"done": "Judges 16", "verses": 31, "flagged": 31}
+{"ref": "Judges 17:1", "kind": "name", "severity": "medium", "note": "Micah rendered 'Mr Yaka'; 'hill country of Ephraim' rendered 'Mr Ephraim's mountain'"}
+{"ref": "Judges 17:2", "kind": "meaning", "severity": "high", "note": "'said to his mother' and 'his mother said' both rendered 'Mr Silu said'; silver rendered 'Syria'"}
+{"ref": "Judges 17:3", "kind": "meaning", "severity": "high", "note": "mother rendered father; 'carved image and metal idol' rendered 'deliverance and worship'"}
+{"ref": "Judges 17:4", "kind": "meaning", "severity": "high", "note": "mother rendered father; silver rendered sheep; carved image and idol lost (metalworker repeated)"}
+{"ref": "Judges 17:5", "kind": "meaning", "severity": "high", "note": "teraphim rendered 'priests'; 'filled the hand of one of his sons' rendered 'put one Israel in his hand'; priest rendered 'saviour'"}
+{"ref": "Judges 17:7", "kind": "meaning", "severity": "medium", "note": "'young man' lost; Bethlehem rendered 'Beth-Israel'"}
+{"ref": "Judges 17:8", "kind": "name", "severity": "low", "note": "Bethlehem rendered 'Beth-Israel'; Micah rendered 'Mr Yako'"}
+{"ref": "Judges 17:9", "kind": "name", "severity": "low", "note": "Micah rendered 'Mr Yako'; 'I am from Judah' rendered 'I will come from Judah'"}
+{"ref": "Judges 17:10", "kind": "meaning", "severity": "medium", "note": "silver rendered 'Syria'; 'clothing' rendered 'your children'; food rendered 'affairs' (fix follows Mason: yearly, as in Hebrew)"}
+{"ref": "Judges 17:11", "kind": "meaning", "severity": "low", "note": "'went to live with' rendered 'gathered with'"}
+{"ref": "Judges 17:12", "kind": "loop", "severity": "high", "note": "'Micah set up the Levite's hand' repeated three times; 'became his priest' and 'was in Micah's house' lost"}
+{"ref": "Judges 17:13", "kind": "meaning", "severity": "high", "note": "'the LORD has done good to me' rendered 'the LORD has done wrong to me'; 'I have a Levite' rendered 'I am a Levite'"}
+{"done": "Judges 17", "verses": 13, "flagged": 12}
+{"ref": "Judges 18:1", "kind": "meaning", "severity": "high", "note": "inheritance rendered 'deliverance'; 'among the tribes of Israel' rendered 'Jerusalemites'"}
+{"ref": "Judges 18:2", "kind": "meaning", "severity": "medium", "note": "'five men' rendered 'big persons from their fathers' hands'; Dan given honorific"}
+{"ref": "Judges 18:3", "kind": "meaning", "severity": "medium", "note": "'recognized the voice' rendered 'knew the death'; 'turned aside' rendered 'brought'"}
+{"ref": "Judges 18:4", "kind": "name", "severity": "low", "note": "Micah rendered 'Mr Yako'"}
+{"ref": "Judges 18:5", "kind": "meaning", "severity": "medium", "note": "'inquire of God' rendered 'know God'; 'will succeed' rendered 'is vain'"}
+{"ref": "Judges 18:6", "kind": "meaning", "severity": "low", "note": "'go in peace' rendered 'in deliverance'"}
+{"ref": "Judges 18:7", "kind": "meaning", "severity": "medium", "note": "'five men' rendered 'four'; Laish misspelled; 'far from Sidon' rendered 'surrounded the Sidonians'"}
+{"ref": "Judges 18:8", "kind": "meaning", "severity": "low", "note": "brothers rendered fathers"}
+{"ref": "Judges 18:9", "kind": "meaning", "severity": "medium", "note": "'very good' rendered 'vain'; 'hesitating' rendered 'troubled'; 'take possession' rendered 'gather'"}
+{"ref": "Judges 18:10", "kind": "meaning", "severity": "medium", "note": "'land is wide' rendered 'vain'; 'no lack of anything' garbled with a stray negation"}
+{"ref": "Judges 18:11", "kind": "meaning", "severity": "medium", "note": "'six hundred' rendered 'bone hundred'; clans of Dan made named persons; 'left' rendered 'returned'"}
+{"ref": "Judges 18:12", "kind": "meaning", "severity": "low", "note": "'Camp of Dan' rendered 'people gathered in Mr Dan'; 'behind' rendered 'head'"}
+{"ref": "Judges 18:13", "kind": "name", "severity": "low", "note": "Micah rendered 'Mr Yaka'"}
+{"ref": "Judges 18:14", "kind": "meaning", "severity": "medium", "note": "'five' rendered 'four'; teraphim rendered 'sheep'; idols rendered offerings; 'decide' rendered 'you do not know'"}
+{"ref": "Judges 18:15", "kind": "name", "severity": "low", "note": "'house of Micah' merged as 'Levite Mr Yako'"}
+{"ref": "Judges 18:16", "kind": "meaning", "severity": "low", "note": "'six hundred' rendered 'bone hundred'"}
+{"ref": "Judges 18:17", "kind": "meaning", "severity": "medium", "note": "'five' rendered 'four'; 'six hundred' rendered 'nine hundred'; metal idol rendered 'Syria'"}
+{"ref": "Judges 18:18", "kind": "meaning", "severity": "medium", "note": "carved image rendered 'deliverance'; teraphim rendered sheep; idol rendered burnt offering; priest rendered 'saviour'"}
+{"ref": "Judges 18:19", "kind": "meaning", "severity": "medium", "note": "'be quiet' lost; the either/or question garbled ('I am a priest')"}
+{"ref": "Judges 18:20", "kind": "meaning", "severity": "high", "note": "'heart was glad' rendered 'heart was angry'; ephod rendered 'Israel'; 'went among the people' rendered 'to the earth'"}
+{"ref": "Judges 18:21", "kind": "meaning", "severity": "medium", "note": "children, livestock and goods rendered 'his son, his household'"}
+{"ref": "Judges 18:22", "kind": "meaning", "severity": "medium", "note": "'distanced themselves' rendered 'returned'; 'cried out' rendered 'prayed'; 'caught up' rendered 'brought'"}
+{"ref": "Judges 18:23", "kind": "meaning", "severity": "medium", "note": "'called out to the Danites and turned their faces' rendered 'Danites brought Danites'; question garbled"}
+{"ref": "Judges 18:25", "kind": "meaning", "severity": "medium", "note": "'fierce men' lost; 'you and your household be destroyed' rendered 'you must kill you'; Danites rendered 'Mr Dan's king'"}
+{"ref": "Judges 18:26", "kind": "missing", "severity": "medium", "note": "'saw that they were stronger than him' lost"}
+{"ref": "Judges 18:27", "kind": "meaning", "severity": "high", "note": "'took what Micah had made and the priest' rendered 'went to the priest who made it'; 'burned the city' rendered 'burned the king'"}
+{"ref": "Judges 18:28", "kind": "meaning", "severity": "medium", "note": "'no one to rescue' rendered 'no one to bring out'; 'far from Sidon' rendered 'surrounding'; 'built the city' rendered 'set it up'"}
+{"ref": "Judges 18:29", "kind": "meaning", "severity": "medium", "note": "'named the city Dan' rendered 'the land is Mr Dan'; 'Laish at first' rendered 'Mr Laish today'"}
+{"ref": "Judges 18:30", "kind": "meaning", "severity": "high", "note": "carved image rendered 'great offering'; genealogy garbled into four names; exile rendered 'the earth rested'", "fix": "ဒီးပှၤဒၣ်ဖိပာ်ထူၣ်ကလာ်တၢ်ဂီၤစိးပျၤအသးလၢအဂီၢ်, ဒီးစီၤမနၤရှ့ၤအဖိခွါ, စီၤက့ရၡိၣ်အဖိခွါစီၤယိနၤသၣ်, အဝဲဒၣ်ဒီးအဖိခွါတဖၣ်မ့ၢ်ပှၤလုၢ်တၢ်အဒိၣ်လၢဒၣ်တကလုာ်အဂီၢ်တုၤလီၤလၢထံဧိၤကီၢ်ဧိၤဘၣ်တၢ်မၤလူၤမၤဝဲၤအီၤလီၤ."}
+{"ref": "Judges 18:31", "kind": "meaning", "severity": "medium", "note": "carved image rendered 'deliverance'; Shiloh misspelled"}
+{"done": "Judges 18", "verses": 31, "flagged": 30}
+{"ref": "Judges 19:1", "kind": "name", "severity": "medium", "note": "Bethlehem rendered 'Bethel'; 'had taken a concubine' rendered 'gathered his little wife'"}
+{"ref": "Judges 19:2", "kind": "meaning", "severity": "medium", "note": "'four months' rendered 'four years'; 'left him' rendered 'brought him'; Bethlehem rendered 'Beth-Israel'"}
+{"ref": "Judges 19:3", "kind": "meaning", "severity": "medium", "note": "'her husband' rendered 'a child'; 'pair of donkeys' rendered 'two young sheep'; 'glad to see him' rendered 'glad to send her away'"}
+{"ref": "Judges 19:4", "kind": "name", "severity": "high", "note": "father-in-law rendered 'Mr Aaron' three times; 'three days' rendered 'three years'"}
+{"ref": "Judges 19:5", "kind": "meaning", "severity": "medium", "note": "'cheer your heart with bread' rendered 'set trouble on trouble'; father of the girl rendered 'Mr Ama's father'"}
+{"ref": "Judges 19:6", "kind": "meaning", "severity": "medium", "note": "'let your heart be at ease' rendered 'let your heart be hot'; 'sat down' rendered 'gathered'"}
+{"ref": "Judges 19:7", "kind": "name", "severity": "medium", "note": "the man and father-in-law rendered 'Mr Aaron' and 'Mr Aaron's father'"}
+{"ref": "Judges 19:8", "kind": "meaning", "severity": "medium", "note": "'fifth day at dawn' rendered 'today'; 'until the day is over' rendered 'today'"}
+{"ref": "Judges 19:9", "kind": "name", "severity": "medium", "note": "man, concubine, boy rendered 'Mr Aaron, his wife, his son'; 'day is waning' rendered 'that day will come'"}
+{"ref": "Judges 19:10", "kind": "meaning", "severity": "medium", "note": "'refused to stay overnight' rendered 'did not go at night'; 'pair of donkeys' rendered 'two norths'; concubine rendered 'two wives'"}
+{"ref": "Judges 19:11", "kind": "meaning", "severity": "low", "note": "'day far advanced' rendered 'the day surrounded'; 'to his master' lost"}
+{"ref": "Judges 19:12", "kind": "meaning", "severity": "medium", "note": "'foreign city not of Israel' rendered 'the kings' land'; speaker 'his master' rendered 'Mr Aaron'"}
+{"ref": "Judges 19:14", "kind": "meaning", "severity": "medium", "note": "'the sun set' rendered 'the sun rose'"}
+{"ref": "Judges 19:16", "kind": "meaning", "severity": "medium", "note": "'an old man' rendered 'a father'; 'from the hill country of Ephraim' rendered 'Mr Ephraim, Mr Ephraim'"}
+{"ref": "Judges 19:17", "kind": "name", "severity": "medium", "note": "'the old man' rendered 'Mr Ashaya'"}
+{"ref": "Judges 19:19", "kind": "meaning", "severity": "medium", "note": "'straw and fodder for our donkeys' rendered 'trouble'; 'your maid' rendered 'your son'"}
+{"ref": "Judges 19:20", "kind": "name", "severity": "medium", "note": "'the old man' rendered 'Mr Israel'; 'peace be with you' rendered 'pity yourself'"}
+{"ref": "Judges 19:21", "kind": "meaning", "severity": "medium", "note": "'provided for the donkeys' rendered 'set messengers'; 'washed their feet' lost"}
+{"ref": "Judges 19:22", "kind": "meaning", "severity": "medium", "note": "'beating on the door' rendered 'trouble at the mouth'; 'the old man' rendered 'a head-child'; 'wicked men' rendered 'wrongdoers'"}
+{"ref": "Judges 19:23", "kind": "meaning", "severity": "low", "note": "'my brothers' rendered 'my fathers'; 'my house' rendered 'my land'"}
+{"ref": "Judges 19:24", "kind": "meaning", "severity": "high", "note": "'my daughter, a virgin, and his concubine' rendered 'my son, my son'"}
+{"ref": "Judges 19:25", "kind": "meaning", "severity": "high", "note": "'seized his concubine' rendered 'Mr Ama pleased her'; 'abused her all night' rendered 'pleased her twenty years'"}
+{"ref": "Judges 19:26", "kind": "meaning", "severity": "medium", "note": "'her master' rendered 'her father'; 'until daylight' rendered 'at night'"}
+{"ref": "Judges 19:27", "kind": "meaning", "severity": "medium", "note": "'her master' rendered 'her father'; 'concubine' rendered 'her sister'; 'threshold' rendered 'head-door'"}
+{"ref": "Judges 19:28", "kind": "meaning", "severity": "medium", "note": "'she did not answer' rendered 'he did not say to her'; donkey rendered 'sheep'", "fix": "ဒီးစံးဘၣ်အီၤ, ဂဲၤဆၢထၢၣ်လဲၤသကိးတၢ်တက့ၢ်. ဘၣ်ဆၣ်ဒီးတစံးဆၢဘၣ်တၢ်ဘၣ်. အဂ့ၢ်ဒ်အံၤ, အဝဲသံလံ. ဒီးပှၤကညီန့ၣ်ဟံးထီၣ်ပာ်အီၤလၢကသ့ၣ်ယီၤအဖီခိၣ်, ဒီးလဲၤဝဲဆူအလီၢ်န့ၣ်လီၤ."}
+{"ref": "Judges 19:29", "kind": "meaning", "severity": "medium", "note": "'seized his concubine' rendered 'brought the mountain'; 'twelve pieces' rendered 'twelve persons'"}
+{"ref": "Judges 19:30", "kind": "name", "severity": "high", "note": "'came up from Egypt' rendered 'came back to the land of Israel'"}
+{"done": "Judges 19", "verses": 30, "flagged": 27}
+{"ref": "Judges 20:2", "kind": "meaning", "severity": "high", "note": "'assembly of the people of God' rendered 'house of God's kings'; 'four hundred thousand' rendered 'four thousand one thousand'"}
+{"ref": "Judges 20:4", "kind": "meaning", "severity": "medium", "note": "'whose concubine was murdered' rendered 'killer of his two wives'; concubine rendered 'my two wives'"}
+{"ref": "Judges 20:5", "kind": "meaning", "severity": "high", "note": "men of Gibeah rendered 'kings'; 'sought to kill me' rendered 'killed me'; 'abused my concubine' rendered 'killed my son'"}
+{"ref": "Judges 20:6", "kind": "meaning", "severity": "high", "note": "'inheritance of Israel' rendered 'Israel's priesthood'; 'crime and disgrace' rendered 'good and glorious deed'"}
+{"ref": "Judges 20:7", "kind": "meaning", "severity": "low", "note": "'give advice and plan' rendered 'know yourselves'"}
+{"ref": "Judges 20:9", "kind": "meaning", "severity": "low", "note": "'by lot' rendered 'by height'"}
+{"ref": "Judges 20:10", "kind": "meaning", "severity": "medium", "note": "'ten of a hundred, a hundred of a thousand, a thousand of ten thousand' rendered all as thousands; disgrace rendered 'lie'"}
+{"ref": "Judges 20:12", "kind": "meaning", "severity": "low", "note": "'what evil thing' rendered 'who'"}
+{"ref": "Judges 20:13", "kind": "meaning", "severity": "medium", "note": "'sons of Belial' rendered 'Bethel people'; 'kill them' rendered 'die'; brothers rendered fathers"}
+{"ref": "Judges 20:14", "kind": "meaning", "severity": "medium", "note": "'to battle against' rendered 'to bring'"}
+{"ref": "Judges 20:15", "kind": "meaning", "severity": "high", "note": "'twenty-six thousand' rendered 'two thousand and two thousand'; 'seven hundred chosen men' rendered 'seven thousand'"}
+{"ref": "Judges 20:16", "kind": "meaning", "severity": "medium", "note": "'seven hundred' rendered 'seven thousand'; 'left-handed' rendered 'mountain hand'; 'sling at a hair' rendered 'ten ten'"}
+{"ref": "Judges 20:17", "kind": "loop", "severity": "high", "note": "'four hundred thousand' rendered 'four thousand'; ends in a loop of 'Israel's father Mr Israel'"}
+{"ref": "Judges 20:18", "kind": "meaning", "severity": "medium", "note": "'asked of God' rendered 'said'; the LORD's answer 'Judah shall go up first' turned into a question"}
+{"ref": "Judges 20:19", "kind": "meaning", "severity": "low", "note": "'at dawn' rendered 'at night'; 'encamped against' rendered 'rested in'"}
+{"ref": "Judges 20:20", "kind": "meaning", "severity": "medium", "note": "'men of Israel' rendered 'Israel's fathers'; 'went out to battle' rendered 'returned'"}
+{"ref": "Judges 20:21", "kind": "meaning", "severity": "medium", "note": "'went out from Gibeah' rendered 'returned to Gibeah'; 'twenty-two thousand' rendered 'two thousand two thousand'"}
+{"ref": "Judges 20:22", "kind": "meaning", "severity": "medium", "note": "'strengthened themselves and arrayed again where they had on the first day' rendered 'set up a thing and went into the land today'"}
+{"ref": "Judges 20:23", "kind": "meaning", "severity": "high", "note": "'wept before the LORD' rendered 'died'; 'battle' rendered 'great offering'; brothers rendered fathers", "fix": "ဒီးပှၤအံၣ်စရ့လးဖိလဲၤထီၣ်ဒီးအမဲာ်ထံလီၤလၢယွၤအမဲာ်ညါတုၤမုၢ်ဟါ, ဒီးသံကွၢ်ယွၤဒီးစံးဝဲဒၣ်, ပကလဲၤထီၣ်ဒုးကဒီးတၢ်ဒီးပဒီပုၢ်ဝဲၢ်ပှၤဘံၣ်ယၤမံၣ်ဖိန့ၣ်စ့ၢ်ကီးဧါ. ဒီးယွၤစံးဝဲဒၣ်, လဲၤထီၣ်ထီဒါအီၤတက့ၢ်."}
+{"ref": "Judges 20:24", "kind": "meaning", "severity": "low", "note": "'came near' rendered 'brought'"}
+{"ref": "Judges 20:25", "kind": "meaning", "severity": "medium", "note": "'second day' rendered 'second year'; 'eighteen thousand' rendered 'twelve thousand'"}
+{"ref": "Judges 20:26", "kind": "meaning", "severity": "high", "note": "'the people' rendered 'kings'; 'wept' rendered 'died'; fasting lost; peace offerings rendered 'deliverance'"}
+{"ref": "Judges 20:27", "kind": "extra", "severity": "high", "note": "invented speaker 'Mr Aaron said'; 'asked of the LORD' rendered 'knew'; ark rendered 'mouth'", "fix": "ဒီးပှၤအံၣ်စရ့လးဖိသံကွၢ်ယွၤ, အဂ့ၢ်ဒ်အံၤ, တၢ်လၢမုၢ်နံၤတဖၣ်န့ၣ်ယွၤအတၢ်အၢၣ်လီၤအီလီၤအတလါအိၣ်ဖဲန့ၣ်လီၤ."}
+{"ref": "Judges 20:28", "kind": "meaning", "severity": "high", "note": "Phinehas's genealogy garbled with 'Israel'; 'tomorrow' rendered 'today'; battle rendered 'killing'", "fix": "ဒီးစီၤအၤဟရိၣ်အဖိခွါ, စီၤအလၤဧစၢ်အဖိခွါစီၤဖံၤနဃၣ်ဆၢထၢၣ်ဝဲလၢအမဲာ်ညါလၢမုၢ်နံၤတဖၣ်န့ၣ်, ဒီးစံးဝဲဒၣ်, ပကလဲၤထီၣ်ဒုးကဒီးတၢ်ဒီးပဒီပုၢ်ဝဲၢ်ပှၤဘံၣ်ယၤမံၣ်ဖိဧါ, မ့တမ့ၢ်ပကဆိတ့ၢ်ဧါ. ဒီးယွၤစံးဝဲဒၣ်, လဲၤထီၣ်တက့ၢ်. အဂ့ၢ်ဒ်အံၤ, ခဲဂီၤကိာ်ယကဟ့ၣ်လီၤအီၤလၢနစုပူၤလီၤ."}
+{"ref": "Judges 20:29", "kind": "meaning", "severity": "medium", "note": "'set ambushes around Gibeah' rendered 'killed around Gibeah'"}
+{"ref": "Judges 20:30", "kind": "meaning", "severity": "medium", "note": "'on the third day' lost; 'went up against' rendered 'brought'"}
+{"ref": "Judges 20:31", "kind": "meaning", "severity": "medium", "note": "'went out to meet' rendered 'returned to the earth'; Bethel rendered 'Baham'"}
+{"ref": "Judges 20:32", "kind": "meaning", "severity": "medium", "note": "'they are falling before us' rendered 'they are cast away from us'; 'let us flee' rendered 'let us return'"}
+{"ref": "Judges 20:33", "kind": "loop", "severity": "medium", "note": "'gathered at Baal Tamar' repeated; 'every man rose from his place' lost"}
+{"ref": "Judges 20:34", "kind": "meaning", "severity": "medium", "note": "'ten thousand' rendered 'one thousand'; 'battle was fierce' rendered 'vain'; 'they' rendered 'you'"}
+{"ref": "Judges 20:35", "kind": "extra", "severity": "high", "note": "invented 'Mr Aaron said' and Aaron as the slayer; '25,100' rendered '2000 4000 100'"}
+{"ref": "Judges 20:36", "kind": "meaning", "severity": "medium", "note": "'saw that they were struck' rendered 'said'; 'trusted in the ambush' rendered 'angry at the killers'"}
+{"ref": "Judges 20:37", "kind": "meaning", "severity": "medium", "note": "ambush rendered 'killers'; 'the entire city' rendered 'all the king'"}
+{"ref": "Judges 20:38", "kind": "meaning", "severity": "medium", "note": "'sign' rendered 'deliverance'; 'column of smoke' rendered 'trouble'"}
+{"ref": "Judges 20:39", "kind": "meaning", "severity": "medium", "note": "'about thirty men' rendered 'ten ten'; 'falling before us' rendered 'dying'; men of Israel rendered 'Israel's king'"}
+{"ref": "Judges 20:40", "kind": "meaning", "severity": "medium", "note": "smoke rendered 'mountain'; 'to the heavens' rendered 'to the earth'"}
+{"ref": "Judges 20:41", "kind": "meaning", "severity": "low", "note": "'Benjamin was terrified' rendered 'returned'"}
+{"ref": "Judges 20:42", "kind": "meaning", "severity": "medium", "note": "'road of the desert' rendered 'road in the mountain'; 'fled' rendered 'went'"}
+{"ref": "Judges 20:43", "kind": "meaning", "severity": "low", "note": "'pursued' rendered 'brought'"}
+{"ref": "Judges 20:44", "kind": "loop", "severity": "high", "note": "'eighteen thousand' rendered 'one thousand four thousand'; 'fell' repeated"}
+{"ref": "Judges 20:45", "kind": "meaning", "severity": "medium", "note": "'five thousand' rendered 'big thousand'; desert rendered 'land'"}
+{"ref": "Judges 20:46", "kind": "meaning", "severity": "high", "note": "'twenty-five thousand' garbled; men of valor rendered 'priests'"}
+{"ref": "Judges 20:47", "kind": "loop", "severity": "high", "note": "'the rest, six hundred men' rendered 'Mr Saul ... his fathers' repeated; 'four months' rendered 'four years'"}
+{"ref": "Judges 20:48", "kind": "extra", "severity": "high", "note": "'burned every city' rendered 'killed him with fire'; beasts rendered 'affairs'; invented 'King Aaron said'"}
+{"done": "Judges 20", "verses": 48, "flagged": 44}
+{"ref": "Judges 21:1", "kind": "meaning", "severity": "high", "note": "'his daughter' rendered 'his son'; men of Israel rendered 'Israel's fathers'"}
+{"ref": "Judges 21:2", "kind": "meaning", "severity": "medium", "note": "'lifted their voices' rendered 'lifted their death'; 'wept bitterly' rendered 'prayed angrily'"}
+{"ref": "Judges 21:3", "kind": "meaning", "severity": "medium", "note": "'why ... one tribe missing' rendered 'put away one nation, is it not so'"}
+{"ref": "Judges 21:4", "kind": "loop", "severity": "medium", "note": "'arose early' rendered 'returned' four times; 'built an altar' rendered 'set'; peace offerings rendered 'deliverance'"}
+{"ref": "Judges 21:6", "kind": "meaning", "severity": "low", "note": "'their brother' rendered 'their father'; Benjamin given personal honorific"}
+{"ref": "Judges 21:7", "kind": "meaning", "severity": "medium", "note": "'sworn by the LORD' rendered 'the LORD said, we said'; daughters rendered sons; 'get wives' rendered 'give wives'"}
+{"ref": "Judges 21:8", "kind": "meaning", "severity": "low", "note": "'to the camp' rendered 'to the land'"}
+{"ref": "Judges 21:9", "kind": "meaning", "severity": "medium", "note": "'the people were numbered' rendered 'the king said, people brought'"}
+{"ref": "Judges 21:10", "kind": "meaning", "severity": "high", "note": "'twelve thousand valiant men' rendered 'one thousand two thousand kings of Israel'; 'women and children' rendered 'sons, sons'"}
+{"ref": "Judges 21:11", "kind": "meaning", "severity": "high", "note": "'every woman who has known a man' rendered 'people who know children'; virgins rendered 'sons'", "fix": "ဒီးသုဘၣ်မၤတၢ်အံၤ, သုဘၣ်မၤဟးဂီၤကွံာ်ကယဲၢ်ပိာ်ခွါဒီးကယဲၢ်ပိာ်မုၣ်လၢအသ့ၣ်ညါမံဃုာ်ဒီးပိာ်ခွါကိးဂၤဒဲးလီၤ. ဘၣ်ဆၣ်ဒီးပှၤမုၣ်လိၣ်ဘိတဖၣ်န့ၣ်ဟံးန့ၢ်အီၤလၢသုဂီၢ်တက့ၢ်."}
+{"ref": "Judges 21:12", "kind": "meaning", "severity": "high", "note": "'four hundred young women' rendered 'four hundred sons'; Canaan repeated"}
+{"ref": "Judges 21:13", "kind": "meaning", "severity": "high", "note": "'called out to them in peace' rendered 'let you do wrong'"}
+{"ref": "Judges 21:14", "kind": "meaning", "severity": "low", "note": "'spared' rendered 'set up'", "fix": "ဒီးအကတီၢ်ဖဲန့ၣ်ဘံၣ်ယၤမံၣ်ဟဲက့ၤကဒါက့ၤ, ဒီးပှၤအံၣ်စရ့လးဖိဟ့ၣ်လီၤအမါလၢယၤဘ့ၣ်ကံးလဧးပိာ်မုၣ်လၢအဝဲသ့ၣ်ဒုးမူဒံးအီၤလီၤ. ဒီးတၢ်မၤအသးလၢအဂီၢ်ဒ်န့ၣ်လီၤ."}
+{"ref": "Judges 21:16", "kind": "meaning", "severity": "medium", "note": "'the women of Benjamin have been destroyed' rendered 'a wife came from Benjamin'; remaining men rendered 'gathered'"}
+{"ref": "Judges 21:17", "kind": "meaning", "severity": "medium", "note": "inheritance rendered 'priesthood'; 'wiped out' rendered 'killed'"}
+{"ref": "Judges 21:18", "kind": "meaning", "severity": "high", "note": "negation lost: 'we cannot give' rendered 'we give'; daughters rendered sons; 'cursed' rendered 'killed'"}
+{"ref": "Judges 21:19", "kind": "meaning", "severity": "medium", "note": "'festival of the LORD' rendered 'the LORD's deliverance'; 'north of Bethel' rendered 'head'; 'south' rendered 'east'"}
+{"ref": "Judges 21:20", "kind": "meaning", "severity": "medium", "note": "'lie in ambush' rendered 'kill'"}
+{"ref": "Judges 21:21", "kind": "meaning", "severity": "high", "note": "'daughters of Shiloh' rendered 'sons'; 'dance' rendered 'bring'; 'take a wife' rendered 'set a wife'"}
+{"ref": "Judges 21:22", "kind": "meaning", "severity": "medium", "note": "brothers rendered kings; 'argue' rendered 'return'; 'kindness' rendered 'lie'; 'we did not take a wife in battle' lost"}
+{"ref": "Judges 21:23", "kind": "meaning", "severity": "medium", "note": "'dancers they had captured' rendered 'troubled people'; inheritance rendered 'earth'; 'built' rendered 'set up'"}
+{"ref": "Judges 21:24", "kind": "meaning", "severity": "low", "note": "'tribe' and 'inheritance' rendered 'land'"}
+{"ref": "Judges 21:25", "kind": "meaning", "severity": "low", "note": "'right in his own eyes' rendered 'good in his troubled heart'"}
+{"done": "Judges 21", "verses": 25, "flagged": 23}
+{"ref": "Ruth 1:1", "kind": "meaning", "severity": "medium", "note": "'when the judges ruled' rendered 'saviours'; famine rendered 'trouble'; Moab rendered 'Ya's land'; Bethlehem rendered 'Beth-Israel'"}
+{"ref": "Ruth 1:2", "kind": "name", "severity": "high", "note": "names garbled: Naomi given male honorific; Chilion 'is Mr Ephra'; 'his wife', 'his two sons' lost"}
+{"ref": "Ruth 1:3", "kind": "meaning", "severity": "high", "note": "'Elimelech, husband of Naomi' rendered 'Mr Ni's wife Mr Alamelech'; 'she was left' rendered 'gathered'"}
+{"ref": "Ruth 1:4", "kind": "name", "severity": "medium", "note": "'married two Moabite women' rendered 'gathered two Moabites'; Orpah and Ruth given male honorific"}
+{"ref": "Ruth 1:5", "kind": "meaning", "severity": "high", "note": "'without her husband and two sons' rendered 'two fathers and two wives'; Naomi given male honorific"}
+{"ref": "Ruth 1:6", "kind": "meaning", "severity": "high", "note": "'return from Moab' rendered 'brought her from Shama's land'; 'remembered his people' rendered 'looked at his king'; food rendered 'trouble'"}
+{"ref": "Ruth 1:7", "kind": "meaning", "severity": "medium", "note": "'left the place' rendered 'went to the place'; daughters-in-law rendered 'two little wives'"}
+{"ref": "Ruth 1:8", "kind": "meaning", "severity": "medium", "note": "'mother's house' rendered 'father's house'; kindness garbled; Naomi given male honorific"}
+{"ref": "Ruth 1:9", "kind": "meaning", "severity": "high", "note": "'in the house of her husband' rendered 'in your fire'; 'lifted voices and wept' rendered 'carried death and died'"}
+{"ref": "Ruth 1:10", "kind": "missing", "severity": "low", "note": "'certainly ... go back' weakened to 'let us come'"}
+{"ref": "Ruth 1:11", "kind": "meaning", "severity": "high", "note": "'my daughters' rendered 'my sons'; rhetorical 'do I still have sons in my womb?' rendered as a statement that she has them"}
+{"ref": "Ruth 1:12", "kind": "loop", "severity": "high", "note": "'my daughters' rendered 'my sons'; 'too old to have a husband' lost; 'my son' repeated", "fix": "က့ၤကဒါက့ၤ, ယဖိမုၣ်သ့ၣ်ဧၢ, အဂ့ၢ်ဒ်အံၤ, န့ၢ်ဝၤန့ၣ်ယသးပှၢ်ကဲၣ်ဆိးလီၤ. ယကန့ၢ်ဝၤကဒီး, ဒီးဆံးစၢ်ဖိခွါတဖၣ်န့ၣ်, ယတအိၣ်ဒီးတၢ်မုၢ်လၢ်ဘၣ်."}
+{"ref": "Ruth 1:13", "kind": "meaning", "severity": "medium", "note": "'wait for my sons to grow up' garbled; 'my daughters' rendered 'my son'"}
+{"ref": "Ruth 1:14", "kind": "meaning", "severity": "high", "note": "'wept' rendered 'died'; 'kissed her mother-in-law' rendered 'chewed her father's wife'; 'clung' rendered 'gathered'"}
+{"ref": "Ruth 1:15", "kind": "meaning", "severity": "medium", "note": "'your sister-in-law' rendered 'your little wife'"}
+{"ref": "Ruth 1:16", "kind": "meaning", "severity": "high", "note": "'Do not urge me to leave you' reversed to 'send me out from you, return from you'"}
+{"ref": "Ruth 1:17", "kind": "meaning", "severity": "high", "note": "'buried' rendered 'hot-hearted'; oath reversed to 'let death ... separate me from you' as a wish"}
+{"ref": "Ruth 1:18", "kind": "meaning", "severity": "medium", "note": "'determined' rendered 'exchanged'; 'stopped urging her' rendered 'put her away'"}
+{"ref": "Ruth 1:19", "kind": "meaning", "severity": "medium", "note": "'the whole town was stirred' rendered 'the king's land fell'; Naomi given male honorific"}
+{"ref": "Ruth 1:20", "kind": "meaning", "severity": "medium", "note": "'call me Mara' rendered 'bring me as Mr Mara'; Almighty rendered 'the LORD who is troubled'"}
+{"ref": "Ruth 1:21", "kind": "loop", "severity": "high", "note": "'went away full ... back empty' lost ('returned' repeated); 'afflicted' rendered 'wronged'; Almighty rendered 'the LORD who saved me'"}
+{"ref": "Ruth 1:22", "kind": "name", "severity": "medium", "note": "'Ruth the Moabite, her daughter-in-law' rendered 'Mr Mawa's son Mr Raya'; 'barley harvest' rendered 'sheep-head time'"}
+{"done": "Ruth 1", "verses": 22, "flagged": 22}
+{"ref": "Ruth 2:1", "kind": "meaning", "severity": "high", "note": "'a kinsman of her husband' rendered 'Naomi was his father'; Boaz made 'Elimelech's father'"}
+{"ref": "Ruth 2:2", "kind": "meaning", "severity": "high", "note": "'gather among the sheaves' rendered 'set up trouble on the skull'; Naomi's reply given to Ruth; 'my daughter' rendered 'my son'"}
+{"ref": "Ruth 2:3", "kind": "meaning", "severity": "medium", "note": "'gather after the reapers' rendered 'gathered trouble on the mornings'; Boaz rendered 'King Baa'"}
+{"ref": "Ruth 2:4", "kind": "meaning", "severity": "low", "note": "'bless you' rendered 'save you'; 'to the reapers' lost"}
+{"ref": "Ruth 2:5", "kind": "meaning", "severity": "medium", "note": "'servant in charge of the reapers' rendered 'head of troublemakers'; 'young woman' rendered 'son of man'"}
+{"ref": "Ruth 2:6", "kind": "name", "severity": "medium", "note": "Moabite rendered 'Mabite'; Naomi given male honorific"}
+{"ref": "Ruth 2:7", "kind": "meaning", "severity": "medium", "note": "'only a short rest' rendered 'rested much'; 'gather after the reapers' rendered 'bring against troublemakers'"}
+{"ref": "Ruth 2:8", "kind": "meaning", "severity": "high", "note": "'my daughter' rendered 'my son'; prohibitions lost their negation", "fix": "ဒီးစီၤဘိၤဧးစံးဘၣ်နီၢ်ရူၤသးန့ၣ်, နတနၢ်ဟူဘၣ်ဧါ, ယဖိမုၣ်ဧၢ, လဲၤထၢထီၣ်တၢ်လီၤတဲာ်လၢစံာ်အဂၤအပူၤန့ၣ်တဂ့ၤ, ဒီးဟးထီၣ်စ့ၢ်ကီးဖဲအံၤတဂ့ၤ, ဒီးစဲဘူးဒီးယပှၤဖိၣ်သၣ်ခွါတဖၣ်ဖဲအံၤတက့ၢ်."}
+{"ref": "Ruth 2:9", "kind": "meaning", "severity": "low", "note": "'not to touch you' rendered 'not to strike you'; water jars rendered 'water of the boys'"}
+{"ref": "Ruth 2:10", "kind": "meaning", "severity": "medium", "note": "'found favour' rendered 'found deliverance'; 'bowed' rendered 'lifted'"}
+{"ref": "Ruth 2:11", "kind": "meaning", "severity": "high", "note": "'after your husband died' rendered 'your son died'; mother-in-law rendered 'your little wife'; 'father and mother' rendered 'father and father'"}
+{"ref": "Ruth 2:12", "kind": "meaning", "severity": "medium", "note": "'under whose wings' rendered 'in his hand'; reward rendered 'deliverance'"}
+{"ref": "Ruth 2:13", "kind": "meaning", "severity": "medium", "note": "'my lord' rendered 'my God'; 'favour' rendered 'deliverance'; 'spoken kindly to your servant' garbled"}
+{"ref": "Ruth 2:14", "kind": "meaning", "severity": "medium", "note": "vinegar rendered 'chicken fire'; roasted grain rendered 'trouble'; 'full with leftovers' rendered 'drank and gathered'"}
+{"ref": "Ruth 2:15", "kind": "meaning", "severity": "medium", "note": "'among the sheaves' rendered 'in trouble'; 'embarrass' rendered 'destroy'"}
+{"ref": "Ruth 2:16", "kind": "meaning", "severity": "medium", "note": "'pull out stalks and leave them' rendered 'look back' twice"}
+{"ref": "Ruth 2:17", "kind": "meaning", "severity": "medium", "note": "'an ephah of barley' rendered 'like a sheep ephah'; 'beat out' rendered 'struck up'"}
+{"ref": "Ruth 2:18", "kind": "meaning", "severity": "medium", "note": "'her mother-in-law saw' rendered 'Ruth saw'; leftovers garbled"}
+{"ref": "Ruth 2:19", "kind": "meaning", "severity": "high", "note": "'who treated you kindly ... be blessed' rendered 'who wronged you ... be saviour'; mother-in-law rendered 'her father's wife'"}
+{"ref": "Ruth 2:20", "kind": "meaning", "severity": "high", "note": "blessing of the LORD garbled; 'close relative, one of our redeemers' rendered 'our pity, not one of our pity'"}
+{"ref": "Ruth 2:21", "kind": "meaning", "severity": "medium", "note": "'my lady' rendered 'my son'; 'finish all the harvest' rendered 'finish the trouble'"}
+{"ref": "Ruth 2:22", "kind": "meaning", "severity": "low", "note": "'that they won't find you' rendered 'bring you'; Naomi given male honorific"}
+{"ref": "Ruth 2:23", "kind": "meaning", "severity": "medium", "note": "sheaves, barley and wheat rendered 'trouble' and 'sheep'; mother-in-law rendered 'her father's wife'", "fix": "ဒီးနီၢ်ရူၤသးစဲဘူးဝဲဒီးစီၤဘိၤဧးအပှၤဖိၣ်သၣ်ခွါတဖၣ်ဒ်သိးအကထၢထီၣ်ဘုလီၤတဲာ်တုၤကူးဘုမုယီၤအကတီၢ်လၢာ်ဝဲ, ဒီးတုၤဘုကၠူၣ်အကတီၢ်လၢာ်ဝဲလီၤ. ဒီးအိၣ်ဝဲဆိးဝဲဒီးအမံၤပှၢ်ပိာ်မုၣ်လီၤ."}
+{"done": "Ruth 2", "verses": 23, "flagged": 23}

@@ -1,5 +1,1367 @@
 # Verification report — Japanese (ja)
-Chapters checked: 1
-Flags: 0
+Chapters checked: 1189
+Flags: 1363
 
-All checks passed.
+- 1 Kings 2:38: SHORT — 19 chars vs 84 source (possible truncation)
+- 1 Kings 11:24: SHORT — 14 chars vs 74 source (possible truncation)
+- 1 Peter 1:18: SHORT — 18 chars vs 100 source (possible truncation)
+- 2 Corinthians 6:5: SHORT — 19 chars vs 82 source (possible truncation)
+- 2 Kings 4:33: SHORT — 7 chars vs 39 source (possible truncation)
+- Acts 2:17: SHORT — 53 chars vs 240 source (possible truncation)
+- Acts 5:2: SHORT — 29 chars vs 117 source (possible truncation)
+- Acts 5:20: SHORT — 20 chars vs 82 source (possible truncation)
+- Acts 5:39: SHORT — 14 chars vs 102 source (possible truncation)
+- Acts 8:18: SHORT — 26 chars vs 107 source (possible truncation)
+- Acts 16:9: SHORT — 25 chars vs 129 source (possible truncation)
+- Acts 16:23: SHORT — 20 chars vs 106 source (possible truncation)
+- Acts 19:12: SHORT — 38 chars vs 163 source (possible truncation)
+- Acts 27:40: SHORT — 36 chars vs 156 source (possible truncation)
+- Ezekiel 32:23: SHORT — 21 chars vs 92 source (possible truncation)
+- Ezekiel 32:25: SHORT — 14 chars vs 126 source (possible truncation)
+- Hebrews 4:4: SHORT — 21 chars vs 111 source (possible truncation)
+- Isaiah 40:7: SHORT — 11 chars vs 49 source (possible truncation)
+- John 8:52: SHORT — 2 chars vs 174 source (possible truncation)
+- John 16:8: SHORT — 22 chars vs 89 source (possible truncation)
+- Luke 1:23: SHORT — 20 chars vs 87 source (possible truncation)
+- Luke 2:8: SHORT — 24 chars vs 107 source (possible truncation)
+- Luke 7:6: SHORT — 45 chars vs 194 source (possible truncation)
+- Luke 13:29: SHORT — 25 chars vs 103 source (possible truncation)
+- Luke 17:26: SHORT — 22 chars vs 93 source (possible truncation)
+- Luke 18:30: SHORT — 16 chars vs 92 source (possible truncation)
+- Luke 19:47: SHORT — 24 chars vs 123 source (possible truncation)
+- Luke 24:30: SHORT — 17 chars vs 101 source (possible truncation)
+- Mark 3:7: SHORT — 31 chars vs 133 source (possible truncation)
+- Mark 6:27: SHORT — 30 chars vs 124 source (possible truncation)
+- Mark 7:20: SHORT — 18 chars vs 74 source (possible truncation)
+- Mark 10:7: SHORT — 20 chars vs 110 source (possible truncation)
+- Mark 13:25: SHORT — 22 chars vs 99 source (possible truncation)
+- Mark 14:58: SHORT — 17 chars vs 137 source (possible truncation)
+- Mark 14:67: SHORT — 24 chars vs 99 source (possible truncation)
+- Mark 15:16: SHORT — 24 chars vs 100 source (possible truncation)
+- Mark 16:8: SHORT — 32 chars vs 327 source (possible truncation)
+- Matthew 10:9: SHORT — 15 chars vs 63 source (possible truncation)
+- Matthew 13:47: SHORT — 25 chars vs 107 source (possible truncation)
+- Matthew 13:54: SHORT — 24 chars vs 149 source (possible truncation)
+- Matthew 14:9: SHORT — 18 chars vs 83 source (possible truncation)
+- Matthew 14:35: SHORT — 34 chars vs 139 source (possible truncation)
+- Matthew 23:23: SHORT — 42 chars vs 219 source (possible truncation)
+- Matthew 23:35: SHORT — 31 chars vs 185 source (possible truncation)
+- Matthew 23:37: SHORT — 18 chars vs 222 source (possible truncation)
+- Matthew 25:15: SHORT — 21 chars vs 102 source (possible truncation)
+- Matthew 26:52: SHORT — 32 chars vs 129 source (possible truncation)
+- Numbers 3:40: SHORT — 11 chars vs 71 source (possible truncation)
+- Numbers 7:11: SHORT — 11 chars vs 71 source (possible truncation)
+- Numbers 31:43: SHORT — 12 chars vs 65 source (possible truncation)
+- Revelation 2:28: SHORT — 12 chars vs 73 source (possible truncation)
+- Revelation 6:5: SHORT — 31 chars vs 168 source (possible truncation)
+- Revelation 11:16: SHORT — 34 chars vs 140 source (possible truncation)
+- Revelation 12:16: SHORT — 30 chars vs 129 source (possible truncation)
+- Revelation 18:12: SHORT — 47 chars vs 228 source (possible truncation)
+- Romans 11:10: SHORT — 22 chars vs 89 source (possible truncation)
+- 1 Chronicles 1: NAME — Amorites is アモリ人 in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 1: NAME — Bilhan is ビルハン in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 1: NAME — Bozrah is ボツラ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 1: NAME — Ebal is エバル山 in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 1: NAME — Egypt is エジプト in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 1: NAME — Girgashites is ギルガシ人 in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 1: NAME — Hivites is ヒビ人 in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 1: NAME — Jebusites is エブス in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 1: NAME — Reuel is レウエル in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 1: NAME — Saul is サウロ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 1: NAME — Seir is セイル in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 2: NAME — Azariah is アザルヤ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 2: NAME — Azubah is アズバ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 2: NAME — Eliab is エリアブ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 2: NAME — Heman is ヘマン in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 2: NAME — Jesse is エッサイ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 2: NAME — Onam is オナム in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 2: NAME — Shema is シェマ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 2: NAME — Zerah is ゼラ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 2: NAME — Zimri is ジムリ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 3: NAME — Ammiel is アミエル in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 3: NAME — Azariah is アザルヤ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 3: NAME — Berechiah is ベレクヤ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 3: NAME — Hashub is ハシュブ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 3: NAME — Rehoboam is レハブアム in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 3: NAME — Shemaiah is シェマヤ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 3: NAME — Uzziah is ウジヤ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 4: NAME — Ashan is アシャン in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 4: NAME — Caleb is カレブ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 4: NAME — Jebusite is エブス in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 4: NAME — Jephunneh is エフネ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 4: NAME — Keilah is ケイラ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 4: NAME — Meunim is メウニム in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 4: NAME — Moladah is モラダ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 4: NAME — Penuel is ペヌエル in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 4: NAME — Seir is セイル in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 4: NAME — Shemaiah is シェマヤ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 5: NAME — Aaron is アロン in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 5: NAME — Abishua is アビシュア in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 5: NAME — Ahitub is アヒトブ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 5: NAME — Amram is アムラム in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 5: NAME — Azariah is アザルヤ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 5: NAME — Bela is ベラ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 5: NAME — Buz is ブズ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 5: NAME — Eber is エベル in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 5: NAME — Eleazar is エルアザル in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 5: NAME — Eliel is エリエル in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 5: NAME — Ephraim is エフライム in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 5: NAME — Gershon is ゲルション in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 5: NAME — Hermon is ヘルモン山 in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 5: NAME — Hilkiah is ヒルキヤ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 5: NAME — Izhar is イツハル in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 5: NAME — Jehozadak is エホツァダク in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 5: NAME — Jeremiah is エレミヤ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 5: NAME — Joel is ヨエル in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 5: NAME — Sharon is シャロン in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 5: NAME — Shimei is シムイ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 5: NAME — Zechariah is ザカリヤ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 5: NAME — Zerahiah is ゼラフヤ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 6: NAME — Ahitub is アヒトブ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 6: NAME — Amram is アムラム in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 6: NAME — Ashtaroth is アシュタロト in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 6: NAME — Azariah is アザルヤ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 6: NAME — Benjamin is ベニヤミン in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 6: NAME — Eleazar is エルアザル in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 6: NAME — Eliel is エリエル in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 6: NAME — Jericho is エリコ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 6: NAME — Joel is ヨエル in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 6: NAME — Levi is レビ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 6: NAME — Levites is レビ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 6: NAME — Manasseh is マナセ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 6: NAME — Rehob is レホブ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 6: NAME — Samuel is サムエル in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 6: NAME — Shimei is シムイ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 6: NAME — Yeroham is エロハム in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 6: NAME — Zerahiah is ゼラフヤ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 7: NAME — Bilhan is ビルハン in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 7: NAME — Hushim is フシム in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 7: NAME — Jerimoth is エリモ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 7: NAME — Malchiel is マルキエル in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 7: NAME — Megiddo is メギド in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 7: NAME — Tola is トラ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 8: NAME — Ahio is アヒオ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 8: NAME — Aijalon is アヤロン in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 8: NAME — Huram is フラム in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 8: NAME — Shema is シェマ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 8: NAME — Shimei is シムイ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 8: NAME — Yeroham is エロハム in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 9: NAME — Azariah is アザルヤ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 9: NAME — Bani is バニ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 9: NAME — Jehu is イエフ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 9: NAME — Korach is ヤラム in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 9: NAME — Phinehas is ピネハス in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 9: NAME — Shemaiah is シェマヤ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 9: NAME — Yeroham is エロハム in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 11: NAME — Ahijah is アヒヤ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 11: NAME — Benaiah is ベナヤ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 11: NAME — Benjamin is ベニヤミン in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 11: NAME — Eliel is エリエル in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 11: NAME — Gaash is ガアシュ山 in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 11: NAME — Gibeah is ギベア in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 11: NAME — Hagar is ハガル in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 11: NAME — Hushathite is フシャ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 11: NAME — Ira is イラ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 11: NAME — Joash is ヨアシュ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 11: NAME — Obadiah is オバデヤ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 11: NAME — Uriah is ウリヤ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 11: NAME — Zeruiah is ツェルヤ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 11: NAME — Zion is シオン in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 12: NAME — Benjamin is ベニヤミン in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 12: NAME — Eliab is エリアブ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 12: NAME — Ezra is エズラ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 12: NAME — Jeremiah is エレミヤ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 12: NAME — Obadiah is オバデヤ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 12: NAME — Saul is サウロ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 12: NAME — Yeroham is エロハム in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 13: NAME — Baalah is バアラ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 15: NAME — Eliab is エリアブ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 15: NAME — Nathan is ナタン in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 15: NAME — Uriel is ウリエル in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 15: NAME — Zechariah is ザカリヤ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 16: NAME — Eliab is エリアブ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 16: NAME — Zechariah is ザカリヤ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 18: NAME — Abiathar is アビアタル in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 18: NAME — Ammon is アンモン in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 18: NAME — Joram is ヨラム in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 18: NAME — Zeruiah is ツェルヤ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 21: NAME — Dan is ダン in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 21: NAME — Jebusite is エブス in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 23: NAME — Eleazar is エルアザル in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 23: NAME — Shelomith is シェロミ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 24: NAME — Samuel is サムエル in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 25: NAME — Azariah is アザルヤ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 25: NAME — Jerimoth is エリモ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 25: NAME — Mattaniah is マタヌヤ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 25: NAME — Shimei is シムイ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 25: NAME — Uzziel is ウジエル in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 26: NAME — Elam is エラム in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 26: NAME — Eleazar is エルアザル in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 26: NAME — Jazer is ヤゼル in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 26: NAME — Joel is ヨエル in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 26: NAME — Meshullam is メシュラム in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 26: NAME — Nathan is ナタン in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 26: NAME — Obadiah is オバデヤ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 26: NAME — Zechariah is ザカリヤ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 26: NAME — Zeruiah is ツェルヤ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 26: NAME — Zikri is ジクリ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 27: NAME — Azariah is アザルヤ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 27: NAME — Ben is ベン・ヒノム in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 27: NAME — Eleazar is エルアザル in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 27: NAME — Elihu is エリフ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 27: NAME — Ira is イラ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 27: NAME — Jerimoth is エリモ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 27: NAME — Kemuel is ケムエル in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 27: NAME — Obadiah is オバデヤ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 27: NAME — Shimei is シムイ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 27: NAME — Uzziel is ウジエル in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 27: NAME — Zabdi is ザブディ in the Bibles this language already reads; this chapter does not use it
+- 1 Chronicles 27: NAME — Zeruiah is ツェルヤ in the Bibles this language already reads; this chapter does not use it
+- 1 Corinthians 1: NAME — Greeks is ギリシヤ in the Bibles this language already reads; this chapter does not use it
+- 1 Corinthians 12: NAME — Greeks is ギリシヤ in the Bibles this language already reads; this chapter does not use it
+- 1 Corinthians 15: NAME — James is ヤコブ in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 1: NAME — Abiathar is アビアタル in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 1: NAME — Bathsheba is ・シェバ in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 1: NAME — Zeruiah is ツェルヤ in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 2: NAME — Bathsheba is ・シェバ in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 2: NAME — Eli is エリ in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 4: NAME — Ben is ベン・ヒノム in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 4: NAME — Elon is エロン in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 4: NAME — Hur is フル in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 4: NAME — Hushai is フシャイ in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 4: NAME — Iddo is イド in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 4: NAME — Jordan is ヨルダン in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 5: NAME — Dan is ダン in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 5: NAME — Gaza is ガザ in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 5: NAME — Heman is ヘマン in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 7: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 9: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 11: NAME — Ammon is アンモン in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 11: NAME — Damascus is ダマスコ in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 12: NAME — Jesse is エッサイ in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 12: NAME — Levites is レビ in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 12: NAME — Shechem is シェケム in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 12: NAME — Shemaiah is シェマヤ in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 13: NAME — David is ダビデ in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 15: NAME — Ben is ベン・ヒノム in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 16: NAME — Omri is オムリ in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 17: NAME — Sidon is シドン in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 17: NAME — Tishbite is ィシュベ人エリ in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 18: NAME — Jacob is ヤコブ in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 20: NAME — Ben is ベン・ヒノム in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 21: NAME — Baasha is バシャ in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 21: NAME — Tishbite is ィシュベ人エリ in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 22: NAME — Ammon is アンモン in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 22: NAME — Jehoram is エホラム in the Bibles this language already reads; this chapter does not use it
+- 1 Kings 22: NAME — Zedekiah is ゼデキヤ in the Bibles this language already reads; this chapter does not use it
+- 1 Peter 1: NAME — Asia is アジヤ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 2: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 3: NAME — Dan is ダン in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 5: NAME — Israel is イスラエル in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 6: NAME — Perizzites is ペリジ人 in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 6: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 7: NAME — Eleazar is エルアザル in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 13: NAME — Benjamin is ベニヤミン in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 13: NAME — Ephraim is エフライム in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 14: NAME — Abner is アブネル in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 14: NAME — Michal is 娘ミカル in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 14: NAME — Saul is サウロ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 15: NAME — Gibeah is ギベア in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 16: NAME — Saul is サウロ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 17: NAME — Eliab is エリアブ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 17: NAME — Jesse is エッサイ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 19: NAME — Michal is 娘ミカル in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 20: NAME — Jesse is エッサイ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 21: NAME — Saul is サウロ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 22: NAME — Benjamin is ベニヤミン in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 25: NAME — Jesse is エッサイ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 25: NAME — Laish is ライシュ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 27: NAME — Sharon is シャロン in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 29: NAME — Saul is サウロ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 30: NAME — Caleb is カレブ in the Bibles this language already reads; this chapter does not use it
+- 1 Samuel 30: NAME — Keilah is ケイラ in the Bibles this language already reads; this chapter does not use it
+- 1 Thessalonians 2: NAME — Christ is キリスト in the Bibles this language already reads; this chapter does not use it
+- 1 Thessalonians 2: NAME — Philippi is ピリピ in the Bibles this language already reads; this chapter does not use it
+- 1 Thessalonians 3: NAME — Christ is キリスト in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 1: NAME — Bezalel is ベツァルエル in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 3: NAME — Ophir is オフィル in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 5: NAME — Zion is シオン in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 9: NAME — Iddo is イド in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 9: NAME — Jeroboam is ヤロブアム in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 9: NAME — Nebat is ネバ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 10: NAME — Jesse is エッサイ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 11: NAME — Adullam is アドラム in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 11: NAME — Eliab is エリアブ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 11: NAME — Shemaiah is シェマヤ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 11: NAME — Zechariah is ザカリヤ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 12: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 12: NAME — Shemaiah is シェマヤ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 13: NAME — Nebat is ネバ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 14: NAME — Benjamin is ベニヤミン in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 14: NAME — Zerah is ゼラ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 16: NAME — Ben is ベン・ヒノム in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 17: NAME — Jehozabad is エホザバド in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 17: NAME — Jonathan is ヨナタン in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 17: NAME — Zechariah is ザカリヤ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 18: NAME — Ammon is アンモン in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 18: NAME — Zedekiah is ゼデキヤ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 20: NAME — Benaiah is ベナヤ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 20: NAME — Eliezer is エリエゼル in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 20: NAME — Moab is モアブ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 20: NAME — Syria is シリヤ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 20: NAME — Tekoa is コア in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 20: NAME — Zechariah is ザカリヤ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 21: NAME — Ahaziah is アハズヤ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 21: NAME — Azariah is アザルヤ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 21: NAME — Zechariah is ザカリヤ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 22: NAME — Omri is オムリ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 23: NAME — Jehoram is エホラム in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 26: NAME — Azariah is アザルヤ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 28: NAME — Azariah is アザルヤ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 28: NAME — Jehohanan is エホハナン in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 28: NAME — Zechariah is ザカリヤ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 29: NAME — Aaron is アロン in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 29: NAME — Azariah is アザルヤ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 29: NAME — Kohath is ケハ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 29: NAME — Shimei is シムイ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 29: NAME — Zimri is ジムリ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 31: NAME — Asahel is アサエル in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 31: NAME — Benaiah is ベナヤ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 31: NAME — Eliel is エリエル in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 31: NAME — Jerimoth is エリモ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 32: NAME — Sennacherib is セナケリブ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 33: NAME — Ben is ベン・ヒノム in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 34: NAME — Abdon is アブドン in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 34: NAME — Simeon is シメオン in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 35: NAME — Nethaniah is ネタヌヤ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 35: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 35: NAME — Shemaiah is シェマヤ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 35: NAME — Zechariah is ザカリヤ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 36: NAME — Chaldeans is カルデア in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 36: NAME — Jehoahaz is エホアハズ in the Bibles this language already reads; this chapter does not use it
+- 2 Chronicles 36: NAME — Jeremiah is エレミヤ in the Bibles this language already reads; this chapter does not use it
+- 2 Corinthians 1: NAME — Asia is アジヤ in the Bibles this language already reads; this chapter does not use it
+- 2 Corinthians 9: NAME — Christ is キリスト in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 1: NAME — Tishbite is ィシュベ人エリ in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 3: NAME — Jehoram is エホラム in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 5: NAME — Debir is デビル in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 5: NAME — Samaria is サマリヤ in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 6: NAME — Ben is ベン・ヒノム in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 6: NAME — Shaphat is シャファ in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 8: NAME — Ben is ベン・ヒノム in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 8: NAME — Jehoram is エホラム in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 8: NAME — Libnah is リブナ in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 8: NAME — Omri is オムリ in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 9: NAME — Ahijah is アヒヤ in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 9: NAME — Elijah is エリヤ in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 9: NAME — Jehoshaphat is ヨシャファ in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 9: NAME — Jeroboam is ヤロブアム in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 9: NAME — Tishbite is ィシュベ人エリ in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 10: NAME — Arnon is アルノン川 in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 10: NAME — Jehoahaz is エホアハズ in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 10: NAME — Jeroboam is ヤロブアム in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 12: NAME — Jehoram is エホラム in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 12: NAME — Jehu is イエフ in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 13: NAME — Ben is ベン・ヒノム in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 13: NAME — Jehu is イエフ in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 14: NAME — Lachish is ラキシュ in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 14: NAME — Zechariah is ザカリヤ in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 15: NAME — Uzziah is ウジヤ in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 15: NAME — Zechariah is ザカリヤ in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 17: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 18: NAME — Hoshea is ホシェア in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 18: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 23: NAME — Ammon is アンモン in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 23: NAME — Jeremiah is エレミヤ in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 23: NAME — Nathan is ナタン in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 24: NAME — Chaldeans is カルデア in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 24: NAME — Israel is イスラエル in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 24: NAME — Jehoiachin is エホヤキン in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 24: NAME — Jehoiakim is エホヤキム in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 24: NAME — Jeremiah is エレミヤ in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 25: NAME — Jews is ユダヤ in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 25: NAME — Nethaniah is ネタヌヤ in the Bibles this language already reads; this chapter does not use it
+- 2 Kings 25: NAME — Zephaniah is ゼパニヤ in the Bibles this language already reads; this chapter does not use it
+- 2 Peter 2: NAME — Balaam is バラム in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 1: NAME — Philistines is ペリシテ人 in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 2: NAME — Nabal is ナバル in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 3: NAME — Absalom is アブサロム in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 3: NAME — Dan is ダン in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 5: NAME — Gezer is ゲゼル in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 5: NAME — Gibeon is ギベオン in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 5: NAME — Millo is ミロ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 5: NAME — Zion is シオン in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 6: NAME — Ahio is アヒオ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 6: NAME — Hebron is ヘブロン in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 6: NAME — Saul is サウロ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 8: NAME — Abiathar is アビアタル in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 8: NAME — Ahimelech is アヒメレク in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 8: NAME — Ahitub is アヒトブ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 8: NAME — Rehob is レホブ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 8: NAME — Zadok is ツァドク in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 8: NAME — Zeruiah is ツェルヤ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 9: NAME — Saul is サウロ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 11: NAME — Ammon is アンモン in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 11: NAME — Jerubbaal is エルバアル in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 12: NAME — Saul is サウロ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 13: NAME — Ammihud is アミフデ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 14: NAME — Ahithophel is アヒトフェル in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 15: NAME — Hushai is フシャイ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 17: NAME — Abiathar is アビアタル in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 17: NAME — Ammon is アンモン in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 17: NAME — Rabbah is ラバ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 19: NAME — Abiathar is アビアタル in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 19: NAME — Saul is サウロ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 19: NAME — Zeruiah is ツェルヤ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 20: NAME — Abiathar is アビアタル in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 20: NAME — Benjamin is ベニヤミン in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 21: NAME — Maon is マオン in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 21: NAME — Saul is サウロ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 21: NAME — Zeruiah is ツェルヤ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 23: NAME — Ariel is アリエル in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 23: NAME — Asahel is アサエル in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 23: NAME — Benjamin is ベニヤミン in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 23: NAME — Eleazar is エルアザル in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 23: NAME — Eliab is エリアブ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 23: NAME — Husham is フシャム in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 23: NAME — Hushathite is フシャ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 23: NAME — Ira is イラ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 23: NAME — Jacob is ヤコブ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 23: NAME — Shammah is シャンマ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 23: NAME — Zeruiah is ツェルヤ in the Bibles this language already reads; this chapter does not use it
+- 2 Samuel 23: NAME — Zobah is ツォバ in the Bibles this language already reads; this chapter does not use it
+- Acts 2: NAME — Asia is アジヤ in the Bibles this language already reads; this chapter does not use it
+- Acts 2: NAME — Cyrene is クレネ in the Bibles this language already reads; this chapter does not use it
+- Acts 6: NAME — Asia is アジヤ in the Bibles this language already reads; this chapter does not use it
+- Acts 6: NAME — Greek is ギリシヤ in the Bibles this language already reads; this chapter does not use it
+- Acts 7: NAME — Hamor is ハモル in the Bibles this language already reads; this chapter does not use it
+- Acts 7: NAME — Shechem is シェケム in the Bibles this language already reads; this chapter does not use it
+- Acts 9: NAME — Sharon is シャロン in the Bibles this language already reads; this chapter does not use it
+- Acts 13: NAME — Benjamin is ベニヤミン in the Bibles this language already reads; this chapter does not use it
+- Acts 13: NAME — Herod is ヘロデ in the Bibles this language already reads; this chapter does not use it
+- Acts 13: NAME — Pamphylia is パンフリヤ in the Bibles this language already reads; this chapter does not use it
+- Acts 15: NAME — Pamphylia is パンフリヤ in the Bibles this language already reads; this chapter does not use it
+- Acts 15: NAME — Syria is シリヤ in the Bibles this language already reads; this chapter does not use it
+- Acts 16: NAME — Asia is アジヤ in the Bibles this language already reads; this chapter does not use it
+- Acts 16: NAME — Greek is ギリシヤ in the Bibles this language already reads; this chapter does not use it
+- Acts 16: NAME — Macedonia is マケドニヤ in the Bibles this language already reads; this chapter does not use it
+- Acts 16: NAME — Phrygia is フルギヤ in the Bibles this language already reads; this chapter does not use it
+- Acts 16: NAME — Thyatira is ィラ in the Bibles this language already reads; this chapter does not use it
+- Acts 17: NAME — Greek is ギリシヤ in the Bibles this language already reads; this chapter does not use it
+- Acts 18: NAME — Claudius is クラウデオ in the Bibles this language already reads; this chapter does not use it
+- Acts 18: NAME — Greeks is ギリシヤ in the Bibles this language already reads; this chapter does not use it
+- Acts 18: NAME — Italy is イタリヤ in the Bibles this language already reads; this chapter does not use it
+- Acts 18: NAME — Macedonia is マケドニヤ in the Bibles this language already reads; this chapter does not use it
+- Acts 18: NAME — Syria is シリヤ in the Bibles this language already reads; this chapter does not use it
+- Acts 19: NAME — Asia is アジヤ in the Bibles this language already reads; this chapter does not use it
+- Acts 19: NAME — Greeks is ギリシヤ in the Bibles this language already reads; this chapter does not use it
+- Acts 19: NAME — Macedonia is マケドニヤ in the Bibles this language already reads; this chapter does not use it
+- Acts 20: NAME — Asia is アジヤ in the Bibles this language already reads; this chapter does not use it
+- Acts 20: NAME — Greeks is ギリシヤ in the Bibles this language already reads; this chapter does not use it
+- Acts 20: NAME — Macedonia is マケドニヤ in the Bibles this language already reads; this chapter does not use it
+- Acts 20: NAME — Philippi is ピリピ in the Bibles this language already reads; this chapter does not use it
+- Acts 20: NAME — Syria is シリヤ in the Bibles this language already reads; this chapter does not use it
+- Acts 21: NAME — Asia is アジヤ in the Bibles this language already reads; this chapter does not use it
+- Acts 21: NAME — Greek is ギリシヤ in the Bibles this language already reads; this chapter does not use it
+- Acts 21: NAME — Greeks is ギリシヤ in the Bibles this language already reads; this chapter does not use it
+- Acts 21: NAME — Syria is シリヤ in the Bibles this language already reads; this chapter does not use it
+- Acts 23: NAME — Felix is ペリクス in the Bibles this language already reads; this chapter does not use it
+- Acts 24: NAME — Felix is ペリクス in the Bibles this language already reads; this chapter does not use it
+- Acts 25: NAME — Felix is ペリクス in the Bibles this language already reads; this chapter does not use it
+- Acts 26: NAME — Saul is サウロ in the Bibles this language already reads; this chapter does not use it
+- Acts 27: NAME — Asia is アジヤ in the Bibles this language already reads; this chapter does not use it
+- Acts 28: NAME — Moses is モーセ in the Bibles this language already reads; this chapter does not use it
+- Amos 1: NAME — Ben is ベン・ヒノム in the Bibles this language already reads; this chapter does not use it
+- Amos 1: NAME — Ben-Hadad is ベン・ハダド in the Bibles this language already reads; this chapter does not use it
+- Amos 1: NAME — Bozrah is ボツラ in the Bibles this language already reads; this chapter does not use it
+- Amos 1: NAME — Ekron is エクロン in the Bibles this language already reads; this chapter does not use it
+- Amos 1: NAME — Hazael is ハザエル in the Bibles this language already reads; this chapter does not use it
+- Amos 6: NAME — David is ダビデ in the Bibles this language already reads; this chapter does not use it
+- Amos 6: NAME — Philistines is ペリシテ人 in the Bibles this language already reads; this chapter does not use it
+- Amos 6: NAME — Zion is シオン in the Bibles this language already reads; this chapter does not use it
+- Amos 7: NAME — Jacob is ヤコブ in the Bibles this language already reads; this chapter does not use it
+- Amos 8: NAME — Dan is ダン in the Bibles this language already reads; this chapter does not use it
+- Colossians 3: NAME — Greek is ギリシヤ in the Bibles this language already reads; this chapter does not use it
+- Colossians 4: NAME — Justus is ユスト in the Bibles this language already reads; this chapter does not use it
+- Daniel 1: NAME — Chaldeans is カルデア in the Bibles this language already reads; this chapter does not use it
+- Daniel 1: NAME — Shinar is シンアル in the Bibles this language already reads; this chapter does not use it
+- Daniel 11: NAME — Ammon is アンモン in the Bibles this language already reads; this chapter does not use it
+- Daniel 11: NAME — Greeks is ギリシヤ in the Bibles this language already reads; this chapter does not use it
+- Daniel 11: NAME — Kittim is ィム in the Bibles this language already reads; this chapter does not use it
+- Daniel 11: NAME — Libyans is ルブ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 1: NAME — Ashtaroth is アシュタロト in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 1: NAME — Caleb is カレブ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 1: NAME — Eshcol is エシュコル in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 1: NAME — Heshbon is ヘシュボン in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 1: NAME — Horeb is ホレブ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 1: NAME — Jephunneh is エフネ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 1: NAME — Moab is モアブ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 1: NAME — Nun is ヌン in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 1: NAME — Seir is セイル in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 2: NAME — Arnon is アルノン川 in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 2: NAME — Avvim is アビム in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 2: NAME — Gaza is ガザ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 2: NAME — Heshbon is ヘシュボン in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 2: NAME — Jabbok is ヤボク川 in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 2: NAME — Jahaz is ヤハツ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 2: NAME — Moab is モアブ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 3: NAME — Ammon is アンモン in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 3: NAME — Arnon is アルノン川 in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 3: NAME — Bashan is バシャン in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 3: NAME — Hermon is ヘルモン山 in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 3: NAME — Heshbon is ヘシュボン in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 3: NAME — Kinnereth is キネレト in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 3: NAME — Manasseh is マナセ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 3: NAME — Perizzites is ペリジ人 in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 3: NAME — Pisgah is ピスガ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 3: NAME — Rephaim is レファイム in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 3: NAME — Senir is セニル in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 4: NAME — Arnon is アルノン川 in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 4: NAME — Aroer is アロエル in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 4: NAME — Hermon is ヘルモン山 in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 4: NAME — Heshbon is ヘシュボン in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 4: NAME — Pisgah is ピスガ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 6: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 7: NAME — Amorites is アモリ人 in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 7: NAME — Girgashites is ギルガシ人 in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 7: NAME — Hivites is ヒビ人 in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 7: NAME — Jebusites is エブス in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 7: NAME — Perizzites is ペリジ人 in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 7: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 9: NAME — Israel is イスラエル in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 9: NAME — Meribah is メリバ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 10: NAME — Eleazar is エルアザル in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 11: NAME — Ebal is エバル山 in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 11: NAME — Eliab is エリアブ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 11: NAME — Gerizim is ゲリジム山 in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 11: NAME — Moreh is モレ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 11: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 15: NAME — Hebrew is ヘブル in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 16: NAME — Asherah is アシェラ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 18: NAME — Horeb is ホレブ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 19: NAME — Israel is イスラエル in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 20: NAME — Perizzite is ペリジ人 in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 23: NAME — Balaam is バラム in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 24: NAME — Israel is イスラエル in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 27: NAME — Ebal is エバル山 in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 27: NAME — Gerizim is ゲリジム山 in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 27: NAME — Issachar is イッサカル in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 28: NAME — Horeb is ホレブ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 29: NAME — Heshbon is ヘシュボン in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 29: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 29: NAME — Sihon is シホン in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 32: NAME — Jacob is ヤコブ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 32: NAME — Jericho is エリコ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 32: NAME — Meribah is メリバ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 32: NAME — Zin is ツィン in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 33: NAME — Issachar is イッサカル in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 33: NAME — Massah is マサ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 33: NAME — Naphtali is ナフタリ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 33: NAME — Seir is セイル in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 33: NAME — Shur is シュル in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 34: NAME — Dan is ダン in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 34: NAME — Moab is モアブ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 34: NAME — Nun is ヌン in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 34: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- Deuteronomy 34: NAME — Pisgah is ピスガ in the Bibles this language already reads; this chapter does not use it
+- Esther 2: NAME — Jacob is ヤコブ in the Bibles this language already reads; this chapter does not use it
+- Esther 3: NAME — Hammedatha is ハメダタ in the Bibles this language already reads; this chapter does not use it
+- Esther 3: NAME — Jews is ユダヤ in the Bibles this language already reads; this chapter does not use it
+- Exodus 1: NAME — Hebrew is ヘブル in the Bibles this language already reads; this chapter does not use it
+- Exodus 1: NAME — Issachar is イッサカル in the Bibles this language already reads; this chapter does not use it
+- Exodus 1: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- Exodus 2: NAME — Hebrew is ヘブル in the Bibles this language already reads; this chapter does not use it
+- Exodus 2: NAME — Hebrews is ヘブル in the Bibles this language already reads; this chapter does not use it
+- Exodus 2: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- Exodus 3: NAME — Amorites is アモリ人 in the Bibles this language already reads; this chapter does not use it
+- Exodus 3: NAME — Hebrews is ヘブル in the Bibles this language already reads; this chapter does not use it
+- Exodus 3: NAME — Horeb is ホレブ in the Bibles this language already reads; this chapter does not use it
+- Exodus 3: NAME — Jebusites is エブス in the Bibles this language already reads; this chapter does not use it
+- Exodus 3: NAME — Perizzites is ペリジ人 in the Bibles this language already reads; this chapter does not use it
+- Exodus 3: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- Exodus 4: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- Exodus 5: NAME — Hebrews is ヘブル in the Bibles this language already reads; this chapter does not use it
+- Exodus 5: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- Exodus 6: NAME — Carmi is カルミ in the Bibles this language already reads; this chapter does not use it
+- Exodus 6: NAME — Eleazar is エルアザル in the Bibles this language already reads; this chapter does not use it
+- Exodus 6: NAME — Elkanah is エルカナ in the Bibles this language already reads; this chapter does not use it
+- Exodus 6: NAME — Kohath is ケハ in the Bibles this language already reads; this chapter does not use it
+- Exodus 6: NAME — Libni is リブニ in the Bibles this language already reads; this chapter does not use it
+- Exodus 6: NAME — Nepheg is ネフェグ in the Bibles this language already reads; this chapter does not use it
+- Exodus 6: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- Exodus 6: NAME — Phinehas is ピネハス in the Bibles this language already reads; this chapter does not use it
+- Exodus 6: NAME — Shimei is シムイ in the Bibles this language already reads; this chapter does not use it
+- Exodus 6: NAME — Zohar is ツォハル in the Bibles this language already reads; this chapter does not use it
+- Exodus 7: NAME — Hebrews is ヘブル in the Bibles this language already reads; this chapter does not use it
+- Exodus 7: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- Exodus 8: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- Exodus 9: NAME — Hebrews is ヘブル in the Bibles this language already reads; this chapter does not use it
+- Exodus 9: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- Exodus 10: NAME — Hebrews is ヘブル in the Bibles this language already reads; this chapter does not use it
+- Exodus 10: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- Exodus 11: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- Exodus 12: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- Exodus 13: NAME — Hivites is ヒビ人 in the Bibles this language already reads; this chapter does not use it
+- Exodus 13: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- Exodus 13: NAME — Philistines is ペリシテ人 in the Bibles this language already reads; this chapter does not use it
+- Exodus 14: NAME — Migdol is ミグドル in the Bibles this language already reads; this chapter does not use it
+- Exodus 14: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- Exodus 15: NAME — Elim is エリム in the Bibles this language already reads; this chapter does not use it
+- Exodus 15: NAME — Moab is モアブ in the Bibles this language already reads; this chapter does not use it
+- Exodus 15: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- Exodus 15: NAME — Shur is シュル in the Bibles this language already reads; this chapter does not use it
+- Exodus 16: NAME — Sinai is シナイ山 in the Bibles this language already reads; this chapter does not use it
+- Exodus 17: NAME — Horeb is ホレブ in the Bibles this language already reads; this chapter does not use it
+- Exodus 17: NAME — Hur is フル in the Bibles this language already reads; this chapter does not use it
+- Exodus 18: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- Exodus 21: NAME — Hebrew is ヘブル in the Bibles this language already reads; this chapter does not use it
+- Exodus 23: NAME — Abib is アビブ in the Bibles this language already reads; this chapter does not use it
+- Exodus 28: NAME — Eleazar is エルアザル in the Bibles this language already reads; this chapter does not use it
+- Exodus 31: NAME — Hur is フル in the Bibles this language already reads; this chapter does not use it
+- Exodus 33: NAME — Horeb is ホレブ in the Bibles this language already reads; this chapter does not use it
+- Exodus 33: NAME — Perizzite is ペリジ人 in the Bibles this language already reads; this chapter does not use it
+- Exodus 34: NAME — Perizzite is ペリジ人 in the Bibles this language already reads; this chapter does not use it
+- Exodus 35: NAME — Dan is ダン in the Bibles this language already reads; this chapter does not use it
+- Exodus 36: NAME — Bezalel is ベツァルエル in the Bibles this language already reads; this chapter does not use it
+- Exodus 37: NAME — Bezalel is ベツァルエル in the Bibles this language already reads; this chapter does not use it
+- Exodus 38: NAME — Bezalel is ベツァルエル in the Bibles this language already reads; this chapter does not use it
+- Exodus 38: NAME — Hur is フル in the Bibles this language already reads; this chapter does not use it
+- Exodus 38: NAME — Itamar is イタマル in the Bibles this language already reads; this chapter does not use it
+- Ezekiel 8: NAME — Shaphan is シャファン in the Bibles this language already reads; this chapter does not use it
+- Ezekiel 17: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- Ezekiel 25: NAME — Moab is モアブ in the Bibles this language already reads; this chapter does not use it
+- Ezekiel 25: NAME — Teman is マン in the Bibles this language already reads; this chapter does not use it
+- Ezekiel 27: NAME — Kittim is ィム in the Bibles this language already reads; this chapter does not use it
+- Ezekiel 27: NAME — Libyans is ルブ in the Bibles this language already reads; this chapter does not use it
+- Ezekiel 27: NAME — Maaleh is アクラビム in the Bibles this language already reads; this chapter does not use it
+- Ezekiel 36: NAME — Eden is エデン in the Bibles this language already reads; this chapter does not use it
+- Ezekiel 48: NAME — Dan is ダン in the Bibles this language already reads; this chapter does not use it
+- Ezra 2: NAME — Hagar is ハガル in the Bibles this language already reads; this chapter does not use it
+- Ezra 2: NAME — Meunim is メウニム in the Bibles this language already reads; this chapter does not use it
+- Ezra 2: NAME — Sisera is シセラ in the Bibles this language already reads; this chapter does not use it
+- Ezra 4: NAME — Jews is ユダヤ in the Bibles this language already reads; this chapter does not use it
+- Ezra 6: NAME — Persia is ペルシア in the Bibles this language already reads; this chapter does not use it
+- Ezra 8: NAME — Atalyah is アタルヤ in the Bibles this language already reads; this chapter does not use it
+- Ezra 8: NAME — Ben is ベン・ヒノム in the Bibles this language already reads; this chapter does not use it
+- Ezra 8: NAME — Zerahiah is ゼラフヤ in the Bibles this language already reads; this chapter does not use it
+- Ezra 9: NAME — Perizzite is ペリジ人 in the Bibles this language already reads; this chapter does not use it
+- Ezra 10: NAME — Amram is アムラム in the Bibles this language already reads; this chapter does not use it
+- Ezra 10: NAME — Asahel is アサエル in the Bibles this language already reads; this chapter does not use it
+- Ezra 10: NAME — Benaiah is ベナヤ in the Bibles this language already reads; this chapter does not use it
+- Ezra 10: NAME — Bezalel is ベツァルエル in the Bibles this language already reads; this chapter does not use it
+- Ezra 10: NAME — Eleazar is エルアザル in the Bibles this language already reads; this chapter does not use it
+- Ezra 10: NAME — Eliel is エリエル in the Bibles this language already reads; this chapter does not use it
+- Ezra 10: NAME — Hanani is ハナニ in the Bibles this language already reads; this chapter does not use it
+- Ezra 10: NAME — Jehohanan is エホハナン in the Bibles this language already reads; this chapter does not use it
+- Ezra 10: NAME — Shimei is シムイ in the Bibles this language already reads; this chapter does not use it
+- Galatians 1: NAME — Syria is シリヤ in the Bibles this language already reads; this chapter does not use it
+- Galatians 2: NAME — Greek is ギリシヤ in the Bibles this language already reads; this chapter does not use it
+- Galatians 3: NAME — Greek is ギリシヤ in the Bibles this language already reads; this chapter does not use it
+- Genesis 2: NAME — Havilah is ハビラ in the Bibles this language already reads; this chapter does not use it
+- Genesis 4: NAME — Adam is アダム in the Bibles this language already reads; this chapter does not use it
+- Genesis 4: NAME — Enosh is エノス in the Bibles this language already reads; this chapter does not use it
+- Genesis 4: NAME — Lamech is レメク in the Bibles this language already reads; this chapter does not use it
+- Genesis 4: NAME — Seth is セツ in the Bibles this language already reads; this chapter does not use it
+- Genesis 5: NAME — Cainan is ケナン in the Bibles this language already reads; this chapter does not use it
+- Genesis 5: NAME — Enosh is エノス in the Bibles this language already reads; this chapter does not use it
+- Genesis 5: NAME — Japheth is ヤペテ in the Bibles this language already reads; this chapter does not use it
+- Genesis 5: NAME — Jared is ヤレド in the Bibles this language already reads; this chapter does not use it
+- Genesis 5: NAME — Lamech is レメク in the Bibles this language already reads; this chapter does not use it
+- Genesis 5: NAME — Mahalalel is マハラレル in the Bibles this language already reads; this chapter does not use it
+- Genesis 5: NAME — Methuselah is メトセラ in the Bibles this language already reads; this chapter does not use it
+- Genesis 5: NAME — Seth is セツ in the Bibles this language already reads; this chapter does not use it
+- Genesis 6: NAME — Japheth is ヤペテ in the Bibles this language already reads; this chapter does not use it
+- Genesis 7: NAME — Japheth is ヤペテ in the Bibles this language already reads; this chapter does not use it
+- Genesis 9: NAME — Japheth is ヤペテ in the Bibles this language already reads; this chapter does not use it
+- Genesis 10: NAME — Assyria is アッシリア in the Bibles this language already reads; this chapter does not use it
+- Genesis 10: NAME — Eber is エベル in the Bibles this language already reads; this chapter does not use it
+- Genesis 10: NAME — Egypt is エジプト in the Bibles this language already reads; this chapter does not use it
+- Genesis 10: NAME — Elam is エラム in the Bibles this language already reads; this chapter does not use it
+- Genesis 10: NAME — Gerar is ゲラル in the Bibles this language already reads; this chapter does not use it
+- Genesis 10: NAME — Gomer is ゴメル in the Bibles this language already reads; this chapter does not use it
+- Genesis 10: NAME — Gomorrah is ゴモラ in the Bibles this language already reads; this chapter does not use it
+- Genesis 10: NAME — Havilah is ハビラ in the Bibles this language already reads; this chapter does not use it
+- Genesis 10: NAME — Japheth is ヤペテ in the Bibles this language already reads; this chapter does not use it
+- Genesis 10: NAME — Jebusites is エブス in the Bibles this language already reads; this chapter does not use it
+- Genesis 10: NAME — Peleg is ペレグ in the Bibles this language already reads; this chapter does not use it
+- Genesis 10: NAME — Philistines is ペリシテ人 in the Bibles this language already reads; this chapter does not use it
+- Genesis 10: NAME — Shelah is シェラ in the Bibles this language already reads; this chapter does not use it
+- Genesis 10: NAME — Shinar is シンアル in the Bibles this language already reads; this chapter does not use it
+- Genesis 10: NAME — Sidon is シドン in the Bibles this language already reads; this chapter does not use it
+- Genesis 10: NAME — Sodom is ソドム in the Bibles this language already reads; this chapter does not use it
+- Genesis 11: NAME — Chaldeans is カルデア in the Bibles this language already reads; this chapter does not use it
+- Genesis 11: NAME — Eber is エベル in the Bibles this language already reads; this chapter does not use it
+- Genesis 11: NAME — Peleg is ペレグ in the Bibles this language already reads; this chapter does not use it
+- Genesis 11: NAME — Reu is レウ in the Bibles this language already reads; this chapter does not use it
+- Genesis 11: NAME — Serug is セルグ in the Bibles this language already reads; this chapter does not use it
+- Genesis 11: NAME — Shelah is シェラ in the Bibles this language already reads; this chapter does not use it
+- Genesis 11: NAME — Shinar is シンアル in the Bibles this language already reads; this chapter does not use it
+- Genesis 12: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- Genesis 12: NAME — Shechem is シェケム in the Bibles this language already reads; this chapter does not use it
+- Genesis 13: NAME — Sodom is ソドム in the Bibles this language already reads; this chapter does not use it
+- Genesis 13: NAME — Zoar is ツォアル in the Bibles this language already reads; this chapter does not use it
+- Genesis 14: NAME — Damascus is ダマスコ in the Bibles this language already reads; this chapter does not use it
+- Genesis 14: NAME — Dan is ダン in the Bibles this language already reads; this chapter does not use it
+- Genesis 14: NAME — Hebrew is ヘブル in the Bibles this language already reads; this chapter does not use it
+- Genesis 14: NAME — Hermon is ヘルモン山 in the Bibles this language already reads; this chapter does not use it
+- Genesis 14: NAME — Horites is ホリ in the Bibles this language already reads; this chapter does not use it
+- Genesis 14: NAME — Rephaim is レファイム in the Bibles this language already reads; this chapter does not use it
+- Genesis 14: NAME — Seir is セイル in the Bibles this language already reads; this chapter does not use it
+- Genesis 15: NAME — Damascus is ダマスコ in the Bibles this language already reads; this chapter does not use it
+- Genesis 15: NAME — Jebusite is エブス in the Bibles this language already reads; this chapter does not use it
+- Genesis 15: NAME — Rephaim is レファイム in the Bibles this language already reads; this chapter does not use it
+- Genesis 16: NAME — Sarai is サライ in the Bibles this language already reads; this chapter does not use it
+- Genesis 16: NAME — Shur is シュル in the Bibles this language already reads; this chapter does not use it
+- Genesis 19: NAME — Ben is ベン・ヒノム in the Bibles this language already reads; this chapter does not use it
+- Genesis 19: NAME — Zoar is ツォアル in the Bibles this language already reads; this chapter does not use it
+- Genesis 20: NAME — Gerar is ゲラル in the Bibles this language already reads; this chapter does not use it
+- Genesis 20: NAME — Shur is シュル in the Bibles this language already reads; this chapter does not use it
+- Genesis 21: NAME — Philistines is ペリシテ人 in the Bibles this language already reads; this chapter does not use it
+- Genesis 23: NAME — Machpelah is マクペラ in the Bibles this language already reads; this chapter does not use it
+- Genesis 23: NAME — Zohar is ツォハル in the Bibles this language already reads; this chapter does not use it
+- Genesis 24: NAME — Aram-Naharaim is メソポタミア in the Bibles this language already reads; this chapter does not use it
+- Genesis 24: NAME — Bethuel is ベトエル in the Bibles this language already reads; this chapter does not use it
+- Genesis 25: NAME — Bethuel is ベトエル in the Bibles this language already reads; this chapter does not use it
+- Genesis 25: NAME — Edom is エドム in the Bibles this language already reads; this chapter does not use it
+- Genesis 25: NAME — Havilah is ハビラ in the Bibles this language already reads; this chapter does not use it
+- Genesis 25: NAME — Machpelah is マクペラ in the Bibles this language already reads; this chapter does not use it
+- Genesis 25: NAME — Midian is ミディアン in the Bibles this language already reads; this chapter does not use it
+- Genesis 25: NAME — Shur is シュル in the Bibles this language already reads; this chapter does not use it
+- Genesis 25: NAME — Zohar is ツォハル in the Bibles this language already reads; this chapter does not use it
+- Genesis 26: NAME — Elon is エロン in the Bibles this language already reads; this chapter does not use it
+- Genesis 26: NAME — Gerar is ゲラル in the Bibles this language already reads; this chapter does not use it
+- Genesis 26: NAME — Philistines is ペリシテ人 in the Bibles this language already reads; this chapter does not use it
+- Genesis 29: NAME — Bilhah is ビルハ in the Bibles this language already reads; this chapter does not use it
+- Genesis 29: NAME — Rachel is ラケル in the Bibles this language already reads; this chapter does not use it
+- Genesis 29: NAME — Reuben is ルベン in the Bibles this language already reads; this chapter does not use it
+- Genesis 30: NAME — Bilhah is ビルハ in the Bibles this language already reads; this chapter does not use it
+- Genesis 30: NAME — Dan is ダン in the Bibles this language already reads; this chapter does not use it
+- Genesis 30: NAME — Rachel is ラケル in the Bibles this language already reads; this chapter does not use it
+- Genesis 31: NAME — Leah is レア in the Bibles this language already reads; this chapter does not use it
+- Genesis 31: NAME — Rachel is ラケル in the Bibles this language already reads; this chapter does not use it
+- Genesis 32: NAME — Jabbok is ヤボク川 in the Bibles this language already reads; this chapter does not use it
+- Genesis 32: NAME — Seir is セイル in the Bibles this language already reads; this chapter does not use it
+- Genesis 33: NAME — Hamor is ハモル in the Bibles this language already reads; this chapter does not use it
+- Genesis 33: NAME — Seir is セイル in the Bibles this language already reads; this chapter does not use it
+- Genesis 33: NAME — Shechem is シェケム in the Bibles this language already reads; this chapter does not use it
+- Genesis 34: NAME — Hamor is ハモル in the Bibles this language already reads; this chapter does not use it
+- Genesis 34: NAME — Perizzites is ペリジ人 in the Bibles this language already reads; this chapter does not use it
+- Genesis 34: NAME — Shechem is シェケム in the Bibles this language already reads; this chapter does not use it
+- Genesis 35: NAME — Arba is ・アルバ in the Bibles this language already reads; this chapter does not use it
+- Genesis 35: NAME — Ben is ベン・ヒノム in the Bibles this language already reads; this chapter does not use it
+- Genesis 35: NAME — Issachar is イッサカル in the Bibles this language already reads; this chapter does not use it
+- Genesis 35: NAME — Luz is ルズ in the Bibles this language already reads; this chapter does not use it
+- Genesis 35: NAME — Mamre is マムレ in the Bibles this language already reads; this chapter does not use it
+- Genesis 35: NAME — Shechem is シェケム in the Bibles this language already reads; this chapter does not use it
+- Genesis 35: NAME — Simeon is シメオン in the Bibles this language already reads; this chapter does not use it
+- Genesis 35: NAME — Zilpah is ジルパ in the Bibles this language already reads; this chapter does not use it
+- Genesis 36: NAME — Beor is ベオル in the Bibles this language already reads; this chapter does not use it
+- Genesis 36: NAME — Bilhan is ビルハン in the Bibles this language already reads; this chapter does not use it
+- Genesis 36: NAME — Ebal is エバル山 in the Bibles this language already reads; this chapter does not use it
+- Genesis 36: NAME — Eliphaz is エリファズ in the Bibles this language already reads; this chapter does not use it
+- Genesis 36: NAME — Elon is エロン in the Bibles this language already reads; this chapter does not use it
+- Genesis 36: NAME — Husham is フシャム in the Bibles this language already reads; this chapter does not use it
+- Genesis 36: NAME — Jobab is ヨバブ in the Bibles this language already reads; this chapter does not use it
+- Genesis 36: NAME — Midian is ミディアン in the Bibles this language already reads; this chapter does not use it
+- Genesis 36: NAME — Onam is オナム in the Bibles this language already reads; this chapter does not use it
+- Genesis 36: NAME — Saul is サウロ in the Bibles this language already reads; this chapter does not use it
+- Genesis 36: NAME — Seir is セイル in the Bibles this language already reads; this chapter does not use it
+- Genesis 37: NAME — Bilhah is ビルハ in the Bibles this language already reads; this chapter does not use it
+- Genesis 37: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- Genesis 37: NAME — Shechem is シェケム in the Bibles this language already reads; this chapter does not use it
+- Genesis 38: NAME — Shelah is シェラ in the Bibles this language already reads; this chapter does not use it
+- Genesis 38: NAME — Timnah is ティムナ in the Bibles this language already reads; this chapter does not use it
+- Genesis 39: NAME — Hebrew is ヘブル in the Bibles this language already reads; this chapter does not use it
+- Genesis 39: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- Genesis 40: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- Genesis 41: NAME — Hebrew is ヘブル in the Bibles this language already reads; this chapter does not use it
+- Genesis 41: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- Genesis 42: NAME — Benjamin is ベニヤミン in the Bibles this language already reads; this chapter does not use it
+- Genesis 42: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- Genesis 42: NAME — Rachel is ラケル in the Bibles this language already reads; this chapter does not use it
+- Genesis 42: NAME — Reuben is ルベン in the Bibles this language already reads; this chapter does not use it
+- Genesis 43: NAME — Benjamin is ベニヤミン in the Bibles this language already reads; this chapter does not use it
+- Genesis 44: NAME — Benjamin is ベニヤミン in the Bibles this language already reads; this chapter does not use it
+- Genesis 44: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- Genesis 45: NAME — Benjamin is ベニヤミン in the Bibles this language already reads; this chapter does not use it
+- Genesis 45: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- Genesis 46: NAME — Ashbel is アシュベル in the Bibles this language already reads; this chapter does not use it
+- Genesis 46: NAME — Benjamin is ベニヤミン in the Bibles this language already reads; this chapter does not use it
+- Genesis 46: NAME — Bilhah is ビルハ in the Bibles this language already reads; this chapter does not use it
+- Genesis 46: NAME — Carmi is カルミ in the Bibles this language already reads; this chapter does not use it
+- Genesis 46: NAME — Dinah is ディナ in the Bibles this language already reads; this chapter does not use it
+- Genesis 46: NAME — Elon is エロン in the Bibles this language already reads; this chapter does not use it
+- Genesis 46: NAME — Ephraim is エフライム in the Bibles this language already reads; this chapter does not use it
+- Genesis 46: NAME — Issachar is イッサカル in the Bibles this language already reads; this chapter does not use it
+- Genesis 46: NAME — Kohath is ケハ in the Bibles this language already reads; this chapter does not use it
+- Genesis 46: NAME — Levi is レビ in the Bibles this language already reads; this chapter does not use it
+- Genesis 46: NAME — Malchiel is マルキエル in the Bibles this language already reads; this chapter does not use it
+- Genesis 46: NAME — Manasseh is マナセ in the Bibles this language already reads; this chapter does not use it
+- Genesis 46: NAME — Naaman is ナアマン in the Bibles this language already reads; this chapter does not use it
+- Genesis 46: NAME — Naphtali is ナフタリ in the Bibles this language already reads; this chapter does not use it
+- Genesis 46: NAME — Onan is オナン in the Bibles this language already reads; this chapter does not use it
+- Genesis 46: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- Genesis 46: NAME — Rosh is ロシュ in the Bibles this language already reads; this chapter does not use it
+- Genesis 46: NAME — Saul is サウロ in the Bibles this language already reads; this chapter does not use it
+- Genesis 46: NAME — Shimron is シムロン in the Bibles this language already reads; this chapter does not use it
+- Genesis 46: NAME — Tola is トラ in the Bibles this language already reads; this chapter does not use it
+- Genesis 46: NAME — Zilpah is ジルパ in the Bibles this language already reads; this chapter does not use it
+- Genesis 47: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- Genesis 48: NAME — Luz is ルズ in the Bibles this language already reads; this chapter does not use it
+- Genesis 48: NAME — Manasseh is マナセ in the Bibles this language already reads; this chapter does not use it
+- Genesis 48: NAME — Reuben is ルベン in the Bibles this language already reads; this chapter does not use it
+- Genesis 49: NAME — Dan is ダン in the Bibles this language already reads; this chapter does not use it
+- Genesis 49: NAME — Ephron is エフロン in the Bibles this language already reads; this chapter does not use it
+- Genesis 49: NAME — Machpelah is マクペラ in the Bibles this language already reads; this chapter does not use it
+- Genesis 49: NAME — Simeon is シメオン in the Bibles this language already reads; this chapter does not use it
+- Genesis 49: NAME — Zebulun is ゼブルン in the Bibles this language already reads; this chapter does not use it
+- Genesis 50: NAME — Ephraim is エフライム in the Bibles this language already reads; this chapter does not use it
+- Genesis 50: NAME — Ephron is エフロン in the Bibles this language already reads; this chapter does not use it
+- Genesis 50: NAME — Machpelah is マクペラ in the Bibles this language already reads; this chapter does not use it
+- Hebrews 5: NAME — Christ is キリスト in the Bibles this language already reads; this chapter does not use it
+- Hebrews 11: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- Hosea 1: NAME — Jehu is イエフ in the Bibles this language already reads; this chapter does not use it
+- Hosea 5: NAME — Benjamin is ベニヤミン in the Bibles this language already reads; this chapter does not use it
+- Isaiah 9: NAME — Samaria is サマリヤ in the Bibles this language already reads; this chapter does not use it
+- Isaiah 19: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- Isaiah 28: NAME — Gibeon is ギベオン in the Bibles this language already reads; this chapter does not use it
+- Isaiah 29: NAME — Jerusalem is エルサレム in the Bibles this language already reads; this chapter does not use it
+- Isaiah 35: NAME — Zion is シオン in the Bibles this language already reads; this chapter does not use it
+- Isaiah 36: NAME — Hebrew is ヘブル in the Bibles this language already reads; this chapter does not use it
+- Isaiah 36: NAME — Samaria is サマリヤ in the Bibles this language already reads; this chapter does not use it
+- Isaiah 37: NAME — Samaria is サマリヤ in the Bibles this language already reads; this chapter does not use it
+- Isaiah 38: NAME — Judah is ユダ in the Bibles this language already reads; this chapter does not use it
+- Isaiah 41: NAME — Zion is シオン in the Bibles this language already reads; this chapter does not use it
+- Isaiah 42: NAME — Jacob is ヤコブ in the Bibles this language already reads; this chapter does not use it
+- Isaiah 48: NAME — Chaldeans is カルデア in the Bibles this language already reads; this chapter does not use it
+- Isaiah 59: NAME — Zion is シオン in the Bibles this language already reads; this chapter does not use it
+- Isaiah 60: NAME — Dedan is デダン in the Bibles this language already reads; this chapter does not use it
+- Isaiah 60: NAME — Jacob is ヤコブ in the Bibles this language already reads; this chapter does not use it
+- Isaiah 66: NAME — Pul is プル in the Bibles this language already reads; this chapter does not use it
+- Isaiah 66: NAME — Zion is シオン in the Bibles this language already reads; this chapter does not use it
+- James 5: NAME — Job is ヨブ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 1: NAME — Benjamin is ベニヤミン in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 1: NAME — Jehoiakim is エホヤキム in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 2: NAME — Naphtali is ナフタリ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 4: NAME — Dan is ダン in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 17: NAME — Benjamin is ベニヤミン in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 19: NAME — Israel is イスラエル in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 20: NAME — Benjamin is ベニヤミン in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 22: NAME — Chaldeans is カルデア in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 23: NAME — Sodom is ソドム in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 24: NAME — Chaldeans is カルデア in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 25: NAME — Ammon is アンモン in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 25: NAME — Babel is バベル in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 25: NAME — Elam is エラム in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 25: NAME — Sidon is シドン in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 25: NAME — Tyre is ツロ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 26: NAME — Shemaiah is シェマヤ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 27: NAME — Jehoiachin is エホヤキン in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 29: NAME — Zephaniah is ゼパニヤ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 31: NAME — Samaria is サマリヤ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 32: NAME — Baruch is バルク in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 32: NAME — Benjamin is ベニヤミン in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 32: NAME — Chaldeans is カルデア in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 32: NAME — Jews is ユダヤ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 33: NAME — David is ダビデ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 36: NAME — Azariah is アザルヤ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 36: NAME — Nethaniah is ネタヌヤ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 36: NAME — Shelemiah is シェレムヤ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 36: NAME — Shemaiah is シェマヤ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 36: NAME — Zedekiah is ゼデキヤ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 37: NAME — Jehoiakim is エホヤキム in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 37: NAME — Jeremiah is エレミヤ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 37: NAME — Josiah is ヨシヤ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 37: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 37: NAME — Shelemiah is シェレムヤ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 38: NAME — Jews is ユダヤ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 38: NAME — Shelemiah is シェレムヤ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 39: NAME — Chaldeans is カルデア in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 39: NAME — Sarai is サライ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 40: NAME — Jerusalem is エルサレム in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 40: NAME — Jews is ユダヤ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 40: NAME — Moab is モアブ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 40: NAME — Zephaniah is ゼパニヤ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 41: NAME — Jews is ユダヤ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 42: NAME — Ishmael is イシュマエル in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 42: NAME — Nethaniah is ネタヌヤ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 44: NAME — Jews is ユダヤ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 45: NAME — Jehoiakim is エホヤキム in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 47: NAME — Ashdod is アシュドド in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 48: NAME — Elealeh is エルアレ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 48: NAME — Heshbon is ヘシュボン in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 48: NAME — Jahaz is ヤハツ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 48: NAME — Jazer is ヤゼル in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 48: NAME — Sibmah is シブマ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 48: NAME — Zoar is ツォアル in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 49: NAME — Arnon is アルノン川 in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 49: NAME — Ben is ベン・ヒノム in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 49: NAME — Bozrah is ボツラ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 49: NAME — Dedan is デダン in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 49: NAME — Elam is エラム in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 49: NAME — Heshbon is ヘシュボン in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 49: NAME — Jeremiah is エレミヤ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 50: NAME — Arnon is アルノン川 in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 50: NAME — Chaldeans is カルデア in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 50: NAME — Ephraim is エフライム in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 50: NAME — Greek is ギリシヤ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 52: NAME — Jeremiah is エレミヤ in the Bibles this language already reads; this chapter does not use it
+- Jeremiah 52: NAME — Zephaniah is ゼパニヤ in the Bibles this language already reads; this chapter does not use it
+- Job 41: NAME — Lebanon is レバノン in the Bibles this language already reads; this chapter does not use it
+- Joel 4: NAME — Greeks is ギリシヤ in the Bibles this language already reads; this chapter does not use it
+- Joel 4: NAME — Sidon is シドン in the Bibles this language already reads; this chapter does not use it
+- Joel 4: NAME — Zion is シオン in the Bibles this language already reads; this chapter does not use it
+- John 1: NAME — Pharisees is パリサイ人 in the Bibles this language already reads; this chapter does not use it
+- John 1: NAME — Philip is ピリポ in the Bibles this language already reads; this chapter does not use it
+- John 3: NAME — Pharisees is パリサイ人 in the Bibles this language already reads; this chapter does not use it
+- John 4: NAME — John is ヨハネ in the Bibles this language already reads; this chapter does not use it
+- John 4: NAME — Pharisees is パリサイ人 in the Bibles this language already reads; this chapter does not use it
+- John 7: NAME — Greeks is ギリシヤ in the Bibles this language already reads; this chapter does not use it
+- John 12: NAME — Greeks is ギリシヤ in the Bibles this language already reads; this chapter does not use it
+- John 12: NAME — Philip is ピリポ in the Bibles this language already reads; this chapter does not use it
+- John 18: NAME — Kidron is キデロン in the Bibles this language already reads; this chapter does not use it
+- John 19: NAME — Hebrew is ヘブル in the Bibles this language already reads; this chapter does not use it
+- John 20: NAME — Hebrew is ヘブル in the Bibles this language already reads; this chapter does not use it
+- Jonah 1: NAME — Hebrew is ヘブル in the Bibles this language already reads; this chapter does not use it
+- Joshua 2: NAME — Hebrew is ヘブル in the Bibles this language already reads; this chapter does not use it
+- Joshua 2: NAME — Rahab is ラハブ in the Bibles this language already reads; this chapter does not use it
+- Joshua 3: NAME — Girgashite is ギルガシ人 in the Bibles this language already reads; this chapter does not use it
+- Joshua 3: NAME — Perizzite is ペリジ人 in the Bibles this language already reads; this chapter does not use it
+- Joshua 4: NAME — Egypt is エジプト in the Bibles this language already reads; this chapter does not use it
+- Joshua 6: NAME — Rahab is ラハブ in the Bibles this language already reads; this chapter does not use it
+- Joshua 7: NAME — Achor is アコル in the Bibles this language already reads; this chapter does not use it
+- Joshua 7: NAME — Jericho is エリコ in the Bibles this language already reads; this chapter does not use it
+- Joshua 7: NAME — Shinar is シンアル in the Bibles this language already reads; this chapter does not use it
+- Joshua 7: NAME — Zerah is ゼラ in the Bibles this language already reads; this chapter does not use it
+- Joshua 8: NAME — Ebal is エバル山 in the Bibles this language already reads; this chapter does not use it
+- Joshua 8: NAME — Gerizim is ゲリジム山 in the Bibles this language already reads; this chapter does not use it
+- Joshua 8: NAME — Jericho is エリコ in the Bibles this language already reads; this chapter does not use it
+- Joshua 8: NAME — Jordan is ヨルダン in the Bibles this language already reads; this chapter does not use it
+- Joshua 9: NAME — Ashtaroth is アシュタロト in the Bibles this language already reads; this chapter does not use it
+- Joshua 9: NAME — Bashan is バシャン in the Bibles this language already reads; this chapter does not use it
+- Joshua 9: NAME — Gibeon is ギベオン in the Bibles this language already reads; this chapter does not use it
+- Joshua 9: NAME — Gilgal is ギルガル in the Bibles this language already reads; this chapter does not use it
+- Joshua 9: NAME — Heshbon is ヘシュボン in the Bibles this language already reads; this chapter does not use it
+- Joshua 9: NAME — Perizzite is ペリジ人 in the Bibles this language already reads; this chapter does not use it
+- Joshua 10: NAME — Azekah is アゼカ in the Bibles this language already reads; this chapter does not use it
+- Joshua 10: NAME — Beth-horon is ベテ・ホロン in the Bibles this language already reads; this chapter does not use it
+- Joshua 10: NAME — Gezer is ゲゼル in the Bibles this language already reads; this chapter does not use it
+- Joshua 11: NAME — Anakim is アナク in the Bibles this language already reads; this chapter does not use it
+- Joshua 11: NAME — Ashdod is アシュドド in the Bibles this language already reads; this chapter does not use it
+- Joshua 11: NAME — Debir is デビル in the Bibles this language already reads; this chapter does not use it
+- Joshua 11: NAME — Gibeon is ギベオン in the Bibles this language already reads; this chapter does not use it
+- Joshua 11: NAME — Hermon is ヘルモン山 in the Bibles this language already reads; this chapter does not use it
+- Joshua 11: NAME — Hivites is ヒビ人 in the Bibles this language already reads; this chapter does not use it
+- Joshua 11: NAME — Kinnereth is キネレト in the Bibles this language already reads; this chapter does not use it
+- Joshua 11: NAME — Lebanon is レバノン in the Bibles this language already reads; this chapter does not use it
+- Joshua 12: NAME — Adullam is アドラム in the Bibles this language already reads; this chapter does not use it
+- Joshua 12: NAME — Arnon is アルノン川 in the Bibles this language already reads; this chapter does not use it
+- Joshua 12: NAME — Ashdod is アシュドド in the Bibles this language already reads; this chapter does not use it
+- Joshua 12: NAME — Ashtaroth is アシュタロト in the Bibles this language already reads; this chapter does not use it
+- Joshua 12: NAME — Carmel is カルメル in the Bibles this language already reads; this chapter does not use it
+- Joshua 12: NAME — Debir is デビル in the Bibles this language already reads; this chapter does not use it
+- Joshua 12: NAME — Hermon is ヘルモン山 in the Bibles this language already reads; this chapter does not use it
+- Joshua 12: NAME — Heshbon is ヘシュボン in the Bibles this language already reads; this chapter does not use it
+- Joshua 12: NAME — Jabbok is ヤボク川 in the Bibles this language already reads; this chapter does not use it
+- Joshua 12: NAME — Jericho is エリコ in the Bibles this language already reads; this chapter does not use it
+- Joshua 12: NAME — Kinnereth is キネレト in the Bibles this language already reads; this chapter does not use it
+- Joshua 12: NAME — Lebanon is レバノン in the Bibles this language already reads; this chapter does not use it
+- Joshua 12: NAME — Libnah is リブナ in the Bibles this language already reads; this chapter does not use it
+- Joshua 12: NAME — Naphtali is ナフタリ in the Bibles this language already reads; this chapter does not use it
+- Joshua 12: NAME — Perizzite is ペリジ人 in the Bibles this language already reads; this chapter does not use it
+- Joshua 12: NAME — Rephaim is レファイム in the Bibles this language already reads; this chapter does not use it
+- Joshua 12: NAME — Seir is セイル in the Bibles this language already reads; this chapter does not use it
+- Joshua 12: NAME — Shimron is シムロン in the Bibles this language already reads; this chapter does not use it
+- Joshua 12: NAME — Tirzah is ティルツァ in the Bibles this language already reads; this chapter does not use it
+- Joshua 13: NAME — Ammon is アンモン in the Bibles this language already reads; this chapter does not use it
+- Joshua 13: NAME — Aphek is アフェク in the Bibles this language already reads; this chapter does not use it
+- Joshua 13: NAME — Arnon is アルノン川 in the Bibles this language already reads; this chapter does not use it
+- Joshua 13: NAME — Ashtaroth is アシュタロト in the Bibles this language already reads; this chapter does not use it
+- Joshua 13: NAME — Avvim is アビム in the Bibles this language already reads; this chapter does not use it
+- Joshua 13: NAME — Balaam is バラム in the Bibles this language already reads; this chapter does not use it
+- Joshua 13: NAME — Beor is ベオル in the Bibles this language already reads; this chapter does not use it
+- Joshua 13: NAME — Debir is デビル in the Bibles this language already reads; this chapter does not use it
+- Joshua 13: NAME — Hermon is ヘルモン山 in the Bibles this language already reads; this chapter does not use it
+- Joshua 13: NAME — Heshbon is ヘシュボン in the Bibles this language already reads; this chapter does not use it
+- Joshua 13: NAME — Hur is フル in the Bibles this language already reads; this chapter does not use it
+- Joshua 13: NAME — Jericho is エリコ in the Bibles this language already reads; this chapter does not use it
+- Joshua 13: NAME — Levi is レビ in the Bibles this language already reads; this chapter does not use it
+- Joshua 13: NAME — Maacathites is サルカ in the Bibles this language already reads; this chapter does not use it
+- Joshua 13: NAME — Medeba is メデバ in the Bibles this language already reads; this chapter does not use it
+- Joshua 13: NAME — Moab is モアブ in the Bibles this language already reads; this chapter does not use it
+- Joshua 13: NAME — Philistines is ペリシテ人 in the Bibles this language already reads; this chapter does not use it
+- Joshua 13: NAME — Rephaim is レファイム in the Bibles this language already reads; this chapter does not use it
+- Joshua 13: NAME — Teman is マン in the Bibles this language already reads; this chapter does not use it
+- Joshua 14: NAME — Anakim is アナク in the Bibles this language already reads; this chapter does not use it
+- Joshua 14: NAME — Arba is ・アルバ in the Bibles this language already reads; this chapter does not use it
+- Joshua 14: NAME — Eleazar is エルアザル in the Bibles this language already reads; this chapter does not use it
+- Joshua 14: NAME — Jephunneh is エフネ in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Achor is アコル in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Adar is アダル in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Adullam is アドラム in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Anakim is アナク in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Arba is ・アルバ in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Ashdod is アシュドド in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Benjamin is ベニヤミン in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Gaza is ガザ in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Gedor is ゲドル in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Gibeah is ギベア in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Hazeroth is ハツェロト in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Jebusites is エブス in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Jephunneh is エフネ in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Keilah is ケイラ in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Maaleh is アクラビム in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Maon is マオン in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Moladah is モラダ in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Othniel is オトニエル in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Rephaim is レファイム in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Reuben is ルベン in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Seir is セイル in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Shema is シェマ in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Shual is シュアル in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Timnah is ティムナ in the Bibles this language already reads; this chapter does not use it
+- Joshua 15: NAME — Zin is ツィン in the Bibles this language already reads; this chapter does not use it
+- Joshua 16: NAME — Beth-horon is ベテ・ホロン in the Bibles this language already reads; this chapter does not use it
+- Joshua 16: NAME — Ephraim is エフライム in the Bibles this language already reads; this chapter does not use it
+- Joshua 16: NAME — Jericho is エリコ in the Bibles this language already reads; this chapter does not use it
+- Joshua 16: NAME — Luz is ルズ in the Bibles this language already reads; this chapter does not use it
+- Joshua 16: NAME — Michmash is ミクマス in the Bibles this language already reads; this chapter does not use it
+- Joshua 17: NAME — Eleazar is エルアザル in the Bibles this language already reads; this chapter does not use it
+- Joshua 17: NAME — Ephraim is エフライム in the Bibles this language already reads; this chapter does not use it
+- Joshua 17: NAME — Issachar is イッサカル in the Bibles this language already reads; this chapter does not use it
+- Joshua 17: NAME — Machir is マキル in the Bibles this language already reads; this chapter does not use it
+- Joshua 17: NAME — Naphtali is ナフタリ in the Bibles this language already reads; this chapter does not use it
+- Joshua 17: NAME — Nun is ヌン in the Bibles this language already reads; this chapter does not use it
+- Joshua 17: NAME — Shechem is シェケム in the Bibles this language already reads; this chapter does not use it
+- Joshua 17: NAME — Tirzah is ティルツァ in the Bibles this language already reads; this chapter does not use it
+- Joshua 18: NAME — Achor is アコル in the Bibles this language already reads; this chapter does not use it
+- Joshua 18: NAME — Avvim is アビム in the Bibles this language already reads; this chapter does not use it
+- Joshua 18: NAME — Ben is ベン・ヒノム in the Bibles this language already reads; this chapter does not use it
+- Joshua 18: NAME — Benjamin is ベニヤミン in the Bibles this language already reads; this chapter does not use it
+- Joshua 18: NAME — Beth-horon is ベテ・ホロン in the Bibles this language already reads; this chapter does not use it
+- Joshua 18: NAME — Geba is ゲバ in the Bibles this language already reads; this chapter does not use it
+- Joshua 18: NAME — Gibeon is ギベオン in the Bibles this language already reads; this chapter does not use it
+- Joshua 18: NAME — Jebusite is エブス in the Bibles this language already reads; this chapter does not use it
+- Joshua 18: NAME — Jebusites is エブス in the Bibles this language already reads; this chapter does not use it
+- Joshua 18: NAME — Jericho is エリコ in the Bibles this language already reads; this chapter does not use it
+- Joshua 18: NAME — Kiriath-jearim is ルヤテ・ヤアリム in the Bibles this language already reads; this chapter does not use it
+- Joshua 18: NAME — Luz is ルズ in the Bibles this language already reads; this chapter does not use it
+- Joshua 18: NAME — Maaleh is アクラビム in the Bibles this language already reads; this chapter does not use it
+- Joshua 19: NAME — Adam is アダム in the Bibles this language already reads; this chapter does not use it
+- Joshua 19: NAME — Carmel is カルメル in the Bibles this language already reads; this chapter does not use it
+- Joshua 19: NAME — Ekron is エクロン in the Bibles this language already reads; this chapter does not use it
+- Joshua 19: NAME — Eleazar is エルアザル in the Bibles this language already reads; this chapter does not use it
+- Joshua 19: NAME — Elon is エロン in the Bibles this language already reads; this chapter does not use it
+- Joshua 19: NAME — Ephraim is エフライム in the Bibles this language already reads; this chapter does not use it
+- Joshua 19: NAME — Kinnereth is キネレト in the Bibles this language already reads; this chapter does not use it
+- Joshua 19: NAME — Moladah is モラダ in the Bibles this language already reads; this chapter does not use it
+- Joshua 19: NAME — Naphtali is ナフタリ in the Bibles this language already reads; this chapter does not use it
+- Joshua 19: NAME — Rehob is レホブ in the Bibles this language already reads; this chapter does not use it
+- Joshua 19: NAME — Shimron is シムロン in the Bibles this language already reads; this chapter does not use it
+- Joshua 19: NAME — Sidon is シドン in the Bibles this language already reads; this chapter does not use it
+- Joshua 19: NAME — Simeon is シメオン in the Bibles this language already reads; this chapter does not use it
+- Joshua 19: NAME — Zebulun is ゼブルン in the Bibles this language already reads; this chapter does not use it
+- Joshua 20: NAME — Arba is ・アルバ in the Bibles this language already reads; this chapter does not use it
+- Joshua 20: NAME — Jericho is エリコ in the Bibles this language already reads; this chapter does not use it
+- Joshua 20: NAME — Moses is モーセ in the Bibles this language already reads; this chapter does not use it
+- Joshua 20: NAME — Naphtali is ナフタリ in the Bibles this language already reads; this chapter does not use it
+- Joshua 21: NAME — Aijalon is アヤロン in the Bibles this language already reads; this chapter does not use it
+- Joshua 21: NAME — Arba is ・アルバ in the Bibles this language already reads; this chapter does not use it
+- Joshua 21: NAME — Debir is デビル in the Bibles this language already reads; this chapter does not use it
+- Joshua 21: NAME — Eleazar is エルアザル in the Bibles this language already reads; this chapter does not use it
+- Joshua 21: NAME — Gibbethon is ギベトン in the Bibles this language already reads; this chapter does not use it
+- Joshua 21: NAME — Gibeah is ギベア in the Bibles this language already reads; this chapter does not use it
+- Joshua 21: NAME — Gibeon is ギベオン in the Bibles this language already reads; this chapter does not use it
+- Joshua 21: NAME — Heshbon is ヘシュボン in the Bibles this language already reads; this chapter does not use it
+- Joshua 21: NAME — Issachar is イッサカル in the Bibles this language already reads; this chapter does not use it
+- Joshua 21: NAME — Jephunneh is エフネ in the Bibles this language already reads; this chapter does not use it
+- Joshua 21: NAME — Levites is レビ in the Bibles this language already reads; this chapter does not use it
+- Joshua 21: NAME — Libnah is リブナ in the Bibles this language already reads; this chapter does not use it
+- Joshua 21: NAME — Mahanaim is マハナイム in the Bibles this language already reads; this chapter does not use it
+- Joshua 21: NAME — Naphtali is ナフタリ in the Bibles this language already reads; this chapter does not use it
+- Joshua 21: NAME — Rehob is レホブ in the Bibles this language already reads; this chapter does not use it
+- Joshua 21: NAME — Reuben is ルベン in the Bibles this language already reads; this chapter does not use it
+- Joshua 21: NAME — Shechem is シェケム in the Bibles this language already reads; this chapter does not use it
+- Joshua 22: NAME — Shechem is シェケム in the Bibles this language already reads; this chapter does not use it
+- Joshua 24: NAME — Zippor is ツィポル in the Bibles this language already reads; this chapter does not use it
+- Judges 1: NAME — Dan is ダン in the Bibles this language already reads; this chapter does not use it
+- Judges 1: NAME — Othniel is オトニエル in the Bibles this language already reads; this chapter does not use it
+- Judges 2: NAME — Gaash is ガアシュ山 in the Bibles this language already reads; this chapter does not use it
+- Judges 5: NAME — Jabin is ヤビン in the Bibles this language already reads; this chapter does not use it
+- Judges 5: NAME — Seir is セイル in the Bibles this language already reads; this chapter does not use it
+- Judges 6: NAME — Gaza is ガザ in the Bibles this language already reads; this chapter does not use it
+- Judges 6: NAME — Jerubbaal is エルバアル in the Bibles this language already reads; this chapter does not use it
+- Judges 7: NAME — Jerubbaal is エルバアル in the Bibles this language already reads; this chapter does not use it
+- Judges 8: NAME — Jerubbaal is エルバアル in the Bibles this language already reads; this chapter does not use it
+- Judges 8: NAME — Shechem is シェケム in the Bibles this language already reads; this chapter does not use it
+- Judges 10: NAME — Ammon is アンモン in the Bibles this language already reads; this chapter does not use it
+- Judges 10: NAME — Moab is モアブ in the Bibles this language already reads; this chapter does not use it
+- Judges 10: NAME — Sidon is シドン in the Bibles this language already reads; this chapter does not use it
+- Judges 10: NAME — Tola is トラ in the Bibles this language already reads; this chapter does not use it
+- Judges 11: NAME — Zippor is ツィポル in the Bibles this language already reads; this chapter does not use it
+- Judges 12: NAME — Jephthah is エフタ in the Bibles this language already reads; this chapter does not use it
+- Judges 13: NAME — Dan is ダン in the Bibles this language already reads; this chapter does not use it
+- Judges 18: NAME — Gershom is ゲルショム in the Bibles this language already reads; this chapter does not use it
+- Judges 20: NAME — Eleazar is エルアザル in the Bibles this language already reads; this chapter does not use it
+- Judges 21: NAME — Shechem is シェケム in the Bibles this language already reads; this chapter does not use it
+- Lamentations 4: NAME — Zion is シオン in the Bibles this language already reads; this chapter does not use it
+- Lamentations 5: NAME — Zion is シオン in the Bibles this language already reads; this chapter does not use it
+- Leviticus 10: NAME — Eleazar is エルアザル in the Bibles this language already reads; this chapter does not use it
+- Leviticus 10: NAME — Itamar is イタマル in the Bibles this language already reads; this chapter does not use it
+- Leviticus 19: NAME — Moses is モーセ in the Bibles this language already reads; this chapter does not use it
+- Leviticus 20: NAME — Molech is モレク in the Bibles this language already reads; this chapter does not use it
+- Leviticus 20: NAME — Moses is モーセ in the Bibles this language already reads; this chapter does not use it
+- Leviticus 22: NAME — Moses is モーセ in the Bibles this language already reads; this chapter does not use it
+- Leviticus 23: NAME — Moses is モーセ in the Bibles this language already reads; this chapter does not use it
+- Leviticus 24: NAME — Dan is ダン in the Bibles this language already reads; this chapter does not use it
+- Leviticus 24: NAME — Moses is モーセ in the Bibles this language already reads; this chapter does not use it
+- Leviticus 25: NAME — Moses is モーセ in the Bibles this language already reads; this chapter does not use it
+- Luke 1: NAME — Mary is マリヤ in the Bibles this language already reads; this chapter does not use it
+- Luke 2: NAME — Syria is シリヤ in the Bibles this language already reads; this chapter does not use it
+- Luke 3: NAME — Annas is アンナス in the Bibles this language already reads; this chapter does not use it
+- Luke 3: NAME — Christ is キリスト in the Bibles this language already reads; this chapter does not use it
+- Luke 3: NAME — Jesse is エッサイ in the Bibles this language already reads; this chapter does not use it
+- Luke 3: NAME — Levi is レビ in the Bibles this language already reads; this chapter does not use it
+- Luke 3: NAME — Nathan is ナタン in the Bibles this language already reads; this chapter does not use it
+- Luke 3: NAME — Peleg is ペレグ in the Bibles this language already reads; this chapter does not use it
+- Luke 3: NAME — Philip is ピリポ in the Bibles this language already reads; this chapter does not use it
+- Luke 3: NAME — Seth is セツ in the Bibles this language already reads; this chapter does not use it
+- Luke 3: NAME — Shelah is シェラ in the Bibles this language already reads; this chapter does not use it
+- Luke 3: NAME — Simeon is シメオン in the Bibles this language already reads; this chapter does not use it
+- Luke 3: NAME — Zerubbabel is ゼルバベル in the Bibles this language already reads; this chapter does not use it
+- Luke 9: NAME — Samaritan is サマリヤ in the Bibles this language already reads; this chapter does not use it
+- Luke 10: NAME — Hades is ハデス in the Bibles this language already reads; this chapter does not use it
+- Luke 11: NAME — Beelzebul is ベルゼブル in the Bibles this language already reads; this chapter does not use it
+- Luke 19: NAME — Bethphage is パゲ in the Bibles this language already reads; this chapter does not use it
+- Luke 22: NAME — Christ is キリスト in the Bibles this language already reads; this chapter does not use it
+- Mark 2: NAME — John is ヨハネ in the Bibles this language already reads; this chapter does not use it
+- Mark 4: NAME — Jesus is イエス in the Bibles this language already reads; this chapter does not use it
+- Mark 6: NAME — Philip is ピリポ in the Bibles this language already reads; this chapter does not use it
+- Mark 7: NAME — Greek is ギリシヤ in the Bibles this language already reads; this chapter does not use it
+- Mark 8: NAME — Philippi is ピリピ in the Bibles this language already reads; this chapter does not use it
+- Mark 10: NAME — Pharisees is パリサイ人 in the Bibles this language already reads; this chapter does not use it
+- Mark 11: NAME — Bethphage is パゲ in the Bibles this language already reads; this chapter does not use it
+- Mark 14: NAME — Christ is キリスト in the Bibles this language already reads; this chapter does not use it
+- Matthew 1: NAME — Jotham is ヨタム in the Bibles this language already reads; this chapter does not use it
+- Matthew 1: NAME — Uzziah is ウジヤ in the Bibles this language already reads; this chapter does not use it
+- Matthew 1: NAME — Zerah is ゼラ in the Bibles this language already reads; this chapter does not use it
+- Matthew 4: NAME — Syria is シリヤ in the Bibles this language already reads; this chapter does not use it
+- Matthew 14: NAME — Philip is ピリポ in the Bibles this language already reads; this chapter does not use it
+- Matthew 16: NAME — Philippi is ピリピ in the Bibles this language already reads; this chapter does not use it
+- Matthew 19: NAME — Israel is イスラエル in the Bibles this language already reads; this chapter does not use it
+- Matthew 21: NAME — Bethphage is パゲ in the Bibles this language already reads; this chapter does not use it
+- Matthew 23: NAME — Gehenna is ゲヘナ in the Bibles this language already reads; this chapter does not use it
+- Matthew 26: NAME — Christ is キリスト in the Bibles this language already reads; this chapter does not use it
+- Matthew 26: NAME — Rabbi is ラビ in the Bibles this language already reads; this chapter does not use it
+- Matthew 27: NAME — Jeremiah is エレミヤ in the Bibles this language already reads; this chapter does not use it
+- Micah 1: NAME — Aijalon is アヤロン in the Bibles this language already reads; this chapter does not use it
+- Micah 1: NAME — Beth-horon is ベテ・ホロン in the Bibles this language already reads; this chapter does not use it
+- Micah 1: NAME — Laish is ライシュ in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 3: NAME — Azariah is アザルヤ in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 3: NAME — Bani is バニ in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 3: NAME — Baruch is バルク in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 3: NAME — Benjamin is ベニヤミン in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 3: NAME — David is ダビデ in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 3: NAME — Harim is ハリム in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 3: NAME — Hashub is ハシュブ in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 3: NAME — Hur is フル in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 3: NAME — Immer is イメル in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 3: NAME — Mattan is マタン in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 3: NAME — Mattaniah is マタヌヤ in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 3: NAME — Parosh is パロシュ in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 3: NAME — Shelemiah is シェレムヤ in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 7: NAME — Ammon is アンモン in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 7: NAME — Mordecai is モルデカイ in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 7: NAME — Uzza is ウザ in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 8: NAME — Azariah is アザルヤ in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 8: NAME — Ephraim is エフライム in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 9: NAME — Heshbon is ヘシュボン in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 9: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 10: NAME — Azur is アズル in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 10: NAME — Baanah is バアナ in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 10: NAME — Elam is エラム in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 10: NAME — Hashum is ハシュム in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 10: NAME — Jeremiah is エレミヤ in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 10: NAME — Shemaiah is シェマヤ in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 10: NAME — Zadok is ツァドク in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 11: NAME — Arba is ・アルバ in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 11: NAME — Baruch is バルク in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 11: NAME — Yeroham is エロハム in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 12: NAME — Eber is エベル in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 12: NAME — Jeremiah is エレミヤ in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 12: NAME — Shammua is シャムア in the Bibles this language already reads; this chapter does not use it
+- Nehemiah 13: NAME — Jews is ユダヤ in the Bibles this language already reads; this chapter does not use it
+- Numbers 1: NAME — Ammihud is アミフデ in the Bibles this language already reads; this chapter does not use it
+- Numbers 1: NAME — Benjamin is ベニヤミン in the Bibles this language already reads; this chapter does not use it
+- Numbers 1: NAME — Ephraim is エフライム in the Bibles this language already reads; this chapter does not use it
+- Numbers 1: NAME — Helon is ヘロン in the Bibles this language already reads; this chapter does not use it
+- Numbers 1: NAME — Joseph is ヨセフ in the Bibles this language already reads; this chapter does not use it
+- Numbers 1: NAME — Levi is レビ in the Bibles this language already reads; this chapter does not use it
+- Numbers 1: NAME — Levites is レビ in the Bibles this language already reads; this chapter does not use it
+- Numbers 1: NAME — Naphtali is ナフタリ in the Bibles this language already reads; this chapter does not use it
+- Numbers 1: NAME — Pedahzur is ペダツル in the Bibles this language already reads; this chapter does not use it
+- Numbers 1: NAME — Sinai is シナイ山 in the Bibles this language already reads; this chapter does not use it
+- Numbers 2: NAME — Ammihud is アミフデ in the Bibles this language already reads; this chapter does not use it
+- Numbers 2: NAME — Benjamin is ベニヤミン in the Bibles this language already reads; this chapter does not use it
+- Numbers 2: NAME — Eliab is エリアブ in the Bibles this language already reads; this chapter does not use it
+- Numbers 2: NAME — Ephraim is エフライム in the Bibles this language already reads; this chapter does not use it
+- Numbers 2: NAME — Helon is ヘロン in the Bibles this language already reads; this chapter does not use it
+- Numbers 2: NAME — Naphtali is ナフタリ in the Bibles this language already reads; this chapter does not use it
+- Numbers 2: NAME — Pedahzur is ペダツル in the Bibles this language already reads; this chapter does not use it
+- Numbers 2: NAME — Reuel is レウエル in the Bibles this language already reads; this chapter does not use it
+- Numbers 3: NAME — Eleazar is エルアザル in the Bibles this language already reads; this chapter does not use it
+- Numbers 3: NAME — Itamar is イタマル in the Bibles this language already reads; this chapter does not use it
+- Numbers 3: NAME — Kohath is ケハ in the Bibles this language already reads; this chapter does not use it
+- Numbers 3: NAME — Libni is リブニ in the Bibles this language already reads; this chapter does not use it
+- Numbers 3: NAME — Shimei is シムイ in the Bibles this language already reads; this chapter does not use it
+- Numbers 3: NAME — Uzziel is ウジエル in the Bibles this language already reads; this chapter does not use it
+- Numbers 4: NAME — Eleazar is エルアザル in the Bibles this language already reads; this chapter does not use it
+- Numbers 4: NAME — Itamar is イタマル in the Bibles this language already reads; this chapter does not use it
+- Numbers 4: NAME — Kohath is ケハ in the Bibles this language already reads; this chapter does not use it
+- Numbers 7: NAME — Reuben is ルベン in the Bibles this language already reads; this chapter does not use it
+- Numbers 9: NAME — Sinai is シナイ山 in the Bibles this language already reads; this chapter does not use it
+- Numbers 10: NAME — Ammihud is アミフデ in the Bibles this language already reads; this chapter does not use it
+- Numbers 10: NAME — Benjamin is ベニヤミン in the Bibles this language already reads; this chapter does not use it
+- Numbers 10: NAME — Eliab is エリアブ in the Bibles this language already reads; this chapter does not use it
+- Numbers 10: NAME — Gamaliel is ガマリエル in the Bibles this language already reads; this chapter does not use it
+- Numbers 10: NAME — Gershon is ゲルション in the Bibles this language already reads; this chapter does not use it
+- Numbers 10: NAME — Helon is ヘロン in the Bibles this language already reads; this chapter does not use it
+- Numbers 10: NAME — Issachar is イッサカル in the Bibles this language already reads; this chapter does not use it
+- Numbers 10: NAME — Pedahzur is ペダツル in the Bibles this language already reads; this chapter does not use it
+- Numbers 10: NAME — Reuel is レウエル in the Bibles this language already reads; this chapter does not use it
+- Numbers 10: NAME — Sinai is シナイ山 in the Bibles this language already reads; this chapter does not use it
+- Numbers 13: NAME — Ammiel is アミエル in the Bibles this language already reads; this chapter does not use it
+- Numbers 13: NAME — Benjamin is ベニヤミン in the Bibles this language already reads; this chapter does not use it
+- Numbers 13: NAME — Eshcol is エシュコル in the Bibles this language already reads; this chapter does not use it
+- Numbers 13: NAME — Jebusites is エブス in the Bibles this language already reads; this chapter does not use it
+- Numbers 13: NAME — Jephunneh is エフネ in the Bibles this language already reads; this chapter does not use it
+- Numbers 13: NAME — Joshua is ヨシュア in the Bibles this language already reads; this chapter does not use it
+- Numbers 13: NAME — Naphtali is ナフタリ in the Bibles this language already reads; this chapter does not use it
+- Numbers 13: NAME — Rehob is レホブ in the Bibles this language already reads; this chapter does not use it
+- Numbers 13: NAME — Shammua is シャムア in the Bibles this language already reads; this chapter does not use it
+- Numbers 13: NAME — Sinai is シナイ山 in the Bibles this language already reads; this chapter does not use it
+- Numbers 13: NAME — Talmai is タルマイ in the Bibles this language already reads; this chapter does not use it
+- Numbers 13: NAME — Zoan is ツォアン in the Bibles this language already reads; this chapter does not use it
+- Numbers 14: NAME — Jephunneh is エフネ in the Bibles this language already reads; this chapter does not use it
+- Numbers 16: NAME — Eliab is エリアブ in the Bibles this language already reads; this chapter does not use it
+- Numbers 16: NAME — Izhar is イツハル in the Bibles this language already reads; this chapter does not use it
+- Numbers 16: NAME — Kohath is ケハ in the Bibles this language already reads; this chapter does not use it
+- Numbers 17: NAME — Eleazar is エルアザル in the Bibles this language already reads; this chapter does not use it
+- Numbers 17: NAME — Merari is メラリ in the Bibles this language already reads; this chapter does not use it
+- Numbers 19: NAME — Eleazar is エルアザル in the Bibles this language already reads; this chapter does not use it
+- Numbers 20: NAME — Eleazar is エルアザル in the Bibles this language already reads; this chapter does not use it
+- Numbers 20: NAME — Hor is ホル山 in the Bibles this language already reads; this chapter does not use it
+- Numbers 20: NAME — Zin is ツィン in the Bibles this language already reads; this chapter does not use it
+- Numbers 21: NAME — Hor is ホル山 in the Bibles this language already reads; this chapter does not use it
+- Numbers 22: NAME — Balaam is バラム in the Bibles this language already reads; this chapter does not use it
+- Numbers 22: NAME — Moab is モアブ in the Bibles this language already reads; this chapter does not use it
+- Numbers 22: NAME — Zippor is ツィポル in the Bibles this language already reads; this chapter does not use it
+- Numbers 23: NAME — Balaam is バラム in the Bibles this language already reads; this chapter does not use it
+- Numbers 23: NAME — Moab is モアブ in the Bibles this language already reads; this chapter does not use it
+- Numbers 23: NAME — Pisgah is ピスガ in the Bibles this language already reads; this chapter does not use it
+- Numbers 23: NAME — Zippor is ツィポル in the Bibles this language already reads; this chapter does not use it
+- Numbers 24: NAME — Balaam is バラム in the Bibles this language already reads; this chapter does not use it
+- Numbers 24: NAME — Kenites is ケニ人 in the Bibles this language already reads; this chapter does not use it
+- Numbers 24: NAME — Moab is モアブ in the Bibles this language already reads; this chapter does not use it
+- Numbers 24: NAME — Seir is セイル in the Bibles this language already reads; this chapter does not use it
+- Numbers 24: NAME — Seth is セツ in the Bibles this language already reads; this chapter does not use it
+- Numbers 25: NAME — Eleazar is エルアザル in the Bibles this language already reads; this chapter does not use it
+- Numbers 25: NAME — Midian is ミディアン in the Bibles this language already reads; this chapter does not use it
+- Numbers 25: NAME — Moab is モアブ in the Bibles this language already reads; this chapter does not use it
+- Numbers 25: NAME — Simeon is シメオン in the Bibles this language already reads; this chapter does not use it
+- Numbers 26: NAME — Amram is アムラム in the Bibles this language already reads; this chapter does not use it
+- Numbers 26: NAME — Ashbel is アシュベル in the Bibles this language already reads; this chapter does not use it
+- Numbers 26: NAME — Bela is ベラ in the Bibles this language already reads; this chapter does not use it
+- Numbers 26: NAME — Eleazar is エルアザル in the Bibles this language already reads; this chapter does not use it
+- Numbers 26: NAME — Eliab is エリアブ in the Bibles this language already reads; this chapter does not use it
+- Numbers 26: NAME — Elon is エロン in the Bibles this language already reads; this chapter does not use it
+- Numbers 26: NAME — Hebron is ヘブロン in the Bibles this language already reads; this chapter does not use it
+- Numbers 26: NAME — Jephunneh is エフネ in the Bibles this language already reads; this chapter does not use it
+- Numbers 26: NAME — Jericho is エリコ in the Bibles this language already reads; this chapter does not use it
+- Numbers 26: NAME — Kohath is ケハ in the Bibles this language already reads; this chapter does not use it
+- Numbers 26: NAME — Libni is リブニ in the Bibles this language already reads; this chapter does not use it
+- Numbers 26: NAME — Malchiel is マルキエル in the Bibles this language already reads; this chapter does not use it
+- Numbers 26: NAME — Miriam is ミリアム in the Bibles this language already reads; this chapter does not use it
+- Numbers 26: NAME — Moab is モアブ in the Bibles this language already reads; this chapter does not use it
+- Numbers 26: NAME — Naaman is ナアマン in the Bibles this language already reads; this chapter does not use it
+- Numbers 26: NAME — Naphtali is ナフタリ in the Bibles this language already reads; this chapter does not use it
+- Numbers 26: NAME — Saul is サウロ in the Bibles this language already reads; this chapter does not use it
+- Numbers 26: NAME — Shechem is シェケム in the Bibles this language already reads; this chapter does not use it
+- Numbers 26: NAME — Shimron is シムロン in the Bibles this language already reads; this chapter does not use it
+- Numbers 26: NAME — Simeon is シメオン in the Bibles this language already reads; this chapter does not use it
+- Numbers 26: NAME — Sinai is シナイ山 in the Bibles this language already reads; this chapter does not use it
+- Numbers 26: NAME — Tirzah is ティルツァ in the Bibles this language already reads; this chapter does not use it
+- Numbers 26: NAME — Tola is トラ in the Bibles this language already reads; this chapter does not use it
+- Numbers 27: NAME — Eleazar is エルアザル in the Bibles this language already reads; this chapter does not use it
+- Numbers 27: NAME — Joseph is ヨセフ in the Bibles this language already reads; this chapter does not use it
+- Numbers 27: NAME — Tirzah is ティルツァ in the Bibles this language already reads; this chapter does not use it
+- Numbers 31: NAME — Balaam is バラム in the Bibles this language already reads; this chapter does not use it
+- Numbers 31: NAME — Beor is ベオル in the Bibles this language already reads; this chapter does not use it
+- Numbers 31: NAME — Eleazar is エルアザル in the Bibles this language already reads; this chapter does not use it
+- Numbers 31: NAME — Jericho is エリコ in the Bibles this language already reads; this chapter does not use it
+- Numbers 31: NAME — Phinehas is ピネハス in the Bibles this language already reads; this chapter does not use it
+- Numbers 32: NAME — Amorites is アモリ人 in the Bibles this language already reads; this chapter does not use it
+- Numbers 32: NAME — Dibon is ディボン in the Bibles this language already reads; this chapter does not use it
+- Numbers 32: NAME — Egypt is エジプト in the Bibles this language already reads; this chapter does not use it
+- Numbers 32: NAME — Elealeh is エルアレ in the Bibles this language already reads; this chapter does not use it
+- Numbers 32: NAME — Eleazar is エルアザル in the Bibles this language already reads; this chapter does not use it
+- Numbers 32: NAME — Heshbon is ヘシュボン in the Bibles this language already reads; this chapter does not use it
+- Numbers 32: NAME — Jazer is ヤゼル in the Bibles this language already reads; this chapter does not use it
+- Numbers 32: NAME — Jephunneh is エフネ in the Bibles this language already reads; this chapter does not use it
+- Numbers 33: NAME — Dibon is ディボン in the Bibles this language already reads; this chapter does not use it
+- Numbers 33: NAME — Elim is エリム in the Bibles this language already reads; this chapter does not use it
+- Numbers 33: NAME — Hor is ホル山 in the Bibles this language already reads; this chapter does not use it
+- Numbers 33: NAME — Migdol is ミグドル in the Bibles this language already reads; this chapter does not use it
+- Numbers 33: NAME — Moab is モアブ in the Bibles this language already reads; this chapter does not use it
+- Numbers 33: NAME — Nebo is ネボ in the Bibles this language already reads; this chapter does not use it
+- Numbers 33: NAME — Sinai is シナイ山 in the Bibles this language already reads; this chapter does not use it
+- Numbers 33: NAME — Zin is ツィン in the Bibles this language already reads; this chapter does not use it
+- Numbers 34: NAME — Ammihud is アミフデ in the Bibles this language already reads; this chapter does not use it
+- Numbers 34: NAME — Arad is アラド in the Bibles this language already reads; this chapter does not use it
+- Numbers 34: NAME — Caleb is カレブ in the Bibles this language already reads; this chapter does not use it
+- Numbers 34: NAME — Eleazar is エルアザル in the Bibles this language already reads; this chapter does not use it
+- Numbers 34: NAME — Hananel is ハナンエル in the Bibles this language already reads; this chapter does not use it
+- Numbers 34: NAME — Hor is ホル山 in the Bibles this language already reads; this chapter does not use it
+- Numbers 34: NAME — Issachar is イッサカル in the Bibles this language already reads; this chapter does not use it
+- Numbers 34: NAME — Kemuel is ケムエル in the Bibles this language already reads; this chapter does not use it
+- Numbers 34: NAME — Nun is ヌン in the Bibles this language already reads; this chapter does not use it
+- Numbers 34: NAME — Zebulun is ゼブルン in the Bibles this language already reads; this chapter does not use it
+- Numbers 34: NAME — Zin is ツィン in the Bibles this language already reads; this chapter does not use it
+- Numbers 35: NAME — Jericho is エリコ in the Bibles this language already reads; this chapter does not use it
+- Numbers 35: NAME — Moab is モアブ in the Bibles this language already reads; this chapter does not use it
+- Numbers 36: NAME — Jericho is エリコ in the Bibles this language already reads; this chapter does not use it
+- Numbers 36: NAME — Machir is マキル in the Bibles this language already reads; this chapter does not use it
+- Numbers 36: NAME — Moab is モアブ in the Bibles this language already reads; this chapter does not use it
+- Obadiah 1: NAME — Zion is シオン in the Bibles this language already reads; this chapter does not use it
+- Psalms 106: NAME — Ham is ハム in the Bibles this language already reads; this chapter does not use it
+- Psalms 109: NAME — David is ダビデ in the Bibles this language already reads; this chapter does not use it
+- Psalms 118: NAME — Aaron is アロン in the Bibles this language already reads; this chapter does not use it
+- Psalms 118: NAME — Israel is イスラエル in the Bibles this language already reads; this chapter does not use it
+- Psalms 135: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- Psalms 135: NAME — Sihon is シホン in the Bibles this language already reads; this chapter does not use it
+- Psalms 136: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- Psalms 139: NAME — David is ダビデ in the Bibles this language already reads; this chapter does not use it
+- Psalms 17: NAME — David is ダビデ in the Bibles this language already reads; this chapter does not use it
+- Psalms 22: NAME — Jacob is ヤコブ in the Bibles this language already reads; this chapter does not use it
+- Psalms 76: NAME — Judah is ユダ in the Bibles this language already reads; this chapter does not use it
+- Psalms 78: NAME — Ham is ハム in the Bibles this language already reads; this chapter does not use it
+- Psalms 99: NAME — Jacob is ヤコブ in the Bibles this language already reads; this chapter does not use it
+- Revelation 1: NAME — Asia is アジヤ in the Bibles this language already reads; this chapter does not use it
+- Revelation 2: NAME — Balaam is バラム in the Bibles this language already reads; this chapter does not use it
+- Revelation 6: NAME — Hades is ハデス in the Bibles this language already reads; this chapter does not use it
+- Revelation 9: NAME — Greek is ギリシヤ in the Bibles this language already reads; this chapter does not use it
+- Revelation 9: NAME — Hebrew is ヘブル in the Bibles this language already reads; this chapter does not use it
+- Romans 1: NAME — Greek is ギリシヤ in the Bibles this language already reads; this chapter does not use it
+- Romans 1: NAME — Greeks is ギリシヤ in the Bibles this language already reads; this chapter does not use it
+- Romans 2: NAME — Greek is ギリシヤ in the Bibles this language already reads; this chapter does not use it
+- Romans 3: NAME — Greeks is ギリシヤ in the Bibles this language already reads; this chapter does not use it
+- Romans 9: NAME — Abraham is アブラハム in the Bibles this language already reads; this chapter does not use it
+- Romans 9: NAME — Pharaoh is パロ in the Bibles this language already reads; this chapter does not use it
+- Romans 10: NAME — Greek is ギリシヤ in the Bibles this language already reads; this chapter does not use it
+- Ruth 4: NAME — Jesse is エッサイ in the Bibles this language already reads; this chapter does not use it
+- Zechariah 5: NAME — Shinar is シンアル in the Bibles this language already reads; this chapter does not use it
+- Zechariah 6: NAME — Jehozadak is エホツァダク in the Bibles this language already reads; this chapter does not use it
+- Zechariah 6: NAME — Zephaniah is ゼパニヤ in the Bibles this language already reads; this chapter does not use it
+- Zechariah 14: NAME — Benjamin is ベニヤミン in the Bibles this language already reads; this chapter does not use it
+- Zephaniah 2: NAME — Ammon is アンモン in the Bibles this language already reads; this chapter does not use it
+- Zephaniah 2: NAME — Philistines is ペリシテ人 in the Bibles this language already reads; this chapter does not use it

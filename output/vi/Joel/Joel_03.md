@@ -1,0 +1,3 @@
+# Joel 3
+
+¹ Sau đó, ta sẽ đổ Thần ta trên cả loài xác thịt; con trai và con gái các ngươi sẽ nói tiên tri; những người già cả các ngươi sẽ thấy chiêm bao, những kẻ trai trẻ các ngươi sẽ xem sự hiện thấy. ² Trong những ngày đó, dầu những đầy tớ trai và đầy tớ gái, ta cũng đổ Thần ta lên. ³ Ta sẽ tỏ những sự lạ ra trong các từng trời và trên đất: tức là máu lửa, và những trụ khói. ⁴ Mặt trời sẽ đổi ra tối tăm, mặt trăng ra máu, trước khi ngày lớn và kinh khiếp của Đức Giê-hô-va chưa đến. ⁵ Bấy giờ ai cầu khẩn danh Đức Giê-hô-va thì sẽ được cứu; vì theo lời Đức Giê-hô-va, thì ở trên núi Si-ôn và trong Giê-ru-sa-lem, sẽ có những người trốn khỏi, và trong những người còn sống sót, sẽ có kẻ mà Đức Giê-hô-va kêu gọi.
