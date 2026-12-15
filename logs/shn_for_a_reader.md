@@ -1,10 +1,10 @@
-# Shan verses for a reader, 2026-12-13
+# Shan verses for a reader, 2026-12-14
 
-Two checks that need no Shan speaker were run over `output/shn` and what they could not settle is listed here.
+Checks that need no Shan speaker were run over `output/shn` and what they could not settle is listed here.
 
 ## Numbers that are not the English ones
 
-Each verse's numerals were read with the Shan numerals in Wiktionary's dictionary (kaikki.org) and set beside the numbers in our English. 177 verses with one plainly wrong number were corrected; these 424 have more than one, or a numeral written in a way the check could not read, and some are false alarms (an ordinal written with another word, a clock time turned to local reckoning).
+Each verse's numerals were read with the Shan numerals in Wiktionary's dictionary (kaikki.org) and set beside the numbers in our English, after the English itself had been corrected against the Union Version and the Japanese. 196 verses with one plainly wrong number were corrected; these 417 have more than one, or a numeral written in a way the check could not read, and some are false alarms (an ordinal written with another word, a clock time turned to local reckoning).
 
 | verse | written by | English | Shan |
 |---|---|---|---|
@@ -13,10 +13,11 @@ Each verse's numerals were read with the Shan numerals in Wiktionary's dictionar
 | 1 Chronicles 03:4 | nllb | [6, 6, 7, 33] | [6, 7, 33] |
 | 1 Chronicles 03:8 | nllb | [9] | [] |
 | 1 Chronicles 05:18 | nllb | [44760] | [5760] |
+| 1 Chronicles 05:21 | nllb | [2000, 50000, 250000] | [2000, 5000, 10000, 250000] |
 | 1 Chronicles 07:2 | nllb | [22600] | [2600] |
 | 1 Chronicles 07:4 | nllb | [36000] | [9000] |
 | 1 Chronicles 07:7 | nllb | [5, 22034] | [5, 200034] |
-| 1 Chronicles 07:9 | nllb | [22000] | [2000] |
+| 1 Chronicles 07:9 | nllb | [20200] | [2000] |
 | 1 Chronicles 08:2 | nllb | [4, 5] | [4] |
 | 1 Chronicles 08:40 | nllb | [150] | [] |
 | 1 Chronicles 09:6 | nllb | [690] | [700] |
@@ -32,12 +33,12 @@ Each verse's numerals were read with the Shan numerals in Wiktionary's dictionar
 | 1 Chronicles 15:9 | nllb | [80] | [90] |
 | 1 Chronicles 18:4 | nllb | [7000, 20000] | [] |
 | 1 Chronicles 18:12 | nllb | [18000] | [13000] |
-| 1 Chronicles 20:6 | nllb | [12, 12] | [12] |
+| 1 Chronicles 20:6 | nllb | [6, 6, 24] | [12] |
 | 1 Chronicles 21:5 | nllb | [470000, 1100000] | [1470, 3000] |
 | 1 Chronicles 21:12 | nllb | [3, 3, 3] | [3, 3] |
 | 1 Chronicles 22:14 | nllb | [100000] | [110000, 10000000] |
 | 1 Chronicles 23:3 | nllb | [30, 38000] | [30, 33000] |
-| 1 Chronicles 24:4 | nllb | [8, 13] | [] |
+| 1 Chronicles 24:4 | nllb | [8, 16] | [] |
 | 1 Chronicles 24:13 | nllb | [13, 14] | [44, 83] |
 | 1 Chronicles 24:14 | nllb | [15, 16] | [70, 80] |
 | 1 Chronicles 24:15 | nllb | [17, 18] | [11, 11] |
@@ -61,9 +62,9 @@ Each verse's numerals were read with the Shan numerals in Wiktionary's dictionar
 | 1 Chronicles 27:15 | nllb | [12, 12, 24000] | [12, 204000] |
 | 1 Chronicles 27:23 | nllb | [20] | [200] |
 | 1 Chronicles 29:4 | nllb | [3000, 7000] | [1000, 3000] |
-| 1 Chronicles 29:7 | nllb | [5000, 5000, 8000, 10000] | [5000, 5000, 5000, 10000, 10000] |
+| 1 Chronicles 29:7 | nllb | [5000, 10000, 10000, 18000] | [5000, 5000, 5000, 10000, 10000] |
 | 1 Corinthians 14:19 | nllb | [5, 10000] | [8, 100000] |
-| 1 Kings 05:12 | claude | [3000, 5000] | [1005, 3000] |
+| 1 Kings 05:12 | claude | [5, 3000] | [1005, 3000] |
 | 1 Kings 05:28 | claude | [10000] | [10001] |
 | 1 Kings 06:1 | claude | [4, 400] | [4, 480] |
 | 1 Kings 06:26 | claude | [10, 10] | [10] |
@@ -98,7 +99,7 @@ Each verse's numerals were read with the Shan numerals in Wiktionary's dictionar
 | 1 Samuel 29:5 | claude | [10] | [1000, 1000, 10000, 10000] |
 | 2 Chronicles 01:14 | nllb | [400, 12000] | [1400, 4000] |
 | 2 Chronicles 01:17 | nllb | [50, 600] | [100080, 150000] |
-| 2 Chronicles 02:1 | nllb | [3600, 70000, 80000] | [3600, 40000, 40000, 40000, 40000, 40000] |
+| 2 Chronicles 02:1 | nllb | [3600, 70000, 80000] | [3600, 40000] |
 | 2 Chronicles 02:9 | nllb | [20000, 20000, 20000, 20000] | [2000, 200000, 200000, 200000] |
 | 2 Chronicles 02:16 | nllb | [153600] | [18600] |
 | 2 Chronicles 02:17 | nllb | [3600, 70000, 80000] | [3600, 2000000, 2000000] |
@@ -109,7 +110,7 @@ Each verse's numerals were read with the Shan numerals in Wiktionary's dictionar
 | 2 Chronicles 06:13 | nllb | [3, 5, 5] | [3, 3, 3] |
 | 2 Chronicles 07:5 | nllb | [22000, 120000] | [] |
 | 2 Chronicles 07:10 | nllb | [7, 23] | [83] |
-| 2 Chronicles 08:10 | nllb | [50200] | [700] |
+| 2 Chronicles 08:10 | nllb | [250] | [700] |
 | 2 Chronicles 08:18 | nllb | [450] | [45000000] |
 | 2 Chronicles 09:9 | nllb | [120] | [20200000] |
 | 2 Chronicles 09:13 | nllb | [666] | [] |
@@ -120,10 +121,10 @@ Each verse's numerals were read with the Shan numerals in Wiktionary's dictionar
 | 2 Chronicles 13:3 | nllb | [400000, 800000] | [35000, 40000] |
 | 2 Chronicles 13:17 | nllb | [500000] | [50000] |
 | 2 Chronicles 13:21 | nllb | [14, 16, 22] | [4, 16, 202] |
-| 2 Chronicles 14:7 | nllb | [30000, 200000] | [30000, 30000] |
+| 2 Chronicles 14:7 | nllb | [280000, 300000] | [30000, 30000] |
 | 2 Chronicles 15:19 | nllb | [35] | [80] |
 | 2 Chronicles 16:13 | nllb | [41] | [] |
-| 2 Chronicles 17:11 | nllb | [7000, 7000] | [1000, 1000] |
+| 2 Chronicles 17:11 | nllb | [7700, 7700] | [1000, 1000] |
 | 2 Chronicles 17:14 | nllb | [300000] | [30, 100000] |
 | 2 Chronicles 17:18 | nllb | [180000] | [110] |
 | 2 Chronicles 20:31 | nllb | [25, 35] | [4, 35, 35] |
@@ -137,11 +138,12 @@ Each verse's numerals were read with the Shan numerals in Wiktionary's dictionar
 | 2 Chronicles 36:11 | nllb | [11, 21] | [7, 20] |
 | 2 Corinthians 11:24 | nllb | [5, 40] | [5, 31] |
 | 2 Kings 01:13 | nllb | [3, 50, 50, 50] | [50, 50, 50] |
+| 2 Kings 01:14 | nllb | [50] | [] |
 | 2 Kings 03:1 | nllb | [12, 18] | [22, 81] |
 | 2 Kings 03:26 | nllb | [700] | [100] |
 | 2 Kings 05:5 | nllb | [10, 10, 6000] | [120000, 130000, 200000] |
 | 2 Kings 06:25 | nllb | [4, 5, 80] | [4, 4, 40] |
-| 2 Kings 09:29 | nllb | [12] | [22] |
+| 2 Kings 09:29 | nllb | [11] | [22] |
 | 2 Kings 10:30 | nllb | [4] | [] |
 | 2 Kings 13:1 | nllb | [17, 23] | [33, 77] |
 | 2 Kings 13:19 | nllb | [3, 5, 6] | [3, 5, 5] |
@@ -196,26 +198,22 @@ Each verse's numerals were read with the Shan numerals in Wiktionary's dictionar
 | Esther 08:9 | nllb | [3, 23, 127] | [3, 4, 127, 203] |
 | Esther 09:1 | nllb | [12, 13] | [83] |
 | Esther 09:10 | nllb | [10] | [] |
-| Esther 09:16 | nllb | [57000] | [1200000] |
+| Esther 09:16 | nllb | [75000] | [1200000] |
 | Esther 09:30 | nllb | [127] | [] |
 | Exodus 01:5 | claude | [70] | [7] |
 | Exodus 14:7 | claude | [600, 3000] | [600] |
 | Exodus 25:33 | claude | [3, 3, 3, 3] | [3, 3, 6] |
 | Exodus 26:25 | claude | [6, 8, 16] | [8, 16] |
 | Exodus 27:18 | claude | [5, 50, 50] | [5, 50, 100] |
-| Exodus 30:23 | claude | [5, 5, 10] | [250, 250, 500] |
-| Exodus 30:24 | claude | [30] | [500] |
-| Exodus 36:14 | claude | [12] | [11] |
-| Exodus 36:15 | claude | [4, 12, 30] | [4, 11, 30] |
 | Exodus 38:9 | claude | [6] | [100] |
 | Exodus 38:16 | claude | [6] | [] |
-| Exodus 38:26 | claude | [20, 600550] | [20, 603550] |
 | Exodus 39:6 | claude | [12] | [] |
 | Ezekiel 04:5 | nllb | [390] | [3190000] |
 | Ezekiel 04:9 | nllb | [390] | [130070] |
 | Ezekiel 08:16 | nllb | [25] | [8] |
 | Ezekiel 10:12 | nllb | [4] | [] |
 | Ezekiel 11:1 | nllb | [25] | [8] |
+| Ezekiel 24:1 | nllb | [9, 10, 10] | [5, 7, 10] |
 | Ezekiel 30:20 | nllb | [7, 11] | [7, 7] |
 | Ezekiel 40:5 | nllb | [6] | [3, 3] |
 | Ezekiel 40:13 | nllb | [25] | [28] |
@@ -236,26 +234,26 @@ Each verse's numerals were read with the Shan numerals in Wiktionary's dictionar
 | Ezekiel 45:5 | nllb | [20, 10000, 25000] | [] |
 | Ezekiel 45:6 | nllb | [5000, 25000] | [5000, 205000] |
 | Ezekiel 45:11 | nllb | [10, 10] | [] |
-| Ezekiel 45:12 | nllb | [5, 20, 20, 20, 50] | [4, 5, 10, 10, 500] |
+| Ezekiel 45:12 | nllb | [15, 20, 20, 25] | [4, 5, 10, 10, 500] |
 | Ezekiel 45:23 | nllb | [7, 7, 7, 7] | [7, 7, 7] |
 | Ezekiel 46:14 | nllb | [3, 6] | [] |
-| Ezekiel 48:8 | nllb | [50000, 50000] | [500000, 500000] |
-| Ezekiel 48:10 | nllb | [10000, 10000, 50000, 50000] | [500000, 500000, 500000, 500000] |
-| Ezekiel 48:13 | nllb | [10000, 10000, 50000, 50000] | [500000, 500000, 500000, 500000] |
-| Ezekiel 48:16 | nllb | [504000, 504000, 504000, 504000] | [504000, 514000, 514000, 514000] |
-| Ezekiel 48:20 | nllb | [50000, 50000] | [20000] |
-| Ezekiel 48:21 | nllb | [55000] | [25000, 25000] |
-| Ezekiel 48:30 | nllb | [504000] | [8064000] |
-| Ezekiel 48:32 | nllb | [3, 504000] | [3, 54000] |
-| Ezekiel 48:33 | nllb | [3, 504000] | [3, 4, 54000] |
-| Ezekiel 48:34 | nllb | [3, 504000] | [3, 54000] |
-| Ezra 01:9 | nllb | [9, 29, 30, 1000] | [30, 79, 100000] |
+| Ezekiel 48:8 | nllb | [25000] | [500000, 500000] |
+| Ezekiel 48:10 | nllb | [10000, 10000, 25000, 25000] | [500000, 500000, 500000, 500000] |
+| Ezekiel 48:13 | nllb | [10000, 10000, 25000, 25000] | [500000, 500000, 500000, 500000] |
+| Ezekiel 48:16 | nllb | [4500, 4500, 4500, 4500] | [504000, 514000, 514000, 514000] |
+| Ezekiel 48:17 | nllb | [250, 250, 250, 250] | [550, 550, 550, 550] |
+| Ezekiel 48:20 | nllb | [25000, 25000] | [20000] |
+| Ezekiel 48:30 | nllb | [4500] | [8064000] |
+| Ezekiel 48:32 | nllb | [3, 4500] | [3, 54000] |
+| Ezekiel 48:33 | nllb | [3, 4500] | [3, 4, 54000] |
+| Ezekiel 48:34 | nllb | [3, 4500] | [3, 54000] |
+| Ezra 01:9 | nllb | [29, 30, 1000] | [30, 79, 100000] |
 | Ezra 02:3 | nllb | [2172] | [2072] |
 | Ezra 02:5 | nllb | [775] | [718] |
 | Ezra 02:7 | nllb | [1254] | [1184] |
 | Ezra 02:9 | nllb | [760] | [] |
 | Ezra 02:11 | nllb | [623] | [] |
-| Ezra 02:12 | nllb | [2222] | [2022] |
+| Ezra 02:12 | nllb | [1222] | [2022] |
 | Ezra 02:13 | nllb | [666] | [] |
 | Ezra 02:14 | nllb | [2056] | [] |
 | Ezra 02:15 | nllb | [454] | [] |
@@ -270,22 +268,23 @@ Each verse's numerals were read with the Shan numerals in Wiktionary's dictionar
 | Ezra 02:31 | nllb | [1254] | [1184] |
 | Ezra 02:33 | nllb | [725] | [] |
 | Ezra 02:34 | nllb | [345] | [] |
-| Ezra 02:35 | nllb | [3330] | [3060] |
+| Ezra 02:35 | nllb | [3630] | [3060] |
 | Ezra 02:37 | nllb | [1052] | [] |
-| Ezra 02:38 | nllb | [1047] | [] |
+| Ezra 02:38 | nllb | [1247] | [] |
 | Ezra 02:39 | nllb | [1017] | [] |
 | Ezra 02:41 | nllb | [128] | [290] |
 | Ezra 02:42 | nllb | [139] | [39] |
 | Ezra 02:60 | nllb | [652] | [] |
 | Ezra 02:65 | nllb | [200, 7337] | [200] |
 | Ezra 02:66 | nllb | [245, 736] | [] |
-| Ezra 02:69 | nllb | [100, 5000, 6000] | [] |
+| Ezra 02:69 | nllb | [100, 5000, 61000] | [] |
 | Ezra 06:3 | nllb | [60, 60] | [16, 16] |
 | Ezra 06:15 | nllb | [3, 6] | [3] |
 | Ezra 07:14 | nllb | [7] | [] |
 | Ezra 08:9 | nllb | [218] | [] |
 | Ezra 08:10 | nllb | [160] | [4, 60] |
 | Ezra 08:12 | nllb | [110] | [11] |
+| Ezra 08:24 | nllb | [10, 12] | [10] |
 | Ezra 08:26 | nllb | [100, 100, 650] | [10, 100, 2050060] |
 | Ezra 08:35 | nllb | [12, 12, 77, 96] | [] |
 | Genesis 04:24 | claude | [70] | [7, 77] |
@@ -293,7 +292,6 @@ Each verse's numerals were read with the Shan numerals in Wiktionary's dictionar
 | Genesis 08:13 | claude | [6, 100] | [601] |
 | Genesis 11:25 | claude | [19, 100] | [119] |
 | Genesis 23:1 | claude | [7, 20] | [127] |
-| Genesis 25:7 | claude | [137] | [175] |
 | Genesis 38:5 | claude | [3] | [] |
 | Genesis 50:22 | claude | [10] | [110] |
 | Genesis 50:26 | claude | [10] | [110] |
@@ -308,8 +306,9 @@ Each verse's numerals were read with the Shan numerals in Wiktionary's dictionar
 | Isaiah 37:36 | nllb | [185000] | [95000] |
 | Isaiah 38:8 | nllb | [10, 10, 10] | [10, 10] |
 | James 05:17 | nllb | [3, 6] | [3] |
+| Jeremiah 01:3 | nllb | [5, 11] | [4, 4, 5, 12] |
 | Jeremiah 36:23 | nllb | [3, 4] | [4] |
-| Jeremiah 52:4 | nllb | [7, 10, 10] | [10, 10, 80, 80] |
+| Jeremiah 52:4 | nllb | [9, 10, 10] | [10, 10, 80, 80] |
 | Jeremiah 52:20 | nllb | [12] | [] |
 | Jeremiah 52:21 | nllb | [4, 12, 12, 18] | [4, 12, 12, 14, 14] |
 | Jeremiah 52:29 | nllb | [18, 832] | [18] |
@@ -385,25 +384,19 @@ Each verse's numerals were read with the Shan numerals in Wiktionary's dictionar
 | Nehemiah 07:42 | nllb | [1017] | [11, 1000] |
 | Nehemiah 07:44 | nllb | [148] | [] |
 | Nehemiah 07:45 | nllb | [138] | [48] |
+| Nehemiah 07:69 | nllb | [50, 530, 1000] | [50, 350, 1000] |
+| Nehemiah 07:71 | nllb | [67, 2000, 20000] | [67, 2000, 2000] |
 | Nehemiah 09:1 | nllb | [24] | [29] |
 | Nehemiah 11:1 | nllb | [9, 10] | [10, 20] |
 | Nehemiah 11:8 | nllb | [928] | [148] |
 | Nehemiah 11:12 | nllb | [822] | [322] |
 | Nehemiah 11:14 | nllb | [128] | [38] |
 | Nehemiah 11:19 | nllb | [172] | [210] |
-| Numbers 02:11 | claude | [64500] | [46500] |
-| Numbers 02:24 | claude | [3, 107100] | [3, 108100] |
 | Numbers 10:36 | claude | [10] | [1000, 10000] |
 | Numbers 16:2 | claude | [250] | [50] |
 | Numbers 16:17 | claude | [250] | [50] |
 | Numbers 16:35 | claude | [250] | [50] |
-| Numbers 26:7 | claude | [32730] | [43730] |
-| Numbers 26:22 | claude | [67500] | [76500] |
-| Numbers 26:27 | claude | [65000] | [60500] |
-| Numbers 26:47 | claude | [57400] | [53400] |
-| Numbers 26:50 | claude | [53400] | [45400] |
 | Numbers 31:30 | claude | [50] | [51] |
-| Numbers 31:43 | claude | [360500] | [337500] |
 | Numbers 31:47 | claude | [50] | [51] |
 | Philippians 03:5 | nllb | [8] | [] |
 | Proverbs 06:16 | nllb | [6, 7] | [7, 7] |
@@ -432,6 +425,61 @@ Each verse's numerals were read with the Shan numerals in Wiktionary's dictionar
 | Song of Songs 05:10 | nllb | [10000] | [100000] |
 | Zechariah 01:7 | nllb | [11, 24] | [8, 44] |
 | Zechariah 07:1 | nllb | [4, 4, 9] | [4, 9] |
+
+## Names left in Latin letters
+
+The model wrote these names as the English has them.
+
+- 2 Kings 25:16
+- 1 Chronicles 01:53
+- 1 Chronicles 04:26
+- 1 Chronicles 07:26
+- 1 Chronicles 07:37
+- 1 Chronicles 24:21
+- Ezra 10:36
+- Ezra 10:40
+- Nehemiah 10:5
+- Nehemiah 10:13
+- Nehemiah 10:14
+- Nehemiah 10:16
+- Nehemiah 10:17
+- Nehemiah 10:19
+- Nehemiah 10:22
+- Nehemiah 10:24
+- Nehemiah 10:25
+- Nehemiah 10:26
+- Nehemiah 11:33
+- Nehemiah 11:34
+- Job 09:9
+- Job 36:33
+- Job 38:31
+- Psalms 89:1
+- Jeremiah 48:21
+- Ezekiel 24:4
+- Ezekiel 30:16
+- Hosea 01:8
+
+## Verses where the model had stuck
+
+One phrase was written over and over; the repeats are taken out, and what is left may be short of the verse.
+
+- 1 Kings 7:33
+- 1 Chronicles 28:18
+- 2 Chronicles 2:1
+- 2 Chronicles 2:3
+- Job 30:3
+- Psalms 36:6
+- Isaiah 10:14
+- Jeremiah 10:25
+- Ezekiel 43:17
+- Daniel 11:37
+- Amos 5:16
+- Amos 5:23
+- Amos 7:7
+- Habakkuk 2:8
+- Luke 11:17
+- Romans 9:18
+- Revelation 8:7
 
 ## Verses that do not read back as their English
 

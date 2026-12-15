@@ -35,11 +35,11 @@
   "built": 1790642722.9043539
  },
  "search-index": {
-  "count": 41008215,
+  "count": 41008300,
   "unit": "postings",
   "note": "24 texts indexed for search",
   "script": "build_index.py",
-  "built": 1797191261.6626852
+  "built": 1797320979.7461908
  },
  "morphology": {
   "count": 442835,
@@ -133,10 +133,10 @@
   "built": 1796261622.9846337
  },
  "encoder": {
-  "count": 342671,
+  "count": 591945,
   "unit": "verse vectors",
-  "note": "search by meaning with the model on the phone (en, zh, es, ja, th, nan, hak, tl, my, ksw, shn)",
+  "note": "search by meaning with the model on the phone (en, zh, es, ja, th, yue, nan, hak, vi, ko, tl, ja-easy, my, ksw, shn, zh-mt, ja-mt, th-mt, my-mt)",
   "script": "build_encoder.py",
-  "built": 1796261138.4921782
+  "built": 1797322310.1911545
  }
 }
